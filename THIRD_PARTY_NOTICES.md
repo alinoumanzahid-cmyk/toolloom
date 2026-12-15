@@ -54,3 +54,9 @@ The MIT licence text above for qrcode-generator applies in the same words to the
 - Source: https://github.com/Vanilagy/mediabunny
 - Used unmodified, in a separately loaded chunk, only on the video converter pages. Source files of mediabunny that we do not change remain available at the link above, as the MPL requires.
 - Dependencies: type definitions only (@types/dom-webcodecs, @types/dom-mediacapture-transform, MIT).
+
+## FFmpeg via @ffmpeg/core 0.12.10 and @ffmpeg/ffmpeg 0.12.15 (AVI, WMV, FLV and MPEG converters)
+- @ffmpeg/core (FFmpeg and x264 compiled to WebAssembly by the ffmpeg.wasm project): GPL-2.0-or-later. Source: https://github.com/ffmpegwasm/ffmpeg.wasm (build scripts), https://ffmpeg.org/, https://www.videolan.org/developers/x264.html. Licence text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+- @ffmpeg/ffmpeg (small wrapper): MIT. Copyright ffmpeg.wasm contributors.
+- Used unmodified. Files are copied to web/public/ffmpeg at build time (not committed), loaded only on those converter pages, and run as a separate WebAssembly program inside a Web Worker. The website's own code talks to it only through messages and command-line style arguments.
+- The /open-source page of the website lists this and offers the corresponding source on request.

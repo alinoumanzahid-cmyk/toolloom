@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "sync": "node ../scripts/sync-specs.mjs",
-    "predev": "node ../scripts/copy-pdfjs-assets.mjs",
+    "predev": "node ../scripts/copy-pdfjs-assets.mjs && node ../scripts/copy-ffmpeg-assets.mjs",
     "dev": "next dev",
-    "prebuild": "node ../scripts/copy-pdfjs-assets.mjs",
+    "prebuild": "node ../scripts/copy-pdfjs-assets.mjs && node ../scripts/copy-ffmpeg-assets.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
@@ -15,6 +15,8 @@
     "e2e": "playwright test"
   },
   "dependencies": {
+    "@ffmpeg/core": "0.12.10",
+    "@ffmpeg/ffmpeg": "0.12.15",
     "libheif-js": "1.23.7",
     "mediabunny": "1.66.8",
     "next": "^16.5.1",

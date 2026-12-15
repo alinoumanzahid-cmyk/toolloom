@@ -1,0 +1,331 @@
+{
+  "tool": "wmv-to-mp4",
+  "cases": [
+    {
+      "name": "name 'holiday.avi'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "holiday.avi",
+        "ext": "mp4"
+      },
+      "expected": "holiday.mp4"
+    },
+    {
+      "name": "name 'My Clip.AVI'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "My Clip.AVI",
+        "ext": "mp4"
+      },
+      "expected": "My Clip.mp4"
+    },
+    {
+      "name": "name 'a.b.c.mp4'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "a.b.c.mp4",
+        "ext": "mp4"
+      },
+      "expected": "a.b.c.mp4"
+    },
+    {
+      "name": "name 'noext'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "noext",
+        "ext": "mp4"
+      },
+      "expected": "noext.mp4"
+    },
+    {
+      "name": "name 'clip.final.v2.mkv'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "clip.final.v2.mkv",
+        "ext": "mp4"
+      },
+      "expected": "clip.final.v2.mp4"
+    },
+    {
+      "name": "name '.avi'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": ".avi",
+        "ext": "mp4"
+      },
+      "expected": "video.mp4"
+    },
+    {
+      "name": "name 'what?.wmv'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "what?.wmv",
+        "ext": "mp4"
+      },
+      "expected": "what_.mp4"
+    },
+    {
+      "name": "name 'a/b:c.flv'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "a/b:c.flv",
+        "ext": "mp4"
+      },
+      "expected": "a_b_c.mp4"
+    },
+    {
+      "name": "name '  spaced  .mpg'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "  spaced  .mpg",
+        "ext": "mp4"
+      },
+      "expected": "spaced.mp4"
+    },
+    {
+      "name": "name '日本語.mpeg'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "日本語.mpeg",
+        "ext": "mp4"
+      },
+      "expected": "日本語.mp4"
+    },
+    {
+      "name": "has a.AVI",
+      "input": {
+        "fn": "hasExtension",
+        "name": "a.AVI",
+        "exts": [
+          ".avi",
+          ".mpg"
+        ]
+      },
+      "expected": true
+    },
+    {
+      "name": "has b.mpg",
+      "input": {
+        "fn": "hasExtension",
+        "name": "b.mpg",
+        "exts": [
+          ".avi",
+          ".mpg"
+        ]
+      },
+      "expected": true
+    },
+    {
+      "name": "has c.mkv",
+      "input": {
+        "fn": "hasExtension",
+        "name": "c.mkv",
+        "exts": [
+          ".avi",
+          ".mpg"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "name": "has avi",
+      "input": {
+        "fn": "hasExtension",
+        "name": "avi",
+        "exts": [
+          ".avi",
+          ".mpg"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "name": "has d.avi.txt",
+      "input": {
+        "fn": "hasExtension",
+        "name": "d.avi.txt",
+        "exts": [
+          ".avi",
+          ".mpg"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "name": "input Holiday Video.AVI",
+      "input": {
+        "fn": "ffmpegInputName",
+        "name": "Holiday Video.AVI"
+      },
+      "expected": "input.avi"
+    },
+    {
+      "name": "input clip.mpeg",
+      "input": {
+        "fn": "ffmpegInputName",
+        "name": "clip.mpeg"
+      },
+      "expected": "input.mpeg"
+    },
+    {
+      "name": "input x.flv",
+      "input": {
+        "fn": "ffmpegInputName",
+        "name": "x.flv"
+      },
+      "expected": "input.flv"
+    },
+    {
+      "name": "input noext",
+      "input": {
+        "fn": "ffmpegInputName",
+        "name": "noext"
+      },
+      "expected": "input.bin"
+    },
+    {
+      "name": "input a.b.c.WMV",
+      "input": {
+        "fn": "ffmpegInputName",
+        "name": "a.b.c.WMV"
+      },
+      "expected": "input.wmv"
+    },
+    {
+      "name": "input toolongext.abcdefg",
+      "input": {
+        "fn": "ffmpegInputName",
+        "name": "toolongext.abcdefg"
+      },
+      "expected": "input.bin"
+    },
+    {
+      "name": "args mp4 deinterlace=False",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp4",
+        "input": "input.avi",
+        "deinterlace": false
+      },
+      "expected": [
+        "-i",
+        "input.avi",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-vf",
+        "scale=trunc(iw/2)*2:trunc(ih/2)*2",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "23",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-movflags",
+        "+faststart",
+        "out.mp4"
+      ]
+    },
+    {
+      "name": "args mp4 deinterlace=True",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp4",
+        "input": "input.avi",
+        "deinterlace": true
+      },
+      "expected": [
+        "-i",
+        "input.avi",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-vf",
+        "yadif=deint=interlaced,scale=trunc(iw/2)*2:trunc(ih/2)*2",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "23",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "128k",
+        "-movflags",
+        "+faststart",
+        "out.mp4"
+      ]
+    },
+    {
+      "name": "args avi deinterlace=False",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "avi",
+        "input": "input.avi",
+        "deinterlace": false
+      },
+      "expected": [
+        "-i",
+        "input.avi",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-c:v",
+        "mpeg4",
+        "-vtag",
+        "XVID",
+        "-q:v",
+        "4",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "libmp3lame",
+        "-b:a",
+        "128k",
+        "out.avi"
+      ]
+    },
+    {
+      "name": "args avi deinterlace=True",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "avi",
+        "input": "input.avi",
+        "deinterlace": true
+      },
+      "expected": [
+        "-i",
+        "input.avi",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0?",
+        "-c:v",
+        "mpeg4",
+        "-vtag",
+        "XVID",
+        "-q:v",
+        "4",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "libmp3lame",
+        "-b:a",
+        "128k",
+        "out.avi"
+      ]
+    }
+  ]
+}

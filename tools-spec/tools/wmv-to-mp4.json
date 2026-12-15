@@ -1,0 +1,60 @@
+{
+  "slug": "wmv-to-mp4",
+  "name": "WMV to MP4 Converter",
+  "category": "converters",
+  "title": "WMV to MP4 Converter - Free, Private, No Upload",
+  "description": "Convert WMV videos to MP4 in your browser. Nothing is uploaded, there is no watermark and no sign-up. Handles files up to 300 MB.",
+  "summary": "Choose a WMV video and get a MP4 file. FFmpeg runs inside your browser, so your video is never uploaded.",
+  "privacy": "🔒 Your video stays on your device. Nothing is uploaded. The first use downloads about 30 MB of converter code, which your browser then keeps.",
+  "status": "published",
+  "howTo": [
+    "Choose or drop a WMV video (up to 300 MB).",
+    "Press Convert to MP4. The first time, about 30 MB of converter code downloads.",
+    "Wait while it converts. Long videos can take several minutes.",
+    "Your MP4 file is saved to your downloads."
+  ],
+  "benefits": [
+    "Works with WMV files that browsers cannot play or convert on their own.",
+    "No upload, no watermark, no sign-up.",
+    "H.264 video and AAC sound, which play almost everywhere.",
+    "Shows progress and lets you cancel."
+  ],
+  "examples": [
+    "Turn an old WMV file into a MP4 that plays on a phone.",
+    "Convert a WMV file to MP4 before sharing it."
+  ],
+  "faq": [
+    {
+      "q": "Is my video uploaded?",
+      "a": "No. The conversion runs in your browser. Nothing is sent to a server."
+    },
+    {
+      "q": "Why is it slow?",
+      "a": "It runs a full video converter (FFmpeg) inside your browser using only one processor core. A few minutes of video can take a few minutes to convert, and a phone will be slower than a computer. Keep this tab open."
+    },
+    {
+      "q": "Why does it download 30 MB?",
+      "a": "The converter program is about 30 MB. It is downloaded the first time you use any of these converters and your browser then keeps it, so later uses start quickly."
+    },
+    {
+      "q": "Will the quality drop?",
+      "a": "The video is converted again, so there is a small loss of quality, as with any conversion. The settings aim for good quality at a reasonable file size."
+    },
+    {
+      "q": "How big can the file be?",
+      "a": "Up to 300 MB. The video and the result are both held in your browser's memory, so very large files can fail. Closing other tabs helps."
+    },
+    {
+      "q": "What software does this use?",
+      "a": "FFmpeg, free and open-source software under the GPL licence. See the Open source page for licences and source code."
+    }
+  ],
+  "related": [
+    "mov-to-mp4",
+    "mp4-to-mov",
+    "mkv-to-mp4"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

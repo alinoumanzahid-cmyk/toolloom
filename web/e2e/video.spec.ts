@@ -9,6 +9,7 @@ type Case = { slug: string; file: string; ext: string; check: (b: Buffer) => voi
 const mp4 = (b: Buffer) => { expect(ascii(b, 4, 8)).toBe('ftyp'); expect(ascii(b, 8, 12)).not.toBe('qt  '); expect(b.includes(Buffer.from('moov'))).toBe(true); };
 const mov = (b: Buffer) => { expect(ascii(b, 4, 8)).toBe('ftyp'); expect(ascii(b, 8, 12)).toBe('qt  '); };
 const webm = (b: Buffer) => { expect([...b.subarray(0, 4)]).toEqual([0x1a, 0x45, 0xdf, 0xa3]); expect(b.includes(Buffer.from('webm'))).toBe(true); };
+const avi = (b: Buffer) => { expect(ascii(b, 0, 4)).toBe('RIFF'); expect(ascii(b, 8, 12)).toBe('AVI '); };
 const gif = (b: Buffer) => { expect(ascii(b, 0, 6)).toBe('GIF89a'); expect(b[b.length - 1]).toBe(0x3b); };
 
 const CASES: Case[] = [
@@ -21,6 +22,13 @@ const CASES: Case[] = [
   { slug: 'mts-to-mp4', file: 'clip.mts', ext: 'mp4', check: mp4 },
   { slug: 'mp4-to-gif', file: 'clip.mp4', ext: 'gif', check: gif },
   { slug: 'mov-to-gif', file: 'clip.mov', ext: 'gif', check: gif },
+  // These use FFmpeg (slower; loads about 30 MB of WebAssembly the first time).
+  { slug: 'avi-to-mp4', file: 'clip.avi', ext: 'mp4', check: mp4 },
+  { slug: 'wmv-to-mp4', file: 'clip.wmv', ext: 'mp4', check: mp4 },
+  { slug: 'flv-to-mp4', file: 'clip.flv', ext: 'mp4', check: mp4 },
+  { slug: 'mpeg-to-mp4', file: 'clip.mpg', ext: 'mp4', check: mp4 },
+  { slug: 'mp4-to-avi', file: 'clip.mp4', ext: 'avi', check: avi },
+  { slug: 'mkv-to-avi', file: 'clip.mkv', ext: 'avi', check: avi },
 ];
 
 async function run(page: Page, c: Case) {
@@ -28,7 +36,7 @@ async function run(page: Page, c: Case) {
   await page.locator('input[type=file]').setInputFiles(fx(c.file));
   await expect(page.getByTestId('video-file')).toContainText(c.file);
   const button = c.ext === 'gif' ? 'Make GIF' : `Convert to ${c.ext.toUpperCase()}`;
-  const [dl] = await Promise.all([page.waitForEvent('download', { timeout: 90_000 }), page.getByRole('button', { name: button }).click()]);
+  const [dl] = await Promise.all([page.waitForEvent('download', { timeout: 200_000 }), page.getByRole('button', { name: button }).click()]);
   const out = process.env.VIDEO_OUT;
   const stem = c.file.replace(/\.[^.]+$/, '');
   expect(dl.suggestedFilename()).toBe(`${stem}.${c.ext}`);
@@ -43,7 +51,7 @@ async function run(page: Page, c: Case) {
 for (const c of CASES) {
   test(`${c.slug}: converts a real video`, async ({ page }, info) => {
     if (info.project.name !== 'desktop') test.skip();
-    test.setTimeout(120_000);
+    test.setTimeout(240_000);
     await run(page, c);
   });
 }

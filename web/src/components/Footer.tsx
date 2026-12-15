@@ -28,6 +28,7 @@ export function Footer() {
             <li><Link href="/contact">Contact</Link></li>
             <li><Link href="/privacy">Privacy Policy</Link></li>
             <li><Link href="/terms">Terms</Link></li>
+            <li><Link href="/open-source">Open source</Link></li>
           </ul>
         </nav>
         <small>© {new Date().getFullYear()} {SITE_NAME}</small>

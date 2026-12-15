@@ -173,3 +173,8 @@
 - MOV to MP4, MP4 to MOV, MKV to MP4, MP4 to WebM, WebM to MP4, 3GP to MP4, MTS to MP4, MP4 to GIF, MOV to GIF. They run in the browser with `mediabunny` (new dependency, owner approved, ADR 0009) and the browser's own video codecs. Pictures and sound are copied without re-encoding when the new file type allows it.
 - Own GIF encoder with tests (checked with Pillow). Progress, cancel, 800 MB limit, clear messages for unreadable files and for sound that cannot be converted.
 - Not built: AVI, WMV, FLV and MPEG to MP4, MP4 to AVI, MKV to AVI (need FFmpeg WebAssembly; owner decision pending).
+
+## 2026-12-16 - Remaining six video converters (FFmpeg WebAssembly)
+- AVI to MP4, WMV to MP4, FLV to MP4, MPEG to MP4, MP4 to AVI, MKV to AVI. They load FFmpeg (GPL, about 30 MB, single thread) from our own site only when a conversion starts. New dependencies `@ffmpeg/core` and `@ffmpeg/ffmpeg` (owner asked for these tools after being told of the size and licence). ADR 0010.
+- New /open-source page (licences and source links, GPL source offer), linked in the footer and sitemap.
+- Real-Chrome tests for all six, outputs checked with ffprobe and a full ffmpeg decode. A 20 second 360p video converted in about 6 seconds on a MacBook; phones and long videos will be much slower.

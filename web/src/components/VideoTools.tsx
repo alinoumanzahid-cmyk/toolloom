@@ -3,6 +3,7 @@
 import { useRef, useState } from 'react';
 import { download } from '@/lib/image/codec';
 import { convertVideo, MAX_VIDEO_BYTES, VideoError, type Handle, type VideoTarget } from '@/lib/video/convert';
+import { convertWithFfmpeg, FFMPEG_MAX_BYTES, type FfmpegTarget } from '@/lib/video/ffmpeg';
 import { hasExtension, outputName } from '@/lib/video/names';
 import { GIF_LIMITS, videoToGif } from '@/lib/video/to-gif';
 import { VideoDropzone } from './video/VideoDropzone';
@@ -11,11 +12,12 @@ const mb = (n: number) => (n >= 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} M
 
 type Props = { kind: string; accept: string; exts: string[] };
 
-function useJob() {
+function useJob(maxBytes = MAX_VIDEO_BYTES) {
   const [file, setFile] = useState<File | null>(null);
   const [busy, setBusy] = useState(false);
   const [progress, setProgress] = useState(0);
   const [error, setError] = useState('');
+  const [phase, setPhase] = useState('');
   const [done, setDone] = useState<{ name: string; size: number; note?: string; warnings: string[] } | null>(null);
   const handle = useRef<Handle>({ cancel: () => undefined });
   const pick = (files: File[], exts: string[]) => {
@@ -23,20 +25,20 @@ function useJob() {
     setDone(null); setError('');
     if (!f) return;
     if (!hasExtension(f.name, exts)) { setFile(null); setError(`Please choose a ${exts.join(' or ')} file.`); return; }
-    if (f.size > MAX_VIDEO_BYTES) { setFile(null); setError('This file is larger than 800 MB. Try a smaller file.'); return; }
+    if (f.size > maxBytes) { setFile(null); setError(`This file is larger than ${Math.round(maxBytes / 1024 / 1024)} MB. Try a smaller file.`); return; }
     setFile(f);
   };
-  const run = async (task: (onProgress: (p: number) => void, h: Handle) => Promise<{ blob: Blob; name: string; note?: string; warnings?: string[] }>) => {
-    setBusy(true); setError(''); setDone(null); setProgress(0);
+  const run = async (task: (onProgress: (p: number) => void, h: Handle, onPhase: (t: string) => void) => Promise<{ blob: Blob; name: string; note?: string; warnings?: string[] }>) => {
+    setBusy(true); setError(''); setDone(null); setProgress(0); setPhase('');
     try {
-      const r = await task(setProgress, handle.current);
+      const r = await task(setProgress, handle.current, setPhase);
       download(r.blob, r.name);
       setDone({ name: r.name, size: r.blob.size, note: r.note, warnings: r.warnings ?? [] });
     } catch (e) {
       setError(e instanceof VideoError ? e.message : 'The video could not be converted.');
-    } finally { setBusy(false); }
+    } finally { setBusy(false); setPhase(''); }
   };
-  return { file, setFile, busy, progress, error, done, pick, run, cancel: () => handle.current.cancel(), setDone, setError };
+  return { file, setFile, busy, progress, phase, error, done, pick, run, cancel: () => handle.current.cancel(), setDone, setError };
 }
 
 function Status({ j }: { j: ReturnType<typeof useJob> }) {
@@ -45,7 +47,7 @@ function Status({ j }: { j: ReturnType<typeof useJob> }) {
       {j.busy && (
         <div role="status" aria-live="polite">
           <progress max={1} value={j.progress} aria-label="Progress" />
-          <p>Working… {Math.round(j.progress * 100)}%</p>
+          <p>{j.phase || 'Working…'} {j.progress > 0 ? `${Math.round(j.progress * 100)}%` : ''}</p>
           <div className="actions"><button type="button" className="btn" onClick={j.cancel}>Cancel</button></div>
         </div>
       )}
@@ -60,17 +62,20 @@ function Status({ j }: { j: ReturnType<typeof useJob> }) {
   );
 }
 
-export function VideoConverter({ kind, accept, exts, to }: Props & { to: VideoTarget }) {
-  const j = useJob();
+export function VideoConverter({ kind, accept, exts, to, engine }: Props & { to: VideoTarget | FfmpegTarget; engine?: 'ffmpeg' }) {
+  const ff = engine === 'ffmpeg';
+  const j = useJob(ff ? FFMPEG_MAX_BYTES : MAX_VIDEO_BYTES);
   return (
     <section className="tool-box" aria-label={`${kind} to ${to.toUpperCase()} converter`}>
-      <VideoDropzone onFiles={(f) => j.pick(f, exts)} loading={false} kind={kind} accept={accept} />
+      <VideoDropzone onFiles={(f) => j.pick(f, exts)} loading={false} kind={kind} accept={accept} limitMb={ff ? 300 : 800} />
       {j.file && (
         <>
           <p data-testid="video-file"><strong>{j.file.name}</strong> ({mb(j.file.size)})</p>
           <div className="actions">
-            <button type="button" className="btn btn-primary" disabled={j.busy} onClick={() => j.run(async (p, h) => {
-              const r = await convertVideo(j.file!, to, p, h);
+            <button type="button" className="btn btn-primary" disabled={j.busy} onClick={() => j.run(async (p, h, ph) => {
+              const r = ff
+                ? await convertWithFfmpeg(j.file!, to as FfmpegTarget, p, ph, h, kind === 'MPEG')
+                : await convertVideo(j.file!, to as VideoTarget, p, h);
               return { blob: r.blob, name: outputName(j.file!.name, to), warnings: r.warnings };
             })}>Convert to {to.toUpperCase()}</button>
             <button type="button" className="btn btn-quiet" disabled={j.busy} onClick={() => { j.setFile(null); j.setDone(null); j.setError(''); }}>Clear</button>
@@ -78,7 +83,7 @@ export function VideoConverter({ kind, accept, exts, to }: Props & { to: VideoTa
         </>
       )}
       <Status j={j} />
-      <p className="muted"><small>Your video stays on your device. Large videos can take a while and use a lot of memory, so keep this tab open.</small></p>
+      <p className="muted"><small>Your video stays on your device. {ff ? 'This converter is slower and downloads about 30 MB the first time. It uses FFmpeg (see Open source).' : 'Large videos can take a while and use a lot of memory, so keep this tab open.'}</small></p>
     </section>
   );
 }

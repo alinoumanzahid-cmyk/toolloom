@@ -16,7 +16,7 @@ Use `mediabunny` 1.66.8 (MPL-2.0), exact version, installed with `--ignore-scrip
 ## Built (9 of 15)
 MOV to MP4, MP4 to MOV, MKV to MP4, MP4 to WebM, WebM to MP4, 3GP to MP4, MTS to MP4, MP4 to GIF, MOV to GIF.
 
-## Not built (6 of 15) and why
+## Not built here (6 of 15) and why (built later, see ADR 0010)
 AVI to MP4, WMV to MP4, FLV to MP4, MPEG to MP4, MP4 to AVI, MKV to AVI: mediabunny cannot read or write AVI, WMV, FLV or MPEG program streams, and browsers cannot decode their usual codecs (MPEG-4 Part 2, WMV, Sorenson). These need FFmpeg WebAssembly. That is a separate decision about size and GPL licensing, to be taken by the owner.
 
 ## Consequences
