@@ -1,0 +1,106 @@
+{
+  "tool": "image-converter",
+  "cases": [
+    {
+      "name": "outputName png",
+      "input": {
+        "fn": "outputName",
+        "name": "My Photo.jpg",
+        "mime": "image/png",
+        "suffix": ""
+      },
+      "expected": {
+        "text": "My Photo.png"
+      }
+    },
+    {
+      "name": "outputName webp",
+      "input": {
+        "fn": "outputName",
+        "name": "a.b.png",
+        "mime": "image/webp",
+        "suffix": ""
+      },
+      "expected": {
+        "text": "a.b.webp"
+      }
+    },
+    {
+      "name": "outputName jpeg",
+      "input": {
+        "fn": "outputName",
+        "name": "scan.webp",
+        "mime": "image/jpeg",
+        "suffix": ""
+      },
+      "expected": {
+        "text": "scan.jpg"
+      }
+    },
+    {
+      "name": "note png to jpg",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/png",
+        "to": "image/jpeg"
+      },
+      "expected": {
+        "text": "Transparent areas become white because JPG cannot be transparent."
+      }
+    },
+    {
+      "name": "note webp to jpg",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/webp",
+        "to": "image/jpeg"
+      },
+      "expected": {
+        "text": "Transparent areas become white because JPG cannot be transparent."
+      }
+    },
+    {
+      "name": "note jpg to png",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/jpeg",
+        "to": "image/png"
+      },
+      "expected": {
+        "text": "PNG is lossless, so the file is usually larger than the JPG."
+      }
+    },
+    {
+      "name": "note same format",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/png",
+        "to": "image/png"
+      },
+      "expected": {
+        "text": "Already in this format. The image was saved again without changing its type."
+      }
+    },
+    {
+      "name": "note jpg to webp",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/jpeg",
+        "to": "image/webp"
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "format label",
+      "input": {
+        "fn": "formatLabel",
+        "mime": "image/webp"
+      },
+      "expected": {
+        "text": "WebP"
+      }
+    }
+  ]
+}

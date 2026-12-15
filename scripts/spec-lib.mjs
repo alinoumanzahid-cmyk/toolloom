@@ -15,6 +15,7 @@ export function validateTool(tool, file, vectors, allSlugs) {
   need(Array.isArray(tool.faq) && tool.faq.every((f) => f && f.q && f.a), 'faq entries need q and a');
   need(Array.isArray(tool.related) && tool.related.every((s) => allSlugs.includes(s) && s !== tool.slug), 'related must list other existing tool slugs');
   need(Array.isArray(tool.platforms) && tool.platforms.length > 0 && tool.platforms.every((p) => PLATFORMS.includes(p)), 'platforms invalid');
+  need(tool.privacy === undefined || (typeof tool.privacy === 'string' && tool.privacy.length > 0), 'privacy must be a non-empty string');
   if (tool.status === 'published') {
     need(tool.faq.length >= 3, 'published tools need at least 3 FAQ entries');
     need(typeof tool.summary === 'string' && tool.summary.length > 0, 'published tools need a summary');

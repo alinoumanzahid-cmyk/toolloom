@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function About() {
   return (
     <LegalPage title="About Us">
-      <p>{SITE_NAME} is a growing collection of simple, fast online tools. We started with image tools because people need to shrink and resize pictures all the time, and many sites ask you to upload private photos to do it.</p>
+      <p>{SITE_NAME} is a growing collection of simple, fast online tools. We started with image tools because people need to shrink, resize and convert pictures all the time, and many sites ask you to upload private photos to do it. We have since added everyday text and calculation tools too.</p>
       <h2>Private by design</h2>
       <p>Our tools run inside your web browser. Your images are processed on your own device and are never sent to our servers.</p>
       <h2>Free to use</h2>

@@ -1,0 +1,128 @@
+{
+  "tool": "percentage-calculator",
+  "cases": [
+    {
+      "name": "percentOf 15 of 200",
+      "input": {
+        "fn": "percentOf",
+        "percent": 15,
+        "value": 200
+      },
+      "expected": {
+        "result": 30
+      }
+    },
+    {
+      "name": "percentOf decimals",
+      "input": {
+        "fn": "percentOf",
+        "percent": 12.5,
+        "value": 80
+      },
+      "expected": {
+        "result": 10
+      }
+    },
+    {
+      "name": "percentOf negative value",
+      "input": {
+        "fn": "percentOf",
+        "percent": 10,
+        "value": -50
+      },
+      "expected": {
+        "result": -5
+      }
+    },
+    {
+      "name": "whatPercent 25 of 200",
+      "input": {
+        "fn": "whatPercent",
+        "part": 25,
+        "whole": 200
+      },
+      "expected": {
+        "result": 12.5
+      }
+    },
+    {
+      "name": "whatPercent repeating",
+      "input": {
+        "fn": "whatPercent",
+        "part": 1,
+        "whole": 3
+      },
+      "expected": {
+        "result": 33.3333
+      }
+    },
+    {
+      "name": "whatPercent zero whole",
+      "input": {
+        "fn": "whatPercent",
+        "part": 5,
+        "whole": 0
+      },
+      "expected": {
+        "result": null
+      }
+    },
+    {
+      "name": "percentChange increase",
+      "input": {
+        "fn": "percentChange",
+        "from": 50,
+        "to": 75
+      },
+      "expected": {
+        "result": 50
+      }
+    },
+    {
+      "name": "percentChange decrease",
+      "input": {
+        "fn": "percentChange",
+        "from": 80,
+        "to": 60
+      },
+      "expected": {
+        "result": -25
+      }
+    },
+    {
+      "name": "percentChange from zero",
+      "input": {
+        "fn": "percentChange",
+        "from": 0,
+        "to": 10
+      },
+      "expected": {
+        "result": null
+      }
+    },
+    {
+      "name": "increase by percent",
+      "input": {
+        "fn": "applyPercent",
+        "value": 200,
+        "percent": 15,
+        "direction": "increase"
+      },
+      "expected": {
+        "result": 230
+      }
+    },
+    {
+      "name": "decrease by percent",
+      "input": {
+        "fn": "applyPercent",
+        "value": 200,
+        "percent": 15,
+        "direction": "decrease"
+      },
+      "expected": {
+        "result": 170
+      }
+    }
+  ]
+}

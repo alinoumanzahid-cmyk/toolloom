@@ -1,0 +1,59 @@
+{
+  "slug": "percentage-calculator",
+  "name": "Percentage Calculator",
+  "category": "calculators",
+  "title": "Percentage Calculator - Percent Of, Change and More",
+  "description": "Free percentage calculator: find a percent of a number, what percent one number is of another, percent change, and increase or decrease by a percent.",
+  "summary": "Four common percentage calculations in one place, with instant answers as you type.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Pick the calculator that matches your question, such as What is X% of Y.",
+    "Type your two numbers. The answer appears immediately.",
+    "Change a number to try another case. Decimals are fine.",
+    "Use the percentage change calculator to compare an old and a new value."
+  ],
+  "benefits": [
+    "Four calculators on one page: percent of, what percent, percent change, and increase or decrease.",
+    "Instant results with no button to press.",
+    "Handles decimals and negative values, and warns you when a calculation is not possible, such as dividing by zero.",
+    "Private and free, with no sign-up."
+  ],
+  "examples": [
+    "What is 15% of 200? The answer is 30, useful for tips and discounts.",
+    "A price rises from 80 to 100. That is a 25% increase.",
+    "Take 20% off a 150 price: decrease 150 by 20% to get 120."
+  ],
+  "faq": [
+    {
+      "q": "How do I calculate a percentage of a number?",
+      "a": "Multiply the number by the percentage and divide by 100. For example, 15% of 200 is 200 x 15 / 100 = 30."
+    },
+    {
+      "q": "How do I work out percentage change?",
+      "a": "Subtract the old value from the new value, divide by the old value, then multiply by 100. A positive result is an increase and a negative result is a decrease."
+    },
+    {
+      "q": "Why can't percent change be calculated from zero?",
+      "a": "The formula divides by the starting value, and dividing by zero has no answer. Any change from zero is undefined as a percentage."
+    },
+    {
+      "q": "What is the difference between percent and percentage points?",
+      "a": "If a rate goes from 10% to 15%, it rose by 5 percentage points, which is a 50% increase in the rate."
+    },
+    {
+      "q": "How do I take a discount off a price?",
+      "a": "Use the decrease calculator: enter the price and the discount percent. The result is the price after the discount."
+    },
+    {
+      "q": "How many decimals are shown?",
+      "a": "Results are rounded to at most 4 decimal places."
+    }
+  ],
+  "related": [],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

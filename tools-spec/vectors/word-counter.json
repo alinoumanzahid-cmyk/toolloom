@@ -1,0 +1,133 @@
+{
+  "tool": "word-counter",
+  "cases": [
+    {
+      "name": "empty",
+      "input": {
+        "fn": "countText",
+        "text": ""
+      },
+      "expected": {
+        "words": 0,
+        "characters": 0,
+        "charactersNoSpaces": 0,
+        "sentences": 0,
+        "paragraphs": 0,
+        "readingMinutes": 0,
+        "speakingMinutes": 0
+      }
+    },
+    {
+      "name": "one sentence",
+      "input": {
+        "fn": "countText",
+        "text": "Hello world. How are you?"
+      },
+      "expected": {
+        "words": 5,
+        "characters": 25,
+        "charactersNoSpaces": 21,
+        "sentences": 2,
+        "paragraphs": 1,
+        "readingMinutes": 1,
+        "speakingMinutes": 1
+      }
+    },
+    {
+      "name": "extra whitespace",
+      "input": {
+        "fn": "countText",
+        "text": "  a   b  \n c "
+      },
+      "expected": {
+        "words": 3,
+        "characters": 13,
+        "charactersNoSpaces": 3,
+        "sentences": 1,
+        "paragraphs": 1,
+        "readingMinutes": 1,
+        "speakingMinutes": 1
+      }
+    },
+    {
+      "name": "two paragraphs",
+      "input": {
+        "fn": "countText",
+        "text": "First one.\n\nSecond one!"
+      },
+      "expected": {
+        "words": 4,
+        "characters": 23,
+        "charactersNoSpaces": 19,
+        "sentences": 2,
+        "paragraphs": 2,
+        "readingMinutes": 1,
+        "speakingMinutes": 1
+      }
+    },
+    {
+      "name": "decimal is not a sentence end",
+      "input": {
+        "fn": "countText",
+        "text": "Pi is 3.14 today"
+      },
+      "expected": {
+        "words": 4,
+        "characters": 16,
+        "charactersNoSpaces": 13,
+        "sentences": 1,
+        "paragraphs": 1,
+        "readingMinutes": 1,
+        "speakingMinutes": 1
+      }
+    },
+    {
+      "name": "emoji counts as one character",
+      "input": {
+        "fn": "countText",
+        "text": "hi 😀"
+      },
+      "expected": {
+        "words": 2,
+        "characters": 4,
+        "charactersNoSpaces": 3,
+        "sentences": 1,
+        "paragraphs": 1,
+        "readingMinutes": 1,
+        "speakingMinutes": 1
+      }
+    },
+    {
+      "name": "ellipsis and mixed endings",
+      "input": {
+        "fn": "countText",
+        "text": "Wait... what?! Yes."
+      },
+      "expected": {
+        "words": 3,
+        "characters": 19,
+        "charactersNoSpaces": 17,
+        "sentences": 3,
+        "paragraphs": 1,
+        "readingMinutes": 1,
+        "speakingMinutes": 1
+      }
+    },
+    {
+      "name": "long text reading time",
+      "input": {
+        "fn": "countText",
+        "text": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word"
+      },
+      "expected": {
+        "words": 401,
+        "characters": 2004,
+        "charactersNoSpaces": 1604,
+        "sentences": 1,
+        "paragraphs": 1,
+        "readingMinutes": 3,
+        "speakingMinutes": 4
+      }
+    }
+  ]
+}

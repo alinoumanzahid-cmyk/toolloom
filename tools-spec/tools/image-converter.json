@@ -1,0 +1,61 @@
+{
+  "slug": "image-converter",
+  "name": "Image Converter",
+  "category": "images",
+  "title": "Image Converter - Convert JPG, PNG and WebP",
+  "description": "Convert images between JPG, PNG and WebP online for free. Convert several at once and download them. Your images never leave your device.",
+  "summary": "Change an image from one format to another in seconds. The conversion runs privately in your browser.",
+  "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add one or more JPG, PNG or WebP images by dragging them in or clicking the upload area.",
+    "Choose the format to convert to: JPG, PNG or WebP.",
+    "For JPG and WebP, move the quality slider. Higher quality keeps more detail and makes a larger file.",
+    "Check the previews and the new file sizes, then download each image or all of them as a ZIP."
+  ],
+  "benefits": [
+    "Private: your pictures are converted on your device and never uploaded.",
+    "Works for common needs, such as WebP to JPG for apps that do not support WebP, or PNG to JPG to save space.",
+    "Batch conversion with one ZIP download.",
+    "Dimensions stay exactly the same as the original."
+  ],
+  "examples": [
+    "Convert a WebP image you saved from a website into a JPG that any app can open.",
+    "Convert a large PNG screenshot to WebP and cut the file size by more than half."
+  ],
+  "faq": [
+    {
+      "q": "Are my images uploaded to a server?",
+      "a": "No. The conversion happens in your browser. Your images never leave your device."
+    },
+    {
+      "q": "What happens to transparent backgrounds?",
+      "a": "PNG and WebP can be transparent, but JPG cannot. When you convert to JPG, transparent areas become white."
+    },
+    {
+      "q": "Which format should I choose?",
+      "a": "Use JPG for photos that need to work everywhere, PNG for graphics, logos and screenshots that need sharp edges or transparency, and WebP for the smallest files on modern websites."
+    },
+    {
+      "q": "Will converting change the image size in pixels?",
+      "a": "No. Width and height stay the same. Use the Image Resizer to change dimensions."
+    },
+    {
+      "q": "Why is my PNG bigger than the original JPG?",
+      "a": "PNG is lossless, so it stores every pixel exactly. Photos converted from JPG to PNG usually get larger, without gaining quality."
+    },
+    {
+      "q": "Can I convert GIF, HEIC or SVG files?",
+      "a": "Not yet. The converter supports JPG, JPEG, PNG and WebP."
+    }
+  ],
+  "related": [
+    "image-compressor",
+    "image-resizer"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

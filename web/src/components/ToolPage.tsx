@@ -24,7 +24,7 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
       name: tool.name,
       url,
       description: tool.description,
-      applicationCategory: 'MultimediaApplication',
+      applicationCategory: tool.category === 'images' ? 'MultimediaApplication' : 'UtilitiesApplication',
       operatingSystem: 'Any (web browser)',
       browserRequirements: 'Requires a modern browser with JavaScript',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -54,7 +54,7 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
       <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: category }, { name: tool.name }]} />
       <h1>{tool.name}</h1>
       <p className="lead">{tool.summary}</p>
-      <p className="privacy-note">🔒 Your images stay on your device. Nothing is uploaded.</p>
+      <p className="privacy-note">{tool.privacy ?? '🔒 Your files stay on your device. Nothing is uploaded.'}</p>
 
       {children}
 

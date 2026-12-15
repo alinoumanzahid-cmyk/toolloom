@@ -9,6 +9,7 @@ export type Tool = {
   description: string;
   summary: string;
   status: 'draft' | 'published';
+  privacy?: string;
   howTo: string[];
   benefits: string[];
   examples: string[];

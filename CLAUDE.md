@@ -14,7 +14,7 @@ Business: ad-supported utility tools. Web first (Next.js on Vercel + AdSense), F
 ## Layout
 - `tools-spec/tools/<slug>.json`: tool metadata and page content (single source). `tools-spec/vectors/<slug>.json`: shared test vectors.
 - `web/src/generated/tools.json` is generated from tools-spec: run `node scripts/sync-specs.mjs` after editing a tool spec (CI checks it).
-- `web/src/lib/image/*`: pure logic (tested). `web/src/components/image/*`: UI. Pages live in `web/src/app/<slug>/page.tsx`.
+- `web/src/lib/image/*`, `lib/calc/*`, `lib/text/*`: pure logic (tested against shared vectors). `web/src/components/image/*`: UI. Pages live in `web/src/app/<slug>/page.tsx`.
 
 ## Adding a tool
 1. Add spec + vectors in `tools-spec`, run `npm run spec:validate` then sync.

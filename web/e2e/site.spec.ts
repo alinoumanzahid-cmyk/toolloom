@@ -8,7 +8,7 @@ test('home lists tools and search filters them', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   const grid = page.locator('.search .card');
-  await expect(grid).toHaveCount(2);
+  await expect(grid).toHaveCount(5);
   await page.getByLabel('Search tools').fill('resiz');
   await expect(grid).toHaveCount(1);
   await page.getByLabel('Search tools').fill('zzz');
@@ -16,7 +16,10 @@ test('home lists tools and search filters them', async ({ page }) => {
   await expect(page.getByText('No tools match')).toBeVisible();
 });
 
-for (const slug of ['image-compressor', 'image-resizer']) {
+const SLUGS = ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter'];
+const WITH_RELATED = ['image-compressor', 'image-resizer', 'image-converter'];
+
+for (const slug of SLUGS) {
   test(`${slug}: SEO basics`, async ({ page, request }) => {
     await page.goto(`/${slug}`);
     await expect(page.locator('h1')).toHaveCount(1);
@@ -28,7 +31,7 @@ for (const slug of ['image-compressor', 'image-resizer']) {
     const graph = JSON.parse(ld!);
     expect(graph.map((g: { '@type': string }) => g['@type'])).toEqual(['WebApplication', 'BreadcrumbList', 'FAQPage']);
     await expect(page.getByRole('navigation', { name: 'Breadcrumb' })).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'Related tools' })).toBeVisible();
+    if (WITH_RELATED.includes(slug)) await expect(page.getByRole('heading', { name: 'Related tools' })).toBeVisible();
     const sitemap = await (await request.get('/sitemap.xml')).text();
     expect(sitemap).toContain(`/${slug}`);
     expect(await (await request.get('/robots.txt')).text()).toContain('Sitemap:');

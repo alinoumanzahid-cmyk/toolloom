@@ -49,11 +49,13 @@
     }
   ],
   "related": [
-    "image-compressor"
+    "image-compressor",
+    "image-converter"
   ],
   "platforms": [
     "web",
     "android",
     "ios"
-  ]
+  ],
+  "privacy": "🔒 Your images stay on your device. Nothing is uploaded."
 }

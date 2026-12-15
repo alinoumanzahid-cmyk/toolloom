@@ -111,3 +111,17 @@ figcaption { font-size: 0.82rem; color: var(--muted); text-align: center; margin
 
 .ad-slot { margin: 24px 0; min-height: 280px; text-align: center; }
 .ad-label { display: block; color: var(--muted); font-size: 0.75rem; margin-bottom: 4px; }
+
+.calc-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); margin: 8px 0 24px; }
+.calc-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
+.calc-card h2 { font-size: 1.1rem; margin: 0 0 8px; }
+.calc-result { font-size: 1.3rem; margin: 8px 0 0; min-height: 2em; }
+.wc-text { width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: 8px; font: inherit; resize: vertical; background: #fff; }
+.wc-stats { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); margin: 16px 0; }
+.wc-stat { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 10px; }
+.wc-stat dt { font-size: 0.82rem; color: var(--muted); }
+.wc-stat dd { margin: 0; font-size: 1.4rem; font-weight: 700; }
+@media (max-width: 719px) {
+  .site-header nav { width: 100%; }
+  .nav-list { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; gap: 18px; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+}

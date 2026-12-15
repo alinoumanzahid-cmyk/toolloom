@@ -25,4 +25,11 @@
 - Site deployed on Vercel (Hobby, test address). GitHub repository connected; CI passes.
 - Added switched-off-by-default AdSense support: validated config, script loader, labelled reserved-height ad slot, ads.txt route, conditional CSP and privacy text. See docs/monetisation.md.
 - Fixed a bug found by testing: browser code only sees NEXT_PUBLIC variables referenced by name.
-- Tests: 34 unit tests, 45 browser tests. Ads-on mode checked locally with a fake ID (Google requests blocked); not tested with real ads.
+- Tests: 34 unit tests, 46 browser tests. Ads-on mode checked locally with a fake ID (Google requests blocked); not tested with real ads.
+
+## 2026-12-15 - Three more tools
+- Added Image Converter (JPG/PNG/WebP), Percentage Calculator (percent of, what percent, percent change, increase/decrease) and Word Counter (words, characters, sentences, paragraphs, reading and speaking time). Site now has 5 tools in 3 categories.
+- New shared vectors for each (convert notes, percentage maths, text counting) and Dart-friendly definitions for the mobile app: rounding to 4 decimals, characters counted as Unicode code points, reading time 200 wpm, speaking 130 wpm.
+- Tool specs can now set their own privacy line; structured data category follows the tool type.
+- Mobile header navigation scrolls sideways instead of wrapping to three rows.
+- Tests: 62 unit tests, 70 browser tests. Lighthouse on the new pages: performance 100, accessibility 100, SEO 100, best practices 96.

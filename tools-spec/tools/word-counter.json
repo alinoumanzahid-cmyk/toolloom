@@ -1,0 +1,58 @@
+{
+  "slug": "word-counter",
+  "name": "Word Counter",
+  "category": "text",
+  "title": "Word Counter - Count Words, Characters and Sentences",
+  "description": "Count words, characters, sentences and paragraphs as you type, and see reading and speaking time. Free, instant and private in your browser.",
+  "summary": "Paste or type your text to see word, character, sentence and paragraph counts with reading time.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type or paste your text into the box.",
+    "Watch the counts update instantly as you edit.",
+    "Check characters with and without spaces if you have a limit to meet.",
+    "Use the reading and speaking time to plan an article, speech or video script. Press Clear to start over."
+  ],
+  "benefits": [
+    "Instant counts for words, characters, sentences and paragraphs.",
+    "Characters counted with and without spaces, handy for forms and social posts.",
+    "Estimated reading and speaking time.",
+    "Your text is never sent anywhere, so it is safe for drafts and private notes."
+  ],
+  "examples": [
+    "Check that an essay is within a 500 word limit.",
+    "Make sure a post stays under a character limit before you publish it."
+  ],
+  "faq": [
+    {
+      "q": "Is my text saved or sent to a server?",
+      "a": "No. The counting happens in your browser and the text is gone when you close the page."
+    },
+    {
+      "q": "How are words counted?",
+      "a": "Words are groups of characters separated by spaces, tabs or line breaks. A hyphenated word like well-known counts as one word."
+    },
+    {
+      "q": "Are emoji counted as one character?",
+      "a": "Yes. Each emoji counts as one character, even though some systems count them as two."
+    },
+    {
+      "q": "How is reading time estimated?",
+      "a": "Reading time assumes about 200 words per minute and speaking time about 130 words per minute. Real speeds vary from person to person."
+    },
+    {
+      "q": "How are sentences counted?",
+      "a": "A sentence ends with a full stop, question mark or exclamation mark followed by a space or the end of the text. Numbers like 3.14 are not split."
+    },
+    {
+      "q": "What counts as a paragraph?",
+      "a": "A block of text separated from the next by at least one blank line."
+    }
+  ],
+  "related": [],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}
