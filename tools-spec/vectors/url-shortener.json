@@ -1,0 +1,350 @@
+{
+  "tool": "url-shortener",
+  "cases": [
+    {
+      "name": "https://example.com",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://example.com",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/"
+      }
+    },
+    {
+      "name": "example.com",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "example.com",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/"
+      }
+    },
+    {
+      "name": "  https://Example.COM/Path?a=1&b=2#top ",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "  https://Example.COM/Path?a=1&b=2#top ",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/Path?a=1&b=2#top"
+      }
+    },
+    {
+      "name": "http://example.com/a/b.html",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "http://example.com/a/b.html",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": true,
+        "url": "http://example.com/a/b.html"
+      }
+    },
+    {
+      "name": "https://sub.example.co.uk/x",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://sub.example.co.uk/x",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://sub.example.co.uk/x"
+      }
+    },
+    {
+      "name": "https://example.com./",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://example.com./",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/"
+      }
+    },
+    {
+      "name": "(empty)",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "   ",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "   ",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "javascript:alert(1)",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "javascript:alert(1)",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "data:text/html,hi",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "data:text/html,hi",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "ftp://example.com/file",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "ftp://example.com/file",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "file:///etc/passwd",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "file:///etc/passwd",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://user:pass@example.com/",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://user:pass@example.com/",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://localhost/x",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://localhost/x",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "http://127.0.0.1/admin",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "http://127.0.0.1/admin",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "http://192.168.1.1/",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "http://192.168.1.1/",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://intranet.local/x",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://intranet.local/x",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://example/",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://example/",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://exa mple.com/",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://exa mple.com/",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://bit.ly/abc123",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://bit.ly/abc123",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://www.tinyurl.com/x",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://www.tinyurl.com/x",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://example.com:8080/x",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://example.com:8080/x",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://toolloom.example.org/page",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://toolloom.example.org/page",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "mailto:a@b.com",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "mailto:a@b.com",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://example.com/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "https://my-site.io/path/to/page?x=%20y",
+      "input": {
+        "fn": "validateTarget",
+        "raw": "https://my-site.io/path/to/page?x=%20y",
+        "own": [
+          "toolloom.example.org"
+        ]
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://my-site.io/path/to/page?x=%20y"
+      }
+    }
+  ]
+}

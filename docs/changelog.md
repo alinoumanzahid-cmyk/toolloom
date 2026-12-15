@@ -164,3 +164,7 @@
 - Four generators: UTM Link Builder, Email Signature Generator (all values HTML-escaped, no logo upload), Barcode Generator (Code 128, EAN-13, UPC-A, Code 39; PNG and SVG; own encoder checked against python-barcode) and Invoice Generator (PDF made with pdf-lib, multi-page).
 - No new dependencies. Not built: URL Shortener (needs a server and database; needs an owner decision).
 - Tests: vectors from independent Python for every tool, plus browser tests for each page.
+
+## 2026-12-16 - URL Shortener (built, hidden until storage is connected)
+- First tool with a server part: `/api/shorten`, `/s/<code>`, `/api/report-link`, using Upstash Redis through its web interface (no new package). Rate limits, link checks (http/https only, no IPs, local names, passwords, other shorteners or this site), abuse reports that switch a link off, privacy policy section, robots rules.
+- Status is `draft`, so the page is 404 until the owner connects storage. See `docs/url-shortener-setup.md`.

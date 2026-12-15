@@ -12,6 +12,8 @@ export default defineConfig({
     command: 'npm run build && npx next start -p 3100',
     url: 'http://localhost:3100',
     reuseExistingServer: true,
+    // In-memory storage for the URL Shortener tests. Ignored on Vercel.
+    env: { SHORTENER_STORE: 'memory' },
     timeout: 240_000,
   },
 });

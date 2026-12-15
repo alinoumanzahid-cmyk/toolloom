@@ -1,0 +1,60 @@
+{
+  "slug": "url-shortener",
+  "name": "URL Shortener",
+  "category": "generators",
+  "title": "URL Shortener - Make Short Links Free, No Sign-Up",
+  "description": "Turn a long web address into a short link you can share. Free, no sign-up, no ads in the link. Links are checked and abuse can be reported.",
+  "summary": "Paste a long link and get a short one that sends people to the same page. Copy it and share it anywhere.",
+  "privacy": "This tool stores the link you shorten on our server so the short link can work. Nothing else about you is stored. See the privacy policy.",
+  "status": "draft",
+  "howTo": [
+    "Paste the long web address.",
+    "Press Shorten link.",
+    "Copy the short link.",
+    "Share it in a message, email or post."
+  ],
+  "benefits": [
+    "Short links are easier to share and type.",
+    "No account needed.",
+    "Links are checked, and abuse can be reported and switched off.",
+    "Short links do not expire."
+  ],
+  "examples": [
+    "Shorten a long product page link for a text message.",
+    "Shorten a document link for a printed flyer."
+  ],
+  "faq": [
+    {
+      "q": "Is it free?",
+      "a": "Yes. There is no sign-up and no charge."
+    },
+    {
+      "q": "Do short links expire?",
+      "a": "No. A short link keeps working unless it is reported and switched off."
+    },
+    {
+      "q": "Can I change where a short link goes?",
+      "a": "No. Once made, a short link always goes to the same address. Make a new one if you need a different destination."
+    },
+    {
+      "q": "What links are not allowed?",
+      "a": "Links that are not http or https, links with a username or password, links to IP addresses or private addresses, links that are already shortened and links to this website."
+    },
+    {
+      "q": "Do you track who clicks my link?",
+      "a": "No. We do not count or record clicks."
+    },
+    {
+      "q": "How do I report a bad link?",
+      "a": "Use the Report a link form on this page. A link reported by three different people is switched off."
+    }
+  ],
+  "related": [
+    "utm-link-builder",
+    "qr-code-generator",
+    "url-encoder-decoder"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

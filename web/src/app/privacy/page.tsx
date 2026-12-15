@@ -21,6 +21,9 @@ export default function Privacy() {
       <h2>Exchange rates</h2>
       <p>The Currency Converter downloads a table of daily exchange rates from ExchangeRate-API (open.er-api.com). Your browser makes this request directly, so ExchangeRate-API can see your IP address, as with any website you visit. The amounts and currencies you choose are never sent anywhere. The rate table is saved on your device for up to six hours. No other tool contacts a third party.</p>
 
+      <h2>URL Shortener</h2>
+      <p>The URL Shortener is the one tool that stores something. When you shorten a link we store the web address you entered and the short code we made for it, so the short link can send people to it. We keep a one-way scrambled form of your IP address for up to an hour to limit how many links one person can make, and for up to a week to count reports without counting the same person twice. We do not store your IP address in readable form. Short links do not expire, and we do not track who clicks them. If someone reports a link, we keep the short code, the reason and the time of the report. Links used for spam, scams, malware or anything illegal may be switched off. We store this information with Upstash (a database service) through our hosting provider. You can ask us to remove a short link by contacting us.</p>
+
       <h2>Information we collect</h2>
       <p>We do not ask you to create an account and we do not collect names, addresses or payment details. Our hosting provider may keep standard server logs (such as your IP address, browser type and the page requested) for security and reliability.</p>
       <p>If you email us, we receive your email address and message and use them only to reply.</p>
