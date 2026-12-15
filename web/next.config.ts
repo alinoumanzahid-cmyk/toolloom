@@ -1,15 +1,24 @@
 import type { NextConfig } from 'next';
+import { adsConfig } from './src/lib/ads';
+
+const ads = adsConfig(process.env).enabled;
+// Google ad and consent-message hosts. Only allowed when ads are switched on.
+// TEST WITH REAL ADS after AdSense approval: Google changes these hosts from time to time.
+const G_SCRIPT = ' https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://fundingchoicesmessages.google.com https://ep2.adtrafficquality.google';
+const G_FRAME = ' https://googleads.g.doubleclick.net https://tpc.googlesyndication.com https://fundingchoicesmessages.google.com https://www.google.com';
+const G_CONNECT = ' https://pagead2.googlesyndication.com https://fundingchoicesmessages.google.com https://ep1.adtrafficquality.google https://ep2.adtrafficquality.google https://googleads.g.doubleclick.net';
 
 // Content-Security-Policy.
 // 'unsafe-inline' for scripts is required while pages are statically generated, because
 // Next.js emits small inline bootstrap scripts. Revisit with nonces when AdSense is added (M4).
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'" + (process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : ''),
+  "script-src 'self' 'unsafe-inline'" + (process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : '') + (ads ? G_SCRIPT : ''),
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:",
+  "img-src 'self' data: blob:" + (ads ? ' https:' : ''),
   "font-src 'self'",
-  "connect-src 'self'",
+  "connect-src 'self'" + (ads ? G_CONNECT : ''),
+  ads ? "frame-src" + G_FRAME : "frame-src 'none'",
   "worker-src 'self' blob:",
   "object-src 'none'",
   "base-uri 'self'",

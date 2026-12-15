@@ -7,7 +7,7 @@
 | M2 | Image Compressor and Image Resizer, tested on desktop and mobile viewports | Done |
 | M3 | SEO and launch: legal pages (done, placeholders), domain, Vercel deploy, Search Console | In progress, waiting on owner input |
 | - | More tools, prioritised by demand, competition, effort, monetisation | After launch |
-| M4 | Monetisation: consent platform, AdSense application, ads.txt, CLS-safe slots | |
+| M4 | Monetisation: ad code ready and switched off (done); consent message, AdSense application and approval need domain and your account | Groundwork done |
 | M5-M8 | Flutter app, AdMob, store submission | Later |
 | M9 | Growth: optional Supabase feedback, new tools | Optional |
 

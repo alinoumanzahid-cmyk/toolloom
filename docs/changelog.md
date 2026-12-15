@@ -20,3 +20,9 @@
 
 ## 2026-12-15 - Brand chosen
 - Brand name set to **ToolLoom** (web/src/lib/site.ts). USPTO wordmark search for "toolloom" returned no results; UK, Canada and Australia registers not yet checked. Domain not yet registered.
+
+## 2026-12-15 - Deployed to Vercel; M4 groundwork
+- Site deployed on Vercel (Hobby, test address). GitHub repository connected; CI passes.
+- Added switched-off-by-default AdSense support: validated config, script loader, labelled reserved-height ad slot, ads.txt route, conditional CSP and privacy text. See docs/monetisation.md.
+- Fixed a bug found by testing: browser code only sees NEXT_PUBLIC variables referenced by name.
+- Tests: 34 unit tests, 45 browser tests. Ads-on mode checked locally with a fake ID (Google requests blocked); not tested with real ads.

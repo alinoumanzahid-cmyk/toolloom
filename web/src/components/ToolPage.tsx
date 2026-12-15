@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { CATEGORY_LABELS, getTool, relatedTools } from '@/lib/tools';
+import { AdSlot } from './AdSlot';
 import { Breadcrumbs } from './Breadcrumbs';
 
 function jsonLd(data: unknown) {
@@ -56,6 +57,8 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
       <p className="privacy-note">🔒 Your images stay on your device. Nothing is uploaded.</p>
 
       {children}
+
+      <AdSlot />
 
       <article className="content">
         <h2>How to use the {tool.name}</h2>

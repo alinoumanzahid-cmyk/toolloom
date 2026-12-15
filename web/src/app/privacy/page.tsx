@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { LegalPage } from '@/components/LegalPage';
+import { ADS } from '@/lib/ads';
 import { CONTACT_EMAIL, OPERATOR, POLICY_UPDATED, SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -22,7 +23,13 @@ export default function Privacy() {
       <p>If you email us, we receive your email address and message and use them only to reply.</p>
 
       <h2>Cookies, analytics and advertising</h2>
-      <p>At the time of writing this site does not use advertising or analytics cookies. We plan to add website analytics and Google advertising in the future. Before we do, we will update this policy and, where the law requires it, ask for your consent through a consent banner. Advertising partners such as Google may then use cookies or similar technologies to show and measure ads. You will be able to change your choice at any time.</p>
+      {ADS.enabled ? (
+        <p>
+          This site shows advertising provided by Google AdSense. Google and its partners may use cookies and similar technologies to show and measure ads, including personalised ads where you have agreed to this. Where required by law (for example in the UK and European Economic Area) we ask for your consent first, and you can change your choice at any time using the privacy settings link on this site. Learn how Google uses information from sites that use its services at{' '}
+          <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.
+        </p>
+      ) : (<>
+      <p>At the time of writing this site does not use advertising or analytics cookies. We plan to add website analytics and Google advertising in the future. Before we do, we will update this policy and, where the law requires it, ask for your consent through a consent banner. Advertising partners such as Google may then use cookies or similar technologies to show and measure ads. You will be able to change your choice at any time.</p></>)}
 
       <h2>Your rights</h2>
       <p>Depending on where you live (for example the UK, the EU, California, Canada or Australia) you may have rights to access, correct or delete personal data we hold about you, and to object to or restrict its use. Email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> and we will respond within a reasonable time.</p>
