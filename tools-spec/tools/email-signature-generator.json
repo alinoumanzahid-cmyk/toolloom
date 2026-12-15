@@ -1,0 +1,58 @@
+{
+  "slug": "email-signature-generator",
+  "name": "Email Signature Generator",
+  "category": "generators",
+  "title": "Email Signature Generator - Free HTML Signature Maker",
+  "description": "Make a clean email signature with your name, job, phone, email and website. Copy it into Gmail, Outlook or Apple Mail. Free and private.",
+  "summary": "Fill in your details, check the preview and copy a professional email signature.",
+  "privacy": "🔒 Everything is made in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter your name and the details you want to show.",
+    "Choose an accent colour and font.",
+    "Check the preview.",
+    "Press Copy signature, then paste it into your email settings."
+  ],
+  "benefits": [
+    "Clean layout that works in most email programs.",
+    "Phone, email and website are clickable links.",
+    "Choose your colour and font.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "A simple signature with name, job title, phone and website.",
+    "A name-only signature for personal email."
+  ],
+  "faq": [
+    {
+      "q": "Where do I paste it?",
+      "a": "In your email program's signature settings: Gmail (Settings, See all settings, Signature), Outlook (Settings, Signatures) or Apple Mail (Settings, Signatures). Paste the copied signature into the signature box."
+    },
+    {
+      "q": "Why is there no logo or photo?",
+      "a": "Images in signatures need to be hosted online or attached, and each email program handles them differently. Add your logo in your email program after pasting."
+    },
+    {
+      "q": "What if it pastes as plain text?",
+      "a": "Use Copy HTML code. Some programs accept HTML in a signature box, or you can paste into a signature field that supports it."
+    },
+    {
+      "q": "Will it look the same everywhere?",
+      "a": "Email programs differ, so small differences are normal. The layout uses a simple table and inline styles because that works best across them."
+    },
+    {
+      "q": "Is my information uploaded?",
+      "a": "No. The signature is made in your browser."
+    }
+  ],
+  "related": [
+    "utm-link-builder",
+    "invoice-generator",
+    "text-formatter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

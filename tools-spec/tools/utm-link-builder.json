@@ -1,0 +1,58 @@
+{
+  "slug": "utm-link-builder",
+  "name": "UTM Link Builder",
+  "category": "generators",
+  "title": "UTM Link Builder - Add Campaign Tracking to Links",
+  "description": "Build links with UTM tags for source, medium, campaign, term and content so you can see where visitors come from. Free and private.",
+  "summary": "Add campaign tracking tags to any web address so your analytics shows which link, email or ad brought each visitor.",
+  "privacy": "🔒 Everything is made in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste the web address of your page.",
+    "Fill in the campaign source, medium and name.",
+    "Add the optional ID, term or content if you use them.",
+    "Copy the finished link."
+  ],
+  "benefits": [
+    "Builds the link as you type.",
+    "Keeps your existing parameters and the #section.",
+    "Options for lower case and for spaces.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "Tag a newsletter link with source newsletter, medium email and name spring_sale.",
+    "Tag two versions of an ad using campaign content."
+  ],
+  "faq": [
+    {
+      "q": "What are UTM tags?",
+      "a": "Short labels added to the end of a link, such as utm_source=newsletter. Analytics tools read them to report where visitors came from."
+    },
+    {
+      "q": "What do source, medium and campaign mean?",
+      "a": "Source is where the link is, such as a newsletter or Google. Medium is the type, such as email or social. Campaign is the name of the promotion."
+    },
+    {
+      "q": "Why use lower case?",
+      "a": "Analytics tools usually treat Email and email as different values, which splits your reports. Using one style avoids that."
+    },
+    {
+      "q": "Does it change my existing parameters?",
+      "a": "No. Parameters you already have stay in place. Any old utm_ tags are replaced by the new ones."
+    },
+    {
+      "q": "Is my link sent anywhere?",
+      "a": "No. The link is built in your browser."
+    }
+  ],
+  "related": [
+    "url-encoder-decoder",
+    "qr-code-generator",
+    "roas-break-even-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

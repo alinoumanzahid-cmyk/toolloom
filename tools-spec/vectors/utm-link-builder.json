@@ -1,0 +1,488 @@
+{
+  "tool": "utm-link-builder",
+  "cases": [
+    {
+      "name": "'https://example.com/page' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/page",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/page?utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale"
+      }
+    },
+    {
+      "name": "'https://example.com/' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/?utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale"
+      }
+    },
+    {
+      "name": "'https://example.com/page?ref=abc' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/page?ref=abc",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/page?ref=abc&utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale"
+      }
+    },
+    {
+      "name": "'https://example.com/page#section' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/page#section",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/page?utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale#section"
+      }
+    },
+    {
+      "name": "'https://example.com/page?ref=abc#top' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/page?ref=abc#top",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/page?ref=abc&utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale#top"
+      }
+    },
+    {
+      "name": "'https://example.com/page?utm_source=old&x=1&UTM_MEDIUM=old' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/page?utm_source=old&x=1&UTM_MEDIUM=old",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/page?x=1&utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale"
+      }
+    },
+    {
+      "name": "'https://example.com/p' 'Spring Sale' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/p",
+          "source": "Spring Sale",
+          "medium": "email",
+          "campaign": "Big Launch 2026",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/p?utm_source=Spring%20Sale&utm_medium=email&utm_campaign=Big%20Launch%202026"
+      }
+    },
+    {
+      "name": "'https://example.com/p' 'Spring Sale' {'lowercase': True, 'spaces': 'underscore'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/p",
+          "source": "Spring Sale",
+          "medium": "email",
+          "campaign": "Big Launch 2026",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": true,
+          "spaces": "underscore"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/p?utm_source=spring_sale&utm_medium=email&utm_campaign=big_launch_2026"
+      }
+    },
+    {
+      "name": "'https://example.com/p' 'Spring Sale' {'lowercase': False, 'spaces': 'hyphen'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/p",
+          "source": "Spring Sale",
+          "medium": "email",
+          "campaign": "Big Launch 2026",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "hyphen"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/p?utm_source=Spring-Sale&utm_medium=email&utm_campaign=Big-Launch-2026"
+      }
+    },
+    {
+      "name": "'http://example.com/p' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "http://example.com/p",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "123",
+          "term": "running shoes",
+          "content": "blue banner"
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "http://example.com/p?utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale&utm_id=123&utm_term=running%20shoes&utm_content=blue%20banner"
+      }
+    },
+    {
+      "name": "'https://example.com/p' 'a&b' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/p",
+          "source": "a&b",
+          "medium": "c=d",
+          "campaign": "é ü",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/p?utm_source=a%26b&utm_medium=c%3Dd&utm_campaign=%C3%A9%20%C3%BC"
+      }
+    },
+    {
+      "name": "'  https://example.com/p  ' '  x  ' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "  https://example.com/p  ",
+          "source": "  x  ",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/p?utm_source=x&utm_medium=email&utm_campaign=spring_sale"
+      }
+    },
+    {
+      "name": "'https://example.com/p?a=1&&b=2' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/p?a=1&&b=2",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/p?a=1&b=2&utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale"
+      }
+    },
+    {
+      "name": "'https://example.com/p?' 'z' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/p?",
+          "source": "z",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/p?utm_source=z&utm_medium=email&utm_campaign=spring_sale"
+      }
+    },
+    {
+      "name": "'https://example.com/p?x=1&utm_term=old' 'newsletter' {'lowercase': False, 'spaces': 'encode'}",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com/p?x=1&utm_term=old",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "new",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": true,
+        "url": "https://example.com/p?x=1&utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale&utm_term=new"
+      }
+    },
+    {
+      "name": "error Enter the web address (URL) of",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": false,
+        "error": "Enter the web address (URL) of your page."
+      }
+    },
+    {
+      "name": "error That is not a valid web addres",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "example.com",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": false,
+        "error": "That is not a valid web address. Start with https:// or http://."
+      }
+    },
+    {
+      "name": "error The address must start with ht",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "ftp://example.com",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": false,
+        "error": "The address must start with https:// or http://."
+      }
+    },
+    {
+      "name": "error Enter a campaign source, for e",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com",
+          "source": "",
+          "medium": "email",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": false,
+        "error": "Enter a campaign source, for example newsletter or google."
+      }
+    },
+    {
+      "name": "error Enter a campaign medium, for e",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com",
+          "source": "newsletter",
+          "medium": " ",
+          "campaign": "spring_sale",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": false,
+        "error": "Enter a campaign medium, for example email or cpc."
+      }
+    },
+    {
+      "name": "error Enter a campaign name, for exa",
+      "input": {
+        "fn": "buildUtm",
+        "input": {
+          "url": "https://example.com",
+          "source": "newsletter",
+          "medium": "email",
+          "campaign": "",
+          "id": "",
+          "term": "",
+          "content": ""
+        },
+        "options": {
+          "lowercase": false,
+          "spaces": "encode"
+        }
+      },
+      "expected": {
+        "ok": false,
+        "error": "Enter a campaign name, for example spring_sale."
+      }
+    }
+  ]
+}

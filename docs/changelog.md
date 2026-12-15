@@ -157,3 +157,10 @@
 - Fixed: missing favicon (404 on every page; added `icon.svg` and `favicon.ico`), active tab text unreadable on image and HEIC converter pages (a later rule overrode the colour), logo link label that did not match its visible text, UUIDs wrapping onto two lines on phones, and the home page intro now mentions text and developer tools.
 - After the fixes: home, HEIC, image converter, JavaScript minifier and UUID pages score 99 to 100 in all four.
 - Not checked: Safari, Firefox, a real phone, and the pages not in the sample.
+
+## 2026-12-16 - Seller, tax and generator tools (rows 166-180)
+- Ten calculators: Etsy Fee, eBay Fee, Amazon FBA, Shopify Profit, Break-Even, ROAS Break-Even, VAT, Sales Tax, GST (with CGST/SGST split) and Shipping Cost (volumetric weight). Marketplace fee rates are editable defaults with a disclaimer.
+- `round2` now rounds halves away from zero for negative amounts too.
+- Four generators: UTM Link Builder, Email Signature Generator (all values HTML-escaped, no logo upload), Barcode Generator (Code 128, EAN-13, UPC-A, Code 39; PNG and SVG; own encoder checked against python-barcode) and Invoice Generator (PDF made with pdf-lib, multi-page).
+- No new dependencies. Not built: URL Shortener (needs a server and database; needs an owner decision).
+- Tests: vectors from independent Python for every tool, plus browser tests for each page.

@@ -272,3 +272,9 @@ h2 { padding-top: 0.2em; }
 .wc-text.nowrap { white-space: pre; overflow-x: auto; font-size: 0.8125rem; }
 
 .tab.tab-active { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+
+/* Generators */
+.barcode-preview { overflow-x: auto; background: #fff; border-radius: 8px; padding: 8px; margin: 12px 0; }
+.barcode-preview svg { display: block; max-width: none; }
+.sig-preview { background: #fff; color: #333; border-radius: 8px; padding: 16px; overflow-x: auto; margin-bottom: 12px; }
+.invoice-row { align-items: end; }

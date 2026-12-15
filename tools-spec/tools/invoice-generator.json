@@ -1,0 +1,58 @@
+{
+  "slug": "invoice-generator",
+  "name": "Invoice Generator",
+  "category": "generators",
+  "title": "Invoice Generator - Free PDF Invoice Maker, No Sign-Up",
+  "description": "Create a PDF invoice with your details, line items, discount and tax. Totals are worked out for you. Free, no sign-up, nothing uploaded.",
+  "summary": "Fill in who is billing whom, add your lines, and download a PDF invoice with the totals worked out.",
+  "privacy": "🔒 Everything is made in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter your details and your client's details.",
+    "Add the invoice number, dates and currency.",
+    "Add your lines with quantity and price, and any discount or tax.",
+    "Press Download PDF invoice."
+  ],
+  "benefits": [
+    "Totals, discount and tax worked out for you.",
+    "As many lines as you need, with page breaks.",
+    "A4 or US Letter paper.",
+    "Private: your invoice never leaves your device."
+  ],
+  "examples": [
+    "Invoice a client for three services with 20% tax.",
+    "Make a quick invoice for one job with payment details in the notes."
+  ],
+  "faq": [
+    {
+      "q": "Is this accounting or legal advice?",
+      "a": "No. It makes a clear invoice document from what you type. Tax and invoice rules differ by country and business, so check what yours require, such as tax numbers or specific wording."
+    },
+    {
+      "q": "Where is my information stored?",
+      "a": "Nowhere. The PDF is made in your browser and nothing is sent to a server or saved. Keep a copy of the PDF for your records."
+    },
+    {
+      "q": "Why can't I use some characters?",
+      "a": "The PDF uses a standard font that supports Western European letters, numbers and common symbols. Other alphabets, such as Arabic or Chinese, are not supported yet."
+    },
+    {
+      "q": "How are the totals worked out?",
+      "a": "Each line is quantity times price. The discount comes off the subtotal, then tax is added to what remains. Amounts are rounded to two decimals."
+    },
+    {
+      "q": "Can I save an invoice to edit later?",
+      "a": "Not yet. Download the PDF and keep your details, or keep the page open while you work."
+    }
+  ],
+  "related": [
+    "salary-calculator",
+    "vat-calculator",
+    "email-signature-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

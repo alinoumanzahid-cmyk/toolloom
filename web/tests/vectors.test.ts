@@ -21,6 +21,10 @@ import { isHeic } from '@/lib/image/heic';
 import { formatPdfDate, pageSizeName, pdfVersion, rotationAfter, watermarkOrigin, type Turn } from '@/lib/pdf/tools';
 import { diffLines, findAndReplace, generateLorem, removeDuplicateLines, removeExtraSpaces, reverseText, sortLines, type LoremUnit, type ReverseMode, type SortBy } from '@/lib/text/tools';
 import { amazonProfit, breakEven, ebayProfit, etsyProfit, roasBreakEven, shippingCost, shopifyProfit, splitTax, taxCalc, type AmazonInput, type EbayInput, type EtsyInput, type RoasBreakEvenInput, type ShippingInput, type ShopifyInput, type TaxMode } from '@/lib/finance/seller';
+import { encodeBarcode, type BarcodeType } from '@/lib/barcode';
+import { buildUtm, type UtmInput, type UtmOptions } from '@/lib/gen/utm';
+import { signatureHtml, type SignatureFields } from '@/lib/gen/signature';
+import { invoiceTotals, type InvoiceItem } from '@/lib/gen/invoice';
 import { parseJson, formatJson, type JsonFormatOptions } from '@/lib/dev/json';
 import { decodeBase64, decodeUrl, encodeBase64, encodeUrl, type UrlScope } from '@/lib/dev/text-codec';
 import { formatHtml } from '@/lib/dev/html';
@@ -150,6 +154,11 @@ function run(c: Case) {
     case 'taxCalc': return taxCalc(c.input.amount as number, c.input.ratePct as number, c.input.mode as TaxMode);
     case 'splitTax': return splitTax(c.input.tax as number);
     case 'shippingCost': return shippingCost(c.input as unknown as ShippingInput);
+    case 'barcode': return encodeBarcode(c.input.type as BarcodeType, c.input.text as string);
+    case 'barcodeOk': return { ok: encodeBarcode(c.input.type as BarcodeType, c.input.text as string).ok };
+    case 'buildUtm': return buildUtm(c.input.input as UtmInput, c.input.options as UtmOptions);
+    case 'signatureHtml': return signatureHtml(c.input.fields as SignatureFields);
+    case 'invoiceTotals': return invoiceTotals(c.input.items as InvoiceItem[], c.input.discountPct as number, c.input.taxPct as number);
     case 'renderSize': return renderSize(c.input.widthPt as number, c.input.heightPt as number, c.input.dpi as number);
     case 'pageFileName': return { name: pageFileName(c.input.base as string, c.input.page as number, c.input.total as number, c.input.ext as string) };
     case 'compressLevel': return compressLevel(c.input.level as Level);
@@ -161,7 +170,7 @@ function run(c: Case) {
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg', 'pdf-rotator', 'pdf-page-deleter', 'pdf-watermark', 'pdf-metadata-viewer', 'jpg-to-pdf', 'pdf-to-jpg', 'remove-duplicate-lines', 'remove-extra-spaces', 'text-reverser', 'text-sorter', 'find-and-replace', 'lorem-ipsum-generator', 'text-diff-checker', 'json-formatter', 'json-validator', 'base64-encoder-decoder', 'url-encoder-decoder', 'html-formatter', 'css-minifier', 'uuid-generator', 'random-number-generator', 'etsy-fee-calculator', 'ebay-fee-calculator', 'amazon-fba-calculator', 'shopify-profit-calculator', 'break-even-calculator', 'roas-break-even-calculator', 'vat-calculator', 'sales-tax-calculator', 'gst-calculator', 'shipping-cost-calculator']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg', 'pdf-rotator', 'pdf-page-deleter', 'pdf-watermark', 'pdf-metadata-viewer', 'jpg-to-pdf', 'pdf-to-jpg', 'remove-duplicate-lines', 'remove-extra-spaces', 'text-reverser', 'text-sorter', 'find-and-replace', 'lorem-ipsum-generator', 'text-diff-checker', 'json-formatter', 'json-validator', 'base64-encoder-decoder', 'url-encoder-decoder', 'html-formatter', 'css-minifier', 'uuid-generator', 'random-number-generator', 'etsy-fee-calculator', 'ebay-fee-calculator', 'amazon-fba-calculator', 'shopify-profit-calculator', 'break-even-calculator', 'roas-break-even-calculator', 'vat-calculator', 'sales-tax-calculator', 'gst-calculator', 'shipping-cost-calculator', 'utm-link-builder', 'email-signature-generator', 'barcode-generator', 'invoice-generator']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

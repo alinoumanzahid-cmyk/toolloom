@@ -1,0 +1,58 @@
+{
+  "slug": "barcode-generator",
+  "name": "Barcode Generator",
+  "category": "generators",
+  "title": "Barcode Generator - Make Code 128, EAN-13, UPC-A, Code 39",
+  "description": "Make barcodes online: Code 128, EAN-13, UPC-A and Code 39. Set bar width and height and download PNG or SVG. Free and private.",
+  "summary": "Type a number or text, choose a barcode type and download the barcode as a PNG or SVG image.",
+  "privacy": "🔒 Everything is made in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose a barcode type.",
+    "Type or paste your text or number.",
+    "Adjust the bar width and height.",
+    "Download the PNG or SVG."
+  ],
+  "benefits": [
+    "Four common barcode types.",
+    "Check digit added or checked for EAN-13 and UPC-A.",
+    "PNG for documents, SVG for printing at any size.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "Make a Code 128 barcode for an inventory label.",
+    "Turn an EAN-13 number into an image for a product mock-up."
+  ],
+  "faq": [
+    {
+      "q": "Which type should I choose?",
+      "a": "Code 128 for general labels with letters and numbers. EAN-13 and UPC-A for retail products. Code 39 for simple capital-letter codes such as asset tags."
+    },
+    {
+      "q": "Can I use these on products I sell in shops?",
+      "a": "The image will scan correctly, but shops and marketplaces expect numbers registered to you. In most countries these come from GS1, so buy your numbers there. This tool only draws the barcode for the number you give it."
+    },
+    {
+      "q": "What is the check digit?",
+      "a": "The last digit of an EAN-13 or UPC-A, calculated from the others to catch typing mistakes. Give 12 (or 11) digits and it is added; give all digits and it is checked."
+    },
+    {
+      "q": "How do I print it so it scans?",
+      "a": "Keep the white space on both sides, print in black on white, and do not shrink it very small. Scan a test print before printing many."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. The barcode is drawn in your browser."
+    }
+  ],
+  "related": [
+    "qr-code-generator",
+    "invoice-generator",
+    "uuid-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

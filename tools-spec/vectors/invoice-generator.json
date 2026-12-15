@@ -1,0 +1,505 @@
+{
+  "tool": "invoice-generator",
+  "cases": [
+    {
+      "name": "[(1, 100)] disc 0 tax 0",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 1,
+            "unit": 100
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 0
+      },
+      "expected": {
+        "lines": [
+          100.0
+        ],
+        "subtotal": 100.0,
+        "discount": 0.0,
+        "taxable": 100.0,
+        "tax": 0.0,
+        "total": 100.0
+      }
+    },
+    {
+      "name": "[(2, 49.99), (3, 12.5)] disc 0 tax 20",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 2,
+            "unit": 49.99
+          },
+          {
+            "description": "x",
+            "qty": 3,
+            "unit": 12.5
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 20
+      },
+      "expected": {
+        "lines": [
+          99.98,
+          37.5
+        ],
+        "subtotal": 137.48,
+        "discount": 0.0,
+        "taxable": 137.48,
+        "tax": 27.5,
+        "total": 164.98
+      }
+    },
+    {
+      "name": "[(10, 9.99)] disc 10 tax 8.25",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 10,
+            "unit": 9.99
+          }
+        ],
+        "discountPct": 10,
+        "taxPct": 8.25
+      },
+      "expected": {
+        "lines": [
+          99.9
+        ],
+        "subtotal": 99.9,
+        "discount": 9.99,
+        "taxable": 89.91,
+        "tax": 7.42,
+        "total": 97.33
+      }
+    },
+    {
+      "name": "[(1, 0.01)] disc 0 tax 0",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 1,
+            "unit": 0.01
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 0
+      },
+      "expected": {
+        "lines": [
+          0.01
+        ],
+        "subtotal": 0.01,
+        "discount": 0.0,
+        "taxable": 0.01,
+        "tax": 0.0,
+        "total": 0.01
+      }
+    },
+    {
+      "name": "[(3, 0.333)] disc 0 tax 0",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 3,
+            "unit": 0.333
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 0
+      },
+      "expected": {
+        "lines": [
+          1.0
+        ],
+        "subtotal": 1.0,
+        "discount": 0.0,
+        "taxable": 1.0,
+        "tax": 0.0,
+        "total": 1.0
+      }
+    },
+    {
+      "name": "[(1.5, 80), (0.25, 40)] disc 5 tax 18",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 1.5,
+            "unit": 80
+          },
+          {
+            "description": "x",
+            "qty": 0.25,
+            "unit": 40
+          }
+        ],
+        "discountPct": 5,
+        "taxPct": 18
+      },
+      "expected": {
+        "lines": [
+          120.0,
+          10.0
+        ],
+        "subtotal": 130.0,
+        "discount": 6.5,
+        "taxable": 123.5,
+        "tax": 22.23,
+        "total": 145.73
+      }
+    },
+    {
+      "name": "[(7, 19.99), (1, 250), (12, 3.75)] disc 15 tax 7.5",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 7,
+            "unit": 19.99
+          },
+          {
+            "description": "x",
+            "qty": 1,
+            "unit": 250
+          },
+          {
+            "description": "x",
+            "qty": 12,
+            "unit": 3.75
+          }
+        ],
+        "discountPct": 15,
+        "taxPct": 7.5
+      },
+      "expected": {
+        "lines": [
+          139.93,
+          250.0,
+          45.0
+        ],
+        "subtotal": 434.93,
+        "discount": 65.24,
+        "taxable": 369.69,
+        "tax": 27.73,
+        "total": 397.42
+      }
+    },
+    {
+      "name": "[] disc 0 tax 10",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [],
+        "discountPct": 0,
+        "taxPct": 10
+      },
+      "expected": {
+        "lines": [],
+        "subtotal": 0.0,
+        "discount": 0.0,
+        "taxable": 0.0,
+        "tax": 0.0,
+        "total": 0.0
+      }
+    },
+    {
+      "name": "[(4, 412.5), (2, 459.79)] disc 10 tax 20",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 4,
+            "unit": 412.5
+          },
+          {
+            "description": "x",
+            "qty": 2,
+            "unit": 459.79
+          }
+        ],
+        "discountPct": 10,
+        "taxPct": 20
+      },
+      "expected": {
+        "lines": [
+          1650.0,
+          919.58
+        ],
+        "subtotal": 2569.58,
+        "discount": 256.96,
+        "taxable": 2312.62,
+        "tax": 462.52,
+        "total": 2775.14
+      }
+    },
+    {
+      "name": "[(19, 404.96)] disc 10 tax 5",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 19,
+            "unit": 404.96
+          }
+        ],
+        "discountPct": 10,
+        "taxPct": 5
+      },
+      "expected": {
+        "lines": [
+          7694.24
+        ],
+        "subtotal": 7694.24,
+        "discount": 769.42,
+        "taxable": 6924.82,
+        "tax": 346.24,
+        "total": 7271.06
+      }
+    },
+    {
+      "name": "[(8, 150.61), (18, 249.92), (5, 165.69), (6, 298.88), (19, 131.2)] disc 5 tax 5",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 8,
+            "unit": 150.61
+          },
+          {
+            "description": "x",
+            "qty": 18,
+            "unit": 249.92
+          },
+          {
+            "description": "x",
+            "qty": 5,
+            "unit": 165.69
+          },
+          {
+            "description": "x",
+            "qty": 6,
+            "unit": 298.88
+          },
+          {
+            "description": "x",
+            "qty": 19,
+            "unit": 131.2
+          }
+        ],
+        "discountPct": 5,
+        "taxPct": 5
+      },
+      "expected": {
+        "lines": [
+          1204.88,
+          4498.56,
+          828.45,
+          1793.28,
+          2492.8
+        ],
+        "subtotal": 10817.97,
+        "discount": 540.9,
+        "taxable": 10277.07,
+        "tax": 513.85,
+        "total": 10790.92
+      }
+    },
+    {
+      "name": "[(10, 15.85)] disc 0 tax 20",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 10,
+            "unit": 15.85
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 20
+      },
+      "expected": {
+        "lines": [
+          158.5
+        ],
+        "subtotal": 158.5,
+        "discount": 0.0,
+        "taxable": 158.5,
+        "tax": 31.7,
+        "total": 190.2
+      }
+    },
+    {
+      "name": "[(2, 266.72)] disc 0 tax 20",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 2,
+            "unit": 266.72
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 20
+      },
+      "expected": {
+        "lines": [
+          533.44
+        ],
+        "subtotal": 533.44,
+        "discount": 0.0,
+        "taxable": 533.44,
+        "tax": 106.69,
+        "total": 640.13
+      }
+    },
+    {
+      "name": "[(4, 278.21)] disc 0 tax 0",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 4,
+            "unit": 278.21
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 0
+      },
+      "expected": {
+        "lines": [
+          1112.84
+        ],
+        "subtotal": 1112.84,
+        "discount": 0.0,
+        "taxable": 1112.84,
+        "tax": 0.0,
+        "total": 1112.84
+      }
+    },
+    {
+      "name": "[(19, 127.65), (11, 116.3), (5, 402.74), (4, 457.97), (17, 76.79)] disc 0 tax 20",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 19,
+            "unit": 127.65
+          },
+          {
+            "description": "x",
+            "qty": 11,
+            "unit": 116.3
+          },
+          {
+            "description": "x",
+            "qty": 5,
+            "unit": 402.74
+          },
+          {
+            "description": "x",
+            "qty": 4,
+            "unit": 457.97
+          },
+          {
+            "description": "x",
+            "qty": 17,
+            "unit": 76.79
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 20
+      },
+      "expected": {
+        "lines": [
+          2425.35,
+          1279.3,
+          2013.7,
+          1831.88,
+          1305.43
+        ],
+        "subtotal": 8855.66,
+        "discount": 0.0,
+        "taxable": 8855.66,
+        "tax": 1771.13,
+        "total": 10626.79
+      }
+    },
+    {
+      "name": "[(17, 377.72), (19, 306.23), (15, 238.66), (18, 390.37), (4, 306.95), (6, 202.19)] disc 0 tax 0",
+      "input": {
+        "fn": "invoiceTotals",
+        "items": [
+          {
+            "description": "x",
+            "qty": 17,
+            "unit": 377.72
+          },
+          {
+            "description": "x",
+            "qty": 19,
+            "unit": 306.23
+          },
+          {
+            "description": "x",
+            "qty": 15,
+            "unit": 238.66
+          },
+          {
+            "description": "x",
+            "qty": 18,
+            "unit": 390.37
+          },
+          {
+            "description": "x",
+            "qty": 4,
+            "unit": 306.95
+          },
+          {
+            "description": "x",
+            "qty": 6,
+            "unit": 202.19
+          }
+        ],
+        "discountPct": 0,
+        "taxPct": 0
+      },
+      "expected": {
+        "lines": [
+          6421.24,
+          5818.37,
+          3579.9,
+          7026.66,
+          1227.8,
+          1213.14
+        ],
+        "subtotal": 25287.11,
+        "discount": 0.0,
+        "taxable": 25287.11,
+        "tax": 0.0,
+        "total": 25287.11
+      }
+    }
+  ]
+}
