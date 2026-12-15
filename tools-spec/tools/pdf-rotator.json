@@ -1,0 +1,62 @@
+{
+  "slug": "pdf-rotator",
+  "name": "PDF Rotator",
+  "category": "pdf",
+  "title": "Rotate PDF Online - Turn PDF Pages Free",
+  "description": "Turn all or selected pages of a PDF 90 degrees left or right, or upside down, and download the fixed file. Free, and your PDF is never uploaded.",
+  "summary": "Fix sideways or upside-down pages. Turn every page, or only the pages you choose, and download the new PDF.",
+  "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your PDF.",
+    "Choose how to turn: right 90°, left 90° or 180°.",
+    "Leave Pages empty to turn every page, or type pages such as 2, 4-6.",
+    "Press Rotate and download."
+  ],
+  "benefits": [
+    "Fixes scanned pages that came out sideways or upside down.",
+    "Turn only the pages that need it, and leave the rest alone.",
+    "Pages already rotated in the file are turned from where they are now.",
+    "Private: your PDF never leaves your device."
+  ],
+  "examples": [
+    "Turn pages 3 and 7 of a scan right by 90° and keep the other pages as they are.",
+    "Turn a whole landscape PDF 90° so it reads upright."
+  ],
+  "faq": [
+    {
+      "q": "Does rotating change the quality?",
+      "a": "No. The page content is not touched. Only the page's rotation setting changes, so text and images stay exactly as sharp as before."
+    },
+    {
+      "q": "Can I rotate only some pages?",
+      "a": "Yes. Type the page numbers, for example 1, 3-5, and only those pages are turned."
+    },
+    {
+      "q": "What if I turn a page twice?",
+      "a": "Run the tool again on the new file. Each run turns from the current position."
+    },
+    {
+      "q": "Can I rotate by 45 degrees?",
+      "a": "No. PDF pages can be turned only in steps of 90 degrees."
+    },
+    {
+      "q": "Is my PDF uploaded?",
+      "a": "No. It is changed in your browser and never sent to a server."
+    },
+    {
+      "q": "What about password-protected PDFs?",
+      "a": "They cannot be changed here. Remove the password in the program you used to protect them first."
+    }
+  ],
+  "related": [
+    "pdf-merger",
+    "pdf-page-deleter",
+    "image-rotator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

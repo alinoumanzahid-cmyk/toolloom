@@ -1,0 +1,115 @@
+{
+  "tool": "pdf-rotator",
+  "cases": [
+    {
+      "name": "0 turn 90",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 0,
+        "turn": 90
+      },
+      "expected": {
+        "rotation": 90
+      }
+    },
+    {
+      "name": "0 turn -90",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 0,
+        "turn": -90
+      },
+      "expected": {
+        "rotation": 270
+      }
+    },
+    {
+      "name": "0 turn 180",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 0,
+        "turn": 180
+      },
+      "expected": {
+        "rotation": 180
+      }
+    },
+    {
+      "name": "270 turn 90",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 270,
+        "turn": 90
+      },
+      "expected": {
+        "rotation": 0
+      }
+    },
+    {
+      "name": "90 turn -90",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 90,
+        "turn": -90
+      },
+      "expected": {
+        "rotation": 0
+      }
+    },
+    {
+      "name": "180 turn 180",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 180,
+        "turn": 180
+      },
+      "expected": {
+        "rotation": 0
+      }
+    },
+    {
+      "name": "90 turn 90",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 90,
+        "turn": 90
+      },
+      "expected": {
+        "rotation": 180
+      }
+    },
+    {
+      "name": "270 turn -90",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 270,
+        "turn": -90
+      },
+      "expected": {
+        "rotation": 180
+      }
+    },
+    {
+      "name": "450 turn 90",
+      "input": {
+        "fn": "rotationAfter",
+        "current": 450,
+        "turn": 90
+      },
+      "expected": {
+        "rotation": 180
+      }
+    },
+    {
+      "name": "-90 turn -90",
+      "input": {
+        "fn": "rotationAfter",
+        "current": -90,
+        "turn": -90
+      },
+      "expected": {
+        "rotation": 180
+      }
+    }
+  ]
+}

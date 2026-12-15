@@ -1,0 +1,62 @@
+{
+  "slug": "pdf-page-deleter",
+  "name": "PDF Page Deleter",
+  "category": "pdf",
+  "title": "Delete PDF Pages Online - Remove Pages Free",
+  "description": "Remove unwanted pages from a PDF by typing page numbers or ranges, then download the shorter file. Free, with no upload, and it works on your device.",
+  "summary": "Type the pages you do not want, such as 2, 5-7, and get a new PDF without them.",
+  "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your PDF.",
+    "Type the pages to delete, for example 1, 3-5.",
+    "Check the summary of the pages that will remain.",
+    "Press Create PDF to download the shorter file."
+  ],
+  "benefits": [
+    "Remove blank pages, cover sheets or pages with private details.",
+    "Shows exactly which pages will remain before you download.",
+    "Stops you from deleting every page.",
+    "Private: your PDF never leaves your device."
+  ],
+  "examples": [
+    "Delete page 1 of a 10 page report to remove the cover and keep pages 2 to 10.",
+    "Type 2, 5-7 to remove four pages and keep the rest in order."
+  ],
+  "faq": [
+    {
+      "q": "Can I get the deleted pages back?",
+      "a": "Your original file is never changed, so you still have it. The new PDF is a separate download."
+    },
+    {
+      "q": "Can I type ranges?",
+      "a": "Yes. Use commas and dashes, such as 1, 3-5, 9."
+    },
+    {
+      "q": "Is the text of deleted pages really gone?",
+      "a": "Yes. Only the pages that remain are copied into the new PDF."
+    },
+    {
+      "q": "Does it keep links and bookmarks?",
+      "a": "Page content and visible links on the remaining pages are kept. Bookmarks (the outline) are not copied."
+    },
+    {
+      "q": "Is my PDF uploaded?",
+      "a": "No. It is changed in your browser and never sent to a server."
+    },
+    {
+      "q": "What about password-protected PDFs?",
+      "a": "They cannot be changed here. Remove the password first."
+    }
+  ],
+  "related": [
+    "pdf-page-extractor",
+    "pdf-splitter",
+    "pdf-rotator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

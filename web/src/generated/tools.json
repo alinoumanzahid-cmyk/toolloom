@@ -1195,6 +1195,64 @@
     ]
   },
   {
+    "slug": "jpg-to-pdf",
+    "name": "JPG to PDF",
+    "category": "pdf",
+    "title": "JPG to PDF Converter - Photos to PDF, No Upload",
+    "description": "Turn JPG and JPEG photos into one PDF. Choose the page size, orientation and margin, and reorder the photos. Free, and nothing is uploaded.",
+    "summary": "Add JPG photos, put them in order and download them as a single PDF. Nothing is uploaded.",
+    "privacy": "🔒 Your photos stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add one or more JPG photos.",
+      "Put them in the order you want.",
+      "Choose page size, orientation and margin.",
+      "Press Create PDF and download."
+    ],
+    "benefits": [
+      "One PDF from many photos, one photo per page.",
+      "A4, Letter, or a page that fits each photo exactly.",
+      "Reorder, rotate and remove photos before you create the PDF.",
+      "Private: your photos never leave your device."
+    ],
+    "examples": [
+      "Turn 6 photos of a signed form into one PDF to email.",
+      "Combine phone photos of receipts into a single PDF for expenses."
+    ],
+    "faq": [
+      {
+        "q": "Does the quality change?",
+        "a": "Photos are placed in the PDF at their original size and quality, with a small saving in file size when they are very large."
+      },
+      {
+        "q": "Can I add PNG pictures too?",
+        "a": "This page takes JPG files. The Image to PDF tool takes JPG, PNG and WebP."
+      },
+      {
+        "q": "How many photos can I add?",
+        "a": "Up to 50 at a time, each up to 50 MB."
+      },
+      {
+        "q": "Can I choose the page size?",
+        "a": "Yes. Choose A4, Letter or fit the page to the photo."
+      },
+      {
+        "q": "Is it free and private?",
+        "a": "Yes. Your photos are processed in your browser and never uploaded."
+      }
+    ],
+    "related": [
+      "image-to-pdf",
+      "pdf-merger",
+      "png-to-jpg"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "jpg-to-png",
     "name": "JPG to PNG",
     "category": "images",
@@ -1491,6 +1549,129 @@
     ]
   },
   {
+    "slug": "pdf-metadata-viewer",
+    "name": "PDF Metadata Viewer",
+    "category": "pdf",
+    "title": "PDF Metadata Viewer - See Author, Dates and Producer",
+    "description": "See the hidden details inside a PDF: title, author, subject, keywords, the program that made it, dates, page count and version. No upload.",
+    "summary": "Add a PDF to see its document properties: who made it, with what program, when, and how many pages.",
+    "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your PDF.",
+      "Read the title, author, dates and other properties.",
+      "Check them before you share the file."
+    ],
+    "benefits": [
+      "Shows what the file reveals about you before you send it.",
+      "Includes creation and modification dates in UTC.",
+      "Shows page count, PDF version and the size of the first page.",
+      "Private: your PDF never leaves your device."
+    ],
+    "examples": [
+      "Check whether a contract still has your name as author before you email it.",
+      "See which program produced a PDF and when it was last changed."
+    ],
+    "faq": [
+      {
+        "q": "What is PDF metadata?",
+        "a": "Information stored inside a PDF besides the pages: title, author, subject, keywords, the program that created it and dates."
+      },
+      {
+        "q": "Why does it matter?",
+        "a": "It can show your name, your company or the software you used. Check it before you share a file publicly."
+      },
+      {
+        "q": "Why do some fields say Not set?",
+        "a": "The program that created the PDF did not store a value for that field."
+      },
+      {
+        "q": "Does this show every hidden detail?",
+        "a": "It shows the standard document properties. Some programs add extra details in other places, which this tool does not read."
+      },
+      {
+        "q": "Can I edit the metadata here?",
+        "a": "Not yet. This tool only shows it."
+      },
+      {
+        "q": "Is my PDF uploaded?",
+        "a": "No. It is read in your browser and never sent to a server."
+      }
+    ],
+    "related": [
+      "pdf-compressor",
+      "pdf-merger",
+      "pdf-watermark"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "pdf-page-deleter",
+    "name": "PDF Page Deleter",
+    "category": "pdf",
+    "title": "Delete PDF Pages Online - Remove Pages Free",
+    "description": "Remove unwanted pages from a PDF by typing page numbers or ranges, then download the shorter file. Free, with no upload, and it works on your device.",
+    "summary": "Type the pages you do not want, such as 2, 5-7, and get a new PDF without them.",
+    "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your PDF.",
+      "Type the pages to delete, for example 1, 3-5.",
+      "Check the summary of the pages that will remain.",
+      "Press Create PDF to download the shorter file."
+    ],
+    "benefits": [
+      "Remove blank pages, cover sheets or pages with private details.",
+      "Shows exactly which pages will remain before you download.",
+      "Stops you from deleting every page.",
+      "Private: your PDF never leaves your device."
+    ],
+    "examples": [
+      "Delete page 1 of a 10 page report to remove the cover and keep pages 2 to 10.",
+      "Type 2, 5-7 to remove four pages and keep the rest in order."
+    ],
+    "faq": [
+      {
+        "q": "Can I get the deleted pages back?",
+        "a": "Your original file is never changed, so you still have it. The new PDF is a separate download."
+      },
+      {
+        "q": "Can I type ranges?",
+        "a": "Yes. Use commas and dashes, such as 1, 3-5, 9."
+      },
+      {
+        "q": "Is the text of deleted pages really gone?",
+        "a": "Yes. Only the pages that remain are copied into the new PDF."
+      },
+      {
+        "q": "Does it keep links and bookmarks?",
+        "a": "Page content and visible links on the remaining pages are kept. Bookmarks (the outline) are not copied."
+      },
+      {
+        "q": "Is my PDF uploaded?",
+        "a": "No. It is changed in your browser and never sent to a server."
+      },
+      {
+        "q": "What about password-protected PDFs?",
+        "a": "They cannot be changed here. Remove the password first."
+      }
+    ],
+    "related": [
+      "pdf-page-extractor",
+      "pdf-splitter",
+      "pdf-rotator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "pdf-page-extractor",
     "name": "PDF Page Extractor",
     "category": "pdf",
@@ -1552,6 +1733,68 @@
     ]
   },
   {
+    "slug": "pdf-rotator",
+    "name": "PDF Rotator",
+    "category": "pdf",
+    "title": "Rotate PDF Online - Turn PDF Pages Free",
+    "description": "Turn all or selected pages of a PDF 90 degrees left or right, or upside down, and download the fixed file. Free, and your PDF is never uploaded.",
+    "summary": "Fix sideways or upside-down pages. Turn every page, or only the pages you choose, and download the new PDF.",
+    "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your PDF.",
+      "Choose how to turn: right 90°, left 90° or 180°.",
+      "Leave Pages empty to turn every page, or type pages such as 2, 4-6.",
+      "Press Rotate and download."
+    ],
+    "benefits": [
+      "Fixes scanned pages that came out sideways or upside down.",
+      "Turn only the pages that need it, and leave the rest alone.",
+      "Pages already rotated in the file are turned from where they are now.",
+      "Private: your PDF never leaves your device."
+    ],
+    "examples": [
+      "Turn pages 3 and 7 of a scan right by 90° and keep the other pages as they are.",
+      "Turn a whole landscape PDF 90° so it reads upright."
+    ],
+    "faq": [
+      {
+        "q": "Does rotating change the quality?",
+        "a": "No. The page content is not touched. Only the page's rotation setting changes, so text and images stay exactly as sharp as before."
+      },
+      {
+        "q": "Can I rotate only some pages?",
+        "a": "Yes. Type the page numbers, for example 1, 3-5, and only those pages are turned."
+      },
+      {
+        "q": "What if I turn a page twice?",
+        "a": "Run the tool again on the new file. Each run turns from the current position."
+      },
+      {
+        "q": "Can I rotate by 45 degrees?",
+        "a": "No. PDF pages can be turned only in steps of 90 degrees."
+      },
+      {
+        "q": "Is my PDF uploaded?",
+        "a": "No. It is changed in your browser and never sent to a server."
+      },
+      {
+        "q": "What about password-protected PDFs?",
+        "a": "They cannot be changed here. Remove the password in the program you used to protect them first."
+      }
+    ],
+    "related": [
+      "pdf-merger",
+      "pdf-page-deleter",
+      "image-rotator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "pdf-splitter",
     "name": "PDF Splitter",
     "category": "pdf",
@@ -1605,6 +1848,68 @@
     "related": [
       "pdf-merger",
       "pdf-page-extractor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "pdf-watermark",
+    "name": "PDF Watermark Tool",
+    "category": "pdf",
+    "title": "Add Watermark to PDF Online - Free Text Watermark",
+    "description": "Add a text watermark such as CONFIDENTIAL or DRAFT to every page of a PDF. Choose size, colour, direction and visibility. No upload.",
+    "summary": "Stamp text across the pages of a PDF. Pick the words, size, colour, direction and how faint it should be.",
+    "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your PDF.",
+      "Type the watermark text, for example DRAFT.",
+      "Adjust size, visibility, direction and colour.",
+      "Press Add watermark and download."
+    ],
+    "benefits": [
+      "Mark documents as draft, confidential or copy before sharing.",
+      "Control the size, colour, direction and how see-through the text is.",
+      "Add it to every page, or only the pages you type.",
+      "Private: your PDF never leaves your device."
+    ],
+    "examples": [
+      "Add CONFIDENTIAL in grey at 30% visibility, diagonally across every page of a contract.",
+      "Mark only page 1 of a report with DRAFT in red."
+    ],
+    "faq": [
+      {
+        "q": "Can the watermark be removed?",
+        "a": "A watermark drawn on the page can be hidden or removed by someone with PDF editing software, so it is a label, not a security feature."
+      },
+      {
+        "q": "Which characters can I use?",
+        "a": "Letters, numbers and punctuation of Western European languages. Other alphabets, such as Arabic or Chinese, are not supported yet, and the tool tells you if a character cannot be drawn."
+      },
+      {
+        "q": "Can I add an image or logo?",
+        "a": "Not yet. This version adds text only."
+      },
+      {
+        "q": "Will it work on rotated or landscape pages?",
+        "a": "Yes. The text is centred on each page and turned to match the way the page is displayed."
+      },
+      {
+        "q": "Is my PDF uploaded?",
+        "a": "No. It is changed in your browser and never sent to a server."
+      },
+      {
+        "q": "What about password-protected PDFs?",
+        "a": "They cannot be changed here. Remove the password first."
+      }
+    ],
+    "related": [
+      "pdf-merger",
+      "pdf-compressor",
+      "pdf-rotator"
     ],
     "platforms": [
       "web",

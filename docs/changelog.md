@@ -119,3 +119,12 @@
 - Verified with real HEIC files made by an independent encoder (pillow-heif): size and colours of the converted JPG match; broken and fake files give clear messages.
 - Limits: only the main photo is converted; decoding runs on the main thread (a very large photo can freeze the page for a few seconds); LGPL-with-bundler question noted in the ADR.
 - 39 tools published.
+
+## Batch 11: PDF Rotator, PDF Page Deleter, PDF Watermark, PDF Metadata Viewer, JPG to PDF
+- **PDF Rotator**: turn all or chosen pages 90 left, 90 right or 180. Starts from each page's current rotation. Only the rotation flag changes, so quality is untouched.
+- **PDF Page Deleter**: landing page built on the page extractor with the "delete" mode locked; refuses to delete every page.
+- **PDF Watermark**: text watermark (size, visibility, direction, colour, chosen pages) in Helvetica Bold. Only Western European characters can be drawn; other alphabets give a clear message. Handles pages that are already rotated. Independently checked with pypdf (text found, angle correct on a rotated page).
+- **PDF Metadata Viewer**: title, author, subject, keywords, creator, producer, created and modified (UTC), pages, PDF version, first page size with paper name. Shows standard document properties only, not XMP.
+- **JPG to PDF**: landing page built on Image to PDF that accepts JPG only.
+- **PDF to JPG**: not built; needs a PDF renderer (pdf.js), a new library awaiting owner approval.
+- Tests: 644 unit, 394 browser. 44 tools published.

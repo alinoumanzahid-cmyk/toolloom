@@ -4,7 +4,7 @@ import { getTool, publishedTools, relatedTools, searchTools } from '@/lib/tools'
 describe('tool registry', () => {
   it('has all launch tools', () => {
     expect(publishedTools().map((t) => t.slug).sort()).toEqual([
-      'age-calculator', 'bmi-calculator', 'case-converter', 'character-counter', 'color-picker', 'compound-interest-calculator', 'countdown-calculator', 'currency-converter', 'date-difference-calculator', 'discount-calculator', 'fuel-cost-calculator', 'heic-to-jpg', 'image-compressor', 'image-converter', 'image-cropper', 'image-resizer', 'image-rotator', 'image-to-base64', 'image-to-pdf', 'jpg-to-png', 'loan-emi-calculator', 'password-generator', 'pdf-compressor', 'pdf-merger', 'pdf-page-extractor', 'pdf-splitter', 'percentage-calculator', 'png-to-jpg', 'profit-margin-calculator', 'qr-code-generator', 'roas-calculator', 'roi-calculator', 'salary-calculator', 'storage-calculator', 'text-formatter', 'time-zone-converter', 'unit-converter', 'webp-converter', 'word-counter',]);
+      'age-calculator', 'bmi-calculator', 'case-converter', 'character-counter', 'color-picker', 'compound-interest-calculator', 'countdown-calculator', 'currency-converter', 'date-difference-calculator', 'discount-calculator', 'fuel-cost-calculator', 'heic-to-jpg', 'image-compressor', 'image-converter', 'image-cropper', 'image-resizer', 'image-rotator', 'image-to-base64', 'image-to-pdf', 'jpg-to-pdf', 'jpg-to-png', 'loan-emi-calculator', 'password-generator', 'pdf-compressor', 'pdf-merger', 'pdf-metadata-viewer', 'pdf-page-deleter', 'pdf-page-extractor', 'pdf-rotator', 'pdf-splitter', 'pdf-watermark', 'percentage-calculator', 'png-to-jpg', 'profit-margin-calculator', 'qr-code-generator', 'roas-calculator', 'roi-calculator', 'salary-calculator', 'storage-calculator', 'text-formatter', 'time-zone-converter', 'unit-converter', 'webp-converter', 'word-counter',]);
   });
   it('resolves related tools', () => {
     expect(relatedTools(getTool('image-compressor')!).map((t) => t.slug)).toEqual(['image-resizer', 'image-converter']);
@@ -14,6 +14,6 @@ describe('tool registry', () => {
     expect(searchTools('image').length).toBe(12);
     expect(searchTools('calculator').length).toBe(14);
     expect(searchTools('zzzz')).toEqual([]);
-    expect(searchTools('').length).toBe(39);
+    expect(searchTools('').length).toBe(44);
   });
 });

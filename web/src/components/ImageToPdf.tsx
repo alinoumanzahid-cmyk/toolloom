@@ -12,7 +12,7 @@ const MAX_ITEMS = 50;
 const MAX_SIDE = 4000;
 let counter = 0;
 
-export function ImageToPdf() {
+export function ImageToPdf({ jpgOnly }: { jpgOnly?: boolean } = {}) {
   const [items, setItems] = useState<Entry[]>([]);
   const [messages, setMessages] = useState<string[]>([]);
   const [loading, setLoading] = useState(false);
@@ -33,6 +33,7 @@ export function ImageToPdf() {
     for (const file of files) {
       const check = checkFile(file);
       if (!check.ok) { msgs.push(check.reason); continue; }
+      if (jpgOnly && file.type !== 'image/jpeg') { msgs.push(`${file.name}: this tool takes JPG files.`); continue; }
       if (items.length + added.length >= MAX_ITEMS) { msgs.push(`Only ${MAX_ITEMS} images at a time. Skipped ${file.name}.`); continue; }
       try {
         const d = await decodeImage(file);
@@ -86,7 +87,7 @@ export function ImageToPdf() {
 
   return (
     <section className="tool-box" aria-label="Image to PDF">
-      <Dropzone onFiles={addFiles} loading={loading} />
+      <Dropzone onFiles={addFiles} loading={loading} text={jpgOnly ? { title: 'Drag and drop JPG photos here', hint: 'JPG or JPEG, up to 50 MB each', button: 'Choose JPG photos', accept: '.jpg,.jpeg,image/jpeg', label: 'Choose JPG photos' } : undefined} />
       {messages.length > 0 && <ul className="error-list" role="alert">{messages.map((m) => <li key={m}>{m}</li>)}</ul>}
       {items.length > 0 && (
         <>

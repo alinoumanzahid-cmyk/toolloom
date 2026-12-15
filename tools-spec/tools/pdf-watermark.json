@@ -1,0 +1,62 @@
+{
+  "slug": "pdf-watermark",
+  "name": "PDF Watermark Tool",
+  "category": "pdf",
+  "title": "Add Watermark to PDF Online - Free Text Watermark",
+  "description": "Add a text watermark such as CONFIDENTIAL or DRAFT to every page of a PDF. Choose size, colour, direction and visibility. No upload.",
+  "summary": "Stamp text across the pages of a PDF. Pick the words, size, colour, direction and how faint it should be.",
+  "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your PDF.",
+    "Type the watermark text, for example DRAFT.",
+    "Adjust size, visibility, direction and colour.",
+    "Press Add watermark and download."
+  ],
+  "benefits": [
+    "Mark documents as draft, confidential or copy before sharing.",
+    "Control the size, colour, direction and how see-through the text is.",
+    "Add it to every page, or only the pages you type.",
+    "Private: your PDF never leaves your device."
+  ],
+  "examples": [
+    "Add CONFIDENTIAL in grey at 30% visibility, diagonally across every page of a contract.",
+    "Mark only page 1 of a report with DRAFT in red."
+  ],
+  "faq": [
+    {
+      "q": "Can the watermark be removed?",
+      "a": "A watermark drawn on the page can be hidden or removed by someone with PDF editing software, so it is a label, not a security feature."
+    },
+    {
+      "q": "Which characters can I use?",
+      "a": "Letters, numbers and punctuation of Western European languages. Other alphabets, such as Arabic or Chinese, are not supported yet, and the tool tells you if a character cannot be drawn."
+    },
+    {
+      "q": "Can I add an image or logo?",
+      "a": "Not yet. This version adds text only."
+    },
+    {
+      "q": "Will it work on rotated or landscape pages?",
+      "a": "Yes. The text is centred on each page and turned to match the way the page is displayed."
+    },
+    {
+      "q": "Is my PDF uploaded?",
+      "a": "No. It is changed in your browser and never sent to a server."
+    },
+    {
+      "q": "What about password-protected PDFs?",
+      "a": "They cannot be changed here. Remove the password first."
+    }
+  ],
+  "related": [
+    "pdf-merger",
+    "pdf-compressor",
+    "pdf-rotator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

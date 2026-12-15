@@ -1,0 +1,110 @@
+{
+  "tool": "pdf-watermark",
+  "cases": [
+    {
+      "name": "page 595.28x841.89 text 300x40 at 0",
+      "input": {
+        "fn": "watermarkOrigin",
+        "pageW": 595.28,
+        "pageH": 841.89,
+        "textW": 300,
+        "textH": 40,
+        "angle": 0
+      },
+      "expected": {
+        "x": 147.64,
+        "y": 400.95
+      }
+    },
+    {
+      "name": "page 595.28x841.89 text 300x40 at 45",
+      "input": {
+        "fn": "watermarkOrigin",
+        "pageW": 595.28,
+        "pageH": 841.89,
+        "textW": 300,
+        "textH": 40,
+        "angle": 45
+      },
+      "expected": {
+        "x": 205.72,
+        "y": 300.74
+      }
+    },
+    {
+      "name": "page 612x792 text 250.5x30.25 at -45",
+      "input": {
+        "fn": "watermarkOrigin",
+        "pageW": 612,
+        "pageH": 792,
+        "textW": 250.5,
+        "textH": 30.25,
+        "angle": -45
+      },
+      "expected": {
+        "x": 206.74,
+        "y": 473.87
+      }
+    },
+    {
+      "name": "page 612x792 text 100x20 at 90",
+      "input": {
+        "fn": "watermarkOrigin",
+        "pageW": 612,
+        "pageH": 792,
+        "textW": 100,
+        "textH": 20,
+        "angle": 90
+      },
+      "expected": {
+        "x": 316.0,
+        "y": 346.0
+      }
+    },
+    {
+      "name": "page 841.89x595.28 text 400x50 at 45",
+      "input": {
+        "fn": "watermarkOrigin",
+        "pageW": 841.89,
+        "pageH": 595.28,
+        "textW": 400,
+        "textH": 50,
+        "angle": 45
+      },
+      "expected": {
+        "x": 297.2,
+        "y": 138.54
+      }
+    },
+    {
+      "name": "page 200x200 text 50x10 at 180",
+      "input": {
+        "fn": "watermarkOrigin",
+        "pageW": 200,
+        "pageH": 200,
+        "textW": 50,
+        "textH": 10,
+        "angle": 180
+      },
+      "expected": {
+        "x": 125.0,
+        "y": 105.0
+      }
+    },
+    {
+      "name": "page 595x842 text 0x0 at 30",
+      "input": {
+        "fn": "watermarkOrigin",
+        "pageW": 595,
+        "pageH": 842,
+        "textW": 0,
+        "textH": 0,
+        "angle": 30
+      },
+      "expected": {
+        "x": 297.5,
+        "y": 421.0
+      }
+    }
+  ]
+}

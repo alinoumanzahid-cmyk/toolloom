@@ -1,0 +1,58 @@
+{
+  "slug": "jpg-to-pdf",
+  "name": "JPG to PDF",
+  "category": "pdf",
+  "title": "JPG to PDF Converter - Photos to PDF, No Upload",
+  "description": "Turn JPG and JPEG photos into one PDF. Choose the page size, orientation and margin, and reorder the photos. Free, and nothing is uploaded.",
+  "summary": "Add JPG photos, put them in order and download them as a single PDF. Nothing is uploaded.",
+  "privacy": "🔒 Your photos stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add one or more JPG photos.",
+    "Put them in the order you want.",
+    "Choose page size, orientation and margin.",
+    "Press Create PDF and download."
+  ],
+  "benefits": [
+    "One PDF from many photos, one photo per page.",
+    "A4, Letter, or a page that fits each photo exactly.",
+    "Reorder, rotate and remove photos before you create the PDF.",
+    "Private: your photos never leave your device."
+  ],
+  "examples": [
+    "Turn 6 photos of a signed form into one PDF to email.",
+    "Combine phone photos of receipts into a single PDF for expenses."
+  ],
+  "faq": [
+    {
+      "q": "Does the quality change?",
+      "a": "Photos are placed in the PDF at their original size and quality, with a small saving in file size when they are very large."
+    },
+    {
+      "q": "Can I add PNG pictures too?",
+      "a": "This page takes JPG files. The Image to PDF tool takes JPG, PNG and WebP."
+    },
+    {
+      "q": "How many photos can I add?",
+      "a": "Up to 50 at a time, each up to 50 MB."
+    },
+    {
+      "q": "Can I choose the page size?",
+      "a": "Yes. Choose A4, Letter or fit the page to the photo."
+    },
+    {
+      "q": "Is it free and private?",
+      "a": "Yes. Your photos are processed in your browser and never uploaded."
+    }
+  ],
+  "related": [
+    "image-to-pdf",
+    "pdf-merger",
+    "png-to-jpg"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

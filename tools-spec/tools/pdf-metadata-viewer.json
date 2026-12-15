@@ -1,0 +1,61 @@
+{
+  "slug": "pdf-metadata-viewer",
+  "name": "PDF Metadata Viewer",
+  "category": "pdf",
+  "title": "PDF Metadata Viewer - See Author, Dates and Producer",
+  "description": "See the hidden details inside a PDF: title, author, subject, keywords, the program that made it, dates, page count and version. No upload.",
+  "summary": "Add a PDF to see its document properties: who made it, with what program, when, and how many pages.",
+  "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your PDF.",
+    "Read the title, author, dates and other properties.",
+    "Check them before you share the file."
+  ],
+  "benefits": [
+    "Shows what the file reveals about you before you send it.",
+    "Includes creation and modification dates in UTC.",
+    "Shows page count, PDF version and the size of the first page.",
+    "Private: your PDF never leaves your device."
+  ],
+  "examples": [
+    "Check whether a contract still has your name as author before you email it.",
+    "See which program produced a PDF and when it was last changed."
+  ],
+  "faq": [
+    {
+      "q": "What is PDF metadata?",
+      "a": "Information stored inside a PDF besides the pages: title, author, subject, keywords, the program that created it and dates."
+    },
+    {
+      "q": "Why does it matter?",
+      "a": "It can show your name, your company or the software you used. Check it before you share a file publicly."
+    },
+    {
+      "q": "Why do some fields say Not set?",
+      "a": "The program that created the PDF did not store a value for that field."
+    },
+    {
+      "q": "Does this show every hidden detail?",
+      "a": "It shows the standard document properties. Some programs add extra details in other places, which this tool does not read."
+    },
+    {
+      "q": "Can I edit the metadata here?",
+      "a": "Not yet. This tool only shows it."
+    },
+    {
+      "q": "Is my PDF uploaded?",
+      "a": "No. It is read in your browser and never sent to a server."
+    }
+  ],
+  "related": [
+    "pdf-compressor",
+    "pdf-merger",
+    "pdf-watermark"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

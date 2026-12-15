@@ -1,0 +1,195 @@
+{
+  "tool": "jpg-to-pdf",
+  "cases": [
+    {
+      "name": "800x600 fit auto margin 0",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 800,
+        "imageHeight": 600,
+        "size": "fit",
+        "orientation": "auto",
+        "margin": 0
+      },
+      "expected": {
+        "pageWidth": 600.0,
+        "pageHeight": 450.0,
+        "x": 0.0,
+        "y": 0.0,
+        "width": 600.0,
+        "height": 450.0
+      }
+    },
+    {
+      "name": "800x600 fit auto margin 18",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 800,
+        "imageHeight": 600,
+        "size": "fit",
+        "orientation": "auto",
+        "margin": 18
+      },
+      "expected": {
+        "pageWidth": 636.0,
+        "pageHeight": 486.0,
+        "x": 18.0,
+        "y": 18.0,
+        "width": 600.0,
+        "height": 450.0
+      }
+    },
+    {
+      "name": "1000x1000 a4 auto margin 0",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 1000,
+        "imageHeight": 1000,
+        "size": "a4",
+        "orientation": "auto",
+        "margin": 0
+      },
+      "expected": {
+        "pageWidth": 595,
+        "pageHeight": 842,
+        "x": 0.0,
+        "y": 123.5,
+        "width": 595.0,
+        "height": 595.0
+      }
+    },
+    {
+      "name": "1200x800 a4 auto margin 36",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 1200,
+        "imageHeight": 800,
+        "size": "a4",
+        "orientation": "auto",
+        "margin": 36
+      },
+      "expected": {
+        "pageWidth": 842,
+        "pageHeight": 595,
+        "x": 36.0,
+        "y": 40.83,
+        "width": 770.0,
+        "height": 513.33
+      }
+    },
+    {
+      "name": "800x1200 a4 auto margin 36",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 800,
+        "imageHeight": 1200,
+        "size": "a4",
+        "orientation": "auto",
+        "margin": 36
+      },
+      "expected": {
+        "pageWidth": 595,
+        "pageHeight": 842,
+        "x": 40.83,
+        "y": 36.0,
+        "width": 513.33,
+        "height": 770.0
+      }
+    },
+    {
+      "name": "1200x800 a4 portrait margin 18",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 1200,
+        "imageHeight": 800,
+        "size": "a4",
+        "orientation": "portrait",
+        "margin": 18
+      },
+      "expected": {
+        "pageWidth": 595,
+        "pageHeight": 842,
+        "x": 18.0,
+        "y": 234.67,
+        "width": 559.0,
+        "height": 372.67
+      }
+    },
+    {
+      "name": "800x1200 letter landscape margin 18",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 800,
+        "imageHeight": 1200,
+        "size": "letter",
+        "orientation": "landscape",
+        "margin": 18
+      },
+      "expected": {
+        "pageWidth": 792,
+        "pageHeight": 612,
+        "x": 204.0,
+        "y": 18.0,
+        "width": 384.0,
+        "height": 576.0
+      }
+    },
+    {
+      "name": "1000x1000 letter auto margin 36",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 1000,
+        "imageHeight": 1000,
+        "size": "letter",
+        "orientation": "auto",
+        "margin": 36
+      },
+      "expected": {
+        "pageWidth": 612,
+        "pageHeight": 792,
+        "x": 36.0,
+        "y": 126.0,
+        "width": 540.0,
+        "height": 540.0
+      }
+    },
+    {
+      "name": "50x3000 a4 auto margin 0",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 50,
+        "imageHeight": 3000,
+        "size": "a4",
+        "orientation": "auto",
+        "margin": 0
+      },
+      "expected": {
+        "pageWidth": 595,
+        "pageHeight": 842,
+        "x": 290.48,
+        "y": 0.0,
+        "width": 14.03,
+        "height": 842.0
+      }
+    },
+    {
+      "name": "3000x50 letter auto margin 18",
+      "input": {
+        "fn": "layoutPdfPage",
+        "imageWidth": 3000,
+        "imageHeight": 50,
+        "size": "letter",
+        "orientation": "auto",
+        "margin": 18
+      },
+      "expected": {
+        "pageWidth": 792,
+        "pageHeight": 612,
+        "x": 18.0,
+        "y": 299.7,
+        "width": 756.0,
+        "height": 12.6
+      }
+    }
+  ]
+}
