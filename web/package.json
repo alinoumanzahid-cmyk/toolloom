@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "sync": "node ../scripts/sync-specs.mjs",
+    "predev": "node ../scripts/copy-pdfjs-assets.mjs",
     "dev": "next dev",
+    "prebuild": "node ../scripts/copy-pdfjs-assets.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
@@ -16,6 +18,7 @@
     "libheif-js": "1.23.7",
     "next": "^16.5.1",
     "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
     "qrcode-generator": "2.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

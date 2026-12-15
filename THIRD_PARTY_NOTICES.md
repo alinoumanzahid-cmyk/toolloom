@@ -38,3 +38,8 @@ The MIT licence text above for qrcode-generator applies in the same words to the
 - Licence: LGPL-3.0 (libheif-js wrapper and libheif). Full text: node_modules/libheif-js/LICENSE and https://www.gnu.org/licenses/lgpl-3.0.html
 - Source: https://github.com/catdad-experiments/libheif-js and https://github.com/strukturag/libheif
 - Used unmodified, in a separately loaded chunk, only on the HEIC to JPG page.
+
+## pdfjs-dist 6.5.438 (PDF to JPG)
+- Licence: Apache-2.0. Copyright Mozilla Foundation and contributors. Full text: web/node_modules/pdfjs-dist/LICENSE (also copied to web/public/pdfjs/LICENSE at build time).
+- Source: https://github.com/mozilla/pdf.js
+- The package also ships helper libraries under their own licences (OpenJPEG, JBIG2, QCMS, QuickJS: see the LICENSE_* files in pdfjs-dist/wasm). QuickJS is not used by this site.

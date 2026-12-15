@@ -128,3 +128,11 @@
 - **JPG to PDF**: landing page built on Image to PDF that accepts JPG only.
 - **PDF to JPG**: not built; needs a PDF renderer (pdf.js), a new library awaiting owner approval.
 - Tests: 644 unit, 394 browser. 44 tools published.
+
+## PDF to JPG (pdf.js approved by owner)
+- New tool using `pdfjs-dist` 6.5.438 (Apache-2.0, `npm audit` clean). See ADR 0007 and THIRD_PARTY_NOTICES.md.
+- The reader (about 460 KB) and its worker (about 1.2 MB) load only when a PDF is added on this page. Fonts, character maps, colour profiles and WebAssembly helpers are copied into `web/public/pdfjs` before `dev` and `build` by `scripts/copy-pdfjs-assets.mjs` (not committed, and excluded from lint).
+- Choose 72 to 300 DPI, JPG quality and pages. Pages are drawn one at a time; pages over about 25 million pixels are scaled down and marked; up to 200 pages per run; download one image or a ZIP.
+- Verified by rendering real PDFs in the browser: size and colours match, standard-font text is drawn, password-protected and damaged files give clear messages.
+- Known limit: the page text becomes pixels (not selectable). Very large PDFs on phones may be slow.
+- 45 tools published.

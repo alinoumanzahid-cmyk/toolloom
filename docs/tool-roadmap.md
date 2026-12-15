@@ -1,6 +1,6 @@
 # Tool roadmap: 24 tools in 8 batches of 3
 
-Built so far (44): Image Compressor, Image Resizer, Image Converter, Percentage Calculator, Word Counter, Age Calculator, Discount Calculator, Loan EMI Calculator (batch 1 done), Unit Converter, Case Converter, Password Generator (batch 2 done), Date Difference Calculator, Character Counter, Profit Margin Calculator (batch 3 done), ROI Calculator, Fuel Cost Calculator, Storage Calculator (batch 4 done), Countdown Calculator, Time Zone Converter, Text Formatter (batch 5 done), QR Code Generator, Image Cropper, Image to PDF (batch 6 done), PDF Merger, PDF Splitter, PDF Page Extractor (batch 7 done).
+Built so far (45): Image Compressor, Image Resizer, Image Converter, Percentage Calculator, Word Counter, Age Calculator, Discount Calculator, Loan EMI Calculator (batch 1 done), Unit Converter, Case Converter, Password Generator (batch 2 done), Date Difference Calculator, Character Counter, Profit Margin Calculator (batch 3 done), ROI Calculator, Fuel Cost Calculator, Storage Calculator (batch 4 done), Countdown Calculator, Time Zone Converter, Text Formatter (batch 5 done), QR Code Generator, Image Cropper, Image to PDF (batch 6 done), PDF Merger, PDF Splitter, PDF Page Extractor (batch 7 done).
 
 Order is by search demand, ease and monetisation. Each batch is finished only when: spec + shared test vectors, unit tests, browser tests, lint, typecheck and build all pass, docs updated, pushed.
 

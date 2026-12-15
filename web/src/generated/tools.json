@@ -1856,6 +1856,72 @@
     ]
   },
   {
+    "slug": "pdf-to-jpg",
+    "name": "PDF to JPG",
+    "category": "pdf",
+    "title": "PDF to JPG Converter - Turn PDF Pages into Images",
+    "description": "Convert PDF pages to JPG images at the resolution you choose. Convert all pages or just some and download a ZIP. Free, and nothing is uploaded.",
+    "summary": "Turn each page of a PDF into a JPG image. Choose the resolution and quality, then download one image or a ZIP.",
+    "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your PDF. The converter loads the first time you add a file.",
+      "Choose the resolution (150 DPI suits most uses) and the JPG quality.",
+      "Leave Pages empty for all pages, or type pages such as 1, 3-5.",
+      "Press Convert to JPG, then download each page or all of them as a ZIP."
+    ],
+    "benefits": [
+      "Makes a separate JPG for every page you choose.",
+      "Resolutions from 72 DPI for screens to 300 DPI for printing.",
+      "Shows each page as it is converted, with the size of every image.",
+      "Private: your PDF never leaves your device."
+    ],
+    "examples": [
+      "Convert page 1 of a brochure at 150 DPI to share a preview image on social media.",
+      "Turn a 12 page scan into 12 JPG files in one ZIP at 200 DPI."
+    ],
+    "faq": [
+      {
+        "q": "Which resolution should I choose?",
+        "a": "150 DPI is a good balance for sharing and viewing on screens. Use 72 or 100 DPI for small previews and 300 DPI if you plan to print. Higher resolutions make larger files and take longer."
+      },
+      {
+        "q": "Why is a page smaller than I chose?",
+        "a": "Very large pages are scaled down to about 25 million pixels so your browser does not run out of memory. The result tells you when that happened."
+      },
+      {
+        "q": "Will the text be sharp?",
+        "a": "Text is drawn at the resolution you choose, so it is sharp at normal viewing sizes. It becomes pixels, so it can no longer be selected or searched. Use a higher resolution for small print."
+      },
+      {
+        "q": "Can I convert only some pages?",
+        "a": "Yes. Type the pages, for example 1, 3-5, and only those are converted."
+      },
+      {
+        "q": "Is there a page limit?",
+        "a": "You can convert up to 200 pages at a time, from a PDF of up to 50 MB. Convert in parts if you have more."
+      },
+      {
+        "q": "Are my files uploaded?",
+        "a": "No. A PDF reader is downloaded to your browser when you add a file, and the pages are drawn there. Your PDF is never sent to a server."
+      },
+      {
+        "q": "What about password-protected PDFs?",
+        "a": "They cannot be converted here. Remove the password in the program you used to protect them first."
+      }
+    ],
+    "related": [
+      "jpg-to-pdf",
+      "pdf-compressor",
+      "image-compressor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "pdf-watermark",
     "name": "PDF Watermark Tool",
     "category": "pdf",

@@ -19,6 +19,7 @@ import { bytesToBase64, base64Length } from '@/lib/image/base64';
 import { rgbToHex, rgbToHsl } from '@/lib/image/color';
 import { isHeic } from '@/lib/image/heic';
 import { formatPdfDate, pageSizeName, pdfVersion, rotationAfter, watermarkOrigin, type Turn } from '@/lib/pdf/tools';
+import { pageFileName, renderSize } from '@/lib/pdf/render';
 import { maskToAlpha } from '@/lib/image/background';
 import { mergePlan, pagesAfterDelete, parseRanges, splitEvery } from '@/lib/pdf/ranges';
 import { contrastRatio, qrModuleCount, type Ecc } from '@/lib/qr/qr';
@@ -113,6 +114,8 @@ function run(c: Case) {
     case 'pageSizeName': return { name: pageSizeName(c.input.width as number, c.input.height as number) };
     case 'pdfVersion': return { version: pdfVersion(Uint8Array.from(c.input.bytes as number[])) };
     case 'formatPdfDate': return { text: formatPdfDate(c.input.ms === null ? undefined : new Date(c.input.ms as number)) };
+    case 'renderSize': return renderSize(c.input.widthPt as number, c.input.heightPt as number, c.input.dpi as number);
+    case 'pageFileName': return { name: pageFileName(c.input.base as string, c.input.page as number, c.input.total as number, c.input.ext as string) };
     case 'compressLevel': return compressLevel(c.input.level as Level);
     case 'compressDims': return compressDims(c.input.width as number, c.input.height as number, c.input.maxSide as number);
     case 'convertCurrency': return { result: convertCurrency(c.input.amount as number, c.input.from as string, c.input.to as string, c.input.rates as Record<string, number>) };
@@ -122,7 +125,7 @@ function run(c: Case) {
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg', 'pdf-rotator', 'pdf-page-deleter', 'pdf-watermark', 'pdf-metadata-viewer', 'jpg-to-pdf']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg', 'pdf-rotator', 'pdf-page-deleter', 'pdf-watermark', 'pdf-metadata-viewer', 'jpg-to-pdf', 'pdf-to-jpg']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

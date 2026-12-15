@@ -1,0 +1,233 @@
+{
+  "tool": "pdf-to-jpg",
+  "cases": [
+    {
+      "name": "595.28x841.89 at 72 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 595.28,
+        "heightPt": 841.89,
+        "dpi": 72
+      },
+      "expected": {
+        "scale": 1.0,
+        "width": 595,
+        "height": 842,
+        "reduced": false
+      }
+    },
+    {
+      "name": "595.28x841.89 at 150 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 595.28,
+        "heightPt": 841.89,
+        "dpi": 150
+      },
+      "expected": {
+        "scale": 2.0833333333333335,
+        "width": 1240,
+        "height": 1754,
+        "reduced": false
+      }
+    },
+    {
+      "name": "612x792 at 300 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 612,
+        "heightPt": 792,
+        "dpi": 300
+      },
+      "expected": {
+        "scale": 4.166666666666667,
+        "width": 2550,
+        "height": 3300,
+        "reduced": false
+      }
+    },
+    {
+      "name": "595.28x841.89 at 200 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 595.28,
+        "heightPt": 841.89,
+        "dpi": 200
+      },
+      "expected": {
+        "scale": 2.7777777777777777,
+        "width": 1654,
+        "height": 2339,
+        "reduced": false
+      }
+    },
+    {
+      "name": "14400x14400 at 150 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 14400,
+        "heightPt": 14400,
+        "dpi": 150
+      },
+      "expected": {
+        "scale": 0.3472222222222222,
+        "width": 5000,
+        "height": 5000,
+        "reduced": true
+      }
+    },
+    {
+      "name": "3000x2000 at 300 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 3000,
+        "heightPt": 2000,
+        "dpi": 300
+      },
+      "expected": {
+        "scale": 2.041241452319315,
+        "width": 6124,
+        "height": 4082,
+        "reduced": true
+      }
+    },
+    {
+      "name": "10x10 at 72 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 10,
+        "heightPt": 10,
+        "dpi": 72
+      },
+      "expected": {
+        "scale": 1.0,
+        "width": 10,
+        "height": 10,
+        "reduced": false
+      }
+    },
+    {
+      "name": "0.4x0.4 at 72 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 0.4,
+        "heightPt": 0.4,
+        "dpi": 72
+      },
+      "expected": {
+        "scale": 1.0,
+        "width": 1,
+        "height": 1,
+        "reduced": false
+      }
+    },
+    {
+      "name": "842x595 at 100 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 842,
+        "heightPt": 595,
+        "dpi": 100
+      },
+      "expected": {
+        "scale": 1.3888888888888888,
+        "width": 1169,
+        "height": 826,
+        "reduced": false
+      }
+    },
+    {
+      "name": "5000x5000 at 300 dpi",
+      "input": {
+        "fn": "renderSize",
+        "widthPt": 5000,
+        "heightPt": 5000,
+        "dpi": 300
+      },
+      "expected": {
+        "scale": 1.0,
+        "width": 5000,
+        "height": 5000,
+        "reduced": true
+      }
+    },
+    {
+      "name": "report 1/5",
+      "input": {
+        "fn": "pageFileName",
+        "base": "report",
+        "page": 1,
+        "total": 5,
+        "ext": "jpg"
+      },
+      "expected": {
+        "name": "report-page-01.jpg"
+      }
+    },
+    {
+      "name": "report 7/12",
+      "input": {
+        "fn": "pageFileName",
+        "base": "report",
+        "page": 7,
+        "total": 12,
+        "ext": "jpg"
+      },
+      "expected": {
+        "name": "report-page-07.jpg"
+      }
+    },
+    {
+      "name": "scan 3/100",
+      "input": {
+        "fn": "pageFileName",
+        "base": "scan",
+        "page": 3,
+        "total": 100,
+        "ext": "jpg"
+      },
+      "expected": {
+        "name": "scan-page-003.jpg"
+      }
+    },
+    {
+      "name": "a b 1/1",
+      "input": {
+        "fn": "pageFileName",
+        "base": "a b",
+        "page": 1,
+        "total": 1,
+        "ext": "jpg"
+      },
+      "expected": {
+        "name": "a b-page-01.jpg"
+      }
+    },
+    {
+      "name": "x 1000/1000",
+      "input": {
+        "fn": "pageFileName",
+        "base": "x",
+        "page": 1000,
+        "total": 1000,
+        "ext": "jpg"
+      },
+      "expected": {
+        "name": "x-page-1000.jpg"
+      }
+    },
+    {
+      "name": "doc 9/99",
+      "input": {
+        "fn": "pageFileName",
+        "base": "doc",
+        "page": 9,
+        "total": 99,
+        "ext": "jpg"
+      },
+      "expected": {
+        "name": "doc-page-09.jpg"
+      }
+    }
+  ]
+}
