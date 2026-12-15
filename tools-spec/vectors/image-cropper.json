@@ -1,0 +1,203 @@
+{
+  "tool": "image-cropper",
+  "cases": [
+    {
+      "name": "1200x800 ratio None zoom 1 at 0,0",
+      "input": {
+        "fn": "cropRect",
+        "width": 1200,
+        "height": 800,
+        "ratio": null,
+        "zoom": 1,
+        "posX": 0,
+        "posY": 0
+      },
+      "expected": {
+        "x": 0,
+        "y": 0,
+        "width": 1200,
+        "height": 800
+      }
+    },
+    {
+      "name": "1200x800 ratio 1 zoom 1 at 0.5,0.5",
+      "input": {
+        "fn": "cropRect",
+        "width": 1200,
+        "height": 800,
+        "ratio": 1,
+        "zoom": 1,
+        "posX": 0.5,
+        "posY": 0.5
+      },
+      "expected": {
+        "x": 200,
+        "y": 0,
+        "width": 800,
+        "height": 800
+      }
+    },
+    {
+      "name": "1200x800 ratio 1 zoom 0.5 at 0,0",
+      "input": {
+        "fn": "cropRect",
+        "width": 1200,
+        "height": 800,
+        "ratio": 1,
+        "zoom": 0.5,
+        "posX": 0,
+        "posY": 0
+      },
+      "expected": {
+        "x": 0,
+        "y": 0,
+        "width": 400,
+        "height": 400
+      }
+    },
+    {
+      "name": "1200x800 ratio 1 zoom 0.5 at 1,1",
+      "input": {
+        "fn": "cropRect",
+        "width": 1200,
+        "height": 800,
+        "ratio": 1,
+        "zoom": 0.5,
+        "posX": 1,
+        "posY": 1
+      },
+      "expected": {
+        "x": 800,
+        "y": 400,
+        "width": 400,
+        "height": 400
+      }
+    },
+    {
+      "name": "1200x800 ratio 1.7777777777777777 zoom 1 at 0.5,0.5",
+      "input": {
+        "fn": "cropRect",
+        "width": 1200,
+        "height": 800,
+        "ratio": 1.7777777777777777,
+        "zoom": 1,
+        "posX": 0.5,
+        "posY": 0.5
+      },
+      "expected": {
+        "x": 0,
+        "y": 63,
+        "width": 1200,
+        "height": 675
+      }
+    },
+    {
+      "name": "800x1200 ratio 1.7777777777777777 zoom 1 at 0.5,0.5",
+      "input": {
+        "fn": "cropRect",
+        "width": 800,
+        "height": 1200,
+        "ratio": 1.7777777777777777,
+        "zoom": 1,
+        "posX": 0.5,
+        "posY": 0.5
+      },
+      "expected": {
+        "x": 0,
+        "y": 375,
+        "width": 800,
+        "height": 450
+      }
+    },
+    {
+      "name": "1000x1000 ratio 1.3333333333333333 zoom 0.75 at 0.3,0.7",
+      "input": {
+        "fn": "cropRect",
+        "width": 1000,
+        "height": 1000,
+        "ratio": 1.3333333333333333,
+        "zoom": 0.75,
+        "posX": 0.3,
+        "posY": 0.7
+      },
+      "expected": {
+        "x": 75,
+        "y": 306,
+        "width": 750,
+        "height": 563
+      }
+    },
+    {
+      "name": "4000x3000 ratio 1.5 zoom 0.333 at 0.25,0.9",
+      "input": {
+        "fn": "cropRect",
+        "width": 4000,
+        "height": 3000,
+        "ratio": 1.5,
+        "zoom": 0.333,
+        "posX": 0.25,
+        "posY": 0.9
+      },
+      "expected": {
+        "x": 667,
+        "y": 1901,
+        "width": 1332,
+        "height": 888
+      }
+    },
+    {
+      "name": "300x200 ratio 0.5625 zoom 1 at 0.5,0.5",
+      "input": {
+        "fn": "cropRect",
+        "width": 300,
+        "height": 200,
+        "ratio": 0.5625,
+        "zoom": 1,
+        "posX": 0.5,
+        "posY": 0.5
+      },
+      "expected": {
+        "x": 94,
+        "y": 0,
+        "width": 113,
+        "height": 200
+      }
+    },
+    {
+      "name": "1x1 ratio 1 zoom 1 at 0.5,0.5",
+      "input": {
+        "fn": "cropRect",
+        "width": 1,
+        "height": 1,
+        "ratio": 1,
+        "zoom": 1,
+        "posX": 0.5,
+        "posY": 0.5
+      },
+      "expected": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1
+      }
+    },
+    {
+      "name": "5000x100 ratio 1 zoom 0.1 at 0.5,0.5",
+      "input": {
+        "fn": "cropRect",
+        "width": 5000,
+        "height": 100,
+        "ratio": 1,
+        "zoom": 0.1,
+        "posX": 0.5,
+        "posY": 0.5
+      },
+      "expected": {
+        "x": 2495,
+        "y": 45,
+        "width": 10,
+        "height": 10
+      }
+    }
+  ]
+}

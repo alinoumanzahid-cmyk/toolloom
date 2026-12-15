@@ -1,0 +1,61 @@
+{
+  "slug": "image-to-pdf",
+  "name": "Image to PDF",
+  "category": "images",
+  "title": "Image to PDF - Combine JPG and PNG into One PDF",
+  "description": "Turn one or many photos into a single PDF. Reorder pages, choose A4, Letter or fit-to-image, and set margins. Free, and your images never leave your device.",
+  "summary": "Add JPG, PNG or WebP images, put them in order, choose the page size and download a single PDF.",
+  "privacy": "🔒 The PDF is made on your device. Your images are never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your images. You can add several at once.",
+    "Use the arrows to put the pages in the order you want, and remove any you do not need.",
+    "Choose the page size (A4, Letter or fit to the image), the orientation and the margin.",
+    "Press Create PDF and download it."
+  ],
+  "benefits": [
+    "Combines many images into one PDF, one image per page.",
+    "A4 and US Letter pages, or pages that match each image exactly, with optional margins.",
+    "Photos keep their quality: each image is stored as a high quality JPEG inside the PDF.",
+    "Private: the PDF is built in your browser and nothing is uploaded."
+  ],
+  "examples": [
+    "Three phone photos become a 3 page A4 PDF you can email.",
+    "A 1200 by 800 landscape photo on A4 with a 36 point margin is scaled to fit inside the margins and centred."
+  ],
+  "faq": [
+    {
+      "q": "Are my images uploaded?",
+      "a": "No. The PDF is built by your browser, so your pictures never leave your device."
+    },
+    {
+      "q": "What page sizes are available?",
+      "a": "A4, US Letter, or Fit to image, where each page is the size of its picture. A4 and Letter pages turn sideways automatically for wide images unless you choose an orientation."
+    },
+    {
+      "q": "Will the quality drop?",
+      "a": "Images are stored as JPEG at high quality (92%). Very large photos are reduced to at most 4,000 pixels on the longest side to keep the PDF a sensible size. Transparent areas become white."
+    },
+    {
+      "q": "How many images can I add?",
+      "a": "Up to 50 at once, each up to 50 MB."
+    },
+    {
+      "q": "Can I change the page order?",
+      "a": "Yes. Use the up and down arrows next to each image."
+    },
+    {
+      "q": "What is a point?",
+      "a": "A point is 1/72 of an inch, the unit PDF pages use. A4 is 595 by 842 points, and Letter is 612 by 792."
+    }
+  ],
+  "related": [
+    "image-compressor",
+    "image-resizer"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

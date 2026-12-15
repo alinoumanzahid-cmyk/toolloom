@@ -154,3 +154,10 @@ figcaption { font-size: 0.82rem; color: var(--muted); text-align: center; margin
 .cd-box { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 12px 4px; text-align: center; display: grid; gap: 2px; }
 .cd-box strong { font-size: 1.7rem; font-variant-numeric: tabular-nums; }
 .cd-box span { color: var(--muted); font-size: 0.85rem; }
+.qr-preview { width: 100%; max-width: 320px; height: auto; display: block; border: 1px solid var(--border); border-radius: 8px; background: #fff; margin: 8px 0; }
+.crop-canvas { width: 100%; max-width: 720px; height: auto; display: block; border-radius: 8px; touch-action: none; cursor: grab; margin: 8px 0; background: #eee; }
+.pdf-list { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
+.pdf-item { display: flex; align-items: center; gap: 12px; padding: 8px; border: 1px solid var(--border); border-radius: 10px; background: #fff; flex-wrap: wrap; }
+.pdf-item img { object-fit: cover; border-radius: 6px; }
+.pdf-name { flex: 1; min-width: 160px; word-break: break-word; }
+.pdf-buttons { display: flex; gap: 4px; }

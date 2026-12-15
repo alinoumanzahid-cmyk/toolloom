@@ -69,3 +69,10 @@
 - Flutter port rules: countdown uses whole seconds, floor of the absolute difference; time zone conversion needs a tz database (Dart `timezone` package, ask the owner before adding it); a wall time skipped by a clock change moves forward, a repeated time uses the first offset the algorithm finds, so do not put those in shared vectors; text formatter steps run in the fixed order trim, collapse, remove empty, dedupe (exact match, keep first), sort (case-insensitive, stable), join (non-empty trimmed lines with one space).
 - Tests: 307 unit tests, 190 browser tests (countdown tests use a fixed browser clock).
 - Test-writing notes: a category named "Date and time" exists in the footer nav, so use `locator('input[type=datetime-local]')`, not a label.
+
+## 2026-12-15 - Batch 6 of the tool plan
+- Added QR Code Generator (any text or link, 4 error correction levels, size, margin, colours with a contrast warning, PNG and SVG download), Image Cropper (7 aspect ratios, zoom, drag or slider positioning, JPG/PNG/WebP output, shows final pixel size) and Image to PDF (many images to one PDF, reorder, A4/Letter/fit to image, orientation, margin). Site now has 23 tools. New "Generators" category.
+- New dependency, approved by the owner: `qrcode-generator` 2.0.4 (MIT, zero dependencies). See `docs/adr/0004-qr-code-library.md` and `THIRD_PARTY_NOTICES.md`. The PDF writer is our own code.
+- Independent checks beyond the unit tests: 20 of 21 downloaded QR codes decoded exactly with OpenCV (the 21st decoded at another scale), and the downloaded PDF opened in pypdf with the right page sizes and image sizes.
+- Flutter port rules: QR module count follows the QR standard for byte mode (version = smallest that fits 4 + 8 or 16 bits + 8 x bytes into the data capacity), so any QR library gives the same size; contrast ratio is the WCAG formula rounded to 2 decimals; crop box = largest box of the chosen ratio, times zoom, rounded half up, position = round((spare) x position); PDF points = pixels x 0.75 in "fit" mode, A4 = 595 x 842, Letter = 612 x 792, image scaled to fit inside the margins and centred.
+- Tests: 358 unit tests, 218 browser tests.

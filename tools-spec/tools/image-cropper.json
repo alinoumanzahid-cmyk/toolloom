@@ -1,0 +1,61 @@
+{
+  "slug": "image-cropper",
+  "name": "Image Cropper",
+  "category": "images",
+  "title": "Image Cropper - Crop Photos to Any Size or Ratio",
+  "description": "Crop a photo to a square, 4:3, 16:9 or any ratio, choose the exact area, and download it as JPG, PNG or WebP. Free, and your image never leaves your device.",
+  "summary": "Choose a photo, pick an aspect ratio, move and zoom the crop box, and download the cropped image.",
+  "privacy": "🔒 Your image is cropped on your device. It is never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add a JPG, PNG or WebP photo.",
+    "Pick an aspect ratio such as 1:1 for a profile picture, or keep the original shape.",
+    "Drag the box on the preview, or use the sliders, to choose the area. Zoom in for a tighter crop.",
+    "Choose the file format and download the cropped image."
+  ],
+  "benefits": [
+    "Ready-made ratios for profile pictures, social posts, wide banners and stories.",
+    "Shows the exact size in pixels of the finished image.",
+    "Keeps full quality: the crop cuts out part of the original pixels without resizing them.",
+    "Private: the image stays on your device and nothing is uploaded."
+  ],
+  "examples": [
+    "A 1200 by 800 photo cropped to 1:1 gives an 800 by 800 square.",
+    "At 50% zoom, a 1:1 crop of that photo is 400 by 400 pixels."
+  ],
+  "faq": [
+    {
+      "q": "Is my photo uploaded?",
+      "a": "No. The image is read and cropped by your browser. Nothing is sent to a server."
+    },
+    {
+      "q": "Does cropping reduce the quality?",
+      "a": "The crop keeps the original pixels, so the picture is as sharp as before. If you save as JPG or WebP, the file is compressed again at high quality."
+    },
+    {
+      "q": "Which aspect ratio should I choose?",
+      "a": "Use 1:1 for profile pictures, 4:3 or 3:2 for standard photos, 16:9 for widescreen and video thumbnails, and 9:16 for stories and short videos."
+    },
+    {
+      "q": "How do I crop a smaller area?",
+      "a": "Increase the zoom. At 100% the box covers as much of the photo as the ratio allows, and lower zoom makes it smaller."
+    },
+    {
+      "q": "Can I resize the image as well?",
+      "a": "Use the Image Resizer after cropping to change the size in pixels."
+    },
+    {
+      "q": "Why is the file type limited?",
+      "a": "JPG, PNG and WebP are supported because every modern browser can read and write them."
+    }
+  ],
+  "related": [
+    "image-resizer",
+    "image-compressor"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

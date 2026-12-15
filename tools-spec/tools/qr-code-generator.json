@@ -1,0 +1,58 @@
+{
+  "slug": "qr-code-generator",
+  "name": "QR Code Generator",
+  "category": "generators",
+  "title": "QR Code Generator - Free, No Sign-Up, PNG and SVG",
+  "description": "Make a QR code for a link, text, Wi-Fi details or contact info. Choose size, colours and error correction, then download PNG or SVG. Free and private.",
+  "summary": "Type or paste a link or any text, and get a QR code you can download as a PNG or an SVG. The code is made in your browser.",
+  "privacy": "🔒 Your text is turned into a QR code in your browser. Nothing is uploaded or stored.",
+  "status": "published",
+  "howTo": [
+    "Type or paste the link or text you want in the code.",
+    "Choose the size, the margin and the error correction level. The default settings suit most uses.",
+    "Optionally change the colours. Keep a dark code on a light background so phones can scan it.",
+    "Download the code as a PNG for sharing or an SVG for printing, and test it with your phone."
+  ],
+  "benefits": [
+    "These are static codes: they contain your text directly, never expire and do not depend on any website or subscription.",
+    "Download a PNG, or an SVG that stays sharp at any print size.",
+    "Choose error correction from 7% to 30% so the code still scans if it is dirty or partly covered.",
+    "Private: the code is generated on your device, and nothing is uploaded."
+  ],
+  "examples": [
+    "A link such as https://example.com makes a small 25 by 25 module code that is easy to scan.",
+    "Higher error correction makes the code denser: 19 characters are 25 modules wide at the default level."
+  ],
+  "faq": [
+    {
+      "q": "Do the QR codes expire?",
+      "a": "No. The code holds your text itself, so it works forever. It does not go through a redirect service that could be switched off."
+    },
+    {
+      "q": "What is error correction?",
+      "a": "It adds extra data so the code can still be read if part of it is damaged or covered. Levels L, M, Q and H recover about 7%, 15%, 25% and 30%. Higher levels make the code bigger."
+    },
+    {
+      "q": "What can I put in a QR code?",
+      "a": "Any text: a web address, a phone number, an email address, a plain message, or Wi-Fi details written as WIFI:T:WPA;S:NetworkName;P:Password;;"
+    },
+    {
+      "q": "How big should I print it?",
+      "a": "At least 2 cm (about 0.8 inches) wide for close scanning. Larger for posters or signs. Use the SVG download for print, because it never gets blurry."
+    },
+    {
+      "q": "Why will my code not scan?",
+      "a": "Check the contrast: use a dark code on a light background, and leave the empty margin around it. Very long text makes dense codes that are harder to scan, so shorten the text or use a link."
+    },
+    {
+      "q": "Is my text sent anywhere?",
+      "a": "No. The code is generated in your browser. QR Code is a registered trademark of DENSO WAVE INCORPORATED."
+    }
+  ],
+  "related": [],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

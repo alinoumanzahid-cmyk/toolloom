@@ -26,6 +26,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   dates: 'Date and time',
   developer: 'Developer tools',
   security: 'Security',
+  generators: 'Generators',
   other: 'Other',
 };
 

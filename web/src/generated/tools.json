@@ -540,6 +540,67 @@
     ]
   },
   {
+    "slug": "image-cropper",
+    "name": "Image Cropper",
+    "category": "images",
+    "title": "Image Cropper - Crop Photos to Any Size or Ratio",
+    "description": "Crop a photo to a square, 4:3, 16:9 or any ratio, choose the exact area, and download it as JPG, PNG or WebP. Free, and your image never leaves your device.",
+    "summary": "Choose a photo, pick an aspect ratio, move and zoom the crop box, and download the cropped image.",
+    "privacy": "🔒 Your image is cropped on your device. It is never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add a JPG, PNG or WebP photo.",
+      "Pick an aspect ratio such as 1:1 for a profile picture, or keep the original shape.",
+      "Drag the box on the preview, or use the sliders, to choose the area. Zoom in for a tighter crop.",
+      "Choose the file format and download the cropped image."
+    ],
+    "benefits": [
+      "Ready-made ratios for profile pictures, social posts, wide banners and stories.",
+      "Shows the exact size in pixels of the finished image.",
+      "Keeps full quality: the crop cuts out part of the original pixels without resizing them.",
+      "Private: the image stays on your device and nothing is uploaded."
+    ],
+    "examples": [
+      "A 1200 by 800 photo cropped to 1:1 gives an 800 by 800 square.",
+      "At 50% zoom, a 1:1 crop of that photo is 400 by 400 pixels."
+    ],
+    "faq": [
+      {
+        "q": "Is my photo uploaded?",
+        "a": "No. The image is read and cropped by your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Does cropping reduce the quality?",
+        "a": "The crop keeps the original pixels, so the picture is as sharp as before. If you save as JPG or WebP, the file is compressed again at high quality."
+      },
+      {
+        "q": "Which aspect ratio should I choose?",
+        "a": "Use 1:1 for profile pictures, 4:3 or 3:2 for standard photos, 16:9 for widescreen and video thumbnails, and 9:16 for stories and short videos."
+      },
+      {
+        "q": "How do I crop a smaller area?",
+        "a": "Increase the zoom. At 100% the box covers as much of the photo as the ratio allows, and lower zoom makes it smaller."
+      },
+      {
+        "q": "Can I resize the image as well?",
+        "a": "Use the Image Resizer after cropping to change the size in pixels."
+      },
+      {
+        "q": "Why is the file type limited?",
+        "a": "JPG, PNG and WebP are supported because every modern browser can read and write them."
+      }
+    ],
+    "related": [
+      "image-resizer",
+      "image-compressor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "image-resizer",
     "name": "Image Resizer",
     "category": "images",
@@ -599,6 +660,67 @@
       "ios"
     ],
     "privacy": "🔒 Your images stay on your device. Nothing is uploaded."
+  },
+  {
+    "slug": "image-to-pdf",
+    "name": "Image to PDF",
+    "category": "images",
+    "title": "Image to PDF - Combine JPG and PNG into One PDF",
+    "description": "Turn one or many photos into a single PDF. Reorder pages, choose A4, Letter or fit-to-image, and set margins. Free, and your images never leave your device.",
+    "summary": "Add JPG, PNG or WebP images, put them in order, choose the page size and download a single PDF.",
+    "privacy": "🔒 The PDF is made on your device. Your images are never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your images. You can add several at once.",
+      "Use the arrows to put the pages in the order you want, and remove any you do not need.",
+      "Choose the page size (A4, Letter or fit to the image), the orientation and the margin.",
+      "Press Create PDF and download it."
+    ],
+    "benefits": [
+      "Combines many images into one PDF, one image per page.",
+      "A4 and US Letter pages, or pages that match each image exactly, with optional margins.",
+      "Photos keep their quality: each image is stored as a high quality JPEG inside the PDF.",
+      "Private: the PDF is built in your browser and nothing is uploaded."
+    ],
+    "examples": [
+      "Three phone photos become a 3 page A4 PDF you can email.",
+      "A 1200 by 800 landscape photo on A4 with a 36 point margin is scaled to fit inside the margins and centred."
+    ],
+    "faq": [
+      {
+        "q": "Are my images uploaded?",
+        "a": "No. The PDF is built by your browser, so your pictures never leave your device."
+      },
+      {
+        "q": "What page sizes are available?",
+        "a": "A4, US Letter, or Fit to image, where each page is the size of its picture. A4 and Letter pages turn sideways automatically for wide images unless you choose an orientation."
+      },
+      {
+        "q": "Will the quality drop?",
+        "a": "Images are stored as JPEG at high quality (92%). Very large photos are reduced to at most 4,000 pixels on the longest side to keep the PDF a sensible size. Transparent areas become white."
+      },
+      {
+        "q": "How many images can I add?",
+        "a": "Up to 50 at once, each up to 50 MB."
+      },
+      {
+        "q": "Can I change the page order?",
+        "a": "Yes. Use the up and down arrows next to each image."
+      },
+      {
+        "q": "What is a point?",
+        "a": "A point is 1/72 of an inch, the unit PDF pages use. A4 is 595 by 842 points, and Letter is 612 by 792."
+      }
+    ],
+    "related": [
+      "image-compressor",
+      "image-resizer"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
   },
   {
     "slug": "loan-emi-calculator",
@@ -830,6 +952,64 @@
       "discount-calculator",
       "percentage-calculator"
     ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "qr-code-generator",
+    "name": "QR Code Generator",
+    "category": "generators",
+    "title": "QR Code Generator - Free, No Sign-Up, PNG and SVG",
+    "description": "Make a QR code for a link, text, Wi-Fi details or contact info. Choose size, colours and error correction, then download PNG or SVG. Free and private.",
+    "summary": "Type or paste a link or any text, and get a QR code you can download as a PNG or an SVG. The code is made in your browser.",
+    "privacy": "🔒 Your text is turned into a QR code in your browser. Nothing is uploaded or stored.",
+    "status": "published",
+    "howTo": [
+      "Type or paste the link or text you want in the code.",
+      "Choose the size, the margin and the error correction level. The default settings suit most uses.",
+      "Optionally change the colours. Keep a dark code on a light background so phones can scan it.",
+      "Download the code as a PNG for sharing or an SVG for printing, and test it with your phone."
+    ],
+    "benefits": [
+      "These are static codes: they contain your text directly, never expire and do not depend on any website or subscription.",
+      "Download a PNG, or an SVG that stays sharp at any print size.",
+      "Choose error correction from 7% to 30% so the code still scans if it is dirty or partly covered.",
+      "Private: the code is generated on your device, and nothing is uploaded."
+    ],
+    "examples": [
+      "A link such as https://example.com makes a small 25 by 25 module code that is easy to scan.",
+      "Higher error correction makes the code denser: 19 characters are 25 modules wide at the default level."
+    ],
+    "faq": [
+      {
+        "q": "Do the QR codes expire?",
+        "a": "No. The code holds your text itself, so it works forever. It does not go through a redirect service that could be switched off."
+      },
+      {
+        "q": "What is error correction?",
+        "a": "It adds extra data so the code can still be read if part of it is damaged or covered. Levels L, M, Q and H recover about 7%, 15%, 25% and 30%. Higher levels make the code bigger."
+      },
+      {
+        "q": "What can I put in a QR code?",
+        "a": "Any text: a web address, a phone number, an email address, a plain message, or Wi-Fi details written as WIFI:T:WPA;S:NetworkName;P:Password;;"
+      },
+      {
+        "q": "How big should I print it?",
+        "a": "At least 2 cm (about 0.8 inches) wide for close scanning. Larger for posters or signs. Use the SVG download for print, because it never gets blurry."
+      },
+      {
+        "q": "Why will my code not scan?",
+        "a": "Check the contrast: use a dark code on a light background, and leave the empty margin around it. Very long text makes dense codes that are harder to scan, so shorten the text or use a link."
+      },
+      {
+        "q": "Is my text sent anywhere?",
+        "a": "No. The code is generated in your browser. QR Code is a registered trademark of DENSO WAVE INCORPORATED."
+      }
+    ],
+    "related": [],
     "platforms": [
       "web",
       "android",

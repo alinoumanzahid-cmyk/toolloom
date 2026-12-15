@@ -1,0 +1,236 @@
+{
+  "tool": "qr-code-generator",
+  "cases": [
+    {
+      "name": "1 bytes at L",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 1,
+        "ecc": "L"
+      },
+      "expected": {
+        "modules": 21
+      }
+    },
+    {
+      "name": "17 bytes at L",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 17,
+        "ecc": "L"
+      },
+      "expected": {
+        "modules": 21
+      }
+    },
+    {
+      "name": "18 bytes at L",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 18,
+        "ecc": "L"
+      },
+      "expected": {
+        "modules": 25
+      }
+    },
+    {
+      "name": "14 bytes at M",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 14,
+        "ecc": "M"
+      },
+      "expected": {
+        "modules": 21
+      }
+    },
+    {
+      "name": "15 bytes at M",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 15,
+        "ecc": "M"
+      },
+      "expected": {
+        "modules": 25
+      }
+    },
+    {
+      "name": "19 bytes at M",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 19,
+        "ecc": "M"
+      },
+      "expected": {
+        "modules": 25
+      }
+    },
+    {
+      "name": "26 bytes at M",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 26,
+        "ecc": "M"
+      },
+      "expected": {
+        "modules": 25
+      }
+    },
+    {
+      "name": "27 bytes at M",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 27,
+        "ecc": "M"
+      },
+      "expected": {
+        "modules": 29
+      }
+    },
+    {
+      "name": "7 bytes at H",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 7,
+        "ecc": "H"
+      },
+      "expected": {
+        "modules": 21
+      }
+    },
+    {
+      "name": "8 bytes at H",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 8,
+        "ecc": "H"
+      },
+      "expected": {
+        "modules": 25
+      }
+    },
+    {
+      "name": "100 bytes at Q",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 100,
+        "ecc": "Q"
+      },
+      "expected": {
+        "modules": 49
+      }
+    },
+    {
+      "name": "100 bytes at H",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 100,
+        "ecc": "H"
+      },
+      "expected": {
+        "modules": 57
+      }
+    },
+    {
+      "name": "213 bytes at M",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 213,
+        "ecc": "M"
+      },
+      "expected": {
+        "modules": 57
+      }
+    },
+    {
+      "name": "271 bytes at L",
+      "input": {
+        "fn": "qrModules",
+        "bytes": 271,
+        "ecc": "L"
+      },
+      "expected": {
+        "modules": 57
+      }
+    },
+    {
+      "name": "contrast #000000 on #ffffff",
+      "input": {
+        "fn": "contrastRatio",
+        "a": "#000000",
+        "b": "#ffffff"
+      },
+      "expected": {
+        "ratio": 21.0
+      }
+    },
+    {
+      "name": "contrast #ffffff on #000000",
+      "input": {
+        "fn": "contrastRatio",
+        "a": "#ffffff",
+        "b": "#000000"
+      },
+      "expected": {
+        "ratio": 21.0
+      }
+    },
+    {
+      "name": "contrast #000000 on #000000",
+      "input": {
+        "fn": "contrastRatio",
+        "a": "#000000",
+        "b": "#000000"
+      },
+      "expected": {
+        "ratio": 1.0
+      }
+    },
+    {
+      "name": "contrast #777777 on #ffffff",
+      "input": {
+        "fn": "contrastRatio",
+        "a": "#777777",
+        "b": "#ffffff"
+      },
+      "expected": {
+        "ratio": 4.48
+      }
+    },
+    {
+      "name": "contrast #1d4ed8 on #ffffff",
+      "input": {
+        "fn": "contrastRatio",
+        "a": "#1d4ed8",
+        "b": "#ffffff"
+      },
+      "expected": {
+        "ratio": 6.7
+      }
+    },
+    {
+      "name": "contrast #ff0000 on #00ff00",
+      "input": {
+        "fn": "contrastRatio",
+        "a": "#ff0000",
+        "b": "#00ff00"
+      },
+      "expected": {
+        "ratio": 2.91
+      }
+    },
+    {
+      "name": "contrast #cccccc on #ffffff",
+      "input": {
+        "fn": "contrastRatio",
+        "a": "#cccccc",
+        "b": "#ffffff"
+      },
+      "expected": {
+        "ratio": 1.61
+      }
+    }
+  ]
+}

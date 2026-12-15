@@ -1,6 +1,6 @@
 # Tool roadmap: 24 tools in 8 batches of 3
 
-Built so far (20): Image Compressor, Image Resizer, Image Converter, Percentage Calculator, Word Counter, Age Calculator, Discount Calculator, Loan EMI Calculator (batch 1 done), Unit Converter, Case Converter, Password Generator (batch 2 done), Date Difference Calculator, Character Counter, Profit Margin Calculator (batch 3 done), ROI Calculator, Fuel Cost Calculator, Storage Calculator (batch 4 done), Countdown Calculator, Time Zone Converter, Text Formatter (batch 5 done).
+Built so far (23): Image Compressor, Image Resizer, Image Converter, Percentage Calculator, Word Counter, Age Calculator, Discount Calculator, Loan EMI Calculator (batch 1 done), Unit Converter, Case Converter, Password Generator (batch 2 done), Date Difference Calculator, Character Counter, Profit Margin Calculator (batch 3 done), ROI Calculator, Fuel Cost Calculator, Storage Calculator (batch 4 done), Countdown Calculator, Time Zone Converter, Text Formatter (batch 5 done), QR Code Generator, Image Cropper, Image to PDF (batch 6 done).
 
 Order is by search demand, ease and monetisation. Each batch is finished only when: spec + shared test vectors, unit tests, browser tests, lint, typecheck and build all pass, docs updated, pushed.
 
@@ -11,7 +11,7 @@ Order is by search demand, ease and monetisation. Each batch is finished only wh
 | 3 | Date Difference Calculator, Character Counter, Profit Calculator | DONE (built as Profit Margin Calculator). Character Counter gets its own purpose (limits for X posts, SMS, meta descriptions) to avoid duplicating Word Counter |
 | 4 | ROI Calculator, Fuel Cost Calculator, Storage Calculator | DONE. Storage = data size converter (decimal and binary) plus how many files fit |
 | 5 | Countdown Calculator, Time Zone Converter, Text Formatter | DONE. Time zones use the browser's Intl support; Text Formatter = space, line and list clean-up |
-| 6 | QR Code Generator, Image Cropper, Image to PDF | Medium; QR may need an algorithm or a small dependency (ask owner first) |
+| 6 | QR Code Generator, Image Cropper, Image to PDF | DONE. One approved library (qrcode-generator, ADR 0004); PDF writer is our own |
 | 7 | PDF Merger, PDF Splitter, PDF Page Extractor | Needs a PDF library (ask owner first) |
 | 8 | PDF Compressor, Currency Converter, Background Remover | Hardest: needs live exchange rates (outside service), a large AI model, and honest limits on in-browser PDF compression. Re-check worth before building. |
 

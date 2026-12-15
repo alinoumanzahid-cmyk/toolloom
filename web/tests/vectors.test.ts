@@ -8,6 +8,9 @@ import { ageBetween, daysBetween, nextBirthday, parseDate, type YMD } from '@/li
 import { discount, findDiscountPercent } from '@/lib/finance/discount';
 import { loan } from '@/lib/finance/loan';
 import { countText } from '@/lib/text/count';
+import { contrastRatio, qrModuleCount, type Ecc } from '@/lib/qr/qr';
+import { cropRect } from '@/lib/image/crop';
+import { layoutPdfPage, type Orientation, type PageSize } from '@/lib/pdf/pdf';
 import { countdown } from '@/lib/dates/countdown';
 import { convertZone } from '@/lib/dates/zone';
 import { formatText, type FormatOptions } from '@/lib/text/format';
@@ -73,12 +76,16 @@ function run(c: Case) {
     case 'countdown': return countdown(c.input.nowMs as number, c.input.targetMs as number);
     case 'convertZone': return convertZone(c.input.date as string, c.input.time as string, c.input.from as string, c.input.to as string);
     case 'formatText': return { text: formatText(c.input.text as string, c.input.options as FormatOptions) };
+    case 'qrModules': return { modules: qrModuleCount(c.input.bytes as number, c.input.ecc as Ecc) };
+    case 'contrastRatio': return { ratio: contrastRatio(c.input.a as string, c.input.b as string) };
+    case 'cropRect': return cropRect(c.input.width as number, c.input.height as number, c.input.ratio as number | null, c.input.zoom as number, c.input.posX as number, c.input.posY as number);
+    case 'layoutPdfPage': return layoutPdfPage(c.input.imageWidth as number, c.input.imageHeight as number, c.input.size as PageSize, c.input.orientation as Orientation, c.input.margin as number);
     case 'validateOutput': return { ok: validateOutput(i.width, i.height).ok };
     default: throw new Error(`unknown fn ${i.fn}`);
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });
