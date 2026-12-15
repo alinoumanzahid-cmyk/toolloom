@@ -91,3 +91,8 @@
 - **Background Remover**: spec added as a draft, not published. Waiting for the owner to approve the AI runtime and where the model is hosted.
 - Tests: 458 unit, 266 browser.
 
+
+## Redesign: dark and techy theme
+- New dark colour tokens, monospace accents, teal highlight colour, category colours and icons on tool cards, new home hero, restyled header, footer, forms and tool boxes. No new dependencies or fonts (system fonts only).
+- QR code preview stays on a white background so it scans reliably.
+- Lighthouse (home, loan, image compressor, currency): accessibility 100, SEO 100, best practices 96.

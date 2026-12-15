@@ -6,7 +6,7 @@ export function Header() {
     <header className="site-header">
       <div className="container header-inner">
         <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
-          <span className="logo-mark" aria-hidden="true">U</span>
+          <span className="logo-mark" aria-hidden="true">T</span>
           <span>{SITE_NAME}</span>
         </Link>
         <nav aria-label="Main">

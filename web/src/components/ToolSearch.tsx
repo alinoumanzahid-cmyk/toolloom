@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import { CategoryIcon } from './CategoryIcon';
 import { CATEGORY_LABELS, searchTools, type Tool } from '@/lib/tools';
 
 export function ToolSearch() {
@@ -39,7 +40,8 @@ function Grid({ tools }: { tools: Tool[] }) {
     <ul className="card-grid">
       {tools.map((t) => (
         <li key={t.slug}>
-          <Link href={`/${t.slug}`} className="card">
+          <Link href={`/${t.slug}`} className="card" data-cat={t.category}>
+            <CategoryIcon category={t.category} />
             <span className="card-tag">{CATEGORY_LABELS[t.category] ?? t.category}</span>
             <strong>{t.name}</strong>
             <span className="muted">{t.summary}</span>

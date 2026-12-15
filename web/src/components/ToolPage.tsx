@@ -84,7 +84,7 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
             <ul className="card-grid">
               {related.map((t) => (
                 <li key={t.slug}>
-                  <Link href={`/${t.slug}`} className="card">
+                  <Link href={`/${t.slug}`} className="card" data-cat={t.category}>
                     <strong>{t.name}</strong>
                     <span className="muted">{t.summary}</span>
                   </Link>

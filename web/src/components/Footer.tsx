@@ -12,7 +12,7 @@ export function Footer() {
         </div>
         {toolsByCategory().map(([cat, tools]) => (
           <nav key={cat} aria-label={CATEGORY_LABELS[cat] ?? cat}>
-            <strong>{CATEGORY_LABELS[cat] ?? cat}</strong>
+            <strong className="footer-head">{CATEGORY_LABELS[cat] ?? cat}</strong>
             <ul>
               {tools.map((t) => (
                 <li key={t.slug}><Link href={`/${t.slug}`}>{t.name}</Link></li>
