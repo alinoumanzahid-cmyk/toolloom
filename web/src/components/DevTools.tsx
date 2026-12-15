@@ -163,7 +163,7 @@ export function UuidGenerator() {
       </fieldset>
       <div className="actions"><button type="button" className="btn btn-primary" onClick={() => setIds(generateUuids(n, { uppercase: false, hyphens: true }))}>Generate</button></div>
       <label htmlFor="uuid-out" className="visually-hidden">UUIDs</label>
-      <textarea id="uuid-out" className="wc-text code" rows={Math.min(14, Math.max(4, shown.length + 1))} readOnly value={out} placeholder="Press Generate." data-testid="dv-out" />
+      <textarea id="uuid-out" className="wc-text code nowrap" wrap="off" rows={Math.min(14, Math.max(4, shown.length + 1))} readOnly value={out} placeholder="Press Generate." data-testid="dv-out" />
       <div className="actions"><button type="button" className="btn" onClick={copy} disabled={!out}>{copied ? 'Copied' : 'Copy all'}</button></div>
     </section>
   );

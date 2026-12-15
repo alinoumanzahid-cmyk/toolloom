@@ -268,3 +268,7 @@ h2 { padding-top: 0.2em; }
 .pre-line { display: block; white-space: pre; overflow-x: auto; margin-top: 0.4rem; font-family: var(--mono); }
 .ok { color: var(--ok); }
 .big-result { font-size: 2.5rem; font-weight: 700; margin: 0.5rem 0; font-variant-numeric: tabular-nums; }
+
+.wc-text.nowrap { white-space: pre; overflow-x: auto; font-size: 0.8125rem; }
+
+.tab.tab-active { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }

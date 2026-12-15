@@ -151,3 +151,9 @@
 - Vectors: JSON validity and formatting, Base64, URL encoding, UUID and random validation come from independent Python; CSS and HTML expected outputs were written by hand (HTML meaning also cross-checked with Python's HTML parser).
 - Known limits: HTML formatter does not fix or validate broken HTML and does not minify; CSS minifier removes all comments and keeps the space before ":" (it can mean "any element" in selectors).
 - 61 tools published (with the JavaScript Minifier).
+
+## Visual and Lighthouse check
+- Looked at the new pages on desktop and phone width; Lighthouse on 12 pages (home, text, JSON, HTML, UUID, JS minifier, PDF, calculators, HEIC): 95 to 100 for performance, 96 to 100 accessibility, 96 best practices, 100 SEO.
+- Fixed: missing favicon (404 on every page; added `icon.svg` and `favicon.ico`), active tab text unreadable on image and HEIC converter pages (a later rule overrode the colour), logo link label that did not match its visible text, UUIDs wrapping onto two lines on phones, and the home page intro now mentions text and developer tools.
+- After the fixes: home, HEIC, image converter, JavaScript minifier and UUID pages score 99 to 100 in all four.
+- Not checked: Safari, Firefox, a real phone, and the pages not in the sample.

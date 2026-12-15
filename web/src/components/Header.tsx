@@ -5,7 +5,7 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <Link href="/" className="logo" aria-label={`${SITE_NAME} home`}>
+        <Link href="/" className="logo">
           <span className="logo-mark" aria-hidden="true">T</span>
           <span>{SITE_NAME}</span>
         </Link>
