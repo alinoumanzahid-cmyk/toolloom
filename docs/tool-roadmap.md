@@ -1,0 +1,18 @@
+# Tool roadmap: 24 tools in 8 batches of 3
+
+Built so far (5): Image Compressor, Image Resizer, Image Converter, Percentage Calculator, Word Counter.
+
+Order is by search demand, ease and monetisation. Each batch is finished only when: spec + shared test vectors, unit tests, browser tests, lint, typecheck and build all pass, docs updated, pushed.
+
+| Batch | Tools | Notes |
+|-------|-------|-------|
+| 1 | Age Calculator, Discount Calculator, Loan EMI Calculator | Pure maths, high demand |
+| 2 | Unit Converter, Case Converter, Password Generator | Password uses the browser's secure random generator |
+| 3 | Date Difference Calculator, Character Counter, Profit Calculator | Character Counter gets its own purpose (limits for X posts, SMS, meta descriptions) to avoid duplicating Word Counter |
+| 4 | ROI Calculator, Fuel Cost Calculator, Storage Calculator | Easy |
+| 5 | Countdown Calculator, Time Zone Converter, Text Formatter | Time zones use the browser's Intl support |
+| 6 | QR Code Generator, Image Cropper, Image to PDF | Medium; QR may need an algorithm or a small dependency (ask owner first) |
+| 7 | PDF Merger, PDF Splitter, PDF Page Extractor | Needs a PDF library (ask owner first) |
+| 8 | PDF Compressor, Currency Converter, Background Remover | Hardest: needs live exchange rates (outside service), a large AI model, and honest limits on in-browser PDF compression. Re-check worth before building. |
+
+Rules: no new dependency or outside service without the owner's approval; no certification or accuracy claims the tool cannot back up (finance tools: "for information only, not financial advice").

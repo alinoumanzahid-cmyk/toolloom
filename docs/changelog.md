@@ -33,3 +33,6 @@
 - Tool specs can now set their own privacy line; structured data category follows the tool type.
 - Mobile header navigation scrolls sideways instead of wrapping to three rows.
 - Tests: 62 unit tests, 70 browser tests. Lighthouse on the new pages: performance 100, accessibility 100, SEO 100, best practices 96.
+
+## 2026-12-15 - Tool plan
+- Added Password Generator to the plan and split the 24 remaining tools into 8 batches of 3 (docs/tool-roadmap.md).
