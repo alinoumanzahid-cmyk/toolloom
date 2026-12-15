@@ -36,6 +36,7 @@ let counter = 0;
 export function useImageBatch<S>(
   settings: S,
   process: (decoded: Decoded, file: File, settings: S) => Promise<ProcessResult>,
+  allowed?: { types: string[]; label: string },
 ) {
   const [items, setItems] = useState<Item[]>([]);
   const [messages, setMessages] = useState<string[]>([]);
@@ -45,6 +46,7 @@ export function useImageBatch<S>(
   const settingsRef = useRef(settings);
   const processRef = useRef(process);
   const run = useRef(0);
+  const allowedRef = useRef(allowed);
   const key = JSON.stringify(settings);
   const ids = items.map((i) => i.id).join(',');
 
@@ -52,6 +54,7 @@ export function useImageBatch<S>(
     itemsRef.current = items;
     settingsRef.current = settings;
     processRef.current = process;
+    allowedRef.current = allowed;
   });
 
   useEffect(() => {
@@ -102,6 +105,11 @@ export function useImageBatch<S>(
       const check = checkFile(file);
       if (!check.ok) {
         msgs.push(check.reason);
+        continue;
+      }
+      const only = allowedRef.current;
+      if (only && !only.types.includes(file.type)) {
+        msgs.push(`${file.name}: this tool takes ${only.label} files.`);
         continue;
       }
       if (added.length >= room) {

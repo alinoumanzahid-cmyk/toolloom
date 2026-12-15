@@ -1,0 +1,57 @@
+{
+  "slug": "png-to-jpg",
+  "name": "PNG to JPG",
+  "category": "images",
+  "title": "PNG to JPG Converter - Make Smaller Files Free",
+  "description": "Convert PNG images to JPG in your browser and choose the quality. Convert many at once and download a ZIP. Nothing is uploaded.",
+  "summary": "Add PNG images and get smaller JPG files back, with a quality slider. Nothing is uploaded.",
+  "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add one or more PNG images.",
+    "Choose the JPG quality. 90% is a good balance.",
+    "Download each JPG, or all of them as a ZIP."
+  ],
+  "benefits": [
+    "Usually shrinks large PNG screenshots and photos a lot.",
+    "Quality slider so you decide between size and sharpness.",
+    "Converts many images at once and downloads them in a ZIP.",
+    "Private: your images never leave your device."
+  ],
+  "examples": [
+    "A 4 MB PNG screenshot can become a JPG of around 400 KB at 90% quality.",
+    "Convert PNG photos before uploading them to a website or form that only takes JPG."
+  ],
+  "faq": [
+    {
+      "q": "What happens to transparent areas?",
+      "a": "JPG cannot be transparent, so transparent areas become white."
+    },
+    {
+      "q": "Which quality should I choose?",
+      "a": "90% looks almost identical to the original for most pictures. 70 to 80% makes smaller files with slight softness. Below 60% you may notice blockiness."
+    },
+    {
+      "q": "Is JPG better than PNG?",
+      "a": "For photos JPG gives much smaller files. For logos, screenshots with text and graphics with sharp edges or transparency, PNG is usually the better choice."
+    },
+    {
+      "q": "Is there a limit on file size?",
+      "a": "Each image can be up to 50 MB and 100 megapixels, and you can add up to 50 images at a time."
+    },
+    {
+      "q": "Are my images uploaded?",
+      "a": "No. They are converted in your browser and never sent to a server."
+    }
+  ],
+  "related": [
+    "jpg-to-png",
+    "image-compressor",
+    "image-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

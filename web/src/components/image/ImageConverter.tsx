@@ -9,10 +9,20 @@ import { ImageList } from './ImageList';
 import { useImageBatch, type ProcessResult } from './useImageBatch';
 
 type Target = 'image/jpeg' | 'image/png' | 'image/webp';
-const TARGETS: [Target, string][] = [['image/jpeg', 'JPG'], ['image/png', 'PNG'], ['image/webp', 'WebP']];
+const ALL_TARGETS: [Target, string][] = [['image/jpeg', 'JPG'], ['image/png', 'PNG'], ['image/webp', 'WebP']];
 
-export function ImageConverter() {
-  const [target, setTarget] = useState<Target>('image/jpeg');
+/** Settings for the single-purpose pages (JPG to PNG and so on). With none, it is the general converter. */
+export type ConverterPreset = {
+  label: string;
+  targets: Target[];
+  /** Input types accepted. Others are refused with a clear message. */
+  from?: { types: string[]; label: string; accept: string };
+  zip?: string;
+};
+
+export function ImageConverter({ preset }: { preset?: ConverterPreset }) {
+  const TARGETS = preset ? preset.targets.map((t) => ALL_TARGETS.find(([m]) => m === t)!) : ALL_TARGETS;
+  const [target, setTarget] = useState<Target>(TARGETS[0][0]);
   const [quality, setQuality] = useState(90);
 
   const { items, messages, loading, addFiles, remove, clear, downloadAll } = useImageBatch(
@@ -30,24 +40,25 @@ export function ImageConverter() {
         note: notes.filter(Boolean).join(' ') || undefined,
       };
     },
+    preset?.from,
   );
   const done = items.filter((i) => i.result);
 
   return (
-    <section className="tool-box" aria-label="Image converter">
-      <Dropzone onFiles={addFiles} loading={loading} />
+    <section className="tool-box" aria-label={preset?.label ?? 'Image converter'}>
+      <Dropzone onFiles={addFiles} loading={loading} text={preset?.from ? { hint: `${preset.from.label}, up to 50 MB each`, accept: preset.from.accept } : undefined} />
       {messages.length > 0 && (
         <ul className="error-list" role="alert">
           {messages.map((m) => <li key={m}>{m}</li>)}
         </ul>
       )}
-      <div className="tabs" role="tablist" aria-label="Convert to">
+      {TARGETS.length > 1 && <div className="tabs" role="tablist" aria-label="Convert to">
         {TARGETS.map(([m, label]) => (
           <button key={m} role="tab" aria-selected={target === m} className={`tab${target === m ? ' tab-active' : ''}`} onClick={() => setTarget(m)}>
             Convert to {label}
           </button>
         ))}
-      </div>
+      </div>}
       {target !== 'image/png' && (
         <div className="controls">
           <label className="field">
@@ -59,7 +70,7 @@ export function ImageConverter() {
       {items.length > 0 && (
         <>
           <div className="actions">
-            <button type="button" className="btn btn-primary" disabled={done.length === 0} onClick={() => downloadAll('converted-images.zip')}>
+            <button type="button" className="btn btn-primary" disabled={done.length === 0} onClick={() => downloadAll(preset?.zip ?? 'converted-images.zip')}>
               {done.length > 1 ? 'Download all (ZIP)' : 'Download'}
             </button>
             <button type="button" className="btn" onClick={clear}>Clear all</button>

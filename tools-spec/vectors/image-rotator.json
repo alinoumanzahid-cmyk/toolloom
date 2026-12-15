@@ -1,0 +1,162 @@
+{
+  "tool": "image-rotator",
+  "cases": [
+    {
+      "name": "800x600 rot 0",
+      "input": {
+        "fn": "rotatedSize",
+        "width": 800,
+        "height": 600,
+        "rotation": 0
+      },
+      "expected": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "name": "800x600 rot 90",
+      "input": {
+        "fn": "rotatedSize",
+        "width": 800,
+        "height": 600,
+        "rotation": 90
+      },
+      "expected": {
+        "width": 600,
+        "height": 800
+      }
+    },
+    {
+      "name": "800x600 rot 180",
+      "input": {
+        "fn": "rotatedSize",
+        "width": 800,
+        "height": 600,
+        "rotation": 180
+      },
+      "expected": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "name": "800x600 rot 270",
+      "input": {
+        "fn": "rotatedSize",
+        "width": 800,
+        "height": 600,
+        "rotation": 270
+      },
+      "expected": {
+        "width": 600,
+        "height": 800
+      }
+    },
+    {
+      "name": "1x1 rot 90",
+      "input": {
+        "fn": "rotatedSize",
+        "width": 1,
+        "height": 1,
+        "rotation": 90
+      },
+      "expected": {
+        "width": 1,
+        "height": 1
+      }
+    },
+    {
+      "name": "4000x3000 rot 270",
+      "input": {
+        "fn": "rotatedSize",
+        "width": 4000,
+        "height": 3000,
+        "rotation": 270
+      },
+      "expected": {
+        "width": 3000,
+        "height": 4000
+      }
+    },
+    {
+      "name": "1920x1080 rot 90",
+      "input": {
+        "fn": "rotatedSize",
+        "width": 1920,
+        "height": 1080,
+        "rotation": 90
+      },
+      "expected": {
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "name": "turn 0 by 90",
+      "input": {
+        "fn": "turn",
+        "current": 0,
+        "by": 90
+      },
+      "expected": {
+        "rotation": 90
+      }
+    },
+    {
+      "name": "turn 0 by -90",
+      "input": {
+        "fn": "turn",
+        "current": 0,
+        "by": -90
+      },
+      "expected": {
+        "rotation": 270
+      }
+    },
+    {
+      "name": "turn 270 by 90",
+      "input": {
+        "fn": "turn",
+        "current": 270,
+        "by": 90
+      },
+      "expected": {
+        "rotation": 0
+      }
+    },
+    {
+      "name": "turn 90 by -90",
+      "input": {
+        "fn": "turn",
+        "current": 90,
+        "by": -90
+      },
+      "expected": {
+        "rotation": 0
+      }
+    },
+    {
+      "name": "turn 180 by 90",
+      "input": {
+        "fn": "turn",
+        "current": 180,
+        "by": 90
+      },
+      "expected": {
+        "rotation": 270
+      }
+    },
+    {
+      "name": "turn 180 by -90",
+      "input": {
+        "fn": "turn",
+        "current": 180,
+        "by": -90
+      },
+      "expected": {
+        "rotation": 90
+      }
+    }
+  ]
+}

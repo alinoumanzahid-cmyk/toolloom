@@ -142,7 +142,7 @@
     ],
     "examples": [
       "70 kg at 175 cm gives a BMI of 22.9, which is in the normal weight range.",
-      "5 ft 5 in and 150 lb gives a BMI of 25.0, the start of the overweight range."
+      "6 ft (72 in) and 200 lb gives a BMI of 27.1, which is in the overweight range."
     ],
     "faq": [
       {
@@ -289,6 +289,64 @@
     ],
     "related": [
       "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "color-picker",
+    "name": "Color Picker",
+    "category": "images",
+    "title": "Image Color Picker - Get HEX, RGB and HSL Codes",
+    "description": "Pick any colour from a photo or screenshot and copy its HEX, RGB or HSL code. Also shows the main colours of the image. No upload needed.",
+    "summary": "Add an image, click anywhere on it to get the exact colour as HEX, RGB and HSL, and see the main colours in the picture.",
+    "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add an image.",
+      "Click or tap a spot on the picture to pick that pixel's colour.",
+      "Copy the HEX, RGB or HSL code.",
+      "Or choose one of the main colours the tool found in the image."
+    ],
+    "benefits": [
+      "Exact colour of any pixel in HEX, RGB and HSL.",
+      "Finds the main colours of the image for a ready-made palette.",
+      "Works with logos, photos, screenshots and designs.",
+      "Private: your image never leaves your device."
+    ],
+    "examples": [
+      "Click a brand logo to get its exact HEX code, such as #2DD4BF.",
+      "Pick the main colours from a photo to build a matching colour scheme."
+    ],
+    "faq": [
+      {
+        "q": "What are HEX, RGB and HSL?",
+        "a": "They are three ways to write the same colour. HEX is used in web design (#FF8800). RGB gives the red, green and blue amounts from 0 to 255. HSL gives hue in degrees plus saturation and lightness in percent."
+      },
+      {
+        "q": "Is the colour exact?",
+        "a": "It is the exact value of the pixel you click in the picture shown. Large images are shown a little smaller, so the pixel is picked from that view. JPG compression can also shift colours slightly."
+      },
+      {
+        "q": "How are the main colours found?",
+        "a": "Pixels are grouped by similar colour and the most common groups are shown, skipping colours that look almost the same."
+      },
+      {
+        "q": "Which image types work?",
+        "a": "JPG, PNG and WebP, up to 50 MB."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. It is read in your browser and never sent to a server."
+      }
+    ],
+    "related": [
+      "image-cropper",
+      "image-converter",
+      "qr-code-generator"
     ],
     "platforms": [
       "web",
@@ -899,6 +957,121 @@
     "privacy": "🔒 Your images stay on your device. Nothing is uploaded."
   },
   {
+    "slug": "image-rotator",
+    "name": "Image Rotator",
+    "category": "images",
+    "title": "Rotate Image Online - Turn and Flip Photos Free",
+    "description": "Rotate photos 90 or 180 degrees, flip them horizontally or vertically and download the result. Many images at once, with no upload.",
+    "summary": "Turn photos the right way up or mirror them. Rotate left or right, flip, and download in the same format.",
+    "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add one or more images.",
+      "Use the buttons to rotate left, rotate right, rotate 180 degrees or flip.",
+      "Check the new size shown for each image.",
+      "Download the result, or all of them as a ZIP."
+    ],
+    "benefits": [
+      "Fixes sideways photos in seconds.",
+      "Rotate and flip together, and do many images at once.",
+      "Saves in the same format as the original, at full size.",
+      "Private: your images never leave your device."
+    ],
+    "examples": [
+      "Turn a sideways 4000 by 3000 phone photo right by 90 degrees to get 3000 by 4000.",
+      "Flip a selfie horizontally to mirror it."
+    ],
+    "faq": [
+      {
+        "q": "Does rotating lower the quality?",
+        "a": "PNG stays exact. JPG and WebP are saved again at 92% quality, so there is a very small change that is not visible in practice."
+      },
+      {
+        "q": "Can I rotate by any angle?",
+        "a": "This tool turns in quarter steps (90, 180 and 270 degrees) and flips, which keeps every picture sharp and full-size."
+      },
+      {
+        "q": "What is the difference between rotate and flip?",
+        "a": "Rotating turns the picture like a clock hand. Flipping mirrors it, left to right or top to bottom."
+      },
+      {
+        "q": "Will photos from my phone show the right way up?",
+        "a": "Yes. Photo orientation stored by phones is applied when the image is opened, then your rotation is added on top."
+      },
+      {
+        "q": "Are my images uploaded?",
+        "a": "No. They are changed in your browser and never sent to a server."
+      }
+    ],
+    "related": [
+      "image-cropper",
+      "image-resizer",
+      "image-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "image-to-base64",
+    "name": "Image to Base64",
+    "category": "images",
+    "title": "Image to Base64 Converter - Data URI Generator",
+    "description": "Convert an image to Base64 text, a data URI, an HTML img tag or CSS background. Free and private: your image is never uploaded.",
+    "summary": "Add an image and copy it as Base64 text, a data URI, an HTML img tag or a CSS background.",
+    "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add one or more images.",
+      "Pick the output format: data URI, Base64 only, HTML img tag or CSS background.",
+      "Press Copy and paste it into your code."
+    ],
+    "benefits": [
+      "Four ready-to-paste formats, including HTML and CSS.",
+      "Shows how many characters the result will be.",
+      "Warns you when an image is too big to embed sensibly.",
+      "Private: your image never leaves your device."
+    ],
+    "examples": [
+      "A small logo.png becomes a data:image/png;base64,... string you can paste into an email template.",
+      "Embed a tiny icon directly in CSS with the CSS background option."
+    ],
+    "faq": [
+      {
+        "q": "What is Base64?",
+        "a": "A way to write binary data, such as an image, using only ordinary letters, numbers and a few symbols so it can sit inside text such as HTML, CSS or JSON."
+      },
+      {
+        "q": "What is a data URI?",
+        "a": "A web address that holds the file itself. It starts with data:image/png;base64, followed by the Base64 text, and works as the src of an image."
+      },
+      {
+        "q": "Why is the text longer than the file?",
+        "a": "Base64 makes data about 33% bigger. It is best for small images such as icons. Large images are better as normal files."
+      },
+      {
+        "q": "Which image types work?",
+        "a": "JPG, PNG and WebP, up to 50 MB each."
+      },
+      {
+        "q": "Is my image uploaded?",
+        "a": "No. It is converted in your browser and never sent to a server."
+      }
+    ],
+    "related": [
+      "image-converter",
+      "image-compressor",
+      "qr-code-generator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "image-to-pdf",
     "name": "Image to PDF",
     "category": "images",
@@ -952,6 +1125,63 @@
     "related": [
       "image-compressor",
       "image-resizer"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "jpg-to-png",
+    "name": "JPG to PNG",
+    "category": "images",
+    "title": "JPG to PNG Converter - Free, Private, No Upload",
+    "description": "Convert JPG and JPEG photos to PNG in your browser. Convert many at once and download a ZIP. Your images are never uploaded.",
+    "summary": "Add JPG photos and get PNG files back. Nothing is uploaded, so it is safe for personal pictures.",
+    "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add one or more JPG or JPEG images.",
+      "Wait a moment while they are converted on your device.",
+      "Download each PNG, or all of them as a ZIP."
+    ],
+    "benefits": [
+      "Converts many images at once and downloads them in a ZIP.",
+      "Private: your photos never leave your device.",
+      "Keeps the full pixel size of the original.",
+      "Free, with no sign-up and no watermark."
+    ],
+    "examples": [
+      "A 3 MB photo.jpg becomes photo.png, usually a larger file because PNG is lossless.",
+      "Convert a logo saved as JPG to PNG so you can edit it without losing more quality."
+    ],
+    "faq": [
+      {
+        "q": "Will converting JPG to PNG make the picture better?",
+        "a": "No. A JPG has already lost some detail, and PNG cannot bring it back. PNG just stops any further loss when you save and edit it again."
+      },
+      {
+        "q": "Why is the PNG bigger than the JPG?",
+        "a": "PNG stores every pixel exactly, while JPG throws away detail to save space. Photos are often 3 to 10 times larger as PNG."
+      },
+      {
+        "q": "Will the PNG have a transparent background?",
+        "a": "No. A JPG has no transparency, so the PNG has the same solid background. Use a background remover to make parts transparent."
+      },
+      {
+        "q": "Is there a limit on file size?",
+        "a": "Each image can be up to 50 MB and 100 megapixels, and you can add up to 50 images at a time."
+      },
+      {
+        "q": "Are my images uploaded?",
+        "a": "No. They are converted in your browser and never sent to a server."
+      }
+    ],
+    "related": [
+      "png-to-jpg",
+      "image-converter",
+      "image-compressor"
     ],
     "platforms": [
       "web",
@@ -1373,6 +1603,63 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "png-to-jpg",
+    "name": "PNG to JPG",
+    "category": "images",
+    "title": "PNG to JPG Converter - Make Smaller Files Free",
+    "description": "Convert PNG images to JPG in your browser and choose the quality. Convert many at once and download a ZIP. Nothing is uploaded.",
+    "summary": "Add PNG images and get smaller JPG files back, with a quality slider. Nothing is uploaded.",
+    "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add one or more PNG images.",
+      "Choose the JPG quality. 90% is a good balance.",
+      "Download each JPG, or all of them as a ZIP."
+    ],
+    "benefits": [
+      "Usually shrinks large PNG screenshots and photos a lot.",
+      "Quality slider so you decide between size and sharpness.",
+      "Converts many images at once and downloads them in a ZIP.",
+      "Private: your images never leave your device."
+    ],
+    "examples": [
+      "A 4 MB PNG screenshot can become a JPG of around 400 KB at 90% quality.",
+      "Convert PNG photos before uploading them to a website or form that only takes JPG."
+    ],
+    "faq": [
+      {
+        "q": "What happens to transparent areas?",
+        "a": "JPG cannot be transparent, so transparent areas become white."
+      },
+      {
+        "q": "Which quality should I choose?",
+        "a": "90% looks almost identical to the original for most pictures. 70 to 80% makes smaller files with slight softness. Below 60% you may notice blockiness."
+      },
+      {
+        "q": "Is JPG better than PNG?",
+        "a": "For photos JPG gives much smaller files. For logos, screenshots with text and graphics with sharp edges or transparency, PNG is usually the better choice."
+      },
+      {
+        "q": "Is there a limit on file size?",
+        "a": "Each image can be up to 50 MB and 100 megapixels, and you can add up to 50 images at a time."
+      },
+      {
+        "q": "Are my images uploaded?",
+        "a": "No. They are converted in your browser and never sent to a server."
+      }
+    ],
+    "related": [
+      "jpg-to-png",
+      "image-compressor",
+      "image-converter"
+    ],
     "platforms": [
       "web",
       "android",
@@ -1907,6 +2194,64 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "webp-converter",
+    "name": "WebP Converter",
+    "category": "images",
+    "title": "WebP Converter - Convert Images to and from WebP",
+    "description": "Convert JPG and PNG to WebP, or WebP back to JPG or PNG, in your browser. Choose the quality and convert many at once. Nothing is uploaded.",
+    "summary": "Turn images into WebP for faster websites, or turn WebP files into JPG or PNG that open anywhere.",
+    "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your images. They can be JPG, PNG or WebP.",
+      "Choose what to convert them to. WebP is selected first.",
+      "Set the quality for WebP and JPG.",
+      "Download each file, or all of them as a ZIP."
+    ],
+    "benefits": [
+      "WebP files are often 25 to 35% smaller than JPG at similar quality.",
+      "Also converts WebP back to JPG or PNG for programs that do not open WebP.",
+      "Converts many images at once and downloads them in a ZIP.",
+      "Private: your images never leave your device."
+    ],
+    "examples": [
+      "A 500 KB JPG often becomes a WebP of about 350 KB with no visible change.",
+      "Convert a WebP downloaded from a website into a JPG you can email."
+    ],
+    "faq": [
+      {
+        "q": "Why use WebP?",
+        "a": "WebP gives smaller files than JPG or PNG at similar quality, so pages load faster. It also supports transparency."
+      },
+      {
+        "q": "Do all browsers support WebP?",
+        "a": "All current browsers can show WebP. A few older programs cannot open it, which is when converting to JPG or PNG helps."
+      },
+      {
+        "q": "Can Safari create WebP?",
+        "a": "Some versions of Safari cannot save WebP. If yours cannot, the tool tells you and saves a PNG instead."
+      },
+      {
+        "q": "Does converting to WebP keep transparency?",
+        "a": "Yes, transparency is kept when the original has it. Converting to JPG fills transparent areas with white."
+      },
+      {
+        "q": "Are my images uploaded?",
+        "a": "No. They are converted in your browser and never sent to a server."
+      }
+    ],
+    "related": [
+      "image-converter",
+      "image-compressor",
+      "jpg-to-png"
+    ],
     "platforms": [
       "web",
       "android",

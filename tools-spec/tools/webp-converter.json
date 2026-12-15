@@ -1,0 +1,58 @@
+{
+  "slug": "webp-converter",
+  "name": "WebP Converter",
+  "category": "images",
+  "title": "WebP Converter - Convert Images to and from WebP",
+  "description": "Convert JPG and PNG to WebP, or WebP back to JPG or PNG, in your browser. Choose the quality and convert many at once. Nothing is uploaded.",
+  "summary": "Turn images into WebP for faster websites, or turn WebP files into JPG or PNG that open anywhere.",
+  "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your images. They can be JPG, PNG or WebP.",
+    "Choose what to convert them to. WebP is selected first.",
+    "Set the quality for WebP and JPG.",
+    "Download each file, or all of them as a ZIP."
+  ],
+  "benefits": [
+    "WebP files are often 25 to 35% smaller than JPG at similar quality.",
+    "Also converts WebP back to JPG or PNG for programs that do not open WebP.",
+    "Converts many images at once and downloads them in a ZIP.",
+    "Private: your images never leave your device."
+  ],
+  "examples": [
+    "A 500 KB JPG often becomes a WebP of about 350 KB with no visible change.",
+    "Convert a WebP downloaded from a website into a JPG you can email."
+  ],
+  "faq": [
+    {
+      "q": "Why use WebP?",
+      "a": "WebP gives smaller files than JPG or PNG at similar quality, so pages load faster. It also supports transparency."
+    },
+    {
+      "q": "Do all browsers support WebP?",
+      "a": "All current browsers can show WebP. A few older programs cannot open it, which is when converting to JPG or PNG helps."
+    },
+    {
+      "q": "Can Safari create WebP?",
+      "a": "Some versions of Safari cannot save WebP. If yours cannot, the tool tells you and saves a PNG instead."
+    },
+    {
+      "q": "Does converting to WebP keep transparency?",
+      "a": "Yes, transparency is kept when the original has it. Converting to JPG fills transparent areas with white."
+    },
+    {
+      "q": "Are my images uploaded?",
+      "a": "No. They are converted in your browser and never sent to a server."
+    }
+  ],
+  "related": [
+    "image-converter",
+    "image-compressor",
+    "jpg-to-png"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "image-rotator",
+  "name": "Image Rotator",
+  "category": "images",
+  "title": "Rotate Image Online - Turn and Flip Photos Free",
+  "description": "Rotate photos 90 or 180 degrees, flip them horizontally or vertically and download the result. Many images at once, with no upload.",
+  "summary": "Turn photos the right way up or mirror them. Rotate left or right, flip, and download in the same format.",
+  "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add one or more images.",
+    "Use the buttons to rotate left, rotate right, rotate 180 degrees or flip.",
+    "Check the new size shown for each image.",
+    "Download the result, or all of them as a ZIP."
+  ],
+  "benefits": [
+    "Fixes sideways photos in seconds.",
+    "Rotate and flip together, and do many images at once.",
+    "Saves in the same format as the original, at full size.",
+    "Private: your images never leave your device."
+  ],
+  "examples": [
+    "Turn a sideways 4000 by 3000 phone photo right by 90 degrees to get 3000 by 4000.",
+    "Flip a selfie horizontally to mirror it."
+  ],
+  "faq": [
+    {
+      "q": "Does rotating lower the quality?",
+      "a": "PNG stays exact. JPG and WebP are saved again at 92% quality, so there is a very small change that is not visible in practice."
+    },
+    {
+      "q": "Can I rotate by any angle?",
+      "a": "This tool turns in quarter steps (90, 180 and 270 degrees) and flips, which keeps every picture sharp and full-size."
+    },
+    {
+      "q": "What is the difference between rotate and flip?",
+      "a": "Rotating turns the picture like a clock hand. Flipping mirrors it, left to right or top to bottom."
+    },
+    {
+      "q": "Will photos from my phone show the right way up?",
+      "a": "Yes. Photo orientation stored by phones is applied when the image is opened, then your rotation is added on top."
+    },
+    {
+      "q": "Are my images uploaded?",
+      "a": "No. They are changed in your browser and never sent to a server."
+    }
+  ],
+  "related": [
+    "image-cropper",
+    "image-resizer",
+    "image-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

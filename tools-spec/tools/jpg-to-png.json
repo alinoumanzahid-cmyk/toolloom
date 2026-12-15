@@ -1,0 +1,57 @@
+{
+  "slug": "jpg-to-png",
+  "name": "JPG to PNG",
+  "category": "images",
+  "title": "JPG to PNG Converter - Free, Private, No Upload",
+  "description": "Convert JPG and JPEG photos to PNG in your browser. Convert many at once and download a ZIP. Your images are never uploaded.",
+  "summary": "Add JPG photos and get PNG files back. Nothing is uploaded, so it is safe for personal pictures.",
+  "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add one or more JPG or JPEG images.",
+    "Wait a moment while they are converted on your device.",
+    "Download each PNG, or all of them as a ZIP."
+  ],
+  "benefits": [
+    "Converts many images at once and downloads them in a ZIP.",
+    "Private: your photos never leave your device.",
+    "Keeps the full pixel size of the original.",
+    "Free, with no sign-up and no watermark."
+  ],
+  "examples": [
+    "A 3 MB photo.jpg becomes photo.png, usually a larger file because PNG is lossless.",
+    "Convert a logo saved as JPG to PNG so you can edit it without losing more quality."
+  ],
+  "faq": [
+    {
+      "q": "Will converting JPG to PNG make the picture better?",
+      "a": "No. A JPG has already lost some detail, and PNG cannot bring it back. PNG just stops any further loss when you save and edit it again."
+    },
+    {
+      "q": "Why is the PNG bigger than the JPG?",
+      "a": "PNG stores every pixel exactly, while JPG throws away detail to save space. Photos are often 3 to 10 times larger as PNG."
+    },
+    {
+      "q": "Will the PNG have a transparent background?",
+      "a": "No. A JPG has no transparency, so the PNG has the same solid background. Use a background remover to make parts transparent."
+    },
+    {
+      "q": "Is there a limit on file size?",
+      "a": "Each image can be up to 50 MB and 100 megapixels, and you can add up to 50 images at a time."
+    },
+    {
+      "q": "Are my images uploaded?",
+      "a": "No. They are converted in your browser and never sent to a server."
+    }
+  ],
+  "related": [
+    "png-to-jpg",
+    "image-converter",
+    "image-compressor"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -14,6 +14,9 @@ import { bmi, bmiImperial } from '@/lib/calc/health';
 import { compound } from '@/lib/finance/compound';
 import { roas } from '@/lib/finance/roas';
 import { salary, takeHome, type Period } from '@/lib/finance/salary';
+import { rotatedSize, turn, type Rotation } from '@/lib/image/rotate';
+import { bytesToBase64, base64Length } from '@/lib/image/base64';
+import { rgbToHex, rgbToHsl } from '@/lib/image/color';
 import { maskToAlpha } from '@/lib/image/background';
 import { mergePlan, pagesAfterDelete, parseRanges, splitEvery } from '@/lib/pdf/ranges';
 import { contrastRatio, qrModuleCount, type Ecc } from '@/lib/qr/qr';
@@ -98,6 +101,10 @@ function run(c: Case) {
     case 'roas': return roas(c.input.spend as number, c.input.revenue as number, c.input.margin as number | null);
     case 'salary': return salary(c.input.amount as number, c.input.period as Period, c.input.hoursPerWeek as number, c.input.daysPerWeek as number, c.input.weeksPerYear as number);
     case 'takeHome': return takeHome(c.input.gross as number, c.input.taxPercent as number, c.input.deductionPercent as number, c.input.fixed as number);
+    case 'rotatedSize': return rotatedSize(c.input.width as number, c.input.height as number, c.input.rotation as Rotation);
+    case 'turn': return { rotation: turn(c.input.current as Rotation, c.input.by as 90 | -90) };
+    case 'base64': { const b = bytesToBase64(Uint8Array.from(c.input.bytes as number[])); return { base64: b, length: base64Length((c.input.bytes as number[]).length) === b.length ? b.length : -1 }; }
+    case 'color': { const rgb = { r: c.input.r as number, g: c.input.g as number, b: c.input.b as number }; return { hex: rgbToHex(rgb), ...rgbToHsl(rgb) }; }
     case 'compressLevel': return compressLevel(c.input.level as Level);
     case 'compressDims': return compressDims(c.input.width as number, c.input.height as number, c.input.maxSide as number);
     case 'convertCurrency': return { result: convertCurrency(c.input.amount as number, c.input.from as string, c.input.to as string, c.input.rates as Record<string, number>) };
@@ -107,7 +114,7 @@ function run(c: Case) {
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

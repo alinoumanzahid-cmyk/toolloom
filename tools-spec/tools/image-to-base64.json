@@ -1,0 +1,57 @@
+{
+  "slug": "image-to-base64",
+  "name": "Image to Base64",
+  "category": "images",
+  "title": "Image to Base64 Converter - Data URI Generator",
+  "description": "Convert an image to Base64 text, a data URI, an HTML img tag or CSS background. Free and private: your image is never uploaded.",
+  "summary": "Add an image and copy it as Base64 text, a data URI, an HTML img tag or a CSS background.",
+  "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add one or more images.",
+    "Pick the output format: data URI, Base64 only, HTML img tag or CSS background.",
+    "Press Copy and paste it into your code."
+  ],
+  "benefits": [
+    "Four ready-to-paste formats, including HTML and CSS.",
+    "Shows how many characters the result will be.",
+    "Warns you when an image is too big to embed sensibly.",
+    "Private: your image never leaves your device."
+  ],
+  "examples": [
+    "A small logo.png becomes a data:image/png;base64,... string you can paste into an email template.",
+    "Embed a tiny icon directly in CSS with the CSS background option."
+  ],
+  "faq": [
+    {
+      "q": "What is Base64?",
+      "a": "A way to write binary data, such as an image, using only ordinary letters, numbers and a few symbols so it can sit inside text such as HTML, CSS or JSON."
+    },
+    {
+      "q": "What is a data URI?",
+      "a": "A web address that holds the file itself. It starts with data:image/png;base64, followed by the Base64 text, and works as the src of an image."
+    },
+    {
+      "q": "Why is the text longer than the file?",
+      "a": "Base64 makes data about 33% bigger. It is best for small images such as icons. Large images are better as normal files."
+    },
+    {
+      "q": "Which image types work?",
+      "a": "JPG, PNG and WebP, up to 50 MB each."
+    },
+    {
+      "q": "Is my image uploaded?",
+      "a": "No. It is converted in your browser and never sent to a server."
+    }
+  ],
+  "related": [
+    "image-converter",
+    "image-compressor",
+    "qr-code-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

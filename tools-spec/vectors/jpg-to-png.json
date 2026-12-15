@@ -1,0 +1,71 @@
+{
+  "tool": "jpg-to-png",
+  "cases": [
+    {
+      "name": "convert note 0",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/jpeg",
+        "to": "image/png"
+      },
+      "expected": {
+        "text": "PNG is lossless, so the file is usually larger than the JPG."
+      }
+    },
+    {
+      "name": "convert note 1",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/png",
+        "to": "image/jpeg"
+      },
+      "expected": {
+        "text": "Transparent areas become white because JPG cannot be transparent."
+      }
+    },
+    {
+      "name": "convert note 2",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/webp",
+        "to": "image/jpeg"
+      },
+      "expected": {
+        "text": "Transparent areas become white because JPG cannot be transparent."
+      }
+    },
+    {
+      "name": "convert note 3",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/jpeg",
+        "to": "image/webp"
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "convert note 4",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/png",
+        "to": "image/webp"
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "convert note 5",
+      "input": {
+        "fn": "convertNote",
+        "from": "image/webp",
+        "to": "image/png"
+      },
+      "expected": {
+        "text": ""
+      }
+    }
+  ]
+}

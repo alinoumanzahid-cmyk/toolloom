@@ -1,0 +1,58 @@
+{
+  "slug": "color-picker",
+  "name": "Color Picker",
+  "category": "images",
+  "title": "Image Color Picker - Get HEX, RGB and HSL Codes",
+  "description": "Pick any colour from a photo or screenshot and copy its HEX, RGB or HSL code. Also shows the main colours of the image. No upload needed.",
+  "summary": "Add an image, click anywhere on it to get the exact colour as HEX, RGB and HSL, and see the main colours in the picture.",
+  "privacy": "🔒 Your images stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add an image.",
+    "Click or tap a spot on the picture to pick that pixel's colour.",
+    "Copy the HEX, RGB or HSL code.",
+    "Or choose one of the main colours the tool found in the image."
+  ],
+  "benefits": [
+    "Exact colour of any pixel in HEX, RGB and HSL.",
+    "Finds the main colours of the image for a ready-made palette.",
+    "Works with logos, photos, screenshots and designs.",
+    "Private: your image never leaves your device."
+  ],
+  "examples": [
+    "Click a brand logo to get its exact HEX code, such as #2DD4BF.",
+    "Pick the main colours from a photo to build a matching colour scheme."
+  ],
+  "faq": [
+    {
+      "q": "What are HEX, RGB and HSL?",
+      "a": "They are three ways to write the same colour. HEX is used in web design (#FF8800). RGB gives the red, green and blue amounts from 0 to 255. HSL gives hue in degrees plus saturation and lightness in percent."
+    },
+    {
+      "q": "Is the colour exact?",
+      "a": "It is the exact value of the pixel you click in the picture shown. Large images are shown a little smaller, so the pixel is picked from that view. JPG compression can also shift colours slightly."
+    },
+    {
+      "q": "How are the main colours found?",
+      "a": "Pixels are grouped by similar colour and the most common groups are shown, skipping colours that look almost the same."
+    },
+    {
+      "q": "Which image types work?",
+      "a": "JPG, PNG and WebP, up to 50 MB."
+    },
+    {
+      "q": "Is my image uploaded?",
+      "a": "No. It is read in your browser and never sent to a server."
+    }
+  ],
+  "related": [
+    "image-cropper",
+    "image-converter",
+    "qr-code-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}
