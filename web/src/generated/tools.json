@@ -58,6 +58,66 @@
     ]
   },
   {
+    "slug": "case-converter",
+    "name": "Case Converter",
+    "category": "text",
+    "title": "Case Converter - UPPER, lower, Title and camelCase",
+    "description": "Change text to uppercase, lowercase, title case, sentence case, camelCase, snake_case, kebab-case and more in one click. Free and private.",
+    "summary": "Paste your text and switch it between upper case, lower case, title case, sentence case and programmer styles like camelCase.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type or paste your text into the input box.",
+      "Choose a case style, such as Title Case or snake_case.",
+      "The converted text appears instantly in the result box.",
+      "Press Copy to copy it, or Clear to start over."
+    ],
+    "benefits": [
+      "Ten styles in one place, from plain UPPERCASE to camelCase, PascalCase, snake_case and kebab-case.",
+      "Title Case keeps small words like of, the and and in lower case, as most style guides do.",
+      "Great for fixing text typed with caps lock on, tidying headings, or naming variables and URLs.",
+      "Private and instant: your text never leaves your browser."
+    ],
+    "examples": [
+      "war and peace becomes War and Peace in Title Case.",
+      "Hello World example becomes helloWorldExample in camelCase and hello_world_example in snake_case."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between Title Case and Capitalize Each Word?",
+        "a": "Title Case leaves small words such as a, of, the and and in lower case unless they start or end the text. Capitalize Each Word capitalizes every word."
+      },
+      {
+        "q": "How does Sentence case work?",
+        "a": "It makes everything lower case, then capitalizes the first letter of the text and of each sentence after a full stop, question mark or exclamation mark."
+      },
+      {
+        "q": "What are camelCase, PascalCase, snake_case and kebab-case?",
+        "a": "They are naming styles used in programming. camelCase joins words with each later word capitalized, PascalCase capitalizes every word, snake_case uses underscores, and kebab-case uses hyphens."
+      },
+      {
+        "q": "Does it split words that are already joined, like helloWorld?",
+        "a": "Yes. The programmer styles detect word boundaries at capital letters, spaces, hyphens and underscores."
+      },
+      {
+        "q": "Will it change my punctuation?",
+        "a": "Upper, lower, title and sentence styles keep your punctuation. The programmer styles remove punctuation and spaces and join the words."
+      },
+      {
+        "q": "Is my text saved or sent anywhere?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "discount-calculator",
     "name": "Discount Calculator",
     "category": "calculators",
@@ -358,6 +418,64 @@
     ]
   },
   {
+    "slug": "password-generator",
+    "name": "Password Generator",
+    "category": "security",
+    "title": "Password Generator - Create Strong Random Passwords",
+    "description": "Generate strong, random passwords with the length and characters you choose. Made in your browser with secure randomness and never sent anywhere.",
+    "summary": "Create a strong random password in one click. Choose the length and the kinds of characters to include.",
+    "privacy": "🔒 Passwords are generated in your browser and never sent or stored.",
+    "status": "published",
+    "howTo": [
+      "Choose the password length with the slider.",
+      "Tick the types of characters to include: lowercase, uppercase, numbers and symbols.",
+      "Optionally exclude look-alike characters such as l, 1, I, O and 0.",
+      "Press Generate, then Copy. Use a different password for every account."
+    ],
+    "benefits": [
+      "Uses your browser's cryptographically secure random number generator, not a predictable formula.",
+      "Always includes at least one character from each type you select.",
+      "Shows an estimate of the password's strength in bits of entropy.",
+      "Private: the password is never sent to a server or stored."
+    ],
+    "examples": [
+      "A 16 character password using all four character types has about 104 bits of entropy, which is very strong.",
+      "A 4 digit PIN has only about 13 bits and can be guessed quickly."
+    ],
+    "faq": [
+      {
+        "q": "Is this password generator safe to use?",
+        "a": "The password is created in your browser using the Web Crypto random number generator and is not sent anywhere. Even so, save the password straight into a password manager and avoid generating passwords on a shared or untrusted computer."
+      },
+      {
+        "q": "How long should my password be?",
+        "a": "For most accounts, 14 to 16 random characters is strong. Use more for important accounts such as email and banking, and let a password manager remember them."
+      },
+      {
+        "q": "What does entropy mean?",
+        "a": "Entropy, measured in bits, is how many guesses an attacker would need on average. Each extra bit doubles the work. Above about 80 bits is considered strong for passwords."
+      },
+      {
+        "q": "Why exclude look-alike characters?",
+        "a": "Characters like l, 1, I, O and 0 are easy to confuse when you have to type a password by hand. Excluding them makes it easier to read, with a small reduction in strength."
+      },
+      {
+        "q": "Should I use symbols?",
+        "a": "Symbols add strength, but length matters more. Some sites do not allow certain symbols, so untick the option if a site rejects the password."
+      },
+      {
+        "q": "Can you recover a password I generated?",
+        "a": "No. Nothing is stored. Copy the password and save it in a password manager before leaving the page."
+      }
+    ],
+    "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "percentage-calculator",
     "name": "Percentage Calculator",
     "category": "calculators",
@@ -407,6 +525,65 @@
       {
         "q": "How many decimals are shown?",
         "a": "Results are rounded to at most 4 decimal places."
+      }
+    ],
+    "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "unit-converter",
+    "name": "Unit Converter",
+    "category": "converters",
+    "title": "Unit Converter - Length, Weight, Temperature and More",
+    "description": "Convert length, weight, temperature, volume, area, speed and time between metric, US and UK units instantly. Free, accurate and private.",
+    "summary": "Pick a category, enter a value and see it converted between metric, US and UK units as you type.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose a category, such as length, weight or temperature.",
+      "Enter the value you want to convert.",
+      "Choose the unit you are converting from and the unit you want.",
+      "Read the result. Use the swap button to reverse the conversion."
+    ],
+    "benefits": [
+      "Covers everyday needs: miles and kilometres, pounds and kilograms, Fahrenheit and Celsius, cups and millilitres.",
+      "Separate US and UK (imperial) gallons, pints and fluid ounces, which are different sizes.",
+      "Uses exact international definitions, with results shown to up to 10 significant digits.",
+      "Instant and private: no sign-up, and nothing leaves your browser."
+    ],
+    "examples": [
+      "1 mile is 1.609344 kilometres, and 100 degrees Celsius is 212 degrees Fahrenheit.",
+      "A US gallon is 3.785 litres, but a UK gallon is 4.546 litres.",
+      "60 miles per hour is about 26.82 metres per second."
+    ],
+    "faq": [
+      {
+        "q": "Are the conversions exact?",
+        "a": "They use the official international definitions, such as 1 inch = 25.4 mm and 1 pound = 0.45359237 kg. Results show up to 10 significant digits, so any rounding is far below what matters in daily use."
+      },
+      {
+        "q": "What is the difference between US and UK gallons?",
+        "a": "A US gallon is about 3.785 litres and a UK (imperial) gallon is about 4.546 litres. Pints and fluid ounces differ in the same way, so choose the right one for your recipe or fuel figures."
+      },
+      {
+        "q": "How do I convert Fahrenheit to Celsius?",
+        "a": "Subtract 32, then multiply by 5 and divide by 9. For example, 98.6 degrees Fahrenheit is 37 degrees Celsius."
+      },
+      {
+        "q": "Why is temperature handled differently?",
+        "a": "Temperature scales have different zero points, so they need a formula rather than a simple multiplication."
+      },
+      {
+        "q": "Which units are included?",
+        "a": "Length, mass, temperature, volume, area, speed and time. More categories may be added later."
+      },
+      {
+        "q": "Is anything sent to a server?",
+        "a": "No. The conversion runs in your browser."
       }
     ],
     "related": [],

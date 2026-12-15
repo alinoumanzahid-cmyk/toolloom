@@ -141,3 +141,10 @@ figcaption { font-size: 0.82rem; color: var(--muted); text-align: center; margin
 .schedule summary { cursor: pointer; font-weight: 600; }
 
 .tool-group h3 { margin: 24px 0 10px; font-size: 1.1rem; }
+.mode-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.mode-row .btn { min-height: 40px; padding: 6px 12px; font-size: 0.92rem; }
+.checks { border: 0; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
+.checks legend { font-weight: 600; margin-bottom: 6px; padding: 0; }
+.check { display: flex; align-items: center; gap: 8px; min-height: 32px; }
+.check input { width: 20px; height: 20px; }
+.pw-out { width: 100%; padding: 14px; font: 1.15rem ui-monospace, SFMono-Regular, Menlo, monospace; border: 1px solid var(--border); border-radius: 8px; background: #fff; margin: 8px 0; word-break: break-all; }

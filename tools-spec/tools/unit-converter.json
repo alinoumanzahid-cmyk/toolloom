@@ -1,0 +1,59 @@
+{
+  "slug": "unit-converter",
+  "name": "Unit Converter",
+  "category": "converters",
+  "title": "Unit Converter - Length, Weight, Temperature and More",
+  "description": "Convert length, weight, temperature, volume, area, speed and time between metric, US and UK units instantly. Free, accurate and private.",
+  "summary": "Pick a category, enter a value and see it converted between metric, US and UK units as you type.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose a category, such as length, weight or temperature.",
+    "Enter the value you want to convert.",
+    "Choose the unit you are converting from and the unit you want.",
+    "Read the result. Use the swap button to reverse the conversion."
+  ],
+  "benefits": [
+    "Covers everyday needs: miles and kilometres, pounds and kilograms, Fahrenheit and Celsius, cups and millilitres.",
+    "Separate US and UK (imperial) gallons, pints and fluid ounces, which are different sizes.",
+    "Uses exact international definitions, with results shown to up to 10 significant digits.",
+    "Instant and private: no sign-up, and nothing leaves your browser."
+  ],
+  "examples": [
+    "1 mile is 1.609344 kilometres, and 100 degrees Celsius is 212 degrees Fahrenheit.",
+    "A US gallon is 3.785 litres, but a UK gallon is 4.546 litres.",
+    "60 miles per hour is about 26.82 metres per second."
+  ],
+  "faq": [
+    {
+      "q": "Are the conversions exact?",
+      "a": "They use the official international definitions, such as 1 inch = 25.4 mm and 1 pound = 0.45359237 kg. Results show up to 10 significant digits, so any rounding is far below what matters in daily use."
+    },
+    {
+      "q": "What is the difference between US and UK gallons?",
+      "a": "A US gallon is about 3.785 litres and a UK (imperial) gallon is about 4.546 litres. Pints and fluid ounces differ in the same way, so choose the right one for your recipe or fuel figures."
+    },
+    {
+      "q": "How do I convert Fahrenheit to Celsius?",
+      "a": "Subtract 32, then multiply by 5 and divide by 9. For example, 98.6 degrees Fahrenheit is 37 degrees Celsius."
+    },
+    {
+      "q": "Why is temperature handled differently?",
+      "a": "Temperature scales have different zero points, so they need a formula rather than a simple multiplication."
+    },
+    {
+      "q": "Which units are included?",
+      "a": "Length, mass, temperature, volume, area, speed and time. More categories may be added later."
+    },
+    {
+      "q": "Is anything sent to a server?",
+      "a": "No. The conversion runs in your browser."
+    }
+  ],
+  "related": [],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

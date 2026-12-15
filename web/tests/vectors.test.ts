@@ -8,6 +8,9 @@ import { ageBetween, daysBetween, nextBirthday, parseDate, type YMD } from '@/li
 import { discount, findDiscountPercent } from '@/lib/finance/discount';
 import { loan } from '@/lib/finance/loan';
 import { countText } from '@/lib/text/count';
+import { convertUnit } from '@/lib/units/convert';
+import { convertCase, type CaseMode } from '@/lib/text/case';
+import { buildCharset, entropyBits, strengthLabel } from '@/lib/security/password';
 import { computeDimensions, validateOutput, fitWithin } from '@/lib/image/resize-math';
 
 type Case = { name: string; input: Record<string, unknown>; expected: Record<string, unknown> };
@@ -43,12 +46,17 @@ function run(c: Case) {
       const l = loan(c.input.principal as number, c.input.annualRate as number, c.input.months as number);
       return { monthly: l.monthly, totalPayment: l.totalPayment, totalInterest: l.totalInterest, rows: l.rows.length, first: l.rows[0], last: l.rows[l.rows.length - 1] };
     }
+    case 'convertUnit': return { result: convertUnit(c.input.category as string, c.input.value as number, c.input.from as string, c.input.to as string) };
+    case 'convertCase': return { text: convertCase(c.input.mode as CaseMode, c.input.text as string) };
+    case 'buildCharset': return { text: buildCharset(c.input as unknown as Parameters<typeof buildCharset>[0]) };
+    case 'entropyBits': return { bits: entropyBits(c.input.length as number, c.input.poolSize as number) };
+    case 'strengthLabel': return { text: strengthLabel(c.input.bits as number) };
     case 'validateOutput': return { ok: validateOutput(i.width, i.height).ok };
     default: throw new Error(`unknown fn ${i.fn}`);
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

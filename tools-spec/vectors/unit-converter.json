@@ -1,0 +1,343 @@
+{
+  "tool": "unit-converter",
+  "cases": [
+    {
+      "name": "1 mi to km (length)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "length",
+        "value": 1,
+        "from": "mi",
+        "to": "km"
+      },
+      "expected": {
+        "result": 1.609344
+      }
+    },
+    {
+      "name": "5280 ft to mi (length)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "length",
+        "value": 5280,
+        "from": "ft",
+        "to": "mi"
+      },
+      "expected": {
+        "result": 1.0
+      }
+    },
+    {
+      "name": "100 cm to in (length)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "length",
+        "value": 100,
+        "from": "cm",
+        "to": "in"
+      },
+      "expected": {
+        "result": 39.37007874
+      }
+    },
+    {
+      "name": "1 nmi to km (length)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "length",
+        "value": 1,
+        "from": "nmi",
+        "to": "km"
+      },
+      "expected": {
+        "result": 1.852
+      }
+    },
+    {
+      "name": "12 in to ft (length)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "length",
+        "value": 12,
+        "from": "in",
+        "to": "ft"
+      },
+      "expected": {
+        "result": 1.0
+      }
+    },
+    {
+      "name": "1 lb to kg (mass)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "mass",
+        "value": 1,
+        "from": "lb",
+        "to": "kg"
+      },
+      "expected": {
+        "result": 0.45359237
+      }
+    },
+    {
+      "name": "70 kg to lb (mass)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "mass",
+        "value": 70,
+        "from": "kg",
+        "to": "lb"
+      },
+      "expected": {
+        "result": 154.3235835
+      }
+    },
+    {
+      "name": "1 st to lb (mass)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "mass",
+        "value": 1,
+        "from": "st",
+        "to": "lb"
+      },
+      "expected": {
+        "result": 14.0
+      }
+    },
+    {
+      "name": "500 g to oz (mass)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "mass",
+        "value": 500,
+        "from": "g",
+        "to": "oz"
+      },
+      "expected": {
+        "result": 17.63698097
+      }
+    },
+    {
+      "name": "100 C to F (temperature)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "temperature",
+        "value": 100,
+        "from": "C",
+        "to": "F"
+      },
+      "expected": {
+        "result": 212.0
+      }
+    },
+    {
+      "name": "32 F to C (temperature)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "temperature",
+        "value": 32,
+        "from": "F",
+        "to": "C"
+      },
+      "expected": {
+        "result": 0.0
+      }
+    },
+    {
+      "name": "0 K to C (temperature)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "temperature",
+        "value": 0,
+        "from": "K",
+        "to": "C"
+      },
+      "expected": {
+        "result": -273.15
+      }
+    },
+    {
+      "name": "-40 C to F (temperature)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "temperature",
+        "value": -40,
+        "from": "C",
+        "to": "F"
+      },
+      "expected": {
+        "result": -40.0
+      }
+    },
+    {
+      "name": "98.6 F to C (temperature)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "temperature",
+        "value": 98.6,
+        "from": "F",
+        "to": "C"
+      },
+      "expected": {
+        "result": 37.0
+      }
+    },
+    {
+      "name": "0 C to K (temperature)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "temperature",
+        "value": 0,
+        "from": "C",
+        "to": "K"
+      },
+      "expected": {
+        "result": 273.15
+      }
+    },
+    {
+      "name": "1 gal to l (volume)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "volume",
+        "value": 1,
+        "from": "gal",
+        "to": "l"
+      },
+      "expected": {
+        "result": 3.785411784
+      }
+    },
+    {
+      "name": "1 ukgal to l (volume)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "volume",
+        "value": 1,
+        "from": "ukgal",
+        "to": "l"
+      },
+      "expected": {
+        "result": 4.54609
+      }
+    },
+    {
+      "name": "1 cup to ml (volume)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "volume",
+        "value": 1,
+        "from": "cup",
+        "to": "ml"
+      },
+      "expected": {
+        "result": 236.5882365
+      }
+    },
+    {
+      "name": "1 tbsp to tsp (volume)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "volume",
+        "value": 1,
+        "from": "tbsp",
+        "to": "tsp"
+      },
+      "expected": {
+        "result": 3.0
+      }
+    },
+    {
+      "name": "1 ukpt to ml (volume)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "volume",
+        "value": 1,
+        "from": "ukpt",
+        "to": "ml"
+      },
+      "expected": {
+        "result": 568.26125
+      }
+    },
+    {
+      "name": "1 ac to m2 (area)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "area",
+        "value": 1,
+        "from": "ac",
+        "to": "m2"
+      },
+      "expected": {
+        "result": 4046.856422
+      }
+    },
+    {
+      "name": "1 ha to ac (area)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "area",
+        "value": 1,
+        "from": "ha",
+        "to": "ac"
+      },
+      "expected": {
+        "result": 2.471053815
+      }
+    },
+    {
+      "name": "100 kmh to mph (speed)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "speed",
+        "value": 100,
+        "from": "kmh",
+        "to": "mph"
+      },
+      "expected": {
+        "result": 62.13711922
+      }
+    },
+    {
+      "name": "60 mph to ms (speed)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "speed",
+        "value": 60,
+        "from": "mph",
+        "to": "ms"
+      },
+      "expected": {
+        "result": 26.8224
+      }
+    },
+    {
+      "name": "1 d to h (time)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "time",
+        "value": 1,
+        "from": "d",
+        "to": "h"
+      },
+      "expected": {
+        "result": 24.0
+      }
+    },
+    {
+      "name": "90 min to h (time)",
+      "input": {
+        "fn": "convertUnit",
+        "category": "time",
+        "value": 90,
+        "from": "min",
+        "to": "h"
+      },
+      "expected": {
+        "result": 1.5
+      }
+    }
+  ]
+}

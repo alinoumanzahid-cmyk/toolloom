@@ -1,0 +1,192 @@
+{
+  "tool": "case-converter",
+  "cases": [
+    {
+      "name": "upper: 'Hello World'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "upper",
+        "text": "Hello World"
+      },
+      "expected": {
+        "text": "HELLO WORLD"
+      }
+    },
+    {
+      "name": "lower: 'Hello World'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "lower",
+        "text": "Hello World"
+      },
+      "expected": {
+        "text": "hello world"
+      }
+    },
+    {
+      "name": "title: 'the quick brown fox jumps over'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "title",
+        "text": "the quick brown fox jumps over the lazy dog"
+      },
+      "expected": {
+        "text": "The Quick Brown Fox Jumps Over the Lazy Dog"
+      }
+    },
+    {
+      "name": "title: 'a tale of two cities'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "title",
+        "text": "a tale of two cities"
+      },
+      "expected": {
+        "text": "A Tale of Two Cities"
+      }
+    },
+    {
+      "name": "title: 'WAR AND PEACE'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "title",
+        "text": "WAR AND PEACE"
+      },
+      "expected": {
+        "text": "War and Peace"
+      }
+    },
+    {
+      "name": "capitalize: 'hELLO wORLD well-known'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "capitalize",
+        "text": "hELLO wORLD well-known"
+      },
+      "expected": {
+        "text": "Hello World Well-known"
+      }
+    },
+    {
+      "name": "sentence: 'hELLO world. how ARE you? fine'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "sentence",
+        "text": "hELLO world. how ARE you? fine!"
+      },
+      "expected": {
+        "text": "Hello world. How are you? Fine!"
+      }
+    },
+    {
+      "name": "sentence: 'first line.\\nsecond line'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "sentence",
+        "text": "first line.\nsecond line"
+      },
+      "expected": {
+        "text": "First line.\nSecond line"
+      }
+    },
+    {
+      "name": "camel: 'Hello World example'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "camel",
+        "text": "Hello World example"
+      },
+      "expected": {
+        "text": "helloWorldExample"
+      }
+    },
+    {
+      "name": "camel: 'user_first-name'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "camel",
+        "text": "user_first-name"
+      },
+      "expected": {
+        "text": "userFirstName"
+      }
+    },
+    {
+      "name": "camel: 'XMLHttpRequest'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "camel",
+        "text": "XMLHttpRequest"
+      },
+      "expected": {
+        "text": "xmlHttpRequest"
+      }
+    },
+    {
+      "name": "pascal: 'hello world'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "pascal",
+        "text": "hello world"
+      },
+      "expected": {
+        "text": "HelloWorld"
+      }
+    },
+    {
+      "name": "snake: 'Hello World Example'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "snake",
+        "text": "Hello World Example"
+      },
+      "expected": {
+        "text": "hello_world_example"
+      }
+    },
+    {
+      "name": "snake: 'helloWorldExample'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "snake",
+        "text": "helloWorldExample"
+      },
+      "expected": {
+        "text": "hello_world_example"
+      }
+    },
+    {
+      "name": "kebab: 'Hello, World! Example'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "kebab",
+        "text": "Hello, World! Example"
+      },
+      "expected": {
+        "text": "hello-world-example"
+      }
+    },
+    {
+      "name": "constant: 'hello world'",
+      "input": {
+        "fn": "convertCase",
+        "mode": "constant",
+        "text": "hello world"
+      },
+      "expected": {
+        "text": "HELLO_WORLD"
+      }
+    },
+    {
+      "name": "camel: ''",
+      "input": {
+        "fn": "convertCase",
+        "mode": "camel",
+        "text": ""
+      },
+      "expected": {
+        "text": ""
+      }
+    }
+  ]
+}

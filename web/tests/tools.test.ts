@@ -4,7 +4,7 @@ import { getTool, publishedTools, relatedTools, searchTools } from '@/lib/tools'
 describe('tool registry', () => {
   it('has all launch tools', () => {
     expect(publishedTools().map((t) => t.slug).sort()).toEqual([
-      'age-calculator', 'discount-calculator', 'image-compressor', 'image-converter', 'image-resizer', 'loan-emi-calculator', 'percentage-calculator', 'word-counter',
+      'age-calculator', 'case-converter', 'discount-calculator', 'image-compressor', 'image-converter', 'image-resizer', 'loan-emi-calculator', 'password-generator', 'percentage-calculator', 'unit-converter', 'word-counter',
     ]);
   });
   it('resolves related tools', () => {
@@ -15,6 +15,6 @@ describe('tool registry', () => {
     expect(searchTools('image').length).toBe(3);
     expect(searchTools('calculator').length).toBe(4);
     expect(searchTools('zzzz')).toEqual([]);
-    expect(searchTools('').length).toBe(8);
+    expect(searchTools('').length).toBe(11);
   });
 });

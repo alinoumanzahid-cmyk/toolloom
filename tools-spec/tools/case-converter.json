@@ -1,0 +1,60 @@
+{
+  "slug": "case-converter",
+  "name": "Case Converter",
+  "category": "text",
+  "title": "Case Converter - UPPER, lower, Title and camelCase",
+  "description": "Change text to uppercase, lowercase, title case, sentence case, camelCase, snake_case, kebab-case and more in one click. Free and private.",
+  "summary": "Paste your text and switch it between upper case, lower case, title case, sentence case and programmer styles like camelCase.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type or paste your text into the input box.",
+    "Choose a case style, such as Title Case or snake_case.",
+    "The converted text appears instantly in the result box.",
+    "Press Copy to copy it, or Clear to start over."
+  ],
+  "benefits": [
+    "Ten styles in one place, from plain UPPERCASE to camelCase, PascalCase, snake_case and kebab-case.",
+    "Title Case keeps small words like of, the and and in lower case, as most style guides do.",
+    "Great for fixing text typed with caps lock on, tidying headings, or naming variables and URLs.",
+    "Private and instant: your text never leaves your browser."
+  ],
+  "examples": [
+    "war and peace becomes War and Peace in Title Case.",
+    "Hello World example becomes helloWorldExample in camelCase and hello_world_example in snake_case."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between Title Case and Capitalize Each Word?",
+      "a": "Title Case leaves small words such as a, of, the and and in lower case unless they start or end the text. Capitalize Each Word capitalizes every word."
+    },
+    {
+      "q": "How does Sentence case work?",
+      "a": "It makes everything lower case, then capitalizes the first letter of the text and of each sentence after a full stop, question mark or exclamation mark."
+    },
+    {
+      "q": "What are camelCase, PascalCase, snake_case and kebab-case?",
+      "a": "They are naming styles used in programming. camelCase joins words with each later word capitalized, PascalCase capitalizes every word, snake_case uses underscores, and kebab-case uses hyphens."
+    },
+    {
+      "q": "Does it split words that are already joined, like helloWorld?",
+      "a": "Yes. The programmer styles detect word boundaries at capital letters, spaces, hyphens and underscores."
+    },
+    {
+      "q": "Will it change my punctuation?",
+      "a": "Upper, lower, title and sentence styles keep your punctuation. The programmer styles remove punctuation and spaces and join the words."
+    },
+    {
+      "q": "Is my text saved or sent anywhere?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "word-counter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}
