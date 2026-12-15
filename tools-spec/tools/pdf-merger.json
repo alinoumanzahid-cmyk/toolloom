@@ -1,0 +1,62 @@
+{
+  "slug": "pdf-merger",
+  "name": "PDF Merger",
+  "category": "pdf",
+  "title": "PDF Merger - Combine PDF Files Into One",
+  "description": "Join several PDF files into a single PDF in the order you choose. Free, with no upload and no sign-up, because the merging happens on your device.",
+  "summary": "Add two or more PDF files, put them in order and download one combined PDF.",
+  "privacy": "🔒 Your PDF files are processed on your device. They are never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add the PDF files you want to join. You can add several at once.",
+    "Use the arrows to put them in the order you want.",
+    "Press Merge PDFs.",
+    "Download the combined PDF."
+  ],
+  "benefits": [
+    "Combine up to 20 PDFs of up to 50 MB each, with no limit on pages beyond your device's memory.",
+    "Keeps text sharp, because pages are copied, not turned into pictures.",
+    "Shows the page count of every file and of the result.",
+    "Private: your documents never leave your device, which matters for contracts, invoices and ID."
+  ],
+  "examples": [
+    "An invoice of 2 pages and a receipt of 1 page merge into one 3 page PDF.",
+    "Chapters saved as separate PDFs can be joined into one book in the right order."
+  ],
+  "faq": [
+    {
+      "q": "Are my PDFs uploaded?",
+      "a": "No. The merge runs in your browser, so your files stay on your device."
+    },
+    {
+      "q": "Does merging reduce the quality?",
+      "a": "No. Pages are copied as they are, so text and images keep their quality. The file size is roughly the sum of the originals."
+    },
+    {
+      "q": "What about password-protected PDFs?",
+      "a": "They cannot be merged here. Remove the password in the app you used to protect them first."
+    },
+    {
+      "q": "Will bookmarks, form fields and links be kept?",
+      "a": "Page content, text and images are kept. Bookmarks, form fields and links to other pages may not carry over to the merged file."
+    },
+    {
+      "q": "Is there a page or file limit?",
+      "a": "Up to 20 files of 50 MB each. Very large documents may be slow on older phones."
+    },
+    {
+      "q": "Can I change the order afterwards?",
+      "a": "Yes, before you merge. Use the up and down arrows next to each file."
+    }
+  ],
+  "related": [
+    "pdf-splitter",
+    "pdf-page-extractor",
+    "image-to-pdf"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

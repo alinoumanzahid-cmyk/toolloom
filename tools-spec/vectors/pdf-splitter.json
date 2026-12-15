@@ -1,0 +1,289 @@
+{
+  "tool": "pdf-splitter",
+  "cases": [
+    {
+      "name": "split 7 pages every 3",
+      "input": {
+        "fn": "splitEvery",
+        "pageCount": 7,
+        "every": 3
+      },
+      "expected": {
+        "parts": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "name": "split 6 pages every 3",
+      "input": {
+        "fn": "splitEvery",
+        "pageCount": 6,
+        "every": 3
+      },
+      "expected": {
+        "parts": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "name": "split 1 pages every 5",
+      "input": {
+        "fn": "splitEvery",
+        "pageCount": 1,
+        "every": 5
+      },
+      "expected": {
+        "parts": [
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "name": "split 5 pages every 1",
+      "input": {
+        "fn": "splitEvery",
+        "pageCount": 5,
+        "every": 1
+      },
+      "expected": {
+        "parts": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "split 10 pages every 10",
+      "input": {
+        "fn": "splitEvery",
+        "pageCount": 10,
+        "every": 10
+      },
+      "expected": {
+        "parts": [
+          [
+            1,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "name": "split 10 pages every 4",
+      "input": {
+        "fn": "splitEvery",
+        "pageCount": 10,
+        "every": 4
+      },
+      "expected": {
+        "parts": [
+          [
+            1,
+            4
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            9,
+            10
+          ]
+        ]
+      }
+    },
+    {
+      "name": "split 100 pages every 7",
+      "input": {
+        "fn": "splitEvery",
+        "pageCount": 100,
+        "every": 7
+      },
+      "expected": {
+        "parts": [
+          [
+            1,
+            7
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            22,
+            28
+          ],
+          [
+            29,
+            35
+          ],
+          [
+            36,
+            42
+          ],
+          [
+            43,
+            49
+          ],
+          [
+            50,
+            56
+          ],
+          [
+            57,
+            63
+          ],
+          [
+            64,
+            70
+          ],
+          [
+            71,
+            77
+          ],
+          [
+            78,
+            84
+          ],
+          [
+            85,
+            91
+          ],
+          [
+            92,
+            98
+          ],
+          [
+            99,
+            100
+          ]
+        ]
+      }
+    },
+    {
+      "name": "ranges '1-3,4-6' of 6",
+      "input": {
+        "fn": "parseRanges",
+        "input": "1-3,4-6",
+        "pageCount": 6
+      },
+      "expected": {
+        "ok": true,
+        "groups": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "name": "ranges '1-3,3-6' of 6",
+      "input": {
+        "fn": "parseRanges",
+        "input": "1-3,3-6",
+        "pageCount": 6
+      },
+      "expected": {
+        "ok": true,
+        "groups": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    {
+      "name": "ranges '1,2,3' of 3",
+      "input": {
+        "fn": "parseRanges",
+        "input": "1,2,3",
+        "pageCount": 3
+      },
+      "expected": {
+        "ok": true,
+        "groups": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "name": "ranges '1-7' of 6",
+      "input": {
+        "fn": "parseRanges",
+        "input": "1-7",
+        "pageCount": 6
+      },
+      "expected": {
+        "ok": false
+      }
+    }
+  ]
+}

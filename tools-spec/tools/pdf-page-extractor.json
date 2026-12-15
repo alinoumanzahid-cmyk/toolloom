@@ -1,0 +1,61 @@
+{
+  "slug": "pdf-page-extractor",
+  "name": "PDF Page Extractor",
+  "category": "pdf",
+  "title": "PDF Page Extractor - Extract or Delete PDF Pages",
+  "description": "Pull selected pages out of a PDF into a new file, or delete the pages you do not want. Type pages like 1, 3-5. Free, and nothing is uploaded.",
+  "summary": "Choose a PDF, type the pages you want to keep or delete, and download the new PDF.",
+  "privacy": "🔒 Your PDF files are processed on your device. They are never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your PDF file. The page count is shown.",
+    "Choose whether to keep the pages you type or delete them.",
+    "Type the pages, for example 1, 3-5, 8. Page numbers start at 1.",
+    "Press Create PDF and download it."
+  ],
+  "benefits": [
+    "Extract pages into a new PDF, in the order you type them, or delete pages and keep the rest.",
+    "Simple page lists such as 1, 3-5, 8 that match what you see in your PDF viewer.",
+    "Keeps text sharp, because pages are copied as they are.",
+    "Private: your document never leaves your device."
+  ],
+  "examples": [
+    "Typing 2, 4-5 keeps pages 2, 4 and 5 as a 3 page PDF.",
+    "Typing 1 with Delete selected pages removes the cover page and keeps the rest."
+  ],
+  "faq": [
+    {
+      "q": "Are my PDFs uploaded?",
+      "a": "No. The pages are extracted in your browser, so your file stays on your device."
+    },
+    {
+      "q": "How do I write the page list?",
+      "a": "Separate pages with commas and use a dash for a range, for example 1, 3-5, 8. Page numbers start at 1. Pages are used in the order you type them."
+    },
+    {
+      "q": "Can I reorder pages with this tool?",
+      "a": "Yes. In Keep mode, 3, 1, 2 creates a PDF with page 3 first, then page 1, then page 2."
+    },
+    {
+      "q": "Can I delete every page?",
+      "a": "No. A PDF needs at least one page, so you will see a message if the list removes all pages."
+    },
+    {
+      "q": "What about password-protected PDFs?",
+      "a": "They cannot be changed here. Remove the password in the app you used to protect them first."
+    },
+    {
+      "q": "Will bookmarks, form fields and links be kept?",
+      "a": "Page content, text and images are kept. Bookmarks, form fields and links to other pages may not carry over."
+    }
+  ],
+  "related": [
+    "pdf-splitter",
+    "pdf-merger"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

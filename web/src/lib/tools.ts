@@ -27,6 +27,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
   developer: 'Developer tools',
   security: 'Security',
   generators: 'Generators',
+  pdf: 'PDF tools',
   other: 'Other',
 };
 

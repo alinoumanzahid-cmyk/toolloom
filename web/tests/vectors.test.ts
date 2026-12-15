@@ -8,6 +8,7 @@ import { ageBetween, daysBetween, nextBirthday, parseDate, type YMD } from '@/li
 import { discount, findDiscountPercent } from '@/lib/finance/discount';
 import { loan } from '@/lib/finance/loan';
 import { countText } from '@/lib/text/count';
+import { mergePlan, pagesAfterDelete, parseRanges, splitEvery } from '@/lib/pdf/ranges';
 import { contrastRatio, qrModuleCount, type Ecc } from '@/lib/qr/qr';
 import { cropRect } from '@/lib/image/crop';
 import { layoutPdfPage, type Orientation, type PageSize } from '@/lib/pdf/pdf';
@@ -80,12 +81,16 @@ function run(c: Case) {
     case 'contrastRatio': return { ratio: contrastRatio(c.input.a as string, c.input.b as string) };
     case 'cropRect': return cropRect(c.input.width as number, c.input.height as number, c.input.ratio as number | null, c.input.zoom as number, c.input.posX as number, c.input.posY as number);
     case 'layoutPdfPage': return layoutPdfPage(c.input.imageWidth as number, c.input.imageHeight as number, c.input.size as PageSize, c.input.orientation as Orientation, c.input.margin as number);
+    case 'parseRanges': { const r = parseRanges(c.input.input as string, c.input.pageCount as number); return r.ok ? { ok: true, groups: r.groups } : { ok: false }; }
+    case 'pagesAfterDelete': { const r = pagesAfterDelete(c.input.pageCount as number, c.input.input as string); return r.ok ? { ok: true, pages: r.pages } : { ok: false }; }
+    case 'splitEvery': return splitEvery(c.input.pageCount as number, c.input.every as number);
+    case 'mergePlan': return mergePlan(c.input.pageCounts as number[]);
     case 'validateOutput': return { ok: validateOutput(i.width, i.height).ok };
     default: throw new Error(`unknown fn ${i.fn}`);
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

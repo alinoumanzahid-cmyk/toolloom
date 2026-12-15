@@ -15,3 +15,17 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
+
+## pdf-lib 1.17.1
+
+Used to merge, split and extract pages from PDF files in the browser. https://github.com/Hopding/pdf-lib
+
+MIT License. Copyright (c) 2019 Andrew Dillon.
+
+It depends on these packages, which are included with it:
+- pako 1.0.11 (MIT AND Zlib). Copyright (C) 2014-2017 by Vitaly Puzrin and Andrei Tuputcyn.
+- @pdf-lib/standard-fonts 1.0.0 (MIT). Copyright (c) 2019 Andrew Dillon.
+- @pdf-lib/upng 1.0.1 (MIT). Copyright (c) 2019 Andrew Dillon, based on UPNG.js by Photopea.
+- tslib 1.x (0BSD).
+
+The MIT licence text above for qrcode-generator applies in the same words to the MIT licensed packages here, with the copyright holders named in this list.

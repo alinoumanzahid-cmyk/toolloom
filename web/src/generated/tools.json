@@ -839,6 +839,190 @@
     ]
   },
   {
+    "slug": "pdf-merger",
+    "name": "PDF Merger",
+    "category": "pdf",
+    "title": "PDF Merger - Combine PDF Files Into One",
+    "description": "Join several PDF files into a single PDF in the order you choose. Free, with no upload and no sign-up, because the merging happens on your device.",
+    "summary": "Add two or more PDF files, put them in order and download one combined PDF.",
+    "privacy": "🔒 Your PDF files are processed on your device. They are never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add the PDF files you want to join. You can add several at once.",
+      "Use the arrows to put them in the order you want.",
+      "Press Merge PDFs.",
+      "Download the combined PDF."
+    ],
+    "benefits": [
+      "Combine up to 20 PDFs of up to 50 MB each, with no limit on pages beyond your device's memory.",
+      "Keeps text sharp, because pages are copied, not turned into pictures.",
+      "Shows the page count of every file and of the result.",
+      "Private: your documents never leave your device, which matters for contracts, invoices and ID."
+    ],
+    "examples": [
+      "An invoice of 2 pages and a receipt of 1 page merge into one 3 page PDF.",
+      "Chapters saved as separate PDFs can be joined into one book in the right order."
+    ],
+    "faq": [
+      {
+        "q": "Are my PDFs uploaded?",
+        "a": "No. The merge runs in your browser, so your files stay on your device."
+      },
+      {
+        "q": "Does merging reduce the quality?",
+        "a": "No. Pages are copied as they are, so text and images keep their quality. The file size is roughly the sum of the originals."
+      },
+      {
+        "q": "What about password-protected PDFs?",
+        "a": "They cannot be merged here. Remove the password in the app you used to protect them first."
+      },
+      {
+        "q": "Will bookmarks, form fields and links be kept?",
+        "a": "Page content, text and images are kept. Bookmarks, form fields and links to other pages may not carry over to the merged file."
+      },
+      {
+        "q": "Is there a page or file limit?",
+        "a": "Up to 20 files of 50 MB each. Very large documents may be slow on older phones."
+      },
+      {
+        "q": "Can I change the order afterwards?",
+        "a": "Yes, before you merge. Use the up and down arrows next to each file."
+      }
+    ],
+    "related": [
+      "pdf-splitter",
+      "pdf-page-extractor",
+      "image-to-pdf"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "pdf-page-extractor",
+    "name": "PDF Page Extractor",
+    "category": "pdf",
+    "title": "PDF Page Extractor - Extract or Delete PDF Pages",
+    "description": "Pull selected pages out of a PDF into a new file, or delete the pages you do not want. Type pages like 1, 3-5. Free, and nothing is uploaded.",
+    "summary": "Choose a PDF, type the pages you want to keep or delete, and download the new PDF.",
+    "privacy": "🔒 Your PDF files are processed on your device. They are never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your PDF file. The page count is shown.",
+      "Choose whether to keep the pages you type or delete them.",
+      "Type the pages, for example 1, 3-5, 8. Page numbers start at 1.",
+      "Press Create PDF and download it."
+    ],
+    "benefits": [
+      "Extract pages into a new PDF, in the order you type them, or delete pages and keep the rest.",
+      "Simple page lists such as 1, 3-5, 8 that match what you see in your PDF viewer.",
+      "Keeps text sharp, because pages are copied as they are.",
+      "Private: your document never leaves your device."
+    ],
+    "examples": [
+      "Typing 2, 4-5 keeps pages 2, 4 and 5 as a 3 page PDF.",
+      "Typing 1 with Delete selected pages removes the cover page and keeps the rest."
+    ],
+    "faq": [
+      {
+        "q": "Are my PDFs uploaded?",
+        "a": "No. The pages are extracted in your browser, so your file stays on your device."
+      },
+      {
+        "q": "How do I write the page list?",
+        "a": "Separate pages with commas and use a dash for a range, for example 1, 3-5, 8. Page numbers start at 1. Pages are used in the order you type them."
+      },
+      {
+        "q": "Can I reorder pages with this tool?",
+        "a": "Yes. In Keep mode, 3, 1, 2 creates a PDF with page 3 first, then page 1, then page 2."
+      },
+      {
+        "q": "Can I delete every page?",
+        "a": "No. A PDF needs at least one page, so you will see a message if the list removes all pages."
+      },
+      {
+        "q": "What about password-protected PDFs?",
+        "a": "They cannot be changed here. Remove the password in the app you used to protect them first."
+      },
+      {
+        "q": "Will bookmarks, form fields and links be kept?",
+        "a": "Page content, text and images are kept. Bookmarks, form fields and links to other pages may not carry over."
+      }
+    ],
+    "related": [
+      "pdf-splitter",
+      "pdf-merger"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "pdf-splitter",
+    "name": "PDF Splitter",
+    "category": "pdf",
+    "title": "PDF Splitter - Split a PDF by Page or Range",
+    "description": "Split one PDF into single pages, equal parts or your own page ranges, and download them all in a ZIP. Free, with no upload because it runs on your device.",
+    "summary": "Choose a PDF and split it into every page, every few pages, or custom page ranges. Several files are saved together in a ZIP.",
+    "privacy": "🔒 Your PDF files are processed on your device. They are never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add your PDF file. The page count is shown.",
+      "Choose how to split: one file per page, every N pages, or custom ranges such as 1-3, 4-6.",
+      "Press Split PDF.",
+      "Download the result: one PDF, or a ZIP with all the parts."
+    ],
+    "benefits": [
+      "Three ways to split: every page, every N pages, or ranges you type.",
+      "Parts are named in order, so they sort correctly in your folders.",
+      "Keeps text sharp, because pages are copied as they are.",
+      "Private: your document never leaves your device."
+    ],
+    "examples": [
+      "A 10 page PDF split every 4 pages gives three files with pages 1-4, 5-8 and 9-10.",
+      "The ranges 1-3, 4-6 turn a 6 page PDF into two 3 page files."
+    ],
+    "faq": [
+      {
+        "q": "Are my PDFs uploaded?",
+        "a": "No. The split runs in your browser, so your file stays on your device."
+      },
+      {
+        "q": "How do I write page ranges?",
+        "a": "Separate parts with commas and use a dash for a range. 1-3, 4-6 makes two files. 1, 3, 5 makes three files of one page each. Page numbers start at 1."
+      },
+      {
+        "q": "Can the ranges overlap?",
+        "a": "Yes. 1-3, 3-5 makes two files that both contain page 3."
+      },
+      {
+        "q": "What about password-protected PDFs?",
+        "a": "They cannot be split here. Remove the password in the app you used to protect them first."
+      },
+      {
+        "q": "Will bookmarks, form fields and links be kept?",
+        "a": "Page content, text and images are kept. Bookmarks, form fields and links to other pages may not carry over."
+      },
+      {
+        "q": "Why do I get a ZIP file?",
+        "a": "When the result is several PDFs, they are packed into one ZIP so you only download once. A single result is downloaded as a PDF."
+      }
+    ],
+    "related": [
+      "pdf-merger",
+      "pdf-page-extractor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "percentage-calculator",
     "name": "Percentage Calculator",
     "category": "calculators",

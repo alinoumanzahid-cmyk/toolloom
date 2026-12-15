@@ -4,7 +4,7 @@ import { getTool, publishedTools, relatedTools, searchTools } from '@/lib/tools'
 describe('tool registry', () => {
   it('has all launch tools', () => {
     expect(publishedTools().map((t) => t.slug).sort()).toEqual([
-      'age-calculator', 'case-converter', 'character-counter', 'countdown-calculator', 'date-difference-calculator', 'discount-calculator', 'fuel-cost-calculator', 'image-compressor', 'image-converter', 'image-cropper', 'image-resizer', 'image-to-pdf', 'loan-emi-calculator', 'password-generator', 'percentage-calculator', 'profit-margin-calculator', 'qr-code-generator', 'roi-calculator', 'storage-calculator', 'text-formatter', 'time-zone-converter', 'unit-converter', 'word-counter',
+      'age-calculator', 'case-converter', 'character-counter', 'countdown-calculator', 'date-difference-calculator', 'discount-calculator', 'fuel-cost-calculator', 'image-compressor', 'image-converter', 'image-cropper', 'image-resizer', 'image-to-pdf', 'loan-emi-calculator', 'password-generator', 'pdf-merger', 'pdf-page-extractor', 'pdf-splitter', 'percentage-calculator', 'profit-margin-calculator', 'qr-code-generator', 'roi-calculator', 'storage-calculator', 'text-formatter', 'time-zone-converter', 'unit-converter', 'word-counter',
     ]);
   });
   it('resolves related tools', () => {
@@ -15,6 +15,6 @@ describe('tool registry', () => {
     expect(searchTools('image').length).toBe(5);
     expect(searchTools('calculator').length).toBe(10);
     expect(searchTools('zzzz')).toEqual([]);
-    expect(searchTools('').length).toBe(23);
+    expect(searchTools('').length).toBe(26);
   });
 });

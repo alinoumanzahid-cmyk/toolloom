@@ -1,0 +1,61 @@
+{
+  "slug": "pdf-splitter",
+  "name": "PDF Splitter",
+  "category": "pdf",
+  "title": "PDF Splitter - Split a PDF by Page or Range",
+  "description": "Split one PDF into single pages, equal parts or your own page ranges, and download them all in a ZIP. Free, with no upload because it runs on your device.",
+  "summary": "Choose a PDF and split it into every page, every few pages, or custom page ranges. Several files are saved together in a ZIP.",
+  "privacy": "🔒 Your PDF files are processed on your device. They are never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your PDF file. The page count is shown.",
+    "Choose how to split: one file per page, every N pages, or custom ranges such as 1-3, 4-6.",
+    "Press Split PDF.",
+    "Download the result: one PDF, or a ZIP with all the parts."
+  ],
+  "benefits": [
+    "Three ways to split: every page, every N pages, or ranges you type.",
+    "Parts are named in order, so they sort correctly in your folders.",
+    "Keeps text sharp, because pages are copied as they are.",
+    "Private: your document never leaves your device."
+  ],
+  "examples": [
+    "A 10 page PDF split every 4 pages gives three files with pages 1-4, 5-8 and 9-10.",
+    "The ranges 1-3, 4-6 turn a 6 page PDF into two 3 page files."
+  ],
+  "faq": [
+    {
+      "q": "Are my PDFs uploaded?",
+      "a": "No. The split runs in your browser, so your file stays on your device."
+    },
+    {
+      "q": "How do I write page ranges?",
+      "a": "Separate parts with commas and use a dash for a range. 1-3, 4-6 makes two files. 1, 3, 5 makes three files of one page each. Page numbers start at 1."
+    },
+    {
+      "q": "Can the ranges overlap?",
+      "a": "Yes. 1-3, 3-5 makes two files that both contain page 3."
+    },
+    {
+      "q": "What about password-protected PDFs?",
+      "a": "They cannot be split here. Remove the password in the app you used to protect them first."
+    },
+    {
+      "q": "Will bookmarks, form fields and links be kept?",
+      "a": "Page content, text and images are kept. Bookmarks, form fields and links to other pages may not carry over."
+    },
+    {
+      "q": "Why do I get a ZIP file?",
+      "a": "When the result is several PDFs, they are packed into one ZIP so you only download once. A single result is downloaded as a PDF."
+    }
+  ],
+  "related": [
+    "pdf-merger",
+    "pdf-page-extractor"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

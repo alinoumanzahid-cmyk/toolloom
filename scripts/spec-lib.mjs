@@ -1,4 +1,4 @@
-export const CATEGORIES = ['text', 'calculators', 'converters', 'dates', 'images', 'developer', 'security', 'generators', 'other'];
+export const CATEGORIES = ['text', 'calculators', 'converters', 'dates', 'images', 'developer', 'security', 'generators', 'pdf', 'other'];
 export const PLATFORMS = ['web', 'android', 'ios'];
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 

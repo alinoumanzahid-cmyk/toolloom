@@ -76,3 +76,11 @@
 - Independent checks beyond the unit tests: 20 of 21 downloaded QR codes decoded exactly with OpenCV (the 21st decoded at another scale), and the downloaded PDF opened in pypdf with the right page sizes and image sizes.
 - Flutter port rules: QR module count follows the QR standard for byte mode (version = smallest that fits 4 + 8 or 16 bits + 8 x bytes into the data capacity), so any QR library gives the same size; contrast ratio is the WCAG formula rounded to 2 decimals; crop box = largest box of the chosen ratio, times zoom, rounded half up, position = round((spare) x position); PDF points = pixels x 0.75 in "fit" mode, A4 = 595 x 842, Letter = 612 x 792, image scaled to fit inside the margins and centred.
 - Tests: 358 unit tests, 218 browser tests.
+
+## 2026-12-15 - Batch 7 of the tool plan
+- Added PDF Merger (up to 20 files, reorder, page totals), PDF Splitter (every page, every N pages, or custom ranges; several results come as a ZIP) and PDF Page Extractor (keep or delete listed pages; typed order is kept, so it can also reorder). Site now has 26 tools. New "PDF tools" category.
+- New dependency, approved by the owner: `pdf-lib` 1.17.1 (MIT). Correction to what I said when asking: it is not dependency-free (four small dependencies) and was last updated in 2022. See `docs/adr/0005-pdf-library.md`. It adds a 425 KB chunk (175 KB gzipped) on the three PDF pages only.
+- Dropzone is now configurable (text, accepted types, single or multiple files).
+- Page list rules (shared vectors): items separated by commas, `n` or `a-b`, spaces allowed, pages start at 1, backwards or out-of-range items are errors, repeats and overlaps are allowed, each item is one group; deleting every page is an error.
+- Independent checks: pypdf confirmed merged page count, page order and metadata, and extracted page order. A password protected PDF made with pypdf is used in unit and browser tests.
+- Tests: 416 unit tests, 244 browser tests.

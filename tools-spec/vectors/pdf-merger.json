@@ -1,0 +1,98 @@
+{
+  "tool": "pdf-merger",
+  "cases": [
+    {
+      "name": "merged page numbering [1]",
+      "input": {
+        "fn": "mergePlan",
+        "pageCounts": [
+          1
+        ]
+      },
+      "expected": {
+        "total": 1,
+        "starts": [
+          1
+        ]
+      }
+    },
+    {
+      "name": "merged page numbering [3, 2]",
+      "input": {
+        "fn": "mergePlan",
+        "pageCounts": [
+          3,
+          2
+        ]
+      },
+      "expected": {
+        "total": 5,
+        "starts": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "name": "merged page numbering [10, 1, 5]",
+      "input": {
+        "fn": "mergePlan",
+        "pageCounts": [
+          10,
+          1,
+          5
+        ]
+      },
+      "expected": {
+        "total": 16,
+        "starts": [
+          1,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "name": "merged page numbering [100, 200, 300]",
+      "input": {
+        "fn": "mergePlan",
+        "pageCounts": [
+          100,
+          200,
+          300
+        ]
+      },
+      "expected": {
+        "total": 600,
+        "starts": [
+          1,
+          101,
+          301
+        ]
+      }
+    },
+    {
+      "name": "merged page numbering [1, 1, 1, 1, 1]",
+      "input": {
+        "fn": "mergePlan",
+        "pageCounts": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "expected": {
+        "total": 5,
+        "starts": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  ]
+}
