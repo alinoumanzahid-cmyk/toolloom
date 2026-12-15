@@ -1,0 +1,117 @@
+{
+  "tool": "roi-calculator",
+  "cases": [
+    {
+      "name": "invest 1000 final 1500 years None",
+      "input": {
+        "fn": "roi",
+        "invested": 1000,
+        "finalValue": 1500,
+        "years": null
+      },
+      "expected": {
+        "profit": 500.0,
+        "roi": 50.0,
+        "annualized": null
+      }
+    },
+    {
+      "name": "invest 1000 final 1500 years 3",
+      "input": {
+        "fn": "roi",
+        "invested": 1000,
+        "finalValue": 1500,
+        "years": 3
+      },
+      "expected": {
+        "profit": 500.0,
+        "roi": 50.0,
+        "annualized": 14.47
+      }
+    },
+    {
+      "name": "invest 5000 final 4000 years 2",
+      "input": {
+        "fn": "roi",
+        "invested": 5000,
+        "finalValue": 4000,
+        "years": 2
+      },
+      "expected": {
+        "profit": -1000.0,
+        "roi": -20.0,
+        "annualized": -10.56
+      }
+    },
+    {
+      "name": "invest 2500 final 2500 years 1",
+      "input": {
+        "fn": "roi",
+        "invested": 2500,
+        "finalValue": 2500,
+        "years": 1
+      },
+      "expected": {
+        "profit": 0.0,
+        "roi": 0.0,
+        "annualized": 0.0
+      }
+    },
+    {
+      "name": "invest 100 final 0 years 1",
+      "input": {
+        "fn": "roi",
+        "invested": 100,
+        "finalValue": 0,
+        "years": 1
+      },
+      "expected": {
+        "profit": -100.0,
+        "roi": -100.0,
+        "annualized": -100.0
+      }
+    },
+    {
+      "name": "invest 20000 final 35000 years 5",
+      "input": {
+        "fn": "roi",
+        "invested": 20000,
+        "finalValue": 35000,
+        "years": 5
+      },
+      "expected": {
+        "profit": 15000.0,
+        "roi": 75.0,
+        "annualized": 11.84
+      }
+    },
+    {
+      "name": "invest 750.5 final 1200.75 years 0.5",
+      "input": {
+        "fn": "roi",
+        "invested": 750.5,
+        "finalValue": 1200.75,
+        "years": 0.5
+      },
+      "expected": {
+        "profit": 450.25,
+        "roi": 59.99,
+        "annualized": 155.98
+      }
+    },
+    {
+      "name": "invest 1000 final 3000 years 10",
+      "input": {
+        "fn": "roi",
+        "invested": 1000,
+        "finalValue": 3000,
+        "years": 10
+      },
+      "expected": {
+        "profit": 2000.0,
+        "roi": 200.0,
+        "annualized": 11.61
+      }
+    }
+  ]
+}

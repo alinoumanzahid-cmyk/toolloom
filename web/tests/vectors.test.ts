@@ -8,6 +8,9 @@ import { ageBetween, daysBetween, nextBirthday, parseDate, type YMD } from '@/li
 import { discount, findDiscountPercent } from '@/lib/finance/discount';
 import { loan } from '@/lib/finance/loan';
 import { countText } from '@/lib/text/count';
+import { roi } from '@/lib/finance/roi';
+import { fuelTrip } from '@/lib/units/fuel';
+import { convertStorage, filesFit } from '@/lib/units/storage';
 import { dateDifference } from '@/lib/dates/diff';
 import { charStats, limitStatus } from '@/lib/text/chars';
 import { priceFromMargin, priceFromMarkup, profit } from '@/lib/finance/profit';
@@ -60,12 +63,16 @@ function run(c: Case) {
     case 'profit': return profit(c.input.cost as number, c.input.price as number);
     case 'priceFromMargin': return priceFromMargin(c.input.cost as number, c.input.margin as number);
     case 'priceFromMarkup': return priceFromMarkup(c.input.cost as number, c.input.markup as number);
+    case 'roi': return roi(c.input.invested as number, c.input.finalValue as number, c.input.years as number | null);
+    case 'fuelTrip': return fuelTrip(c.input as unknown as Parameters<typeof fuelTrip>[0] & { fn: string });
+    case 'convertStorage': return { result: convertStorage(c.input.value as number, c.input.from as string, c.input.to as string) };
+    case 'filesFit': return { count: filesFit(c.input.capacity as number, c.input.capacityUnit as string, c.input.fileSize as number, c.input.fileUnit as string) };
     case 'validateOutput': return { ok: validateOutput(i.width, i.height).ok };
     default: throw new Error(`unknown fn ${i.fn}`);
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

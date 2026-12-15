@@ -1,0 +1,60 @@
+{
+  "slug": "fuel-cost-calculator",
+  "name": "Fuel Cost Calculator",
+  "category": "calculators",
+  "title": "Fuel Cost Calculator - Trip Cost, MPG and L/100 km",
+  "description": "Estimate the fuel and cost of a trip from the distance, your car's fuel economy and the fuel price. Supports miles, km, US and UK MPG and L/100 km.",
+  "summary": "Enter the trip distance, your fuel economy and the price of fuel to see how much fuel you need and what the trip will cost.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the distance and choose miles or kilometres.",
+    "Enter your fuel economy and choose its unit: L/100 km, km per litre, US MPG or UK MPG.",
+    "Enter the fuel price and choose per litre, per US gallon or per UK gallon.",
+    "Read the fuel needed, the total cost and the cost per mile or kilometre."
+  ],
+  "benefits": [
+    "Handles every common fuel economy unit, including US and UK MPG, which are not the same.",
+    "Mix units freely, for example kilometres driven with a price per gallon.",
+    "Shows the cost per mile or kilometre, which is handy for comparing cars or sharing costs.",
+    "Private and instant: nothing leaves your browser."
+  ],
+  "examples": [
+    "300 km at 7.5 L/100 km needs 22.5 litres, which costs 33.75 at 1.50 a litre.",
+    "A UK gallon is bigger than a US gallon, so 40 UK MPG is about 33.3 US MPG."
+  ],
+  "faq": [
+    {
+      "q": "How do I calculate fuel cost for a trip?",
+      "a": "Work out the fuel used from the distance and the fuel economy, then multiply by the price. At 7.5 L/100 km, 300 km uses 300 x 7.5 / 100 = 22.5 litres."
+    },
+    {
+      "q": "What is the difference between US and UK MPG?",
+      "a": "A UK (imperial) gallon is about 20% bigger than a US gallon, so the same car shows a higher UK MPG figure. Choose the unit your car reports."
+    },
+    {
+      "q": "How do I convert MPG to L/100 km?",
+      "a": "Divide 235.21 by the US MPG, or 282.48 by the UK MPG. For example, 30 US MPG is about 7.84 L/100 km."
+    },
+    {
+      "q": "Is the estimate exact?",
+      "a": "It is an estimate. Real fuel use changes with speed, traffic, weather, load and driving style."
+    },
+    {
+      "q": "Can I use it for a round trip?",
+      "a": "Yes. Enter the total distance for both ways."
+    },
+    {
+      "q": "Is my data stored?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "unit-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

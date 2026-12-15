@@ -1,0 +1,141 @@
+{
+  "tool": "fuel-cost-calculator",
+  "cases": [
+    {
+      "name": "300 km at 7.5 l100, 1.5 per l",
+      "input": {
+        "fn": "fuelTrip",
+        "distance": 300,
+        "distanceUnit": "km",
+        "efficiency": 7.5,
+        "efficiencyUnit": "l100",
+        "price": 1.5,
+        "priceUnit": "l"
+      },
+      "expected": {
+        "litres": 22.5,
+        "cost": 33.75,
+        "costPerDistance": 0.11
+      }
+    },
+    {
+      "name": "250 mi at 30 mpgus, 3.5 per usgal",
+      "input": {
+        "fn": "fuelTrip",
+        "distance": 250,
+        "distanceUnit": "mi",
+        "efficiency": 30,
+        "efficiencyUnit": "mpgus",
+        "price": 3.5,
+        "priceUnit": "usgal"
+      },
+      "expected": {
+        "litres": 31.55,
+        "cost": 29.17,
+        "costPerDistance": 0.12
+      }
+    },
+    {
+      "name": "250 mi at 40 mpguk, 1.45 per l",
+      "input": {
+        "fn": "fuelTrip",
+        "distance": 250,
+        "distanceUnit": "mi",
+        "efficiency": 40,
+        "efficiencyUnit": "mpguk",
+        "price": 1.45,
+        "priceUnit": "l"
+      },
+      "expected": {
+        "litres": 28.41,
+        "cost": 41.2,
+        "costPerDistance": 0.16
+      }
+    },
+    {
+      "name": "500 km at 15 kml, 1.8 per l",
+      "input": {
+        "fn": "fuelTrip",
+        "distance": 500,
+        "distanceUnit": "km",
+        "efficiency": 15,
+        "efficiencyUnit": "kml",
+        "price": 1.8,
+        "priceUnit": "l"
+      },
+      "expected": {
+        "litres": 33.33,
+        "cost": 60.0,
+        "costPerDistance": 0.12
+      }
+    },
+    {
+      "name": "100 mi at 25 mpgus, 1.5 per l",
+      "input": {
+        "fn": "fuelTrip",
+        "distance": 100,
+        "distanceUnit": "mi",
+        "efficiency": 25,
+        "efficiencyUnit": "mpgus",
+        "price": 1.5,
+        "priceUnit": "l"
+      },
+      "expected": {
+        "litres": 15.14,
+        "cost": 22.71,
+        "costPerDistance": 0.23
+      }
+    },
+    {
+      "name": "1 km at 10 l100, 2 per l",
+      "input": {
+        "fn": "fuelTrip",
+        "distance": 1,
+        "distanceUnit": "km",
+        "efficiency": 10,
+        "efficiencyUnit": "l100",
+        "price": 2,
+        "priceUnit": "l"
+      },
+      "expected": {
+        "litres": 0.1,
+        "cost": 0.2,
+        "costPerDistance": 0.2
+      }
+    },
+    {
+      "name": "1200 km at 6.2 l100, 1.65 per l",
+      "input": {
+        "fn": "fuelTrip",
+        "distance": 1200,
+        "distanceUnit": "km",
+        "efficiency": 6.2,
+        "efficiencyUnit": "l100",
+        "price": 1.65,
+        "priceUnit": "l"
+      },
+      "expected": {
+        "litres": 74.4,
+        "cost": 122.76,
+        "costPerDistance": 0.1
+      }
+    },
+    {
+      "name": "60 mi at 45 mpguk, 7 per ukgal",
+      "input": {
+        "fn": "fuelTrip",
+        "distance": 60,
+        "distanceUnit": "mi",
+        "efficiency": 45,
+        "efficiencyUnit": "mpguk",
+        "price": 7,
+        "priceUnit": "ukgal"
+      },
+      "expected": {
+        "litres": 6.06,
+        "cost": 9.33,
+        "costPerDistance": 0.16
+      }
+    }
+  ]
+}

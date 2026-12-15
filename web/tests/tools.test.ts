@@ -4,7 +4,7 @@ import { getTool, publishedTools, relatedTools, searchTools } from '@/lib/tools'
 describe('tool registry', () => {
   it('has all launch tools', () => {
     expect(publishedTools().map((t) => t.slug).sort()).toEqual([
-      'age-calculator', 'case-converter', 'character-counter', 'date-difference-calculator', 'discount-calculator', 'image-compressor', 'image-converter', 'image-resizer', 'loan-emi-calculator', 'password-generator', 'percentage-calculator', 'profit-margin-calculator', 'unit-converter', 'word-counter',
+      'age-calculator', 'case-converter', 'character-counter', 'date-difference-calculator', 'discount-calculator', 'fuel-cost-calculator', 'image-compressor', 'image-converter', 'image-resizer', 'loan-emi-calculator', 'password-generator', 'percentage-calculator', 'profit-margin-calculator', 'roi-calculator', 'storage-calculator', 'unit-converter', 'word-counter',
     ]);
   });
   it('resolves related tools', () => {
@@ -13,8 +13,8 @@ describe('tool registry', () => {
   it('searches by name and category, ignoring case', () => {
     expect(searchTools('RESIZ').map((t) => t.slug)).toEqual(['image-resizer']);
     expect(searchTools('image').length).toBe(3);
-    expect(searchTools('calculator').length).toBe(6);
+    expect(searchTools('calculator').length).toBe(9);
     expect(searchTools('zzzz')).toEqual([]);
-    expect(searchTools('').length).toBe(14);
+    expect(searchTools('').length).toBe(17);
   });
 });

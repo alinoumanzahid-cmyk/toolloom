@@ -1,0 +1,203 @@
+{
+  "tool": "storage-calculator",
+  "cases": [
+    {
+      "name": "1 GB to MB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 1,
+        "from": "GB",
+        "to": "MB"
+      },
+      "expected": {
+        "result": 1000.0
+      }
+    },
+    {
+      "name": "1 GiB to MiB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 1,
+        "from": "GiB",
+        "to": "MiB"
+      },
+      "expected": {
+        "result": 1024.0
+      }
+    },
+    {
+      "name": "512 GB to GiB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 512,
+        "from": "GB",
+        "to": "GiB"
+      },
+      "expected": {
+        "result": 476.8371582
+      }
+    },
+    {
+      "name": "1 TB to GiB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 1,
+        "from": "TB",
+        "to": "GiB"
+      },
+      "expected": {
+        "result": 931.3225746
+      }
+    },
+    {
+      "name": "256 GiB to GB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 256,
+        "from": "GiB",
+        "to": "GB"
+      },
+      "expected": {
+        "result": 274.8779069
+      }
+    },
+    {
+      "name": "1500 KB to MB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 1500,
+        "from": "KB",
+        "to": "MB"
+      },
+      "expected": {
+        "result": 1.5
+      }
+    },
+    {
+      "name": "1 MiB to KB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 1,
+        "from": "MiB",
+        "to": "KB"
+      },
+      "expected": {
+        "result": 1048.576
+      }
+    },
+    {
+      "name": "8 MB to B",
+      "input": {
+        "fn": "convertStorage",
+        "value": 8,
+        "from": "MB",
+        "to": "B"
+      },
+      "expected": {
+        "result": 8000000.0
+      }
+    },
+    {
+      "name": "2 TB to TiB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 2,
+        "from": "TB",
+        "to": "TiB"
+      },
+      "expected": {
+        "result": 1.818989404
+      }
+    },
+    {
+      "name": "100 B to KiB",
+      "input": {
+        "fn": "convertStorage",
+        "value": 100,
+        "from": "B",
+        "to": "KiB"
+      },
+      "expected": {
+        "result": 0.09765625
+      }
+    },
+    {
+      "name": "1 GB holds 5 MB files",
+      "input": {
+        "fn": "filesFit",
+        "capacity": 1,
+        "capacityUnit": "GB",
+        "fileSize": 5,
+        "fileUnit": "MB"
+      },
+      "expected": {
+        "count": 200
+      }
+    },
+    {
+      "name": "64 GB holds 4 MB files",
+      "input": {
+        "fn": "filesFit",
+        "capacity": 64,
+        "capacityUnit": "GB",
+        "fileSize": 4,
+        "fileUnit": "MB"
+      },
+      "expected": {
+        "count": 16000
+      }
+    },
+    {
+      "name": "1 TB holds 2 GB files",
+      "input": {
+        "fn": "filesFit",
+        "capacity": 1,
+        "capacityUnit": "TB",
+        "fileSize": 2,
+        "fileUnit": "GB"
+      },
+      "expected": {
+        "count": 500
+      }
+    },
+    {
+      "name": "500 MB holds 3 MB files",
+      "input": {
+        "fn": "filesFit",
+        "capacity": 500,
+        "capacityUnit": "MB",
+        "fileSize": 3,
+        "fileUnit": "MB"
+      },
+      "expected": {
+        "count": 166
+      }
+    },
+    {
+      "name": "1 MiB holds 1 MB files",
+      "input": {
+        "fn": "filesFit",
+        "capacity": 1,
+        "capacityUnit": "MiB",
+        "fileSize": 1,
+        "fileUnit": "MB"
+      },
+      "expected": {
+        "count": 1
+      }
+    },
+    {
+      "name": "10 GB holds 20 GB files",
+      "input": {
+        "fn": "filesFit",
+        "capacity": 10,
+        "capacityUnit": "GB",
+        "fileSize": 20,
+        "fileUnit": "GB"
+      },
+      "expected": {
+        "count": 0
+      }
+    }
+  ]
+}

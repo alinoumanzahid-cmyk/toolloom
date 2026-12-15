@@ -1,0 +1,61 @@
+{
+  "slug": "roi-calculator",
+  "name": "ROI Calculator",
+  "category": "calculators",
+  "title": "ROI Calculator - Return on Investment and Annual Rate",
+  "description": "Work out your return on investment as a percent, your net profit and the average yearly return from what you put in and what you got back. Free and private.",
+  "summary": "Enter what you invested and what it is worth now to see profit, return on investment and, if you add the years, the average yearly return.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the amount you invested.",
+    "Enter the final value, which is what you got back or what it is worth now.",
+    "Optionally enter how many years you held it.",
+    "Read the net profit, the ROI and the annualized return."
+  ],
+  "benefits": [
+    "Shows total ROI and the average yearly return, so you can compare investments held for different lengths of time.",
+    "Works for shares, property, business projects, marketing spend or anything with a cost and a result.",
+    "Clear messages for impossible numbers, such as a zero investment.",
+    "Private and instant: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "Investing 1,000 and ending with 1,500 is a profit of 500 and an ROI of 50%.",
+    "The same 50% gain over 3 years is about 14.47% a year, not 16.67%."
+  ],
+  "faq": [
+    {
+      "q": "How do I calculate ROI?",
+      "a": "Subtract the amount invested from the final value, divide by the amount invested and multiply by 100. For 1,000 turning into 1,500, ROI is (1,500 - 1,000) / 1,000 = 50%."
+    },
+    {
+      "q": "What is annualized ROI?",
+      "a": "It is the steady yearly rate that would grow your investment to the final value over the years you held it. It lets you compare a 3 year investment fairly with a 1 year one."
+    },
+    {
+      "q": "Why is the annualized return not just ROI divided by years?",
+      "a": "Returns compound, so each year builds on the last. Dividing by the years ignores that and overstates the yearly rate."
+    },
+    {
+      "q": "Does ROI include fees and taxes?",
+      "a": "Only if you include them. Add fees to the amount invested, or take them off the final value, to see your real return."
+    },
+    {
+      "q": "Can ROI be negative?",
+      "a": "Yes. If the final value is lower than what you invested, ROI is negative and shows your percentage loss."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator for your own numbers. Past returns do not predict future results."
+    }
+  ],
+  "related": [
+    "percentage-calculator",
+    "profit-margin-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

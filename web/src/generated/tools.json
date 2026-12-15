@@ -297,6 +297,66 @@
     ]
   },
   {
+    "slug": "fuel-cost-calculator",
+    "name": "Fuel Cost Calculator",
+    "category": "calculators",
+    "title": "Fuel Cost Calculator - Trip Cost, MPG and L/100 km",
+    "description": "Estimate the fuel and cost of a trip from the distance, your car's fuel economy and the fuel price. Supports miles, km, US and UK MPG and L/100 km.",
+    "summary": "Enter the trip distance, your fuel economy and the price of fuel to see how much fuel you need and what the trip will cost.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the distance and choose miles or kilometres.",
+      "Enter your fuel economy and choose its unit: L/100 km, km per litre, US MPG or UK MPG.",
+      "Enter the fuel price and choose per litre, per US gallon or per UK gallon.",
+      "Read the fuel needed, the total cost and the cost per mile or kilometre."
+    ],
+    "benefits": [
+      "Handles every common fuel economy unit, including US and UK MPG, which are not the same.",
+      "Mix units freely, for example kilometres driven with a price per gallon.",
+      "Shows the cost per mile or kilometre, which is handy for comparing cars or sharing costs.",
+      "Private and instant: nothing leaves your browser."
+    ],
+    "examples": [
+      "300 km at 7.5 L/100 km needs 22.5 litres, which costs 33.75 at 1.50 a litre.",
+      "A UK gallon is bigger than a US gallon, so 40 UK MPG is about 33.3 US MPG."
+    ],
+    "faq": [
+      {
+        "q": "How do I calculate fuel cost for a trip?",
+        "a": "Work out the fuel used from the distance and the fuel economy, then multiply by the price. At 7.5 L/100 km, 300 km uses 300 x 7.5 / 100 = 22.5 litres."
+      },
+      {
+        "q": "What is the difference between US and UK MPG?",
+        "a": "A UK (imperial) gallon is about 20% bigger than a US gallon, so the same car shows a higher UK MPG figure. Choose the unit your car reports."
+      },
+      {
+        "q": "How do I convert MPG to L/100 km?",
+        "a": "Divide 235.21 by the US MPG, or 282.48 by the UK MPG. For example, 30 US MPG is about 7.84 L/100 km."
+      },
+      {
+        "q": "Is the estimate exact?",
+        "a": "It is an estimate. Real fuel use changes with speed, traffic, weather, load and driving style."
+      },
+      {
+        "q": "Can I use it for a round trip?",
+        "a": "Yes. Enter the total distance for both ways."
+      },
+      {
+        "q": "Is my data stored?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "image-compressor",
     "name": "Image Compressor",
     "category": "images",
@@ -708,6 +768,127 @@
     "related": [
       "discount-calculator",
       "percentage-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "roi-calculator",
+    "name": "ROI Calculator",
+    "category": "calculators",
+    "title": "ROI Calculator - Return on Investment and Annual Rate",
+    "description": "Work out your return on investment as a percent, your net profit and the average yearly return from what you put in and what you got back. Free and private.",
+    "summary": "Enter what you invested and what it is worth now to see profit, return on investment and, if you add the years, the average yearly return.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the amount you invested.",
+      "Enter the final value, which is what you got back or what it is worth now.",
+      "Optionally enter how many years you held it.",
+      "Read the net profit, the ROI and the annualized return."
+    ],
+    "benefits": [
+      "Shows total ROI and the average yearly return, so you can compare investments held for different lengths of time.",
+      "Works for shares, property, business projects, marketing spend or anything with a cost and a result.",
+      "Clear messages for impossible numbers, such as a zero investment.",
+      "Private and instant: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "Investing 1,000 and ending with 1,500 is a profit of 500 and an ROI of 50%.",
+      "The same 50% gain over 3 years is about 14.47% a year, not 16.67%."
+    ],
+    "faq": [
+      {
+        "q": "How do I calculate ROI?",
+        "a": "Subtract the amount invested from the final value, divide by the amount invested and multiply by 100. For 1,000 turning into 1,500, ROI is (1,500 - 1,000) / 1,000 = 50%."
+      },
+      {
+        "q": "What is annualized ROI?",
+        "a": "It is the steady yearly rate that would grow your investment to the final value over the years you held it. It lets you compare a 3 year investment fairly with a 1 year one."
+      },
+      {
+        "q": "Why is the annualized return not just ROI divided by years?",
+        "a": "Returns compound, so each year builds on the last. Dividing by the years ignores that and overstates the yearly rate."
+      },
+      {
+        "q": "Does ROI include fees and taxes?",
+        "a": "Only if you include them. Add fees to the amount invested, or take them off the final value, to see your real return."
+      },
+      {
+        "q": "Can ROI be negative?",
+        "a": "Yes. If the final value is lower than what you invested, ROI is negative and shows your percentage loss."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator for your own numbers. Past returns do not predict future results."
+      }
+    ],
+    "related": [
+      "percentage-calculator",
+      "profit-margin-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "storage-calculator",
+    "name": "Storage Calculator",
+    "category": "converters",
+    "title": "Storage Calculator - GB, MB, TB and How Many Files Fit",
+    "description": "Convert between KB, MB, GB, TB and KiB, MiB, GiB, TiB, and find out how many photos, songs or videos fit on a drive. Free and private.",
+    "summary": "Convert data sizes between decimal and binary units, and work out how many files of a given size fit in a given amount of storage.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "To convert, enter a size and choose the unit you have and the unit you want.",
+      "To plan storage, enter the capacity of the drive, phone or card.",
+      "Enter the typical size of one file, such as 5 MB for a photo.",
+      "Read how many files fit."
+    ],
+    "benefits": [
+      "Handles both decimal units (GB, used by drive makers) and binary units (GiB, used by many operating systems).",
+      "Explains why a 512 GB drive shows up as about 477 GiB on some computers.",
+      "Works out how many photos, songs or videos fit before you buy a card or a drive.",
+      "Private and instant: nothing leaves your browser."
+    ],
+    "examples": [
+      "512 GB is 476.837 GiB, which is why a new drive looks smaller than advertised.",
+      "A 64 GB card holds 12,800 photos of 5 MB each."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between GB and GiB?",
+        "a": "A gigabyte (GB) is 1,000,000,000 bytes. A gibibyte (GiB) is 1,073,741,824 bytes. Drive makers use GB, while some operating systems show GiB but label it GB, so the drive seems smaller."
+      },
+      {
+        "q": "Why does my new drive show less space than advertised?",
+        "a": "The maker counts 1 GB as 1,000,000,000 bytes, while your computer may count in 1,024 steps. 512 GB advertised appears as about 477 GiB. Formatting uses a little more."
+      },
+      {
+        "q": "How many photos fit on a 64 GB card?",
+        "a": "It depends on the photo size. At 5 MB each, a 64 GB card holds about 12,800 photos. Use the second calculator to try your own file size."
+      },
+      {
+        "q": "Is 1 KB 1,000 or 1,024 bytes?",
+        "a": "Both are used. Strictly, KB means 1,000 bytes and KiB means 1,024 bytes. This calculator lets you pick either."
+      },
+      {
+        "q": "Does the file count include space for the system?",
+        "a": "No. It uses the full capacity you enter. Leave some free space for the system and for future use."
+      },
+      {
+        "q": "Is my data stored?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "unit-converter"
     ],
     "platforms": [
       "web",

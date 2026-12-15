@@ -1,0 +1,60 @@
+{
+  "slug": "storage-calculator",
+  "name": "Storage Calculator",
+  "category": "converters",
+  "title": "Storage Calculator - GB, MB, TB and How Many Files Fit",
+  "description": "Convert between KB, MB, GB, TB and KiB, MiB, GiB, TiB, and find out how many photos, songs or videos fit on a drive. Free and private.",
+  "summary": "Convert data sizes between decimal and binary units, and work out how many files of a given size fit in a given amount of storage.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "To convert, enter a size and choose the unit you have and the unit you want.",
+    "To plan storage, enter the capacity of the drive, phone or card.",
+    "Enter the typical size of one file, such as 5 MB for a photo.",
+    "Read how many files fit."
+  ],
+  "benefits": [
+    "Handles both decimal units (GB, used by drive makers) and binary units (GiB, used by many operating systems).",
+    "Explains why a 512 GB drive shows up as about 477 GiB on some computers.",
+    "Works out how many photos, songs or videos fit before you buy a card or a drive.",
+    "Private and instant: nothing leaves your browser."
+  ],
+  "examples": [
+    "512 GB is 476.837 GiB, which is why a new drive looks smaller than advertised.",
+    "A 64 GB card holds 12,800 photos of 5 MB each."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between GB and GiB?",
+      "a": "A gigabyte (GB) is 1,000,000,000 bytes. A gibibyte (GiB) is 1,073,741,824 bytes. Drive makers use GB, while some operating systems show GiB but label it GB, so the drive seems smaller."
+    },
+    {
+      "q": "Why does my new drive show less space than advertised?",
+      "a": "The maker counts 1 GB as 1,000,000,000 bytes, while your computer may count in 1,024 steps. 512 GB advertised appears as about 477 GiB. Formatting uses a little more."
+    },
+    {
+      "q": "How many photos fit on a 64 GB card?",
+      "a": "It depends on the photo size. At 5 MB each, a 64 GB card holds about 12,800 photos. Use the second calculator to try your own file size."
+    },
+    {
+      "q": "Is 1 KB 1,000 or 1,024 bytes?",
+      "a": "Both are used. Strictly, KB means 1,000 bytes and KiB means 1,024 bytes. This calculator lets you pick either."
+    },
+    {
+      "q": "Does the file count include space for the system?",
+      "a": "No. It uses the full capacity you enter. Leave some free space for the system and for future use."
+    },
+    {
+      "q": "Is my data stored?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "unit-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}
