@@ -8,7 +8,7 @@ test('home lists tools and search filters them', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   const grid = page.locator('.search .card');
-  await expect(grid).toHaveCount(11);
+  await expect(grid).toHaveCount(14);
   await page.getByLabel('Search tools').fill('resiz');
   await expect(grid).toHaveCount(1);
   await page.getByLabel('Search tools').fill('zzz');
@@ -16,7 +16,7 @@ test('home lists tools and search filters them', async ({ page }) => {
   await expect(page.getByText('No tools match')).toBeVisible();
 });
 
-const SLUGS = ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator'];
+const SLUGS = ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator'];
 const WITH_RELATED = ['image-compressor', 'image-resizer', 'image-converter'];
 
 for (const slug of SLUGS) {

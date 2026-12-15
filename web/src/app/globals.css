@@ -148,3 +148,5 @@ figcaption { font-size: 0.82rem; color: var(--muted); text-align: center; margin
 .check { display: flex; align-items: center; gap: 8px; min-height: 32px; }
 .check input { width: 20px; height: 20px; }
 .pw-out { width: 100%; padding: 14px; font: 1.15rem ui-monospace, SFMono-Regular, Menlo, monospace; border: 1px solid var(--border); border-radius: 8px; background: #fff; margin: 8px 0; word-break: break-all; }
+.limit-line { font-weight: 600; margin: 12px 0; }
+.limit-line.over { color: #b42318; }

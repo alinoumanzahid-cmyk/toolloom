@@ -1,0 +1,229 @@
+{
+  "tool": "profit-margin-calculator",
+  "cases": [
+    {
+      "name": "cost 60 price 100",
+      "input": {
+        "fn": "profit",
+        "cost": 60,
+        "price": 100
+      },
+      "expected": {
+        "profit": 40.0,
+        "margin": 40.0,
+        "markup": 66.67
+      }
+    },
+    {
+      "name": "cost 100 price 100",
+      "input": {
+        "fn": "profit",
+        "cost": 100,
+        "price": 100
+      },
+      "expected": {
+        "profit": 0.0,
+        "margin": 0.0,
+        "markup": 0.0
+      }
+    },
+    {
+      "name": "cost 100 price 80",
+      "input": {
+        "fn": "profit",
+        "cost": 100,
+        "price": 80
+      },
+      "expected": {
+        "profit": -20.0,
+        "margin": -25.0,
+        "markup": -20.0
+      }
+    },
+    {
+      "name": "cost 0 price 50",
+      "input": {
+        "fn": "profit",
+        "cost": 0,
+        "price": 50
+      },
+      "expected": {
+        "profit": 50.0,
+        "margin": 100.0,
+        "markup": null
+      }
+    },
+    {
+      "name": "cost 50 price 0",
+      "input": {
+        "fn": "profit",
+        "cost": 50,
+        "price": 0
+      },
+      "expected": {
+        "profit": -50.0,
+        "margin": null,
+        "markup": -100.0
+      }
+    },
+    {
+      "name": "cost 19.99 price 29.99",
+      "input": {
+        "fn": "profit",
+        "cost": 19.99,
+        "price": 29.99
+      },
+      "expected": {
+        "profit": 10.0,
+        "margin": 33.34,
+        "markup": 50.03
+      }
+    },
+    {
+      "name": "cost 12.5 price 40",
+      "input": {
+        "fn": "profit",
+        "cost": 12.5,
+        "price": 40
+      },
+      "expected": {
+        "profit": 27.5,
+        "margin": 68.75,
+        "markup": 220.0
+      }
+    },
+    {
+      "name": "cost 3 price 3.33",
+      "input": {
+        "fn": "profit",
+        "cost": 3,
+        "price": 3.33
+      },
+      "expected": {
+        "profit": 0.33,
+        "margin": 9.91,
+        "markup": 11.0
+      }
+    },
+    {
+      "name": "price from margin cost 60 margin 40",
+      "input": {
+        "fn": "priceFromMargin",
+        "cost": 60,
+        "margin": 40
+      },
+      "expected": {
+        "price": 100.0,
+        "profit": 40.0
+      }
+    },
+    {
+      "name": "price from margin cost 100 margin 0",
+      "input": {
+        "fn": "priceFromMargin",
+        "cost": 100,
+        "margin": 0
+      },
+      "expected": {
+        "price": 100.0,
+        "profit": 0.0
+      }
+    },
+    {
+      "name": "price from margin cost 80 margin 25",
+      "input": {
+        "fn": "priceFromMargin",
+        "cost": 80,
+        "margin": 25
+      },
+      "expected": {
+        "price": 106.67,
+        "profit": 26.67
+      }
+    },
+    {
+      "name": "price from margin cost 19.99 margin 35",
+      "input": {
+        "fn": "priceFromMargin",
+        "cost": 19.99,
+        "margin": 35
+      },
+      "expected": {
+        "price": 30.75,
+        "profit": 10.76
+      }
+    },
+    {
+      "name": "price from margin cost 50 margin 99.5",
+      "input": {
+        "fn": "priceFromMargin",
+        "cost": 50,
+        "margin": 99.5
+      },
+      "expected": {
+        "price": 10000.0,
+        "profit": 9950.0
+      }
+    },
+    {
+      "name": "price from markup cost 60 markup 50",
+      "input": {
+        "fn": "priceFromMarkup",
+        "cost": 60,
+        "markup": 50
+      },
+      "expected": {
+        "price": 90.0,
+        "profit": 30.0
+      }
+    },
+    {
+      "name": "price from markup cost 100 markup 0",
+      "input": {
+        "fn": "priceFromMarkup",
+        "cost": 100,
+        "markup": 0
+      },
+      "expected": {
+        "price": 100.0,
+        "profit": 0.0
+      }
+    },
+    {
+      "name": "price from markup cost 80 markup 25",
+      "input": {
+        "fn": "priceFromMarkup",
+        "cost": 80,
+        "markup": 25
+      },
+      "expected": {
+        "price": 100.0,
+        "profit": 20.0
+      }
+    },
+    {
+      "name": "price from markup cost 19.99 markup 35",
+      "input": {
+        "fn": "priceFromMarkup",
+        "cost": 19.99,
+        "markup": 35
+      },
+      "expected": {
+        "price": 26.99,
+        "profit": 7.0
+      }
+    },
+    {
+      "name": "price from markup cost 25 markup 200",
+      "input": {
+        "fn": "priceFromMarkup",
+        "cost": 25,
+        "markup": 200
+      },
+      "expected": {
+        "price": 75.0,
+        "profit": 50.0
+      }
+    }
+  ]
+}

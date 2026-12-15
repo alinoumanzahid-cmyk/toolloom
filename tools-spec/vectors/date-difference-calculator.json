@@ -1,0 +1,214 @@
+{
+  "tool": "date-difference-calculator",
+  "cases": [
+    {
+      "name": "2000-01-15 to 2026-12-15",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2000-01-15",
+        "to": "2026-12-15"
+      },
+      "expected": {
+        "years": 26,
+        "months": 11,
+        "days": 0,
+        "totalMonths": 323,
+        "totalDays": 9831,
+        "totalWeeks": 1404,
+        "remainderDays": 3,
+        "weekdays": 7021,
+        "swapped": false
+      }
+    },
+    {
+      "name": "2026-12-15 to 2000-01-15",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2026-12-15",
+        "to": "2000-01-15"
+      },
+      "expected": {
+        "years": 26,
+        "months": 11,
+        "days": 0,
+        "totalMonths": 323,
+        "totalDays": 9831,
+        "totalWeeks": 1404,
+        "remainderDays": 3,
+        "weekdays": 7021,
+        "swapped": true
+      }
+    },
+    {
+      "name": "2024-01-31 to 2024-03-01",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2024-01-31",
+        "to": "2024-03-01"
+      },
+      "expected": {
+        "years": 0,
+        "months": 1,
+        "days": 1,
+        "totalMonths": 1,
+        "totalDays": 30,
+        "totalWeeks": 4,
+        "remainderDays": 2,
+        "weekdays": 22,
+        "swapped": false
+      }
+    },
+    {
+      "name": "2024-02-29 to 2025-02-28",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2024-02-29",
+        "to": "2025-02-28"
+      },
+      "expected": {
+        "years": 1,
+        "months": 0,
+        "days": 0,
+        "totalMonths": 12,
+        "totalDays": 365,
+        "totalWeeks": 52,
+        "remainderDays": 1,
+        "weekdays": 261,
+        "swapped": false
+      }
+    },
+    {
+      "name": "2026-01-01 to 2026-01-01",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2026-01-01",
+        "to": "2026-01-01"
+      },
+      "expected": {
+        "years": 0,
+        "months": 0,
+        "days": 0,
+        "totalMonths": 0,
+        "totalDays": 0,
+        "totalWeeks": 0,
+        "remainderDays": 0,
+        "weekdays": 0,
+        "swapped": false
+      }
+    },
+    {
+      "name": "2026-12-14 to 2026-12-15",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2026-12-14",
+        "to": "2026-12-15"
+      },
+      "expected": {
+        "years": 0,
+        "months": 0,
+        "days": 1,
+        "totalMonths": 0,
+        "totalDays": 1,
+        "totalWeeks": 0,
+        "remainderDays": 1,
+        "weekdays": 1,
+        "swapped": false
+      }
+    },
+    {
+      "name": "2020-02-29 to 2024-02-29",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2020-02-29",
+        "to": "2024-02-29"
+      },
+      "expected": {
+        "years": 4,
+        "months": 0,
+        "days": 0,
+        "totalMonths": 48,
+        "totalDays": 1461,
+        "totalWeeks": 208,
+        "remainderDays": 5,
+        "weekdays": 1043,
+        "swapped": false
+      }
+    },
+    {
+      "name": "2026-12-01 to 2027-01-31",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2026-12-01",
+        "to": "2027-01-31"
+      },
+      "expected": {
+        "years": 0,
+        "months": 1,
+        "days": 30,
+        "totalMonths": 1,
+        "totalDays": 61,
+        "totalWeeks": 8,
+        "remainderDays": 5,
+        "weekdays": 44,
+        "swapped": false
+      }
+    },
+    {
+      "name": "2025-03-31 to 2025-04-30",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2025-03-31",
+        "to": "2025-04-30"
+      },
+      "expected": {
+        "years": 0,
+        "months": 1,
+        "days": 0,
+        "totalMonths": 1,
+        "totalDays": 30,
+        "totalWeeks": 4,
+        "remainderDays": 2,
+        "weekdays": 22,
+        "swapped": false
+      }
+    },
+    {
+      "name": "1999-12-31 to 2000-01-01",
+      "input": {
+        "fn": "dateDifference",
+        "from": "1999-12-31",
+        "to": "2000-01-01"
+      },
+      "expected": {
+        "years": 0,
+        "months": 0,
+        "days": 1,
+        "totalMonths": 0,
+        "totalDays": 1,
+        "totalWeeks": 0,
+        "remainderDays": 1,
+        "weekdays": 1,
+        "swapped": false
+      }
+    },
+    {
+      "name": "2026-05-04 to 2026-05-18",
+      "input": {
+        "fn": "dateDifference",
+        "from": "2026-05-04",
+        "to": "2026-05-18"
+      },
+      "expected": {
+        "years": 0,
+        "months": 0,
+        "days": 14,
+        "totalMonths": 0,
+        "totalDays": 14,
+        "totalWeeks": 2,
+        "remainderDays": 0,
+        "weekdays": 10,
+        "swapped": false
+      }
+    }
+  ]
+}

@@ -118,6 +118,126 @@
     ]
   },
   {
+    "slug": "character-counter",
+    "name": "Character Counter",
+    "category": "text",
+    "title": "Character Counter - Count Characters and Check Limits",
+    "description": "Count characters with and without spaces, and see how many you have left for X posts, SMS, meta titles and descriptions. Free and private.",
+    "summary": "Count the characters in your text and see how many are left for common limits such as a post, a text message or a search result description.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type or paste your text into the box.",
+      "Read the character counts: with spaces, without spaces, letters, digits and more.",
+      "Choose a limit, such as 280 for a short post or 160 for a meta description.",
+      "The counter shows how many characters are left, or how many you are over."
+    ],
+    "benefits": [
+      "Live counts for characters with and without spaces, letters, digits, spaces, punctuation and lines.",
+      "Ready-made limits for posts, text messages, search titles and descriptions, or set your own.",
+      "Counts emoji and accented letters as single characters, the way most platforms do.",
+      "Private and instant: your text never leaves your browser."
+    ],
+    "examples": [
+      "The sentence Hello, world! has 13 characters, 12 without the space, and 2 of them are punctuation.",
+      "A 281 character post is 1 over a 280 character limit."
+    ],
+    "faq": [
+      {
+        "q": "Do spaces count as characters?",
+        "a": "Yes, spaces are characters. The counter shows the total with spaces and the total without, so you can use whichever your platform needs."
+      },
+      {
+        "q": "How are emoji counted?",
+        "a": "Each emoji is counted as one character here. Some platforms count certain emoji as two, so leave a little room if you are close to a limit."
+      },
+      {
+        "q": "What is a good length for a meta description?",
+        "a": "Search engines usually show about 150 to 160 characters, and longer descriptions are cut off. A title of about 50 to 60 characters displays in full."
+      },
+      {
+        "q": "What is the limit for a text message?",
+        "a": "A single SMS holds 160 characters using the basic alphabet. Longer messages are split, and messages with emoji or some non-Latin letters have a shorter limit."
+      },
+      {
+        "q": "How is this different from the Word Counter?",
+        "a": "The Word Counter focuses on words, sentences and reading time. This tool focuses on exact character counts and limits."
+      },
+      {
+        "q": "Is my text saved or sent anywhere?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "date-difference-calculator",
+    "name": "Date Difference Calculator",
+    "category": "dates",
+    "title": "Date Difference Calculator - Days Between Two Dates",
+    "description": "Find how many years, months, weeks and days there are between two dates, plus the number of weekdays. Free, accurate and private.",
+    "summary": "Pick two dates to see the time between them in years, months and days, the total number of days and weeks, and how many are weekdays.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the start date.",
+      "Enter the end date. If it is earlier than the start, the dates are swapped for you.",
+      "Read the difference in years, months and days, and the totals.",
+      "Use the weekdays figure to estimate working days, then subtract any public holidays."
+    ],
+    "benefits": [
+      "Shows the gap three ways: years, months and days, the total days, and weeks plus days.",
+      "Counts weekdays (Monday to Friday) for quick working-day estimates.",
+      "Handles leap years and month ends correctly, such as 31 January plus one month.",
+      "Private and instant: no sign-up, and nothing leaves your browser."
+    ],
+    "examples": [
+      "From 15 January 2000 to 15 December 2026 is 26 years, 11 months and 0 days, which is 9,831 days.",
+      "From 4 May 2026 to 18 May 2026 is 14 days, or exactly 2 weeks, with 10 weekdays."
+    ],
+    "faq": [
+      {
+        "q": "How are the years, months and days worked out?",
+        "a": "The calculator adds whole months to the start date for as long as the result does not pass the end date, then counts the leftover days. When a month is too short, the date moves to the last day of that month."
+      },
+      {
+        "q": "Is the end date included in the count?",
+        "a": "No. The result is the time from the start date up to the end date, so 1 January to 2 January is 1 day. Add one day if you want both dates counted."
+      },
+      {
+        "q": "What does the weekdays figure mean?",
+        "a": "It is the number of Mondays to Fridays from the start date up to, but not including, the end date. It does not know about public holidays."
+      },
+      {
+        "q": "Why does the order of the dates not matter?",
+        "a": "If the end date is earlier than the start date, the calculator swaps them and tells you, so the result is never negative."
+      },
+      {
+        "q": "Does it use time zones?",
+        "a": "No. It works with plain calendar dates, so the result is the same wherever you are."
+      },
+      {
+        "q": "Is my data stored?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "age-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "discount-calculator",
     "name": "Discount Calculator",
     "category": "calculators",
@@ -528,6 +648,67 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "profit-margin-calculator",
+    "name": "Profit Margin Calculator",
+    "category": "calculators",
+    "title": "Profit Margin Calculator - Margin, Markup and Price",
+    "description": "Work out profit, margin and markup from cost and price, or find the selling price you need for a target margin or markup. Free and private.",
+    "summary": "Enter what something costs and what it sells for to see profit, margin and markup, or set a target margin or markup to find the price.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "To check a price, enter the cost and the selling price.",
+      "Read the profit, the profit margin and the markup.",
+      "To set a price, enter the cost and choose a target margin or a target markup.",
+      "Read the selling price you need and the profit it gives."
+    ],
+    "benefits": [
+      "Shows margin and markup side by side, so you never mix the two up.",
+      "Works both ways: from price to profit, or from target margin or markup to price.",
+      "Works in any currency, with clear messages when a number is not possible.",
+      "Private and instant: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "Cost 60 and price 100 gives a profit of 40, a margin of 40% and a markup of 66.67%.",
+      "To earn a 40% margin on a cost of 60, sell at 100. A 40% markup would be only 84."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between margin and markup?",
+        "a": "Margin is profit as a percent of the selling price. Markup is profit as a percent of the cost. For the same sale, markup is always the bigger number, unless the profit is zero."
+      },
+      {
+        "q": "How do I calculate profit margin?",
+        "a": "Subtract the cost from the price, divide by the price and multiply by 100. For a price of 100 and a cost of 60, the margin is (100 - 60) / 100 = 40%."
+      },
+      {
+        "q": "How do I find the price for a target margin?",
+        "a": "Divide the cost by 1 minus the margin as a decimal. With a cost of 60 and a 40% margin, the price is 60 / 0.6 = 100."
+      },
+      {
+        "q": "Why can the margin not be 100% or more?",
+        "a": "A 100% margin would mean the cost is zero, so the price would be unlimited. Margins must be below 100%."
+      },
+      {
+        "q": "Does this include taxes, shipping or fees?",
+        "a": "No. Add those to the cost first if you want them reflected, so the result shows your true profit."
+      },
+      {
+        "q": "Is my data stored?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "discount-calculator",
+      "percentage-calculator"
+    ],
     "platforms": [
       "web",
       "android",

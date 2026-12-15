@@ -1,0 +1,60 @@
+{
+  "slug": "character-counter",
+  "name": "Character Counter",
+  "category": "text",
+  "title": "Character Counter - Count Characters and Check Limits",
+  "description": "Count characters with and without spaces, and see how many you have left for X posts, SMS, meta titles and descriptions. Free and private.",
+  "summary": "Count the characters in your text and see how many are left for common limits such as a post, a text message or a search result description.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type or paste your text into the box.",
+    "Read the character counts: with spaces, without spaces, letters, digits and more.",
+    "Choose a limit, such as 280 for a short post or 160 for a meta description.",
+    "The counter shows how many characters are left, or how many you are over."
+  ],
+  "benefits": [
+    "Live counts for characters with and without spaces, letters, digits, spaces, punctuation and lines.",
+    "Ready-made limits for posts, text messages, search titles and descriptions, or set your own.",
+    "Counts emoji and accented letters as single characters, the way most platforms do.",
+    "Private and instant: your text never leaves your browser."
+  ],
+  "examples": [
+    "The sentence Hello, world! has 13 characters, 12 without the space, and 2 of them are punctuation.",
+    "A 281 character post is 1 over a 280 character limit."
+  ],
+  "faq": [
+    {
+      "q": "Do spaces count as characters?",
+      "a": "Yes, spaces are characters. The counter shows the total with spaces and the total without, so you can use whichever your platform needs."
+    },
+    {
+      "q": "How are emoji counted?",
+      "a": "Each emoji is counted as one character here. Some platforms count certain emoji as two, so leave a little room if you are close to a limit."
+    },
+    {
+      "q": "What is a good length for a meta description?",
+      "a": "Search engines usually show about 150 to 160 characters, and longer descriptions are cut off. A title of about 50 to 60 characters displays in full."
+    },
+    {
+      "q": "What is the limit for a text message?",
+      "a": "A single SMS holds 160 characters using the basic alphabet. Longer messages are split, and messages with emoji or some non-Latin letters have a shorter limit."
+    },
+    {
+      "q": "How is this different from the Word Counter?",
+      "a": "The Word Counter focuses on words, sentences and reading time. This tool focuses on exact character counts and limits."
+    },
+    {
+      "q": "Is my text saved or sent anywhere?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "word-counter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

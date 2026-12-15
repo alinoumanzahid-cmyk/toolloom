@@ -1,0 +1,60 @@
+{
+  "slug": "date-difference-calculator",
+  "name": "Date Difference Calculator",
+  "category": "dates",
+  "title": "Date Difference Calculator - Days Between Two Dates",
+  "description": "Find how many years, months, weeks and days there are between two dates, plus the number of weekdays. Free, accurate and private.",
+  "summary": "Pick two dates to see the time between them in years, months and days, the total number of days and weeks, and how many are weekdays.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the start date.",
+    "Enter the end date. If it is earlier than the start, the dates are swapped for you.",
+    "Read the difference in years, months and days, and the totals.",
+    "Use the weekdays figure to estimate working days, then subtract any public holidays."
+  ],
+  "benefits": [
+    "Shows the gap three ways: years, months and days, the total days, and weeks plus days.",
+    "Counts weekdays (Monday to Friday) for quick working-day estimates.",
+    "Handles leap years and month ends correctly, such as 31 January plus one month.",
+    "Private and instant: no sign-up, and nothing leaves your browser."
+  ],
+  "examples": [
+    "From 15 January 2000 to 15 December 2026 is 26 years, 11 months and 0 days, which is 9,831 days.",
+    "From 4 May 2026 to 18 May 2026 is 14 days, or exactly 2 weeks, with 10 weekdays."
+  ],
+  "faq": [
+    {
+      "q": "How are the years, months and days worked out?",
+      "a": "The calculator adds whole months to the start date for as long as the result does not pass the end date, then counts the leftover days. When a month is too short, the date moves to the last day of that month."
+    },
+    {
+      "q": "Is the end date included in the count?",
+      "a": "No. The result is the time from the start date up to the end date, so 1 January to 2 January is 1 day. Add one day if you want both dates counted."
+    },
+    {
+      "q": "What does the weekdays figure mean?",
+      "a": "It is the number of Mondays to Fridays from the start date up to, but not including, the end date. It does not know about public holidays."
+    },
+    {
+      "q": "Why does the order of the dates not matter?",
+      "a": "If the end date is earlier than the start date, the calculator swaps them and tells you, so the result is never negative."
+    },
+    {
+      "q": "Does it use time zones?",
+      "a": "No. It works with plain calendar dates, so the result is the same wherever you are."
+    },
+    {
+      "q": "Is my data stored?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "age-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

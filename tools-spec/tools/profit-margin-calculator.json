@@ -1,0 +1,61 @@
+{
+  "slug": "profit-margin-calculator",
+  "name": "Profit Margin Calculator",
+  "category": "calculators",
+  "title": "Profit Margin Calculator - Margin, Markup and Price",
+  "description": "Work out profit, margin and markup from cost and price, or find the selling price you need for a target margin or markup. Free and private.",
+  "summary": "Enter what something costs and what it sells for to see profit, margin and markup, or set a target margin or markup to find the price.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "To check a price, enter the cost and the selling price.",
+    "Read the profit, the profit margin and the markup.",
+    "To set a price, enter the cost and choose a target margin or a target markup.",
+    "Read the selling price you need and the profit it gives."
+  ],
+  "benefits": [
+    "Shows margin and markup side by side, so you never mix the two up.",
+    "Works both ways: from price to profit, or from target margin or markup to price.",
+    "Works in any currency, with clear messages when a number is not possible.",
+    "Private and instant: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "Cost 60 and price 100 gives a profit of 40, a margin of 40% and a markup of 66.67%.",
+    "To earn a 40% margin on a cost of 60, sell at 100. A 40% markup would be only 84."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between margin and markup?",
+      "a": "Margin is profit as a percent of the selling price. Markup is profit as a percent of the cost. For the same sale, markup is always the bigger number, unless the profit is zero."
+    },
+    {
+      "q": "How do I calculate profit margin?",
+      "a": "Subtract the cost from the price, divide by the price and multiply by 100. For a price of 100 and a cost of 60, the margin is (100 - 60) / 100 = 40%."
+    },
+    {
+      "q": "How do I find the price for a target margin?",
+      "a": "Divide the cost by 1 minus the margin as a decimal. With a cost of 60 and a 40% margin, the price is 60 / 0.6 = 100."
+    },
+    {
+      "q": "Why can the margin not be 100% or more?",
+      "a": "A 100% margin would mean the cost is zero, so the price would be unlimited. Margins must be below 100%."
+    },
+    {
+      "q": "Does this include taxes, shipping or fees?",
+      "a": "No. Add those to the cost first if you want them reflected, so the result shows your true profit."
+    },
+    {
+      "q": "Is my data stored?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "discount-calculator",
+    "percentage-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

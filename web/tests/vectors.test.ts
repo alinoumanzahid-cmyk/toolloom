@@ -8,6 +8,9 @@ import { ageBetween, daysBetween, nextBirthday, parseDate, type YMD } from '@/li
 import { discount, findDiscountPercent } from '@/lib/finance/discount';
 import { loan } from '@/lib/finance/loan';
 import { countText } from '@/lib/text/count';
+import { dateDifference } from '@/lib/dates/diff';
+import { charStats, limitStatus } from '@/lib/text/chars';
+import { priceFromMargin, priceFromMarkup, profit } from '@/lib/finance/profit';
 import { convertUnit } from '@/lib/units/convert';
 import { convertCase, type CaseMode } from '@/lib/text/case';
 import { buildCharset, entropyBits, strengthLabel } from '@/lib/security/password';
@@ -51,12 +54,18 @@ function run(c: Case) {
     case 'buildCharset': return { text: buildCharset(c.input as unknown as Parameters<typeof buildCharset>[0]) };
     case 'entropyBits': return { bits: entropyBits(c.input.length as number, c.input.poolSize as number) };
     case 'strengthLabel': return { text: strengthLabel(c.input.bits as number) };
+    case 'dateDifference': return dateDifference(D(c.input.from), D(c.input.to));
+    case 'charStats': return charStats(c.input.text as string);
+    case 'limitStatus': return limitStatus(c.input.length as number, c.input.limit as number);
+    case 'profit': return profit(c.input.cost as number, c.input.price as number);
+    case 'priceFromMargin': return priceFromMargin(c.input.cost as number, c.input.margin as number);
+    case 'priceFromMarkup': return priceFromMarkup(c.input.cost as number, c.input.markup as number);
     case 'validateOutput': return { ok: validateOutput(i.width, i.height).ok };
     default: throw new Error(`unknown fn ${i.fn}`);
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

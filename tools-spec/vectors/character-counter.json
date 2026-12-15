@@ -1,0 +1,165 @@
+{
+  "tool": "character-counter",
+  "cases": [
+    {
+      "name": "stats ''",
+      "input": {
+        "fn": "charStats",
+        "text": ""
+      },
+      "expected": {
+        "characters": 0,
+        "charactersNoSpaces": 0,
+        "letters": 0,
+        "digits": 0,
+        "spaces": 0,
+        "punctuation": 0,
+        "lines": 0
+      }
+    },
+    {
+      "name": "stats 'Hello, world!'",
+      "input": {
+        "fn": "charStats",
+        "text": "Hello, world!"
+      },
+      "expected": {
+        "characters": 13,
+        "charactersNoSpaces": 12,
+        "letters": 10,
+        "digits": 0,
+        "spaces": 1,
+        "punctuation": 2,
+        "lines": 1
+      }
+    },
+    {
+      "name": "stats '  two  spaces '",
+      "input": {
+        "fn": "charStats",
+        "text": "  two  spaces "
+      },
+      "expected": {
+        "characters": 14,
+        "charactersNoSpaces": 9,
+        "letters": 9,
+        "digits": 0,
+        "spaces": 5,
+        "punctuation": 0,
+        "lines": 1
+      }
+    },
+    {
+      "name": "stats 'line one\\nline two\\n'",
+      "input": {
+        "fn": "charStats",
+        "text": "line one\nline two\n"
+      },
+      "expected": {
+        "characters": 18,
+        "charactersNoSpaces": 14,
+        "letters": 14,
+        "digits": 0,
+        "spaces": 2,
+        "punctuation": 0,
+        "lines": 3
+      }
+    },
+    {
+      "name": "stats 'Room 101: open 9-5.'",
+      "input": {
+        "fn": "charStats",
+        "text": "Room 101: open 9-5."
+      },
+      "expected": {
+        "characters": 19,
+        "charactersNoSpaces": 16,
+        "letters": 8,
+        "digits": 5,
+        "spaces": 3,
+        "punctuation": 3,
+        "lines": 1
+      }
+    },
+    {
+      "name": "stats 'héllo wörld 😀'",
+      "input": {
+        "fn": "charStats",
+        "text": "héllo wörld 😀"
+      },
+      "expected": {
+        "characters": 13,
+        "charactersNoSpaces": 11,
+        "letters": 10,
+        "digits": 0,
+        "spaces": 2,
+        "punctuation": 0,
+        "lines": 1
+      }
+    },
+    {
+      "name": "stats 'tab\\tseparated\\r\\nwindo'",
+      "input": {
+        "fn": "charStats",
+        "text": "tab\tseparated\r\nwindows line"
+      },
+      "expected": {
+        "characters": 27,
+        "charactersNoSpaces": 23,
+        "letters": 23,
+        "digits": 0,
+        "spaces": 2,
+        "punctuation": 0,
+        "lines": 2
+      }
+    },
+    {
+      "name": "limit 280/280",
+      "input": {
+        "fn": "limitStatus",
+        "length": 280,
+        "limit": 280
+      },
+      "expected": {
+        "remaining": 0,
+        "over": false
+      }
+    },
+    {
+      "name": "limit 281/280",
+      "input": {
+        "fn": "limitStatus",
+        "length": 281,
+        "limit": 280
+      },
+      "expected": {
+        "remaining": -1,
+        "over": true
+      }
+    },
+    {
+      "name": "limit 5/160",
+      "input": {
+        "fn": "limitStatus",
+        "length": 5,
+        "limit": 160
+      },
+      "expected": {
+        "remaining": 155,
+        "over": false
+      }
+    },
+    {
+      "name": "limit 0/60",
+      "input": {
+        "fn": "limitStatus",
+        "length": 0,
+        "limit": 60
+      },
+      "expected": {
+        "remaining": 60,
+        "over": false
+      }
+    }
+  ]
+}
