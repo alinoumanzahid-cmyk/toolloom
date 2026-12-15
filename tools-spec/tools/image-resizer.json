@@ -1,0 +1,59 @@
+{
+  "slug": "image-resizer",
+  "name": "Image Resizer",
+  "category": "images",
+  "title": "Image Resizer - Change Image Width and Height",
+  "description": "Resize JPG, PNG and WebP images online. Set exact pixels, a percentage or a preset size and download. Free, and your images stay on your device.",
+  "summary": "Set an exact size, scale by percentage or pick a preset. Resizing happens privately in your browser.",
+  "status": "published",
+  "howTo": [
+    "Add one or more images by dragging them in or clicking the upload area.",
+    "Choose a mode: exact pixels, percentage, or a preset such as 1080 x 1080 for a square social post.",
+    "Keep Maintain aspect ratio on to avoid stretching. Change the width and the height follows automatically.",
+    "Select an output format if you want one, check the preview and download your resized images."
+  ],
+  "benefits": [
+    "Private: nothing is uploaded, all resizing runs on your device.",
+    "Exact results: enter the pixel size a form, website or platform asks for.",
+    "Batch friendly: resize many images at once and download them together as a ZIP.",
+    "Free of watermarks, sign-ups and daily limits."
+  ],
+  "examples": [
+    "Resize a 4000 x 3000 photo to 1600 x 1200 for a blog post, or to 50% for a quick email attachment.",
+    "Use the 1080 x 1080 preset to prepare a square image for social media."
+  ],
+  "faq": [
+    {
+      "q": "Are my images uploaded to a server?",
+      "a": "No. Resizing happens in your browser. Your images never leave your device."
+    },
+    {
+      "q": "What does maintain aspect ratio mean?",
+      "a": "It keeps the original width-to-height proportion so the picture is not stretched or squashed. When it is on, changing one dimension updates the other."
+    },
+    {
+      "q": "Will resizing reduce image quality?",
+      "a": "Making an image smaller keeps it sharp. Making it larger than the original cannot add detail, so enlarged images may look soft."
+    },
+    {
+      "q": "Which output formats are available?",
+      "a": "JPG, PNG and WebP. Some browsers cannot save WebP; in that case the tool tells you and uses PNG instead."
+    },
+    {
+      "q": "What happens to transparent PNG backgrounds?",
+      "a": "Transparency is kept for PNG and WebP. JPG does not support transparency, so transparent areas become white."
+    },
+    {
+      "q": "How large can the output be?",
+      "a": "Output is limited to 16,000 pixels per side and 100 megapixels in total, to keep your browser stable."
+    }
+  ],
+  "related": [
+    "image-compressor"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

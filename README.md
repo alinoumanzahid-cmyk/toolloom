@@ -3,13 +3,13 @@
 Ad-supported utility tools. Web first (Next.js on Vercel, AdSense), Android/iOS (Flutter, AdMob) later.
 
 ## Status
-M0 Foundation: done (see `docs/roadmap.md`). Next: M1 web shell.
+M0 foundation, M1 website foundation and M2 first two tools (Image Compressor, Image Resizer) are built and tested locally. Next: M3 SEO and launch (needs the domain name, brand name and your approval to deploy). See `docs/roadmap.md`.
 
 ## Layout
 - `docs/` architecture, ADRs, tool spec, roadmap, changelog
 - `tools-spec/` tool metadata + shared test vectors (single source of truth for web and, later, mobile)
 - `scripts/` repo tooling (no dependencies)
-- `web/` Next.js site (added in M1)
+- `web/` Next.js site
 - `mobile/` Flutter app (added at M5)
 
 ## Commands
@@ -17,3 +17,12 @@ M0 Foundation: done (see `docs/roadmap.md`). Next: M1 web shell.
 npm run spec:validate   # validate every tool spec and its test vectors
 npm test                # run tooling tests
 ```
+
+Website (inside `web/`, run `npm install` once):
+```bash
+npm run dev         # local site at http://localhost:3000
+npm run lint && npm run typecheck && npm test   # checks and unit tests
+npm run e2e         # browser tests (builds the site, uses installed Google Chrome)
+npm run build       # production build
+```
+Set `NEXT_PUBLIC_SITE_URL` to the real domain before deploying (see `web/.env.example`).

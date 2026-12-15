@@ -1,0 +1,49 @@
+import { expect, test } from '@playwright/test';
+
+test.beforeEach(({ page }) => {
+  page.on('pageerror', (e) => { throw e; });
+});
+
+test('home lists tools and search filters them', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  const grid = page.locator('.search .card');
+  await expect(grid).toHaveCount(2);
+  await page.getByLabel('Search tools').fill('resiz');
+  await expect(grid).toHaveCount(1);
+  await page.getByLabel('Search tools').fill('zzz');
+  await expect(grid).toHaveCount(0);
+  await expect(page.getByText('No tools match')).toBeVisible();
+});
+
+for (const slug of ['image-compressor', 'image-resizer']) {
+  test(`${slug}: SEO basics`, async ({ page, request }) => {
+    await page.goto(`/${slug}`);
+    await expect(page.locator('h1')).toHaveCount(1);
+    expect(await page.title()).toMatch(/\S/);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /.{70,}/);
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', new RegExp(`/${slug}$`));
+    await expect(page.locator('meta[property="og:title"]')).toHaveCount(1);
+    const ld = await page.locator('script[type="application/ld+json"]').first().textContent();
+    const graph = JSON.parse(ld!);
+    expect(graph.map((g: { '@type': string }) => g['@type'])).toEqual(['WebApplication', 'BreadcrumbList', 'FAQPage']);
+    await expect(page.getByRole('navigation', { name: 'Breadcrumb' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Related tools' })).toBeVisible();
+    const sitemap = await (await request.get('/sitemap.xml')).text();
+    expect(sitemap).toContain(`/${slug}`);
+    expect(await (await request.get('/robots.txt')).text()).toContain('Sitemap:');
+  });
+
+  test(`${slug}: no horizontal scroll`, async ({ page }) => {
+    await page.goto(`/${slug}`);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    expect(overflow).toBe(false);
+  });
+}
+
+test('security headers are sent', async ({ request }) => {
+  const r = await request.get('/');
+  expect(r.headers()['content-security-policy']).toContain("frame-ancestors 'none'");
+  expect(r.headers()['x-content-type-options']).toBe('nosniff');
+  expect(r.headers()['strict-transport-security']).toBeTruthy();
+});

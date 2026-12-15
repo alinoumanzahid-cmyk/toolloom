@@ -1,0 +1,59 @@
+{
+  "slug": "image-compressor",
+  "name": "Image Compressor",
+  "category": "images",
+  "title": "Image Compressor - Reduce JPG, PNG and WebP Size",
+  "description": "Compress JPG, PNG and WebP images online for free. Choose the quality, see the size saved and download. Your photos never leave your device.",
+  "summary": "Make photos and graphics smaller without uploading them anywhere. Everything runs inside your browser.",
+  "status": "published",
+  "howTo": [
+    "Drag your images onto the upload area, or click it to choose files. You can add several at once.",
+    "Pick an output format and move the quality slider. Lower quality gives a smaller file.",
+    "Compare the original and compressed previews and check the size saved next to each image.",
+    "Download one image, or choose Download all to get every compressed image in a single ZIP file."
+  ],
+  "benefits": [
+    "Private: images are processed on your device and are never sent to a server.",
+    "Faster pages and emails: smaller images load quicker and fit under attachment limits.",
+    "Full control: adjust quality yourself and see the exact result before you download.",
+    "No sign-up, no watermark and no limit on the number of images."
+  ],
+  "examples": [
+    "A 4.2 MB phone photo saved as WebP at 75% quality is typically well under 1 MB, with no visible difference at normal viewing size.",
+    "A 2 MB JPG for a website banner can often be reduced by 60-80% at quality 70-80."
+  ],
+  "faq": [
+    {
+      "q": "Are my images uploaded to a server?",
+      "a": "No. Compression happens in your browser using your own device. The images are never sent anywhere, so private photos stay private."
+    },
+    {
+      "q": "Which file types are supported?",
+      "a": "JPG, JPEG, PNG and WebP. Other types, such as GIF or HEIC, are not supported and will be skipped with a message."
+    },
+    {
+      "q": "Why did my PNG not get much smaller?",
+      "a": "PNG is a lossless format, so the quality slider has no effect on it. To shrink a PNG, choose WebP or JPG as the output format. If the result would be larger than the original, the tool keeps the original file size and tells you."
+    },
+    {
+      "q": "What quality setting should I use?",
+      "a": "Between 70 and 85 is a good starting point for photos. Go lower for thumbnails and higher for images you plan to edit again."
+    },
+    {
+      "q": "Does compression reduce image dimensions?",
+      "a": "No. Width and height stay the same. To change dimensions, use the Image Resizer."
+    },
+    {
+      "q": "Is there a limit on file size?",
+      "a": "Files up to 50 MB each are accepted. Very large images may be slow on older phones because your device does the work."
+    }
+  ],
+  "related": [
+    "image-resizer"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

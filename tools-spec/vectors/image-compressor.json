@@ -1,0 +1,103 @@
+{
+  "tool": "image-compressor",
+  "cases": [
+    {
+      "name": "formatBytes zero",
+      "input": {
+        "fn": "formatBytes",
+        "bytes": 0
+      },
+      "expected": {
+        "text": "0 B"
+      }
+    },
+    {
+      "name": "formatBytes kilobytes",
+      "input": {
+        "fn": "formatBytes",
+        "bytes": 1536
+      },
+      "expected": {
+        "text": "1.5 KB"
+      }
+    },
+    {
+      "name": "formatBytes megabytes",
+      "input": {
+        "fn": "formatBytes",
+        "bytes": 4404019
+      },
+      "expected": {
+        "text": "4.2 MB"
+      }
+    },
+    {
+      "name": "savedPercent half",
+      "input": {
+        "fn": "savedPercent",
+        "original": 1000,
+        "compressed": 500
+      },
+      "expected": {
+        "percent": 50
+      }
+    },
+    {
+      "name": "savedPercent rounds",
+      "input": {
+        "fn": "savedPercent",
+        "original": 3000,
+        "compressed": 1000
+      },
+      "expected": {
+        "percent": 67
+      }
+    },
+    {
+      "name": "savedPercent larger result is zero",
+      "input": {
+        "fn": "savedPercent",
+        "original": 1000,
+        "compressed": 1200
+      },
+      "expected": {
+        "percent": 0
+      }
+    },
+    {
+      "name": "savedPercent zero original",
+      "input": {
+        "fn": "savedPercent",
+        "original": 0,
+        "compressed": 0
+      },
+      "expected": {
+        "percent": 0
+      }
+    },
+    {
+      "name": "outputName webp",
+      "input": {
+        "fn": "outputName",
+        "name": "My Photo.jpg",
+        "mime": "image/webp",
+        "suffix": "-compressed"
+      },
+      "expected": {
+        "text": "My Photo-compressed.webp"
+      }
+    },
+    {
+      "name": "outputName jpeg no extension",
+      "input": {
+        "fn": "outputName",
+        "name": "photo",
+        "mime": "image/jpeg",
+        "suffix": "-compressed"
+      },
+      "expected": {
+        "text": "photo-compressed.jpg"
+      }
+    }
+  ]
+}

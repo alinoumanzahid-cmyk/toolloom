@@ -1,0 +1,120 @@
+[
+  {
+    "slug": "image-compressor",
+    "name": "Image Compressor",
+    "category": "images",
+    "title": "Image Compressor - Reduce JPG, PNG and WebP Size",
+    "description": "Compress JPG, PNG and WebP images online for free. Choose the quality, see the size saved and download. Your photos never leave your device.",
+    "summary": "Make photos and graphics smaller without uploading them anywhere. Everything runs inside your browser.",
+    "status": "published",
+    "howTo": [
+      "Drag your images onto the upload area, or click it to choose files. You can add several at once.",
+      "Pick an output format and move the quality slider. Lower quality gives a smaller file.",
+      "Compare the original and compressed previews and check the size saved next to each image.",
+      "Download one image, or choose Download all to get every compressed image in a single ZIP file."
+    ],
+    "benefits": [
+      "Private: images are processed on your device and are never sent to a server.",
+      "Faster pages and emails: smaller images load quicker and fit under attachment limits.",
+      "Full control: adjust quality yourself and see the exact result before you download.",
+      "No sign-up, no watermark and no limit on the number of images."
+    ],
+    "examples": [
+      "A 4.2 MB phone photo saved as WebP at 75% quality is typically well under 1 MB, with no visible difference at normal viewing size.",
+      "A 2 MB JPG for a website banner can often be reduced by 60-80% at quality 70-80."
+    ],
+    "faq": [
+      {
+        "q": "Are my images uploaded to a server?",
+        "a": "No. Compression happens in your browser using your own device. The images are never sent anywhere, so private photos stay private."
+      },
+      {
+        "q": "Which file types are supported?",
+        "a": "JPG, JPEG, PNG and WebP. Other types, such as GIF or HEIC, are not supported and will be skipped with a message."
+      },
+      {
+        "q": "Why did my PNG not get much smaller?",
+        "a": "PNG is a lossless format, so the quality slider has no effect on it. To shrink a PNG, choose WebP or JPG as the output format. If the result would be larger than the original, the tool keeps the original file size and tells you."
+      },
+      {
+        "q": "What quality setting should I use?",
+        "a": "Between 70 and 85 is a good starting point for photos. Go lower for thumbnails and higher for images you plan to edit again."
+      },
+      {
+        "q": "Does compression reduce image dimensions?",
+        "a": "No. Width and height stay the same. To change dimensions, use the Image Resizer."
+      },
+      {
+        "q": "Is there a limit on file size?",
+        "a": "Files up to 50 MB each are accepted. Very large images may be slow on older phones because your device does the work."
+      }
+    ],
+    "related": [
+      "image-resizer"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "image-resizer",
+    "name": "Image Resizer",
+    "category": "images",
+    "title": "Image Resizer - Change Image Width and Height",
+    "description": "Resize JPG, PNG and WebP images online. Set exact pixels, a percentage or a preset size and download. Free, and your images stay on your device.",
+    "summary": "Set an exact size, scale by percentage or pick a preset. Resizing happens privately in your browser.",
+    "status": "published",
+    "howTo": [
+      "Add one or more images by dragging them in or clicking the upload area.",
+      "Choose a mode: exact pixels, percentage, or a preset such as 1080 x 1080 for a square social post.",
+      "Keep Maintain aspect ratio on to avoid stretching. Change the width and the height follows automatically.",
+      "Select an output format if you want one, check the preview and download your resized images."
+    ],
+    "benefits": [
+      "Private: nothing is uploaded, all resizing runs on your device.",
+      "Exact results: enter the pixel size a form, website or platform asks for.",
+      "Batch friendly: resize many images at once and download them together as a ZIP.",
+      "Free of watermarks, sign-ups and daily limits."
+    ],
+    "examples": [
+      "Resize a 4000 x 3000 photo to 1600 x 1200 for a blog post, or to 50% for a quick email attachment.",
+      "Use the 1080 x 1080 preset to prepare a square image for social media."
+    ],
+    "faq": [
+      {
+        "q": "Are my images uploaded to a server?",
+        "a": "No. Resizing happens in your browser. Your images never leave your device."
+      },
+      {
+        "q": "What does maintain aspect ratio mean?",
+        "a": "It keeps the original width-to-height proportion so the picture is not stretched or squashed. When it is on, changing one dimension updates the other."
+      },
+      {
+        "q": "Will resizing reduce image quality?",
+        "a": "Making an image smaller keeps it sharp. Making it larger than the original cannot add detail, so enlarged images may look soft."
+      },
+      {
+        "q": "Which output formats are available?",
+        "a": "JPG, PNG and WebP. Some browsers cannot save WebP; in that case the tool tells you and uses PNG instead."
+      },
+      {
+        "q": "What happens to transparent PNG backgrounds?",
+        "a": "Transparency is kept for PNG and WebP. JPG does not support transparency, so transparent areas become white."
+      },
+      {
+        "q": "How large can the output be?",
+        "a": "Output is limited to 16,000 pixels per side and 100 megapixels in total, to keep your browser stable."
+      }
+    ],
+    "related": [
+      "image-compressor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  }
+]

@@ -17,6 +17,10 @@ export function validateTool(tool, file, vectors, allSlugs) {
   need(Array.isArray(tool.platforms) && tool.platforms.length > 0 && tool.platforms.every((p) => PLATFORMS.includes(p)), 'platforms invalid');
   if (tool.status === 'published') {
     need(tool.faq.length >= 3, 'published tools need at least 3 FAQ entries');
+    need(typeof tool.summary === 'string' && tool.summary.length > 0, 'published tools need a summary');
+    need(Array.isArray(tool.howTo) && tool.howTo.length >= 3, 'published tools need at least 3 howTo steps');
+    need(Array.isArray(tool.benefits) && tool.benefits.length >= 3, 'published tools need at least 3 benefits');
+    need(Array.isArray(tool.examples) && tool.examples.length >= 2, 'published tools need at least 2 examples');
     need(vectors && vectors.cases && vectors.cases.length >= 5, 'published tools need at least 5 test vector cases');
   }
   if (vectors) {

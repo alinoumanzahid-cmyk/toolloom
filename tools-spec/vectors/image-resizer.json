@@ -1,0 +1,185 @@
+{
+  "tool": "image-resizer",
+  "cases": [
+    {
+      "name": "width drives height",
+      "input": {
+        "fn": "computeDimensions",
+        "original": {
+          "width": 4000,
+          "height": 3000
+        },
+        "mode": "pixels",
+        "width": 1600,
+        "height": null,
+        "keepAspect": true,
+        "percent": 100
+      },
+      "expected": {
+        "width": 1600,
+        "height": 1200
+      }
+    },
+    {
+      "name": "height drives width",
+      "input": {
+        "fn": "computeDimensions",
+        "original": {
+          "width": 4000,
+          "height": 3000
+        },
+        "mode": "pixels",
+        "width": null,
+        "height": 600,
+        "keepAspect": true,
+        "percent": 100
+      },
+      "expected": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "name": "both without aspect",
+      "input": {
+        "fn": "computeDimensions",
+        "original": {
+          "width": 4000,
+          "height": 3000
+        },
+        "mode": "pixels",
+        "width": 500,
+        "height": 500,
+        "keepAspect": false,
+        "percent": 100
+      },
+      "expected": {
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "name": "percentage half",
+      "input": {
+        "fn": "computeDimensions",
+        "original": {
+          "width": 4000,
+          "height": 3000
+        },
+        "mode": "percent",
+        "width": null,
+        "height": null,
+        "keepAspect": true,
+        "percent": 50
+      },
+      "expected": {
+        "width": 2000,
+        "height": 1500
+      }
+    },
+    {
+      "name": "percentage rounds",
+      "input": {
+        "fn": "computeDimensions",
+        "original": {
+          "width": 333,
+          "height": 111
+        },
+        "mode": "percent",
+        "width": null,
+        "height": null,
+        "keepAspect": true,
+        "percent": 50
+      },
+      "expected": {
+        "width": 167,
+        "height": 56
+      }
+    },
+    {
+      "name": "never below one pixel",
+      "input": {
+        "fn": "computeDimensions",
+        "original": {
+          "width": 1000,
+          "height": 10
+        },
+        "mode": "pixels",
+        "width": 10,
+        "height": null,
+        "keepAspect": true,
+        "percent": 100
+      },
+      "expected": {
+        "width": 10,
+        "height": 1
+      }
+    },
+    {
+      "name": "preset square",
+      "input": {
+        "fn": "computeDimensions",
+        "original": {
+          "width": 4000,
+          "height": 3000
+        },
+        "mode": "pixels",
+        "width": 1080,
+        "height": 1080,
+        "keepAspect": false,
+        "percent": 100
+      },
+      "expected": {
+        "width": 1080,
+        "height": 1080
+      }
+    },
+    {
+      "name": "too large is invalid",
+      "input": {
+        "fn": "validateOutput",
+        "width": 20000,
+        "height": 100
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "fit landscape into square",
+      "input": {
+        "fn": "fitWithin",
+        "original": {
+          "width": 4000,
+          "height": 3000
+        },
+        "box": {
+          "width": 1080,
+          "height": 1080
+        }
+      },
+      "expected": {
+        "width": 1080,
+        "height": 810
+      }
+    },
+    {
+      "name": "fit portrait into landscape box",
+      "input": {
+        "fn": "fitWithin",
+        "original": {
+          "width": 3000,
+          "height": 4000
+        },
+        "box": {
+          "width": 1920,
+          "height": 1080
+        }
+      },
+      "expected": {
+        "width": 810,
+        "height": 1080
+      }
+    }
+  ]
+}
