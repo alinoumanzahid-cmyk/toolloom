@@ -33,3 +33,8 @@ The MIT licence text above for qrcode-generator applies in the same words to the
 ## Services
 
 - Exchange rates for the Currency Converter come from ExchangeRate-API (https://www.exchangerate-api.com), open access endpoint. Attribution link is shown on the tool page as their terms require. Rates may not be redistributed or used for programmatic access by others.
+
+## libheif-js 1.23.7 (HEIC to JPG)
+- Licence: LGPL-3.0 (libheif-js wrapper and libheif). Full text: node_modules/libheif-js/LICENSE and https://www.gnu.org/licenses/lgpl-3.0.html
+- Source: https://github.com/catdad-experiments/libheif-js and https://github.com/strukturag/libheif
+- Used unmodified, in a separately loaded chunk, only on the HEIC to JPG page.

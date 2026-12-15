@@ -11,9 +11,10 @@ const G_CONNECT = ' https://pagead2.googlesyndication.com https://fundingchoices
 // Content-Security-Policy.
 // 'unsafe-inline' for scripts is required while pages are statically generated, because
 // Next.js emits small inline bootstrap scripts. Revisit with nonces when AdSense is added (M4).
+// 'wasm-unsafe-eval' lets the HEIC decoder (WebAssembly) run. It does not allow eval() of JavaScript.
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'" + (process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : '') + (ads ? G_SCRIPT : ''),
+  "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'" + (process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : '') + (ads ? G_SCRIPT : ''),
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob:" + (ads ? ' https:' : ''),
   "font-src 'self'",

@@ -40,7 +40,7 @@ export function ImageConverter({ preset }: { preset?: ConverterPreset }) {
         note: notes.filter(Boolean).join(' ') || undefined,
       };
     },
-    preset?.from,
+    { allowed: preset?.from },
   );
   const done = items.filter((i) => i.result);
 

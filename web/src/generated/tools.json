@@ -713,6 +713,68 @@
     ]
   },
   {
+    "slug": "heic-to-jpg",
+    "name": "HEIC to JPG",
+    "category": "images",
+    "title": "HEIC to JPG Converter - iPhone Photos, No Upload",
+    "description": "Convert iPhone HEIC and HEIF photos to JPG or PNG in your browser, with a quality slider. Many photos at once, and nothing is uploaded.",
+    "summary": "Add HEIC photos from your iPhone and get JPG files that open on any device. Nothing is uploaded.",
+    "privacy": "🔒 Your photos stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Add one or more HEIC or HEIF photos. The first one can take a few seconds while the converter loads.",
+      "Choose JPG or PNG. For JPG, set the quality (90% is a good balance).",
+      "Wait for the conversion to finish on your device.",
+      "Download each photo, or all of them as a ZIP."
+    ],
+    "benefits": [
+      "Turns iPhone photos into JPG files that open on Windows, Android and every website.",
+      "Converts many photos at once and downloads them in a ZIP.",
+      "Works in Chrome, Edge, Firefox and Safari, because the decoding is done by the page itself.",
+      "Private: your photos never leave your device."
+    ],
+    "examples": [
+      "IMG_1234.HEIC from an iPhone becomes IMG_1234.jpg, ready to email or upload.",
+      "Convert a whole holiday folder of HEIC photos to JPG and download one ZIP."
+    ],
+    "faq": [
+      {
+        "q": "What is a HEIC file?",
+        "a": "HEIC is the photo format iPhones and some Android phones use by default. It gives smaller files than JPG at the same quality, but many programs, websites and older computers cannot open it."
+      },
+      {
+        "q": "Will I lose quality?",
+        "a": "At 90% quality a JPG looks almost identical to the original for normal viewing, and the file is often larger than the HEIC. Choose PNG for no further loss, with a much bigger file."
+      },
+      {
+        "q": "Are my photos uploaded?",
+        "a": "No. A small decoder is downloaded to your browser the first time you add a photo, and your photos are converted there. They are never sent to a server."
+      },
+      {
+        "q": "Why does the first photo take longer?",
+        "a": "The converter, about 2 MB, is only downloaded when you add your first HEIC photo. After that it is saved by your browser and conversions are quick."
+      },
+      {
+        "q": "Is the photo information kept?",
+        "a": "The picture is kept. Extra information such as the location, date and camera details is not copied to the new file, which is also better for privacy."
+      },
+      {
+        "q": "Live Photos and bursts?",
+        "a": "Only the main still photo is converted. The short video of a Live Photo is not included."
+      }
+    ],
+    "related": [
+      "jpg-to-png",
+      "png-to-jpg",
+      "image-compressor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "image-compressor",
     "name": "Image Compressor",
     "category": "images",

@@ -112,3 +112,10 @@
 - **HEIC to JPG**: not built. Browsers other than Safari cannot read HEIC, so it needs a decoder library; waiting for owner approval (licence review needed).
 - Fixed while testing: the WebP Converter initially started on the wrong tab.
 - Tests: 577 unit, 340 browser. 38 tools published.
+
+## HEIC to JPG (library approved by owner)
+- New tool using `libheif-js` 1.23.7 (LGPL-3.0, no dependencies, `npm audit` clean). The ~2 MB decoder loads only when a HEIC file is added; other pages are unaffected. See ADR 0006 and THIRD_PARTY_NOTICES.md.
+- CSP now includes `'wasm-unsafe-eval'` (WebAssembly only; JavaScript eval is still blocked).
+- Verified with real HEIC files made by an independent encoder (pillow-heif): size and colours of the converted JPG match; broken and fake files give clear messages.
+- Limits: only the main photo is converted; decoding runs on the main thread (a very large photo can freeze the page for a few seconds); LGPL-with-bundler question noted in the ADR.
+- 39 tools published.

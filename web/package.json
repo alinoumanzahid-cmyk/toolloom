@@ -13,6 +13,7 @@
     "e2e": "playwright test"
   },
   "dependencies": {
+    "libheif-js": "1.23.7",
     "next": "^16.5.1",
     "pdf-lib": "1.17.1",
     "qrcode-generator": "2.0.4",

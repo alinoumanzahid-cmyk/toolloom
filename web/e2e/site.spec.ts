@@ -8,7 +8,7 @@ test('home lists tools and search filters them', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   const grid = page.locator('.search .card');
-  await expect(grid).toHaveCount(38);
+  await expect(grid).toHaveCount(39);
   await page.getByLabel('Search tools').fill('resiz');
   await expect(grid).toHaveCount(1);
   await page.getByLabel('Search tools').fill('zzz');
@@ -16,7 +16,7 @@ test('home lists tools and search filters them', async ({ page }) => {
   await expect(page.getByText('No tools match')).toBeVisible();
 });
 
-const SLUGS = ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter'];
+const SLUGS = ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg'];
 const WITH_RELATED = ['image-compressor', 'image-resizer', 'image-converter'];
 
 for (const slug of SLUGS) {

@@ -1,0 +1,250 @@
+{
+  "tool": "heic-to-jpg",
+  "cases": [
+    {
+      "name": "heic",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          0,
+          0,
+          0,
+          28,
+          102,
+          116,
+          121,
+          112,
+          104,
+          101,
+          105,
+          99,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "heic": true
+      }
+    },
+    {
+      "name": "mif1",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          0,
+          0,
+          0,
+          28,
+          102,
+          116,
+          121,
+          112,
+          109,
+          105,
+          102,
+          49,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "heic": true
+      }
+    },
+    {
+      "name": "avif",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          0,
+          0,
+          0,
+          28,
+          102,
+          116,
+          121,
+          112,
+          97,
+          118,
+          105,
+          102,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "heic": false
+      }
+    },
+    {
+      "name": "mp4",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          0,
+          0,
+          0,
+          28,
+          102,
+          116,
+          121,
+          112,
+          105,
+          115,
+          111,
+          109,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "heic": false
+      }
+    },
+    {
+      "name": "jpeg",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          255,
+          216,
+          255,
+          224,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "heic": false
+      }
+    },
+    {
+      "name": "png",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          137,
+          80,
+          78,
+          71,
+          13,
+          10,
+          26,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "heic": false
+      }
+    },
+    {
+      "name": "too short",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          0,
+          0,
+          0,
+          28,
+          102,
+          116,
+          121,
+          112
+        ]
+      },
+      "expected": {
+        "heic": false
+      }
+    },
+    {
+      "name": "empty",
+      "input": {
+        "fn": "isHeic",
+        "bytes": []
+      },
+      "expected": {
+        "heic": false
+      }
+    },
+    {
+      "name": "ftyp wrong place",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          102,
+          116,
+          121,
+          112,
+          102,
+          116,
+          121,
+          112,
+          104,
+          101,
+          105,
+          99,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "heic": true
+      }
+    },
+    {
+      "name": "heix",
+      "input": {
+        "fn": "isHeic",
+        "bytes": [
+          0,
+          0,
+          0,
+          36,
+          102,
+          116,
+          121,
+          112,
+          104,
+          101,
+          105,
+          120,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "heic": true
+      }
+    }
+  ]
+}

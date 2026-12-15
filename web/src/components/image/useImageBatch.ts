@@ -36,8 +36,9 @@ let counter = 0;
 export function useImageBatch<S>(
   settings: S,
   process: (decoded: Decoded, file: File, settings: S) => Promise<ProcessResult>,
-  allowed?: { types: string[]; label: string },
+  options: { allowed?: { types: string[]; label: string }; decode?: (file: File) => Promise<Decoded>; check?: (file: File) => string | null } = {},
 ) {
+  const { allowed, decode = decodeImage, check = null } = options;
   const [items, setItems] = useState<Item[]>([]);
   const [messages, setMessages] = useState<string[]>([]);
   const [loading, setLoading] = useState(false);
@@ -47,6 +48,8 @@ export function useImageBatch<S>(
   const processRef = useRef(process);
   const run = useRef(0);
   const allowedRef = useRef(allowed);
+  const decodeRef = useRef(decode);
+  const checkRef = useRef(check);
   const key = JSON.stringify(settings);
   const ids = items.map((i) => i.id).join(',');
 
@@ -55,6 +58,8 @@ export function useImageBatch<S>(
     settingsRef.current = settings;
     processRef.current = process;
     allowedRef.current = allowed;
+    decodeRef.current = decode;
+    checkRef.current = check;
   });
 
   useEffect(() => {
@@ -102,9 +107,9 @@ export function useImageBatch<S>(
     setLoading(true);
     const room = MAX_ITEMS - itemsRef.current.length;
     for (const file of files) {
-      const check = checkFile(file);
-      if (!check.ok) {
-        msgs.push(check.reason);
+      const reason = checkRef.current ? checkRef.current(file) : (() => { const c = checkFile(file); return c.ok ? null : c.reason; })();
+      if (reason) {
+        msgs.push(reason);
         continue;
       }
       const only = allowedRef.current;
@@ -117,7 +122,7 @@ export function useImageBatch<S>(
         continue;
       }
       try {
-        const d = await decodeImage(file);
+        const d = await decodeRef.current(file);
         const id = `img-${++counter}`;
         decoded.current.set(id, d);
         added.push({
