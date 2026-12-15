@@ -1,0 +1,58 @@
+{
+  "slug": "uuid-generator",
+  "name": "UUID Generator",
+  "category": "developer",
+  "title": "UUID Generator - Random v4 UUIDs Online",
+  "description": "Generate random version 4 UUIDs (GUIDs) in bulk. Choose upper or lower case and with or without hyphens. Free and made in your browser.",
+  "summary": "Create one or up to 1,000 random UUIDs (also called GUIDs) at a time and copy them all.",
+  "privacy": "🔒 Everything is made in your browser. Nothing is sent anywhere.",
+  "status": "published",
+  "howTo": [
+    "Choose how many UUIDs you need.",
+    "Pick upper case or lower case, and hyphens on or off.",
+    "Press Generate.",
+    "Press Copy to copy them all."
+  ],
+  "benefits": [
+    "Up to 1,000 at once.",
+    "Upper or lower case, with or without hyphens.",
+    "Made from your browser's secure random numbers.",
+    "Private: nothing is sent anywhere."
+  ],
+  "examples": [
+    "Create ID values for test data.",
+    "Make a unique key for a database row or a file name."
+  ],
+  "faq": [
+    {
+      "q": "What is a UUID?",
+      "a": "A 128-bit label written as 32 hex digits, for example 3f2b8c1e-5a47-4d0e-9c6b-7e1a2b3c4d5e. UUIDs are used as unique IDs. GUID is the same thing in Microsoft software."
+    },
+    {
+      "q": "Can two be the same?",
+      "a": "In theory yes, in practice no. A version 4 UUID has 122 random bits, so the chance of a repeat is astronomically small."
+    },
+    {
+      "q": "Is it secure random?",
+      "a": "It uses your browser's cryptographically secure random generator, not Math.random."
+    },
+    {
+      "q": "Which version is this?",
+      "a": "Version 4, the random kind. It has no time or computer information in it."
+    },
+    {
+      "q": "Are they stored anywhere?",
+      "a": "No. They exist only on your screen until you copy them."
+    }
+  ],
+  "related": [
+    "random-number-generator",
+    "password-generator",
+    "base64-encoder-decoder"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

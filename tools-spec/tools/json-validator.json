@@ -1,0 +1,58 @@
+{
+  "slug": "json-validator",
+  "name": "JSON Validator",
+  "category": "developer",
+  "title": "JSON Validator - Check JSON Online and Find Errors",
+  "description": "Check if your JSON is valid. If not, see the exact line and column of the first error with a clear explanation. Free and private.",
+  "summary": "Paste JSON to find out at once if it is valid, and where the first mistake is if it is not.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your JSON into the box.",
+    "Read the result: valid, or the first error.",
+    "Fix the error at the line and column shown.",
+    "Paste again until it says Valid JSON."
+  ],
+  "benefits": [
+    "Clear message for the first error.",
+    "Shows the line with a marker under the problem.",
+    "Strict, standard JSON checking.",
+    "Private: your data never leaves your browser."
+  ],
+  "examples": [
+    "Find the missing comma in a long configuration file.",
+    "Check an API response is valid before using it."
+  ],
+  "faq": [
+    {
+      "q": "What does it check?",
+      "a": "That the text follows the JSON standard: double-quoted keys and strings, no trailing commas, no comments, and valid numbers."
+    },
+    {
+      "q": "Why does it only show one error?",
+      "a": "After the first mistake the rest cannot be read reliably. Fix it and the next one, if any, appears."
+    },
+    {
+      "q": "Are single quotes allowed?",
+      "a": "No. JSON requires double quotes."
+    },
+    {
+      "q": "Can it check very large files?",
+      "a": "Yes, within what your browser can handle. Nothing is sent over the internet."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "json-formatter",
+    "base64-encoder-decoder",
+    "url-encoder-decoder"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "random-number-generator",
+  "name": "Random Number Generator",
+  "category": "generators",
+  "title": "Random Number Generator - Pick Random Numbers Fast",
+  "description": "Generate random whole numbers between any two values. Ask for several, with or without repeats. Uses your browser's secure random. Free.",
+  "summary": "Choose a smallest and largest number and how many you want. Turn on No repeats for a draw, such as lottery or raffle numbers.",
+  "privacy": "🔒 Everything is made in your browser. Nothing is sent anywhere.",
+  "status": "published",
+  "howTo": [
+    "Enter the smallest and largest number.",
+    "Enter how many numbers you want.",
+    "Tick No repeats if each number may only appear once.",
+    "Press Generate, then Copy."
+  ],
+  "benefits": [
+    "Any range from -1,000,000,000 to 1,000,000,000.",
+    "Up to 1,000 numbers at a time.",
+    "No repeats option for fair draws.",
+    "Unbiased: uses secure random numbers."
+  ],
+  "examples": [
+    "Pick 6 different numbers from 1 to 49.",
+    "Roll a 20-sided dice by using 1 to 20."
+  ],
+  "faq": [
+    {
+      "q": "Are the numbers really random?",
+      "a": "They come from your browser's secure random generator, which is suitable for draws and games. It is not a certified lottery system."
+    },
+    {
+      "q": "Does it include the smallest and largest numbers?",
+      "a": "Yes, both can appear."
+    },
+    {
+      "q": "What does No repeats do?",
+      "a": "Each number appears at most once, like drawing from a hat. You cannot ask for more numbers than the range holds."
+    },
+    {
+      "q": "Is it fair, with no bias to small numbers?",
+      "a": "Yes. It discards values that would favour some numbers, so every number is equally likely."
+    },
+    {
+      "q": "Does it work offline?",
+      "a": "Yes, once the page has loaded."
+    }
+  ],
+  "related": [
+    "uuid-generator",
+    "password-generator",
+    "percentage-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "base64-encoder-decoder",
+  "name": "Base64 Encoder / Decoder",
+  "category": "developer",
+  "title": "Base64 Encoder and Decoder - Convert Text Online",
+  "description": "Encode text to Base64 or decode Base64 back to text. Supports UTF-8, URL-safe Base64 and optional padding. Free and private.",
+  "summary": "Turn text into Base64 or Base64 back into text. Handles accents, non-Latin letters and emoji.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Encode or Decode.",
+    "Paste your text or Base64 into the box.",
+    "For Encode, choose URL-safe or no padding if you need them.",
+    "Press Copy."
+  ],
+  "benefits": [
+    "Encode and decode in one place.",
+    "UTF-8 safe, so accents and emoji work.",
+    "URL-safe option and padding control.",
+    "Decoding accepts line breaks and missing padding."
+  ],
+  "examples": [
+    "Encode a username and password pair for a basic authentication header.",
+    "Decode a Base64 value from a configuration file to read it."
+  ],
+  "faq": [
+    {
+      "q": "What is Base64?",
+      "a": "A way to write any data using only letters, digits, + and /, so it can travel safely in text such as e-mails and web addresses."
+    },
+    {
+      "q": "Is Base64 encryption?",
+      "a": "No. Anyone can decode it. Do not use it to hide secrets."
+    },
+    {
+      "q": "What is URL-safe Base64?",
+      "a": "It uses - and _ instead of + and /, so the result can sit in a web address. Decoding accepts both kinds."
+    },
+    {
+      "q": "Why does decoding say it is not text?",
+      "a": "Some Base64 holds files or images, not text. To convert an image, use the Image to Base64 tool."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "url-encoder-decoder",
+    "image-to-base64",
+    "json-formatter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

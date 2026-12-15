@@ -262,3 +262,9 @@ h2 { padding-top: 0.2em; }
 .diff-removed .diff-sign { color: var(--danger); }
 .diff-added mark { background: rgba(74, 222, 128, 0.35); color: inherit; border-radius: 2px; }
 .diff-removed mark { background: rgba(255, 138, 128, 0.35); color: inherit; border-radius: 2px; }
+
+/* Developer tools */
+.wc-text.code { font-family: var(--mono); font-size: 0.875rem; }
+.pre-line { display: block; white-space: pre; overflow-x: auto; margin-top: 0.4rem; font-family: var(--mono); }
+.ok { color: var(--ok); }
+.big-result { font-size: 2.5rem; font-weight: 700; margin: 0.5rem 0; font-variant-numeric: tabular-nums; }

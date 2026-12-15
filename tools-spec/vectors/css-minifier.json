@@ -1,0 +1,185 @@
+{
+  "tool": "css-minifier",
+  "cases": [
+    {
+      "name": "'body {\\n  margin: 0;\\n  padding: 0;\\n}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "body {\n  margin: 0;\n  padding: 0;\n}"
+      },
+      "expected": {
+        "text": "body{margin:0;padding:0}"
+      }
+    },
+    {
+      "name": "'/* c */ a { color : red; }'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "/* c */ a { color : red; }"
+      },
+      "expected": {
+        "text": "a{color :red}"
+      }
+    },
+    {
+      "name": "'a { width: calc(100% - 10px); }'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a { width: calc(100% - 10px); }"
+      },
+      "expected": {
+        "text": "a{width:calc(100% - 10px)}"
+      }
+    },
+    {
+      "name": "'ul > li , a + b ~ c { x: y }'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "ul > li , a + b ~ c { x: y }"
+      },
+      "expected": {
+        "text": "ul>li,a+b~c{x:y}"
+      }
+    },
+    {
+      "name": "'a :hover { color: red }'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a :hover { color: red }"
+      },
+      "expected": {
+        "text": "a :hover{color:red}"
+      }
+    },
+    {
+      "name": "'a::after { content: \"  x  ;  \"; }'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a::after { content: \"  x  ;  \"; }"
+      },
+      "expected": {
+        "text": "a::after{content:\"  x  ;  \"}"
+      }
+    },
+    {
+      "name": "'a{background:url( \"a b.png\" ) no-repeat}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a{background:url( \"a b.png\" ) no-repeat}"
+      },
+      "expected": {
+        "text": "a{background:url(\"a b.png\") no-repeat}"
+      }
+    },
+    {
+      "name": "'a{background:url( img.png )}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a{background:url( img.png )}"
+      },
+      "expected": {
+        "text": "a{background:url(img.png)}"
+      }
+    },
+    {
+      "name": "'a{color:red !important;}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a{color:red !important;}"
+      },
+      "expected": {
+        "text": "a{color:red!important}"
+      }
+    },
+    {
+      "name": "'@media (min-width: 600px) and (max-width:900px){a{color:red}}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "@media (min-width: 600px) and (max-width:900px){a{color:red}}"
+      },
+      "expected": {
+        "text": "@media (min-width:600px) and (max-width:900px){a{color:red}}"
+      }
+    },
+    {
+      "name": "'a{color:red;;}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a{color:red;;}"
+      },
+      "expected": {
+        "text": "a{color:red}"
+      }
+    },
+    {
+      "name": "'a{margin:-1px -2px 0 auto}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a{margin:-1px -2px 0 auto}"
+      },
+      "expected": {
+        "text": "a{margin:-1px -2px 0 auto}"
+      }
+    },
+    {
+      "name": "'  \\n  '",
+      "input": {
+        "fn": "minifyCss",
+        "text": "  \n  "
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "'a/**/b{c:d}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a/**/b{c:d}"
+      },
+      "expected": {
+        "text": "a b{c:d}"
+      }
+    },
+    {
+      "name": "'a{font:12px/1.5 \"Helvetica Neue\",Arial}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a{font:12px/1.5 \"Helvetica Neue\",Arial}"
+      },
+      "expected": {
+        "text": "a{font:12px/1.5 \"Helvetica Neue\",Arial}"
+      }
+    },
+    {
+      "name": "'a{} b{}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a{} b{}"
+      },
+      "expected": {
+        "text": "a{}b{}"
+      }
+    },
+    {
+      "name": "'a{color:RED;/* gone */background:#FFF}'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "a{color:RED;/* gone */background:#FFF}"
+      },
+      "expected": {
+        "text": "a{color:RED;background:#FFF}"
+      }
+    },
+    {
+      "name": "'/* only a comment */'",
+      "input": {
+        "fn": "minifyCss",
+        "text": "/* only a comment */"
+      },
+      "expected": {
+        "text": ""
+      }
+    }
+  ]
+}

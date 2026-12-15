@@ -1,0 +1,58 @@
+{
+  "slug": "css-minifier",
+  "name": "CSS Minifier",
+  "category": "developer",
+  "title": "CSS Minifier - Compress and Minify CSS Online",
+  "description": "Minify CSS by removing comments and unneeded spaces. See how many bytes you saved. Strings and urls are left alone. Free and private.",
+  "summary": "Paste CSS to remove comments, line breaks and extra spaces, so the file is smaller and loads faster.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your CSS into the box.",
+    "Read the minified CSS and the size you saved.",
+    "Check your page still looks right.",
+    "Press Copy."
+  ],
+  "benefits": [
+    "Removes comments and unneeded spaces.",
+    "Shows the bytes and percentage saved.",
+    "Keeps strings, urls and calc() spacing intact.",
+    "Private: your code never leaves your browser."
+  ],
+  "examples": [
+    "Shrink a stylesheet before putting it on a live site.",
+    "Compress a small block of CSS for an HTML email."
+  ],
+  "faq": [
+    {
+      "q": "Is it safe?",
+      "a": "It only removes comments and spaces that CSS ignores. It does not rename or merge anything. Spaces that matter, such as the ones in calc(1px + 2px) or in a b selectors, are kept."
+    },
+    {
+      "q": "Will it remove the last semicolon?",
+      "a": "Yes. The semicolon before a closing brace is not needed."
+    },
+    {
+      "q": "Does it keep important comments?",
+      "a": "No. All comments are removed, including licence comments. Keep a copy of the original."
+    },
+    {
+      "q": "How much will I save?",
+      "a": "Typically 20 to 40 percent for hand-written CSS, depending on how much white space and commenting it has."
+    },
+    {
+      "q": "Is my code uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "html-formatter",
+    "json-formatter",
+    "text-formatter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

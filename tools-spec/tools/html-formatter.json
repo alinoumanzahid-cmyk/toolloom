@@ -1,0 +1,58 @@
+{
+  "slug": "html-formatter",
+  "name": "HTML Formatter",
+  "category": "developer",
+  "title": "HTML Formatter - Beautify and Indent HTML Online",
+  "description": "Beautify messy HTML with clean indentation. Keeps pre, script and style content safe. Choose 2 spaces, 4 spaces or tabs. Free and private.",
+  "summary": "Paste HTML and get it back with each tag on its own line and consistent indentation.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your HTML into the box.",
+    "Choose 2 spaces, 4 spaces or a tab for indents.",
+    "Read the result.",
+    "Press Copy."
+  ],
+  "benefits": [
+    "Clean, consistent indentation.",
+    "Text and inline tags like b and a stay together on a line.",
+    "Content of pre, textarea, script and style is kept safe.",
+    "Private: your code never leaves your browser."
+  ],
+  "examples": [
+    "Tidy HTML copied from a page source or an email template.",
+    "Make a minified snippet readable before editing it."
+  ],
+  "faq": [
+    {
+      "q": "Does formatting change how the page looks?",
+      "a": "It is designed not to. White space between words is collapsed the way a browser does, and the text inside pre and textarea is not touched."
+    },
+    {
+      "q": "What about broken HTML?",
+      "a": "It does its best. Unclosed tags are left as they are, and a closing tag without an opening tag is kept on its own line. It does not fix or validate your HTML."
+    },
+    {
+      "q": "Does it format the script and style content?",
+      "a": "It re-indents it but does not change the code itself."
+    },
+    {
+      "q": "Can it minify HTML?",
+      "a": "Not yet. Use the CSS Minifier for styles."
+    },
+    {
+      "q": "Is my code uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "css-minifier",
+    "json-formatter",
+    "text-diff-checker"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "tool": "uuid-generator",
+  "cases": [
+    {
+      "name": "00000000000000000000000000000000",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "00000000000000000000000000000000"
+      },
+      "expected": {
+        "text": "00000000-0000-4000-8000-000000000000"
+      }
+    },
+    {
+      "name": "upper no hyphens 00000000000000000000000000000000",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "00000000000000000000000000000000",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "00000000000040008000000000000000"
+      }
+    },
+    {
+      "name": "ffffffffffffffffffffffffffffffff",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "ffffffffffffffffffffffffffffffff"
+      },
+      "expected": {
+        "text": "ffffffff-ffff-4fff-bfff-ffffffffffff"
+      }
+    },
+    {
+      "name": "upper no hyphens ffffffffffffffffffffffffffffffff",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "ffffffffffffffffffffffffffffffff",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "FFFFFFFFFFFF4FFFBFFFFFFFFFFFFFFF"
+      }
+    },
+    {
+      "name": "a54dca182530bb1d6d132cded6237b2e",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "a54dca182530bb1d6d132cded6237b2e"
+      },
+      "expected": {
+        "text": "a54dca18-2530-4b1d-ad13-2cded6237b2e"
+      }
+    },
+    {
+      "name": "upper no hyphens a54dca182530bb1d6d132cded6237b2e",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "a54dca182530bb1d6d132cded6237b2e",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "A54DCA1825304B1DAD132CDED6237B2E"
+      }
+    },
+    {
+      "name": "d91e3f721fcb1971174494d6493c9d5c",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "d91e3f721fcb1971174494d6493c9d5c"
+      },
+      "expected": {
+        "text": "d91e3f72-1fcb-4971-9744-94d6493c9d5c"
+      }
+    },
+    {
+      "name": "upper no hyphens d91e3f721fcb1971174494d6493c9d5c",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "d91e3f721fcb1971174494d6493c9d5c",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "D91E3F721FCB4971974494D6493C9D5C"
+      }
+    },
+    {
+      "name": "3460be31201e69fedaa0eee8b9997f5c",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "3460be31201e69fedaa0eee8b9997f5c"
+      },
+      "expected": {
+        "text": "3460be31-201e-49fe-9aa0-eee8b9997f5c"
+      }
+    },
+    {
+      "name": "upper no hyphens 3460be31201e69fedaa0eee8b9997f5c",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "3460be31201e69fedaa0eee8b9997f5c",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "3460BE31201E49FE9AA0EEE8B9997F5C"
+      }
+    },
+    {
+      "name": "7c2999fdafe593253cd654af4dfad714",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "7c2999fdafe593253cd654af4dfad714"
+      },
+      "expected": {
+        "text": "7c2999fd-afe5-4325-bcd6-54af4dfad714"
+      }
+    },
+    {
+      "name": "upper no hyphens 7c2999fdafe593253cd654af4dfad714",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "7c2999fdafe593253cd654af4dfad714",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "7C2999FDAFE54325BCD654AF4DFAD714"
+      }
+    },
+    {
+      "name": "27a0aeb3fee9232f8af2211f9ee491c5",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "27a0aeb3fee9232f8af2211f9ee491c5"
+      },
+      "expected": {
+        "text": "27a0aeb3-fee9-432f-8af2-211f9ee491c5"
+      }
+    },
+    {
+      "name": "upper no hyphens 27a0aeb3fee9232f8af2211f9ee491c5",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "27a0aeb3fee9232f8af2211f9ee491c5",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "27A0AEB3FEE9432F8AF2211F9EE491C5"
+      }
+    },
+    {
+      "name": "b10becb5563bfc1e6f93427ecbc8fe29",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "b10becb5563bfc1e6f93427ecbc8fe29"
+      },
+      "expected": {
+        "text": "b10becb5-563b-4c1e-af93-427ecbc8fe29"
+      }
+    },
+    {
+      "name": "upper no hyphens b10becb5563bfc1e6f93427ecbc8fe29",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "b10becb5563bfc1e6f93427ecbc8fe29",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "B10BECB5563B4C1EAF93427ECBC8FE29"
+      }
+    },
+    {
+      "name": "55e5cd8e46dc8ed4b7c2764d2a5a4d76",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "55e5cd8e46dc8ed4b7c2764d2a5a4d76"
+      },
+      "expected": {
+        "text": "55e5cd8e-46dc-4ed4-b7c2-764d2a5a4d76"
+      }
+    },
+    {
+      "name": "upper no hyphens 55e5cd8e46dc8ed4b7c2764d2a5a4d76",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "55e5cd8e46dc8ed4b7c2764d2a5a4d76",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "55E5CD8E46DC4ED4B7C2764D2A5A4D76"
+      }
+    },
+    {
+      "name": "7706f85d8690024ad6bda3401be9c8cb",
+      "input": {
+        "fn": "uuidFromBytes",
+        "hex": "7706f85d8690024ad6bda3401be9c8cb"
+      },
+      "expected": {
+        "text": "7706f85d-8690-424a-96bd-a3401be9c8cb"
+      }
+    },
+    {
+      "name": "upper no hyphens 7706f85d8690024ad6bda3401be9c8cb",
+      "input": {
+        "fn": "uuidFormat",
+        "hex": "7706f85d8690024ad6bda3401be9c8cb",
+        "uppercase": true,
+        "hyphens": false
+      },
+      "expected": {
+        "text": "7706F85D8690424A96BDA3401BE9C8CB"
+      }
+    }
+  ]
+}

@@ -143,3 +143,11 @@
 - Reverser keeps accents, emoji and flags whole (uses the browser's grapheme splitting). Sorter has natural order, number, length and a secure random shuffle. Find & Replace supports regular expressions with $1 groups. Diff uses a longest-common-subsequence line comparison with changed words highlighted (limit 3,000 lines per side).
 - Expected values for the vectors come from independent Python code (including the grapheme splitting, the seeded Lorem generator and the diff line counts).
 - 52 tools published.
+
+## Developer tools (rows 41 to 50 of the owner's list)
+- Password Generator already existed. Added eight: JSON Formatter, JSON Validator, Base64 Encoder/Decoder, URL Encoder/Decoder, HTML Formatter, CSS Minifier, UUID Generator, Random Number Generator. No new dependencies.
+- JavaScript Minifier (row 47) is NOT built yet. A safe one needs a proper JavaScript parser library (for example Terser); it waits for the owner's approval of a new dependency.
+- JSON uses its own strict parser, so large numbers and strings are kept exactly as typed and errors show line and column. Sorting keys is optional.
+- Vectors: JSON validity and formatting, Base64, URL encoding, UUID and random validation come from independent Python; CSS and HTML expected outputs were written by hand (HTML meaning also cross-checked with Python's HTML parser).
+- Known limits: HTML formatter does not fix or validate broken HTML and does not minify; CSS minifier removes all comments and keeps the space before ":" (it can mean "any element" in selectors).
+- 60 tools published.

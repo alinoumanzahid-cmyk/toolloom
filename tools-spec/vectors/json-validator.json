@@ -1,0 +1,415 @@
+{
+  "tool": "json-validator",
+  "cases": [
+    {
+      "name": "valid? '{\"a\":1}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":1}"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '[1,2,3]'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "[1,2,3]"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '\"text\"'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "\"text\""
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '12'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "12"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '-0.5'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "-0.5"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? 'true'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "true"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? 'null'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "null"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '{}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{}"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '[]'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "[]"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '{\"a\":[1,{\"b\":null}],\"c\":\"d\"}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":[1,{\"b\":null}],\"c\":\"d\"}"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? ' \\n{\"a\" : 1 }\\n '",
+      "input": {
+        "fn": "jsonValid",
+        "text": " \n{\"a\" : 1 }\n "
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '[1,]'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "[1,]"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{\"a\":1,}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":1,}"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{a:1}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{a:1}"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? \"{'a':1}\"",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{'a':1}"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{\"a\":1 \"b\":2}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":1 \"b\":2}"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '[1 2]'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "[1 2]"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '01'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "01"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '1.'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "1."
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '.5'",
+      "input": {
+        "fn": "jsonValid",
+        "text": ".5"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '+1'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "+1"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? 'NaN'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "NaN"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '[NaN]'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "[NaN]"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? 'undefined'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "undefined"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{\"a\":}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":}"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? ''",
+      "input": {
+        "fn": "jsonValid",
+        "text": ""
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '   '",
+      "input": {
+        "fn": "jsonValid",
+        "text": "   "
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{\"a\":1}}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":1}}"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '\"unterminated'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "\"unterminated"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '\"bad\\\\qescape\"'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "\"bad\\qescape\""
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '\"tab\\there\"'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "\"tab\there\""
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '[true,false,nul]'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "[true,false,nul]"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{\"a\":\"\\\\u12\"}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":\"\\u12\"}"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{\"a\":\"\\\\u00e9\"}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":\"\\u00e9\"}"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '[1e5,-2E-3,0.0]'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "[1e5,-2E-3,0.0]"
+      },
+      "expected": {
+        "valid": true
+      }
+    },
+    {
+      "name": "valid? '{\"a\":1}{\"b\":2}'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":1}{\"b\":2}"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '['",
+      "input": {
+        "fn": "jsonValid",
+        "text": "["
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '{\"a\":'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "{\"a\":"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? 'tru'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "tru"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "valid? '\"a\\nb\"'",
+      "input": {
+        "fn": "jsonValid",
+        "text": "\"a\nb\""
+      },
+      "expected": {
+        "valid": false
+      }
+    }
+  ]
+}

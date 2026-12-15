@@ -1,0 +1,511 @@
+{
+  "tool": "url-encoder-decoder",
+  "cases": [
+    {
+      "name": "component 'hello world'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "hello world",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "hello%20world"
+      }
+    },
+    {
+      "name": "full 'hello world'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "hello world",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "hello%20world"
+      }
+    },
+    {
+      "name": "decode 'hello%20world'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "hello%20world",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "hello world"
+      }
+    },
+    {
+      "name": "component 'a&b=c d'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "a&b=c d",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "a%26b%3Dc%20d"
+      }
+    },
+    {
+      "name": "full 'a&b=c d'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "a&b=c d",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "a&b=c%20d"
+      }
+    },
+    {
+      "name": "decode 'a%26b%3Dc%20d'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "a%26b%3Dc%20d",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "a&b=c d"
+      }
+    },
+    {
+      "name": "component 'https://example.com/path name?q=héllo&x=1#frag'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "https://example.com/path name?q=héllo&x=1#frag",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "https%3A%2F%2Fexample.com%2Fpath%20name%3Fq%3Dh%C3%A9llo%26x%3D1%23frag"
+      }
+    },
+    {
+      "name": "full 'https://example.com/path name?q=héllo&x=1#frag'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "https://example.com/path name?q=héllo&x=1#frag",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "https://example.com/path%20name?q=h%C3%A9llo&x=1#frag"
+      }
+    },
+    {
+      "name": "decode 'https%3A%2F%2Fexample.com%2Fpath%20name%3Fq%3Dh%C3%A9llo%26x%3D1%23frag'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "https%3A%2F%2Fexample.com%2Fpath%20name%3Fq%3Dh%C3%A9llo%26x%3D1%23frag",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "https://example.com/path name?q=héllo&x=1#frag"
+      }
+    },
+    {
+      "name": "component '100% sure'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "100% sure",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "100%25%20sure"
+      }
+    },
+    {
+      "name": "full '100% sure'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "100% sure",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "100%25%20sure"
+      }
+    },
+    {
+      "name": "decode '100%25%20sure'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "100%25%20sure",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "100% sure"
+      }
+    },
+    {
+      "name": "component 'ünï çödé'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "ünï çödé",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "%C3%BCn%C3%AF%20%C3%A7%C3%B6d%C3%A9"
+      }
+    },
+    {
+      "name": "full 'ünï çödé'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "ünï çödé",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "%C3%BCn%C3%AF%20%C3%A7%C3%B6d%C3%A9"
+      }
+    },
+    {
+      "name": "decode '%C3%BCn%C3%AF%20%C3%A7%C3%B6d%C3%A9'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "%C3%BCn%C3%AF%20%C3%A7%C3%B6d%C3%A9",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "ünï çödé"
+      }
+    },
+    {
+      "name": "component '日本語'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "日本語",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "%E6%97%A5%E6%9C%AC%E8%AA%9E"
+      }
+    },
+    {
+      "name": "full '日本語'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "日本語",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "%E6%97%A5%E6%9C%AC%E8%AA%9E"
+      }
+    },
+    {
+      "name": "decode '%E6%97%A5%E6%9C%AC%E8%AA%9E'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "%E6%97%A5%E6%9C%AC%E8%AA%9E",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "日本語"
+      }
+    },
+    {
+      "name": "component 'a+b'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "a+b",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "a%2Bb"
+      }
+    },
+    {
+      "name": "full 'a+b'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "a+b",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "a+b"
+      }
+    },
+    {
+      "name": "decode 'a%2Bb'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "a%2Bb",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "a+b"
+      }
+    },
+    {
+      "name": "component \"~-_.!*'()\"",
+      "input": {
+        "fn": "urlEncode",
+        "text": "~-_.!*'()",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "~-_.!*'()"
+      }
+    },
+    {
+      "name": "full \"~-_.!*'()\"",
+      "input": {
+        "fn": "urlEncode",
+        "text": "~-_.!*'()",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "~-_.!*'()"
+      }
+    },
+    {
+      "name": "decode \"~-_.!*'()\"",
+      "input": {
+        "fn": "urlDecode",
+        "text": "~-_.!*'()",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "~-_.!*'()"
+      }
+    },
+    {
+      "name": "component 'emoji 👍'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "emoji 👍",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "emoji%20%F0%9F%91%8D"
+      }
+    },
+    {
+      "name": "full 'emoji 👍'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "emoji 👍",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "emoji%20%F0%9F%91%8D"
+      }
+    },
+    {
+      "name": "decode 'emoji%20%F0%9F%91%8D'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "emoji%20%F0%9F%91%8D",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "emoji 👍"
+      }
+    },
+    {
+      "name": "component 'path/to/file.txt'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "path/to/file.txt",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "path%2Fto%2Ffile.txt"
+      }
+    },
+    {
+      "name": "full 'path/to/file.txt'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "path/to/file.txt",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "path/to/file.txt"
+      }
+    },
+    {
+      "name": "decode 'path%2Fto%2Ffile.txt'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "path%2Fto%2Ffile.txt",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "path/to/file.txt"
+      }
+    },
+    {
+      "name": "component 'user@example.com'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "user@example.com",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "user%40example.com"
+      }
+    },
+    {
+      "name": "full 'user@example.com'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "user@example.com",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "user@example.com"
+      }
+    },
+    {
+      "name": "decode 'user%40example.com'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "user%40example.com",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "user@example.com"
+      }
+    },
+    {
+      "name": "component 'a;b,c:d@e$f'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "a;b,c:d@e$f",
+        "scope": "component"
+      },
+      "expected": {
+        "ok": true,
+        "text": "a%3Bb%2Cc%3Ad%40e%24f"
+      }
+    },
+    {
+      "name": "full 'a;b,c:d@e$f'",
+      "input": {
+        "fn": "urlEncode",
+        "text": "a;b,c:d@e$f",
+        "scope": "full"
+      },
+      "expected": {
+        "ok": true,
+        "text": "a;b,c:d@e$f"
+      }
+    },
+    {
+      "name": "decode 'a%3Bb%2Cc%3Ad%40e%24f'",
+      "input": {
+        "fn": "urlDecode",
+        "text": "a%3Bb%2Cc%3Ad%40e%24f",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "a;b,c:d@e$f"
+      }
+    },
+    {
+      "name": "plus as space on",
+      "input": {
+        "fn": "urlDecode",
+        "text": "a+b%2Bc+d",
+        "plus": true
+      },
+      "expected": {
+        "ok": true,
+        "text": "a b+c d"
+      }
+    },
+    {
+      "name": "plus as space off",
+      "input": {
+        "fn": "urlDecode",
+        "text": "a+b%2Bc+d",
+        "plus": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "a+b+c+d"
+      }
+    },
+    {
+      "name": "decode bad '%'",
+      "input": {
+        "fn": "urlDecodeOk",
+        "text": "%"
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad '%zz'",
+      "input": {
+        "fn": "urlDecodeOk",
+        "text": "%zz"
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad '%E0%A4%A'",
+      "input": {
+        "fn": "urlDecodeOk",
+        "text": "%E0%A4%A"
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad '100%'",
+      "input": {
+        "fn": "urlDecodeOk",
+        "text": "100%"
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad '%C3'",
+      "input": {
+        "fn": "urlDecodeOk",
+        "text": "%C3"
+      },
+      "expected": {
+        "ok": false
+      }
+    }
+  ]
+}

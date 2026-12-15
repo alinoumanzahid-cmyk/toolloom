@@ -1,0 +1,58 @@
+{
+  "slug": "json-formatter",
+  "name": "JSON Formatter",
+  "category": "developer",
+  "title": "JSON Formatter - Format, Beautify and Minify JSON",
+  "description": "Format, beautify or minify JSON online. Choose 2 or 4 spaces or tabs, sort keys, and see exactly where an error is. Free and private.",
+  "summary": "Paste JSON to make it easy to read with indents, shrink it to one line, or sort its keys. Errors show the line and column.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your JSON into the box.",
+    "Choose 2 spaces, 4 spaces, a tab, or Minify.",
+    "Tick Sort keys A to Z if you want the keys in order.",
+    "Press Copy."
+  ],
+  "benefits": [
+    "Readable indents or a one-line minified version.",
+    "Large numbers keep every digit.",
+    "Error messages show the line and column.",
+    "Private: your data never leaves your browser."
+  ],
+  "examples": [
+    "Turn a one-line API response into readable, indented JSON.",
+    "Minify a configuration file before pasting it into a request."
+  ],
+  "faq": [
+    {
+      "q": "Does it change my numbers?",
+      "a": "No. Numbers and strings are copied exactly as you typed them, so a long ID like 12345678901234567890 is not rounded, which many formatters do."
+    },
+    {
+      "q": "What does Sort keys do?",
+      "a": "It puts the keys of every object in A to Z order. Arrays keep their order."
+    },
+    {
+      "q": "What if my JSON is invalid?",
+      "a": "You see a message with the line and column. Common causes are a trailing comma, single quotes or a missing quote."
+    },
+    {
+      "q": "Does it accept comments or trailing commas?",
+      "a": "No. It follows the JSON standard strictly, which does not allow them."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "json-validator",
+    "base64-encoder-decoder",
+    "text-diff-checker"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

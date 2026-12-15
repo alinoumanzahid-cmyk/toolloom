@@ -1,0 +1,203 @@
+{
+  "tool": "html-formatter",
+  "cases": [
+    {
+      "name": "'<div><p>Hello</p></div>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<div><p>Hello</p></div>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<div>\n  <p>Hello</p>\n</div>"
+      }
+    },
+    {
+      "name": "'<p>Hello <b>big</b>   world</p>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<p>Hello <b>big</b>   world</p>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<p>Hello <b>big</b> world</p>"
+      }
+    },
+    {
+      "name": "'<ul><li>One</li><li>Two</li></ul>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<ul><li>One</li><li>Two</li></ul>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<ul>\n  <li>One</li>\n  <li>Two</li>\n</ul>"
+      }
+    },
+    {
+      "name": "'<!DOCTYPE html><html><head><title>T</title></head><body><h1>Hi</h1></body></html>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<!DOCTYPE html><html><head><title>T</title></head><body><h1>Hi</h1></body></html>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>T</title>\n  </head>\n  <body>\n    <h1>Hi</h1>\n  </body>\n</html>"
+      }
+    },
+    {
+      "name": "'<div><img src=\"a.png\"><br></div>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<div><img src=\"a.png\"><br></div>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<div><img src=\"a.png\"><br></div>"
+      }
+    },
+    {
+      "name": "'<div><pre>a\\n  b</pre></div>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<div><pre>a\n  b</pre></div>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<div>\n  <pre>a\n  b</pre>\n</div>"
+      }
+    },
+    {
+      "name": "'<div><!-- c --><p>x</p></div>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<div><!-- c --><p>x</p></div>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<div>\n  <!-- c -->\n  <p>x</p>\n</div>"
+      }
+    },
+    {
+      "name": "'<script>var a=1;</script>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<script>var a=1;</script>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<script>\n  var a=1;\n</script>"
+      }
+    },
+    {
+      "name": "'<script src=\"x.js\"></script>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<script src=\"x.js\"></script>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<script src=\"x.js\"></script>"
+      }
+    },
+    {
+      "name": "'<a   href=\"x\"   class=\"y\">link</a>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<a   href=\"x\"   class=\"y\">link</a>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<a href=\"x\" class=\"y\">link</a>"
+      }
+    },
+    {
+      "name": "'<div><p>One</p></div>' indent=tab",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<div><p>One</p></div>",
+        "indent": "tab"
+      },
+      "expected": {
+        "text": "<div>\n\t<p>One</p>\n</div>"
+      }
+    },
+    {
+      "name": "'<div><div><p>Deep</p></div></div>' indent=4",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<div><div><p>Deep</p></div></div>",
+        "indent": 4
+      },
+      "expected": {
+        "text": "<div>\n    <div>\n        <p>Deep</p>\n    </div>\n</div>"
+      }
+    },
+    {
+      "name": "'<p>a <a href=\"x>y\">b</a> c</p>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<p>a <a href=\"x>y\">b</a> c</p>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<p>a <a href=\"x>y\">b</a> c</p>"
+      }
+    },
+    {
+      "name": "'<div></div>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<div></div>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<div></div>"
+      }
+    },
+    {
+      "name": "'<style>a{color:red}\\n\\n  b{x:y}</style>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<style>a{color:red}\n\n  b{x:y}</style>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<style>\n  a{color:red}\n\n  b{x:y}\n</style>"
+      }
+    },
+    {
+      "name": "'<br/>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<br/>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<br />"
+      }
+    },
+    {
+      "name": "'<p>line one\\n   line two</p>' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "<p>line one\n   line two</p>",
+        "indent": 2
+      },
+      "expected": {
+        "text": "<p>line one line two</p>"
+      }
+    },
+    {
+      "name": "'text only' indent=2",
+      "input": {
+        "fn": "formatHtml",
+        "text": "text only",
+        "indent": 2
+      },
+      "expected": {
+        "text": "text only"
+      }
+    }
+  ]
+}

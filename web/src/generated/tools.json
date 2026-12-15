@@ -120,6 +120,64 @@
     ]
   },
   {
+    "slug": "base64-encoder-decoder",
+    "name": "Base64 Encoder / Decoder",
+    "category": "developer",
+    "title": "Base64 Encoder and Decoder - Convert Text Online",
+    "description": "Encode text to Base64 or decode Base64 back to text. Supports UTF-8, URL-safe Base64 and optional padding. Free and private.",
+    "summary": "Turn text into Base64 or Base64 back into text. Handles accents, non-Latin letters and emoji.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Encode or Decode.",
+      "Paste your text or Base64 into the box.",
+      "For Encode, choose URL-safe or no padding if you need them.",
+      "Press Copy."
+    ],
+    "benefits": [
+      "Encode and decode in one place.",
+      "UTF-8 safe, so accents and emoji work.",
+      "URL-safe option and padding control.",
+      "Decoding accepts line breaks and missing padding."
+    ],
+    "examples": [
+      "Encode a username and password pair for a basic authentication header.",
+      "Decode a Base64 value from a configuration file to read it."
+    ],
+    "faq": [
+      {
+        "q": "What is Base64?",
+        "a": "A way to write any data using only letters, digits, + and /, so it can travel safely in text such as e-mails and web addresses."
+      },
+      {
+        "q": "Is Base64 encryption?",
+        "a": "No. Anyone can decode it. Do not use it to hide secrets."
+      },
+      {
+        "q": "What is URL-safe Base64?",
+        "a": "It uses - and _ instead of + and /, so the result can sit in a web address. Decoding accepts both kinds."
+      },
+      {
+        "q": "Why does decoding say it is not text?",
+        "a": "Some Base64 holds files or images, not text. To convert an image, use the Image to Base64 tool."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "url-encoder-decoder",
+      "image-to-base64",
+      "json-formatter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "bmi-calculator",
     "name": "BMI Calculator",
     "category": "calculators",
@@ -465,6 +523,64 @@
     "related": [
       "date-difference-calculator",
       "age-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "css-minifier",
+    "name": "CSS Minifier",
+    "category": "developer",
+    "title": "CSS Minifier - Compress and Minify CSS Online",
+    "description": "Minify CSS by removing comments and unneeded spaces. See how many bytes you saved. Strings and urls are left alone. Free and private.",
+    "summary": "Paste CSS to remove comments, line breaks and extra spaces, so the file is smaller and loads faster.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your CSS into the box.",
+      "Read the minified CSS and the size you saved.",
+      "Check your page still looks right.",
+      "Press Copy."
+    ],
+    "benefits": [
+      "Removes comments and unneeded spaces.",
+      "Shows the bytes and percentage saved.",
+      "Keeps strings, urls and calc() spacing intact.",
+      "Private: your code never leaves your browser."
+    ],
+    "examples": [
+      "Shrink a stylesheet before putting it on a live site.",
+      "Compress a small block of CSS for an HTML email."
+    ],
+    "faq": [
+      {
+        "q": "Is it safe?",
+        "a": "It only removes comments and spaces that CSS ignores. It does not rename or merge anything. Spaces that matter, such as the ones in calc(1px + 2px) or in a b selectors, are kept."
+      },
+      {
+        "q": "Will it remove the last semicolon?",
+        "a": "Yes. The semicolon before a closing brace is not needed."
+      },
+      {
+        "q": "Does it keep important comments?",
+        "a": "No. All comments are removed, including licence comments. Keep a copy of the original."
+      },
+      {
+        "q": "How much will I save?",
+        "a": "Typically 20 to 40 percent for hand-written CSS, depending on how much white space and commenting it has."
+      },
+      {
+        "q": "Is my code uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "html-formatter",
+      "json-formatter",
+      "text-formatter"
     ],
     "platforms": [
       "web",
@@ -825,6 +941,64 @@
       "jpg-to-png",
       "png-to-jpg",
       "image-compressor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "html-formatter",
+    "name": "HTML Formatter",
+    "category": "developer",
+    "title": "HTML Formatter - Beautify and Indent HTML Online",
+    "description": "Beautify messy HTML with clean indentation. Keeps pre, script and style content safe. Choose 2 spaces, 4 spaces or tabs. Free and private.",
+    "summary": "Paste HTML and get it back with each tag on its own line and consistent indentation.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your HTML into the box.",
+      "Choose 2 spaces, 4 spaces or a tab for indents.",
+      "Read the result.",
+      "Press Copy."
+    ],
+    "benefits": [
+      "Clean, consistent indentation.",
+      "Text and inline tags like b and a stay together on a line.",
+      "Content of pre, textarea, script and style is kept safe.",
+      "Private: your code never leaves your browser."
+    ],
+    "examples": [
+      "Tidy HTML copied from a page source or an email template.",
+      "Make a minified snippet readable before editing it."
+    ],
+    "faq": [
+      {
+        "q": "Does formatting change how the page looks?",
+        "a": "It is designed not to. White space between words is collapsed the way a browser does, and the text inside pre and textarea is not touched."
+      },
+      {
+        "q": "What about broken HTML?",
+        "a": "It does its best. Unclosed tags are left as they are, and a closing tag without an opening tag is kept on its own line. It does not fix or validate your HTML."
+      },
+      {
+        "q": "Does it format the script and style content?",
+        "a": "It re-indents it but does not change the code itself."
+      },
+      {
+        "q": "Can it minify HTML?",
+        "a": "Not yet. Use the CSS Minifier for styles."
+      },
+      {
+        "q": "Is my code uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "css-minifier",
+      "json-formatter",
+      "text-diff-checker"
     ],
     "platforms": [
       "web",
@@ -1360,6 +1534,122 @@
       "png-to-jpg",
       "image-converter",
       "image-compressor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "json-formatter",
+    "name": "JSON Formatter",
+    "category": "developer",
+    "title": "JSON Formatter - Format, Beautify and Minify JSON",
+    "description": "Format, beautify or minify JSON online. Choose 2 or 4 spaces or tabs, sort keys, and see exactly where an error is. Free and private.",
+    "summary": "Paste JSON to make it easy to read with indents, shrink it to one line, or sort its keys. Errors show the line and column.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your JSON into the box.",
+      "Choose 2 spaces, 4 spaces, a tab, or Minify.",
+      "Tick Sort keys A to Z if you want the keys in order.",
+      "Press Copy."
+    ],
+    "benefits": [
+      "Readable indents or a one-line minified version.",
+      "Large numbers keep every digit.",
+      "Error messages show the line and column.",
+      "Private: your data never leaves your browser."
+    ],
+    "examples": [
+      "Turn a one-line API response into readable, indented JSON.",
+      "Minify a configuration file before pasting it into a request."
+    ],
+    "faq": [
+      {
+        "q": "Does it change my numbers?",
+        "a": "No. Numbers and strings are copied exactly as you typed them, so a long ID like 12345678901234567890 is not rounded, which many formatters do."
+      },
+      {
+        "q": "What does Sort keys do?",
+        "a": "It puts the keys of every object in A to Z order. Arrays keep their order."
+      },
+      {
+        "q": "What if my JSON is invalid?",
+        "a": "You see a message with the line and column. Common causes are a trailing comma, single quotes or a missing quote."
+      },
+      {
+        "q": "Does it accept comments or trailing commas?",
+        "a": "No. It follows the JSON standard strictly, which does not allow them."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "json-validator",
+      "base64-encoder-decoder",
+      "text-diff-checker"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "json-validator",
+    "name": "JSON Validator",
+    "category": "developer",
+    "title": "JSON Validator - Check JSON Online and Find Errors",
+    "description": "Check if your JSON is valid. If not, see the exact line and column of the first error with a clear explanation. Free and private.",
+    "summary": "Paste JSON to find out at once if it is valid, and where the first mistake is if it is not.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your JSON into the box.",
+      "Read the result: valid, or the first error.",
+      "Fix the error at the line and column shown.",
+      "Paste again until it says Valid JSON."
+    ],
+    "benefits": [
+      "Clear message for the first error.",
+      "Shows the line with a marker under the problem.",
+      "Strict, standard JSON checking.",
+      "Private: your data never leaves your browser."
+    ],
+    "examples": [
+      "Find the missing comma in a long configuration file.",
+      "Check an API response is valid before using it."
+    ],
+    "faq": [
+      {
+        "q": "What does it check?",
+        "a": "That the text follows the JSON standard: double-quoted keys and strings, no trailing commas, no comments, and valid numbers."
+      },
+      {
+        "q": "Why does it only show one error?",
+        "a": "After the first mistake the rest cannot be read reliably. Fix it and the next one, if any, appears."
+      },
+      {
+        "q": "Are single quotes allowed?",
+        "a": "No. JSON requires double quotes."
+      },
+      {
+        "q": "Can it check very large files?",
+        "a": "Yes, within what your browser can handle. Nothing is sent over the internet."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "json-formatter",
+      "base64-encoder-decoder",
+      "url-encoder-decoder"
     ],
     "platforms": [
       "web",
@@ -2335,6 +2625,64 @@
     ]
   },
   {
+    "slug": "random-number-generator",
+    "name": "Random Number Generator",
+    "category": "generators",
+    "title": "Random Number Generator - Pick Random Numbers Fast",
+    "description": "Generate random whole numbers between any two values. Ask for several, with or without repeats. Uses your browser's secure random. Free.",
+    "summary": "Choose a smallest and largest number and how many you want. Turn on No repeats for a draw, such as lottery or raffle numbers.",
+    "privacy": "🔒 Everything is made in your browser. Nothing is sent anywhere.",
+    "status": "published",
+    "howTo": [
+      "Enter the smallest and largest number.",
+      "Enter how many numbers you want.",
+      "Tick No repeats if each number may only appear once.",
+      "Press Generate, then Copy."
+    ],
+    "benefits": [
+      "Any range from -1,000,000,000 to 1,000,000,000.",
+      "Up to 1,000 numbers at a time.",
+      "No repeats option for fair draws.",
+      "Unbiased: uses secure random numbers."
+    ],
+    "examples": [
+      "Pick 6 different numbers from 1 to 49.",
+      "Roll a 20-sided dice by using 1 to 20."
+    ],
+    "faq": [
+      {
+        "q": "Are the numbers really random?",
+        "a": "They come from your browser's secure random generator, which is suitable for draws and games. It is not a certified lottery system."
+      },
+      {
+        "q": "Does it include the smallest and largest numbers?",
+        "a": "Yes, both can appear."
+      },
+      {
+        "q": "What does No repeats do?",
+        "a": "Each number appears at most once, like drawing from a hat. You cannot ask for more numbers than the range holds."
+      },
+      {
+        "q": "Is it fair, with no bias to small numbers?",
+        "a": "Yes. It discards values that would favour some numbers, so every number is equally likely."
+      },
+      {
+        "q": "Does it work offline?",
+        "a": "Yes, once the page has loaded."
+      }
+    ],
+    "related": [
+      "uuid-generator",
+      "password-generator",
+      "percentage-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "remove-duplicate-lines",
     "name": "Remove Duplicate Lines",
     "category": "text",
@@ -3033,6 +3381,122 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "url-encoder-decoder",
+    "name": "URL Encoder / Decoder",
+    "category": "developer",
+    "title": "URL Encoder and Decoder - Percent Encode Online",
+    "description": "Encode text for use in a web address or decode percent-encoded URLs back to readable text. Handles accents and emoji. Free and private.",
+    "summary": "Encode special characters in a URL as %XX codes, or decode a URL back to readable text.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Encode or Decode.",
+      "Paste your text or URL.",
+      "For Encode, choose Whole value (a part of a URL) or Full URL (keeps / ? & = intact).",
+      "Press Copy."
+    ],
+    "benefits": [
+      "Encode a value or a full URL.",
+      "Decode with an option for + meaning a space.",
+      "Accents and emoji are encoded as UTF-8.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "Encode a search term with spaces and symbols before adding it to a link.",
+      "Decode a long tracking link to see what it contains."
+    ],
+    "faq": [
+      {
+        "q": "Which encode option should I use?",
+        "a": "Use Whole value for one piece, such as a search term or a parameter value. It encodes / ? & = too. Use Full URL for a complete address, where those characters have a meaning and must stay."
+      },
+      {
+        "q": "What does + as space mean?",
+        "a": "Web forms write spaces as +. Tick it when decoding form data. Leave it off for ordinary URLs, where + is a plus sign."
+      },
+      {
+        "q": "Why does decoding fail?",
+        "a": "A % must be followed by two hex digits, and the codes must form real characters. Text like 100% is not valid URL encoding."
+      },
+      {
+        "q": "Are letters like é encoded?",
+        "a": "Yes, as UTF-8 bytes, so é becomes %C3%A9."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "base64-encoder-decoder",
+      "json-formatter",
+      "text-reverser"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "uuid-generator",
+    "name": "UUID Generator",
+    "category": "developer",
+    "title": "UUID Generator - Random v4 UUIDs Online",
+    "description": "Generate random version 4 UUIDs (GUIDs) in bulk. Choose upper or lower case and with or without hyphens. Free and made in your browser.",
+    "summary": "Create one or up to 1,000 random UUIDs (also called GUIDs) at a time and copy them all.",
+    "privacy": "🔒 Everything is made in your browser. Nothing is sent anywhere.",
+    "status": "published",
+    "howTo": [
+      "Choose how many UUIDs you need.",
+      "Pick upper case or lower case, and hyphens on or off.",
+      "Press Generate.",
+      "Press Copy to copy them all."
+    ],
+    "benefits": [
+      "Up to 1,000 at once.",
+      "Upper or lower case, with or without hyphens.",
+      "Made from your browser's secure random numbers.",
+      "Private: nothing is sent anywhere."
+    ],
+    "examples": [
+      "Create ID values for test data.",
+      "Make a unique key for a database row or a file name."
+    ],
+    "faq": [
+      {
+        "q": "What is a UUID?",
+        "a": "A 128-bit label written as 32 hex digits, for example 3f2b8c1e-5a47-4d0e-9c6b-7e1a2b3c4d5e. UUIDs are used as unique IDs. GUID is the same thing in Microsoft software."
+      },
+      {
+        "q": "Can two be the same?",
+        "a": "In theory yes, in practice no. A version 4 UUID has 122 random bits, so the chance of a repeat is astronomically small."
+      },
+      {
+        "q": "Is it secure random?",
+        "a": "It uses your browser's cryptographically secure random generator, not Math.random."
+      },
+      {
+        "q": "Which version is this?",
+        "a": "Version 4, the random kind. It has no time or computer information in it."
+      },
+      {
+        "q": "Are they stored anywhere?",
+        "a": "No. They exist only on your screen until you copy them."
+      }
+    ],
+    "related": [
+      "random-number-generator",
+      "password-generator",
+      "base64-encoder-decoder"
+    ],
     "platforms": [
       "web",
       "android",

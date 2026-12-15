@@ -1,0 +1,1058 @@
+{
+  "tool": "base64-encoder-decoder",
+  "cases": [
+    {
+      "name": "encode 'Hello, World!' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "Hello, World!",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "SGVsbG8sIFdvcmxkIQ=="
+      }
+    },
+    {
+      "name": "encode 'Hello, World!' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "Hello, World!",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "SGVsbG8sIFdvcmxkIQ"
+      }
+    },
+    {
+      "name": "encode 'Hello, World!' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "Hello, World!",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "SGVsbG8sIFdvcmxkIQ=="
+      }
+    },
+    {
+      "name": "encode 'Hello, World!' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "Hello, World!",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "SGVsbG8sIFdvcmxkIQ"
+      }
+    },
+    {
+      "name": "encode '' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "encode '' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "encode '' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "encode '' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "encode 'a' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "a",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "YQ=="
+      }
+    },
+    {
+      "name": "encode 'a' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "a",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "YQ"
+      }
+    },
+    {
+      "name": "encode 'a' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "a",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "YQ=="
+      }
+    },
+    {
+      "name": "encode 'a' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "a",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "YQ"
+      }
+    },
+    {
+      "name": "encode 'ab' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "ab",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "YWI="
+      }
+    },
+    {
+      "name": "encode 'ab' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "ab",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "YWI"
+      }
+    },
+    {
+      "name": "encode 'ab' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "ab",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "YWI="
+      }
+    },
+    {
+      "name": "encode 'ab' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "ab",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "YWI"
+      }
+    },
+    {
+      "name": "encode 'abc' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "abc",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "YWJj"
+      }
+    },
+    {
+      "name": "encode 'abc' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "abc",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "YWJj"
+      }
+    },
+    {
+      "name": "encode 'abc' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "abc",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "YWJj"
+      }
+    },
+    {
+      "name": "encode 'abc' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "abc",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "YWJj"
+      }
+    },
+    {
+      "name": "encode 'abcd' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "abcd",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "YWJjZA=="
+      }
+    },
+    {
+      "name": "encode 'abcd' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "abcd",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "YWJjZA"
+      }
+    },
+    {
+      "name": "encode 'abcd' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "abcd",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "YWJjZA=="
+      }
+    },
+    {
+      "name": "encode 'abcd' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "abcd",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "YWJjZA"
+      }
+    },
+    {
+      "name": "encode 'héllo wörld' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "héllo wörld",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "aMOpbGxvIHfDtnJsZA=="
+      }
+    },
+    {
+      "name": "encode 'héllo wörld' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "héllo wörld",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "aMOpbGxvIHfDtnJsZA"
+      }
+    },
+    {
+      "name": "encode 'héllo wörld' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "héllo wörld",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "aMOpbGxvIHfDtnJsZA=="
+      }
+    },
+    {
+      "name": "encode 'héllo wörld' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "héllo wörld",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "aMOpbGxvIHfDtnJsZA"
+      }
+    },
+    {
+      "name": "encode '日本語のテキスト' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "日本語のテキスト",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "5pel5pys6Kqe44Gu44OG44Kt44K544OI"
+      }
+    },
+    {
+      "name": "encode '日本語のテキスト' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "日本語のテキスト",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "5pel5pys6Kqe44Gu44OG44Kt44K544OI"
+      }
+    },
+    {
+      "name": "encode '日本語のテキスト' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "日本語のテキスト",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "5pel5pys6Kqe44Gu44OG44Kt44K544OI"
+      }
+    },
+    {
+      "name": "encode '日本語のテキスト' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "日本語のテキスト",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "5pel5pys6Kqe44Gu44OG44Kt44K544OI"
+      }
+    },
+    {
+      "name": "encode 'emoji 👨\\u200d👩\\u200d👧🇵🇰' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "emoji 👨‍👩‍👧🇵🇰",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "ZW1vamkg8J+RqOKAjfCfkanigI3wn5Gn8J+HtfCfh7A="
+      }
+    },
+    {
+      "name": "encode 'emoji 👨\\u200d👩\\u200d👧🇵🇰' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "emoji 👨‍👩‍👧🇵🇰",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "ZW1vamkg8J+RqOKAjfCfkanigI3wn5Gn8J+HtfCfh7A"
+      }
+    },
+    {
+      "name": "encode 'emoji 👨\\u200d👩\\u200d👧🇵🇰' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "emoji 👨‍👩‍👧🇵🇰",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "ZW1vamkg8J-RqOKAjfCfkanigI3wn5Gn8J-HtfCfh7A="
+      }
+    },
+    {
+      "name": "encode 'emoji 👨\\u200d👩\\u200d👧🇵🇰' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "emoji 👨‍👩‍👧🇵🇰",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "ZW1vamkg8J-RqOKAjfCfkanigI3wn5Gn8J-HtfCfh7A"
+      }
+    },
+    {
+      "name": "encode 'a?b>c~d' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "a?b>c~d",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "YT9iPmN+ZA=="
+      }
+    },
+    {
+      "name": "encode 'a?b>c~d' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "a?b>c~d",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "YT9iPmN+ZA"
+      }
+    },
+    {
+      "name": "encode 'a?b>c~d' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "a?b>c~d",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "YT9iPmN-ZA=="
+      }
+    },
+    {
+      "name": "encode 'a?b>c~d' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "a?b>c~d",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "YT9iPmN-ZA"
+      }
+    },
+    {
+      "name": "encode 'line1\\nline2\\ttab' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "line1\nline2\ttab",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "bGluZTEKbGluZTIJdGFi"
+      }
+    },
+    {
+      "name": "encode 'line1\\nline2\\ttab' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "line1\nline2\ttab",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "bGluZTEKbGluZTIJdGFi"
+      }
+    },
+    {
+      "name": "encode 'line1\\nline2\\ttab' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "line1\nline2\ttab",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "bGluZTEKbGluZTIJdGFi"
+      }
+    },
+    {
+      "name": "encode 'line1\\nline2\\ttab' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "line1\nline2\ttab",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "bGluZTEKbGluZTIJdGFi"
+      }
+    },
+    {
+      "name": "encode '??>>~~' url=False pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "??>>~~",
+        "urlSafe": false,
+        "padding": true
+      },
+      "expected": {
+        "text": "Pz8+Pn5+"
+      }
+    },
+    {
+      "name": "encode '??>>~~' url=False pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "??>>~~",
+        "urlSafe": false,
+        "padding": false
+      },
+      "expected": {
+        "text": "Pz8+Pn5+"
+      }
+    },
+    {
+      "name": "encode '??>>~~' url=True pad=True",
+      "input": {
+        "fn": "base64Encode",
+        "text": "??>>~~",
+        "urlSafe": true,
+        "padding": true
+      },
+      "expected": {
+        "text": "Pz8-Pn5-"
+      }
+    },
+    {
+      "name": "encode '??>>~~' url=True pad=False",
+      "input": {
+        "fn": "base64Encode",
+        "text": "??>>~~",
+        "urlSafe": true,
+        "padding": false
+      },
+      "expected": {
+        "text": "Pz8-Pn5-"
+      }
+    },
+    {
+      "name": "decode SGVsbG8sIFdvcmxkIQ==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "SGVsbG8sIFdvcmxkIQ=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hello, World!"
+      }
+    },
+    {
+      "name": "decode no padding SGVsbG8sIFdvcmxkIQ==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "SGVsbG8sIFdvcmxkIQ"
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hello, World!"
+      }
+    },
+    {
+      "name": "decode urlsafe 'Hello, World!'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "SGVsbG8sIFdvcmxkIQ=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hello, World!"
+      }
+    },
+    {
+      "name": "decode ",
+      "input": {
+        "fn": "base64Decode",
+        "text": ""
+      },
+      "expected": {
+        "ok": true,
+        "text": ""
+      }
+    },
+    {
+      "name": "decode no padding ",
+      "input": {
+        "fn": "base64Decode",
+        "text": ""
+      },
+      "expected": {
+        "ok": true,
+        "text": ""
+      }
+    },
+    {
+      "name": "decode urlsafe ''",
+      "input": {
+        "fn": "base64Decode",
+        "text": ""
+      },
+      "expected": {
+        "ok": true,
+        "text": ""
+      }
+    },
+    {
+      "name": "decode YQ==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YQ=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "a"
+      }
+    },
+    {
+      "name": "decode no padding YQ==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YQ"
+      },
+      "expected": {
+        "ok": true,
+        "text": "a"
+      }
+    },
+    {
+      "name": "decode urlsafe 'a'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YQ=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "a"
+      }
+    },
+    {
+      "name": "decode YWI=",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWI="
+      },
+      "expected": {
+        "ok": true,
+        "text": "ab"
+      }
+    },
+    {
+      "name": "decode no padding YWI=",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWI"
+      },
+      "expected": {
+        "ok": true,
+        "text": "ab"
+      }
+    },
+    {
+      "name": "decode urlsafe 'ab'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWI="
+      },
+      "expected": {
+        "ok": true,
+        "text": "ab"
+      }
+    },
+    {
+      "name": "decode YWJj",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWJj"
+      },
+      "expected": {
+        "ok": true,
+        "text": "abc"
+      }
+    },
+    {
+      "name": "decode no padding YWJj",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWJj"
+      },
+      "expected": {
+        "ok": true,
+        "text": "abc"
+      }
+    },
+    {
+      "name": "decode urlsafe 'abc'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWJj"
+      },
+      "expected": {
+        "ok": true,
+        "text": "abc"
+      }
+    },
+    {
+      "name": "decode YWJjZA==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWJjZA=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "abcd"
+      }
+    },
+    {
+      "name": "decode no padding YWJjZA==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWJjZA"
+      },
+      "expected": {
+        "ok": true,
+        "text": "abcd"
+      }
+    },
+    {
+      "name": "decode urlsafe 'abcd'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YWJjZA=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "abcd"
+      }
+    },
+    {
+      "name": "decode aMOpbGxvIHfDtnJsZA==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "aMOpbGxvIHfDtnJsZA=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "héllo wörld"
+      }
+    },
+    {
+      "name": "decode no padding aMOpbGxvIHfDtnJsZA==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "aMOpbGxvIHfDtnJsZA"
+      },
+      "expected": {
+        "ok": true,
+        "text": "héllo wörld"
+      }
+    },
+    {
+      "name": "decode urlsafe 'héllo wörld'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "aMOpbGxvIHfDtnJsZA=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "héllo wörld"
+      }
+    },
+    {
+      "name": "decode 5pel5pys6Kqe44Gu44OG44Kt44K544OI",
+      "input": {
+        "fn": "base64Decode",
+        "text": "5pel5pys6Kqe44Gu44OG44Kt44K544OI"
+      },
+      "expected": {
+        "ok": true,
+        "text": "日本語のテキスト"
+      }
+    },
+    {
+      "name": "decode no padding 5pel5pys6Kqe44Gu44OG44Kt44K544OI",
+      "input": {
+        "fn": "base64Decode",
+        "text": "5pel5pys6Kqe44Gu44OG44Kt44K544OI"
+      },
+      "expected": {
+        "ok": true,
+        "text": "日本語のテキスト"
+      }
+    },
+    {
+      "name": "decode urlsafe '日本語のテキスト'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "5pel5pys6Kqe44Gu44OG44Kt44K544OI"
+      },
+      "expected": {
+        "ok": true,
+        "text": "日本語のテキスト"
+      }
+    },
+    {
+      "name": "decode ZW1vamkg8J+RqOKAjfCfkanigI3wn5Gn8J+HtfCfh7A=",
+      "input": {
+        "fn": "base64Decode",
+        "text": "ZW1vamkg8J+RqOKAjfCfkanigI3wn5Gn8J+HtfCfh7A="
+      },
+      "expected": {
+        "ok": true,
+        "text": "emoji 👨‍👩‍👧🇵🇰"
+      }
+    },
+    {
+      "name": "decode no padding ZW1vamkg8J+RqOKAjfCfkanigI3wn5Gn8J+HtfCfh7A=",
+      "input": {
+        "fn": "base64Decode",
+        "text": "ZW1vamkg8J+RqOKAjfCfkanigI3wn5Gn8J+HtfCfh7A"
+      },
+      "expected": {
+        "ok": true,
+        "text": "emoji 👨‍👩‍👧🇵🇰"
+      }
+    },
+    {
+      "name": "decode urlsafe 'emoji 👨\\u200d👩\\u200d👧🇵🇰'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "ZW1vamkg8J-RqOKAjfCfkanigI3wn5Gn8J-HtfCfh7A="
+      },
+      "expected": {
+        "ok": true,
+        "text": "emoji 👨‍👩‍👧🇵🇰"
+      }
+    },
+    {
+      "name": "decode YT9iPmN+ZA==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YT9iPmN+ZA=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "a?b>c~d"
+      }
+    },
+    {
+      "name": "decode no padding YT9iPmN+ZA==",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YT9iPmN+ZA"
+      },
+      "expected": {
+        "ok": true,
+        "text": "a?b>c~d"
+      }
+    },
+    {
+      "name": "decode urlsafe 'a?b>c~d'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "YT9iPmN-ZA=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "a?b>c~d"
+      }
+    },
+    {
+      "name": "decode bGluZTEKbGluZTIJdGFi",
+      "input": {
+        "fn": "base64Decode",
+        "text": "bGluZTEKbGluZTIJdGFi"
+      },
+      "expected": {
+        "ok": true,
+        "text": "line1\nline2\ttab"
+      }
+    },
+    {
+      "name": "decode no padding bGluZTEKbGluZTIJdGFi",
+      "input": {
+        "fn": "base64Decode",
+        "text": "bGluZTEKbGluZTIJdGFi"
+      },
+      "expected": {
+        "ok": true,
+        "text": "line1\nline2\ttab"
+      }
+    },
+    {
+      "name": "decode urlsafe 'line1\\nline2\\ttab'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "bGluZTEKbGluZTIJdGFi"
+      },
+      "expected": {
+        "ok": true,
+        "text": "line1\nline2\ttab"
+      }
+    },
+    {
+      "name": "decode Pz8+Pn5+",
+      "input": {
+        "fn": "base64Decode",
+        "text": "Pz8+Pn5+"
+      },
+      "expected": {
+        "ok": true,
+        "text": "??>>~~"
+      }
+    },
+    {
+      "name": "decode no padding Pz8+Pn5+",
+      "input": {
+        "fn": "base64Decode",
+        "text": "Pz8+Pn5+"
+      },
+      "expected": {
+        "ok": true,
+        "text": "??>>~~"
+      }
+    },
+    {
+      "name": "decode urlsafe '??>>~~'",
+      "input": {
+        "fn": "base64Decode",
+        "text": "Pz8-Pn5-"
+      },
+      "expected": {
+        "ok": true,
+        "text": "??>>~~"
+      }
+    },
+    {
+      "name": "decode with line breaks",
+      "input": {
+        "fn": "base64Decode",
+        "text": "SGVs\nbG8s IFdv\r\ncmxkIQ=="
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hello, World!"
+      }
+    },
+    {
+      "name": "decode bad? 'SGVsbG8*'",
+      "input": {
+        "fn": "base64DecodeOk",
+        "text": "SGVsbG8*"
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad? 'A'",
+      "input": {
+        "fn": "base64DecodeOk",
+        "text": "A"
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad? 'SGVsb'",
+      "input": {
+        "fn": "base64DecodeOk",
+        "text": "SGVsb"
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad? '===='",
+      "input": {
+        "fn": "base64DecodeOk",
+        "text": "===="
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad? '/w=='",
+      "input": {
+        "fn": "base64DecodeOk",
+        "text": "/w=="
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad? 'SGVsbG8==='",
+      "input": {
+        "fn": "base64DecodeOk",
+        "text": "SGVsbG8==="
+      },
+      "expected": {
+        "ok": false
+      }
+    },
+    {
+      "name": "decode bad? '@@@@'",
+      "input": {
+        "fn": "base64DecodeOk",
+        "text": "@@@@"
+      },
+      "expected": {
+        "ok": false
+      }
+    }
+  ]
+}

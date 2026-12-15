@@ -20,6 +20,11 @@ import { rgbToHex, rgbToHsl } from '@/lib/image/color';
 import { isHeic } from '@/lib/image/heic';
 import { formatPdfDate, pageSizeName, pdfVersion, rotationAfter, watermarkOrigin, type Turn } from '@/lib/pdf/tools';
 import { diffLines, findAndReplace, generateLorem, removeDuplicateLines, removeExtraSpaces, reverseText, sortLines, type LoremUnit, type ReverseMode, type SortBy } from '@/lib/text/tools';
+import { parseJson, formatJson, type JsonFormatOptions } from '@/lib/dev/json';
+import { decodeBase64, decodeUrl, encodeBase64, encodeUrl, type UrlScope } from '@/lib/dev/text-codec';
+import { formatHtml } from '@/lib/dev/html';
+import { minifyCss } from '@/lib/dev/css';
+import { formatUuid, uuidFromBytes, validateRandom } from '@/lib/dev/ids';
 import { pageFileName, renderSize } from '@/lib/pdf/render';
 import { maskToAlpha } from '@/lib/image/background';
 import { mergePlan, pagesAfterDelete, parseRanges, splitEvery } from '@/lib/pdf/ranges';
@@ -122,6 +127,19 @@ function run(c: Case) {
     case 'findAndReplace': return findAndReplace(c.input.text as string, c.input.find as string, c.input.replace as string, { matchCase: c.input.matchCase as boolean, wholeWord: c.input.wholeWord as boolean, regex: c.input.regex as boolean });
     case 'generateLorem': return { text: generateLorem(c.input.unit as LoremUnit, c.input.count as number, c.input.start as boolean, c.input.seed as number) };
     case 'diffStats': { const r = diffLines(c.input.a as string, c.input.b as string, { ignoreCase: c.input.ignoreCase as boolean, ignoreSpace: c.input.ignoreSpace as boolean }); if ('error' in r) throw new Error(r.error); return { same: r.same, removed: r.removed, added: r.added }; }
+    case 'jsonValid': return { valid: parseJson(c.input.text as string).ok };
+    case 'jsonFormat': { const r = formatJson(c.input.text as string, { indent: c.input.indent as JsonFormatOptions['indent'], sortKeys: c.input.sortKeys as boolean }); if (!r.ok) throw new Error(r.error.message); return { text: r.text }; }
+    case 'base64Encode': return { text: encodeBase64(c.input.text as string, { urlSafe: c.input.urlSafe as boolean, padding: c.input.padding as boolean }) };
+    case 'base64Decode': return decodeBase64(c.input.text as string);
+    case 'base64DecodeOk': return { ok: decodeBase64(c.input.text as string).ok };
+    case 'urlEncode': return encodeUrl(c.input.text as string, c.input.scope as UrlScope);
+    case 'urlDecode': return decodeUrl(c.input.text as string, c.input.plus as boolean);
+    case 'urlDecodeOk': return { ok: decodeUrl(c.input.text as string, false).ok };
+    case 'uuidFromBytes': return { text: uuidFromBytes(Uint8Array.from((c.input.hex as string).match(/../g)!.map((h) => parseInt(h, 16)))) };
+    case 'uuidFormat': return { text: formatUuid(uuidFromBytes(Uint8Array.from((c.input.hex as string).match(/../g)!.map((h) => parseInt(h, 16)))), { uppercase: c.input.uppercase as boolean, hyphens: c.input.hyphens as boolean }) };
+    case 'randomValid': return { ok: validateRandom(c.input.min as number, c.input.max as number, c.input.count as number, c.input.unique as boolean) === null };
+    case 'minifyCss': return { text: minifyCss(c.input.text as string).text };
+    case 'formatHtml': return { text: formatHtml(c.input.text as string, c.input.indent as 2 | 4 | 'tab') };
     case 'renderSize': return renderSize(c.input.widthPt as number, c.input.heightPt as number, c.input.dpi as number);
     case 'pageFileName': return { name: pageFileName(c.input.base as string, c.input.page as number, c.input.total as number, c.input.ext as string) };
     case 'compressLevel': return compressLevel(c.input.level as Level);
@@ -133,7 +151,7 @@ function run(c: Case) {
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg', 'pdf-rotator', 'pdf-page-deleter', 'pdf-watermark', 'pdf-metadata-viewer', 'jpg-to-pdf', 'pdf-to-jpg', 'remove-duplicate-lines', 'remove-extra-spaces', 'text-reverser', 'text-sorter', 'find-and-replace', 'lorem-ipsum-generator', 'text-diff-checker']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg', 'pdf-rotator', 'pdf-page-deleter', 'pdf-watermark', 'pdf-metadata-viewer', 'jpg-to-pdf', 'pdf-to-jpg', 'remove-duplicate-lines', 'remove-extra-spaces', 'text-reverser', 'text-sorter', 'find-and-replace', 'lorem-ipsum-generator', 'text-diff-checker', 'json-formatter', 'json-validator', 'base64-encoder-decoder', 'url-encoder-decoder', 'html-formatter', 'css-minifier', 'uuid-generator', 'random-number-generator']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });
