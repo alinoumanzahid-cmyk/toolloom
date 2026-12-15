@@ -43,3 +43,8 @@ The MIT licence text above for qrcode-generator applies in the same words to the
 - Licence: Apache-2.0. Copyright Mozilla Foundation and contributors. Full text: web/node_modules/pdfjs-dist/LICENSE (also copied to web/public/pdfjs/LICENSE at build time).
 - Source: https://github.com/mozilla/pdf.js
 - The package also ships helper libraries under their own licences (OpenJPEG, JBIG2, QCMS, QuickJS: see the LICENSE_* files in pdfjs-dist/wasm). QuickJS is not used by this site.
+
+## terser 5.51.4 (JavaScript Minifier)
+- Licence: BSD-2-Clause. Copyright Mihai Bazon and contributors. Full text: web/node_modules/terser/LICENSE.
+- Source: https://github.com/terser/terser
+- Dependencies used in the browser: acorn (MIT), @jridgewell/source-map and its dependencies (MIT), source-map-support (MIT).

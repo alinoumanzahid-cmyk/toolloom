@@ -4,7 +4,7 @@ import { getTool, publishedTools, relatedTools, searchTools } from '@/lib/tools'
 describe('tool registry', () => {
   it('has all launch tools', () => {
     expect(publishedTools().map((t) => t.slug).sort()).toEqual([
-      'age-calculator', 'base64-encoder-decoder', 'bmi-calculator', 'case-converter', 'character-counter', 'color-picker', 'compound-interest-calculator', 'countdown-calculator', 'css-minifier', 'currency-converter', 'date-difference-calculator', 'discount-calculator', 'find-and-replace', 'fuel-cost-calculator', 'heic-to-jpg', 'html-formatter', 'image-compressor', 'image-converter', 'image-cropper', 'image-resizer', 'image-rotator', 'image-to-base64', 'image-to-pdf', 'jpg-to-pdf', 'jpg-to-png', 'json-formatter', 'json-validator', 'loan-emi-calculator', 'lorem-ipsum-generator', 'password-generator', 'pdf-compressor', 'pdf-merger', 'pdf-metadata-viewer', 'pdf-page-deleter', 'pdf-page-extractor', 'pdf-rotator', 'pdf-splitter', 'pdf-to-jpg', 'pdf-watermark', 'percentage-calculator', 'png-to-jpg', 'profit-margin-calculator', 'qr-code-generator', 'random-number-generator', 'remove-duplicate-lines', 'remove-extra-spaces', 'roas-calculator', 'roi-calculator', 'salary-calculator', 'storage-calculator', 'text-diff-checker', 'text-formatter', 'text-reverser', 'text-sorter', 'time-zone-converter', 'unit-converter', 'url-encoder-decoder', 'uuid-generator', 'webp-converter', 'word-counter',
+      'age-calculator', 'base64-encoder-decoder', 'bmi-calculator', 'case-converter', 'character-counter', 'color-picker', 'compound-interest-calculator', 'countdown-calculator', 'css-minifier', 'currency-converter', 'date-difference-calculator', 'discount-calculator', 'find-and-replace', 'fuel-cost-calculator', 'heic-to-jpg', 'html-formatter', 'image-compressor', 'image-converter', 'image-cropper', 'image-resizer', 'image-rotator', 'image-to-base64', 'image-to-pdf', 'javascript-minifier', 'jpg-to-pdf', 'jpg-to-png', 'json-formatter', 'json-validator', 'loan-emi-calculator', 'lorem-ipsum-generator', 'password-generator', 'pdf-compressor', 'pdf-merger', 'pdf-metadata-viewer', 'pdf-page-deleter', 'pdf-page-extractor', 'pdf-rotator', 'pdf-splitter', 'pdf-to-jpg', 'pdf-watermark', 'percentage-calculator', 'png-to-jpg', 'profit-margin-calculator', 'qr-code-generator', 'random-number-generator', 'remove-duplicate-lines', 'remove-extra-spaces', 'roas-calculator', 'roi-calculator', 'salary-calculator', 'storage-calculator', 'text-diff-checker', 'text-formatter', 'text-reverser', 'text-sorter', 'time-zone-converter', 'unit-converter', 'url-encoder-decoder', 'uuid-generator', 'webp-converter', 'word-counter',
     ]);
   });
   it('resolves related tools', () => {
@@ -15,6 +15,6 @@ describe('tool registry', () => {
     expect(searchTools('image').length).toBe(13);
     expect(searchTools('calculator').length).toBe(14);
     expect(searchTools('zzzz')).toEqual([]);
-    expect(searchTools('').length).toBe(60);
+    expect(searchTools('').length).toBe(61);
   });
 });

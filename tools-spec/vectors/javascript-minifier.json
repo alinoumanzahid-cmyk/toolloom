@@ -1,0 +1,225 @@
+{
+  "tool": "javascript-minifier",
+  "cases": [
+    {
+      "name": "sum",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "// add numbers\nfunction add(first, second) {\n  const total = first + second;\n  return total;\n}\nreturn add(2, 40);",
+        "rename": true
+      },
+      "expected": {
+        "result": 42
+      }
+    },
+    {
+      "name": "sum without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "// add numbers\nfunction add(first, second) {\n  const total = first + second;\n  return total;\n}\nreturn add(2, 40);",
+        "rename": false
+      },
+      "expected": {
+        "result": 42
+      }
+    },
+    {
+      "name": "loop",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "let result = [];\nfor (let index = 0; index < 5; index++) {\n  if (index % 2 === 0) { result.push(index * index); }\n}\nreturn result.join(',');",
+        "rename": true
+      },
+      "expected": {
+        "result": "0,4,16"
+      }
+    },
+    {
+      "name": "loop without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "let result = [];\nfor (let index = 0; index < 5; index++) {\n  if (index % 2 === 0) { result.push(index * index); }\n}\nreturn result.join(',');",
+        "rename": false
+      },
+      "expected": {
+        "result": "0,4,16"
+      }
+    },
+    {
+      "name": "closure",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "function counter() {\n  let count = 0;\n  return function () { count += 1; return count; };\n}\nconst next = counter();\nnext(); next();\nreturn next();",
+        "rename": true
+      },
+      "expected": {
+        "result": 3
+      }
+    },
+    {
+      "name": "closure without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "function counter() {\n  let count = 0;\n  return function () { count += 1; return count; };\n}\nconst next = counter();\nnext(); next();\nreturn next();",
+        "rename": false
+      },
+      "expected": {
+        "result": 3
+      }
+    },
+    {
+      "name": "strings",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "const greeting = 'Hello, ' + \"wor\" + `ld ${1 + 1}`;\n/* block comment */\nreturn greeting.toUpperCase();",
+        "rename": true
+      },
+      "expected": {
+        "result": "HELLO, WORLD 2"
+      }
+    },
+    {
+      "name": "strings without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "const greeting = 'Hello, ' + \"wor\" + `ld ${1 + 1}`;\n/* block comment */\nreturn greeting.toUpperCase();",
+        "rename": false
+      },
+      "expected": {
+        "result": "HELLO, WORLD 2"
+      }
+    },
+    {
+      "name": "objects",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "const person = { name: 'Ali', tags: ['a', 'b'], greet() { return 'Hi ' + this.name; } };\nconst { name, tags } = person;\nreturn [name, tags.length, person.greet()].join('|');",
+        "rename": true
+      },
+      "expected": {
+        "result": "Ali|2|Hi Ali"
+      }
+    },
+    {
+      "name": "objects without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "const person = { name: 'Ali', tags: ['a', 'b'], greet() { return 'Hi ' + this.name; } };\nconst { name, tags } = person;\nreturn [name, tags.length, person.greet()].join('|');",
+        "rename": false
+      },
+      "expected": {
+        "result": "Ali|2|Hi Ali"
+      }
+    },
+    {
+      "name": "regex",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "const text = 'a1b22c333';\nreturn text.replace(/\\d+/g, (m) => '<' + m.length + '>');",
+        "rename": true
+      },
+      "expected": {
+        "result": "a<1>b<2>c<3>"
+      }
+    },
+    {
+      "name": "regex without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "const text = 'a1b22c333';\nreturn text.replace(/\\d+/g, (m) => '<' + m.length + '>');",
+        "rename": false
+      },
+      "expected": {
+        "result": "a<1>b<2>c<3>"
+      }
+    },
+    {
+      "name": "asi",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "let a = 1\nlet b = 2\nconst c = a + b\nreturn c * 7",
+        "rename": true
+      },
+      "expected": {
+        "result": 21
+      }
+    },
+    {
+      "name": "asi without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "let a = 1\nlet b = 2\nconst c = a + b\nreturn c * 7",
+        "rename": false
+      },
+      "expected": {
+        "result": 21
+      }
+    },
+    {
+      "name": "class",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "class Animal {\n  constructor(kind) { this.kind = kind; }\n  speak() { return this.kind + ' makes a sound'; }\n}\nclass Dog extends Animal { speak() { return super.speak() + ' (woof)'; } }\nreturn new Dog('dog').speak();",
+        "rename": true
+      },
+      "expected": {
+        "result": "dog makes a sound (woof)"
+      }
+    },
+    {
+      "name": "class without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "class Animal {\n  constructor(kind) { this.kind = kind; }\n  speak() { return this.kind + ' makes a sound'; }\n}\nclass Dog extends Animal { speak() { return super.speak() + ' (woof)'; } }\nreturn new Dog('dog').speak();",
+        "rename": false
+      },
+      "expected": {
+        "result": "dog makes a sound (woof)"
+      }
+    },
+    {
+      "name": "deadcode",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "function unused() { return 1; }\nif (false) { return 'never'; }\nconst x = 3 * 4;\nreturn x;",
+        "rename": true
+      },
+      "expected": {
+        "result": 12
+      }
+    },
+    {
+      "name": "deadcode without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "function unused() { return 1; }\nif (false) { return 'never'; }\nconst x = 3 * 4;\nreturn x;",
+        "rename": false
+      },
+      "expected": {
+        "result": 12
+      }
+    },
+    {
+      "name": "reduce",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "return [1, 2, 3, 4].map((n) => n * 2).filter((n) => n > 2).reduce((a, b) => a + b, 0);",
+        "rename": true
+      },
+      "expected": {
+        "result": 18
+      }
+    },
+    {
+      "name": "reduce without renaming",
+      "input": {
+        "fn": "minifyJsRun",
+        "code": "return [1, 2, 3, 4].map((n) => n * 2).filter((n) => n > 2).reduce((a, b) => a + b, 0);",
+        "rename": false
+      },
+      "expected": {
+        "result": 18
+      }
+    }
+  ]
+}

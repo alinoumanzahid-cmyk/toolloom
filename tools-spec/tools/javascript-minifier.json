@@ -1,0 +1,62 @@
+{
+  "slug": "javascript-minifier",
+  "name": "JavaScript Minifier",
+  "category": "developer",
+  "title": "JavaScript Minifier - Compress and Minify JS Online",
+  "description": "Minify JavaScript with Terser: remove comments and spaces, shorten names and see the bytes saved. Free and runs in your browser, nothing uploaded.",
+  "summary": "Paste JavaScript to make it smaller and faster to load. Comments and spaces go, and local names are shortened, without changing what the code does.",
+  "privacy": "🔒 Your code stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your JavaScript into the box.",
+    "Choose whether to shorten names, and tick ES module if your code is a module (it uses import or export).",
+    "Press Minify and check the size saved.",
+    "Press Copy and test the result before you use it."
+  ],
+  "benefits": [
+    "Uses Terser, a widely used open-source minifier.",
+    "Shows the bytes and percentage saved.",
+    "Clear error with line and column if the code has a mistake.",
+    "Private: your code never leaves your browser."
+  ],
+  "examples": [
+    "Shrink a small script before adding it to a web page.",
+    "Check how much smaller a snippet gets with and without renaming."
+  ],
+  "faq": [
+    {
+      "q": "Will it change what my code does?",
+      "a": "It is designed not to. It removes comments and spaces, shortens names that are local to a function, and simplifies expressions. Always test the minified code before you publish it."
+    },
+    {
+      "q": "What does shortening names do?",
+      "a": "Variables and functions inside other functions get names like a and b. Names at the top level of a script are kept, because other files may use them. Turn the option off to keep every name."
+    },
+    {
+      "q": "What does the ES module option do?",
+      "a": "Tick it for code that uses import or export. A module has its own scope, so Terser can safely shorten top-level names too, which saves more. Exported names are always kept. Do not tick it for a plain script that other scripts rely on."
+    },
+    {
+      "q": "Does it keep my comments?",
+      "a": "No, all comments are removed, including licence comments. Keep a copy of the original."
+    },
+    {
+      "q": "Is my code uploaded?",
+      "a": "No. The minifier is downloaded to your browser the first time you press Minify, and your code is processed there."
+    },
+    {
+      "q": "Is there a size limit?",
+      "a": "Up to 2 million characters. Very large files may take a few seconds."
+    }
+  ],
+  "related": [
+    "css-minifier",
+    "html-formatter",
+    "json-formatter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

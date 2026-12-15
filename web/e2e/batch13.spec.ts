@@ -126,3 +126,23 @@ test('random number generator', async ({ page }) => {
   await page.getByRole('button', { name: 'Generate' }).click();
   await expect(page.getByTestId('rn-big')).toHaveText('7');
 });
+
+test('javascript minifier: downloads Terser only on Minify and works under the CSP', async ({ page }) => {
+  const heavy: string[] = [];
+  page.on('response', (r) => { if (/_next\/static.*\.js/.test(r.url()) && Number(r.headers()['content-length'] ?? 0) > 300_000) heavy.push(r.url()); });
+  page.on('console', (m) => { if (m.type() === 'error') throw new Error('console error: ' + m.text()); });
+  await page.goto('/javascript-minifier');
+  await page.waitForLoadState('networkidle');
+  expect(heavy).toEqual([]);
+  await page.getByLabel('Your JavaScript').fill('// add\nfunction add(firstNumber, secondNumber) {\n  const total = firstNumber + secondNumber;\n  return total;\n}\nconsole.log(add(1, 2));');
+  await page.getByRole('button', { name: 'Minify' }).click();
+  await expect(out(page)).toHaveValue(/^function add\(\w,\w\)\{return \w\+\w\}console\.log\(add\(1,2\)\);?$/, { timeout: 30000 });
+  await expect(page.getByTestId('js-saved')).toContainText('Saved');
+  await page.getByLabel('Shorten variable and function names inside functions').uncheck();
+  await page.getByRole('button', { name: 'Minify' }).click();
+  await expect(out(page)).toHaveValue(/firstNumber/);
+  await page.getByLabel('Your JavaScript').fill('const a = ;');
+  await page.getByRole('button', { name: 'Minify' }).click();
+  await expect(page.locator('.error')).toContainText('Line 1');
+  await expect(out(page)).toHaveValue('');
+});

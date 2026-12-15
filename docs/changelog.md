@@ -146,8 +146,8 @@
 
 ## Developer tools (rows 41 to 50 of the owner's list)
 - Password Generator already existed. Added eight: JSON Formatter, JSON Validator, Base64 Encoder/Decoder, URL Encoder/Decoder, HTML Formatter, CSS Minifier, UUID Generator, Random Number Generator. No new dependencies.
-- JavaScript Minifier (row 47) is NOT built yet. A safe one needs a proper JavaScript parser library (for example Terser); it waits for the owner's approval of a new dependency.
+- JavaScript Minifier (row 47) added after the owner approved Terser 5.51.4 (BSD-2-Clause, audit clean). See ADR 0008. Loaded only when Minify is pressed (about 1 MB). Behaviour tests run the original and minified code and compare results.
 - JSON uses its own strict parser, so large numbers and strings are kept exactly as typed and errors show line and column. Sorting keys is optional.
 - Vectors: JSON validity and formatting, Base64, URL encoding, UUID and random validation come from independent Python; CSS and HTML expected outputs were written by hand (HTML meaning also cross-checked with Python's HTML parser).
 - Known limits: HTML formatter does not fix or validate broken HTML and does not minify; CSS minifier removes all comments and keeps the space before ":" (it can mean "any element" in selectors).
-- 60 tools published.
+- 61 tools published (with the JavaScript Minifier).

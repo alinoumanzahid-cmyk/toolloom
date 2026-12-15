@@ -7,6 +7,7 @@ import { formatHtml } from '@/lib/dev/html';
 import { minifyCss } from '@/lib/dev/css';
 import { MAX_UUIDS, RANDOM_LIMIT, RANDOM_MAX_COUNT, generateUuids, randomIntegers, validateRandom } from '@/lib/dev/ids';
 import { formatBytes } from '@/lib/image/format';
+import { minifyJs, type JsMinify } from '@/lib/dev/js';
 
 function useCopy(value: string) {
   const [copied, setCopied] = useState(false);
@@ -192,6 +193,42 @@ export function RandomNumberGenerator() {
       <label htmlFor="rn-out" className="visually-hidden">Numbers</label>
       <textarea id="rn-out" className="wc-text" rows={Math.min(12, Math.max(3, result.length + 1))} readOnly value={out} placeholder="Press Generate." data-testid="dv-out" />
       <div className="actions"><button type="button" className="btn" onClick={copy} disabled={!result.length}>{copied ? 'Copied' : 'Copy (comma separated)'}</button></div>
+    </section>
+  );
+}
+
+export function JsMinifier() {
+  const [text, setText] = useState('');
+  const [rename, setRename] = useState(true);
+  const [module, setModule] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [res, setRes] = useState<JsMinify | null>(null);
+  const out = res && res.ok ? res.text : '';
+  const { copied, copy } = useCopy(out);
+  const run = async () => {
+    if (!text.trim()) return;
+    setBusy(true);
+    try { setRes(await minifyJs(text, { rename, module })); } finally { setBusy(false); }
+  };
+  return (
+    <section className="tool-box" aria-label="JavaScript minifier">
+      <label htmlFor="js-in" className="visually-hidden">Your JavaScript</label>
+      <textarea id="js-in" className="wc-text code" rows={10} placeholder="Paste JavaScript here…" value={text} onChange={(e) => { setText(e.target.value); setRes(null); }} spellCheck={false} />
+      <fieldset className="checks"><legend>Options</legend>
+        <Check label="Shorten variable and function names inside functions" checked={rename} onChange={(v) => { setRename(v); setRes(null); }} />
+        <Check label="My code is an ES module (also shortens top-level names)" checked={module} onChange={(v) => { setModule(v); setRes(null); }} />
+      </fieldset>
+      <div className="actions"><button type="button" className="btn btn-primary" onClick={run} disabled={busy || !text.trim()}>{busy ? 'Minifying…' : 'Minify'}</button></div>
+      <div role="status" aria-live="polite" data-testid="js-note">
+        {res && !res.ok && <p className="error">{res.line ? `Line ${res.line}${res.column ? `, column ${res.column}` : ''}: ` : ''}{res.message}</p>}
+        {res && res.ok && <p data-testid="js-saved">{formatBytes(res.before)} → {formatBytes(res.after)}. Saved {formatBytes(Math.max(0, res.before - res.after))} ({res.before ? Math.round((Math.max(0, res.before - res.after) / res.before) * 100) : 0}%).</p>}
+      </div>
+      <label htmlFor="js-out" className="visually-hidden">Result</label>
+      <textarea id="js-out" className="wc-text code" rows={8} readOnly placeholder="The minified code appears here." value={out} data-testid="dv-out" spellCheck={false} />
+      <div className="actions">
+        <button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? 'Copied' : 'Copy'}</button>
+        <button type="button" className="btn" onClick={() => { setText(''); setRes(null); }} disabled={!text}>Clear</button>
+      </div>
     </section>
   );
 }
