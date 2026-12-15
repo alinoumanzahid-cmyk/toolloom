@@ -1,0 +1,37 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { LegalPage } from '@/components/LegalPage';
+import { CONTACT_EMAIL, OPERATOR, POLICY_UPDATED, SITE_NAME } from '@/lib/site';
+
+export const metadata: Metadata = {
+  title: 'Privacy Policy',
+  description: `How ${SITE_NAME} handles your data. Our tools process images on your device and never upload them.`,
+  alternates: { canonical: '/privacy' },
+};
+
+export default function Privacy() {
+  return (
+    <LegalPage title="Privacy Policy" updated={POLICY_UPDATED}>
+      <p>This policy explains what happens to your information when you use {SITE_NAME}, operated by {OPERATOR} (&quot;we&quot;, &quot;us&quot;).</p>
+
+      <h2>Your images and files</h2>
+      <p>Images you add to our tools are processed locally in your browser. They are not uploaded, stored or seen by us. When you close or refresh the page they are gone.</p>
+
+      <h2>Information we collect</h2>
+      <p>We do not ask you to create an account and we do not collect names, addresses or payment details. Our hosting provider may keep standard server logs (such as your IP address, browser type and the page requested) for security and reliability.</p>
+      <p>If you email us, we receive your email address and message and use them only to reply.</p>
+
+      <h2>Cookies, analytics and advertising</h2>
+      <p>At the time of writing this site does not use advertising or analytics cookies. We plan to add website analytics and Google advertising in the future. Before we do, we will update this policy and, where the law requires it, ask for your consent through a consent banner. Advertising partners such as Google may then use cookies or similar technologies to show and measure ads. You will be able to change your choice at any time.</p>
+
+      <h2>Your rights</h2>
+      <p>Depending on where you live (for example the UK, the EU, California, Canada or Australia) you may have rights to access, correct or delete personal data we hold about you, and to object to or restrict its use. Email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> and we will respond within a reasonable time.</p>
+
+      <h2>Children</h2>
+      <p>The site is not directed at children under 13 and we do not knowingly collect their personal information.</p>
+
+      <h2>Changes</h2>
+      <p>We may update this policy. The date at the top shows the latest version. Questions? See our <Link href="/contact">contact page</Link>.</p>
+    </LegalPage>
+  );
+}

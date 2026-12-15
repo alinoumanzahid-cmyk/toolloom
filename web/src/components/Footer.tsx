@@ -22,6 +22,14 @@ export function Footer() {
         ))}
       </div>
       <div className="container footer-bottom">
+        <nav aria-label="Company and legal">
+          <ul className="legal-links">
+            <li><Link href="/about">About</Link></li>
+            <li><Link href="/contact">Contact</Link></li>
+            <li><Link href="/privacy">Privacy Policy</Link></li>
+            <li><Link href="/terms">Terms</Link></li>
+          </ul>
+        </nav>
         <small>© {new Date().getFullYear()} {SITE_NAME}</small>
       </div>
     </footer>

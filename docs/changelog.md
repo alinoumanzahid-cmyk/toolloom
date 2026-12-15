@@ -11,3 +11,9 @@
 - Dependency-free ZIP writer; shared test vectors in `tools-spec/vectors` used by the web unit tests.
 - Tests: 28 unit tests, 32 browser tests (desktop and mobile viewports in Chrome). Lighthouse (local production build): performance 100, accessibility 100, SEO 100, best practices 96 (http on localhost).
 - Real tool specs replaced the placeholder; added `scripts/sync-specs.mjs`.
+
+## 2026-12-15 - M3 (partial: everything that needs no accounts)
+- Added About, Contact (mailto only, no form), Privacy Policy and Terms pages, footer links, sitemap entries. Policies describe the current state: no analytics or ads yet; they must be updated when M4 adds them.
+- Brand, email, operator and country are placeholders in `web/src/lib/site.ts`; `npm run launch-check` lists what is left to replace.
+- 44 browser tests now pass.
+- Still open for M3: real brand/domain, legal review of the policy text, GitHub repo, Vercel deploy, custom domain, Search Console.

@@ -16,6 +16,7 @@ M0 foundation, M1 website foundation and M2 first two tools (Image Compressor, I
 ```bash
 npm run spec:validate   # validate every tool spec and its test vectors
 npm test                # run tooling tests
+npm run launch-check    # list placeholders to replace before launch
 ```
 
 Website (inside `web/`, run `npm install` once):
