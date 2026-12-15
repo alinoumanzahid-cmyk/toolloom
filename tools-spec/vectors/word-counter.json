@@ -1,0 +1,10 @@
+{
+  "tool": "word-counter",
+  "cases": [
+    { "name": "empty", "input": { "text": "" }, "expected": { "words": 0, "characters": 0 } },
+    { "name": "one word", "input": { "text": "hello" }, "expected": { "words": 1, "characters": 5 } },
+    { "name": "two words", "input": { "text": "hello world" }, "expected": { "words": 2, "characters": 11 } },
+    { "name": "extra spaces", "input": { "text": "  a   b  " }, "expected": { "words": 2, "characters": 9 } },
+    { "name": "newlines", "input": { "text": "a\nb\nc" }, "expected": { "words": 3, "characters": 5 } }
+  ]
+}
