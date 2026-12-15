@@ -1,0 +1,57 @@
+{
+  "slug": "compound-interest-calculator",
+  "name": "Compound Interest Calculator",
+  "category": "calculators",
+  "title": "Compound Interest Calculator with Monthly Deposits",
+  "description": "See how savings or investments grow with compound interest. Add a starting amount, a rate, a term and monthly deposits and get a year-by-year table.",
+  "summary": "Enter a starting amount, interest rate and number of years, with optional monthly deposits, to see your final balance and how much is interest.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter your starting amount and the yearly interest rate.",
+    "Enter how many years you will save for.",
+    "Choose how often interest is added, and any monthly deposit.",
+    "Read your final balance, total deposits and interest earned."
+  ],
+  "benefits": [
+    "Shows how much of your final balance is interest rather than money you put in.",
+    "Supports annual, half-yearly, quarterly and monthly compounding.",
+    "Includes optional monthly deposits and a year-by-year table.",
+    "Private: nothing you enter is sent anywhere."
+  ],
+  "examples": [
+    "1,000 at 5% for 10 years with monthly compounding grows to about 1,647.01.",
+    "10,000 at 7% for 20 years compounded yearly becomes about 38,696.84."
+  ],
+  "faq": [
+    {
+      "q": "What is compound interest?",
+      "a": "It is interest on both your original money and on the interest already added. Over long periods this makes balances grow faster than simple interest."
+    },
+    {
+      "q": "When are deposits and interest added?",
+      "a": "Deposits are made at the end of each month. Interest is added at the end of each compounding period, on the balance at that time, before that month's deposit."
+    },
+    {
+      "q": "Does this include tax, fees or inflation?",
+      "a": "No. The result is before tax, fees and inflation, and it assumes the rate stays the same for the whole term."
+    },
+    {
+      "q": "Is the result a promise?",
+      "a": "No. Real savings and investments change over time. Use the result as an estimate."
+    },
+    {
+      "q": "Why does more frequent compounding help only a little?",
+      "a": "Going from yearly to monthly compounding adds a small amount. The rate and the length of time matter far more."
+    }
+  ],
+  "related": [
+    "loan-emi-calculator",
+    "roi-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

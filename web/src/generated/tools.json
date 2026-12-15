@@ -120,6 +120,63 @@
     ]
   },
   {
+    "slug": "bmi-calculator",
+    "name": "BMI Calculator",
+    "category": "calculators",
+    "title": "BMI Calculator - Body Mass Index in kg or lb",
+    "description": "Calculate your body mass index from your weight and height in metric or imperial units, see your BMI category and the weight range for your height.",
+    "summary": "Enter your weight and height to see your BMI, your adult BMI category and the weight range that counts as normal for your height.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose metric (kg and cm) or imperial (pounds, feet and inches).",
+      "Enter your weight and your height.",
+      "Read your BMI and its category.",
+      "Use the healthy weight range to see what BMI 18.5 to 24.9 means for your height."
+    ],
+    "benefits": [
+      "Works in kilograms and centimetres or in pounds, feet and inches.",
+      "Shows the weight range that corresponds to a normal BMI for your height.",
+      "Uses the standard World Health Organization adult categories.",
+      "Private: your measurements never leave your device."
+    ],
+    "examples": [
+      "70 kg at 175 cm gives a BMI of 22.9, which is in the normal weight range.",
+      "5 ft 5 in and 150 lb gives a BMI of 25.0, the start of the overweight range."
+    ],
+    "faq": [
+      {
+        "q": "How is BMI calculated?",
+        "a": "BMI is your weight in kilograms divided by your height in metres squared. In pounds and inches it is the same formula after converting to metric."
+      },
+      {
+        "q": "What are the BMI categories?",
+        "a": "For adults: under 18.5 is underweight, 18.5 to 24.9 is normal weight, 25 to 29.9 is overweight and 30 or more is obese."
+      },
+      {
+        "q": "Is BMI accurate for everyone?",
+        "a": "No. BMI does not separate muscle from fat, so athletes can score high. It also does not suit children, teenagers, pregnant women or older adults in the same way. Treat it as a rough guide."
+      },
+      {
+        "q": "Is this medical advice?",
+        "a": "No. It is a general calculator. Talk to a doctor or dietitian about your health and weight."
+      },
+      {
+        "q": "Do the categories differ by country?",
+        "a": "The WHO categories are used almost everywhere. Some countries, including parts of Asia, suggest lower cut-offs for health risk, so ask your doctor which applies to you."
+      }
+    ],
+    "related": [
+      "percentage-calculator",
+      "age-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "case-converter",
     "name": "Case Converter",
     "category": "text",
@@ -232,6 +289,63 @@
     ],
     "related": [
       "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "compound-interest-calculator",
+    "name": "Compound Interest Calculator",
+    "category": "calculators",
+    "title": "Compound Interest Calculator with Monthly Deposits",
+    "description": "See how savings or investments grow with compound interest. Add a starting amount, a rate, a term and monthly deposits and get a year-by-year table.",
+    "summary": "Enter a starting amount, interest rate and number of years, with optional monthly deposits, to see your final balance and how much is interest.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter your starting amount and the yearly interest rate.",
+      "Enter how many years you will save for.",
+      "Choose how often interest is added, and any monthly deposit.",
+      "Read your final balance, total deposits and interest earned."
+    ],
+    "benefits": [
+      "Shows how much of your final balance is interest rather than money you put in.",
+      "Supports annual, half-yearly, quarterly and monthly compounding.",
+      "Includes optional monthly deposits and a year-by-year table.",
+      "Private: nothing you enter is sent anywhere."
+    ],
+    "examples": [
+      "1,000 at 5% for 10 years with monthly compounding grows to about 1,647.01.",
+      "10,000 at 7% for 20 years compounded yearly becomes about 38,696.84."
+    ],
+    "faq": [
+      {
+        "q": "What is compound interest?",
+        "a": "It is interest on both your original money and on the interest already added. Over long periods this makes balances grow faster than simple interest."
+      },
+      {
+        "q": "When are deposits and interest added?",
+        "a": "Deposits are made at the end of each month. Interest is added at the end of each compounding period, on the balance at that time, before that month's deposit."
+      },
+      {
+        "q": "Does this include tax, fees or inflation?",
+        "a": "No. The result is before tax, fees and inflation, and it assumes the rate stays the same for the whole term."
+      },
+      {
+        "q": "Is the result a promise?",
+        "a": "No. Real savings and investments change over time. Use the result as an estimate."
+      },
+      {
+        "q": "Why does more frequent compounding help only a little?",
+        "a": "Going from yearly to monthly compounding adds a small amount. The rate and the length of time matter far more."
+      }
+    ],
+    "related": [
+      "loan-emi-calculator",
+      "roi-calculator"
     ],
     "platforms": [
       "web",
@@ -1385,6 +1499,63 @@
     ]
   },
   {
+    "slug": "roas-calculator",
+    "name": "ROAS Calculator",
+    "category": "calculators",
+    "title": "ROAS Calculator - Return on Ad Spend and Break-Even",
+    "description": "Work out your return on ad spend (ROAS), ACOS and break-even ROAS from your ad spend and revenue, and see your profit after ads if you add your margin.",
+    "summary": "Enter your ad spend and the revenue it brought in to get ROAS. Add your profit margin to see break-even ROAS and profit after ad spend.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the amount you spent on ads.",
+      "Enter the revenue those ads generated.",
+      "Optionally enter your profit margin before ad costs.",
+      "Read ROAS, ACOS, break-even ROAS and profit after ads."
+    ],
+    "benefits": [
+      "Shows ROAS as a multiple and as a percentage.",
+      "Break-even ROAS tells you the lowest ROAS where your ads still pay for themselves.",
+      "Works for Meta, Google, TikTok, Amazon and any other ad platform.",
+      "Private: your numbers stay in your browser."
+    ],
+    "examples": [
+      "Spending 1,000 and earning 4,000 is a ROAS of 4.00, or 400%.",
+      "With a 40% margin, break-even ROAS is 2.50, so spending 2,000 for 5,000 revenue makes a profit of 0."
+    ],
+    "faq": [
+      {
+        "q": "What is ROAS?",
+        "a": "Return on ad spend is revenue from ads divided by the cost of those ads. A ROAS of 4 means each 1 spent brought back 4 in revenue."
+      },
+      {
+        "q": "What is a good ROAS?",
+        "a": "It depends on your margin. A business with a 50% margin breaks even at 2, while one with a 20% margin needs 5. Use the break-even figure to judge your own ads."
+      },
+      {
+        "q": "What is the difference between ROAS and ROI?",
+        "a": "ROAS looks at revenue against ad spend only. ROI looks at profit after all costs, so a good ROAS can still lose money."
+      },
+      {
+        "q": "What is ACOS?",
+        "a": "Advertising cost of sales is ad spend divided by revenue. It is ROAS turned upside down, shown as a percentage."
+      },
+      {
+        "q": "What margin should I enter?",
+        "a": "Your profit margin before ad costs: revenue minus product, shipping and fees, as a percentage of revenue."
+      }
+    ],
+    "related": [
+      "roi-calculator",
+      "profit-margin-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "roi-calculator",
     "name": "ROI Calculator",
     "category": "calculators",
@@ -1438,6 +1609,63 @@
     "related": [
       "percentage-calculator",
       "profit-margin-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "salary-calculator",
+    "name": "Salary Calculator",
+    "category": "calculators",
+    "title": "Salary Calculator - Hourly, Monthly and Yearly Pay",
+    "description": "Convert pay between hourly, daily, weekly, monthly and yearly, and estimate take-home pay from a tax rate you choose. Free, private and works worldwide.",
+    "summary": "Enter your pay for any period to see it as hourly, daily, weekly, fortnightly, monthly and yearly pay. Then estimate your take-home pay.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Tax figures are estimates based on the rates you enter.",
+    "status": "published",
+    "howTo": [
+      "Enter your pay and choose whether it is per hour, day, week, fortnight, month or year.",
+      "Adjust your hours per week, days per week and weeks per year if they differ from 40, 5 and 52.",
+      "Read your pay for every period.",
+      "For take-home pay, enter your yearly pay, a tax rate and any other deductions."
+    ],
+    "benefits": [
+      "Converts between hourly, daily, weekly, fortnightly, monthly and yearly pay in one go.",
+      "You choose the working hours, so part-time and unusual schedules are covered.",
+      "Take-home estimate uses the tax rate you enter, so it works in any country.",
+      "Private: your pay is never uploaded."
+    ],
+    "examples": [
+      "25 per hour for 40 hours a week over 52 weeks is 52,000 a year, or 4,333.33 a month.",
+      "60,000 a year with 20% tax and 5% other deductions leaves about 45,000 a year."
+    ],
+    "faq": [
+      {
+        "q": "Does this work out my exact tax?",
+        "a": "No. Real tax depends on your country, allowances and bands, and changes every year. This tool applies one flat rate that you enter, so the take-home figure is an estimate."
+      },
+      {
+        "q": "How is hourly pay turned into a yearly salary?",
+        "a": "Hourly pay times hours per week times weeks per year. The defaults are 40 hours and 52 weeks, and you can change them."
+      },
+      {
+        "q": "How do I include paid holidays?",
+        "a": "Pay for holidays is normally part of 52 weeks, so leave it at 52. If you are paid only for the weeks you work, lower the weeks per year."
+      },
+      {
+        "q": "What should I enter as other deductions?",
+        "a": "Pension, health insurance, social security and union fees. Enter a percentage of your pay, a fixed yearly amount, or both."
+      },
+      {
+        "q": "Which currency does it use?",
+        "a": "Any. The tool does no currency conversion, so the results are in whatever currency you entered."
+      }
+    ],
+    "related": [
+      "percentage-calculator",
+      "currency-converter"
     ],
     "platforms": [
       "web",

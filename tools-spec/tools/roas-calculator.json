@@ -1,0 +1,57 @@
+{
+  "slug": "roas-calculator",
+  "name": "ROAS Calculator",
+  "category": "calculators",
+  "title": "ROAS Calculator - Return on Ad Spend and Break-Even",
+  "description": "Work out your return on ad spend (ROAS), ACOS and break-even ROAS from your ad spend and revenue, and see your profit after ads if you add your margin.",
+  "summary": "Enter your ad spend and the revenue it brought in to get ROAS. Add your profit margin to see break-even ROAS and profit after ad spend.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the amount you spent on ads.",
+    "Enter the revenue those ads generated.",
+    "Optionally enter your profit margin before ad costs.",
+    "Read ROAS, ACOS, break-even ROAS and profit after ads."
+  ],
+  "benefits": [
+    "Shows ROAS as a multiple and as a percentage.",
+    "Break-even ROAS tells you the lowest ROAS where your ads still pay for themselves.",
+    "Works for Meta, Google, TikTok, Amazon and any other ad platform.",
+    "Private: your numbers stay in your browser."
+  ],
+  "examples": [
+    "Spending 1,000 and earning 4,000 is a ROAS of 4.00, or 400%.",
+    "With a 40% margin, break-even ROAS is 2.50, so spending 2,000 for 5,000 revenue makes a profit of 0."
+  ],
+  "faq": [
+    {
+      "q": "What is ROAS?",
+      "a": "Return on ad spend is revenue from ads divided by the cost of those ads. A ROAS of 4 means each 1 spent brought back 4 in revenue."
+    },
+    {
+      "q": "What is a good ROAS?",
+      "a": "It depends on your margin. A business with a 50% margin breaks even at 2, while one with a 20% margin needs 5. Use the break-even figure to judge your own ads."
+    },
+    {
+      "q": "What is the difference between ROAS and ROI?",
+      "a": "ROAS looks at revenue against ad spend only. ROI looks at profit after all costs, so a good ROAS can still lose money."
+    },
+    {
+      "q": "What is ACOS?",
+      "a": "Advertising cost of sales is ad spend divided by revenue. It is ROAS turned upside down, shown as a percentage."
+    },
+    {
+      "q": "What margin should I enter?",
+      "a": "Your profit margin before ad costs: revenue minus product, shipping and fees, as a percentage of revenue."
+    }
+  ],
+  "related": [
+    "roi-calculator",
+    "profit-margin-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

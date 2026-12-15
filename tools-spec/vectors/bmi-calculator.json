@@ -1,0 +1,187 @@
+{
+  "tool": "bmi-calculator",
+  "cases": [
+    {
+      "name": "70 kg 175 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 70,
+        "cm": 175
+      },
+      "expected": {
+        "bmi": 22.9,
+        "category": "Normal weight",
+        "minKg": 56.7,
+        "maxKg": 76.3
+      }
+    },
+    {
+      "name": "74 kg 200 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 74,
+        "cm": 200
+      },
+      "expected": {
+        "bmi": 18.5,
+        "category": "Normal weight",
+        "minKg": 74.0,
+        "maxKg": 99.6
+      }
+    },
+    {
+      "name": "100 kg 200 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 100,
+        "cm": 200
+      },
+      "expected": {
+        "bmi": 25.0,
+        "category": "Overweight",
+        "minKg": 74.0,
+        "maxKg": 99.6
+      }
+    },
+    {
+      "name": "120 kg 200 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 120,
+        "cm": 200
+      },
+      "expected": {
+        "bmi": 30.0,
+        "category": "Obese",
+        "minKg": 74.0,
+        "maxKg": 99.6
+      }
+    },
+    {
+      "name": "50 kg 160 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 50,
+        "cm": 160
+      },
+      "expected": {
+        "bmi": 19.5,
+        "category": "Normal weight",
+        "minKg": 47.4,
+        "maxKg": 63.7
+      }
+    },
+    {
+      "name": "45 kg 180 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 45,
+        "cm": 180
+      },
+      "expected": {
+        "bmi": 13.9,
+        "category": "Underweight",
+        "minKg": 59.9,
+        "maxKg": 80.7
+      }
+    },
+    {
+      "name": "95 kg 170 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 95,
+        "cm": 170
+      },
+      "expected": {
+        "bmi": 32.9,
+        "category": "Obese",
+        "minKg": 53.5,
+        "maxKg": 72.0
+      }
+    },
+    {
+      "name": "60 kg 152.4 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 60,
+        "cm": 152.4
+      },
+      "expected": {
+        "bmi": 25.8,
+        "category": "Overweight",
+        "minKg": 43.0,
+        "maxKg": 57.8
+      }
+    },
+    {
+      "name": "85.5 kg 181 cm",
+      "input": {
+        "fn": "bmi",
+        "kg": 85.5,
+        "cm": 181
+      },
+      "expected": {
+        "bmi": 26.1,
+        "category": "Overweight",
+        "minKg": 60.6,
+        "maxKg": 81.6
+      }
+    },
+    {
+      "name": "150 lb 65 in",
+      "input": {
+        "fn": "bmiImperial",
+        "pounds": 150,
+        "inches": 65
+      },
+      "expected": {
+        "bmi": 25.0,
+        "category": "Normal weight",
+        "minKg": 50.4,
+        "maxKg": 67.9
+      }
+    },
+    {
+      "name": "200 lb 72 in",
+      "input": {
+        "fn": "bmiImperial",
+        "pounds": 200,
+        "inches": 72
+      },
+      "expected": {
+        "bmi": 27.1,
+        "category": "Overweight",
+        "minKg": 61.9,
+        "maxKg": 83.3
+      }
+    },
+    {
+      "name": "110 lb 60 in",
+      "input": {
+        "fn": "bmiImperial",
+        "pounds": 110,
+        "inches": 60
+      },
+      "expected": {
+        "bmi": 21.5,
+        "category": "Normal weight",
+        "minKg": 43.0,
+        "maxKg": 57.8
+      }
+    },
+    {
+      "name": "250 lb 70 in",
+      "input": {
+        "fn": "bmiImperial",
+        "pounds": 250,
+        "inches": 70
+      },
+      "expected": {
+        "bmi": 35.9,
+        "category": "Obese",
+        "minKg": 58.5,
+        "maxKg": 78.7
+      }
+    }
+  ]
+}

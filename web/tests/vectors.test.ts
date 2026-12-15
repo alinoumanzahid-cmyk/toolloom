@@ -10,6 +10,10 @@ import { loan } from '@/lib/finance/loan';
 import { countText } from '@/lib/text/count';
 import { compressDims, compressLevel, type Level } from '@/lib/pdf/compress';
 import { convertCurrency } from '@/lib/currency/rates';
+import { bmi, bmiImperial } from '@/lib/calc/health';
+import { compound } from '@/lib/finance/compound';
+import { roas } from '@/lib/finance/roas';
+import { salary, takeHome, type Period } from '@/lib/finance/salary';
 import { maskToAlpha } from '@/lib/image/background';
 import { mergePlan, pagesAfterDelete, parseRanges, splitEvery } from '@/lib/pdf/ranges';
 import { contrastRatio, qrModuleCount, type Ecc } from '@/lib/qr/qr';
@@ -88,6 +92,12 @@ function run(c: Case) {
     case 'pagesAfterDelete': { const r = pagesAfterDelete(c.input.pageCount as number, c.input.input as string); return r.ok ? { ok: true, pages: r.pages } : { ok: false }; }
     case 'splitEvery': return splitEvery(c.input.pageCount as number, c.input.every as number);
     case 'mergePlan': return mergePlan(c.input.pageCounts as number[]);
+    case 'bmi': return bmi(c.input.kg as number, c.input.cm as number);
+    case 'bmiImperial': return bmiImperial(c.input.pounds as number, c.input.inches as number);
+    case 'compound': return compound(c.input.principal as number, c.input.rate as number, c.input.years as number, c.input.perYear as number, c.input.monthly as number);
+    case 'roas': return roas(c.input.spend as number, c.input.revenue as number, c.input.margin as number | null);
+    case 'salary': return salary(c.input.amount as number, c.input.period as Period, c.input.hoursPerWeek as number, c.input.daysPerWeek as number, c.input.weeksPerYear as number);
+    case 'takeHome': return takeHome(c.input.gross as number, c.input.taxPercent as number, c.input.deductionPercent as number, c.input.fixed as number);
     case 'compressLevel': return compressLevel(c.input.level as Level);
     case 'compressDims': return compressDims(c.input.width as number, c.input.height as number, c.input.maxSide as number);
     case 'convertCurrency': return { result: convertCurrency(c.input.amount as number, c.input.from as string, c.input.to as string, c.input.rates as Record<string, number>) };
@@ -97,7 +107,7 @@ function run(c: Case) {
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

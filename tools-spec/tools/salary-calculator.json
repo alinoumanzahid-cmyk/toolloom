@@ -1,0 +1,57 @@
+{
+  "slug": "salary-calculator",
+  "name": "Salary Calculator",
+  "category": "calculators",
+  "title": "Salary Calculator - Hourly, Monthly and Yearly Pay",
+  "description": "Convert pay between hourly, daily, weekly, monthly and yearly, and estimate take-home pay from a tax rate you choose. Free, private and works worldwide.",
+  "summary": "Enter your pay for any period to see it as hourly, daily, weekly, fortnightly, monthly and yearly pay. Then estimate your take-home pay.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Tax figures are estimates based on the rates you enter.",
+  "status": "published",
+  "howTo": [
+    "Enter your pay and choose whether it is per hour, day, week, fortnight, month or year.",
+    "Adjust your hours per week, days per week and weeks per year if they differ from 40, 5 and 52.",
+    "Read your pay for every period.",
+    "For take-home pay, enter your yearly pay, a tax rate and any other deductions."
+  ],
+  "benefits": [
+    "Converts between hourly, daily, weekly, fortnightly, monthly and yearly pay in one go.",
+    "You choose the working hours, so part-time and unusual schedules are covered.",
+    "Take-home estimate uses the tax rate you enter, so it works in any country.",
+    "Private: your pay is never uploaded."
+  ],
+  "examples": [
+    "25 per hour for 40 hours a week over 52 weeks is 52,000 a year, or 4,333.33 a month.",
+    "60,000 a year with 20% tax and 5% other deductions leaves about 45,000 a year."
+  ],
+  "faq": [
+    {
+      "q": "Does this work out my exact tax?",
+      "a": "No. Real tax depends on your country, allowances and bands, and changes every year. This tool applies one flat rate that you enter, so the take-home figure is an estimate."
+    },
+    {
+      "q": "How is hourly pay turned into a yearly salary?",
+      "a": "Hourly pay times hours per week times weeks per year. The defaults are 40 hours and 52 weeks, and you can change them."
+    },
+    {
+      "q": "How do I include paid holidays?",
+      "a": "Pay for holidays is normally part of 52 weeks, so leave it at 52. If you are paid only for the weeks you work, lower the weeks per year."
+    },
+    {
+      "q": "What should I enter as other deductions?",
+      "a": "Pension, health insurance, social security and union fees. Enter a percentage of your pay, a fixed yearly amount, or both."
+    },
+    {
+      "q": "Which currency does it use?",
+      "a": "Any. The tool does no currency conversion, so the results are in whatever currency you entered."
+    }
+  ],
+  "related": [
+    "percentage-calculator",
+    "currency-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

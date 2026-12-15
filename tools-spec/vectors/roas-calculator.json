@@ -1,0 +1,133 @@
+{
+  "tool": "roas-calculator",
+  "cases": [
+    {
+      "name": "spend 1000 revenue 4000 margin None",
+      "input": {
+        "fn": "roas",
+        "spend": 1000,
+        "revenue": 4000,
+        "margin": null
+      },
+      "expected": {
+        "roas": 4.0,
+        "returnPercent": 400.0,
+        "acos": 25.0,
+        "breakEven": null,
+        "profit": null
+      }
+    },
+    {
+      "name": "spend 500 revenue 500 margin None",
+      "input": {
+        "fn": "roas",
+        "spend": 500,
+        "revenue": 500,
+        "margin": null
+      },
+      "expected": {
+        "roas": 1.0,
+        "returnPercent": 100.0,
+        "acos": 100.0,
+        "breakEven": null,
+        "profit": null
+      }
+    },
+    {
+      "name": "spend 2000 revenue 5000 margin 40",
+      "input": {
+        "fn": "roas",
+        "spend": 2000,
+        "revenue": 5000,
+        "margin": 40
+      },
+      "expected": {
+        "roas": 2.5,
+        "returnPercent": 250.0,
+        "acos": 40.0,
+        "breakEven": 2.5,
+        "profit": 0.0
+      }
+    },
+    {
+      "name": "spend 750 revenue 3000 margin 25",
+      "input": {
+        "fn": "roas",
+        "spend": 750,
+        "revenue": 3000,
+        "margin": 25
+      },
+      "expected": {
+        "roas": 4.0,
+        "returnPercent": 400.0,
+        "acos": 25.0,
+        "breakEven": 4.0,
+        "profit": 0.0
+      }
+    },
+    {
+      "name": "spend 1234.56 revenue 9876.54 margin 30",
+      "input": {
+        "fn": "roas",
+        "spend": 1234.56,
+        "revenue": 9876.54,
+        "margin": 30
+      },
+      "expected": {
+        "roas": 8.0,
+        "returnPercent": 800.0,
+        "acos": 12.5,
+        "breakEven": 3.33,
+        "profit": 1728.4
+      }
+    },
+    {
+      "name": "spend 100 revenue 0 margin 50",
+      "input": {
+        "fn": "roas",
+        "spend": 100,
+        "revenue": 0,
+        "margin": 50
+      },
+      "expected": {
+        "roas": 0.0,
+        "returnPercent": 0.0,
+        "acos": null,
+        "breakEven": 2.0,
+        "profit": -100.0
+      }
+    },
+    {
+      "name": "spend 300 revenue 900 margin 100",
+      "input": {
+        "fn": "roas",
+        "spend": 300,
+        "revenue": 900,
+        "margin": 100
+      },
+      "expected": {
+        "roas": 3.0,
+        "returnPercent": 300.0,
+        "acos": 33.33,
+        "breakEven": 1.0,
+        "profit": 600.0
+      }
+    },
+    {
+      "name": "spend 50 revenue 175 margin None",
+      "input": {
+        "fn": "roas",
+        "spend": 50,
+        "revenue": 175,
+        "margin": null
+      },
+      "expected": {
+        "roas": 3.5,
+        "returnPercent": 350.0,
+        "acos": 28.57,
+        "breakEven": null,
+        "profit": null
+      }
+    }
+  ]
+}

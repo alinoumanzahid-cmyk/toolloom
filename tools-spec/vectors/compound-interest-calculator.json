@@ -1,0 +1,254 @@
+{
+  "tool": "compound-interest-calculator",
+  "cases": [
+    {
+      "name": "1000 at 5% for 10y n=12 +0/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 1000,
+        "rate": 5,
+        "years": 10,
+        "perYear": 12,
+        "monthly": 0
+      },
+      "expected": {
+        "final": 1647.01,
+        "contributed": 1000.0,
+        "interest": 647.01,
+        "yearly": [
+          1051.16,
+          1104.94,
+          1161.47,
+          1220.9,
+          1283.36,
+          1349.02,
+          1418.04,
+          1490.59,
+          1566.85,
+          1647.01
+        ]
+      }
+    },
+    {
+      "name": "10000 at 7% for 20y n=1 +0/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 10000,
+        "rate": 7,
+        "years": 20,
+        "perYear": 1,
+        "monthly": 0
+      },
+      "expected": {
+        "final": 38696.84,
+        "contributed": 10000.0,
+        "interest": 28696.84,
+        "yearly": [
+          10700.0,
+          11449.0,
+          12250.43,
+          13107.96,
+          14025.52,
+          15007.3,
+          16057.81,
+          17181.86,
+          18384.59,
+          19671.51,
+          21048.52,
+          22521.92,
+          24098.45,
+          25785.34,
+          27590.32,
+          29521.64,
+          31588.15,
+          33799.32,
+          36165.28,
+          38696.84
+        ]
+      }
+    },
+    {
+      "name": "5000 at 4.5% for 5y n=4 +100/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 5000,
+        "rate": 4.5,
+        "years": 5,
+        "perYear": 4,
+        "monthly": 100
+      },
+      "expected": {
+        "final": 12990.58,
+        "contributed": 11000.0,
+        "interest": 1990.58,
+        "yearly": [
+          6458.38,
+          7983.5,
+          9578.43,
+          11246.34,
+          12990.58
+        ]
+      }
+    },
+    {
+      "name": "0 at 6% for 10y n=12 +250/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 0,
+        "rate": 6,
+        "years": 10,
+        "perYear": 12,
+        "monthly": 250
+      },
+      "expected": {
+        "final": 40969.84,
+        "contributed": 30000.0,
+        "interest": 10969.84,
+        "yearly": [
+          3083.89,
+          6357.99,
+          9834.03,
+          13524.46,
+          17442.51,
+          21602.21,
+          26018.48,
+          30707.14,
+          35684.97,
+          40969.84
+        ]
+      }
+    },
+    {
+      "name": "2500 at 8% for 3y n=2 +50/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 2500,
+        "rate": 8,
+        "years": 3,
+        "perYear": 2,
+        "monthly": 50
+      },
+      "expected": {
+        "final": 5219.52,
+        "contributed": 4300.0,
+        "interest": 919.52,
+        "yearly": [
+          3336.4,
+          4241.05,
+          5219.52
+        ]
+      }
+    },
+    {
+      "name": "1000 at 0% for 5y n=12 +100/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 1000,
+        "rate": 0,
+        "years": 5,
+        "perYear": 12,
+        "monthly": 100
+      },
+      "expected": {
+        "final": 7000.0,
+        "contributed": 7000.0,
+        "interest": 0.0,
+        "yearly": [
+          2200.0,
+          3400.0,
+          4600.0,
+          5800.0,
+          7000.0
+        ]
+      }
+    },
+    {
+      "name": "20000 at 3.25% for 2.5y n=12 +0/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 20000,
+        "rate": 3.25,
+        "years": 2.5,
+        "perYear": 12,
+        "monthly": 0
+      },
+      "expected": {
+        "final": 21690.46,
+        "contributed": 20000.0,
+        "interest": 1690.46,
+        "yearly": [
+          20659.77,
+          21341.31,
+          21690.46
+        ]
+      }
+    },
+    {
+      "name": "100 at 12% for 1y n=12 +10/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 100,
+        "rate": 12,
+        "years": 1,
+        "perYear": 12,
+        "monthly": 10
+      },
+      "expected": {
+        "final": 239.51,
+        "contributed": 220.0,
+        "interest": 19.51,
+        "yearly": [
+          239.51
+        ]
+      }
+    },
+    {
+      "name": "15000 at 6.5% for 30y n=4 +300/mo",
+      "input": {
+        "fn": "compound",
+        "principal": 15000,
+        "rate": 6.5,
+        "years": 30,
+        "perYear": 4,
+        "monthly": 300
+      },
+      "expected": {
+        "final": 435184.74,
+        "contributed": 123000.0,
+        "interest": 312184.74,
+        "yearly": [
+          19727.69,
+          24770.25,
+          30148.65,
+          35885.27,
+          42003.95,
+          48530.15,
+          55491.0,
+          62915.45,
+          70834.39,
+          79280.74,
+          88289.63,
+          97898.53,
+          108147.39,
+          119078.85,
+          130738.36,
+          143174.41,
+          156438.72,
+          170586.45,
+          185676.45,
+          201771.47,
+          218938.44,
+          237248.75,
+          256778.57,
+          277609.1,
+          299826.98,
+          323524.6,
+          348800.53,
+          375759.87,
+          404514.75,
+          435184.74
+        ]
+      }
+    }
+  ]
+}

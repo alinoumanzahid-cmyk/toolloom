@@ -1,0 +1,57 @@
+{
+  "slug": "bmi-calculator",
+  "name": "BMI Calculator",
+  "category": "calculators",
+  "title": "BMI Calculator - Body Mass Index in kg or lb",
+  "description": "Calculate your body mass index from your weight and height in metric or imperial units, see your BMI category and the weight range for your height.",
+  "summary": "Enter your weight and height to see your BMI, your adult BMI category and the weight range that counts as normal for your height.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose metric (kg and cm) or imperial (pounds, feet and inches).",
+    "Enter your weight and your height.",
+    "Read your BMI and its category.",
+    "Use the healthy weight range to see what BMI 18.5 to 24.9 means for your height."
+  ],
+  "benefits": [
+    "Works in kilograms and centimetres or in pounds, feet and inches.",
+    "Shows the weight range that corresponds to a normal BMI for your height.",
+    "Uses the standard World Health Organization adult categories.",
+    "Private: your measurements never leave your device."
+  ],
+  "examples": [
+    "70 kg at 175 cm gives a BMI of 22.9, which is in the normal weight range.",
+    "6 ft (72 in) and 200 lb gives a BMI of 27.1, which is in the overweight range."
+  ],
+  "faq": [
+    {
+      "q": "How is BMI calculated?",
+      "a": "BMI is your weight in kilograms divided by your height in metres squared. In pounds and inches it is the same formula after converting to metric."
+    },
+    {
+      "q": "What are the BMI categories?",
+      "a": "For adults: under 18.5 is underweight, 18.5 to 24.9 is normal weight, 25 to 29.9 is overweight and 30 or more is obese."
+    },
+    {
+      "q": "Is BMI accurate for everyone?",
+      "a": "No. BMI does not separate muscle from fat, so athletes can score high. It also does not suit children, teenagers, pregnant women or older adults in the same way. Treat it as a rough guide."
+    },
+    {
+      "q": "Is this medical advice?",
+      "a": "No. It is a general calculator. Talk to a doctor or dietitian about your health and weight."
+    },
+    {
+      "q": "Do the categories differ by country?",
+      "a": "The WHO categories are used almost everywhere. Some countries, including parts of Asia, suggest lower cut-offs for health risk, so ask your doctor which applies to you."
+    }
+  ],
+  "related": [
+    "percentage-calculator",
+    "age-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}
