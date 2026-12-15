@@ -1,0 +1,185 @@
+{
+  "tool": "time-zone-converter",
+  "cases": [
+    {
+      "name": "2026-12-15 09:00 America/New_York to Asia/Karachi",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-12-15",
+        "time": "09:00",
+        "from": "America/New_York",
+        "to": "Asia/Karachi"
+      },
+      "expected": {
+        "date": "2026-12-15",
+        "time": "19:00",
+        "offsetMinutes": 300
+      }
+    },
+    {
+      "name": "2026-07-15 09:00 America/New_York to Europe/London",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-07-15",
+        "time": "09:00",
+        "from": "America/New_York",
+        "to": "Europe/London"
+      },
+      "expected": {
+        "date": "2026-07-15",
+        "time": "14:00",
+        "offsetMinutes": 60
+      }
+    },
+    {
+      "name": "2026-12-15 23:30 Europe/London to Asia/Tokyo",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-12-15",
+        "time": "23:30",
+        "from": "Europe/London",
+        "to": "Asia/Tokyo"
+      },
+      "expected": {
+        "date": "2026-12-16",
+        "time": "08:30",
+        "offsetMinutes": 540
+      }
+    },
+    {
+      "name": "2026-12-15 00:15 Asia/Kolkata to America/Los_Angeles",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-12-15",
+        "time": "00:15",
+        "from": "Asia/Kolkata",
+        "to": "America/Los_Angeles"
+      },
+      "expected": {
+        "date": "2026-12-14",
+        "time": "10:45",
+        "offsetMinutes": -480
+      }
+    },
+    {
+      "name": "2026-03-07 12:00 America/New_York to UTC",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-03-07",
+        "time": "12:00",
+        "from": "America/New_York",
+        "to": "UTC"
+      },
+      "expected": {
+        "date": "2026-03-07",
+        "time": "17:00",
+        "offsetMinutes": 0
+      }
+    },
+    {
+      "name": "2026-03-09 12:00 America/New_York to UTC",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-03-09",
+        "time": "12:00",
+        "from": "America/New_York",
+        "to": "UTC"
+      },
+      "expected": {
+        "date": "2026-03-09",
+        "time": "16:00",
+        "offsetMinutes": 0
+      }
+    },
+    {
+      "name": "2026-10-24 12:00 Europe/London to Australia/Sydney",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-10-24",
+        "time": "12:00",
+        "from": "Europe/London",
+        "to": "Australia/Sydney"
+      },
+      "expected": {
+        "date": "2026-10-24",
+        "time": "22:00",
+        "offsetMinutes": 660
+      }
+    },
+    {
+      "name": "2026-10-26 12:00 Europe/London to Australia/Sydney",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-10-26",
+        "time": "12:00",
+        "from": "Europe/London",
+        "to": "Australia/Sydney"
+      },
+      "expected": {
+        "date": "2026-10-26",
+        "time": "23:00",
+        "offsetMinutes": 660
+      }
+    },
+    {
+      "name": "2026-12-31 23:59 Pacific/Auckland to America/Chicago",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-12-31",
+        "time": "23:59",
+        "from": "Pacific/Auckland",
+        "to": "America/Chicago"
+      },
+      "expected": {
+        "date": "2026-12-31",
+        "time": "04:59",
+        "offsetMinutes": -360
+      }
+    },
+    {
+      "name": "2027-01-01 00:00 UTC to Asia/Kathmandu",
+      "input": {
+        "fn": "convertZone",
+        "date": "2027-01-01",
+        "time": "00:00",
+        "from": "UTC",
+        "to": "Asia/Kathmandu"
+      },
+      "expected": {
+        "date": "2027-01-01",
+        "time": "05:45",
+        "offsetMinutes": 345
+      }
+    },
+    {
+      "name": "2026-06-01 08:00 Asia/Dubai to America/Sao_Paulo",
+      "input": {
+        "fn": "convertZone",
+        "date": "2026-06-01",
+        "time": "08:00",
+        "from": "Asia/Dubai",
+        "to": "America/Sao_Paulo"
+      },
+      "expected": {
+        "date": "2026-06-01",
+        "time": "01:00",
+        "offsetMinutes": -180
+      }
+    },
+    {
+      "name": "2024-02-29 12:00 UTC to Pacific/Auckland",
+      "input": {
+        "fn": "convertZone",
+        "date": "2024-02-29",
+        "time": "12:00",
+        "from": "UTC",
+        "to": "Pacific/Auckland"
+      },
+      "expected": {
+        "date": "2024-03-01",
+        "time": "01:00",
+        "offsetMinutes": 780
+      }
+    }
+  ]
+}

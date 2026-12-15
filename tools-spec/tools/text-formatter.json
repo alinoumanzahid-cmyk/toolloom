@@ -1,0 +1,61 @@
+{
+  "slug": "text-formatter",
+  "name": "Text Formatter",
+  "category": "text",
+  "title": "Text Formatter - Remove Extra Spaces and Line Breaks",
+  "description": "Clean up text in one click: remove extra spaces and empty lines, join lines, delete duplicate lines and sort lines A to Z. Free and private.",
+  "summary": "Paste your text and tick the clean-up steps you need, such as removing extra spaces, empty lines and duplicate lines, or sorting the lines.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your text into the input box.",
+    "Tick the clean-up steps you want, such as trimming lines or removing duplicates.",
+    "The cleaned text appears instantly in the result box.",
+    "Press Copy to copy it, or Clear to start over."
+  ],
+  "benefits": [
+    "Six common clean-ups in one place, and they combine in a sensible order.",
+    "Great for tidying text copied from PDFs, emails and spreadsheets, and for cleaning lists.",
+    "Removes duplicate lines and sorts lists, ignoring upper and lower case when sorting.",
+    "Private and instant: your text never leaves your browser."
+  ],
+  "examples": [
+    "Three blank lines between paragraphs become none with Remove empty lines.",
+    "A list with repeated names is reduced to one of each with Remove duplicate lines."
+  ],
+  "faq": [
+    {
+      "q": "In what order are the steps applied?",
+      "a": "Trim lines, collapse spaces, remove empty lines, remove duplicate lines, sort lines, and finally join lines into one paragraph. You can tick any combination."
+    },
+    {
+      "q": "What does Join lines do?",
+      "a": "It joins all the lines into one paragraph, separated by single spaces. This is useful for text copied from a PDF with a line break at the end of every line."
+    },
+    {
+      "q": "Is the sort case sensitive?",
+      "a": "No. Lines are sorted A to Z ignoring case, and lines that match when case is ignored keep their original order."
+    },
+    {
+      "q": "Is duplicate removal case sensitive?",
+      "a": "Yes. Only lines that are exactly the same are removed. The first one is kept."
+    },
+    {
+      "q": "Will it change the words themselves?",
+      "a": "No. It only changes spaces, line breaks and the order of lines. Use the Case Converter to change capital letters."
+    },
+    {
+      "q": "Is my text saved or sent anywhere?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "case-converter",
+    "word-counter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

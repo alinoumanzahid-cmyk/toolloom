@@ -1,0 +1,61 @@
+{
+  "slug": "countdown-calculator",
+  "name": "Countdown Calculator",
+  "category": "dates",
+  "title": "Countdown to a Date - Days, Hours and Minutes Left",
+  "description": "See a live countdown to any date and time in days, hours, minutes and seconds. Perfect for holidays, birthdays, trips and deadlines. Free and private.",
+  "summary": "Pick a date and time to see a live countdown in days, hours, minutes and seconds. After the moment passes, it shows how long ago it was.",
+  "privacy": "🔒 Everything runs in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Optionally type a name for the event, such as a trip or a deadline.",
+    "Choose the date and time you are counting down to.",
+    "Watch the days, hours, minutes and seconds count down live.",
+    "After the moment passes, the same figures show how long ago it was."
+  ],
+  "benefits": [
+    "Live to the second, so you can leave the page open and watch it tick.",
+    "Works for holidays, birthdays, exams, launches and deadlines, and for counting up from past dates.",
+    "Uses your device's clock and time zone, so the date and time are your local ones.",
+    "Private and instant: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "On 15 December, there are exactly 10 days until 25 December at the same time.",
+    "A countdown to a date in the past shows how long ago it was, for example 3 days, 2 hours."
+  ],
+  "faq": [
+    {
+      "q": "Which time zone does the countdown use?",
+      "a": "Your device's local time zone. The date and time you choose are read as your local time, and the countdown follows your device clock."
+    },
+    {
+      "q": "Does it count down while the page is closed?",
+      "a": "The countdown is worked out from the clock every second while the page is open. When you come back, it shows the correct time left straight away, but you need to choose the date again, because nothing is saved."
+    },
+    {
+      "q": "What happens when the time is reached?",
+      "a": "The numbers stop at zero and then start counting how long ago the moment was."
+    },
+    {
+      "q": "Why might the days left differ by one from another calculator?",
+      "a": "This one counts full 24 hour periods from the current moment. Calculators that count calendar days may include today."
+    },
+    {
+      "q": "Can I count down to a date years away?",
+      "a": "Yes. Any date and time works. The days figure just gets larger."
+    },
+    {
+      "q": "Is my data stored?",
+      "a": "No. Nothing is saved or sent anywhere."
+    }
+  ],
+  "related": [
+    "date-difference-calculator",
+    "age-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

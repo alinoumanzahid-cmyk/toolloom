@@ -1,0 +1,133 @@
+{
+  "tool": "countdown-calculator",
+  "cases": [
+    {
+      "name": "target minus now = 864000000 ms",
+      "input": {
+        "fn": "countdown",
+        "nowMs": 0,
+        "targetMs": 864000000
+      },
+      "expected": {
+        "past": false,
+        "days": 10,
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 0,
+        "totalSeconds": 864000
+      }
+    },
+    {
+      "name": "target minus now = 90061000 ms",
+      "input": {
+        "fn": "countdown",
+        "nowMs": 1796000000000,
+        "targetMs": 1796090061000
+      },
+      "expected": {
+        "past": false,
+        "days": 1,
+        "hours": 1,
+        "minutes": 1,
+        "seconds": 1,
+        "totalSeconds": 90061
+      }
+    },
+    {
+      "name": "target minus now = 999 ms",
+      "input": {
+        "fn": "countdown",
+        "nowMs": 1796000000000,
+        "targetMs": 1796000000999
+      },
+      "expected": {
+        "past": false,
+        "days": 0,
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 0,
+        "totalSeconds": 0
+      }
+    },
+    {
+      "name": "target minus now = 0 ms",
+      "input": {
+        "fn": "countdown",
+        "nowMs": 1796000000000,
+        "targetMs": 1796000000000
+      },
+      "expected": {
+        "past": false,
+        "days": 0,
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 0,
+        "totalSeconds": 0
+      }
+    },
+    {
+      "name": "target minus now = -1000 ms",
+      "input": {
+        "fn": "countdown",
+        "nowMs": 1796000000000,
+        "targetMs": 1795999999000
+      },
+      "expected": {
+        "past": true,
+        "days": 0,
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 1,
+        "totalSeconds": 1
+      }
+    },
+    {
+      "name": "target minus now = -90061500 ms",
+      "input": {
+        "fn": "countdown",
+        "nowMs": 1796000000000,
+        "targetMs": 1795909938500
+      },
+      "expected": {
+        "past": true,
+        "days": 1,
+        "hours": 1,
+        "minutes": 1,
+        "seconds": 1,
+        "totalSeconds": 90061
+      }
+    },
+    {
+      "name": "target minus now = 31536000000 ms",
+      "input": {
+        "fn": "countdown",
+        "nowMs": 1796000000000,
+        "targetMs": 1827536000000
+      },
+      "expected": {
+        "past": false,
+        "days": 365,
+        "hours": 0,
+        "minutes": 0,
+        "seconds": 0,
+        "totalSeconds": 31536000
+      }
+    },
+    {
+      "name": "target minus now = 86399999 ms",
+      "input": {
+        "fn": "countdown",
+        "nowMs": 1796000000000,
+        "targetMs": 1796086399999
+      },
+      "expected": {
+        "past": false,
+        "days": 0,
+        "hours": 23,
+        "minutes": 59,
+        "seconds": 59,
+        "totalSeconds": 86399
+      }
+    }
+  ]
+}

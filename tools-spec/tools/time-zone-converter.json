@@ -1,0 +1,60 @@
+{
+  "slug": "time-zone-converter",
+  "name": "Time Zone Converter",
+  "category": "dates",
+  "title": "Time Zone Converter - Compare Times Around the World",
+  "description": "Convert a date and time from one time zone to cities around the world, with daylight saving handled for you. Plan calls and travel. Free and private.",
+  "summary": "Enter a date and time in one time zone and see what time it is in major cities worldwide, including the day if it differs.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose the date and time you want to convert.",
+    "Choose the time zone it is in, or press the button to use your own.",
+    "Read the table to see the local time in cities around the world.",
+    "Check the day column: it shows when the date is the next or previous day."
+  ],
+  "benefits": [
+    "Covers major cities on every continent, from Los Angeles to Auckland.",
+    "Handles daylight saving time correctly for the date you choose, including the changes in different weeks in the US, Europe and Australia.",
+    "Shows each city's difference from UTC and flags when the date changes.",
+    "Private and instant: it uses your browser's built-in time zone data, and nothing is uploaded."
+  ],
+  "examples": [
+    "9:00 in New York on 15 December 2026 is 19:00 in Karachi.",
+    "In July, New York is 5 hours behind London, but in early March it can be only 4, because the US and the UK change their clocks on different dates."
+  ],
+  "faq": [
+    {
+      "q": "How does daylight saving time affect the result?",
+      "a": "The calculator uses the rules in force on the date you choose, so a summer date and a winter date for the same city can give different results."
+    },
+    {
+      "q": "What about times that do not exist or happen twice?",
+      "a": "When clocks go forward, an hour is skipped, and when they go back, an hour repeats. For those times the calculator picks the nearest valid moment, so double-check important times around clock changes."
+    },
+    {
+      "q": "What does UTC mean?",
+      "a": "UTC is Coordinated Universal Time, the global reference that time zones are measured from. UTC+5 means five hours ahead of UTC."
+    },
+    {
+      "q": "Can I use my own time zone?",
+      "a": "Yes. Press the button to use the time zone your device is set to."
+    },
+    {
+      "q": "Which cities are included?",
+      "a": "A selection of major cities covering most of the world's time zones. If yours is not listed, pick a city in the same time zone."
+    },
+    {
+      "q": "Is my data stored?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "countdown-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

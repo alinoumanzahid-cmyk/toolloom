@@ -150,3 +150,7 @@ figcaption { font-size: 0.82rem; color: var(--muted); text-align: center; margin
 .pw-out { width: 100%; padding: 14px; font: 1.15rem ui-monospace, SFMono-Regular, Menlo, monospace; border: 1px solid var(--border); border-radius: 8px; background: #fff; margin: 8px 0; word-break: break-all; }
 .limit-line { font-weight: 600; margin: 12px 0; }
 .limit-line.over { color: #b42318; }
+.cd-boxes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0; }
+.cd-box { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 12px 4px; text-align: center; display: grid; gap: 2px; }
+.cd-box strong { font-size: 1.7rem; font-variant-numeric: tabular-nums; }
+.cd-box span { color: var(--muted); font-size: 0.85rem; }

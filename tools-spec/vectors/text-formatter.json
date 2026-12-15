@@ -1,0 +1,221 @@
+{
+  "tool": "text-formatter",
+  "cases": [
+    {
+      "name": "'  hello   world  \\n' ['trimLines', 'collapseSpaces']",
+      "input": {
+        "fn": "formatText",
+        "text": "  hello   world  \n\n  second\tline  \n",
+        "options": {
+          "trimLines": true,
+          "collapseSpaces": true,
+          "removeEmptyLines": false,
+          "removeDuplicates": false,
+          "sortLines": false,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": "hello world\n\nsecond line\n"
+      }
+    },
+    {
+      "name": "'a\\n\\nb\\n\\n\\nc' ['removeEmptyLines']",
+      "input": {
+        "fn": "formatText",
+        "text": "a\n\nb\n\n\nc",
+        "options": {
+          "trimLines": false,
+          "collapseSpaces": false,
+          "removeEmptyLines": true,
+          "removeDuplicates": false,
+          "sortLines": false,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": "a\nb\nc"
+      }
+    },
+    {
+      "name": "'one\\ntwo\\n\\nthree' ['joinLines']",
+      "input": {
+        "fn": "formatText",
+        "text": "one\ntwo\n\nthree",
+        "options": {
+          "trimLines": false,
+          "collapseSpaces": false,
+          "removeEmptyLines": false,
+          "removeDuplicates": false,
+          "sortLines": false,
+          "joinLines": true
+        }
+      },
+      "expected": {
+        "text": "one two three"
+      }
+    },
+    {
+      "name": "'b\\na\\nb\\nc\\na' ['removeDuplicates']",
+      "input": {
+        "fn": "formatText",
+        "text": "b\na\nb\nc\na",
+        "options": {
+          "trimLines": false,
+          "collapseSpaces": false,
+          "removeEmptyLines": false,
+          "removeDuplicates": true,
+          "sortLines": false,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": "b\na\nc"
+      }
+    },
+    {
+      "name": "'banana\\nApple\\ncherr' ['sortLines']",
+      "input": {
+        "fn": "formatText",
+        "text": "banana\nApple\ncherry\napple",
+        "options": {
+          "trimLines": false,
+          "collapseSpaces": false,
+          "removeEmptyLines": false,
+          "removeDuplicates": false,
+          "sortLines": true,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": "Apple\napple\nbanana\ncherry"
+      }
+    },
+    {
+      "name": "'b\\nA\\nb\\n\\n a \\nC' ['trimLines', 'removeEmptyLines', 'removeDuplicates', 'sortLines']",
+      "input": {
+        "fn": "formatText",
+        "text": "b\nA\nb\n\n a \nC",
+        "options": {
+          "trimLines": true,
+          "collapseSpaces": false,
+          "removeEmptyLines": true,
+          "removeDuplicates": true,
+          "sortLines": true,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": "A\na\nb\nC"
+      }
+    },
+    {
+      "name": "'Line one.\\r\\nLine tw' ['removeEmptyLines', 'joinLines']",
+      "input": {
+        "fn": "formatText",
+        "text": "Line one.\r\nLine two.\r\n\r\nLine three.",
+        "options": {
+          "trimLines": false,
+          "collapseSpaces": false,
+          "removeEmptyLines": true,
+          "removeDuplicates": false,
+          "sortLines": false,
+          "joinLines": true
+        }
+      },
+      "expected": {
+        "text": "Line one. Line two. Line three."
+      }
+    },
+    {
+      "name": "'x  y   z' ['collapseSpaces']",
+      "input": {
+        "fn": "formatText",
+        "text": "x  y   z",
+        "options": {
+          "trimLines": false,
+          "collapseSpaces": true,
+          "removeEmptyLines": false,
+          "removeDuplicates": false,
+          "sortLines": false,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": "x y z"
+      }
+    },
+    {
+      "name": "'keep\\nas is' []",
+      "input": {
+        "fn": "formatText",
+        "text": "keep\nas is",
+        "options": {
+          "trimLines": false,
+          "collapseSpaces": false,
+          "removeEmptyLines": false,
+          "removeDuplicates": false,
+          "sortLines": false,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": "keep\nas is"
+      }
+    },
+    {
+      "name": "'' ['trimLines', 'sortLines']",
+      "input": {
+        "fn": "formatText",
+        "text": "",
+        "options": {
+          "trimLines": true,
+          "collapseSpaces": false,
+          "removeEmptyLines": false,
+          "removeDuplicates": false,
+          "sortLines": true,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "'  a  \\n  b  ' ['trimLines', 'joinLines']",
+      "input": {
+        "fn": "formatText",
+        "text": "  a  \n  b  ",
+        "options": {
+          "trimLines": true,
+          "collapseSpaces": false,
+          "removeEmptyLines": false,
+          "removeDuplicates": false,
+          "sortLines": false,
+          "joinLines": true
+        }
+      },
+      "expected": {
+        "text": "a b"
+      }
+    },
+    {
+      "name": "'é\\nz\\nA' ['sortLines']",
+      "input": {
+        "fn": "formatText",
+        "text": "é\nz\nA",
+        "options": {
+          "trimLines": false,
+          "collapseSpaces": false,
+          "removeEmptyLines": false,
+          "removeDuplicates": false,
+          "sortLines": true,
+          "joinLines": false
+        }
+      },
+      "expected": {
+        "text": "A\nz\né"
+      }
+    }
+  ]
+}

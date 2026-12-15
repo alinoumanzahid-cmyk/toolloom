@@ -178,6 +178,67 @@
     ]
   },
   {
+    "slug": "countdown-calculator",
+    "name": "Countdown Calculator",
+    "category": "dates",
+    "title": "Countdown to a Date - Days, Hours and Minutes Left",
+    "description": "See a live countdown to any date and time in days, hours, minutes and seconds. Perfect for holidays, birthdays, trips and deadlines. Free and private.",
+    "summary": "Pick a date and time to see a live countdown in days, hours, minutes and seconds. After the moment passes, it shows how long ago it was.",
+    "privacy": "🔒 Everything runs in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Optionally type a name for the event, such as a trip or a deadline.",
+      "Choose the date and time you are counting down to.",
+      "Watch the days, hours, minutes and seconds count down live.",
+      "After the moment passes, the same figures show how long ago it was."
+    ],
+    "benefits": [
+      "Live to the second, so you can leave the page open and watch it tick.",
+      "Works for holidays, birthdays, exams, launches and deadlines, and for counting up from past dates.",
+      "Uses your device's clock and time zone, so the date and time are your local ones.",
+      "Private and instant: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "On 15 December, there are exactly 10 days until 25 December at the same time.",
+      "A countdown to a date in the past shows how long ago it was, for example 3 days, 2 hours."
+    ],
+    "faq": [
+      {
+        "q": "Which time zone does the countdown use?",
+        "a": "Your device's local time zone. The date and time you choose are read as your local time, and the countdown follows your device clock."
+      },
+      {
+        "q": "Does it count down while the page is closed?",
+        "a": "The countdown is worked out from the clock every second while the page is open. When you come back, it shows the correct time left straight away, but you need to choose the date again, because nothing is saved."
+      },
+      {
+        "q": "What happens when the time is reached?",
+        "a": "The numbers stop at zero and then start counting how long ago the moment was."
+      },
+      {
+        "q": "Why might the days left differ by one from another calculator?",
+        "a": "This one counts full 24 hour periods from the current moment. Calculators that count calendar days may include today."
+      },
+      {
+        "q": "Can I count down to a date years away?",
+        "a": "Yes. Any date and time works. The days figure just gets larger."
+      },
+      {
+        "q": "Is my data stored?",
+        "a": "No. Nothing is saved or sent anywhere."
+      }
+    ],
+    "related": [
+      "date-difference-calculator",
+      "age-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "date-difference-calculator",
     "name": "Date Difference Calculator",
     "category": "dates",
@@ -889,6 +950,127 @@
     ],
     "related": [
       "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "text-formatter",
+    "name": "Text Formatter",
+    "category": "text",
+    "title": "Text Formatter - Remove Extra Spaces and Line Breaks",
+    "description": "Clean up text in one click: remove extra spaces and empty lines, join lines, delete duplicate lines and sort lines A to Z. Free and private.",
+    "summary": "Paste your text and tick the clean-up steps you need, such as removing extra spaces, empty lines and duplicate lines, or sorting the lines.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your text into the input box.",
+      "Tick the clean-up steps you want, such as trimming lines or removing duplicates.",
+      "The cleaned text appears instantly in the result box.",
+      "Press Copy to copy it, or Clear to start over."
+    ],
+    "benefits": [
+      "Six common clean-ups in one place, and they combine in a sensible order.",
+      "Great for tidying text copied from PDFs, emails and spreadsheets, and for cleaning lists.",
+      "Removes duplicate lines and sorts lists, ignoring upper and lower case when sorting.",
+      "Private and instant: your text never leaves your browser."
+    ],
+    "examples": [
+      "Three blank lines between paragraphs become none with Remove empty lines.",
+      "A list with repeated names is reduced to one of each with Remove duplicate lines."
+    ],
+    "faq": [
+      {
+        "q": "In what order are the steps applied?",
+        "a": "Trim lines, collapse spaces, remove empty lines, remove duplicate lines, sort lines, and finally join lines into one paragraph. You can tick any combination."
+      },
+      {
+        "q": "What does Join lines do?",
+        "a": "It joins all the lines into one paragraph, separated by single spaces. This is useful for text copied from a PDF with a line break at the end of every line."
+      },
+      {
+        "q": "Is the sort case sensitive?",
+        "a": "No. Lines are sorted A to Z ignoring case, and lines that match when case is ignored keep their original order."
+      },
+      {
+        "q": "Is duplicate removal case sensitive?",
+        "a": "Yes. Only lines that are exactly the same are removed. The first one is kept."
+      },
+      {
+        "q": "Will it change the words themselves?",
+        "a": "No. It only changes spaces, line breaks and the order of lines. Use the Case Converter to change capital letters."
+      },
+      {
+        "q": "Is my text saved or sent anywhere?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "case-converter",
+      "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "time-zone-converter",
+    "name": "Time Zone Converter",
+    "category": "dates",
+    "title": "Time Zone Converter - Compare Times Around the World",
+    "description": "Convert a date and time from one time zone to cities around the world, with daylight saving handled for you. Plan calls and travel. Free and private.",
+    "summary": "Enter a date and time in one time zone and see what time it is in major cities worldwide, including the day if it differs.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose the date and time you want to convert.",
+      "Choose the time zone it is in, or press the button to use your own.",
+      "Read the table to see the local time in cities around the world.",
+      "Check the day column: it shows when the date is the next or previous day."
+    ],
+    "benefits": [
+      "Covers major cities on every continent, from Los Angeles to Auckland.",
+      "Handles daylight saving time correctly for the date you choose, including the changes in different weeks in the US, Europe and Australia.",
+      "Shows each city's difference from UTC and flags when the date changes.",
+      "Private and instant: it uses your browser's built-in time zone data, and nothing is uploaded."
+    ],
+    "examples": [
+      "9:00 in New York on 15 December 2026 is 19:00 in Karachi.",
+      "In July, New York is 5 hours behind London, but in early March it can be only 4, because the US and the UK change their clocks on different dates."
+    ],
+    "faq": [
+      {
+        "q": "How does daylight saving time affect the result?",
+        "a": "The calculator uses the rules in force on the date you choose, so a summer date and a winter date for the same city can give different results."
+      },
+      {
+        "q": "What about times that do not exist or happen twice?",
+        "a": "When clocks go forward, an hour is skipped, and when they go back, an hour repeats. For those times the calculator picks the nearest valid moment, so double-check important times around clock changes."
+      },
+      {
+        "q": "What does UTC mean?",
+        "a": "UTC is Coordinated Universal Time, the global reference that time zones are measured from. UTC+5 means five hours ahead of UTC."
+      },
+      {
+        "q": "Can I use my own time zone?",
+        "a": "Yes. Press the button to use the time zone your device is set to."
+      },
+      {
+        "q": "Which cities are included?",
+        "a": "A selection of major cities covering most of the world's time zones. If yours is not listed, pick a city in the same time zone."
+      },
+      {
+        "q": "Is my data stored?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "countdown-calculator"
     ],
     "platforms": [
       "web",
