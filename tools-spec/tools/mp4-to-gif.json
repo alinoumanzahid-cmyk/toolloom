@@ -1,0 +1,60 @@
+{
+  "title": "MP4 to GIF Converter - Free, Private, No Upload",
+  "description": "Turn a MP4 video into an animated GIF. Choose the start, length, width and speed. It runs in your browser, so your video is never uploaded.",
+  "summary": "Pick a MP4 video and make a short animated GIF from it. You choose where it starts, how long it is, how wide and how smooth.",
+  "howTo": [
+    "Choose or drop a MP4 video.",
+    "Set the start time and length (up to 30 seconds).",
+    "Pick the width and frames per second. Smaller means a smaller file.",
+    "Press Make GIF. The file is saved to your downloads."
+  ],
+  "benefits": [
+    "Choose the exact part of the video.",
+    "Control the size with width and frame rate.",
+    "No watermark and no sign-up.",
+    "Private: your video never leaves your device."
+  ],
+  "examples": [
+    "Turn the best 5 seconds of a clip into a GIF for a chat.",
+    "Make a small looping GIF of a product demo for a web page."
+  ],
+  "faq": [
+    {
+      "q": "Is my video uploaded?",
+      "a": "No. The GIF is made in your browser. Nothing is sent to a server."
+    },
+    {
+      "q": "Why is my GIF so big?",
+      "a": "GIFs store every picture with no video compression. Use a smaller width, fewer frames per second or a shorter clip."
+    },
+    {
+      "q": "Does a GIF have sound?",
+      "a": "No. GIF files cannot hold sound."
+    },
+    {
+      "q": "How long can the GIF be?",
+      "a": "Up to 30 seconds. Longer GIFs get very large."
+    },
+    {
+      "q": "Why does my video not open?",
+      "a": "Your browser can only read some video formats and codecs. Videos made with H.264 usually work. Some newer formats such as HEVC (H.265) do not work in every browser."
+    },
+    {
+      "q": "Are the colours exact?",
+      "a": "GIF files can hold only 256 colours, so photos look a little grainier than the video."
+    }
+  ],
+  "slug": "mp4-to-gif",
+  "name": "MP4 to GIF Converter",
+  "category": "converters",
+  "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+  "status": "published",
+  "related": [
+    "mov-to-mp4",
+    "mp4-to-mov",
+    "mkv-to-mp4"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

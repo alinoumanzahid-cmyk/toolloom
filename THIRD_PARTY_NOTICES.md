@@ -48,3 +48,9 @@ The MIT licence text above for qrcode-generator applies in the same words to the
 - Licence: BSD-2-Clause. Copyright Mihai Bazon and contributors. Full text: web/node_modules/terser/LICENSE.
 - Source: https://github.com/terser/terser
 - Dependencies used in the browser: acorn (MIT), @jridgewell/source-map and its dependencies (MIT), source-map-support (MIT).
+
+## mediabunny 1.66.8 (video converters)
+- Licence: MPL-2.0. Copyright Vanilagy and contributors. Full text: web/node_modules/mediabunny/LICENSE.
+- Source: https://github.com/Vanilagy/mediabunny
+- Used unmodified, in a separately loaded chunk, only on the video converter pages. Source files of mediabunny that we do not change remain available at the link above, as the MPL requires.
+- Dependencies: type definitions only (@types/dom-webcodecs, @types/dom-mediacapture-transform, MIT).

@@ -1,0 +1,164 @@
+{
+  "tool": "mp4-to-mov",
+  "cases": [
+    {
+      "name": "name 'holiday.mov'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "holiday.mov",
+        "ext": "mov"
+      },
+      "expected": "holiday.mov"
+    },
+    {
+      "name": "name 'My Clip.MOV'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "My Clip.MOV",
+        "ext": "mov"
+      },
+      "expected": "My Clip.mov"
+    },
+    {
+      "name": "name 'a.b.c.mp4'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "a.b.c.mp4",
+        "ext": "mov"
+      },
+      "expected": "a.b.c.mov"
+    },
+    {
+      "name": "name 'noext'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "noext",
+        "ext": "mov"
+      },
+      "expected": "noext.mov"
+    },
+    {
+      "name": "name 'clip.final.v2.mkv'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "clip.final.v2.mkv",
+        "ext": "mov"
+      },
+      "expected": "clip.final.v2.mov"
+    },
+    {
+      "name": "name '.mov'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": ".mov",
+        "ext": "mov"
+      },
+      "expected": "video.mov"
+    },
+    {
+      "name": "name 'what?.webm'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "what?.webm",
+        "ext": "mov"
+      },
+      "expected": "what_.mov"
+    },
+    {
+      "name": "name 'a/b:c.3gp'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "a/b:c.3gp",
+        "ext": "mov"
+      },
+      "expected": "a_b_c.mov"
+    },
+    {
+      "name": "name '  spaced  .mts'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "  spaced  .mts",
+        "ext": "mov"
+      },
+      "expected": "spaced.mov"
+    },
+    {
+      "name": "name '日本語.mp4'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "日本語.mp4",
+        "ext": "mov"
+      },
+      "expected": "日本語.mov"
+    },
+    {
+      "name": "name 'x.mp4'",
+      "input": {
+        "fn": "videoOutputName",
+        "name": "x.mp4",
+        "ext": "mov"
+      },
+      "expected": "x.mov"
+    },
+    {
+      "name": "ext a.MOV",
+      "input": {
+        "fn": "hasExtension",
+        "name": "a.MOV",
+        "exts": [
+          ".mov",
+          ".mp4"
+        ]
+      },
+      "expected": true
+    },
+    {
+      "name": "ext b.mp4",
+      "input": {
+        "fn": "hasExtension",
+        "name": "b.mp4",
+        "exts": [
+          ".mov",
+          ".mp4"
+        ]
+      },
+      "expected": true
+    },
+    {
+      "name": "ext c.mkv",
+      "input": {
+        "fn": "hasExtension",
+        "name": "c.mkv",
+        "exts": [
+          ".mov",
+          ".mp4"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "name": "ext mov",
+      "input": {
+        "fn": "hasExtension",
+        "name": "mov",
+        "exts": [
+          ".mov",
+          ".mp4"
+        ]
+      },
+      "expected": false
+    },
+    {
+      "name": "ext d.mov.txt",
+      "input": {
+        "fn": "hasExtension",
+        "name": "d.mov.txt",
+        "exts": [
+          ".mov",
+          ".mp4"
+        ]
+      },
+      "expected": false
+    }
+  ]
+}

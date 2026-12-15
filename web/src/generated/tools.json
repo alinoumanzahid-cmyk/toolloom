@@ -1,5 +1,69 @@
 [
   {
+    "title": "3GP to MP4 Converter - Free, Private, No Upload",
+    "description": "Convert 3GP videos to MP4 in your browser. Nothing is uploaded, there is no watermark and no sign-up. Works best with H.264 video.",
+    "summary": "Choose a 3GP video and get a MP4 file. The conversion happens on your device, so your video is never uploaded.",
+    "howTo": [
+      "Choose or drop a 3GP video.",
+      "Press Convert to MP4.",
+      "Wait while it works. Big videos take longer.",
+      "Your MP4 file is saved to your downloads."
+    ],
+    "benefits": [
+      "No upload, so it is private and works with large files.",
+      "No watermark, no sign-up, no limits on how many.",
+      "Often copies the video without re-encoding, so quality is kept.",
+      "Shows progress and lets you cancel."
+    ],
+    "examples": [
+      "Convert a 3GP clip so it plays on a device that wants MP4.",
+      "Prepare a MP4 version of a video for a website or an email."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The conversion is done in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Will the quality drop?",
+        "a": "If the pictures and sound in your 3GP file are already in a form MP4 allows, they are copied as they are, which is quick and loses no quality. If not, your browser re-encodes them, which takes longer."
+      },
+      {
+        "q": "Why does my video not convert?",
+        "a": "Browsers can only decode some video formats. Videos made with H.264 almost always work. Some newer formats, such as HEVC (H.265), do not work in every browser."
+      },
+      {
+        "q": "What is a 3GP file?",
+        "a": "3GP is an old format from basic mobile phones. Its sound is often AMR. If your browser cannot convert the sound, the MP4 is saved without sound and the page tells you."
+      },
+      {
+        "q": "What if the sound is missing?",
+        "a": "If your browser cannot convert the sound for this file type, the video is saved without sound and the page tells you. Try Chrome or Edge on a computer."
+      },
+      {
+        "q": "How big can the file be?",
+        "a": "Up to 800 MB. Large videos use a lot of memory, so close other tabs and keep this one open."
+      },
+      {
+        "q": "Can I convert several files?",
+        "a": "One at a time. Press Clear and choose the next one."
+      }
+    ],
+    "slug": "3gp-to-mp4",
+    "name": "3GP to MP4 Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mov-to-mp4",
+      "mp4-to-mov",
+      "mkv-to-mp4"
+    ],
+    "platforms": [
+      "web"
+    ]
+  },
+  {
     "slug": "age-calculator",
     "name": "Age Calculator",
     "category": "dates",
@@ -2300,6 +2364,430 @@
     ]
   },
   {
+    "title": "MKV to MP4 Converter - Free, Private, No Upload",
+    "description": "Convert MKV videos to MP4 in your browser. Nothing is uploaded, there is no watermark and no sign-up. Works best with H.264 video.",
+    "summary": "Choose a MKV video and get a MP4 file. The conversion happens on your device, so your video is never uploaded.",
+    "howTo": [
+      "Choose or drop a MKV video.",
+      "Press Convert to MP4.",
+      "Wait while it works. Big videos take longer.",
+      "Your MP4 file is saved to your downloads."
+    ],
+    "benefits": [
+      "No upload, so it is private and works with large files.",
+      "No watermark, no sign-up, no limits on how many.",
+      "Often copies the video without re-encoding, so quality is kept.",
+      "Shows progress and lets you cancel."
+    ],
+    "examples": [
+      "Convert a MKV clip so it plays on a device that wants MP4.",
+      "Prepare a MP4 version of a video for a website or an email."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The conversion is done in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Will the quality drop?",
+        "a": "If the pictures and sound in your MKV file are already in a form MP4 allows, they are copied as they are, which is quick and loses no quality. If not, your browser re-encodes them, which takes longer."
+      },
+      {
+        "q": "Why does my video not convert?",
+        "a": "Browsers can only decode some video formats. Videos made with H.264 almost always work. Some newer formats, such as HEVC (H.265), do not work in every browser."
+      },
+      {
+        "q": "What if the sound is missing?",
+        "a": "If your browser cannot convert the sound for this file type, the video is saved without sound and the page tells you. Try Chrome or Edge on a computer."
+      },
+      {
+        "q": "How big can the file be?",
+        "a": "Up to 800 MB. Large videos use a lot of memory, so close other tabs and keep this one open."
+      },
+      {
+        "q": "Can I convert several files?",
+        "a": "One at a time. Press Clear and choose the next one."
+      }
+    ],
+    "slug": "mkv-to-mp4",
+    "name": "MKV to MP4 Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mov-to-mp4",
+      "mp4-to-mov",
+      "mp4-to-webm"
+    ],
+    "platforms": [
+      "web"
+    ]
+  },
+  {
+    "title": "MOV to GIF Converter - Free, Private, No Upload",
+    "description": "Turn a MOV video into an animated GIF. Choose the start, length, width and speed. It runs in your browser, so your video is never uploaded.",
+    "summary": "Pick a MOV video and make a short animated GIF from it. You choose where it starts, how long it is, how wide and how smooth.",
+    "howTo": [
+      "Choose or drop a MOV video.",
+      "Set the start time and length (up to 30 seconds).",
+      "Pick the width and frames per second. Smaller means a smaller file.",
+      "Press Make GIF. The file is saved to your downloads."
+    ],
+    "benefits": [
+      "Choose the exact part of the video.",
+      "Control the size with width and frame rate.",
+      "No watermark and no sign-up.",
+      "Private: your video never leaves your device."
+    ],
+    "examples": [
+      "Turn the best 5 seconds of a clip into a GIF for a chat.",
+      "Make a small looping GIF of a product demo for a web page."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The GIF is made in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Why is my GIF so big?",
+        "a": "GIFs store every picture with no video compression. Use a smaller width, fewer frames per second or a shorter clip."
+      },
+      {
+        "q": "Does a GIF have sound?",
+        "a": "No. GIF files cannot hold sound."
+      },
+      {
+        "q": "How long can the GIF be?",
+        "a": "Up to 30 seconds. Longer GIFs get very large."
+      },
+      {
+        "q": "Why does my video not open?",
+        "a": "Your browser can only read some video formats and codecs. Videos made with H.264 usually work. Some newer formats such as HEVC (H.265) do not work in every browser."
+      },
+      {
+        "q": "Are the colours exact?",
+        "a": "GIF files can hold only 256 colours, so photos look a little grainier than the video."
+      }
+    ],
+    "slug": "mov-to-gif",
+    "name": "MOV to GIF Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mov-to-mp4",
+      "mp4-to-mov",
+      "mkv-to-mp4"
+    ],
+    "platforms": [
+      "web"
+    ]
+  },
+  {
+    "title": "MOV to MP4 Converter - Free, Private, No Upload",
+    "description": "Convert MOV videos to MP4 in your browser. Nothing is uploaded, there is no watermark and no sign-up. Works best with H.264 video.",
+    "summary": "Choose a MOV video and get a MP4 file. The conversion happens on your device, so your video is never uploaded.",
+    "howTo": [
+      "Choose or drop a MOV video.",
+      "Press Convert to MP4.",
+      "Wait while it works. Big videos take longer.",
+      "Your MP4 file is saved to your downloads."
+    ],
+    "benefits": [
+      "No upload, so it is private and works with large files.",
+      "No watermark, no sign-up, no limits on how many.",
+      "Often copies the video without re-encoding, so quality is kept.",
+      "Shows progress and lets you cancel."
+    ],
+    "examples": [
+      "Convert a MOV clip so it plays on a device that wants MP4.",
+      "Prepare a MP4 version of a video for a website or an email."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The conversion is done in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Will the quality drop?",
+        "a": "If the pictures and sound in your MOV file are already in a form MP4 allows, they are copied as they are, which is quick and loses no quality. If not, your browser re-encodes them, which takes longer."
+      },
+      {
+        "q": "Why does my video not convert?",
+        "a": "Browsers can only decode some video formats. Videos made with H.264 almost always work. Some newer formats, such as HEVC (H.265), do not work in every browser."
+      },
+      {
+        "q": "What if the sound is missing?",
+        "a": "If your browser cannot convert the sound for this file type, the video is saved without sound and the page tells you. Try Chrome or Edge on a computer."
+      },
+      {
+        "q": "How big can the file be?",
+        "a": "Up to 800 MB. Large videos use a lot of memory, so close other tabs and keep this one open."
+      },
+      {
+        "q": "Can I convert several files?",
+        "a": "One at a time. Press Clear and choose the next one."
+      }
+    ],
+    "slug": "mov-to-mp4",
+    "name": "MOV to MP4 Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mp4-to-mov",
+      "mkv-to-mp4",
+      "mp4-to-webm"
+    ],
+    "platforms": [
+      "web"
+    ]
+  },
+  {
+    "title": "MP4 to GIF Converter - Free, Private, No Upload",
+    "description": "Turn a MP4 video into an animated GIF. Choose the start, length, width and speed. It runs in your browser, so your video is never uploaded.",
+    "summary": "Pick a MP4 video and make a short animated GIF from it. You choose where it starts, how long it is, how wide and how smooth.",
+    "howTo": [
+      "Choose or drop a MP4 video.",
+      "Set the start time and length (up to 30 seconds).",
+      "Pick the width and frames per second. Smaller means a smaller file.",
+      "Press Make GIF. The file is saved to your downloads."
+    ],
+    "benefits": [
+      "Choose the exact part of the video.",
+      "Control the size with width and frame rate.",
+      "No watermark and no sign-up.",
+      "Private: your video never leaves your device."
+    ],
+    "examples": [
+      "Turn the best 5 seconds of a clip into a GIF for a chat.",
+      "Make a small looping GIF of a product demo for a web page."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The GIF is made in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Why is my GIF so big?",
+        "a": "GIFs store every picture with no video compression. Use a smaller width, fewer frames per second or a shorter clip."
+      },
+      {
+        "q": "Does a GIF have sound?",
+        "a": "No. GIF files cannot hold sound."
+      },
+      {
+        "q": "How long can the GIF be?",
+        "a": "Up to 30 seconds. Longer GIFs get very large."
+      },
+      {
+        "q": "Why does my video not open?",
+        "a": "Your browser can only read some video formats and codecs. Videos made with H.264 usually work. Some newer formats such as HEVC (H.265) do not work in every browser."
+      },
+      {
+        "q": "Are the colours exact?",
+        "a": "GIF files can hold only 256 colours, so photos look a little grainier than the video."
+      }
+    ],
+    "slug": "mp4-to-gif",
+    "name": "MP4 to GIF Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mov-to-mp4",
+      "mp4-to-mov",
+      "mkv-to-mp4"
+    ],
+    "platforms": [
+      "web"
+    ]
+  },
+  {
+    "title": "MP4 to MOV Converter - Free, Private, No Upload",
+    "description": "Convert MP4 videos to MOV in your browser. Nothing is uploaded, there is no watermark and no sign-up. Works best with H.264 video.",
+    "summary": "Choose a MP4 video and get a MOV file. The conversion happens on your device, so your video is never uploaded.",
+    "howTo": [
+      "Choose or drop a MP4 video.",
+      "Press Convert to MOV.",
+      "Wait while it works. Big videos take longer.",
+      "Your MOV file is saved to your downloads."
+    ],
+    "benefits": [
+      "No upload, so it is private and works with large files.",
+      "No watermark, no sign-up, no limits on how many.",
+      "Often copies the video without re-encoding, so quality is kept.",
+      "Shows progress and lets you cancel."
+    ],
+    "examples": [
+      "Convert a MP4 clip so it plays on a device that wants MOV.",
+      "Prepare a MOV version of a video for a website or an email."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The conversion is done in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Will the quality drop?",
+        "a": "If the pictures and sound in your MP4 file are already in a form MOV allows, they are copied as they are, which is quick and loses no quality. If not, your browser re-encodes them, which takes longer."
+      },
+      {
+        "q": "Why does my video not convert?",
+        "a": "Browsers can only decode some video formats. Videos made with H.264 almost always work. Some newer formats, such as HEVC (H.265), do not work in every browser."
+      },
+      {
+        "q": "What if the sound is missing?",
+        "a": "If your browser cannot convert the sound for this file type, the video is saved without sound and the page tells you. Try Chrome or Edge on a computer."
+      },
+      {
+        "q": "How big can the file be?",
+        "a": "Up to 800 MB. Large videos use a lot of memory, so close other tabs and keep this one open."
+      },
+      {
+        "q": "Can I convert several files?",
+        "a": "One at a time. Press Clear and choose the next one."
+      }
+    ],
+    "slug": "mp4-to-mov",
+    "name": "MP4 to MOV Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mov-to-mp4",
+      "mkv-to-mp4",
+      "mp4-to-webm"
+    ],
+    "platforms": [
+      "web"
+    ]
+  },
+  {
+    "title": "MP4 to WebM Converter - Free, Private, No Upload",
+    "description": "Convert MP4 videos to WebM in your browser. Nothing is uploaded, there is no watermark and no sign-up. Works best with H.264 video.",
+    "summary": "Choose a MP4 video and get a WebM file. The conversion happens on your device, so your video is never uploaded.",
+    "howTo": [
+      "Choose or drop a MP4 video.",
+      "Press Convert to WebM.",
+      "Wait while it works. Big videos take longer.",
+      "Your WebM file is saved to your downloads."
+    ],
+    "benefits": [
+      "No upload, so it is private and works with large files.",
+      "No watermark, no sign-up, no limits on how many.",
+      "Often copies the video without re-encoding, so quality is kept.",
+      "Shows progress and lets you cancel."
+    ],
+    "examples": [
+      "Convert a MP4 clip so it plays on a device that wants WebM.",
+      "Prepare a WebM version of a video for a website or an email."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The conversion is done in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Will the quality drop?",
+        "a": "If the pictures and sound in your MP4 file are already in a form WebM allows, they are copied as they are, which is quick and loses no quality. If not, your browser re-encodes them, which takes longer."
+      },
+      {
+        "q": "Why does my video not convert?",
+        "a": "Browsers can only decode some video formats. Videos made with H.264 almost always work. Some newer formats, such as HEVC (H.265), do not work in every browser."
+      },
+      {
+        "q": "What if the sound is missing?",
+        "a": "If your browser cannot convert the sound for this file type, the video is saved without sound and the page tells you. Try Chrome or Edge on a computer."
+      },
+      {
+        "q": "How big can the file be?",
+        "a": "Up to 800 MB. Large videos use a lot of memory, so close other tabs and keep this one open."
+      },
+      {
+        "q": "Can I convert several files?",
+        "a": "One at a time. Press Clear and choose the next one."
+      }
+    ],
+    "slug": "mp4-to-webm",
+    "name": "MP4 to WebM Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mov-to-mp4",
+      "mp4-to-mov",
+      "mkv-to-mp4"
+    ],
+    "platforms": [
+      "web"
+    ]
+  },
+  {
+    "title": "MTS to MP4 Converter - Free, Private, No Upload",
+    "description": "Convert MTS videos to MP4 in your browser. Nothing is uploaded, there is no watermark and no sign-up. Works best with H.264 video.",
+    "summary": "Choose a MTS video and get a MP4 file. The conversion happens on your device, so your video is never uploaded.",
+    "howTo": [
+      "Choose or drop a MTS video.",
+      "Press Convert to MP4.",
+      "Wait while it works. Big videos take longer.",
+      "Your MP4 file is saved to your downloads."
+    ],
+    "benefits": [
+      "No upload, so it is private and works with large files.",
+      "No watermark, no sign-up, no limits on how many.",
+      "Often copies the video without re-encoding, so quality is kept.",
+      "Shows progress and lets you cancel."
+    ],
+    "examples": [
+      "Convert a MTS clip so it plays on a device that wants MP4.",
+      "Prepare a MP4 version of a video for a website or an email."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The conversion is done in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Will the quality drop?",
+        "a": "If the pictures and sound in your MTS file are already in a form MP4 allows, they are copied as they are, which is quick and loses no quality. If not, your browser re-encodes them, which takes longer."
+      },
+      {
+        "q": "Why does my video not convert?",
+        "a": "Browsers can only decode some video formats. Videos made with H.264 almost always work. Some newer formats, such as HEVC (H.265), do not work in every browser."
+      },
+      {
+        "q": "What is an MTS file?",
+        "a": "MTS (or M2TS) is the video format many camcorders use (AVCHD). Their Dolby Digital (AC-3) sound is copied into the MP4 as it is. Some players, including Chrome, cannot play AC-3 inside an MP4, while Safari, QuickTime and VLC can. If the sound matters, check it plays where you need it."
+      },
+      {
+        "q": "What if the sound is missing?",
+        "a": "If your browser cannot convert the sound for this file type, the video is saved without sound and the page tells you. Try Chrome or Edge on a computer."
+      },
+      {
+        "q": "How big can the file be?",
+        "a": "Up to 800 MB. Large videos use a lot of memory, so close other tabs and keep this one open."
+      },
+      {
+        "q": "Can I convert several files?",
+        "a": "One at a time. Press Clear and choose the next one."
+      }
+    ],
+    "slug": "mts-to-mp4",
+    "name": "MTS to MP4 Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mov-to-mp4",
+      "mp4-to-mov",
+      "mkv-to-mp4"
+    ],
+    "platforms": [
+      "web"
+    ]
+  },
+  {
     "slug": "password-generator",
     "name": "Password Generator",
     "category": "security",
@@ -4435,6 +4923,66 @@
       "web",
       "android",
       "ios"
+    ]
+  },
+  {
+    "title": "WebM to MP4 Converter - Free, Private, No Upload",
+    "description": "Convert WebM videos to MP4 in your browser. Nothing is uploaded, there is no watermark and no sign-up. Works best with H.264 video.",
+    "summary": "Choose a WebM video and get a MP4 file. The conversion happens on your device, so your video is never uploaded.",
+    "howTo": [
+      "Choose or drop a WebM video.",
+      "Press Convert to MP4.",
+      "Wait while it works. Big videos take longer.",
+      "Your MP4 file is saved to your downloads."
+    ],
+    "benefits": [
+      "No upload, so it is private and works with large files.",
+      "No watermark, no sign-up, no limits on how many.",
+      "Often copies the video without re-encoding, so quality is kept.",
+      "Shows progress and lets you cancel."
+    ],
+    "examples": [
+      "Convert a WebM clip so it plays on a device that wants MP4.",
+      "Prepare a MP4 version of a video for a website or an email."
+    ],
+    "faq": [
+      {
+        "q": "Is my video uploaded?",
+        "a": "No. The conversion is done in your browser. Nothing is sent to a server."
+      },
+      {
+        "q": "Will the quality drop?",
+        "a": "If the pictures and sound in your WebM file are already in a form MP4 allows, they are copied as they are, which is quick and loses no quality. If not, your browser re-encodes them, which takes longer."
+      },
+      {
+        "q": "Why does my video not convert?",
+        "a": "Browsers can only decode some video formats. Videos made with H.264 almost always work. Some newer formats, such as HEVC (H.265), do not work in every browser."
+      },
+      {
+        "q": "What if the sound is missing?",
+        "a": "If your browser cannot convert the sound for this file type, the video is saved without sound and the page tells you. Try Chrome or Edge on a computer."
+      },
+      {
+        "q": "How big can the file be?",
+        "a": "Up to 800 MB. Large videos use a lot of memory, so close other tabs and keep this one open."
+      },
+      {
+        "q": "Can I convert several files?",
+        "a": "One at a time. Press Clear and choose the next one."
+      }
+    ],
+    "slug": "webm-to-mp4",
+    "name": "WebM to MP4 Converter",
+    "category": "converters",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "related": [
+      "mov-to-mp4",
+      "mp4-to-mov",
+      "mkv-to-mp4"
+    ],
+    "platforms": [
+      "web"
     ]
   },
   {

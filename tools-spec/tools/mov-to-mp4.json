@@ -1,0 +1,60 @@
+{
+  "title": "MOV to MP4 Converter - Free, Private, No Upload",
+  "description": "Convert MOV videos to MP4 in your browser. Nothing is uploaded, there is no watermark and no sign-up. Works best with H.264 video.",
+  "summary": "Choose a MOV video and get a MP4 file. The conversion happens on your device, so your video is never uploaded.",
+  "howTo": [
+    "Choose or drop a MOV video.",
+    "Press Convert to MP4.",
+    "Wait while it works. Big videos take longer.",
+    "Your MP4 file is saved to your downloads."
+  ],
+  "benefits": [
+    "No upload, so it is private and works with large files.",
+    "No watermark, no sign-up, no limits on how many.",
+    "Often copies the video without re-encoding, so quality is kept.",
+    "Shows progress and lets you cancel."
+  ],
+  "examples": [
+    "Convert a MOV clip so it plays on a device that wants MP4.",
+    "Prepare a MP4 version of a video for a website or an email."
+  ],
+  "faq": [
+    {
+      "q": "Is my video uploaded?",
+      "a": "No. The conversion is done in your browser. Nothing is sent to a server."
+    },
+    {
+      "q": "Will the quality drop?",
+      "a": "If the pictures and sound in your MOV file are already in a form MP4 allows, they are copied as they are, which is quick and loses no quality. If not, your browser re-encodes them, which takes longer."
+    },
+    {
+      "q": "Why does my video not convert?",
+      "a": "Browsers can only decode some video formats. Videos made with H.264 almost always work. Some newer formats, such as HEVC (H.265), do not work in every browser."
+    },
+    {
+      "q": "What if the sound is missing?",
+      "a": "If your browser cannot convert the sound for this file type, the video is saved without sound and the page tells you. Try Chrome or Edge on a computer."
+    },
+    {
+      "q": "How big can the file be?",
+      "a": "Up to 800 MB. Large videos use a lot of memory, so close other tabs and keep this one open."
+    },
+    {
+      "q": "Can I convert several files?",
+      "a": "One at a time. Press Clear and choose the next one."
+    }
+  ],
+  "slug": "mov-to-mp4",
+  "name": "MOV to MP4 Converter",
+  "category": "converters",
+  "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+  "status": "published",
+  "related": [
+    "mp4-to-mov",
+    "mkv-to-mp4",
+    "mp4-to-webm"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

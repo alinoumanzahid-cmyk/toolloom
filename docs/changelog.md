@@ -168,3 +168,8 @@
 ## 2026-12-16 - URL Shortener (built, hidden until storage is connected)
 - First tool with a server part: `/api/shorten`, `/s/<code>`, `/api/report-link`, using Upstash Redis through its web interface (no new package). Rate limits, link checks (http/https only, no IPs, local names, passwords, other shorteners or this site), abuse reports that switch a link off, privacy policy section, robots rules.
 - Status is `draft`, so the page is 404 until the owner connects storage. See `docs/url-shortener-setup.md`.
+
+## 2026-12-16 - Video converters (rows 56-70, nine of fifteen)
+- MOV to MP4, MP4 to MOV, MKV to MP4, MP4 to WebM, WebM to MP4, 3GP to MP4, MTS to MP4, MP4 to GIF, MOV to GIF. They run in the browser with `mediabunny` (new dependency, owner approved, ADR 0009) and the browser's own video codecs. Pictures and sound are copied without re-encoding when the new file type allows it.
+- Own GIF encoder with tests (checked with Pillow). Progress, cancel, 800 MB limit, clear messages for unreadable files and for sound that cannot be converted.
+- Not built: AVI, WMV, FLV and MPEG to MP4, MP4 to AVI, MKV to AVI (need FFmpeg WebAssembly; owner decision pending).
