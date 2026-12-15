@@ -1,0 +1,58 @@
+{
+  "slug": "lorem-ipsum-generator",
+  "name": "Lorem Ipsum Generator",
+  "category": "text",
+  "title": "Lorem Ipsum Generator - Placeholder Text for Designs",
+  "description": "Generate lorem ipsum placeholder text by paragraphs, sentences or words. Start with the classic opening line. Free and private.",
+  "summary": "Create placeholder text for designs and mock-ups: choose paragraphs, sentences or words, and copy the result.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose paragraphs, sentences or words and how many.",
+    "Tick Start with 'Lorem ipsum' for the classic opening.",
+    "Press New text for a different version.",
+    "Press Copy."
+  ],
+  "benefits": [
+    "Paragraphs, sentences or words.",
+    "Optional classic first sentence.",
+    "Works offline once the page has loaded.",
+    "Private: nothing is sent anywhere."
+  ],
+  "examples": [
+    "3 paragraphs to fill a page layout.",
+    "20 words for a button or card caption."
+  ],
+  "faq": [
+    {
+      "q": "What is lorem ipsum?",
+      "a": "Latin-style filler text used by designers and publishers to show how a layout looks before the real words are ready."
+    },
+    {
+      "q": "Is it real Latin?",
+      "a": "It is based on a scrambled passage of classical Latin, so it has no real meaning."
+    },
+    {
+      "q": "Why does New text give different text?",
+      "a": "Each press uses a new random seed, so the words and sentence lengths change."
+    },
+    {
+      "q": "How much can I make at once?",
+      "a": "Up to 100 paragraphs, 500 sentences or 5,000 words."
+    },
+    {
+      "q": "Is anything sent to a server?",
+      "a": "No. The text is made in your browser."
+    }
+  ],
+  "related": [
+    "word-counter",
+    "text-formatter",
+    "password-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

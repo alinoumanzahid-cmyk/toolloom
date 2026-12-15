@@ -1,0 +1,58 @@
+{
+  "slug": "text-diff-checker",
+  "name": "Text Diff Checker",
+  "category": "text",
+  "title": "Text Diff Checker - Compare Two Texts Side by Side",
+  "description": "Compare two texts line by line and see what was added or removed, with changed words highlighted. Free, private and nothing is uploaded.",
+  "summary": "Paste an original and a changed version to see which lines were added, removed or kept, with the changed words highlighted.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste the original text on the left and the new text on the right.",
+    "Choose whether to ignore capital letters or extra spaces.",
+    "Read the result: red lines were removed, green lines were added.",
+    "Check the totals above the result."
+  ],
+  "benefits": [
+    "Shows added, removed and unchanged lines.",
+    "Highlights the words that changed inside a line.",
+    "Can ignore case and spacing.",
+    "Private: your texts never leave your browser."
+  ],
+  "examples": [
+    "Compare two versions of a contract paragraph to spot edits.",
+    "Check what changed between two copies of a configuration file."
+  ],
+  "faq": [
+    {
+      "q": "How does it compare?",
+      "a": "Line by line, finding the largest set of lines that match so as few lines as possible are shown as changed."
+    },
+    {
+      "q": "What do the colours mean?",
+      "a": "Red with a minus sign was in the original but not in the new text. Green with a plus sign is new. Grey lines are the same."
+    },
+    {
+      "q": "Is there a size limit?",
+      "a": "Each text can have up to 3,000 lines."
+    },
+    {
+      "q": "Can it ignore small differences?",
+      "a": "Yes. Ignore capital letters and Ignore extra spaces make lines that differ only that way count as the same."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "find-and-replace",
+    "text-sorter",
+    "word-counter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

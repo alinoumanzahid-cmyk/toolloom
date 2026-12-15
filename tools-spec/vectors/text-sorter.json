@@ -1,0 +1,215 @@
+{
+  "tool": "text-sorter",
+  "cases": [
+    {
+      "name": "'banana\\nApple\\ncherry' alpha desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "banana\nApple\ncherry",
+        "by": "alpha",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "Apple\nbanana\ncherry"
+      }
+    },
+    {
+      "name": "'banana\\nApple\\ncherry' alpha desc=True cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "banana\nApple\ncherry",
+        "by": "alpha",
+        "descending": true,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "cherry\nbanana\nApple"
+      }
+    },
+    {
+      "name": "'banana\\nApple\\ncherry' alpha desc=False cs=True rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "banana\nApple\ncherry",
+        "by": "alpha",
+        "descending": false,
+        "caseSensitive": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "Apple\nbanana\ncherry"
+      }
+    },
+    {
+      "name": "'b\\n\\na\\n\\nc' alpha desc=False cs=False rem=True",
+      "input": {
+        "fn": "sortLines",
+        "text": "b\n\na\n\nc",
+        "by": "alpha",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": true
+      },
+      "expected": {
+        "text": "a\nb\nc"
+      }
+    },
+    {
+      "name": "'b\\n\\na\\n\\nc' alpha desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "b\n\na\n\nc",
+        "by": "alpha",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "\n\na\nb\nc"
+      }
+    },
+    {
+      "name": "'item10\\nitem2\\nitem1' alpha desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "item10\nitem2\nitem1",
+        "by": "alpha",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "item1\nitem10\nitem2"
+      }
+    },
+    {
+      "name": "'item10\\nitem2\\nitem1' natural desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "item10\nitem2\nitem1",
+        "by": "natural",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "item1\nitem2\nitem10"
+      }
+    },
+    {
+      "name": "'item10\\nitem2\\nitem1' natural desc=True cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "item10\nitem2\nitem1",
+        "by": "natural",
+        "descending": true,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "item10\nitem2\nitem1"
+      }
+    },
+    {
+      "name": "'10\\n9\\n100\\n-5\\n3.5\\n1,000' number desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "10\n9\n100\n-5\n3.5\n1,000",
+        "by": "number",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "-5\n3.5\n9\n10\n100\n1,000"
+      }
+    },
+    {
+      "name": "'10\\n9\\nabc\\n100\\nxyz\\n-5' number desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "10\n9\nabc\n100\nxyz\n-5",
+        "by": "number",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "-5\n9\n10\n100\nabc\nxyz"
+      }
+    },
+    {
+      "name": "'10\\n9\\nabc\\n100\\nxyz\\n-5' number desc=True cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "10\n9\nabc\n100\nxyz\n-5",
+        "by": "number",
+        "descending": true,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "100\n10\n9\n-5\nabc\nxyz"
+      }
+    },
+    {
+      "name": "'ccc\\na\\nbb\\ndddd' length desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "ccc\na\nbb\ndddd",
+        "by": "length",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "a\nbb\nccc\ndddd"
+      }
+    },
+    {
+      "name": "'ccc\\na\\nbb\\ndddd' length desc=True cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "ccc\na\nbb\ndddd",
+        "by": "length",
+        "descending": true,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "dddd\nccc\nbb\na"
+      }
+    },
+    {
+      "name": "'same\\nSame\\nsame' alpha desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "same\nSame\nsame",
+        "by": "alpha",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "same\nSame\nsame"
+      }
+    },
+    {
+      "name": "'b\\r\\na' alpha desc=False cs=False rem=False",
+      "input": {
+        "fn": "sortLines",
+        "text": "b\r\na",
+        "by": "alpha",
+        "descending": false,
+        "caseSensitive": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "a\nb"
+      }
+    }
+  ]
+}

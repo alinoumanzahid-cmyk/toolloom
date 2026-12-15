@@ -1,0 +1,135 @@
+{
+  "tool": "lorem-ipsum-generator",
+  "cases": [
+    {
+      "name": "10 words start=True seed=1",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "words",
+        "count": 10,
+        "start": true,
+        "seed": 1
+      },
+      "expected": {
+        "text": "lorem ipsum dolor sit amet reprehenderit lorem commodo est est"
+      }
+    },
+    {
+      "name": "10 words start=False seed=1",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "words",
+        "count": 10,
+        "start": false,
+        "seed": 1
+      },
+      "expected": {
+        "text": "reprehenderit lorem commodo est est magna in nulla ullamco laborum"
+      }
+    },
+    {
+      "name": "3 words start=True seed=7",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "words",
+        "count": 3,
+        "start": true,
+        "seed": 7
+      },
+      "expected": {
+        "text": "lorem ipsum dolor"
+      }
+    },
+    {
+      "name": "3 sentences start=True seed=42",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "sentences",
+        "count": 3,
+        "start": true,
+        "seed": 42
+      },
+      "expected": {
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Laboris sunt esse eiusmod commodo dolore, reprehenderit culpa aliquip et qui. Enim incididunt ea cillum in lorem aliquip, proident sit irure ipsum dolore."
+      }
+    },
+    {
+      "name": "2 sentences start=False seed=42",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "sentences",
+        "count": 2,
+        "start": false,
+        "seed": 42
+      },
+      "expected": {
+        "text": "Laboris sunt esse eiusmod commodo dolore, reprehenderit culpa aliquip et qui. Enim incididunt ea cillum in lorem aliquip, proident sit irure ipsum dolore."
+      }
+    },
+    {
+      "name": "2 paragraphs start=True seed=2024",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "paragraphs",
+        "count": 2,
+        "start": true,
+        "seed": 2024
+      },
+      "expected": {
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Velit cillum commodo esse veniam do nisi, fugiat velit cupidatat aliquip consectetur. Laboris mollit do lorem irure laborum, deserunt magna officia lorem. Quis commodo quis pariatur consectetur, velit esse pariatur ad. Magna quis cillum duis ullamco nulla tempor. Nisi non veniam ullamco anim elit, cupidatat elit tempor duis. Id deserunt quis esse lorem aliquip duis enim, veniam ut cillum ad excepteur veniam.\n\nIncididunt tempor voluptate sed irure aute mollit, et quis id eiusmod deserunt elit. Nulla aliqua consectetur cupidatat ullamco fugiat consequat, ex dolor ut laboris proident. Consectetur officia excepteur non reprehenderit reprehenderit. Irure ipsum dolore sint commodo, aute tempor cupidatat sed. Excepteur ut nostrud in ut reprehenderit, occaecat aute ipsum lorem aliqua. Ea sed dolore duis minim laboris dolore adipiscing."
+      }
+    },
+    {
+      "name": "3 paragraphs start=False seed=99",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "paragraphs",
+        "count": 3,
+        "start": false,
+        "seed": 99
+      },
+      "expected": {
+        "text": "Consequat cillum lorem non lorem adipiscing nostrud, esse veniam sit minim pariatur et. Nisi sint ex dolore duis sint quis. Est commodo dolore id incididunt nisi cillum, nostrud aliqua et cillum nostrud. Tempor non ex in fugiat sint magna irure, sint nisi do ipsum velit laborum.\n\nNulla non ex fugiat et excepteur reprehenderit sint. Pariatur consectetur magna voluptate quis ad sunt. Occaecat dolor aute duis nulla lorem. Proident tempor aute cupidatat anim sed amet exercitation, cillum ex culpa nostrud laboris amet. Sunt veniam nulla deserunt excepteur cupidatat.\n\nDolor sunt in proident incididunt laborum veniam ipsum. Enim nisi ad do aliquip fugiat, do aute ea sunt. In ut amet laborum laboris consequat esse, culpa cillum dolore occaecat ad. Excepteur id anim ea ut veniam officia cillum, do velit qui aliqua dolor fugiat. Est nisi nostrud non laborum proident. Minim sed dolore tempor amet esse ea eiusmod, excepteur nostrud ullamco ex consectetur cupidatat. Labore enim ipsum amet sit duis, culpa aute culpa laboris ad."
+      }
+    },
+    {
+      "name": "1 paragraphs start=True seed=0",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "paragraphs",
+        "count": 1,
+        "start": true,
+        "seed": 0
+      },
+      "expected": {
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut do nisi consequat reprehenderit velit. Irure et adipiscing deserunt exercitation nulla, velit cupidatat reprehenderit aute. Labore non ad consectetur occaecat deserunt duis."
+      }
+    },
+    {
+      "name": "1 words start=False seed=123456789",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "words",
+        "count": 1,
+        "start": false,
+        "seed": 123456789
+      },
+      "expected": {
+        "text": "et"
+      }
+    },
+    {
+      "name": "1 sentences start=True seed=5",
+      "input": {
+        "fn": "generateLorem",
+        "unit": "sentences",
+        "count": 1,
+        "start": true,
+        "seed": 5
+      },
+      "expected": {
+        "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      }
+    }
+  ]
+}

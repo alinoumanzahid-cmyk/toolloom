@@ -1,0 +1,58 @@
+{
+  "slug": "text-sorter",
+  "name": "Text Sorter",
+  "category": "text",
+  "title": "Text Sorter - Sort Lines Alphabetically Online",
+  "description": "Sort lines of text A to Z or Z to A, by number, by length or in natural order, or shuffle them. Free, private, nothing uploaded.",
+  "summary": "Paste a list and sort the lines alphabetically, in natural order, by number, by length, or at random.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your list, one item per line.",
+    "Choose how to sort and whether the order is ascending or descending.",
+    "Tick Remove empty lines or Match case if needed.",
+    "Read the result and press Copy."
+  ],
+  "benefits": [
+    "Sorts A to Z or Z to A.",
+    "Natural order puts item2 before item10.",
+    "Sorts numbers by value and lines by length.",
+    "Can shuffle lines at random."
+  ],
+  "examples": [
+    "Sorting banana, Apple, cherry gives Apple, banana, cherry.",
+    "Natural order sorts item1, item2, item10 correctly, where plain A to Z puts item10 first."
+  ],
+  "faq": [
+    {
+      "q": "What is natural order?",
+      "a": "Numbers inside text are compared as numbers, so item2 comes before item10. Plain alphabetical order compares letter by letter and puts item10 first."
+    },
+    {
+      "q": "How does number sorting work?",
+      "a": "Lines that are numbers are sorted by value, including decimals and negatives. Commas are ignored, so 1,000 counts as 1000. Lines that are not numbers go to the end in their original order."
+    },
+    {
+      "q": "Is sorting case sensitive?",
+      "a": "Not by default, so Apple and banana sort together. Tick Match case to put capital letters first."
+    },
+    {
+      "q": "How is the shuffle random?",
+      "a": "It uses your browser's secure random numbers, so every order is equally likely."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "remove-duplicate-lines",
+    "text-formatter",
+    "text-reverser"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

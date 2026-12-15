@@ -1,0 +1,58 @@
+{
+  "slug": "remove-duplicate-lines",
+  "name": "Remove Duplicate Lines",
+  "category": "text",
+  "title": "Remove Duplicate Lines - Free Online Line Deduplicator",
+  "description": "Remove duplicate lines from any list in one click. Ignore case or spaces if you like, and see how many lines were removed. Free and private.",
+  "summary": "Paste a list and get it back with every repeated line removed. The first copy of each line is kept, in its original order.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your list, one item per line.",
+    "Choose whether capital letters and spaces at the ends of lines should count.",
+    "Tick Remove empty lines if you also want blank lines gone.",
+    "Read the result and press Copy."
+  ],
+  "benefits": [
+    "Keeps the first copy of every line, in the original order.",
+    "Can ignore capital letters and spaces when comparing.",
+    "Shows how many lines were removed and how many are left.",
+    "Private: your text never leaves your browser."
+  ],
+  "examples": [
+    "A list of email addresses with repeats becomes a list with each address once.",
+    "Apple, apple and APPLE count as one line when Ignore case is on."
+  ],
+  "faq": [
+    {
+      "q": "Which copy of a duplicate is kept?",
+      "a": "The first one. Later copies are removed and the lines that remain keep their original order."
+    },
+    {
+      "q": "Does it treat Apple and apple as the same?",
+      "a": "Only if Ignore capital letters is on. It is off by default, so the two are kept as different lines."
+    },
+    {
+      "q": "Does it sort my lines?",
+      "a": "No. Order is not changed. To sort as well, use the Text Sorter."
+    },
+    {
+      "q": "What about spaces at the end of a line?",
+      "a": "With Ignore spaces at the start and end on, 'x' and 'x ' count as the same line. The kept line is left exactly as you typed it."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "text-sorter",
+    "text-formatter",
+    "remove-extra-spaces"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

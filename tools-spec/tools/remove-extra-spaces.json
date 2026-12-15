@@ -1,0 +1,58 @@
+{
+  "slug": "remove-extra-spaces",
+  "name": "Remove Extra Spaces",
+  "category": "text",
+  "title": "Remove Extra Spaces - Clean Up Spaces in Text Online",
+  "description": "Remove extra spaces, tabs and invisible characters from text. Trim every line and limit blank lines in one click. Free and private.",
+  "summary": "Paste text and remove double spaces, spaces at the ends of lines, odd spaces copied from the web, and too many blank lines.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your text.",
+    "Tick the clean-up you want: repeated spaces, spaces at line ends, odd spaces, blank lines.",
+    "Read the cleaned text and the number of characters removed.",
+    "Press Copy."
+  ],
+  "benefits": [
+    "Turns runs of spaces and tabs into one space.",
+    "Fixes non-breaking and zero-width spaces that look normal but are not.",
+    "Can reduce several blank lines to one.",
+    "Private: your text never leaves your browser."
+  ],
+  "examples": [
+    "'Hello    world' becomes 'Hello world'.",
+    "Text copied from a web page with hidden no-break spaces becomes plain text."
+  ],
+  "faq": [
+    {
+      "q": "What are odd spaces?",
+      "a": "Characters such as the no-break space look like a space but are different. They are common in text copied from web pages and word processors and can break searches. This tool turns them into normal spaces, and removes zero-width characters."
+    },
+    {
+      "q": "Will it remove line breaks?",
+      "a": "No. Lines stay as they are. It only changes spaces, tabs and, if you tick it, runs of blank lines. To join lines, use the Text Formatter."
+    },
+    {
+      "q": "Does it change spaces inside words?",
+      "a": "No. A single space between words is never removed."
+    },
+    {
+      "q": "Are tabs counted?",
+      "a": "Yes. Two or more spaces or tabs in a row become one space."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "text-formatter",
+    "remove-duplicate-lines",
+    "word-counter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

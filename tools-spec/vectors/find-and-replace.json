@@ -1,0 +1,327 @@
+{
+  "tool": "find-and-replace",
+  "cases": [
+    {
+      "name": "'the cat and the hat' find 'the' -> 'a'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "the cat and the hat",
+        "find": "the",
+        "replace": "a",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "a cat and a hat",
+        "count": 2
+      }
+    },
+    {
+      "name": "'The cat and the hat' find 'the' -> 'a'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "The cat and the hat",
+        "find": "the",
+        "replace": "a",
+        "matchCase": true,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "The cat and a hat",
+        "count": 1
+      }
+    },
+    {
+      "name": "'The cat and the hat' find 'the' -> 'a'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "The cat and the hat",
+        "find": "the",
+        "replace": "a",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "a cat and a hat",
+        "count": 2
+      }
+    },
+    {
+      "name": "'cat concat cat.' find 'cat' -> 'dog'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "cat concat cat.",
+        "find": "cat",
+        "replace": "dog",
+        "matchCase": false,
+        "wholeWord": true,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "dog concat dog.",
+        "count": 2
+      }
+    },
+    {
+      "name": "'cat concat cat.' find 'cat' -> 'dog'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "cat concat cat.",
+        "find": "cat",
+        "replace": "dog",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "dog condog dog.",
+        "count": 3
+      }
+    },
+    {
+      "name": "'a.b.c' find '.' -> '-'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "a.b.c",
+        "find": ".",
+        "replace": "-",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "a-b-c",
+        "count": 2
+      }
+    },
+    {
+      "name": "'a.b.c' find '.' -> '-'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "a.b.c",
+        "find": ".",
+        "replace": "-",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": true
+      },
+      "expected": {
+        "ok": true,
+        "text": "-----",
+        "count": 5
+      }
+    },
+    {
+      "name": "'2024-05-06' find '(\\\\d+)-(\\\\d+)-(\\\\d+)' -> '$3/$2/$1'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "2024-05-06",
+        "find": "(\\d+)-(\\d+)-(\\d+)",
+        "replace": "$3/$2/$1",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": true
+      },
+      "expected": {
+        "ok": true,
+        "text": "06/05/2024",
+        "count": 1
+      }
+    },
+    {
+      "name": "'price: $5' find '$5' -> '$10'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "price: $5",
+        "find": "$5",
+        "replace": "$10",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "price: $10",
+        "count": 1
+      }
+    },
+    {
+      "name": "'x' find 'x' -> '$&$&'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "x",
+        "find": "x",
+        "replace": "$&$&",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "$&$&",
+        "count": 1
+      }
+    },
+    {
+      "name": "'x' find 'x' -> '$&$&'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "x",
+        "find": "x",
+        "replace": "$&$&",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": true
+      },
+      "expected": {
+        "ok": true,
+        "text": "xx",
+        "count": 1
+      }
+    },
+    {
+      "name": "'aaa' find 'a' -> 'b'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "aaa",
+        "find": "a",
+        "replace": "b",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "bbb",
+        "count": 3
+      }
+    },
+    {
+      "name": "'abc' find '' -> 'z'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "abc",
+        "find": "",
+        "replace": "z",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "abc",
+        "count": 0
+      }
+    },
+    {
+      "name": "'Hello hello HELLO' find 'hello' -> 'bye'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "Hello hello HELLO",
+        "find": "hello",
+        "replace": "bye",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "bye bye bye",
+        "count": 3
+      }
+    },
+    {
+      "name": "'foo.bar' find 'o+' -> '0'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "foo.bar",
+        "find": "o+",
+        "replace": "0",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": true
+      },
+      "expected": {
+        "ok": true,
+        "text": "f0.bar",
+        "count": 1
+      }
+    },
+    {
+      "name": "'line1\\nline2' find '^line' -> 'L'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "line1\nline2",
+        "find": "^line",
+        "replace": "L",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": true
+      },
+      "expected": {
+        "ok": true,
+        "text": "L1\nline2",
+        "count": 1
+      }
+    },
+    {
+      "name": "'tab\\there' find '\\\\t' -> ' '",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "tab\there",
+        "find": "\\t",
+        "replace": " ",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": true
+      },
+      "expected": {
+        "ok": true,
+        "text": "tab here",
+        "count": 1
+      }
+    },
+    {
+      "name": "'ÉCOLE école' find 'école' -> 'x'",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "ÉCOLE école",
+        "find": "école",
+        "replace": "x",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": false
+      },
+      "expected": {
+        "ok": true,
+        "text": "x x",
+        "count": 2
+      }
+    },
+    {
+      "name": "invalid regex",
+      "input": {
+        "fn": "findAndReplace",
+        "text": "abc",
+        "find": "(",
+        "replace": "x",
+        "matchCase": false,
+        "wholeWord": false,
+        "regex": true
+      },
+      "expected": {
+        "ok": false,
+        "error": "This is not a valid regular expression."
+      }
+    }
+  ]
+}

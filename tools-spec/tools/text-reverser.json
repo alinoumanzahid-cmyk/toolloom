@@ -1,0 +1,58 @@
+{
+  "slug": "text-reverser",
+  "name": "Text Reverser",
+  "category": "text",
+  "title": "Text Reverser - Reverse Text, Words and Lines Online",
+  "description": "Reverse text by character, by word, the letters of each word or the order of lines. Handles accents and emoji. Free and private.",
+  "summary": "Reverse your text in four ways: every character, the order of words, the letters inside each word, or the order of lines.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste or type your text.",
+    "Choose what to reverse: characters, words, letters in each word or lines.",
+    "Read the result as you type.",
+    "Press Copy."
+  ],
+  "benefits": [
+    "Four ways to reverse: characters, words, letters in words and lines.",
+    "Keeps accents, emoji and flags in one piece.",
+    "Updates as you type.",
+    "Private: your text never leaves your browser."
+  ],
+  "examples": [
+    "'Hello World' reversed by characters is 'dlroW olleH'.",
+    "'Hello World' reversed by words is 'World Hello'."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between the modes?",
+      "a": "Characters reverses the whole text. Words reverses the order of words. Letters in each word keeps words in place but reverses each one. Lines reverses the order of lines."
+    },
+    {
+      "q": "Will emoji and accents break?",
+      "a": "No. Each visible character, including accented letters, emoji and flags, is moved as one piece."
+    },
+    {
+      "q": "Does reversing words keep my line breaks?",
+      "a": "Yes. Each line is reversed on its own, and extra spaces between words are tidied to single spaces."
+    },
+    {
+      "q": "Is there a length limit?",
+      "a": "No fixed limit, but very long text can be slow on older phones."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "case-converter",
+    "text-sorter",
+    "word-counter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

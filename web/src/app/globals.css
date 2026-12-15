@@ -249,3 +249,16 @@ h2 { padding-top: 0.2em; }
 .palette-chip .swatch { width: 32px; height: 32px; }
 .picker-h { font-size: 1rem; margin: 16px 0 4px; }
 .picker-canvas { max-width: 900px; }
+
+/* Text diff checker */
+.diff-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 700px) { .diff-inputs { grid-template-columns: 1fr; } }
+.diff { border: 1px solid var(--border); border-radius: 8px; overflow-x: auto; font-family: var(--mono); font-size: 0.875rem; background: var(--surface); }
+.diff-line { display: flex; gap: 0.5rem; padding: 0.15rem 0.6rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.diff-sign { flex: none; width: 1ch; color: var(--muted); }
+.diff-added { background: rgba(74, 222, 128, 0.12); }
+.diff-added .diff-sign { color: var(--ok); }
+.diff-removed { background: rgba(255, 138, 128, 0.12); }
+.diff-removed .diff-sign { color: var(--danger); }
+.diff-added mark { background: rgba(74, 222, 128, 0.35); color: inherit; border-radius: 2px; }
+.diff-removed mark { background: rgba(255, 138, 128, 0.35); color: inherit; border-radius: 2px; }

@@ -653,6 +653,64 @@
     ]
   },
   {
+    "slug": "find-and-replace",
+    "name": "Find & Replace",
+    "category": "text",
+    "title": "Find and Replace Text Online - Free Text Replacer",
+    "description": "Find and replace text online with options for case, whole words and regular expressions. See how many matches were replaced. Free and private.",
+    "summary": "Paste your text, type what to find and what to put instead, and see the result and the number of replacements at once.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your text.",
+      "Type the text to find and the replacement.",
+      "Choose Match case, Whole words or Regular expression if you need them.",
+      "Check the number of replacements, then press Copy."
+    ],
+    "benefits": [
+      "Shows how many matches were replaced.",
+      "Match case and whole word options.",
+      "Regular expressions with $1 style groups for advanced users.",
+      "Private: your text never leaves your browser."
+    ],
+    "examples": [
+      "Replace colour with color across a whole article.",
+      "Turn dates like 2024-05-06 into 06/05/2024 with a regular expression."
+    ],
+    "faq": [
+      {
+        "q": "What does Whole words do?",
+        "a": "It only matches complete words, so finding cat does not change concat."
+      },
+      {
+        "q": "Can I use regular expressions?",
+        "a": "Yes, tick Regular expression. In the replacement you can use $1, $2 for groups, $& for the whole match and $$ for a dollar sign. With the option off, your text is matched exactly and a $ is just a dollar sign."
+      },
+      {
+        "q": "What if my regular expression is wrong?",
+        "a": "You see a message and your text is left alone."
+      },
+      {
+        "q": "Can it replace line breaks?",
+        "a": "Yes with regular expressions: find \\n and replace with a space, for example."
+      },
+      {
+        "q": "Is my text uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "text-formatter",
+      "remove-extra-spaces",
+      "case-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "fuel-cost-calculator",
     "name": "Fuel Cost Calculator",
     "category": "calculators",
@@ -1361,6 +1419,64 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "lorem-ipsum-generator",
+    "name": "Lorem Ipsum Generator",
+    "category": "text",
+    "title": "Lorem Ipsum Generator - Placeholder Text for Designs",
+    "description": "Generate lorem ipsum placeholder text by paragraphs, sentences or words. Start with the classic opening line. Free and private.",
+    "summary": "Create placeholder text for designs and mock-ups: choose paragraphs, sentences or words, and copy the result.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose paragraphs, sentences or words and how many.",
+      "Tick Start with 'Lorem ipsum' for the classic opening.",
+      "Press New text for a different version.",
+      "Press Copy."
+    ],
+    "benefits": [
+      "Paragraphs, sentences or words.",
+      "Optional classic first sentence.",
+      "Works offline once the page has loaded.",
+      "Private: nothing is sent anywhere."
+    ],
+    "examples": [
+      "3 paragraphs to fill a page layout.",
+      "20 words for a button or card caption."
+    ],
+    "faq": [
+      {
+        "q": "What is lorem ipsum?",
+        "a": "Latin-style filler text used by designers and publishers to show how a layout looks before the real words are ready."
+      },
+      {
+        "q": "Is it real Latin?",
+        "a": "It is based on a scrambled passage of classical Latin, so it has no real meaning."
+      },
+      {
+        "q": "Why does New text give different text?",
+        "a": "Each press uses a new random seed, so the words and sentence lengths change."
+      },
+      {
+        "q": "How much can I make at once?",
+        "a": "Up to 100 paragraphs, 500 sentences or 5,000 words."
+      },
+      {
+        "q": "Is anything sent to a server?",
+        "a": "No. The text is made in your browser."
+      }
+    ],
+    "related": [
+      "word-counter",
+      "text-formatter",
+      "password-generator"
+    ],
     "platforms": [
       "web",
       "android",
@@ -2219,6 +2335,122 @@
     ]
   },
   {
+    "slug": "remove-duplicate-lines",
+    "name": "Remove Duplicate Lines",
+    "category": "text",
+    "title": "Remove Duplicate Lines - Free Online Line Deduplicator",
+    "description": "Remove duplicate lines from any list in one click. Ignore case or spaces if you like, and see how many lines were removed. Free and private.",
+    "summary": "Paste a list and get it back with every repeated line removed. The first copy of each line is kept, in its original order.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your list, one item per line.",
+      "Choose whether capital letters and spaces at the ends of lines should count.",
+      "Tick Remove empty lines if you also want blank lines gone.",
+      "Read the result and press Copy."
+    ],
+    "benefits": [
+      "Keeps the first copy of every line, in the original order.",
+      "Can ignore capital letters and spaces when comparing.",
+      "Shows how many lines were removed and how many are left.",
+      "Private: your text never leaves your browser."
+    ],
+    "examples": [
+      "A list of email addresses with repeats becomes a list with each address once.",
+      "Apple, apple and APPLE count as one line when Ignore case is on."
+    ],
+    "faq": [
+      {
+        "q": "Which copy of a duplicate is kept?",
+        "a": "The first one. Later copies are removed and the lines that remain keep their original order."
+      },
+      {
+        "q": "Does it treat Apple and apple as the same?",
+        "a": "Only if Ignore capital letters is on. It is off by default, so the two are kept as different lines."
+      },
+      {
+        "q": "Does it sort my lines?",
+        "a": "No. Order is not changed. To sort as well, use the Text Sorter."
+      },
+      {
+        "q": "What about spaces at the end of a line?",
+        "a": "With Ignore spaces at the start and end on, 'x' and 'x ' count as the same line. The kept line is left exactly as you typed it."
+      },
+      {
+        "q": "Is my text uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "text-sorter",
+      "text-formatter",
+      "remove-extra-spaces"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "remove-extra-spaces",
+    "name": "Remove Extra Spaces",
+    "category": "text",
+    "title": "Remove Extra Spaces - Clean Up Spaces in Text Online",
+    "description": "Remove extra spaces, tabs and invisible characters from text. Trim every line and limit blank lines in one click. Free and private.",
+    "summary": "Paste text and remove double spaces, spaces at the ends of lines, odd spaces copied from the web, and too many blank lines.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your text.",
+      "Tick the clean-up you want: repeated spaces, spaces at line ends, odd spaces, blank lines.",
+      "Read the cleaned text and the number of characters removed.",
+      "Press Copy."
+    ],
+    "benefits": [
+      "Turns runs of spaces and tabs into one space.",
+      "Fixes non-breaking and zero-width spaces that look normal but are not.",
+      "Can reduce several blank lines to one.",
+      "Private: your text never leaves your browser."
+    ],
+    "examples": [
+      "'Hello    world' becomes 'Hello world'.",
+      "Text copied from a web page with hidden no-break spaces becomes plain text."
+    ],
+    "faq": [
+      {
+        "q": "What are odd spaces?",
+        "a": "Characters such as the no-break space look like a space but are different. They are common in text copied from web pages and word processors and can break searches. This tool turns them into normal spaces, and removes zero-width characters."
+      },
+      {
+        "q": "Will it remove line breaks?",
+        "a": "No. Lines stay as they are. It only changes spaces, tabs and, if you tick it, runs of blank lines. To join lines, use the Text Formatter."
+      },
+      {
+        "q": "Does it change spaces inside words?",
+        "a": "No. A single space between words is never removed."
+      },
+      {
+        "q": "Are tabs counted?",
+        "a": "Yes. Two or more spaces or tabs in a row become one space."
+      },
+      {
+        "q": "Is my text uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "text-formatter",
+      "remove-duplicate-lines",
+      "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "roas-calculator",
     "name": "ROAS Calculator",
     "category": "calculators",
@@ -2454,6 +2686,64 @@
     ]
   },
   {
+    "slug": "text-diff-checker",
+    "name": "Text Diff Checker",
+    "category": "text",
+    "title": "Text Diff Checker - Compare Two Texts Side by Side",
+    "description": "Compare two texts line by line and see what was added or removed, with changed words highlighted. Free, private and nothing is uploaded.",
+    "summary": "Paste an original and a changed version to see which lines were added, removed or kept, with the changed words highlighted.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste the original text on the left and the new text on the right.",
+      "Choose whether to ignore capital letters or extra spaces.",
+      "Read the result: red lines were removed, green lines were added.",
+      "Check the totals above the result."
+    ],
+    "benefits": [
+      "Shows added, removed and unchanged lines.",
+      "Highlights the words that changed inside a line.",
+      "Can ignore case and spacing.",
+      "Private: your texts never leave your browser."
+    ],
+    "examples": [
+      "Compare two versions of a contract paragraph to spot edits.",
+      "Check what changed between two copies of a configuration file."
+    ],
+    "faq": [
+      {
+        "q": "How does it compare?",
+        "a": "Line by line, finding the largest set of lines that match so as few lines as possible are shown as changed."
+      },
+      {
+        "q": "What do the colours mean?",
+        "a": "Red with a minus sign was in the original but not in the new text. Green with a plus sign is new. Grey lines are the same."
+      },
+      {
+        "q": "Is there a size limit?",
+        "a": "Each text can have up to 3,000 lines."
+      },
+      {
+        "q": "Can it ignore small differences?",
+        "a": "Yes. Ignore capital letters and Ignore extra spaces make lines that differ only that way count as the same."
+      },
+      {
+        "q": "Is my text uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "find-and-replace",
+      "text-sorter",
+      "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "text-formatter",
     "name": "Text Formatter",
     "category": "text",
@@ -2507,6 +2797,122 @@
     "related": [
       "case-converter",
       "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "text-reverser",
+    "name": "Text Reverser",
+    "category": "text",
+    "title": "Text Reverser - Reverse Text, Words and Lines Online",
+    "description": "Reverse text by character, by word, the letters of each word or the order of lines. Handles accents and emoji. Free and private.",
+    "summary": "Reverse your text in four ways: every character, the order of words, the letters inside each word, or the order of lines.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste or type your text.",
+      "Choose what to reverse: characters, words, letters in each word or lines.",
+      "Read the result as you type.",
+      "Press Copy."
+    ],
+    "benefits": [
+      "Four ways to reverse: characters, words, letters in words and lines.",
+      "Keeps accents, emoji and flags in one piece.",
+      "Updates as you type.",
+      "Private: your text never leaves your browser."
+    ],
+    "examples": [
+      "'Hello World' reversed by characters is 'dlroW olleH'.",
+      "'Hello World' reversed by words is 'World Hello'."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between the modes?",
+        "a": "Characters reverses the whole text. Words reverses the order of words. Letters in each word keeps words in place but reverses each one. Lines reverses the order of lines."
+      },
+      {
+        "q": "Will emoji and accents break?",
+        "a": "No. Each visible character, including accented letters, emoji and flags, is moved as one piece."
+      },
+      {
+        "q": "Does reversing words keep my line breaks?",
+        "a": "Yes. Each line is reversed on its own, and extra spaces between words are tidied to single spaces."
+      },
+      {
+        "q": "Is there a length limit?",
+        "a": "No fixed limit, but very long text can be slow on older phones."
+      },
+      {
+        "q": "Is my text uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "case-converter",
+      "text-sorter",
+      "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "text-sorter",
+    "name": "Text Sorter",
+    "category": "text",
+    "title": "Text Sorter - Sort Lines Alphabetically Online",
+    "description": "Sort lines of text A to Z or Z to A, by number, by length or in natural order, or shuffle them. Free, private, nothing uploaded.",
+    "summary": "Paste a list and sort the lines alphabetically, in natural order, by number, by length, or at random.",
+    "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your list, one item per line.",
+      "Choose how to sort and whether the order is ascending or descending.",
+      "Tick Remove empty lines or Match case if needed.",
+      "Read the result and press Copy."
+    ],
+    "benefits": [
+      "Sorts A to Z or Z to A.",
+      "Natural order puts item2 before item10.",
+      "Sorts numbers by value and lines by length.",
+      "Can shuffle lines at random."
+    ],
+    "examples": [
+      "Sorting banana, Apple, cherry gives Apple, banana, cherry.",
+      "Natural order sorts item1, item2, item10 correctly, where plain A to Z puts item10 first."
+    ],
+    "faq": [
+      {
+        "q": "What is natural order?",
+        "a": "Numbers inside text are compared as numbers, so item2 comes before item10. Plain alphabetical order compares letter by letter and puts item10 first."
+      },
+      {
+        "q": "How does number sorting work?",
+        "a": "Lines that are numbers are sorted by value, including decimals and negatives. Commas are ignored, so 1,000 counts as 1000. Lines that are not numbers go to the end in their original order."
+      },
+      {
+        "q": "Is sorting case sensitive?",
+        "a": "Not by default, so Apple and banana sort together. Tick Match case to put capital letters first."
+      },
+      {
+        "q": "How is the shuffle random?",
+        "a": "It uses your browser's secure random numbers, so every order is equally likely."
+      },
+      {
+        "q": "Is my text uploaded?",
+        "a": "No. Everything happens in your browser."
+      }
+    ],
+    "related": [
+      "remove-duplicate-lines",
+      "text-formatter",
+      "text-reverser"
     ],
     "platforms": [
       "web",

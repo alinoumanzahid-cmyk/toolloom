@@ -136,3 +136,10 @@
 - Verified by rendering real PDFs in the browser: size and colours match, standard-font text is drawn, password-protected and damaged files give clear messages.
 - Known limit: the page text becomes pixels (not selectable). Very large PDFs on phones may be slow.
 - 45 tools published.
+
+## Text tools (rows 31 to 40 of the owner's list)
+- Word Counter, Character Counter and Case Converter already existed. Added seven: Remove Duplicate Lines, Remove Extra Spaces, Text Reverser, Text Sorter, Find & Replace, Lorem Ipsum Generator, Text Diff Checker. No new dependencies.
+- All run in the browser; no uploads. Logic in `web/src/lib/text/tools.ts`; screens in `web/src/components/TextTools.tsx`.
+- Reverser keeps accents, emoji and flags whole (uses the browser's grapheme splitting). Sorter has natural order, number, length and a secure random shuffle. Find & Replace supports regular expressions with $1 groups. Diff uses a longest-common-subsequence line comparison with changed words highlighted (limit 3,000 lines per side).
+- Expected values for the vectors come from independent Python code (including the grapheme splitting, the seeded Lorem generator and the diff line counts).
+- 52 tools published.

@@ -1,0 +1,200 @@
+{
+  "tool": "text-diff-checker",
+  "cases": [
+    {
+      "name": "'a\\nb\\nc' vs 'a\\nx\\nc' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "a\nb\nc",
+        "b": "a\nx\nc",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 2,
+        "removed": 1,
+        "added": 1
+      }
+    },
+    {
+      "name": "'a\\nb\\nc' vs 'a\\nb\\nc' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "a\nb\nc",
+        "b": "a\nb\nc",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 3,
+        "removed": 0,
+        "added": 0
+      }
+    },
+    {
+      "name": "'' vs 'a\\nb' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "",
+        "b": "a\nb",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 0,
+        "removed": 0,
+        "added": 2
+      }
+    },
+    {
+      "name": "'a\\nb' vs '' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "a\nb",
+        "b": "",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 0,
+        "removed": 2,
+        "added": 0
+      }
+    },
+    {
+      "name": "'a\\nb\\nc\\nd' vs 'b\\nc\\nd\\ne' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "a\nb\nc\nd",
+        "b": "b\nc\nd\ne",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 3,
+        "removed": 1,
+        "added": 1
+      }
+    },
+    {
+      "name": "'Hello\\nWorld' vs 'hello\\nworld' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "Hello\nWorld",
+        "b": "hello\nworld",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 0,
+        "removed": 2,
+        "added": 2
+      }
+    },
+    {
+      "name": "'Hello\\nWorld' vs 'hello\\nworld' ic=True isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "Hello\nWorld",
+        "b": "hello\nworld",
+        "ignoreCase": true,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 2,
+        "removed": 0,
+        "added": 0
+      }
+    },
+    {
+      "name": "'a  b\\nc' vs 'a b\\nc' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "a  b\nc",
+        "b": "a b\nc",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 1,
+        "removed": 1,
+        "added": 1
+      }
+    },
+    {
+      "name": "'a  b\\nc' vs 'a b\\nc' ic=False isp=True",
+      "input": {
+        "fn": "diffStats",
+        "a": "a  b\nc",
+        "b": "a b\nc",
+        "ignoreCase": false,
+        "ignoreSpace": true
+      },
+      "expected": {
+        "same": 2,
+        "removed": 0,
+        "added": 0
+      }
+    },
+    {
+      "name": "'1\\n2\\n3\\n4\\n5' vs '5\\n4\\n3\\n2\\n1' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "1\n2\n3\n4\n5",
+        "b": "5\n4\n3\n2\n1",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 1,
+        "removed": 4,
+        "added": 4
+      }
+    },
+    {
+      "name": "'same' vs 'same\\nsame' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "same",
+        "b": "same\nsame",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 1,
+        "removed": 0,
+        "added": 1
+      }
+    },
+    {
+      "name": "'x\\ny\\nx\\ny' vs 'y\\nx\\ny\\nx' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "x\ny\nx\ny",
+        "b": "y\nx\ny\nx",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 3,
+        "removed": 1,
+        "added": 1
+      }
+    },
+    {
+      "name": "'a\\r\\nb' vs 'a\\nb' ic=False isp=False",
+      "input": {
+        "fn": "diffStats",
+        "a": "a\r\nb",
+        "b": "a\nb",
+        "ignoreCase": false,
+        "ignoreSpace": false
+      },
+      "expected": {
+        "same": 2,
+        "removed": 0,
+        "added": 0
+      }
+    }
+  ]
+}

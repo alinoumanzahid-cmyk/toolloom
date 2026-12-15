@@ -1,0 +1,159 @@
+{
+  "tool": "text-reverser",
+  "cases": [
+    {
+      "name": "'Hello World' characters",
+      "input": {
+        "fn": "reverseText",
+        "text": "Hello World",
+        "mode": "characters"
+      },
+      "expected": {
+        "text": "dlroW olleH"
+      }
+    },
+    {
+      "name": "'Hello World' words",
+      "input": {
+        "fn": "reverseText",
+        "text": "Hello World",
+        "mode": "words"
+      },
+      "expected": {
+        "text": "World Hello"
+      }
+    },
+    {
+      "name": "'Hello World' letters",
+      "input": {
+        "fn": "reverseText",
+        "text": "Hello World",
+        "mode": "letters"
+      },
+      "expected": {
+        "text": "olleH dlroW"
+      }
+    },
+    {
+      "name": "'a\\nb\\nc' lines",
+      "input": {
+        "fn": "reverseText",
+        "text": "a\nb\nc",
+        "mode": "lines"
+      },
+      "expected": {
+        "text": "c\nb\na"
+      }
+    },
+    {
+      "name": "'one two three\\nfour five' words",
+      "input": {
+        "fn": "reverseText",
+        "text": "one two three\nfour five",
+        "mode": "words"
+      },
+      "expected": {
+        "text": "three two one\nfive four"
+      }
+    },
+    {
+      "name": "'one two three\\nfour five' letters",
+      "input": {
+        "fn": "reverseText",
+        "text": "one two three\nfour five",
+        "mode": "letters"
+      },
+      "expected": {
+        "text": "eno owt eerht\nruof evif"
+      }
+    },
+    {
+      "name": "'one two three\\nfour five' characters",
+      "input": {
+        "fn": "reverseText",
+        "text": "one two three\nfour five",
+        "mode": "characters"
+      },
+      "expected": {
+        "text": "evif ruof\neerht owt eno"
+      }
+    },
+    {
+      "name": "'  lead   trail  ' words",
+      "input": {
+        "fn": "reverseText",
+        "text": "  lead   trail  ",
+        "mode": "words"
+      },
+      "expected": {
+        "text": "trail lead"
+      }
+    },
+    {
+      "name": "'café' characters",
+      "input": {
+        "fn": "reverseText",
+        "text": "café",
+        "mode": "characters"
+      },
+      "expected": {
+        "text": "éfac"
+      }
+    },
+    {
+      "name": "'a🇵🇰b' characters",
+      "input": {
+        "fn": "reverseText",
+        "text": "a🇵🇰b",
+        "mode": "characters"
+      },
+      "expected": {
+        "text": "b🇵🇰a"
+      }
+    },
+    {
+      "name": "'x👨\\u200d👩\\u200d👧y' characters",
+      "input": {
+        "fn": "reverseText",
+        "text": "x👨‍👩‍👧y",
+        "mode": "characters"
+      },
+      "expected": {
+        "text": "y👨‍👩‍👧x"
+      }
+    },
+    {
+      "name": "'' characters",
+      "input": {
+        "fn": "reverseText",
+        "text": "",
+        "mode": "characters"
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "'a\\n\\nb' lines",
+      "input": {
+        "fn": "reverseText",
+        "text": "a\n\nb",
+        "mode": "lines"
+      },
+      "expected": {
+        "text": "b\n\na"
+      }
+    },
+    {
+      "name": "'racecar' letters",
+      "input": {
+        "fn": "reverseText",
+        "text": "racecar",
+        "mode": "letters"
+      },
+      "expected": {
+        "text": "racecar"
+      }
+    }
+  ]
+}

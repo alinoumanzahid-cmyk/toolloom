@@ -1,0 +1,58 @@
+{
+  "slug": "find-and-replace",
+  "name": "Find & Replace",
+  "category": "text",
+  "title": "Find and Replace Text Online - Free Text Replacer",
+  "description": "Find and replace text online with options for case, whole words and regular expressions. See how many matches were replaced. Free and private.",
+  "summary": "Paste your text, type what to find and what to put instead, and see the result and the number of replacements at once.",
+  "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your text.",
+    "Type the text to find and the replacement.",
+    "Choose Match case, Whole words or Regular expression if you need them.",
+    "Check the number of replacements, then press Copy."
+  ],
+  "benefits": [
+    "Shows how many matches were replaced.",
+    "Match case and whole word options.",
+    "Regular expressions with $1 style groups for advanced users.",
+    "Private: your text never leaves your browser."
+  ],
+  "examples": [
+    "Replace colour with color across a whole article.",
+    "Turn dates like 2024-05-06 into 06/05/2024 with a regular expression."
+  ],
+  "faq": [
+    {
+      "q": "What does Whole words do?",
+      "a": "It only matches complete words, so finding cat does not change concat."
+    },
+    {
+      "q": "Can I use regular expressions?",
+      "a": "Yes, tick Regular expression. In the replacement you can use $1, $2 for groups, $& for the whole match and $$ for a dollar sign. With the option off, your text is matched exactly and a $ is just a dollar sign."
+    },
+    {
+      "q": "What if my regular expression is wrong?",
+      "a": "You see a message and your text is left alone."
+    },
+    {
+      "q": "Can it replace line breaks?",
+      "a": "Yes with regular expressions: find \\n and replace with a space, for example."
+    },
+    {
+      "q": "Is my text uploaded?",
+      "a": "No. Everything happens in your browser."
+    }
+  ],
+  "related": [
+    "text-formatter",
+    "remove-extra-spaces",
+    "case-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

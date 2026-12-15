@@ -19,6 +19,7 @@ import { bytesToBase64, base64Length } from '@/lib/image/base64';
 import { rgbToHex, rgbToHsl } from '@/lib/image/color';
 import { isHeic } from '@/lib/image/heic';
 import { formatPdfDate, pageSizeName, pdfVersion, rotationAfter, watermarkOrigin, type Turn } from '@/lib/pdf/tools';
+import { diffLines, findAndReplace, generateLorem, removeDuplicateLines, removeExtraSpaces, reverseText, sortLines, type LoremUnit, type ReverseMode, type SortBy } from '@/lib/text/tools';
 import { pageFileName, renderSize } from '@/lib/pdf/render';
 import { maskToAlpha } from '@/lib/image/background';
 import { mergePlan, pagesAfterDelete, parseRanges, splitEvery } from '@/lib/pdf/ranges';
@@ -114,6 +115,13 @@ function run(c: Case) {
     case 'pageSizeName': return { name: pageSizeName(c.input.width as number, c.input.height as number) };
     case 'pdfVersion': return { version: pdfVersion(Uint8Array.from(c.input.bytes as number[])) };
     case 'formatPdfDate': return { text: formatPdfDate(c.input.ms === null ? undefined : new Date(c.input.ms as number)) };
+    case 'removeDuplicateLines': return removeDuplicateLines(c.input.text as string, { caseSensitive: c.input.caseSensitive as boolean, trim: c.input.trim as boolean, removeEmpty: c.input.removeEmpty as boolean });
+    case 'removeExtraSpaces': return removeExtraSpaces(c.input.text as string, { collapse: c.input.collapse as boolean, trimLines: c.input.trimLines as boolean, limitBlankLines: c.input.limitBlankLines as boolean, fixSpecialSpaces: c.input.fixSpecialSpaces as boolean });
+    case 'reverseText': return { text: reverseText(c.input.text as string, c.input.mode as ReverseMode) };
+    case 'sortLines': return { text: sortLines(c.input.text as string, { by: c.input.by as SortBy, descending: c.input.descending as boolean, caseSensitive: c.input.caseSensitive as boolean, removeEmpty: c.input.removeEmpty as boolean }) };
+    case 'findAndReplace': return findAndReplace(c.input.text as string, c.input.find as string, c.input.replace as string, { matchCase: c.input.matchCase as boolean, wholeWord: c.input.wholeWord as boolean, regex: c.input.regex as boolean });
+    case 'generateLorem': return { text: generateLorem(c.input.unit as LoremUnit, c.input.count as number, c.input.start as boolean, c.input.seed as number) };
+    case 'diffStats': { const r = diffLines(c.input.a as string, c.input.b as string, { ignoreCase: c.input.ignoreCase as boolean, ignoreSpace: c.input.ignoreSpace as boolean }); if ('error' in r) throw new Error(r.error); return { same: r.same, removed: r.removed, added: r.added }; }
     case 'renderSize': return renderSize(c.input.widthPt as number, c.input.heightPt as number, c.input.dpi as number);
     case 'pageFileName': return { name: pageFileName(c.input.base as string, c.input.page as number, c.input.total as number, c.input.ext as string) };
     case 'compressLevel': return compressLevel(c.input.level as Level);
@@ -125,7 +133,7 @@ function run(c: Case) {
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg', 'pdf-rotator', 'pdf-page-deleter', 'pdf-watermark', 'pdf-metadata-viewer', 'jpg-to-pdf', 'pdf-to-jpg']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover', 'bmi-calculator', 'compound-interest-calculator', 'roas-calculator', 'salary-calculator', 'image-rotator', 'image-to-base64', 'color-picker', 'jpg-to-png', 'png-to-jpg', 'webp-converter', 'heic-to-jpg', 'pdf-rotator', 'pdf-page-deleter', 'pdf-watermark', 'pdf-metadata-viewer', 'jpg-to-pdf', 'pdf-to-jpg', 'remove-duplicate-lines', 'remove-extra-spaces', 'text-reverser', 'text-sorter', 'find-and-replace', 'lorem-ipsum-generator', 'text-diff-checker']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

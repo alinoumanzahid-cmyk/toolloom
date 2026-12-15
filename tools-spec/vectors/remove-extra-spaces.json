@@ -1,0 +1,185 @@
+{
+  "tool": "remove-extra-spaces",
+  "cases": [
+    {
+      "name": "'a   b    c' TrueTrueFalseTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "a   b    c",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "a b c",
+        "removedChars": 5
+      }
+    },
+    {
+      "name": "'  hello   world  ' TrueTrueFalseTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "  hello   world  ",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "hello world",
+        "removedChars": 6
+      }
+    },
+    {
+      "name": "'  hello   world  ' TrueFalseFalseTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "  hello   world  ",
+        "collapse": true,
+        "trimLines": false,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": " hello world ",
+        "removedChars": 4
+      }
+    },
+    {
+      "name": "'a\\n\\n\\n\\nb' TrueTrueTrueTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "a\n\n\n\nb",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": true,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "a\n\nb",
+        "removedChars": 2
+      }
+    },
+    {
+      "name": "'a\\n\\n\\n\\nb' TrueTrueFalseTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "a\n\n\n\nb",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "a\n\n\n\nb",
+        "removedChars": 0
+      }
+    },
+    {
+      "name": "'a\\xa0\\xa0b' TrueTrueFalseTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "a  b",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "a b",
+        "removedChars": 1
+      }
+    },
+    {
+      "name": "'a\\xa0\\xa0b' TrueTrueFalseFalse",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "a  b",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": false
+      },
+      "expected": {
+        "text": "a  b",
+        "removedChars": 0
+      }
+    },
+    {
+      "name": "'x\\u200by' TrueTrueFalseTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "x​y",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "xy",
+        "removedChars": 1
+      }
+    },
+    {
+      "name": "'tab\\t\\tsep' TrueTrueFalseTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "tab\t\tsep",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "tab sep",
+        "removedChars": 1
+      }
+    },
+    {
+      "name": "'line1   \\n   line2' TrueTrueFalseTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "line1   \n   line2",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": false,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "line1\nline2",
+        "removedChars": 6
+      }
+    },
+    {
+      "name": "'\\n\\na\\n\\n' TrueTrueTrueTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "\n\na\n\n",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": true,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "\na\n",
+        "removedChars": 2
+      }
+    },
+    {
+      "name": "'' TrueTrueTrueTrue",
+      "input": {
+        "fn": "removeExtraSpaces",
+        "text": "",
+        "collapse": true,
+        "trimLines": true,
+        "limitBlankLines": true,
+        "fixSpecialSpaces": true
+      },
+      "expected": {
+        "text": "",
+        "removedChars": 0
+      }
+    }
+  ]
+}

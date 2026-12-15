@@ -1,0 +1,170 @@
+{
+  "tool": "remove-duplicate-lines",
+  "cases": [
+    {
+      "name": "'a\\nb\\na\\nc\\nb' cs=True tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "a\nb\na\nc\nb",
+        "caseSensitive": true,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "a\nb\nc",
+        "removed": 2,
+        "kept": 3
+      }
+    },
+    {
+      "name": "'Apple\\napple\\nAPPLE' cs=True tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "Apple\napple\nAPPLE",
+        "caseSensitive": true,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "Apple\napple\nAPPLE",
+        "removed": 0,
+        "kept": 3
+      }
+    },
+    {
+      "name": "'Apple\\napple\\nAPPLE' cs=False tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "Apple\napple\nAPPLE",
+        "caseSensitive": false,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "Apple",
+        "removed": 2,
+        "kept": 1
+      }
+    },
+    {
+      "name": "'x \\nx\\n x' cs=True tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "x \nx\n x",
+        "caseSensitive": true,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "x ",
+        "removed": 2,
+        "kept": 1
+      }
+    },
+    {
+      "name": "'x \\nx\\n x' cs=True tr=False empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "x \nx\n x",
+        "caseSensitive": true,
+        "trim": false,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "x \nx\n x",
+        "removed": 0,
+        "kept": 3
+      }
+    },
+    {
+      "name": "'a\\n\\n\\nb\\n\\na' cs=True tr=True empty=True",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "a\n\n\nb\n\na",
+        "caseSensitive": true,
+        "trim": true,
+        "removeEmpty": true
+      },
+      "expected": {
+        "text": "a\nb",
+        "removed": 4,
+        "kept": 2
+      }
+    },
+    {
+      "name": "'a\\n\\n\\nb\\n\\na' cs=True tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "a\n\n\nb\n\na",
+        "caseSensitive": true,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "a\n\nb",
+        "removed": 3,
+        "kept": 3
+      }
+    },
+    {
+      "name": "'one' cs=True tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "one",
+        "caseSensitive": true,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "one",
+        "removed": 0,
+        "kept": 1
+      }
+    },
+    {
+      "name": "'' cs=True tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "",
+        "caseSensitive": true,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "",
+        "removed": 0,
+        "kept": 1
+      }
+    },
+    {
+      "name": "'a\\r\\nb\\r\\na' cs=True tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "a\r\nb\r\na",
+        "caseSensitive": true,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "a\nb",
+        "removed": 1,
+        "kept": 2
+      }
+    },
+    {
+      "name": "'ÉCOLE\\nécole' cs=False tr=True empty=False",
+      "input": {
+        "fn": "removeDuplicateLines",
+        "text": "ÉCOLE\nécole",
+        "caseSensitive": false,
+        "trim": true,
+        "removeEmpty": false
+      },
+      "expected": {
+        "text": "ÉCOLE",
+        "removed": 1,
+        "kept": 1
+      }
+    }
+  ]
+}
