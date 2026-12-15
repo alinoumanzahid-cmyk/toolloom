@@ -1,6 +1,6 @@
 # URL Shortener: switching it on
 
-The code is built and tested but the tool is hidden (its spec `tools-spec/tools/url-shortener.json` has `"status": "draft"`, so the page shows 404 and it is not in the tool list or sitemap).
+Storage (Upstash Redis, free plan) was connected on 2026-12-16 and the tool was published. The notes below describe how it works and how to hide it again (set status back to "draft").
 
 ## Steps (owner)
 1. In Vercel, open the project, go to **Storage**, choose **Upstash Redis** (free plan) from the marketplace and connect it to the project (all environments).

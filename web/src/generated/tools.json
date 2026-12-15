@@ -4211,7 +4211,7 @@
     "description": "Turn a long web address into a short link you can share. Free, no sign-up, no ads in the link. Links are checked and abuse can be reported.",
     "summary": "Paste a long link and get a short one that sends people to the same page. Copy it and share it anywhere.",
     "privacy": "This tool stores the link you shorten on our server so the short link can work. Nothing else about you is stored. See the privacy policy.",
-    "status": "draft",
+    "status": "published",
     "howTo": [
       "Paste the long web address.",
       "Press Shorten link.",
