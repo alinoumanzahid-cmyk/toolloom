@@ -1,0 +1,278 @@
+{
+  "tool": "break-even-calculator",
+  "cases": [
+    {
+      "name": "fixed 5000 price 50 var 30 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 5000,
+        "price": 50,
+        "variable": 30,
+        "target": 0
+      },
+      "expected": {
+        "possible": true,
+        "units": 250,
+        "revenue": 12500.0,
+        "contribution": 20.0,
+        "contributionPct": 40.0
+      }
+    },
+    {
+      "name": "fixed 5000 price 50 var 30 target 2000",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 5000,
+        "price": 50,
+        "variable": 30,
+        "target": 2000
+      },
+      "expected": {
+        "possible": true,
+        "units": 350,
+        "revenue": 17500.0,
+        "contribution": 20.0,
+        "contributionPct": 40.0
+      }
+    },
+    {
+      "name": "fixed 1000 price 10 var 10 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 1000,
+        "price": 10,
+        "variable": 10,
+        "target": 0
+      },
+      "expected": {
+        "possible": false
+      }
+    },
+    {
+      "name": "fixed 1000 price 10 var 12 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 1000,
+        "price": 10,
+        "variable": 12,
+        "target": 0
+      },
+      "expected": {
+        "possible": false
+      }
+    },
+    {
+      "name": "fixed 0 price 25 var 5 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 0,
+        "price": 25,
+        "variable": 5,
+        "target": 0
+      },
+      "expected": {
+        "possible": true,
+        "units": 0,
+        "revenue": 0.0,
+        "contribution": 20.0,
+        "contributionPct": 80.0
+      }
+    },
+    {
+      "name": "fixed 999 price 9.99 var 4.5 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 999,
+        "price": 9.99,
+        "variable": 4.5,
+        "target": 0
+      },
+      "expected": {
+        "possible": true,
+        "units": 182,
+        "revenue": 1818.18,
+        "contribution": 5.49,
+        "contributionPct": 54.95
+      }
+    },
+    {
+      "name": "fixed 12000 price 199 var 85.5 target 3000",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 12000,
+        "price": 199,
+        "variable": 85.5,
+        "target": 3000
+      },
+      "expected": {
+        "possible": true,
+        "units": 133,
+        "revenue": 26467.0,
+        "contribution": 113.5,
+        "contributionPct": 57.04
+      }
+    },
+    {
+      "name": "fixed 100 price 3 var 1 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 100,
+        "price": 3,
+        "variable": 1,
+        "target": 0
+      },
+      "expected": {
+        "possible": true,
+        "units": 50,
+        "revenue": 150.0,
+        "contribution": 2.0,
+        "contributionPct": 66.67
+      }
+    },
+    {
+      "name": "fixed 7 price 2 var 1 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 7,
+        "price": 2,
+        "variable": 1,
+        "target": 0
+      },
+      "expected": {
+        "possible": true,
+        "units": 7,
+        "revenue": 14.0,
+        "contribution": 1.0,
+        "contributionPct": 50.0
+      }
+    },
+    {
+      "name": "fixed 17150.61 price 183.85 var 93.89 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 17150.61,
+        "price": 183.85,
+        "variable": 93.89,
+        "target": 0
+      },
+      "expected": {
+        "possible": true,
+        "units": 191,
+        "revenue": 35115.35,
+        "contribution": 89.96,
+        "contributionPct": 48.93
+      }
+    },
+    {
+      "name": "fixed 15324.77 price 31.76 var 116.94 target 5000",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 15324.77,
+        "price": 31.76,
+        "variable": 116.94,
+        "target": 5000
+      },
+      "expected": {
+        "possible": false
+      }
+    },
+    {
+      "name": "fixed 4618.71 price 30.79 var 30.05 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 4618.71,
+        "price": 30.79,
+        "variable": 30.05,
+        "target": 0
+      },
+      "expected": {
+        "possible": true,
+        "units": 6242,
+        "revenue": 192191.18,
+        "contribution": 0.74,
+        "contributionPct": 2.4
+      }
+    },
+    {
+      "name": "fixed 4070.61 price 112.72 var 53.75 target 5000",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 4070.61,
+        "price": 112.72,
+        "variable": 53.75,
+        "target": 5000
+      },
+      "expected": {
+        "possible": true,
+        "units": 154,
+        "revenue": 17358.88,
+        "contribution": 58.97,
+        "contributionPct": 52.32
+      }
+    },
+    {
+      "name": "fixed 1069.11 price 46.01 var 48.71 target 0",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 1069.11,
+        "price": 46.01,
+        "variable": 48.71,
+        "target": 0
+      },
+      "expected": {
+        "possible": false
+      }
+    },
+    {
+      "name": "fixed 8838.21 price 170.62 var 83.61 target 500",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 8838.21,
+        "price": 170.62,
+        "variable": 83.61,
+        "target": 500
+      },
+      "expected": {
+        "possible": true,
+        "units": 108,
+        "revenue": 18426.96,
+        "contribution": 87.01,
+        "contributionPct": 51.0
+      }
+    },
+    {
+      "name": "fixed 5123.87 price 114.45 var 85.82 target 5000",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 5123.87,
+        "price": 114.45,
+        "variable": 85.82,
+        "target": 5000
+      },
+      "expected": {
+        "possible": true,
+        "units": 354,
+        "revenue": 40515.3,
+        "contribution": 28.63,
+        "contributionPct": 25.02
+      }
+    },
+    {
+      "name": "fixed 5619.08 price 196.81 var 109.0 target 500",
+      "input": {
+        "fn": "breakEven",
+        "fixed": 5619.08,
+        "price": 196.81,
+        "variable": 109.0,
+        "target": 500
+      },
+      "expected": {
+        "possible": true,
+        "units": 70,
+        "revenue": 13776.7,
+        "contribution": 87.81,
+        "contributionPct": 44.62
+      }
+    }
+  ]
+}

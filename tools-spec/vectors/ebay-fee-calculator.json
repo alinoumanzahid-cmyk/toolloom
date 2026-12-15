@@ -1,0 +1,356 @@
+{
+  "tool": "ebay-fee-calculator",
+  "cases": [
+    {
+      "name": "basic",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 40,
+        "shipCharged": 5,
+        "taxPct": 0,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 0,
+        "itemCost": 15,
+        "shipCost": 5
+      },
+      "expected": {
+        "revenue": 45.0,
+        "buyerTotal": 45.0,
+        "finalValue": 6.12,
+        "perOrder": 0.4,
+        "ads": 0.0,
+        "totalFees": 6.52,
+        "profit": 18.48,
+        "margin": 41.07
+      }
+    },
+    {
+      "name": "small order",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 6,
+        "shipCharged": 2,
+        "taxPct": 0,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 0,
+        "itemCost": 1,
+        "shipCost": 1
+      },
+      "expected": {
+        "revenue": 8.0,
+        "buyerTotal": 8.0,
+        "finalValue": 1.09,
+        "perOrder": 0.3,
+        "ads": 0.0,
+        "totalFees": 1.39,
+        "profit": 4.61,
+        "margin": 57.63
+      }
+    },
+    {
+      "name": "exactly 10",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 8,
+        "shipCharged": 2,
+        "taxPct": 0,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 0,
+        "itemCost": 15,
+        "shipCost": 5
+      },
+      "expected": {
+        "revenue": 10.0,
+        "buyerTotal": 10.0,
+        "finalValue": 1.36,
+        "perOrder": 0.3,
+        "ads": 0.0,
+        "totalFees": 1.66,
+        "profit": -11.66,
+        "margin": -116.6
+      }
+    },
+    {
+      "name": "over tier",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 9000,
+        "shipCharged": 0,
+        "taxPct": 0,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 0,
+        "itemCost": 5000,
+        "shipCost": 50
+      },
+      "expected": {
+        "revenue": 9000.0,
+        "buyerTotal": 9000.0,
+        "finalValue": 1055.25,
+        "perOrder": 0.4,
+        "ads": 0.0,
+        "totalFees": 1055.65,
+        "profit": 2894.35,
+        "margin": 32.16
+      }
+    },
+    {
+      "name": "random 0",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 215.32,
+        "shipCharged": 4.07,
+        "taxPct": 8.25,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 10,
+        "itemCost": 70.28,
+        "shipCost": 2.78
+      },
+      "expected": {
+        "revenue": 219.39,
+        "buyerTotal": 237.49,
+        "finalValue": 32.3,
+        "perOrder": 0.4,
+        "ads": 21.53,
+        "totalFees": 54.23,
+        "profit": 92.1,
+        "margin": 41.98
+      }
+    },
+    {
+      "name": "random 1",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 14.75,
+        "shipCharged": 17.63,
+        "taxPct": 8.25,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 10,
+        "itemCost": 35.78,
+        "shipCost": 3.56
+      },
+      "expected": {
+        "revenue": 32.38,
+        "buyerTotal": 35.05,
+        "finalValue": 4.77,
+        "perOrder": 0.4,
+        "ads": 1.48,
+        "totalFees": 6.65,
+        "profit": -13.61,
+        "margin": -42.03
+      }
+    },
+    {
+      "name": "random 2",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 193.8,
+        "shipCharged": 6.17,
+        "taxPct": 8.25,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 0,
+        "itemCost": 76.29,
+        "shipCost": 18.52
+      },
+      "expected": {
+        "revenue": 199.97,
+        "buyerTotal": 216.47,
+        "finalValue": 29.44,
+        "perOrder": 0.4,
+        "ads": 0.0,
+        "totalFees": 29.84,
+        "profit": 75.32,
+        "margin": 37.67
+      }
+    },
+    {
+      "name": "random 3",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 426.85,
+        "shipCharged": 8.93,
+        "taxPct": 10,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 2.5,
+        "itemCost": 7.74,
+        "shipCost": 4.18
+      },
+      "expected": {
+        "revenue": 435.78,
+        "buyerTotal": 479.36,
+        "finalValue": 65.19,
+        "perOrder": 0.4,
+        "ads": 10.67,
+        "totalFees": 76.26,
+        "profit": 347.6,
+        "margin": 79.77
+      }
+    },
+    {
+      "name": "random 4",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 39.26,
+        "shipCharged": 6.37,
+        "taxPct": 5,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 10,
+        "itemCost": 95.8,
+        "shipCost": 16.45
+      },
+      "expected": {
+        "revenue": 45.63,
+        "buyerTotal": 47.91,
+        "finalValue": 6.52,
+        "perOrder": 0.4,
+        "ads": 3.93,
+        "totalFees": 10.85,
+        "profit": -77.47,
+        "margin": -169.78
+      }
+    },
+    {
+      "name": "random 5",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 62.63,
+        "shipCharged": 2.29,
+        "taxPct": 10,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 5,
+        "itemCost": 97.8,
+        "shipCost": 11.47
+      },
+      "expected": {
+        "revenue": 64.92,
+        "buyerTotal": 71.41,
+        "finalValue": 9.71,
+        "perOrder": 0.4,
+        "ads": 3.13,
+        "totalFees": 13.24,
+        "profit": -57.59,
+        "margin": -88.71
+      }
+    },
+    {
+      "name": "random 6",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 427.95,
+        "shipCharged": 0.34,
+        "taxPct": 5,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 10,
+        "itemCost": 75.05,
+        "shipCost": 7.86
+      },
+      "expected": {
+        "revenue": 428.29,
+        "buyerTotal": 449.7,
+        "finalValue": 61.16,
+        "perOrder": 0.4,
+        "ads": 42.8,
+        "totalFees": 104.36,
+        "profit": 241.02,
+        "margin": 56.27
+      }
+    },
+    {
+      "name": "random 7",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 426.68,
+        "shipCharged": 8.17,
+        "taxPct": 10,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 2.5,
+        "itemCost": 68.13,
+        "shipCost": 17.85
+      },
+      "expected": {
+        "revenue": 434.85,
+        "buyerTotal": 478.34,
+        "finalValue": 65.05,
+        "perOrder": 0.4,
+        "ads": 10.67,
+        "totalFees": 76.12,
+        "profit": 272.75,
+        "margin": 62.72
+      }
+    },
+    {
+      "name": "random 8",
+      "input": {
+        "fn": "ebayProfit",
+        "price": 250.26,
+        "shipCharged": 4.87,
+        "taxPct": 10,
+        "fvfPct": 13.6,
+        "tierAbove": 7500,
+        "tierPct": 2.35,
+        "perOrderLow": 0.3,
+        "perOrderHigh": 0.4,
+        "adPct": 0,
+        "itemCost": 31.77,
+        "shipCost": 19.45
+      },
+      "expected": {
+        "revenue": 255.13,
+        "buyerTotal": 280.64,
+        "finalValue": 38.17,
+        "perOrder": 0.4,
+        "ads": 0.0,
+        "totalFees": 38.57,
+        "profit": 165.34,
+        "margin": 64.81
+      }
+    }
+  ]
+}

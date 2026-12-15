@@ -1,0 +1,317 @@
+{
+  "tool": "etsy-fee-calculator",
+  "cases": [
+    {
+      "name": "basic",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 25,
+        "shipCharged": 0,
+        "shipCost": 4.5,
+        "itemCost": 7,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 0,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 25.0,
+        "listing": 0.2,
+        "transaction": 1.63,
+        "processing": 1.0,
+        "offsite": 0.0,
+        "totalFees": 2.83,
+        "profit": 10.67,
+        "margin": 42.68
+      }
+    },
+    {
+      "name": "random 0",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 57.72,
+        "shipCharged": 9.05,
+        "shipCost": 8.56,
+        "itemCost": 33.37,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 0,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 66.77,
+        "listing": 0.2,
+        "transaction": 4.34,
+        "processing": 2.25,
+        "offsite": 0.0,
+        "totalFees": 6.79,
+        "profit": 18.05,
+        "margin": 27.03
+      }
+    },
+    {
+      "name": "random 1",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 148.76,
+        "shipCharged": 8.52,
+        "shipCost": 7.37,
+        "itemCost": 68.04,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 0,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 157.28,
+        "listing": 0.2,
+        "transaction": 10.22,
+        "processing": 4.97,
+        "offsite": 0.0,
+        "totalFees": 15.39,
+        "profit": 66.48,
+        "margin": 42.27
+      }
+    },
+    {
+      "name": "random 2",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 280.88,
+        "shipCharged": 11.03,
+        "shipCost": 9.98,
+        "itemCost": 10.52,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 15,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 291.91,
+        "listing": 0.2,
+        "transaction": 18.97,
+        "processing": 9.01,
+        "offsite": 43.79,
+        "totalFees": 71.97,
+        "profit": 199.44,
+        "margin": 68.32
+      }
+    },
+    {
+      "name": "random 3",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 118.99,
+        "shipCharged": 0.02,
+        "shipCost": 3.27,
+        "itemCost": 58.69,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 0,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 119.01,
+        "listing": 0.2,
+        "transaction": 7.74,
+        "processing": 3.82,
+        "offsite": 0.0,
+        "totalFees": 11.76,
+        "profit": 45.29,
+        "margin": 38.06
+      }
+    },
+    {
+      "name": "random 4",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 147.92,
+        "shipCharged": 7.67,
+        "shipCost": 6.38,
+        "itemCost": 82.68,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 0,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 155.59,
+        "listing": 0.2,
+        "transaction": 10.11,
+        "processing": 4.92,
+        "offsite": 0.0,
+        "totalFees": 15.23,
+        "profit": 51.3,
+        "margin": 32.97
+      }
+    },
+    {
+      "name": "random 5",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 158.82,
+        "shipCharged": 3.54,
+        "shipCost": 14.79,
+        "itemCost": 94.29,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 0,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 162.36,
+        "listing": 0.2,
+        "transaction": 10.55,
+        "processing": 5.12,
+        "offsite": 0.0,
+        "totalFees": 15.87,
+        "profit": 37.41,
+        "margin": 23.04
+      }
+    },
+    {
+      "name": "random 6",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 83.29,
+        "shipCharged": 6.99,
+        "shipCost": 15.67,
+        "itemCost": 76.63,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 0,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 90.28,
+        "listing": 0.2,
+        "transaction": 5.87,
+        "processing": 2.96,
+        "offsite": 0.0,
+        "totalFees": 9.03,
+        "profit": -11.05,
+        "margin": -12.24
+      }
+    },
+    {
+      "name": "random 7",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 214.82,
+        "shipCharged": 9.41,
+        "shipCost": 6.08,
+        "itemCost": 3.46,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 15,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 224.23,
+        "listing": 0.2,
+        "transaction": 14.57,
+        "processing": 6.98,
+        "offsite": 33.63,
+        "totalFees": 55.38,
+        "profit": 159.31,
+        "margin": 71.05
+      }
+    },
+    {
+      "name": "random 8",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 256.47,
+        "shipCharged": 1.59,
+        "shipCost": 9.9,
+        "itemCost": 25.18,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 15,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 258.06,
+        "listing": 0.2,
+        "transaction": 16.77,
+        "processing": 7.99,
+        "offsite": 38.71,
+        "totalFees": 63.67,
+        "profit": 159.31,
+        "margin": 61.73
+      }
+    },
+    {
+      "name": "random 9",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 238.93,
+        "shipCharged": 6.36,
+        "shipCost": 7.45,
+        "itemCost": 49.81,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 15,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 245.29,
+        "listing": 0.2,
+        "transaction": 15.94,
+        "processing": 7.61,
+        "offsite": 36.79,
+        "totalFees": 60.54,
+        "profit": 127.49,
+        "margin": 51.98
+      }
+    },
+    {
+      "name": "random 10",
+      "input": {
+        "fn": "etsyProfit",
+        "price": 2000,
+        "shipCharged": 7.64,
+        "shipCost": 7.9,
+        "itemCost": 91.4,
+        "listingFee": 0.2,
+        "txnPct": 6.5,
+        "procPct": 3,
+        "procFixed": 0.25,
+        "offsitePct": 15,
+        "offsiteCap": 100
+      },
+      "expected": {
+        "revenue": 2007.64,
+        "listing": 0.2,
+        "transaction": 130.5,
+        "processing": 60.48,
+        "offsite": 100.0,
+        "totalFees": 291.18,
+        "profit": 1617.16,
+        "margin": 80.55
+      }
+    }
+  ]
+}

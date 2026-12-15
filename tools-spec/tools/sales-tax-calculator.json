@@ -1,0 +1,58 @@
+{
+  "slug": "sales-tax-calculator",
+  "name": "Sales Tax Calculator",
+  "category": "calculators",
+  "title": "Sales Tax Calculator - Add or Remove Sales Tax",
+  "description": "Add sales tax to a price or find the price before tax from a total. Enter your combined state and local rate. Free and private.",
+  "summary": "Add sales tax to a price, or take it out of a total, using your own combined rate.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Add sales tax or Remove sales tax.",
+    "Enter the price and your sales tax rate.",
+    "Use a quick rate button if one fits.",
+    "Read the price, tax and total."
+  ],
+  "benefits": [
+    "Works in both directions.",
+    "Use your combined state and local rate.",
+    "Shows price, tax and total.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "Add 8.25% to a 19.99 item to see the total.",
+    "Find the price before tax from a receipt total."
+  ],
+  "faq": [
+    {
+      "q": "Which rate should I enter?",
+      "a": "Your combined rate: state plus county and city, if they apply. It varies by place and by product, so check your local rate."
+    },
+    {
+      "q": "How do I remove sales tax from a total?",
+      "a": "Divide the total by 1 plus the rate. The calculator does this when you choose Remove sales tax."
+    },
+    {
+      "q": "Does it handle several items?",
+      "a": "Enter the combined price of the items. Tax is calculated on that total."
+    },
+    {
+      "q": "Is the result rounded?",
+      "a": "Yes, to two decimal places."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "vat-calculator",
+    "gst-calculator",
+    "discount-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

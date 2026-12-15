@@ -1,0 +1,58 @@
+{
+  "slug": "shipping-cost-calculator",
+  "name": "Shipping Cost Calculator",
+  "category": "calculators",
+  "title": "Shipping Cost Calculator - Volumetric and Billed Weight",
+  "description": "Work out volumetric weight, the weight a carrier bills and your shipping cost from your own rate card. Metric or imperial. Free and private.",
+  "summary": "Enter parcel size, weight and your carrier's rates to see volumetric weight, billed weight and the shipping cost.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose centimetres and kilograms, or inches and pounds.",
+    "Enter the parcel length, width, height and weight.",
+    "Enter your carrier's divisor, rounding step and rates.",
+    "Read the weight used and the shipping cost."
+  ],
+  "benefits": [
+    "Volumetric (dimensional) weight worked out for you.",
+    "Uses the larger of actual and volumetric weight.",
+    "Rounds up the way carriers do.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "A 40 by 30 by 20 cm parcel weighing 3 kg is billed on its 4.8 kg volumetric weight.",
+    "Compare costs by changing the rate per kilogram."
+  ],
+  "faq": [
+    {
+      "q": "What is volumetric weight?",
+      "a": "A way for carriers to charge for bulky, light parcels: length times width times height divided by a divisor. Carriers bill the larger of the actual and volumetric weight."
+    },
+    {
+      "q": "Which divisor should I use?",
+      "a": "The one in your carrier's terms. 5000 (cm and kg) and 139 (inches and pounds) are common, but carriers differ."
+    },
+    {
+      "q": "Does it know real carrier prices?",
+      "a": "No. Carrier prices depend on distance, service and contract, so you enter the base fee and rate from your rate card. The calculator does the arithmetic."
+    },
+    {
+      "q": "What does Round weight up to do?",
+      "a": "Many carriers bill in steps such as 0.5 kg. The weight is rounded up to the next step. Use 0 to switch it off."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "fuel-cost-calculator",
+    "profit-margin-calculator",
+    "unit-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

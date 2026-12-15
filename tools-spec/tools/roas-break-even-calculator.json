@@ -1,0 +1,58 @@
+{
+  "slug": "roas-break-even-calculator",
+  "name": "ROAS Break-Even Calculator",
+  "category": "calculators",
+  "title": "Break-Even ROAS Calculator - The ROAS You Need to Profit",
+  "description": "Find your break-even ROAS and the most you can pay per order in ads, from price, product cost, shipping and fees. Free and private.",
+  "summary": "Enter one order's price and costs to find the ROAS where ads break even, and the ROAS needed for a profit target.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the selling price and product cost.",
+    "Add shipping, fees and other costs per order.",
+    "Optionally enter the profit percentage you want after ads.",
+    "Read your break-even ROAS and highest cost per order."
+  ],
+  "benefits": [
+    "Break-even ROAS and break-even cost per order.",
+    "Target ROAS for the profit you want.",
+    "Counts fees and shipping, not just product cost.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "A 50.00 product costing 15.00 with 5.00 shipping: what ROAS pays for the ads?",
+    "See the ROAS you need to keep 10% profit."
+  ],
+  "faq": [
+    {
+      "q": "What is break-even ROAS?",
+      "a": "The return on ad spend at which the ads pay for themselves exactly. It equals the selling price divided by the profit per order before ads."
+    },
+    {
+      "q": "Why is it higher than 1?",
+      "a": "Only part of each sale is profit after costs. Revenue must be several times the ad spend to cover the costs as well as the ads."
+    },
+    {
+      "q": "What is the target ROAS?",
+      "a": "The ROAS that leaves you the profit percentage you entered after ads, measured on revenue."
+    },
+    {
+      "q": "Which costs should I include?",
+      "a": "Product cost, shipping, packaging, payment fees and anything else you pay per order, so the result is not too optimistic."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "roas-calculator",
+    "break-even-calculator",
+    "shopify-profit-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

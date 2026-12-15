@@ -1,0 +1,58 @@
+{
+  "slug": "gst-calculator",
+  "name": "GST Calculator",
+  "category": "calculators",
+  "title": "GST Calculator - Add or Remove GST, With CGST and SGST",
+  "description": "Add GST to a price or remove it from a total, with an optional CGST and SGST split. Use any rate. Free and private.",
+  "summary": "Add GST to a net price or remove it from a gross price, and optionally split the tax into CGST and SGST.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Add GST or Remove GST.",
+    "Enter the price and the GST rate.",
+    "Tick the split option if you need CGST and SGST.",
+    "Read the net price, GST and total."
+  ],
+  "benefits": [
+    "Works in both directions.",
+    "Optional CGST and SGST halves.",
+    "Any rate, with quick buttons.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "Add 18% GST to 1,000 to get 1,180.",
+    "Remove GST from 1,180 and split the tax into CGST and SGST."
+  ],
+  "faq": [
+    {
+      "q": "Which GST rate should I use?",
+      "a": "The rate that applies to your goods or services in your country. Rates change, so check the current ones. The buttons are only shortcuts."
+    },
+    {
+      "q": "What are CGST and SGST?",
+      "a": "In India, GST on sales within one state is split into a central part and a state part, which are normally equal. The split option divides the tax in two."
+    },
+    {
+      "q": "What if the tax is an odd number of paise or cents?",
+      "a": "The halves are rounded so that together they match the total tax exactly."
+    },
+    {
+      "q": "Can I use it outside India?",
+      "a": "Yes. Any country with GST, such as Australia, Canada or New Zealand, can use it without the split."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "vat-calculator",
+    "sales-tax-calculator",
+    "discount-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "break-even-calculator",
+  "name": "Break-Even Calculator",
+  "category": "calculators",
+  "title": "Break-Even Calculator - Units and Sales to Cover Costs",
+  "description": "Find how many units you must sell to break even, or to reach a profit goal, from fixed costs, price and variable cost. Free and private.",
+  "summary": "Enter your fixed costs, price and variable cost per unit to see how many units cover your costs, and how many reach a profit goal.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter your fixed costs for the period.",
+    "Enter your selling price and variable cost per unit.",
+    "Optionally enter the profit you want.",
+    "Read the units and sales you need."
+  ],
+  "benefits": [
+    "Break-even units and sales in one step.",
+    "Optional profit goal.",
+    "Shows contribution per unit and margin.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "5,000 fixed costs, 50 price, 30 variable cost: 250 units to break even.",
+    "Add a 2,000 profit goal to see the units needed."
+  ],
+  "faq": [
+    {
+      "q": "What are fixed and variable costs?",
+      "a": "Fixed costs stay the same however much you sell, such as rent. Variable costs rise with each unit, such as materials and shipping."
+    },
+    {
+      "q": "What is contribution per unit?",
+      "a": "The selling price minus the variable cost. Each sale contributes that much toward your fixed costs."
+    },
+    {
+      "q": "Why does it round up?",
+      "a": "You cannot sell part of a unit, so the answer is the first whole number of units at or above the break-even point."
+    },
+    {
+      "q": "What if the price is below the variable cost?",
+      "a": "Every sale loses money, so you can never break even. The tool tells you to raise the price or cut costs."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "roas-break-even-calculator",
+    "profit-margin-calculator",
+    "roi-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

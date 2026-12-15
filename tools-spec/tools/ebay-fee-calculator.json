@@ -1,0 +1,58 @@
+{
+  "slug": "ebay-fee-calculator",
+  "name": "eBay Fee Calculator",
+  "category": "calculators",
+  "title": "eBay Fee Calculator - Final Value Fees and Profit",
+  "description": "Work out eBay final value fees, the per-order fee and your profit on a sale. Edit every rate for your category or Store. Free and private.",
+  "summary": "Enter your price, shipping and costs to see eBay's fees and your profit. Rates can be edited for your category.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the item price, shipping charged and any buyer sales tax.",
+    "Enter what the item cost you and the postage you pay.",
+    "Check the fee rates and edit them for your category.",
+    "Read the total fees, profit and margin."
+  ],
+  "benefits": [
+    "Final value fee with the higher-value tier.",
+    "Per-order fee for small and larger orders.",
+    "Optional Promoted Listings fee.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "A 40.00 item with 5.00 postage: see the fees and profit.",
+    "Add buyer sales tax to see how it raises the fee base."
+  ],
+  "faq": [
+    {
+      "q": "How is the final value fee worked out?",
+      "a": "As a percentage of the buyer's total, which includes shipping and sales tax, plus a per-order fee. A lower percentage applies to the part above a high threshold."
+    },
+    {
+      "q": "Are the fee rates up to date?",
+      "a": "The starting values were checked against the marketplace's own pages in December 2026, for US sellers. Fees change and differ by country, category and account, so check your current rates and edit the fields. Every rate can be changed."
+    },
+    {
+      "q": "Why do category rates differ?",
+      "a": "eBay charges different percentages for some categories and for Store subscribers. Look up yours and edit the percentage."
+    },
+    {
+      "q": "How is the ad fee worked out?",
+      "a": "As a percentage of the item price, which is an approximation. Leave it at 0 if you do not promote the listing."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "etsy-fee-calculator",
+    "profit-margin-calculator",
+    "roi-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

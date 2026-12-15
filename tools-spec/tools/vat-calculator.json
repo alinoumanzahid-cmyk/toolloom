@@ -1,0 +1,58 @@
+{
+  "slug": "vat-calculator",
+  "name": "VAT Calculator",
+  "category": "calculators",
+  "title": "VAT Calculator - Add or Remove VAT from a Price",
+  "description": "Add VAT to a price or remove VAT from a price that already includes it. Use any rate. See net, VAT and gross amounts. Free and private.",
+  "summary": "Add VAT to a net price, or take VAT out of a gross price, and see the net, VAT and total amounts.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Add VAT or Remove VAT.",
+    "Enter the price and the VAT rate.",
+    "Use a quick rate button if one fits.",
+    "Read the net, VAT and gross amounts."
+  ],
+  "benefits": [
+    "Works in both directions.",
+    "Any rate, with quick buttons.",
+    "Shows net, VAT and gross.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "Add 20% VAT to 100.00 to get 120.00.",
+    "Remove 20% VAT from 120.00 to find the 100.00 net price."
+  ],
+  "faq": [
+    {
+      "q": "How do I remove VAT from a price?",
+      "a": "Divide the price by 1 plus the rate. For 20%, divide by 1.2. The calculator does this when you choose Remove VAT."
+    },
+    {
+      "q": "Which VAT rate should I use?",
+      "a": "The rate that applies to your country and product, which varies and changes. The quick buttons are only shortcuts."
+    },
+    {
+      "q": "Is the result rounded?",
+      "a": "Yes, to two decimal places, as on an invoice."
+    },
+    {
+      "q": "Can I use it for other taxes?",
+      "a": "Yes. It works for any percentage tax, but there are separate pages for sales tax and GST."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "sales-tax-calculator",
+    "gst-calculator",
+    "discount-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

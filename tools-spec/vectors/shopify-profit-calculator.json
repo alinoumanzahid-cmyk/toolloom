@@ -1,0 +1,329 @@
+{
+  "tool": "shopify-profit-calculator",
+  "cases": [
+    {
+      "name": "basic",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 49,
+        "discountPct": 0,
+        "shipCharged": 5,
+        "shipCost": 6,
+        "itemCost": 18,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 0,
+        "adCost": 8,
+        "packaging": 1,
+        "planMonthly": 39,
+        "ordersPerMonth": 100
+      },
+      "expected": {
+        "revenue": 54.0,
+        "processing": 1.87,
+        "thirdParty": 0.0,
+        "planShare": 0.39,
+        "profit": 18.74,
+        "margin": 34.7,
+        "monthlyProfit": 1874.0
+      }
+    },
+    {
+      "name": "no orders",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 49,
+        "discountPct": 0,
+        "shipCharged": 5,
+        "shipCost": 6,
+        "itemCost": 18,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 0,
+        "adCost": 8,
+        "packaging": 1,
+        "planMonthly": 39,
+        "ordersPerMonth": 0
+      },
+      "expected": {
+        "revenue": 54.0,
+        "processing": 1.87,
+        "thirdParty": 0.0,
+        "planShare": 0.0,
+        "profit": 19.13,
+        "margin": 35.43,
+        "monthlyProfit": 0.0
+      }
+    },
+    {
+      "name": "discount",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 49,
+        "discountPct": 20,
+        "shipCharged": 5,
+        "shipCost": 6,
+        "itemCost": 18,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 0,
+        "adCost": 8,
+        "packaging": 1,
+        "planMonthly": 39,
+        "ordersPerMonth": 100
+      },
+      "expected": {
+        "revenue": 44.2,
+        "processing": 1.58,
+        "thirdParty": 0.0,
+        "planShare": 0.39,
+        "profit": 9.23,
+        "margin": 20.88,
+        "monthlyProfit": 923.0
+      }
+    },
+    {
+      "name": "random 0",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 124.3,
+        "discountPct": 0,
+        "shipCharged": 9.51,
+        "shipCost": 4.34,
+        "itemCost": 89.73,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 2,
+        "adCost": 5.84,
+        "packaging": 1.46,
+        "planMonthly": 105,
+        "ordersPerMonth": 250
+      },
+      "expected": {
+        "revenue": 133.81,
+        "processing": 4.18,
+        "thirdParty": 2.68,
+        "planShare": 0.42,
+        "profit": 25.16,
+        "margin": 18.8,
+        "monthlyProfit": 6290.0
+      }
+    },
+    {
+      "name": "random 1",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 223.6,
+        "discountPct": 15,
+        "shipCharged": 0.12,
+        "shipCost": 9.19,
+        "itemCost": 82.4,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 1,
+        "adCost": 6.64,
+        "packaging": 1.92,
+        "planMonthly": 399,
+        "ordersPerMonth": 100
+      },
+      "expected": {
+        "revenue": 190.18,
+        "processing": 5.82,
+        "thirdParty": 1.9,
+        "planShare": 3.99,
+        "profit": 78.32,
+        "margin": 41.18,
+        "monthlyProfit": 7832.0
+      }
+    },
+    {
+      "name": "random 2",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 115.73,
+        "discountPct": 15,
+        "shipCharged": 1.92,
+        "shipCost": 10.72,
+        "itemCost": 26.95,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 0,
+        "adCost": 3.04,
+        "packaging": 1.44,
+        "planMonthly": 399,
+        "ordersPerMonth": 37
+      },
+      "expected": {
+        "revenue": 100.29,
+        "processing": 3.21,
+        "thirdParty": 0.0,
+        "planShare": 10.78,
+        "profit": 44.15,
+        "margin": 44.02,
+        "monthlyProfit": 1633.55
+      }
+    },
+    {
+      "name": "random 3",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 117.01,
+        "discountPct": 25,
+        "shipCharged": 9.44,
+        "shipCost": 2.38,
+        "itemCost": 61.46,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 1,
+        "adCost": 17.12,
+        "packaging": 0.27,
+        "planMonthly": 399,
+        "ordersPerMonth": 37
+      },
+      "expected": {
+        "revenue": 97.2,
+        "processing": 3.12,
+        "thirdParty": 0.97,
+        "planShare": 10.78,
+        "profit": 1.1,
+        "margin": 1.13,
+        "monthlyProfit": 40.7
+      }
+    },
+    {
+      "name": "random 4",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 112.15,
+        "discountPct": 15,
+        "shipCharged": 11.49,
+        "shipCost": 5.09,
+        "itemCost": 45.24,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 2,
+        "adCost": 28.14,
+        "packaging": 1.43,
+        "planMonthly": 39,
+        "ordersPerMonth": 100
+      },
+      "expected": {
+        "revenue": 106.82,
+        "processing": 3.4,
+        "thirdParty": 2.14,
+        "planShare": 0.39,
+        "profit": 20.99,
+        "margin": 19.65,
+        "monthlyProfit": 2099.0
+      }
+    },
+    {
+      "name": "random 5",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 119.08,
+        "discountPct": 15,
+        "shipCharged": 0.09,
+        "shipCost": 3.94,
+        "itemCost": 8.36,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 1,
+        "adCost": 9.71,
+        "packaging": 1.45,
+        "planMonthly": 105,
+        "ordersPerMonth": 100
+      },
+      "expected": {
+        "revenue": 101.31,
+        "processing": 3.24,
+        "thirdParty": 1.01,
+        "planShare": 1.05,
+        "profit": 72.55,
+        "margin": 71.61,
+        "monthlyProfit": 7255.0
+      }
+    },
+    {
+      "name": "random 6",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 65.76,
+        "discountPct": 25,
+        "shipCharged": 5.79,
+        "shipCost": 12.39,
+        "itemCost": 78.43,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 0.6,
+        "adCost": 26.65,
+        "packaging": 0.29,
+        "planMonthly": 105,
+        "ordersPerMonth": 10
+      },
+      "expected": {
+        "revenue": 55.11,
+        "processing": 1.9,
+        "thirdParty": 0.33,
+        "planShare": 10.5,
+        "profit": -75.38,
+        "margin": -136.78,
+        "monthlyProfit": -753.8
+      }
+    },
+    {
+      "name": "random 7",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 35.2,
+        "discountPct": 10,
+        "shipCharged": 9.77,
+        "shipCost": 9.85,
+        "itemCost": 77.96,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 0,
+        "adCost": 5.73,
+        "packaging": 2.44,
+        "planMonthly": 399,
+        "ordersPerMonth": 37
+      },
+      "expected": {
+        "revenue": 41.45,
+        "processing": 1.5,
+        "thirdParty": 0.0,
+        "planShare": 10.78,
+        "profit": -66.81,
+        "margin": -161.18,
+        "monthlyProfit": -2471.97
+      }
+    },
+    {
+      "name": "random 8",
+      "input": {
+        "fn": "shopifyProfit",
+        "price": 101.53,
+        "discountPct": 25,
+        "shipCharged": 10.22,
+        "shipCost": 2.4,
+        "itemCost": 4.98,
+        "payPct": 2.9,
+        "payFixed": 0.3,
+        "thirdPartyPct": 0,
+        "adCost": 22.57,
+        "packaging": 1.37,
+        "planMonthly": 105,
+        "ordersPerMonth": 250
+      },
+      "expected": {
+        "revenue": 86.37,
+        "processing": 2.8,
+        "thirdParty": 0.0,
+        "planShare": 0.42,
+        "profit": 51.83,
+        "margin": 60.01,
+        "monthlyProfit": 12957.5
+      }
+    }
+  ]
+}

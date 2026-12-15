@@ -1,0 +1,288 @@
+{
+  "tool": "roas-break-even-calculator",
+  "cases": [
+    {
+      "name": "basic",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 50,
+        "productCost": 15,
+        "shipCost": 5,
+        "feePct": 2.9,
+        "feeFixed": 0.3,
+        "otherCost": 0,
+        "targetProfitPct": 0
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 28.25,
+        "marginPct": 56.5,
+        "breakEvenRoas": 1.77,
+        "breakEvenCpa": 28.25,
+        "targetRoas": null,
+        "targetCpa": null
+      }
+    },
+    {
+      "name": "target 10",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 50,
+        "productCost": 15,
+        "shipCost": 5,
+        "feePct": 2.9,
+        "feeFixed": 0.3,
+        "otherCost": 0,
+        "targetProfitPct": 10
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 28.25,
+        "marginPct": 56.5,
+        "breakEvenRoas": 1.77,
+        "breakEvenCpa": 28.25,
+        "targetRoas": 2.15,
+        "targetCpa": 23.25
+      }
+    },
+    {
+      "name": "target too high",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 50,
+        "productCost": 15,
+        "shipCost": 5,
+        "feePct": 2.9,
+        "feeFixed": 0.3,
+        "otherCost": 0,
+        "targetProfitPct": 60
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 28.25,
+        "marginPct": 56.5,
+        "breakEvenRoas": 1.77,
+        "breakEvenCpa": 28.25,
+        "targetRoas": null,
+        "targetCpa": null
+      }
+    },
+    {
+      "name": "no profit",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 50,
+        "productCost": 45,
+        "shipCost": 5,
+        "feePct": 2.9,
+        "feeFixed": 0.3,
+        "otherCost": 0,
+        "targetProfitPct": 0
+      },
+      "expected": {
+        "possible": false,
+        "profitBeforeAds": -1.75
+      }
+    },
+    {
+      "name": "random 0",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 16.83,
+        "productCost": 65.47,
+        "shipCost": 12.46,
+        "feePct": 0,
+        "feeFixed": 0,
+        "otherCost": 2.37,
+        "targetProfitPct": 10
+      },
+      "expected": {
+        "possible": false,
+        "profitBeforeAds": -63.47
+      }
+    },
+    {
+      "name": "random 1",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 105.91,
+        "productCost": 50.47,
+        "shipCost": 13.29,
+        "feePct": 2.9,
+        "feeFixed": 0.3,
+        "otherCost": 4.15,
+        "targetProfitPct": 5
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 34.63,
+        "marginPct": 32.7,
+        "breakEvenRoas": 3.06,
+        "breakEvenCpa": 34.63,
+        "targetRoas": 3.61,
+        "targetCpa": 29.33
+      }
+    },
+    {
+      "name": "random 2",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 22.42,
+        "productCost": 73.11,
+        "shipCost": 0.6,
+        "feePct": 3.5,
+        "feeFixed": 0.3,
+        "otherCost": 2.31,
+        "targetProfitPct": 10
+      },
+      "expected": {
+        "possible": false,
+        "profitBeforeAds": -54.68
+      }
+    },
+    {
+      "name": "random 3",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 40.9,
+        "productCost": 74.77,
+        "shipCost": 1.62,
+        "feePct": 0,
+        "feeFixed": 0.3,
+        "otherCost": 1.21,
+        "targetProfitPct": 15
+      },
+      "expected": {
+        "possible": false,
+        "profitBeforeAds": -37.0
+      }
+    },
+    {
+      "name": "random 4",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 37.72,
+        "productCost": 42.44,
+        "shipCost": 9.78,
+        "feePct": 0,
+        "feeFixed": 0.3,
+        "otherCost": 2.18,
+        "targetProfitPct": 0
+      },
+      "expected": {
+        "possible": false,
+        "profitBeforeAds": -16.98
+      }
+    },
+    {
+      "name": "random 5",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 292.84,
+        "productCost": 66.97,
+        "shipCost": 11.08,
+        "feePct": 2.9,
+        "feeFixed": 0,
+        "otherCost": 4.99,
+        "targetProfitPct": 5
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 201.31,
+        "marginPct": 68.74,
+        "breakEvenRoas": 1.45,
+        "breakEvenCpa": 201.31,
+        "targetRoas": 1.57,
+        "targetCpa": 186.67
+      }
+    },
+    {
+      "name": "random 6",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 108.87,
+        "productCost": 48.45,
+        "shipCost": 14.14,
+        "feePct": 3.5,
+        "feeFixed": 0.3,
+        "otherCost": 3.22,
+        "targetProfitPct": 10
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 38.95,
+        "marginPct": 35.78,
+        "breakEvenRoas": 2.8,
+        "breakEvenCpa": 38.95,
+        "targetRoas": 3.88,
+        "targetCpa": 28.06
+      }
+    },
+    {
+      "name": "random 7",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 102.19,
+        "productCost": 73.28,
+        "shipCost": 6.45,
+        "feePct": 3.5,
+        "feeFixed": 0,
+        "otherCost": 1.99,
+        "targetProfitPct": 10
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 16.89,
+        "marginPct": 16.53,
+        "breakEvenRoas": 6.05,
+        "breakEvenCpa": 16.89,
+        "targetRoas": 15.32,
+        "targetCpa": 6.67
+      }
+    },
+    {
+      "name": "random 8",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 272.22,
+        "productCost": 22.08,
+        "shipCost": 14.28,
+        "feePct": 0,
+        "feeFixed": 0,
+        "otherCost": 3.93,
+        "targetProfitPct": 0
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 231.93,
+        "marginPct": 85.2,
+        "breakEvenRoas": 1.17,
+        "breakEvenCpa": 231.93,
+        "targetRoas": null,
+        "targetCpa": null
+      }
+    },
+    {
+      "name": "random 9",
+      "input": {
+        "fn": "roasBreakEven",
+        "price": 138.78,
+        "productCost": 21.51,
+        "shipCost": 9.87,
+        "feePct": 3.5,
+        "feeFixed": 0,
+        "otherCost": 3.55,
+        "targetProfitPct": 15
+      },
+      "expected": {
+        "possible": true,
+        "profitBeforeAds": 98.99,
+        "marginPct": 71.33,
+        "breakEvenRoas": 1.4,
+        "breakEvenCpa": 98.99,
+        "targetRoas": 1.78,
+        "targetCpa": 78.17
+      }
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "tool": "vat-calculator",
+  "cases": [
+    {
+      "name": "add 100 at 20%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 100,
+        "ratePct": 20,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 100.0,
+        "tax": 20.0,
+        "gross": 120.0
+      }
+    },
+    {
+      "name": "remove 100 at 20%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 100,
+        "ratePct": 20,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 83.33,
+        "tax": 16.67,
+        "gross": 100.0
+      }
+    },
+    {
+      "name": "add 59.99 at 20%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 59.99,
+        "ratePct": 20,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 59.99,
+        "tax": 12.0,
+        "gross": 71.99
+      }
+    },
+    {
+      "name": "remove 59.99 at 20%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 59.99,
+        "ratePct": 20,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 49.99,
+        "tax": 10.0,
+        "gross": 59.99
+      }
+    },
+    {
+      "name": "add 0.99 at 20%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 0.99,
+        "ratePct": 20,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 0.99,
+        "tax": 0.2,
+        "gross": 1.19
+      }
+    },
+    {
+      "name": "remove 0.99 at 20%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 0.99,
+        "ratePct": 20,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 0.83,
+        "tax": 0.16,
+        "gross": 0.99
+      }
+    },
+    {
+      "name": "add 1234.56 at 20%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 1234.56,
+        "ratePct": 20,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 1234.56,
+        "tax": 246.91,
+        "gross": 1481.47
+      }
+    },
+    {
+      "name": "remove 1234.56 at 20%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 1234.56,
+        "ratePct": 20,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 1028.8,
+        "tax": 205.76,
+        "gross": 1234.56
+      }
+    },
+    {
+      "name": "add 100 at 5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 100,
+        "ratePct": 5,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 100.0,
+        "tax": 5.0,
+        "gross": 105.0
+      }
+    },
+    {
+      "name": "remove 100 at 5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 100,
+        "ratePct": 5,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 95.24,
+        "tax": 4.76,
+        "gross": 100.0
+      }
+    },
+    {
+      "name": "add 59.99 at 5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 59.99,
+        "ratePct": 5,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 59.99,
+        "tax": 3.0,
+        "gross": 62.99
+      }
+    },
+    {
+      "name": "remove 59.99 at 5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 59.99,
+        "ratePct": 5,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 57.13,
+        "tax": 2.86,
+        "gross": 59.99
+      }
+    },
+    {
+      "name": "add 0.99 at 5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 0.99,
+        "ratePct": 5,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 0.99,
+        "tax": 0.05,
+        "gross": 1.04
+      }
+    },
+    {
+      "name": "remove 0.99 at 5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 0.99,
+        "ratePct": 5,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 0.94,
+        "tax": 0.05,
+        "gross": 0.99
+      }
+    },
+    {
+      "name": "add 1234.56 at 5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 1234.56,
+        "ratePct": 5,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 1234.56,
+        "tax": 61.73,
+        "gross": 1296.29
+      }
+    },
+    {
+      "name": "remove 1234.56 at 5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 1234.56,
+        "ratePct": 5,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 1175.77,
+        "tax": 58.79,
+        "gross": 1234.56
+      }
+    },
+    {
+      "name": "add 100 at 0%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 100,
+        "ratePct": 0,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 100.0,
+        "tax": 0.0,
+        "gross": 100.0
+      }
+    },
+    {
+      "name": "remove 100 at 0%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 100,
+        "ratePct": 0,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 100.0,
+        "tax": 0.0,
+        "gross": 100.0
+      }
+    },
+    {
+      "name": "add 59.99 at 0%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 59.99,
+        "ratePct": 0,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 59.99,
+        "tax": 0.0,
+        "gross": 59.99
+      }
+    },
+    {
+      "name": "remove 59.99 at 0%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 59.99,
+        "ratePct": 0,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 59.99,
+        "tax": 0.0,
+        "gross": 59.99
+      }
+    },
+    {
+      "name": "add 0.99 at 0%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 0.99,
+        "ratePct": 0,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 0.99,
+        "tax": 0.0,
+        "gross": 0.99
+      }
+    },
+    {
+      "name": "remove 0.99 at 0%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 0.99,
+        "ratePct": 0,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 0.99,
+        "tax": 0.0,
+        "gross": 0.99
+      }
+    },
+    {
+      "name": "add 1234.56 at 0%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 1234.56,
+        "ratePct": 0,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 1234.56,
+        "tax": 0.0,
+        "gross": 1234.56
+      }
+    },
+    {
+      "name": "remove 1234.56 at 0%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 1234.56,
+        "ratePct": 0,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 1234.56,
+        "tax": 0.0,
+        "gross": 1234.56
+      }
+    },
+    {
+      "name": "add 100 at 17.5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 100,
+        "ratePct": 17.5,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 100.0,
+        "tax": 17.5,
+        "gross": 117.5
+      }
+    },
+    {
+      "name": "remove 100 at 17.5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 100,
+        "ratePct": 17.5,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 85.11,
+        "tax": 14.89,
+        "gross": 100.0
+      }
+    },
+    {
+      "name": "add 59.99 at 17.5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 59.99,
+        "ratePct": 17.5,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 59.99,
+        "tax": 10.5,
+        "gross": 70.49
+      }
+    },
+    {
+      "name": "remove 59.99 at 17.5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 59.99,
+        "ratePct": 17.5,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 51.06,
+        "tax": 8.93,
+        "gross": 59.99
+      }
+    },
+    {
+      "name": "add 0.99 at 17.5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 0.99,
+        "ratePct": 17.5,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 0.99,
+        "tax": 0.17,
+        "gross": 1.16
+      }
+    },
+    {
+      "name": "remove 0.99 at 17.5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 0.99,
+        "ratePct": 17.5,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 0.84,
+        "tax": 0.15,
+        "gross": 0.99
+      }
+    },
+    {
+      "name": "add 1234.56 at 17.5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 1234.56,
+        "ratePct": 17.5,
+        "mode": "add"
+      },
+      "expected": {
+        "net": 1234.56,
+        "tax": 216.05,
+        "gross": 1450.61
+      }
+    },
+    {
+      "name": "remove 1234.56 at 17.5%",
+      "input": {
+        "fn": "taxCalc",
+        "amount": 1234.56,
+        "ratePct": 17.5,
+        "mode": "remove"
+      },
+      "expected": {
+        "net": 1050.69,
+        "tax": 183.87,
+        "gross": 1234.56
+      }
+    },
+    {
+      "name": "split 1",
+      "input": {
+        "fn": "splitTax",
+        "tax": 1
+      },
+      "expected": {
+        "half1": 0.5,
+        "half2": 0.5
+      }
+    },
+    {
+      "name": "split 0.01",
+      "input": {
+        "fn": "splitTax",
+        "tax": 0.01
+      },
+      "expected": {
+        "half1": 0.01,
+        "half2": 0.0
+      }
+    },
+    {
+      "name": "split 0.03",
+      "input": {
+        "fn": "splitTax",
+        "tax": 0.03
+      },
+      "expected": {
+        "half1": 0.02,
+        "half2": 0.01
+      }
+    },
+    {
+      "name": "split 12.34",
+      "input": {
+        "fn": "splitTax",
+        "tax": 12.34
+      },
+      "expected": {
+        "half1": 6.17,
+        "half2": 6.17
+      }
+    },
+    {
+      "name": "split 100",
+      "input": {
+        "fn": "splitTax",
+        "tax": 100
+      },
+      "expected": {
+        "half1": 50.0,
+        "half2": 50.0
+      }
+    }
+  ]
+}

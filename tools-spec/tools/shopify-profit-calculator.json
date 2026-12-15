@@ -1,0 +1,58 @@
+{
+  "slug": "shopify-profit-calculator",
+  "name": "Shopify Profit Calculator",
+  "category": "calculators",
+  "title": "Shopify Profit Calculator - Profit per Order and Month",
+  "description": "Work out profit per Shopify order after card fees, shipping, ads, packaging and your plan cost. Edit all rates. Free and private.",
+  "summary": "Enter one typical order to see your profit per order, margin and profit per month after Shopify's fees and your costs.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the product price, any discount and the shipping you charge and pay.",
+    "Enter product cost, packaging and ad cost per order.",
+    "Check the card rate and plan price, then enter your orders per month.",
+    "Read profit per order, margin and per month."
+  ],
+  "benefits": [
+    "Includes card fees, plan cost and ads.",
+    "Handles discounts and shipping charged.",
+    "Profit per month as well as per order.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "A 49.00 product with a 20% discount: see what is left.",
+    "Check whether a bigger plan pays off at your order volume."
+  ],
+  "faq": [
+    {
+      "q": "What card rate should I use?",
+      "a": "The rate for your plan and country, shown in your Shopify settings and on Shopify's pricing page. 2.9% + 0.30 is only a US example."
+    },
+    {
+      "q": "Are the fee rates up to date?",
+      "a": "The starting values were checked against the marketplace's own pages in December 2026, for US sellers. Fees change and differ by country, category and account, so check your current rates and edit the fields. Every rate can be changed."
+    },
+    {
+      "q": "Why is the plan cost shared across orders?",
+      "a": "Your monthly plan price is a fixed cost, so the calculator divides it by your orders per month to show its effect on each order."
+    },
+    {
+      "q": "What is the third-party fee?",
+      "a": "An extra percentage Shopify can charge when you use another payment provider. Leave it at 0 if you use only Shopify Payments."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "profit-margin-calculator",
+    "roas-break-even-calculator",
+    "break-even-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

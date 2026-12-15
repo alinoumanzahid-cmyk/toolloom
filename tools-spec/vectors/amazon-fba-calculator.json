@@ -1,0 +1,269 @@
+{
+  "tool": "amazon-fba-calculator",
+  "cases": [
+    {
+      "name": "basic",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 29.99,
+        "itemCost": 8,
+        "referralPct": 15,
+        "fbaFee": 5.4,
+        "inbound": 0.5,
+        "storage": 0.1,
+        "adCost": 2,
+        "other": 0
+      },
+      "expected": {
+        "referral": 4.5,
+        "totalFees": 9.9,
+        "profit": 9.49,
+        "margin": 31.64,
+        "roi": 118.63,
+        "breakEvenPrice": 18.82
+      }
+    },
+    {
+      "name": "no item cost",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 29.99,
+        "itemCost": 0,
+        "referralPct": 15,
+        "fbaFee": 5.4,
+        "inbound": 0.5,
+        "storage": 0.1,
+        "adCost": 2,
+        "other": 0
+      },
+      "expected": {
+        "referral": 4.5,
+        "totalFees": 9.9,
+        "profit": 17.49,
+        "margin": 58.32,
+        "roi": null,
+        "breakEvenPrice": 9.41
+      }
+    },
+    {
+      "name": "loss",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 9.99,
+        "itemCost": 8,
+        "referralPct": 15,
+        "fbaFee": 5.4,
+        "inbound": 0.5,
+        "storage": 0.1,
+        "adCost": 2,
+        "other": 0
+      },
+      "expected": {
+        "referral": 1.5,
+        "totalFees": 6.9,
+        "profit": -7.51,
+        "margin": -75.18,
+        "roi": -93.88,
+        "breakEvenPrice": 18.82
+      }
+    },
+    {
+      "name": "100 percent referral",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 29.99,
+        "itemCost": 8,
+        "referralPct": 100,
+        "fbaFee": 5.4,
+        "inbound": 0.5,
+        "storage": 0.1,
+        "adCost": 2,
+        "other": 0
+      },
+      "expected": {
+        "referral": 29.99,
+        "totalFees": 35.39,
+        "profit": -16.0,
+        "margin": -53.35,
+        "roi": -200.0,
+        "breakEvenPrice": null
+      }
+    },
+    {
+      "name": "random 0",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 156.2,
+        "itemCost": 56.35,
+        "referralPct": 12,
+        "fbaFee": 5.06,
+        "inbound": 2.55,
+        "storage": 0.75,
+        "adCost": 2.43,
+        "other": 0.52
+      },
+      "expected": {
+        "referral": 18.74,
+        "totalFees": 23.8,
+        "profit": 69.8,
+        "margin": 44.69,
+        "roi": 123.87,
+        "breakEvenPrice": 76.89
+      }
+    },
+    {
+      "name": "random 1",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 19.41,
+        "itemCost": 16.88,
+        "referralPct": 8,
+        "fbaFee": 5.55,
+        "inbound": 2.11,
+        "storage": 0.07,
+        "adCost": 5.12,
+        "other": 0.61
+      },
+      "expected": {
+        "referral": 1.55,
+        "totalFees": 7.1,
+        "profit": -12.48,
+        "margin": -64.3,
+        "roi": -73.93,
+        "breakEvenPrice": 32.98
+      }
+    },
+    {
+      "name": "random 2",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 199.54,
+        "itemCost": 3.84,
+        "referralPct": 12,
+        "fbaFee": 11.96,
+        "inbound": 1.19,
+        "storage": 0.19,
+        "adCost": 9.13,
+        "other": 1.72
+      },
+      "expected": {
+        "referral": 23.94,
+        "totalFees": 35.9,
+        "profit": 147.57,
+        "margin": 73.96,
+        "roi": 3842.97,
+        "breakEvenPrice": 31.85
+      }
+    },
+    {
+      "name": "random 3",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 34.57,
+        "itemCost": 45.44,
+        "referralPct": 15,
+        "fbaFee": 4.26,
+        "inbound": 0.58,
+        "storage": 0.32,
+        "adCost": 9.58,
+        "other": 0.48
+      },
+      "expected": {
+        "referral": 5.19,
+        "totalFees": 9.45,
+        "profit": -31.28,
+        "margin": -90.48,
+        "roi": -68.84,
+        "breakEvenPrice": 71.36
+      }
+    },
+    {
+      "name": "random 4",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 124.44,
+        "itemCost": 40.08,
+        "referralPct": 8,
+        "fbaFee": 7.75,
+        "inbound": 1.75,
+        "storage": 0.66,
+        "adCost": 2.28,
+        "other": 1.11
+      },
+      "expected": {
+        "referral": 9.96,
+        "totalFees": 17.71,
+        "profit": 60.85,
+        "margin": 48.9,
+        "roi": 151.82,
+        "breakEvenPrice": 58.29
+      }
+    },
+    {
+      "name": "random 5",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 194.98,
+        "itemCost": 5.8,
+        "referralPct": 12,
+        "fbaFee": 10.04,
+        "inbound": 2.87,
+        "storage": 0.04,
+        "adCost": 5.05,
+        "other": 1.57
+      },
+      "expected": {
+        "referral": 23.4,
+        "totalFees": 33.44,
+        "profit": 146.21,
+        "margin": 74.99,
+        "roi": 2520.86,
+        "breakEvenPrice": 28.83
+      }
+    },
+    {
+      "name": "random 6",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 86.87,
+        "itemCost": 22.79,
+        "referralPct": 12,
+        "fbaFee": 9.69,
+        "inbound": 0.08,
+        "storage": 0.89,
+        "adCost": 1.61,
+        "other": 0.87
+      },
+      "expected": {
+        "referral": 10.42,
+        "totalFees": 20.11,
+        "profit": 40.52,
+        "margin": 46.64,
+        "roi": 177.8,
+        "breakEvenPrice": 40.83
+      }
+    },
+    {
+      "name": "random 7",
+      "input": {
+        "fn": "amazonProfit",
+        "price": 62.59,
+        "itemCost": 54.45,
+        "referralPct": 8,
+        "fbaFee": 2.83,
+        "inbound": 1.71,
+        "storage": 0.45,
+        "adCost": 0.82,
+        "other": 1.66
+      },
+      "expected": {
+        "referral": 5.01,
+        "totalFees": 7.84,
+        "profit": -4.34,
+        "margin": -6.93,
+        "roi": -7.97,
+        "breakEvenPrice": 67.3
+      }
+    }
+  ]
+}

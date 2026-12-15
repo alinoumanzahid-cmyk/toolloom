@@ -1,0 +1,58 @@
+{
+  "slug": "amazon-fba-calculator",
+  "name": "Amazon FBA Calculator",
+  "category": "calculators",
+  "title": "Amazon FBA Calculator - Profit and Break-Even Price",
+  "description": "Work out your profit, margin, ROI and break-even price on an Amazon FBA product. Enter your own referral and FBA fees. Free and private.",
+  "summary": "Enter your price, product cost and Amazon fees to see profit per unit, margin, ROI and the lowest price that breaks even.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter your selling price and what the product costs you.",
+    "Add shipping to Amazon, storage and advertising per unit.",
+    "Enter the referral percentage and FBA fee for your product.",
+    "Read your profit, margin, ROI and break-even price."
+  ],
+  "benefits": [
+    "Profit, margin and ROI per unit.",
+    "Break-even price including all costs.",
+    "Your own fees, so it stays accurate.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "A 29.99 product costing 8.00 with a 5.40 FBA fee: see the profit.",
+    "Check what price you need to stay profitable after ads."
+  ],
+  "faq": [
+    {
+      "q": "Where do I find the FBA fee?",
+      "a": "In Amazon's fee schedule or the revenue calculator in Seller Central. It depends on the size, weight and category of your product. This calculator does not guess it."
+    },
+    {
+      "q": "What is the referral fee?",
+      "a": "A percentage of the selling price that Amazon charges per sale. It depends on the category, so enter yours."
+    },
+    {
+      "q": "How is ROI worked out?",
+      "a": "Profit divided by the cost of the product, as a percentage."
+    },
+    {
+      "q": "How is the break-even price worked out?",
+      "a": "The price at which profit is zero after the referral percentage and all your costs."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "shopify-profit-calculator",
+    "profit-margin-calculator",
+    "roas-break-even-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

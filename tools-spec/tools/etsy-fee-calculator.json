@@ -1,0 +1,58 @@
+{
+  "slug": "etsy-fee-calculator",
+  "name": "Etsy Fee Calculator",
+  "category": "calculators",
+  "title": "Etsy Fee Calculator - Work Out Your Profit per Sale",
+  "description": "Work out Etsy fees and profit on a sale: listing, transaction, payment processing and Offsite Ads. Edit every rate. Free and private.",
+  "summary": "Enter your price, shipping and costs to see every Etsy fee and what you keep. All rates can be edited.",
+  "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the item price, shipping you charge and shipping you pay.",
+    "Enter what the item costs you to make or buy.",
+    "Check the fee rates and edit them to match your account.",
+    "Read your total fees, profit and margin."
+  ],
+  "benefits": [
+    "Shows each Etsy fee separately.",
+    "Includes Offsite Ads with the per-order cap.",
+    "Every rate is editable for your country.",
+    "Private: nothing is uploaded."
+  ],
+  "examples": [
+    "A 25.00 item with 4.50 shipping paid and 7.00 cost: see how much is left after fees.",
+    "Compare your profit with and without Offsite Ads."
+  ],
+  "faq": [
+    {
+      "q": "What fees does it include?",
+      "a": "The listing fee, the transaction fee on the item price plus shipping, payment processing (a percentage plus a fixed amount) and, if you set it, the Offsite Ads fee up to its per-order cap."
+    },
+    {
+      "q": "Are the fee rates up to date?",
+      "a": "The starting values were checked against the marketplace's own pages in December 2026, for US sellers. Fees change and differ by country, category and account, so check your current rates and edit the fields. Every rate can be changed."
+    },
+    {
+      "q": "Why is the listing fee counted per sale?",
+      "a": "A listing fee is paid once per listing, not per sale. This calculator counts one per sale to keep it simple; set it to 0 if you want to leave it out."
+    },
+    {
+      "q": "Does it include tax or currency conversion fees?",
+      "a": "No. Add them as extra costs if they apply to you."
+    },
+    {
+      "q": "Is my data uploaded?",
+      "a": "No. Everything is calculated in your browser."
+    }
+  ],
+  "related": [
+    "ebay-fee-calculator",
+    "profit-margin-calculator",
+    "break-even-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

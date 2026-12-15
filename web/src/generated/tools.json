@@ -58,6 +58,64 @@
     ]
   },
   {
+    "slug": "amazon-fba-calculator",
+    "name": "Amazon FBA Calculator",
+    "category": "calculators",
+    "title": "Amazon FBA Calculator - Profit and Break-Even Price",
+    "description": "Work out your profit, margin, ROI and break-even price on an Amazon FBA product. Enter your own referral and FBA fees. Free and private.",
+    "summary": "Enter your price, product cost and Amazon fees to see profit per unit, margin, ROI and the lowest price that breaks even.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter your selling price and what the product costs you.",
+      "Add shipping to Amazon, storage and advertising per unit.",
+      "Enter the referral percentage and FBA fee for your product.",
+      "Read your profit, margin, ROI and break-even price."
+    ],
+    "benefits": [
+      "Profit, margin and ROI per unit.",
+      "Break-even price including all costs.",
+      "Your own fees, so it stays accurate.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "A 29.99 product costing 8.00 with a 5.40 FBA fee: see the profit.",
+      "Check what price you need to stay profitable after ads."
+    ],
+    "faq": [
+      {
+        "q": "Where do I find the FBA fee?",
+        "a": "In Amazon's fee schedule or the revenue calculator in Seller Central. It depends on the size, weight and category of your product. This calculator does not guess it."
+      },
+      {
+        "q": "What is the referral fee?",
+        "a": "A percentage of the selling price that Amazon charges per sale. It depends on the category, so enter yours."
+      },
+      {
+        "q": "How is ROI worked out?",
+        "a": "Profit divided by the cost of the product, as a percentage."
+      },
+      {
+        "q": "How is the break-even price worked out?",
+        "a": "The price at which profit is zero after the referral percentage and all your costs."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "shopify-profit-calculator",
+      "profit-margin-calculator",
+      "roas-break-even-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "background-remover",
     "name": "Background Remover",
     "category": "images",
@@ -227,6 +285,64 @@
     "related": [
       "percentage-calculator",
       "age-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "break-even-calculator",
+    "name": "Break-Even Calculator",
+    "category": "calculators",
+    "title": "Break-Even Calculator - Units and Sales to Cover Costs",
+    "description": "Find how many units you must sell to break even, or to reach a profit goal, from fixed costs, price and variable cost. Free and private.",
+    "summary": "Enter your fixed costs, price and variable cost per unit to see how many units cover your costs, and how many reach a profit goal.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter your fixed costs for the period.",
+      "Enter your selling price and variable cost per unit.",
+      "Optionally enter the profit you want.",
+      "Read the units and sales you need."
+    ],
+    "benefits": [
+      "Break-even units and sales in one step.",
+      "Optional profit goal.",
+      "Shows contribution per unit and margin.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "5,000 fixed costs, 50 price, 30 variable cost: 250 units to break even.",
+      "Add a 2,000 profit goal to see the units needed."
+    ],
+    "faq": [
+      {
+        "q": "What are fixed and variable costs?",
+        "a": "Fixed costs stay the same however much you sell, such as rent. Variable costs rise with each unit, such as materials and shipping."
+      },
+      {
+        "q": "What is contribution per unit?",
+        "a": "The selling price minus the variable cost. Each sale contributes that much toward your fixed costs."
+      },
+      {
+        "q": "Why does it round up?",
+        "a": "You cannot sell part of a unit, so the answer is the first whole number of units at or above the break-even point."
+      },
+      {
+        "q": "What if the price is below the variable cost?",
+        "a": "Every sale loses money, so you can never break even. The tool tells you to raise the price or cut costs."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "roas-break-even-calculator",
+      "profit-margin-calculator",
+      "roi-calculator"
     ],
     "platforms": [
       "web",
@@ -769,6 +885,122 @@
     ]
   },
   {
+    "slug": "ebay-fee-calculator",
+    "name": "eBay Fee Calculator",
+    "category": "calculators",
+    "title": "eBay Fee Calculator - Final Value Fees and Profit",
+    "description": "Work out eBay final value fees, the per-order fee and your profit on a sale. Edit every rate for your category or Store. Free and private.",
+    "summary": "Enter your price, shipping and costs to see eBay's fees and your profit. Rates can be edited for your category.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the item price, shipping charged and any buyer sales tax.",
+      "Enter what the item cost you and the postage you pay.",
+      "Check the fee rates and edit them for your category.",
+      "Read the total fees, profit and margin."
+    ],
+    "benefits": [
+      "Final value fee with the higher-value tier.",
+      "Per-order fee for small and larger orders.",
+      "Optional Promoted Listings fee.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "A 40.00 item with 5.00 postage: see the fees and profit.",
+      "Add buyer sales tax to see how it raises the fee base."
+    ],
+    "faq": [
+      {
+        "q": "How is the final value fee worked out?",
+        "a": "As a percentage of the buyer's total, which includes shipping and sales tax, plus a per-order fee. A lower percentage applies to the part above a high threshold."
+      },
+      {
+        "q": "Are the fee rates up to date?",
+        "a": "The starting values were checked against the marketplace's own pages in December 2026, for US sellers. Fees change and differ by country, category and account, so check your current rates and edit the fields. Every rate can be changed."
+      },
+      {
+        "q": "Why do category rates differ?",
+        "a": "eBay charges different percentages for some categories and for Store subscribers. Look up yours and edit the percentage."
+      },
+      {
+        "q": "How is the ad fee worked out?",
+        "a": "As a percentage of the item price, which is an approximation. Leave it at 0 if you do not promote the listing."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "etsy-fee-calculator",
+      "profit-margin-calculator",
+      "roi-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "etsy-fee-calculator",
+    "name": "Etsy Fee Calculator",
+    "category": "calculators",
+    "title": "Etsy Fee Calculator - Work Out Your Profit per Sale",
+    "description": "Work out Etsy fees and profit on a sale: listing, transaction, payment processing and Offsite Ads. Edit every rate. Free and private.",
+    "summary": "Enter your price, shipping and costs to see every Etsy fee and what you keep. All rates can be edited.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the item price, shipping you charge and shipping you pay.",
+      "Enter what the item costs you to make or buy.",
+      "Check the fee rates and edit them to match your account.",
+      "Read your total fees, profit and margin."
+    ],
+    "benefits": [
+      "Shows each Etsy fee separately.",
+      "Includes Offsite Ads with the per-order cap.",
+      "Every rate is editable for your country.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "A 25.00 item with 4.50 shipping paid and 7.00 cost: see how much is left after fees.",
+      "Compare your profit with and without Offsite Ads."
+    ],
+    "faq": [
+      {
+        "q": "What fees does it include?",
+        "a": "The listing fee, the transaction fee on the item price plus shipping, payment processing (a percentage plus a fixed amount) and, if you set it, the Offsite Ads fee up to its per-order cap."
+      },
+      {
+        "q": "Are the fee rates up to date?",
+        "a": "The starting values were checked against the marketplace's own pages in December 2026, for US sellers. Fees change and differ by country, category and account, so check your current rates and edit the fields. Every rate can be changed."
+      },
+      {
+        "q": "Why is the listing fee counted per sale?",
+        "a": "A listing fee is paid once per listing, not per sale. This calculator counts one per sale to keep it simple; set it to 0 if you want to leave it out."
+      },
+      {
+        "q": "Does it include tax or currency conversion fees?",
+        "a": "No. Add them as extra costs if they apply to you."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "ebay-fee-calculator",
+      "profit-margin-calculator",
+      "break-even-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "find-and-replace",
     "name": "Find & Replace",
     "category": "text",
@@ -879,6 +1111,64 @@
     ],
     "related": [
       "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "gst-calculator",
+    "name": "GST Calculator",
+    "category": "calculators",
+    "title": "GST Calculator - Add or Remove GST, With CGST and SGST",
+    "description": "Add GST to a price or remove it from a total, with an optional CGST and SGST split. Use any rate. Free and private.",
+    "summary": "Add GST to a net price or remove it from a gross price, and optionally split the tax into CGST and SGST.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Add GST or Remove GST.",
+      "Enter the price and the GST rate.",
+      "Tick the split option if you need CGST and SGST.",
+      "Read the net price, GST and total."
+    ],
+    "benefits": [
+      "Works in both directions.",
+      "Optional CGST and SGST halves.",
+      "Any rate, with quick buttons.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "Add 18% GST to 1,000 to get 1,180.",
+      "Remove GST from 1,180 and split the tax into CGST and SGST."
+    ],
+    "faq": [
+      {
+        "q": "Which GST rate should I use?",
+        "a": "The rate that applies to your goods or services in your country. Rates change, so check the current ones. The buttons are only shortcuts."
+      },
+      {
+        "q": "What are CGST and SGST?",
+        "a": "In India, GST on sales within one state is split into a central part and a state part, which are normally equal. The split option divides the tax in two."
+      },
+      {
+        "q": "What if the tax is an odd number of paise or cents?",
+        "a": "The halves are rounded so that together they match the total tax exactly."
+      },
+      {
+        "q": "Can I use it outside India?",
+        "a": "Yes. Any country with GST, such as Australia, Canada or New Zealand, can use it without the split."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "vat-calculator",
+      "sales-tax-calculator",
+      "discount-calculator"
     ],
     "platforms": [
       "web",
@@ -2861,6 +3151,64 @@
     ]
   },
   {
+    "slug": "roas-break-even-calculator",
+    "name": "ROAS Break-Even Calculator",
+    "category": "calculators",
+    "title": "Break-Even ROAS Calculator - The ROAS You Need to Profit",
+    "description": "Find your break-even ROAS and the most you can pay per order in ads, from price, product cost, shipping and fees. Free and private.",
+    "summary": "Enter one order's price and costs to find the ROAS where ads break even, and the ROAS needed for a profit target.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the selling price and product cost.",
+      "Add shipping, fees and other costs per order.",
+      "Optionally enter the profit percentage you want after ads.",
+      "Read your break-even ROAS and highest cost per order."
+    ],
+    "benefits": [
+      "Break-even ROAS and break-even cost per order.",
+      "Target ROAS for the profit you want.",
+      "Counts fees and shipping, not just product cost.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "A 50.00 product costing 15.00 with 5.00 shipping: what ROAS pays for the ads?",
+      "See the ROAS you need to keep 10% profit."
+    ],
+    "faq": [
+      {
+        "q": "What is break-even ROAS?",
+        "a": "The return on ad spend at which the ads pay for themselves exactly. It equals the selling price divided by the profit per order before ads."
+      },
+      {
+        "q": "Why is it higher than 1?",
+        "a": "Only part of each sale is profit after costs. Revenue must be several times the ad spend to cover the costs as well as the ads."
+      },
+      {
+        "q": "What is the target ROAS?",
+        "a": "The ROAS that leaves you the profit percentage you entered after ads, measured on revenue."
+      },
+      {
+        "q": "Which costs should I include?",
+        "a": "Product cost, shipping, packaging, payment fees and anything else you pay per order, so the result is not too optimistic."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "roas-calculator",
+      "break-even-calculator",
+      "shopify-profit-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "roas-calculator",
     "name": "ROAS Calculator",
     "category": "calculators",
@@ -3028,6 +3376,180 @@
     "related": [
       "percentage-calculator",
       "currency-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "sales-tax-calculator",
+    "name": "Sales Tax Calculator",
+    "category": "calculators",
+    "title": "Sales Tax Calculator - Add or Remove Sales Tax",
+    "description": "Add sales tax to a price or find the price before tax from a total. Enter your combined state and local rate. Free and private.",
+    "summary": "Add sales tax to a price, or take it out of a total, using your own combined rate.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Add sales tax or Remove sales tax.",
+      "Enter the price and your sales tax rate.",
+      "Use a quick rate button if one fits.",
+      "Read the price, tax and total."
+    ],
+    "benefits": [
+      "Works in both directions.",
+      "Use your combined state and local rate.",
+      "Shows price, tax and total.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "Add 8.25% to a 19.99 item to see the total.",
+      "Find the price before tax from a receipt total."
+    ],
+    "faq": [
+      {
+        "q": "Which rate should I enter?",
+        "a": "Your combined rate: state plus county and city, if they apply. It varies by place and by product, so check your local rate."
+      },
+      {
+        "q": "How do I remove sales tax from a total?",
+        "a": "Divide the total by 1 plus the rate. The calculator does this when you choose Remove sales tax."
+      },
+      {
+        "q": "Does it handle several items?",
+        "a": "Enter the combined price of the items. Tax is calculated on that total."
+      },
+      {
+        "q": "Is the result rounded?",
+        "a": "Yes, to two decimal places."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "vat-calculator",
+      "gst-calculator",
+      "discount-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "shipping-cost-calculator",
+    "name": "Shipping Cost Calculator",
+    "category": "calculators",
+    "title": "Shipping Cost Calculator - Volumetric and Billed Weight",
+    "description": "Work out volumetric weight, the weight a carrier bills and your shipping cost from your own rate card. Metric or imperial. Free and private.",
+    "summary": "Enter parcel size, weight and your carrier's rates to see volumetric weight, billed weight and the shipping cost.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose centimetres and kilograms, or inches and pounds.",
+      "Enter the parcel length, width, height and weight.",
+      "Enter your carrier's divisor, rounding step and rates.",
+      "Read the weight used and the shipping cost."
+    ],
+    "benefits": [
+      "Volumetric (dimensional) weight worked out for you.",
+      "Uses the larger of actual and volumetric weight.",
+      "Rounds up the way carriers do.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "A 40 by 30 by 20 cm parcel weighing 3 kg is billed on its 4.8 kg volumetric weight.",
+      "Compare costs by changing the rate per kilogram."
+    ],
+    "faq": [
+      {
+        "q": "What is volumetric weight?",
+        "a": "A way for carriers to charge for bulky, light parcels: length times width times height divided by a divisor. Carriers bill the larger of the actual and volumetric weight."
+      },
+      {
+        "q": "Which divisor should I use?",
+        "a": "The one in your carrier's terms. 5000 (cm and kg) and 139 (inches and pounds) are common, but carriers differ."
+      },
+      {
+        "q": "Does it know real carrier prices?",
+        "a": "No. Carrier prices depend on distance, service and contract, so you enter the base fee and rate from your rate card. The calculator does the arithmetic."
+      },
+      {
+        "q": "What does Round weight up to do?",
+        "a": "Many carriers bill in steps such as 0.5 kg. The weight is rounded up to the next step. Use 0 to switch it off."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "fuel-cost-calculator",
+      "profit-margin-calculator",
+      "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "shopify-profit-calculator",
+    "name": "Shopify Profit Calculator",
+    "category": "calculators",
+    "title": "Shopify Profit Calculator - Profit per Order and Month",
+    "description": "Work out profit per Shopify order after card fees, shipping, ads, packaging and your plan cost. Edit all rates. Free and private.",
+    "summary": "Enter one typical order to see your profit per order, margin and profit per month after Shopify's fees and your costs.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the product price, any discount and the shipping you charge and pay.",
+      "Enter product cost, packaging and ad cost per order.",
+      "Check the card rate and plan price, then enter your orders per month.",
+      "Read profit per order, margin and per month."
+    ],
+    "benefits": [
+      "Includes card fees, plan cost and ads.",
+      "Handles discounts and shipping charged.",
+      "Profit per month as well as per order.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "A 49.00 product with a 20% discount: see what is left.",
+      "Check whether a bigger plan pays off at your order volume."
+    ],
+    "faq": [
+      {
+        "q": "What card rate should I use?",
+        "a": "The rate for your plan and country, shown in your Shopify settings and on Shopify's pricing page. 2.9% + 0.30 is only a US example."
+      },
+      {
+        "q": "Are the fee rates up to date?",
+        "a": "The starting values were checked against the marketplace's own pages in December 2026, for US sellers. Fees change and differ by country, category and account, so check your current rates and edit the fields. Every rate can be changed."
+      },
+      {
+        "q": "Why is the plan cost shared across orders?",
+        "a": "Your monthly plan price is a fixed cost, so the calculator divides it by your orders per month to show its effect on each order."
+      },
+      {
+        "q": "What is the third-party fee?",
+        "a": "An extra percentage Shopify can charge when you use another payment provider. Leave it at 0 if you use only Shopify Payments."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "profit-margin-calculator",
+      "roas-break-even-calculator",
+      "break-even-calculator"
     ],
     "platforms": [
       "web",
@@ -3558,6 +4080,64 @@
       "random-number-generator",
       "password-generator",
       "base64-encoder-decoder"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "vat-calculator",
+    "name": "VAT Calculator",
+    "category": "calculators",
+    "title": "VAT Calculator - Add or Remove VAT from a Price",
+    "description": "Add VAT to a price or remove VAT from a price that already includes it. Use any rate. See net, VAT and gross amounts. Free and private.",
+    "summary": "Add VAT to a net price, or take VAT out of a gross price, and see the net, VAT and total amounts.",
+    "privacy": "🔒 Your numbers stay in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Add VAT or Remove VAT.",
+      "Enter the price and the VAT rate.",
+      "Use a quick rate button if one fits.",
+      "Read the net, VAT and gross amounts."
+    ],
+    "benefits": [
+      "Works in both directions.",
+      "Any rate, with quick buttons.",
+      "Shows net, VAT and gross.",
+      "Private: nothing is uploaded."
+    ],
+    "examples": [
+      "Add 20% VAT to 100.00 to get 120.00.",
+      "Remove 20% VAT from 120.00 to find the 100.00 net price."
+    ],
+    "faq": [
+      {
+        "q": "How do I remove VAT from a price?",
+        "a": "Divide the price by 1 plus the rate. For 20%, divide by 1.2. The calculator does this when you choose Remove VAT."
+      },
+      {
+        "q": "Which VAT rate should I use?",
+        "a": "The rate that applies to your country and product, which varies and changes. The quick buttons are only shortcuts."
+      },
+      {
+        "q": "Is the result rounded?",
+        "a": "Yes, to two decimal places, as on an invoice."
+      },
+      {
+        "q": "Can I use it for other taxes?",
+        "a": "Yes. It works for any percentage tax, but there are separate pages for sales tax and GST."
+      },
+      {
+        "q": "Is my data uploaded?",
+        "a": "No. Everything is calculated in your browser."
+      }
+    ],
+    "related": [
+      "sales-tax-calculator",
+      "gst-calculator",
+      "discount-calculator"
     ],
     "platforms": [
       "web",
