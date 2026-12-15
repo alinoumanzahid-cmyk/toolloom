@@ -1,0 +1,179 @@
+{
+  "tool": "loan-emi-calculator",
+  "cases": [
+    {
+      "name": "loan 100000 at 6% for 360 months",
+      "input": {
+        "fn": "loan",
+        "principal": 100000,
+        "annualRate": 6,
+        "months": 360
+      },
+      "expected": {
+        "monthly": 599.55,
+        "totalPayment": 215838.45,
+        "totalInterest": 115838.45,
+        "rows": 360,
+        "first": {
+          "month": 1,
+          "payment": 599.55,
+          "interest": 500.0,
+          "principal": 99.55,
+          "balance": 99900.45
+        },
+        "last": {
+          "month": 360,
+          "payment": 600.0,
+          "interest": 2.99,
+          "principal": 597.01,
+          "balance": 0.0
+        }
+      }
+    },
+    {
+      "name": "loan 20000 at 7.5% for 60 months",
+      "input": {
+        "fn": "loan",
+        "principal": 20000,
+        "annualRate": 7.5,
+        "months": 60
+      },
+      "expected": {
+        "monthly": 400.76,
+        "totalPayment": 24045.51,
+        "totalInterest": 4045.51,
+        "rows": 60,
+        "first": {
+          "month": 1,
+          "payment": 400.76,
+          "interest": 125.0,
+          "principal": 275.76,
+          "balance": 19724.24
+        },
+        "last": {
+          "month": 60,
+          "payment": 400.67,
+          "interest": 2.49,
+          "principal": 398.18,
+          "balance": 0.0
+        }
+      }
+    },
+    {
+      "name": "loan 12000 at 0% for 12 months",
+      "input": {
+        "fn": "loan",
+        "principal": 12000,
+        "annualRate": 0,
+        "months": 12
+      },
+      "expected": {
+        "monthly": 1000.0,
+        "totalPayment": 12000.0,
+        "totalInterest": 0.0,
+        "rows": 12,
+        "first": {
+          "month": 1,
+          "payment": 1000.0,
+          "interest": 0.0,
+          "principal": 1000.0,
+          "balance": 11000.0
+        },
+        "last": {
+          "month": 12,
+          "payment": 1000.0,
+          "interest": 0.0,
+          "principal": 1000.0,
+          "balance": 0.0
+        }
+      }
+    },
+    {
+      "name": "loan 5000 at 12% for 12 months",
+      "input": {
+        "fn": "loan",
+        "principal": 5000,
+        "annualRate": 12,
+        "months": 12
+      },
+      "expected": {
+        "monthly": 444.24,
+        "totalPayment": 5330.93,
+        "totalInterest": 330.93,
+        "rows": 12,
+        "first": {
+          "month": 1,
+          "payment": 444.24,
+          "interest": 50.0,
+          "principal": 394.24,
+          "balance": 4605.76
+        },
+        "last": {
+          "month": 12,
+          "payment": 444.29,
+          "interest": 4.4,
+          "principal": 439.89,
+          "balance": 0.0
+        }
+      }
+    },
+    {
+      "name": "loan 250000 at 4.25% for 240 months",
+      "input": {
+        "fn": "loan",
+        "principal": 250000,
+        "annualRate": 4.25,
+        "months": 240
+      },
+      "expected": {
+        "monthly": 1548.09,
+        "totalPayment": 371540.19,
+        "totalInterest": 121540.19,
+        "rows": 240,
+        "first": {
+          "month": 1,
+          "payment": 1548.09,
+          "interest": 885.42,
+          "principal": 662.67,
+          "balance": 249337.33
+        },
+        "last": {
+          "month": 240,
+          "payment": 1546.68,
+          "interest": 5.46,
+          "principal": 1541.22,
+          "balance": 0.0
+        }
+      }
+    },
+    {
+      "name": "loan 1000 at 5% for 1 months",
+      "input": {
+        "fn": "loan",
+        "principal": 1000,
+        "annualRate": 5,
+        "months": 1
+      },
+      "expected": {
+        "monthly": 1004.17,
+        "totalPayment": 1004.17,
+        "totalInterest": 4.17,
+        "rows": 1,
+        "first": {
+          "month": 1,
+          "payment": 1004.17,
+          "interest": 4.17,
+          "principal": 1000,
+          "balance": 0.0
+        },
+        "last": {
+          "month": 1,
+          "payment": 1004.17,
+          "interest": 4.17,
+          "principal": 1000,
+          "balance": 0.0
+        }
+      }
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 # Tool roadmap: 24 tools in 8 batches of 3
 
-Built so far (5): Image Compressor, Image Resizer, Image Converter, Percentage Calculator, Word Counter.
+Built so far (8): Image Compressor, Image Resizer, Image Converter, Percentage Calculator, Word Counter, Age Calculator, Discount Calculator, Loan EMI Calculator (batch 1 done).
 
 Order is by search demand, ease and monetisation. Each batch is finished only when: spec + shared test vectors, unit tests, browser tests, lint, typecheck and build all pass, docs updated, pushed.
 
 | Batch | Tools | Notes |
 |-------|-------|-------|
-| 1 | Age Calculator, Discount Calculator, Loan EMI Calculator | Pure maths, high demand |
+| 1 | Age Calculator, Discount Calculator, Loan EMI Calculator | DONE. Pure maths, high demand |
 | 2 | Unit Converter, Case Converter, Password Generator | Password uses the browser's secure random generator |
 | 3 | Date Difference Calculator, Character Counter, Profit Calculator | Character Counter gets its own purpose (limits for X posts, SMS, meta descriptions) to avoid duplicating Word Counter |
 | 4 | ROI Calculator, Fuel Cost Calculator, Storage Calculator | Easy |

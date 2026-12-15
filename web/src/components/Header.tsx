@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { SITE_NAME } from '@/lib/site';
-import { publishedTools } from '@/lib/tools';
 
 export function Header() {
   return (
@@ -12,11 +11,8 @@ export function Header() {
         </Link>
         <nav aria-label="Main">
           <ul className="nav-list">
-            {publishedTools().map((t) => (
-              <li key={t.slug}>
-                <Link href={`/${t.slug}`}>{t.name}</Link>
-              </li>
-            ))}
+            <li><Link href="/#all-tools">All tools</Link></li>
+            <li><Link href="/about">About</Link></li>
           </ul>
         </nav>
       </div>

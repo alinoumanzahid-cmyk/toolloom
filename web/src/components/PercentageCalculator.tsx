@@ -1,23 +1,12 @@
 'use client';
 
 import { useState } from 'react';
+import { Card, Field, num } from './CalcParts';
 import { applyPercent, formatResult, percentChange, percentOf, whatPercent } from '@/lib/calc/percentage';
 
-const num = (s: string): number | null => (s.trim() === '' || !Number.isFinite(Number(s)) ? null : Number(s));
-
-function Field({ label, value, onChange }: { label: string; value: string; onChange: (v: string) => void }) {
+function ResultCard({ title, result, unit, error, children }: { title: string; result: string; unit?: string; error?: string; children: React.ReactNode }) {
   return (
-    <label className="field">
-      <span>{label}</span>
-      <input type="number" step="any" inputMode="decimal" value={value} onChange={(e) => onChange(e.target.value)} />
-    </label>
-  );
-}
-
-function Card({ title, result, unit, error, children }: { title: string; result: string; unit?: string; error?: string; children: React.ReactNode }) {
-  return (
-    <section className="calc-card" aria-label={title}>
-      <h2>{title}</h2>
+    <Card title={title}>
       <div className="controls">{children}</div>
       {error ? (
         <p className="error" role="status">{error}</p>
@@ -26,7 +15,7 @@ function Card({ title, result, unit, error, children }: { title: string; result:
           {result ? <><strong>{result}</strong>{unit}</> : <span className="muted">Enter both numbers</span>}
         </p>
       )}
-    </section>
+    </Card>
   );
 }
 
@@ -45,19 +34,19 @@ export function PercentageCalculator() {
 
   return (
     <div className="calc-grid">
-      <Card title="What is X% of Y?" result={r1}>
+      <ResultCard title="What is X% of Y?" result={r1}>
         <Field label="Percent (%)" value={a1} onChange={setA1} />
         <Field label="Of the number" value={b1} onChange={setB1} />
-      </Card>
-      <Card title="X is what percent of Y?" result={p2 === null ? '' : formatResult(p2)} unit="%" error={n2 !== null && m2 !== null && m2 === 0 ? 'Cannot divide by zero.' : undefined}>
+      </ResultCard>
+      <ResultCard title="X is what percent of Y?" result={p2 === null ? '' : formatResult(p2)} unit="%" error={n2 !== null && m2 !== null && m2 === 0 ? 'Cannot divide by zero.' : undefined}>
         <Field label="Number (X)" value={a2} onChange={setA2} />
         <Field label="Total (Y)" value={b2} onChange={setB2} />
-      </Card>
-      <Card title="Percentage change from X to Y" result={p3 === null ? '' : `${p3 > 0 ? '+' : ''}${formatResult(p3)}`} unit="%" error={n3 === 0 && m3 !== null ? 'A change from zero cannot be shown as a percentage.' : undefined}>
+      </ResultCard>
+      <ResultCard title="Percentage change from X to Y" result={p3 === null ? '' : `${p3 > 0 ? '+' : ''}${formatResult(p3)}`} unit="%" error={n3 === 0 && m3 !== null ? 'A change from zero cannot be shown as a percentage.' : undefined}>
         <Field label="Old value (X)" value={a3} onChange={setA3} />
         <Field label="New value (Y)" value={b3} onChange={setB3} />
-      </Card>
-      <Card title="Increase or decrease a number by a percent" result={r4}>
+      </ResultCard>
+      <ResultCard title="Increase or decrease a number by a percent" result={r4}>
         <Field label="Percent (%)" value={a4} onChange={setA4} />
         <Field label="Number" value={b4} onChange={setB4} />
         <label className="field">
@@ -67,7 +56,7 @@ export function PercentageCalculator() {
             <option value="decrease">Decrease</option>
           </select>
         </label>
-      </Card>
+      </ResultCard>
     </div>
   );
 }

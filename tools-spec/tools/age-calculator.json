@@ -1,0 +1,58 @@
+{
+  "slug": "age-calculator",
+  "name": "Age Calculator",
+  "category": "dates",
+  "title": "Age Calculator - Find Your Exact Age in Years and Days",
+  "description": "Calculate exact age in years, months and days from a date of birth, with total days lived and a countdown to the next birthday. Free and private.",
+  "summary": "Enter a date of birth to see an exact age, how many days you have lived and when the next birthday is.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the date of birth in the first box.",
+    "Leave the second box empty to calculate the age as of today, or pick another date to find the age on that day.",
+    "Read the exact age in years, months and days, plus the totals in months, weeks and days.",
+    "Check the next birthday: the date, the age being reached and the days remaining."
+  ],
+  "benefits": [
+    "Exact age, not just the year: years, months and days.",
+    "Works for any past date, and for any date you choose to measure the age at, such as a future event or a school cut-off.",
+    "Handles leap years and 29 February birthdays sensibly.",
+    "Private: the date you enter never leaves your browser."
+  ],
+  "examples": [
+    "Born on 15 January 2000? On 15 December 2026 the exact age is 26 years, 11 months and 0 days.",
+    "Planning a school or sports entry? Set the second date to the cut-off day to see the age on that date."
+  ],
+  "faq": [
+    {
+      "q": "How is age calculated exactly?",
+      "a": "The calculator counts whole years and months from the birth date, then the remaining days. When the birth day does not exist in a month, such as the 31st in a 30-day month, it uses the last day of that month."
+    },
+    {
+      "q": "What happens if I was born on 29 February?",
+      "a": "In years without a 29 February, the birthday is treated as 28 February. The calculator uses the same rule for the next-birthday countdown."
+    },
+    {
+      "q": "Can I find an age on a past or future date?",
+      "a": "Yes. Fill in the second date to measure the age on that day instead of today."
+    },
+    {
+      "q": "Why do total months and total days differ from my age in years?",
+      "a": "Totals count everything since birth in one unit, so they are much larger than the years, months and days breakdown."
+    },
+    {
+      "q": "Is my date of birth stored anywhere?",
+      "a": "No. The calculation happens in your browser and nothing is sent to us."
+    },
+    {
+      "q": "Does it work for dates before 1970 or 1900?",
+      "a": "Yes. It uses plain calendar dates, so older birth dates work as well."
+    }
+  ],
+  "related": [],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

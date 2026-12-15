@@ -4,12 +4,17 @@ import { fileURLToPath } from 'node:url';
 import { formatBytes, savedPercent, outputName } from '@/lib/image/format';
 import { convertNote, formatLabel } from '@/lib/image/convert';
 import { applyPercent, percentChange, percentOf, whatPercent } from '@/lib/calc/percentage';
+import { ageBetween, daysBetween, nextBirthday, parseDate, type YMD } from '@/lib/dates/age';
+import { discount, findDiscountPercent } from '@/lib/finance/discount';
+import { loan } from '@/lib/finance/loan';
 import { countText } from '@/lib/text/count';
 import { computeDimensions, validateOutput, fitWithin } from '@/lib/image/resize-math';
 
 type Case = { name: string; input: Record<string, unknown>; expected: Record<string, unknown> };
 const load = (slug: string): Case[] =>
   JSON.parse(readFileSync(fileURLToPath(new URL(`../../tools-spec/vectors/${slug}.json`, import.meta.url)), 'utf8')).cases;
+
+const D = (s: unknown): YMD => parseDate(s as string)!;
 
 function run(c: Case) {
   const i = c.input as {
@@ -29,12 +34,21 @@ function run(c: Case) {
     case 'percentChange': return { result: percentChange(c.input.from as number, c.input.to as number) };
     case 'applyPercent': return { result: applyPercent(c.input.value as number, c.input.percent as number, c.input.direction as 'increase' | 'decrease') };
     case 'countText': return countText(c.input.text as string);
+    case 'ageBetween': return ageBetween(D(c.input.birth), D(c.input.on));
+    case 'nextBirthday': return nextBirthday(D(c.input.birth), D(c.input.on));
+    case 'daysBetween': return { days: daysBetween(D(c.input.from), D(c.input.to)) };
+    case 'discount': return discount(c.input.price as number, c.input.percent as number, c.input.extraPercent as number, c.input.taxPercent as number);
+    case 'findDiscountPercent': return { percent: findDiscountPercent(c.input.original as number, c.input.sale as number) };
+    case 'loan': {
+      const l = loan(c.input.principal as number, c.input.annualRate as number, c.input.months as number);
+      return { monthly: l.monthly, totalPayment: l.totalPayment, totalInterest: l.totalInterest, rows: l.rows.length, first: l.rows[0], last: l.rows[l.rows.length - 1] };
+    }
     case 'validateOutput': return { ok: validateOutput(i.width, i.height).ok };
     default: throw new Error(`unknown fn ${i.fn}`);
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

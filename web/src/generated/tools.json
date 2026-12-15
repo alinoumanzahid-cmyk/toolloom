@@ -1,5 +1,122 @@
 [
   {
+    "slug": "age-calculator",
+    "name": "Age Calculator",
+    "category": "dates",
+    "title": "Age Calculator - Find Your Exact Age in Years and Days",
+    "description": "Calculate exact age in years, months and days from a date of birth, with total days lived and a countdown to the next birthday. Free and private.",
+    "summary": "Enter a date of birth to see an exact age, how many days you have lived and when the next birthday is.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the date of birth in the first box.",
+      "Leave the second box empty to calculate the age as of today, or pick another date to find the age on that day.",
+      "Read the exact age in years, months and days, plus the totals in months, weeks and days.",
+      "Check the next birthday: the date, the age being reached and the days remaining."
+    ],
+    "benefits": [
+      "Exact age, not just the year: years, months and days.",
+      "Works for any past date, and for any date you choose to measure the age at, such as a future event or a school cut-off.",
+      "Handles leap years and 29 February birthdays sensibly.",
+      "Private: the date you enter never leaves your browser."
+    ],
+    "examples": [
+      "Born on 15 January 2000? On 15 December 2026 the exact age is 26 years, 11 months and 0 days.",
+      "Planning a school or sports entry? Set the second date to the cut-off day to see the age on that date."
+    ],
+    "faq": [
+      {
+        "q": "How is age calculated exactly?",
+        "a": "The calculator counts whole years and months from the birth date, then the remaining days. When the birth day does not exist in a month, such as the 31st in a 30-day month, it uses the last day of that month."
+      },
+      {
+        "q": "What happens if I was born on 29 February?",
+        "a": "In years without a 29 February, the birthday is treated as 28 February. The calculator uses the same rule for the next-birthday countdown."
+      },
+      {
+        "q": "Can I find an age on a past or future date?",
+        "a": "Yes. Fill in the second date to measure the age on that day instead of today."
+      },
+      {
+        "q": "Why do total months and total days differ from my age in years?",
+        "a": "Totals count everything since birth in one unit, so they are much larger than the years, months and days breakdown."
+      },
+      {
+        "q": "Is my date of birth stored anywhere?",
+        "a": "No. The calculation happens in your browser and nothing is sent to us."
+      },
+      {
+        "q": "Does it work for dates before 1970 or 1900?",
+        "a": "Yes. It uses plain calendar dates, so older birth dates work as well."
+      }
+    ],
+    "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "discount-calculator",
+    "name": "Discount Calculator",
+    "category": "calculators",
+    "title": "Discount Calculator - Sale Price and Savings",
+    "description": "Work out the sale price, the amount you save and the total with tax after a percentage discount, or find the discount percent from two prices.",
+    "summary": "See what an item costs after a discount, including a second discount and sales tax, or work out the discount from two prices.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the original price and the discount percent.",
+      "Optionally add a second discount, for example an extra coupon, and a sales tax or VAT percent.",
+      "Read the sale price, the amount saved, the tax and the final total.",
+      "To compare two prices instead, use the second calculator: enter the original and sale prices to get the discount percent."
+    ],
+    "benefits": [
+      "Shows the final price, the saving and the effective discount in one go.",
+      "Stacks two discounts correctly: the second percent applies to the already reduced price.",
+      "Adds sales tax or VAT after the discount, as most shops do.",
+      "Works in any currency, and nothing you type leaves your browser."
+    ],
+    "examples": [
+      "A 200 item with 25% off costs 150 and saves 50.",
+      "A 200 item with 25% off and an extra 10% coupon costs 135. That is 32.5% off in total, not 35%.",
+      "A coat reduced from 80 to 60 is a 25% discount."
+    ],
+    "faq": [
+      {
+        "q": "How do I calculate a discount?",
+        "a": "Multiply the price by the discount percent and divide by 100 to get the saving, then subtract it from the price. For 25% off 200, the saving is 50 and the new price is 150."
+      },
+      {
+        "q": "Why is 20% off plus 10% off not 30% off?",
+        "a": "The second discount applies to the reduced price, not the original. 20% then 10% off 100 gives 100 x 0.8 x 0.9 = 72, which is 28% off."
+      },
+      {
+        "q": "Is tax added before or after the discount?",
+        "a": "In most places tax is charged on the discounted price. The calculator applies the tax percent after the discount."
+      },
+      {
+        "q": "How do I find the discount percent from two prices?",
+        "a": "Subtract the sale price from the original, divide by the original and multiply by 100. The second calculator does this for you."
+      },
+      {
+        "q": "What if the sale price is higher than the original?",
+        "a": "The result shows a negative discount, which means the price went up."
+      },
+      {
+        "q": "How are amounts rounded?",
+        "a": "Money is rounded to two decimal places at each step, so the numbers on the screen add up."
+      }
+    ],
+    "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "image-compressor",
     "name": "Image Compressor",
     "category": "images",
@@ -181,6 +298,64 @@
       "ios"
     ],
     "privacy": "🔒 Your images stay on your device. Nothing is uploaded."
+  },
+  {
+    "slug": "loan-emi-calculator",
+    "name": "Loan EMI Calculator",
+    "category": "calculators",
+    "title": "Loan EMI Calculator - Monthly Payment and Interest",
+    "description": "Calculate your monthly loan payment (EMI), total interest and full repayment schedule for any loan amount, interest rate and term. Free and private.",
+    "summary": "Enter a loan amount, interest rate and term to see the monthly payment, the total interest and a payment-by-payment schedule.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the loan amount.",
+      "Enter the yearly interest rate as a percent.",
+      "Enter the loan term and choose years or months.",
+      "Read the monthly payment, total interest and total repaid, and open the schedule to see each payment split into interest and principal."
+    ],
+    "benefits": [
+      "Shows the monthly payment (EMI) and what the loan really costs in interest.",
+      "Full repayment schedule, with a yearly summary and every monthly payment.",
+      "Compare terms and rates quickly by changing one number.",
+      "Works in any currency, and your figures never leave your browser."
+    ],
+    "examples": [
+      "A 100,000 loan at 6% for 30 years has a monthly payment of 599.55 and costs about 115,838 in interest over the term.",
+      "The same 100,000 at 6% over 15 years costs 843.86 a month but about 51,900 in interest."
+    ],
+    "faq": [
+      {
+        "q": "What is an EMI?",
+        "a": "EMI stands for equated monthly instalment: the fixed amount you pay each month to repay a loan with interest over its term."
+      },
+      {
+        "q": "What formula does the calculator use?",
+        "a": "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), where P is the loan amount, r is the monthly rate (the yearly rate divided by 12) and n is the number of monthly payments."
+      },
+      {
+        "q": "Why does a longer term cost more in total?",
+        "a": "A smaller monthly payment is spread over more months, and interest is charged on the balance for longer, so total interest rises."
+      },
+      {
+        "q": "What if the interest rate is 0%?",
+        "a": "The payment is simply the loan amount divided by the number of months."
+      },
+      {
+        "q": "Will my lender's figure match exactly?",
+        "a": "It may differ slightly. Lenders can use different day-count rules, fees, rounding or payment dates. Treat the result as an estimate and check with your lender. This is not financial advice."
+      },
+      {
+        "q": "Does it include fees, insurance or taxes?",
+        "a": "No. It covers principal and interest only."
+      }
+    ],
+    "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
   },
   {
     "slug": "percentage-calculator",

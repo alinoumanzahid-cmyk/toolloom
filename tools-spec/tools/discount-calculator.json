@@ -1,0 +1,59 @@
+{
+  "slug": "discount-calculator",
+  "name": "Discount Calculator",
+  "category": "calculators",
+  "title": "Discount Calculator - Sale Price and Savings",
+  "description": "Work out the sale price, the amount you save and the total with tax after a percentage discount, or find the discount percent from two prices.",
+  "summary": "See what an item costs after a discount, including a second discount and sales tax, or work out the discount from two prices.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the original price and the discount percent.",
+    "Optionally add a second discount, for example an extra coupon, and a sales tax or VAT percent.",
+    "Read the sale price, the amount saved, the tax and the final total.",
+    "To compare two prices instead, use the second calculator: enter the original and sale prices to get the discount percent."
+  ],
+  "benefits": [
+    "Shows the final price, the saving and the effective discount in one go.",
+    "Stacks two discounts correctly: the second percent applies to the already reduced price.",
+    "Adds sales tax or VAT after the discount, as most shops do.",
+    "Works in any currency, and nothing you type leaves your browser."
+  ],
+  "examples": [
+    "A 200 item with 25% off costs 150 and saves 50.",
+    "A 200 item with 25% off and an extra 10% coupon costs 135. That is 32.5% off in total, not 35%.",
+    "A coat reduced from 80 to 60 is a 25% discount."
+  ],
+  "faq": [
+    {
+      "q": "How do I calculate a discount?",
+      "a": "Multiply the price by the discount percent and divide by 100 to get the saving, then subtract it from the price. For 25% off 200, the saving is 50 and the new price is 150."
+    },
+    {
+      "q": "Why is 20% off plus 10% off not 30% off?",
+      "a": "The second discount applies to the reduced price, not the original. 20% then 10% off 100 gives 100 x 0.8 x 0.9 = 72, which is 28% off."
+    },
+    {
+      "q": "Is tax added before or after the discount?",
+      "a": "In most places tax is charged on the discounted price. The calculator applies the tax percent after the discount."
+    },
+    {
+      "q": "How do I find the discount percent from two prices?",
+      "a": "Subtract the sale price from the original, divide by the original and multiply by 100. The second calculator does this for you."
+    },
+    {
+      "q": "What if the sale price is higher than the original?",
+      "a": "The result shows a negative discount, which means the price went up."
+    },
+    {
+      "q": "How are amounts rounded?",
+      "a": "Money is rounded to two decimal places at each step, so the numbers on the screen add up."
+    }
+  ],
+  "related": [],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

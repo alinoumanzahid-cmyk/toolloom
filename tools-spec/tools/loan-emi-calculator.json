@@ -1,0 +1,58 @@
+{
+  "slug": "loan-emi-calculator",
+  "name": "Loan EMI Calculator",
+  "category": "calculators",
+  "title": "Loan EMI Calculator - Monthly Payment and Interest",
+  "description": "Calculate your monthly loan payment (EMI), total interest and full repayment schedule for any loan amount, interest rate and term. Free and private.",
+  "summary": "Enter a loan amount, interest rate and term to see the monthly payment, the total interest and a payment-by-payment schedule.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the loan amount.",
+    "Enter the yearly interest rate as a percent.",
+    "Enter the loan term and choose years or months.",
+    "Read the monthly payment, total interest and total repaid, and open the schedule to see each payment split into interest and principal."
+  ],
+  "benefits": [
+    "Shows the monthly payment (EMI) and what the loan really costs in interest.",
+    "Full repayment schedule, with a yearly summary and every monthly payment.",
+    "Compare terms and rates quickly by changing one number.",
+    "Works in any currency, and your figures never leave your browser."
+  ],
+  "examples": [
+    "A 100,000 loan at 6% for 30 years has a monthly payment of 599.55 and costs about 115,838 in interest over the term.",
+    "The same 100,000 at 6% over 15 years costs 843.86 a month but about 51,900 in interest."
+  ],
+  "faq": [
+    {
+      "q": "What is an EMI?",
+      "a": "EMI stands for equated monthly instalment: the fixed amount you pay each month to repay a loan with interest over its term."
+    },
+    {
+      "q": "What formula does the calculator use?",
+      "a": "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), where P is the loan amount, r is the monthly rate (the yearly rate divided by 12) and n is the number of monthly payments."
+    },
+    {
+      "q": "Why does a longer term cost more in total?",
+      "a": "A smaller monthly payment is spread over more months, and interest is charged on the balance for longer, so total interest rises."
+    },
+    {
+      "q": "What if the interest rate is 0%?",
+      "a": "The payment is simply the loan amount divided by the number of months."
+    },
+    {
+      "q": "Will my lender's figure match exactly?",
+      "a": "It may differ slightly. Lenders can use different day-count rules, fees, rounding or payment dates. Treat the result as an estimate and check with your lender. This is not financial advice."
+    },
+    {
+      "q": "Does it include fees, insurance or taxes?",
+      "a": "No. It covers principal and interest only."
+    }
+  ],
+  "related": [],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "tool": "age-calculator",
+  "cases": [
+    {
+      "name": "age 2000-01-15 on 2026-12-15",
+      "input": {
+        "fn": "ageBetween",
+        "birth": "2000-01-15",
+        "on": "2026-12-15"
+      },
+      "expected": {
+        "years": 26,
+        "months": 11,
+        "days": 0,
+        "totalDays": 9831,
+        "totalWeeks": 1404,
+        "totalMonths": 323
+      }
+    },
+    {
+      "name": "age 1990-05-20 on 2026-05-19",
+      "input": {
+        "fn": "ageBetween",
+        "birth": "1990-05-20",
+        "on": "2026-05-19"
+      },
+      "expected": {
+        "years": 35,
+        "months": 11,
+        "days": 29,
+        "totalDays": 13148,
+        "totalWeeks": 1878,
+        "totalMonths": 431
+      }
+    },
+    {
+      "name": "age 2000-02-29 on 2026-03-01",
+      "input": {
+        "fn": "ageBetween",
+        "birth": "2000-02-29",
+        "on": "2026-03-01"
+      },
+      "expected": {
+        "years": 26,
+        "months": 0,
+        "days": 1,
+        "totalDays": 9497,
+        "totalWeeks": 1356,
+        "totalMonths": 312
+      }
+    },
+    {
+      "name": "age 2000-02-29 on 2025-02-28",
+      "input": {
+        "fn": "ageBetween",
+        "birth": "2000-02-29",
+        "on": "2025-02-28"
+      },
+      "expected": {
+        "years": 25,
+        "months": 0,
+        "days": 0,
+        "totalDays": 9131,
+        "totalWeeks": 1304,
+        "totalMonths": 300
+      }
+    },
+    {
+      "name": "age 2001-01-31 on 2001-03-01",
+      "input": {
+        "fn": "ageBetween",
+        "birth": "2001-01-31",
+        "on": "2001-03-01"
+      },
+      "expected": {
+        "years": 0,
+        "months": 1,
+        "days": 1,
+        "totalDays": 29,
+        "totalWeeks": 4,
+        "totalMonths": 1
+      }
+    },
+    {
+      "name": "age 2020-06-01 on 2020-06-01",
+      "input": {
+        "fn": "ageBetween",
+        "birth": "2020-06-01",
+        "on": "2020-06-01"
+      },
+      "expected": {
+        "years": 0,
+        "months": 0,
+        "days": 0,
+        "totalDays": 0,
+        "totalWeeks": 0,
+        "totalMonths": 0
+      }
+    },
+    {
+      "name": "age 1985-12-31 on 2026-01-01",
+      "input": {
+        "fn": "ageBetween",
+        "birth": "1985-12-31",
+        "on": "2026-01-01"
+      },
+      "expected": {
+        "years": 40,
+        "months": 0,
+        "days": 1,
+        "totalDays": 14611,
+        "totalWeeks": 2087,
+        "totalMonths": 480
+      }
+    },
+    {
+      "name": "next birthday 1990-05-20 from 2026-12-15",
+      "input": {
+        "fn": "nextBirthday",
+        "birth": "1990-05-20",
+        "on": "2026-12-15"
+      },
+      "expected": {
+        "date": "2027-05-20",
+        "daysUntil": 156,
+        "turning": 37
+      }
+    },
+    {
+      "name": "next birthday 1990-05-20 from 2026-05-20",
+      "input": {
+        "fn": "nextBirthday",
+        "birth": "1990-05-20",
+        "on": "2026-05-20"
+      },
+      "expected": {
+        "date": "2026-05-20",
+        "daysUntil": 0,
+        "turning": 36
+      }
+    },
+    {
+      "name": "next birthday 2000-02-29 from 2026-12-15",
+      "input": {
+        "fn": "nextBirthday",
+        "birth": "2000-02-29",
+        "on": "2026-12-15"
+      },
+      "expected": {
+        "date": "2027-02-28",
+        "daysUntil": 75,
+        "turning": 27
+      }
+    },
+    {
+      "name": "next birthday 2000-02-29 from 2027-12-01",
+      "input": {
+        "fn": "nextBirthday",
+        "birth": "2000-02-29",
+        "on": "2027-12-01"
+      },
+      "expected": {
+        "date": "2028-02-29",
+        "daysUntil": 90,
+        "turning": 28
+      }
+    },
+    {
+      "name": "days between across a leap day",
+      "input": {
+        "fn": "daysBetween",
+        "from": "2024-02-28",
+        "to": "2024-03-01"
+      },
+      "expected": {
+        "days": 2
+      }
+    }
+  ]
+}
