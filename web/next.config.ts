@@ -17,7 +17,8 @@ const csp = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob:" + (ads ? ' https:' : ''),
   "font-src 'self'",
-  "connect-src 'self'" + (ads ? G_CONNECT : ''),
+  // open.er-api.com: daily exchange-rate table for the Currency Converter (no user data is sent).
+  "connect-src 'self' https://open.er-api.com" + (ads ? G_CONNECT : ''),
   ads ? "frame-src" + G_FRAME : "frame-src 'none'",
   "worker-src 'self' blob:",
   "object-src 'none'",

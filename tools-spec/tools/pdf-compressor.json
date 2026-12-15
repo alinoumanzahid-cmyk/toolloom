@@ -1,0 +1,61 @@
+{
+  "slug": "pdf-compressor",
+  "name": "PDF Compressor",
+  "category": "pdf",
+  "title": "PDF Compressor - Make PDF Files Smaller Online",
+  "description": "Shrink PDFs full of photos or scans by recompressing their images, with three levels. Free, with no upload because it runs on your device.",
+  "summary": "Choose a PDF, pick a compression level and download a smaller file. Works best on PDFs made from photos and scans.",
+  "privacy": "🔒 Your PDF is processed on your device. It is never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Add your PDF file.",
+    "Choose a level: Light keeps the best quality, Strong makes the smallest file.",
+    "Press Compress PDF and check the new size.",
+    "If you are happy with it, download the smaller PDF."
+  ],
+  "benefits": [
+    "Shrinks image-heavy PDFs such as scans, photo albums, brochures and slide decks.",
+    "Three levels, so you can trade quality for size.",
+    "Never makes a file bigger: an image is only replaced when the new version is smaller.",
+    "Private: your document never leaves your device."
+  ],
+  "examples": [
+    "A 12 MB scan of 10 pages can often drop to 2 to 4 MB at the Medium level.",
+    "A text-only PDF is already small, so little or nothing changes."
+  ],
+  "faq": [
+    {
+      "q": "Why did my PDF barely change?",
+      "a": "This tool shrinks the pictures inside a PDF. A PDF that is mostly text and vector graphics, or whose pictures are already small, has little to shrink."
+    },
+    {
+      "q": "Which images are recompressed?",
+      "a": "JPEG images, which is how most scans and photos are stored. Other kinds of images, such as PNG-style or black and white scans, are left as they are, and the result tells you how many images were changed."
+    },
+    {
+      "q": "Will the text stay sharp?",
+      "a": "Yes. Text and drawings are not touched. Only the photos are reduced in quality and, at larger sizes, in pixels."
+    },
+    {
+      "q": "What do the levels mean?",
+      "a": "Light uses high quality and keeps images up to 3,000 pixels. Medium uses good quality and 2,000 pixels. Strong uses lower quality and 1,400 pixels, which still looks fine on screen but may look soft when printed large."
+    },
+    {
+      "q": "Is my PDF uploaded?",
+      "a": "No. The PDF is processed in your browser and never sent to a server."
+    },
+    {
+      "q": "What about password-protected PDFs?",
+      "a": "They cannot be compressed here. Remove the password in the app you used to protect them first."
+    }
+  ],
+  "related": [
+    "pdf-merger",
+    "image-compressor"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

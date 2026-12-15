@@ -84,3 +84,10 @@
 - Page list rules (shared vectors): items separated by commas, `n` or `a-b`, spaces allowed, pages start at 1, backwards or out-of-range items are errors, repeats and overlaps are allowed, each item is one group; deleting every page is an error.
 - Independent checks: pypdf confirmed merged page count, page order and metadata, and extracted page order. A password protected PDF made with pypdf is used in unit and browser tests.
 - Tests: 416 unit tests, 244 browser tests.
+
+## Batch 8: PDF Compressor, Currency Converter (Background Remover pending)
+- **PDF Compressor**: recompresses the JPEG images inside a PDF at three levels and only keeps a new image if it is smaller. Uses the existing pdf-lib. Honest limits: does nothing for text-only PDFs or PNG-style/CMYK images, and says so.
+- **Currency Converter**: daily rates from ExchangeRate-API's keyless open endpoint (open.er-api.com). This is the first feature that contacts a third party: CSP `connect-src` extended, privacy policy has a new "Exchange rates" section, required attribution link shown, rates cached on the device for 6 hours, "for information only" and last-updated time shown, saved rates used (and marked) when offline.
+- **Background Remover**: spec added as a draft, not published. Waiting for the owner to approve the AI runtime and where the model is hosted.
+- Tests: 458 unit, 266 browser.
+

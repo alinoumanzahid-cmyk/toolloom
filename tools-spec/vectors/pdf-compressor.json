@@ -1,0 +1,142 @@
+{
+  "tool": "pdf-compressor",
+  "cases": [
+    {
+      "name": "level low",
+      "input": {
+        "fn": "compressLevel",
+        "level": "low"
+      },
+      "expected": {
+        "quality": 0.8,
+        "maxSide": 3000
+      }
+    },
+    {
+      "name": "level medium",
+      "input": {
+        "fn": "compressLevel",
+        "level": "medium"
+      },
+      "expected": {
+        "quality": 0.65,
+        "maxSide": 2000
+      }
+    },
+    {
+      "name": "level high",
+      "input": {
+        "fn": "compressLevel",
+        "level": "high"
+      },
+      "expected": {
+        "quality": 0.5,
+        "maxSide": 1400
+      }
+    },
+    {
+      "name": "4000x3000 max 2000",
+      "input": {
+        "fn": "compressDims",
+        "width": 4000,
+        "height": 3000,
+        "maxSide": 2000
+      },
+      "expected": {
+        "width": 2000,
+        "height": 1500
+      }
+    },
+    {
+      "name": "3000x4000 max 2000",
+      "input": {
+        "fn": "compressDims",
+        "width": 3000,
+        "height": 4000,
+        "maxSide": 2000
+      },
+      "expected": {
+        "width": 1500,
+        "height": 2000
+      }
+    },
+    {
+      "name": "1000x800 max 2000",
+      "input": {
+        "fn": "compressDims",
+        "width": 1000,
+        "height": 800,
+        "maxSide": 2000
+      },
+      "expected": {
+        "width": 1000,
+        "height": 800
+      }
+    },
+    {
+      "name": "2000x2000 max 2000",
+      "input": {
+        "fn": "compressDims",
+        "width": 2000,
+        "height": 2000,
+        "maxSide": 2000
+      },
+      "expected": {
+        "width": 2000,
+        "height": 2000
+      }
+    },
+    {
+      "name": "5000x100 max 1400",
+      "input": {
+        "fn": "compressDims",
+        "width": 5000,
+        "height": 100,
+        "maxSide": 1400
+      },
+      "expected": {
+        "width": 1400,
+        "height": 28
+      }
+    },
+    {
+      "name": "1x1 max 1400",
+      "input": {
+        "fn": "compressDims",
+        "width": 1,
+        "height": 1,
+        "maxSide": 1400
+      },
+      "expected": {
+        "width": 1,
+        "height": 1
+      }
+    },
+    {
+      "name": "6001x4001 max 3000",
+      "input": {
+        "fn": "compressDims",
+        "width": 6001,
+        "height": 4001,
+        "maxSide": 3000
+      },
+      "expected": {
+        "width": 3000,
+        "height": 2000
+      }
+    },
+    {
+      "name": "100x5000 max 1400",
+      "input": {
+        "fn": "compressDims",
+        "width": 100,
+        "height": 5000,
+        "maxSide": 1400
+      },
+      "expected": {
+        "width": 28,
+        "height": 1400
+      }
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "tool": "currency-converter",
+  "cases": [
+    {
+      "name": "100 USD to PKR",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 100,
+        "from": "USD",
+        "to": "PKR",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 27679.9
+      }
+    },
+    {
+      "name": "100 PKR to USD",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 100,
+        "from": "PKR",
+        "to": "USD",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 0.361273
+      }
+    },
+    {
+      "name": "1 EUR to GBP",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 1,
+        "from": "EUR",
+        "to": "GBP",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 0.849556
+      }
+    },
+    {
+      "name": "250.5 GBP to JPY",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 250.5,
+        "from": "GBP",
+        "to": "JPY",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 47404.7
+      }
+    },
+    {
+      "name": "1 KWD to USD",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 1,
+        "from": "KWD",
+        "to": "USD",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 3.25733
+      }
+    },
+    {
+      "name": "0 USD to EUR",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 0,
+        "from": "USD",
+        "to": "EUR",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 0.0
+      }
+    },
+    {
+      "name": "1000000 JPY to KWD",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 1000000,
+        "from": "JPY",
+        "to": "KWD",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 2053.51
+      }
+    },
+    {
+      "name": "5 USD to USD",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 5,
+        "from": "USD",
+        "to": "USD",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 5.0
+      }
+    },
+    {
+      "name": "19.99 AED to INR",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 19.99,
+        "from": "AED",
+        "to": "INR",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 453.415
+      }
+    },
+    {
+      "name": "1 XOF to EUR",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 1,
+        "from": "XOF",
+        "to": "EUR",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 0.00152392
+      }
+    },
+    {
+      "name": "0.01 EUR to PKR",
+      "input": {
+        "fn": "convertCurrency",
+        "amount": 0.01,
+        "from": "EUR",
+        "to": "PKR",
+        "rates": {
+          "USD": 1,
+          "EUR": 0.929898,
+          "GBP": 0.79,
+          "PKR": 276.799164,
+          "INR": 83.3,
+          "JPY": 149.5,
+          "AED": 3.6725,
+          "KWD": 0.307,
+          "BTN": 83.3,
+          "XOF": 610.2
+        }
+      },
+      "expected": {
+        "result": 2.97666
+      }
+    }
+  ]
+}

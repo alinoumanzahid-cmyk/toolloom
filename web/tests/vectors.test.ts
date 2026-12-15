@@ -8,6 +8,9 @@ import { ageBetween, daysBetween, nextBirthday, parseDate, type YMD } from '@/li
 import { discount, findDiscountPercent } from '@/lib/finance/discount';
 import { loan } from '@/lib/finance/loan';
 import { countText } from '@/lib/text/count';
+import { compressDims, compressLevel, type Level } from '@/lib/pdf/compress';
+import { convertCurrency } from '@/lib/currency/rates';
+import { maskToAlpha } from '@/lib/image/background';
 import { mergePlan, pagesAfterDelete, parseRanges, splitEvery } from '@/lib/pdf/ranges';
 import { contrastRatio, qrModuleCount, type Ecc } from '@/lib/qr/qr';
 import { cropRect } from '@/lib/image/crop';
@@ -85,12 +88,16 @@ function run(c: Case) {
     case 'pagesAfterDelete': { const r = pagesAfterDelete(c.input.pageCount as number, c.input.input as string); return r.ok ? { ok: true, pages: r.pages } : { ok: false }; }
     case 'splitEvery': return splitEvery(c.input.pageCount as number, c.input.every as number);
     case 'mergePlan': return mergePlan(c.input.pageCounts as number[]);
+    case 'compressLevel': return compressLevel(c.input.level as Level);
+    case 'compressDims': return compressDims(c.input.width as number, c.input.height as number, c.input.maxSide as number);
+    case 'convertCurrency': return { result: convertCurrency(c.input.amount as number, c.input.from as string, c.input.to as string, c.input.rates as Record<string, number>) };
+    case 'maskToAlpha': return { alpha: Array.from(maskToAlpha(Float32Array.from(c.input.values as number[]))) };
     case 'validateOutput': return { ok: validateOutput(i.width, i.height).ok };
     default: throw new Error(`unknown fn ${i.fn}`);
   }
 }
 
-for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor']) {
+for (const slug of ['image-compressor', 'image-resizer', 'image-converter', 'percentage-calculator', 'word-counter', 'age-calculator', 'discount-calculator', 'loan-emi-calculator', 'unit-converter', 'case-converter', 'password-generator', 'date-difference-calculator', 'character-counter', 'profit-margin-calculator', 'roi-calculator', 'fuel-cost-calculator', 'storage-calculator', 'countdown-calculator', 'time-zone-converter', 'text-formatter', 'qr-code-generator', 'image-cropper', 'image-to-pdf', 'pdf-merger', 'pdf-splitter', 'pdf-page-extractor', 'pdf-compressor', 'currency-converter', 'background-remover']) {
   describe(`shared vectors: ${slug}`, () => {
     for (const c of load(slug)) it(c.name, () => expect(run(c)).toEqual(c.expected));
   });

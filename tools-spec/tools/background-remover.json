@@ -1,0 +1,62 @@
+{
+  "slug": "background-remover",
+  "name": "Background Remover",
+  "category": "images",
+  "title": "Background Remover - Remove Image Backgrounds Free",
+  "description": "Cut the background out of a photo and download a transparent PNG. An AI model runs on your device, so your picture is never uploaded.",
+  "summary": "Choose a photo and get a cut-out with a transparent background. Preview it on white, black or a colour you pick, then download the PNG.",
+  "privacy": "🔒 The AI model runs in your browser. Your image is never uploaded. The model file (about 42 MB) is downloaded once and saved by your browser.",
+  "status": "draft",
+  "howTo": [
+    "Add a JPG, PNG or WebP photo. The first time, a model of about 42 MB is downloaded.",
+    "Wait for the cut-out. It can take 10 to 40 seconds on a phone or an older computer.",
+    "Preview it on white, black or a colour you choose.",
+    "Download the transparent PNG."
+  ],
+  "benefits": [
+    "Works for products, people, pets and objects against most backgrounds.",
+    "The picture never leaves your device, which matters for personal photos and unreleased products.",
+    "No sign-up, no watermark and no daily limit.",
+    "The result keeps the original resolution of your photo."
+  ],
+  "examples": [
+    "A product photo on a messy table becomes a clean cut-out you can place on a white shop background.",
+    "A portrait can be saved with a transparent background for a profile picture or a design."
+  ],
+  "faq": [
+    {
+      "q": "Is my photo uploaded?",
+      "a": "No. An AI model is downloaded to your browser, and your photo is processed there. The photo is never sent to a server."
+    },
+    {
+      "q": "Why is there a large first download?",
+      "a": "The AI model is about 42 MB. Your browser saves it, so later visits start much faster."
+    },
+    {
+      "q": "How good are the results?",
+      "a": "It works well on clear subjects with a distinct edge. Fine hair, glass, smoke and busy or similar-coloured backgrounds are harder, and the edges may need touching up in an editor."
+    },
+    {
+      "q": "Why is it slow on my phone?",
+      "a": "The model runs on your device's processor. Large photos and older phones take longer. Closing other tabs helps."
+    },
+    {
+      "q": "What file do I get?",
+      "a": "A PNG with a transparent background, at the same size as your original photo."
+    },
+    {
+      "q": "Can I use the cut-out commercially?",
+      "a": "The picture is yours. Make sure you have the right to use the photo itself."
+    }
+  ],
+  "related": [
+    "image-resizer",
+    "image-cropper",
+    "image-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

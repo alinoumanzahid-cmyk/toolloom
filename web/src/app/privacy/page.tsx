@@ -18,6 +18,9 @@ export default function Privacy() {
       <h2>Your images and files</h2>
       <p>Images you add to our tools are processed locally in your browser. They are not uploaded, stored or seen by us. When you close or refresh the page they are gone.</p>
 
+      <h2>Exchange rates</h2>
+      <p>The Currency Converter downloads a table of daily exchange rates from ExchangeRate-API (open.er-api.com). Your browser makes this request directly, so ExchangeRate-API can see your IP address, as with any website you visit. The amounts and currencies you choose are never sent anywhere. The rate table is saved on your device for up to six hours. No other tool contacts a third party.</p>
+
       <h2>Information we collect</h2>
       <p>We do not ask you to create an account and we do not collect names, addresses or payment details. Our hosting provider may keep standard server logs (such as your IP address, browser type and the page requested) for security and reliability.</p>
       <p>If you email us, we receive your email address and message and use them only to reply.</p>

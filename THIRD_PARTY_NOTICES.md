@@ -29,3 +29,7 @@ It depends on these packages, which are included with it:
 - tslib 1.x (0BSD).
 
 The MIT licence text above for qrcode-generator applies in the same words to the MIT licensed packages here, with the copyright holders named in this list.
+
+## Services
+
+- Exchange rates for the Currency Converter come from ExchangeRate-API (https://www.exchangerate-api.com), open access endpoint. Attribution link is shown on the tool page as their terms require. Rates may not be redistributed or used for programmatic access by others.

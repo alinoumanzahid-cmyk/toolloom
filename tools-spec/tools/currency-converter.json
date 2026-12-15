@@ -1,0 +1,61 @@
+{
+  "slug": "currency-converter",
+  "name": "Currency Converter",
+  "category": "converters",
+  "title": "Currency Converter - Live Rates for 160+ Currencies",
+  "description": "Convert between more than 160 world currencies, including USD, EUR, GBP, PKR, INR and AED, using daily exchange rates. Free, with no sign-up.",
+  "summary": "Enter an amount, choose two currencies and see the converted amount using the latest daily exchange rate.",
+  "privacy": "🔒 Your amounts stay in your browser. Only the daily rate table is downloaded from ExchangeRate-API.",
+  "status": "published",
+  "howTo": [
+    "Enter the amount you want to convert.",
+    "Choose the currency you have and the currency you want.",
+    "Read the converted amount and the exchange rate.",
+    "Use the swap button to convert the other way."
+  ],
+  "benefits": [
+    "More than 160 currencies, including the US dollar, euro, pound, Pakistani rupee, Indian rupee, UAE dirham, Saudi riyal and yen.",
+    "Rates are updated once a day, and the page shows when they were last updated.",
+    "Your amounts are never sent anywhere. Only the rate table is downloaded, then saved on your device for a few hours.",
+    "Instant: the converter works as you type."
+  ],
+  "examples": [
+    "100 US dollars at a rate of 276.80 is about 27,680 Pakistani rupees.",
+    "1 euro is worth about 0.85 British pounds when the rate is 0.85."
+  ],
+  "faq": [
+    {
+      "q": "How often are the rates updated?",
+      "a": "The rates are updated once a day. The page shows the time of the last update. They are not live market rates, so they can differ from what a bank or exchange office offers."
+    },
+    {
+      "q": "Can I use these rates for a real transaction?",
+      "a": "No. They are mid-market reference rates for information only. Banks, card companies and exchange offices add fees and use their own rates."
+    },
+    {
+      "q": "Where do the rates come from?",
+      "a": "From ExchangeRate-API, a currency data service. The page links to them as required by their terms."
+    },
+    {
+      "q": "What data leaves my device?",
+      "a": "Only a request for the rate table, which any website visit involves. That request reveals your IP address to ExchangeRate-API. The amounts and currencies you choose are never sent."
+    },
+    {
+      "q": "Why does it say the rates could not be loaded?",
+      "a": "The rate service may be unreachable or you may be offline. If you have used the converter recently, the saved rates from your last visit are used and clearly marked."
+    },
+    {
+      "q": "Does it work offline?",
+      "a": "Only with rates saved from a recent visit. They are kept on your device for six hours before the page tries to download fresh ones."
+    }
+  ],
+  "related": [
+    "unit-converter",
+    "percentage-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}
