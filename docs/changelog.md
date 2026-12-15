@@ -17,3 +17,6 @@
 - Brand, email, operator and country are placeholders in `web/src/lib/site.ts`; `npm run launch-check` lists what is left to replace.
 - 44 browser tests now pass.
 - Still open for M3: real brand/domain, legal review of the policy text, GitHub repo, Vercel deploy, custom domain, Search Console.
+
+## 2026-12-15 - Brand chosen
+- Brand name set to **ToolLoom** (web/src/lib/site.ts). USPTO wordmark search for "toolloom" returned no results; UK, Canada and Australia registers not yet checked. Domain not yet registered.
