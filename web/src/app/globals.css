@@ -311,3 +311,7 @@ h2 { padding-top: 0.2em; }
   .sidebar-list { display: block; margin-top: 0; }
 }
 :root { --header-h: 61px; }
+/* Arrow that shows a category holds more; it points down when the category is open. */
+.sidebar-chevron { width: 16px; height: 16px; flex: none; color: var(--brand); transition: transform 0.15s ease; }
+.sidebar-group[open] > summary .sidebar-chevron { transform: rotate(90deg); }
+.sidebar-group summary:hover { background: rgba(45, 212, 191, 0.08); }

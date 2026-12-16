@@ -25,6 +25,9 @@ export function CategorySidebar() {
               <CategoryIcon category={cat} />
               <span>{label(cat)}</span>
               <span className="sidebar-count">{tools.length}</span>
+              <svg className="sidebar-chevron" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M9 5l7 7-7 7" />
+              </svg>
             </summary>
             <ul>
               {[...tools].sort(byName).map((t) => (
