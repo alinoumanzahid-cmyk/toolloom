@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <div className="container">
+    <div className="home-layout">
+      <CategorySidebar />
       <section className="hero">
         <p className="hero-kicker">&gt; runs in your browser</p>
         <h1>Free online tools that keep your files <em>private</em></h1>
@@ -22,13 +23,10 @@ export default function Home() {
           <li>Free</li>
         </ul>
       </section>
-      <div className="home-layout">
-        <CategorySidebar />
-        <section id="all-tools" aria-labelledby="tools-heading">
-          <h2 id="tools-heading">All tools</h2>
-          <ToolSearch />
-        </section>
-      </div>
+      <section id="all-tools" className="home-tools" aria-labelledby="tools-heading">
+        <h2 id="tools-heading">All tools</h2>
+        <ToolSearch />
+      </section>
     </div>
   );
 }

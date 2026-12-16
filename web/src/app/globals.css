@@ -280,8 +280,12 @@ h2 { padding-top: 0.2em; }
 .invoice-row { align-items: end; }
 
 /* Home page: category sidebar */
-.home-layout { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); }
-.home-layout > section { min-width: 0; }
+.home-layout { display: grid; grid-template-columns: minmax(0, 1fr); }
+.home-layout > section, .home-layout > nav { min-width: 0; padding-left: 16px; padding-right: 16px; }
+/* Phones: introduction, then the category button, then the tools */
+.home-layout > .hero { order: 1; }
+.home-layout > .sidebar { order: 2; }
+.home-layout > .home-tools { order: 3; }
 .home-layout .card-grid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
 .sidebar-title { font-size: 1rem; margin: 20px 0 10px; }
 .sidebar-toggle { width: 100%; }
@@ -298,9 +302,12 @@ h2 { padding-top: 0.2em; }
 .sidebar-group li a { display: block; padding: 7px 0; color: var(--ink); text-decoration: none; font-size: 0.92rem; }
 .sidebar-group li a:hover { color: var(--brand-dark); text-decoration: underline; }
 @media (min-width: 900px) {
-  .home-layout { grid-template-columns: 250px minmax(0, 1fr); }
-  .sidebar { position: sticky; top: 76px; align-self: start; max-height: calc(100vh - 92px); overflow-y: auto; padding-right: 8px; }
-  .sidebar-title { margin-top: 24px; }
+  /* A full-height column on the left that stays in place while the rest of the page scrolls. */
+  .home-layout { grid-template-columns: 270px minmax(0, 1fr); grid-template-rows: auto 1fr; }
+  .home-layout > .sidebar { grid-column: 1; grid-row: 1 / -1; position: sticky; top: var(--header-h); align-self: start; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); overflow-y: auto; overscroll-behavior: contain; padding: 0 14px 24px; background: var(--surface); border-right: 1px solid var(--border); }
+  .home-layout > .hero, .home-layout > .home-tools { grid-column: 2; padding-left: 32px; padding-right: 32px; width: 100%; max-width: 1180px; }
+  .sidebar-title { margin-top: 20px; }
   .sidebar-toggle { display: none; }
   .sidebar-list { display: block; margin-top: 0; }
 }
+:root { --header-h: 61px; }
