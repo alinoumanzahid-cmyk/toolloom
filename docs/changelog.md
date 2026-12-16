@@ -178,3 +178,6 @@
 - AVI to MP4, WMV to MP4, FLV to MP4, MPEG to MP4, MP4 to AVI, MKV to AVI. They load FFmpeg (GPL, about 30 MB, single thread) from our own site only when a conversion starts. New dependencies `@ffmpeg/core` and `@ffmpeg/ffmpeg` (owner asked for these tools after being told of the size and licence). ADR 0010.
 - New /open-source page (licences and source links, GPL source offer), linked in the footer and sitemap.
 - Real-Chrome tests for all six, outputs checked with ffprobe and a full ffmpeg decode. A 20 second 360p video converted in about 6 seconds on a MacBook; phones and long videos will be much slower.
+
+## 2026-12-16 - Category sidebar on the home page
+- Home page lists all tools by category in a sidebar (sticky on computers, behind a "Browse tools by category" button on phones). Categories fold open; all links are in the page.

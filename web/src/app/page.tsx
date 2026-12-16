@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { CategorySidebar } from '@/components/CategorySidebar';
 import { ToolSearch } from '@/components/ToolSearch';
 import { SITE_NAME, SITE_TAGLINE } from '@/lib/site';
 
@@ -21,10 +22,13 @@ export default function Home() {
           <li>Free</li>
         </ul>
       </section>
-      <section id="all-tools" aria-labelledby="tools-heading">
-        <h2 id="tools-heading">All tools</h2>
-        <ToolSearch />
-      </section>
+      <div className="home-layout">
+        <CategorySidebar />
+        <section id="all-tools" aria-labelledby="tools-heading">
+          <h2 id="tools-heading">All tools</h2>
+          <ToolSearch />
+        </section>
+      </div>
     </div>
   );
 }
