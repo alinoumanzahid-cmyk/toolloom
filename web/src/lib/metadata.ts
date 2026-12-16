@@ -9,7 +9,7 @@ export function toolMetadata(slug: string): Metadata {
     title: t.title,
     description: t.description,
     alternates: { canonical: `/${t.slug}` },
-    openGraph: { type: 'website', title: t.title, description: t.description, url: `/${t.slug}`, siteName: SITE_NAME },
-    twitter: { card: 'summary', title: t.title, description: t.description },
+    openGraph: { type: 'website', title: t.title, description: t.description, url: `/${t.slug}`, siteName: SITE_NAME, images: ['/opengraph-image'] },
+    twitter: { card: 'summary_large_image', title: t.title, description: t.description, images: ['/opengraph-image'] },
   };
 }

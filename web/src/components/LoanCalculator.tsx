@@ -6,9 +6,9 @@ import { MAX_MONTHS, loan, yearlySummary } from '@/lib/finance/loan';
 import { Card, Field, num } from './CalcParts';
 
 export function LoanCalculator() {
-  const [amount, setAmount] = useState('');
-  const [rate, setRate] = useState('');
-  const [term, setTerm] = useState('');
+  const [amount, setAmount] = useState('100000');
+  const [rate, setRate] = useState('6');
+  const [term, setTerm] = useState('30');
   const [unit, setUnit] = useState<'years' | 'months'>('years');
 
   const a = num(amount), r = num(rate), t = num(term);

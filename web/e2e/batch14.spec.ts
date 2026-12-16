@@ -8,7 +8,8 @@ const r = (page: Page, id: string) => page.getByTestId(`r-${id}`);
 
 test('etsy fee calculator', async ({ page }) => {
   await page.goto('/etsy-fee-calculator');
-  await expect(page.getByText('Fill in the fields marked')).toBeVisible();
+  await expect(page.getByLabel(/^Item price/)).toHaveValue('25'); // opens with a worked example
+  await expect(r(page, 'profit')).toBeVisible();
   await fill(page, /^Item price/, '25');
   await fill(page, /^Shipping you pay/, '4.5');
   await fill(page, /^Cost of the item/, '7');

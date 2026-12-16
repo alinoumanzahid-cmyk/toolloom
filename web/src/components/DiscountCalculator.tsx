@@ -8,8 +8,8 @@ import { Card, Field, num } from './CalcParts';
 const pct = (n: number) => n.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
 export function DiscountCalculator() {
-  const [price, setPrice] = useState('');
-  const [p1, setP1] = useState('');
+  const [price, setPrice] = useState('80');
+  const [p1, setP1] = useState('25');
   const [p2, setP2] = useState('');
   const [tax, setTax] = useState('');
   const [orig, setOrig] = useState('');

@@ -8,9 +8,9 @@ import { Card, Field, num } from './CalcParts';
 const FREQ = [{ n: 12, label: 'Monthly' }, { n: 4, label: 'Quarterly' }, { n: 2, label: 'Half-yearly' }, { n: 1, label: 'Yearly' }];
 
 export function CompoundCalculator() {
-  const [principal, setPrincipal] = useState('');
-  const [rate, setRate] = useState('');
-  const [years, setYears] = useState('');
+  const [principal, setPrincipal] = useState('1000');
+  const [rate, setRate] = useState('5');
+  const [years, setYears] = useState('10');
   const [perYear, setPerYear] = useState(12);
   const [monthly, setMonthly] = useState('');
 

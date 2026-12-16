@@ -8,8 +8,8 @@ import { Card, Field, num } from './CalcParts';
 const pct = (x: number) => x.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
 export function ProfitCalculator() {
-  const [cost, setCost] = useState('');
-  const [price, setPrice] = useState('');
+  const [cost, setCost] = useState('60');
+  const [price, setPrice] = useState('100');
   const [cost2, setCost2] = useState('');
   const [target, setTarget] = useState('');
   const [mode, setMode] = useState<'margin' | 'markup'>('margin');

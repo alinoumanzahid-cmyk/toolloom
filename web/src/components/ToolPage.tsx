@@ -4,6 +4,7 @@ import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { CATEGORY_LABELS, getTool, relatedTools } from '@/lib/tools';
 import { AdSlot } from './AdSlot';
 import { Breadcrumbs } from './Breadcrumbs';
+import { navGroups } from '@/lib/nav';
 
 function jsonLd(data: unknown) {
   // "<" is escaped so the data can never close the script tag.
@@ -16,6 +17,10 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
   const url = `${SITE_URL}/${tool.slug}`;
   const category = CATEGORY_LABELS[tool.category] ?? tool.category;
   const related = relatedTools(tool);
+  // Start after the current tool and wrap round, so every tool in a long category gets linked from somewhere.
+  const siblings = navGroups().find((g) => g.category === tool.category)?.tools ?? [];
+  const at = siblings.findIndex((t) => t.slug === tool.slug);
+  const more = [...siblings.slice(at + 1), ...siblings.slice(0, at)].slice(0, 8);
 
   const graph = [
     {
@@ -34,7 +39,7 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-        { '@type': 'ListItem', position: 2, name: category },
+        { '@type': 'ListItem', position: 2, name: category, item: `${SITE_URL}/tools/${tool.category}` },
         { '@type': 'ListItem', position: 3, name: tool.name, item: url },
       ],
     },
@@ -51,7 +56,8 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
 
   return (
     <div className="container tool-page">
-      <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: category }, { name: tool.name }]} />
+      <div className="tool-main">
+      <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: category, href: `/tools/${tool.category}` }, { name: tool.name }]} />
       <h1>{tool.name}</h1>
       <p className="lead">{tool.summary}</p>
       <p className="privacy-note">{tool.privacy ?? '🔒 Your files stay on your device. Nothing is uploaded.'}</p>
@@ -94,6 +100,14 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
           </>
         )}
       </article>
+      </div>
+      {more.length > 0 && (
+        <aside className="tool-aside" aria-labelledby="more-heading">
+          <h2 id="more-heading">More {category.toLowerCase().replace('pdf', 'PDF')}</h2>
+          <ul>{more.map((t) => <li key={t.slug}><Link href={`/${t.slug}`}>{t.name}</Link></li>)}</ul>
+          <p><Link href={`/tools/${tool.category}`}>See all {siblings.length}</Link></p>
+        </aside>
+      )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(graph) }} />
       <span className="visually-hidden">{SITE_NAME}</span>
     </div>

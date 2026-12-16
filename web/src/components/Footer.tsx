@@ -1,6 +1,6 @@
 import Link from 'next/link';
+import { navGroups } from '@/lib/nav';
 import { SITE_NAME } from '@/lib/site';
-import { CATEGORY_LABELS, toolsByCategory } from '@/lib/tools';
 
 export function Footer() {
   return (
@@ -10,20 +10,15 @@ export function Footer() {
           <strong>{SITE_NAME}</strong>
           <p className="muted">Free tools that run on your device. Your files are never uploaded.</p>
         </div>
-        {toolsByCategory().map(([cat, tools]) => (
-          <nav key={cat} aria-label={CATEGORY_LABELS[cat] ?? cat}>
-            <strong className="footer-head">{CATEGORY_LABELS[cat] ?? cat}</strong>
-            <ul>
-              {tools.map((t) => (
-                <li key={t.slug}><Link href={`/${t.slug}`}>{t.name}</Link></li>
-              ))}
-            </ul>
-          </nav>
-        ))}
-      </div>
-      <div className="container footer-bottom">
+        <nav aria-label="Categories">
+          <strong className="footer-head">Categories</strong>
+          <ul className="footer-cats">
+            {navGroups().map((g) => <li key={g.category}><Link href={`/tools/${g.category}`}>{g.label}</Link></li>)}
+          </ul>
+        </nav>
         <nav aria-label="Company and legal">
-          <ul className="legal-links">
+          <strong className="footer-head">Company</strong>
+          <ul>
             <li><Link href="/about">About</Link></li>
             <li><Link href="/contact">Contact</Link></li>
             <li><Link href="/privacy">Privacy Policy</Link></li>
@@ -31,6 +26,8 @@ export function Footer() {
             <li><Link href="/open-source">Open source</Link></li>
           </ul>
         </nav>
+      </div>
+      <div className="container footer-bottom">
         <small>© {new Date().getFullYear()} {SITE_NAME}</small>
       </div>
     </footer>

@@ -12,13 +12,13 @@ export const metadata: Metadata = {
 export default function About() {
   return (
     <LegalPage title="About Us">
-      <p>{SITE_NAME} is a growing collection of simple, fast online tools. We started with image tools because people need to shrink, resize and convert pictures all the time, and many sites ask you to upload private photos to do it. We have since added everyday text and calculation tools too.</p>
+      <p>{SITE_NAME} is a growing collection of simple, fast online tools. It covers PDF files, images, video, text, code, dates, money and more. Many sites ask you to upload a private file just to shrink or convert it. We built ToolLoom so you do not have to.</p>
       <h2>Private by design</h2>
-      <p>Our tools run inside your web browser. Your images are processed on your own device and are never sent to our servers.</p>
+      <p>Your files and what you type are processed inside your web browser, on your own device, and are not sent to our servers. A few tools need the internet for one job: the currency converter fetches exchange rates, and the URL shortener saves the link you ask it to shorten.</p>
       <h2>Free to use</h2>
       <p>The tools are free with no sign-up. We plan to pay for the site with advertising, which will never block the tools or be disguised as part of them.</p>
       <h2>What is next</h2>
-      <p>We add tools based on what people search for and need most. Try the <Link href="/image-compressor">Image Compressor</Link> or the <Link href="/image-resizer">Image Resizer</Link>, and tell us what to build next on the <Link href="/contact">contact page</Link>.</p>
+      <p>We add tools based on what people search for and need most. Start with the <Link href="/tools/pdf">PDF tools</Link> or the <Link href="/tools/calculators">calculators</Link>, and tell us what to build next on the <Link href="/contact">contact page</Link>.</p>
     </LegalPage>
   );
 }

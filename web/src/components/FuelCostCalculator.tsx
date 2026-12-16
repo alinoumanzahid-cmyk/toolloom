@@ -6,11 +6,11 @@ import { fuelTrip, type DistanceUnit, type EfficiencyUnit, type PriceUnit } from
 import { Card, Field, num } from './CalcParts';
 
 export function FuelCostCalculator() {
-  const [distance, setDistance] = useState('');
+  const [distance, setDistance] = useState('300');
   const [dUnit, setDUnit] = useState<DistanceUnit>('km');
-  const [eff, setEff] = useState('');
+  const [eff, setEff] = useState('7');
   const [eUnit, setEUnit] = useState<EfficiencyUnit>('l100');
-  const [price, setPrice] = useState('');
+  const [price, setPrice] = useState('1.60');
   const [pUnit, setPUnit] = useState<PriceUnit>('l');
 
   const d = num(distance), e = num(eff), p = num(price);

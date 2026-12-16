@@ -6,7 +6,7 @@ import { PERIODS, salary, takeHome, type Period } from '@/lib/finance/salary';
 import { Card, Field, num } from './CalcParts';
 
 export function SalaryCalculator() {
-  const [amount, setAmount] = useState('');
+  const [amount, setAmount] = useState('52000');
   const [period, setPeriod] = useState<Period>('year');
   const [hours, setHours] = useState('40');
   const [days, setDays] = useState('5');

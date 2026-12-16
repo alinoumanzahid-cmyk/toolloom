@@ -16,9 +16,9 @@ const m = (n: number) => formatMoney(n);
 const p = (n: number | null) => (n === null ? 'n/a' : `${n.toLocaleString('en-US', { maximumFractionDigits: 2 })}%`);
 
 /** Shared layout: groups of number fields on the left, results on the right. Blank optional fields count as 0. */
-function SimpleCalc({ groups, compute, note, emptyText }: { groups: Group[]; compute: (v: Record<string, number>) => Computed; note?: string; emptyText?: string }) {
+function SimpleCalc({ groups, compute, note, emptyText, example = {} }: { groups: Group[]; compute: (v: Record<string, number>) => Computed; note?: string; emptyText?: string; example?: Record<string, string> }) {
   const all = groups.flatMap((g) => g.fields);
-  const [vals, setVals] = useState<Record<string, string>>(() => Object.fromEntries(all.map((f) => [f.key, f.def ?? ''])));
+  const [vals, setVals] = useState<Record<string, string>>(() => Object.fromEntries(all.map((f) => [f.key, example[f.key] ?? f.def ?? ''])));
   let error = '';
   const parsed: Record<string, number> = {};
   let missing = false;
@@ -61,6 +61,7 @@ function SimpleCalc({ groups, compute, note, emptyText }: { groups: Group[]; com
 export function EtsyFeeCalculator() {
   return (
     <SimpleCalc
+      example={{ price: '25', itemCost: '7' }}
       note="Rates are the US seller rates Etsy listed in December 2026. They differ by country and change over time, so check Etsy's fee page and edit the fields. This counts one listing fee per sale."
       groups={[
         { title: 'Your sale', fields: [
@@ -98,6 +99,7 @@ export function EtsyFeeCalculator() {
 export function EbayFeeCalculator() {
   return (
     <SimpleCalc
+      example={{ price: '40', itemCost: '15' }}
       note="The defaults are eBay's standard US rate for most categories as listed in December 2026. Rates vary by category and Store subscription, so check eBay's fee page and edit the fields. The ad fee is worked out on the item price."
       groups={[
         { title: 'Your sale', fields: [
@@ -135,6 +137,7 @@ export function EbayFeeCalculator() {
 export function AmazonFbaCalculator() {
   return (
     <SimpleCalc
+      example={{ price: '30', itemCost: '8', fbaFee: '4.50' }}
       note="Amazon's referral fee depends on the category, and the FBA fee on the size and weight of the product, so look both up in Amazon's fee schedule or Seller Central and enter them. 15% is only a starting value."
       groups={[
         { title: 'Your product', fields: [
@@ -168,6 +171,7 @@ export function AmazonFbaCalculator() {
 export function ShopifyProfitCalculator() {
   return (
     <SimpleCalc
+      example={{ price: '50', itemCost: '18', adCost: '10' }}
       note="The card rate is Shopify's US online rate on the Basic plan (2.9% + 0.30) as listed in December 2026. Your rate depends on your plan and country, so check your Shopify settings and edit the fields. Use the third-party field if you also use a payment provider other than Shopify Payments."
       groups={[
         { title: 'One order', fields: [
@@ -206,6 +210,7 @@ export function ShopifyProfitCalculator() {
 export function BreakEvenCalculator() {
   return (
     <SimpleCalc
+      example={{ fixed: '5000', price: '25', variable: '10' }}
       groups={[{ title: 'Your business', fields: [
         { key: 'fixed', label: 'Fixed costs (rent, software, salaries)', hint: 'for the period', required: true },
         { key: 'price', label: 'Selling price per unit', required: true },
@@ -229,6 +234,7 @@ export function BreakEvenCalculator() {
 export function RoasBreakEvenCalculator() {
   return (
     <SimpleCalc
+      example={{ price: '50', productCost: '20' }}
       groups={[{ title: 'One order', fields: [
         { key: 'price', label: 'Selling price (what the customer pays)', required: true },
         { key: 'productCost', label: 'Product cost', required: true },
@@ -261,7 +267,7 @@ export function RoasBreakEvenCalculator() {
 /** Used by the VAT, sales tax and GST pages: add tax to a price, or take it out of a price that already includes it. */
 function TaxCalculator({ taxName, amountLabel, presets, splitLabels, defaultRate }: { taxName: string; amountLabel: string; presets: number[]; splitLabels?: [string, string]; defaultRate: string }) {
   const [mode, setMode] = useState<TaxMode>('add');
-  const [amount, setAmount] = useState('');
+  const [amount, setAmount] = useState('100');
   const [rate, setRate] = useState(defaultRate);
   const [split, setSplit] = useState(false);
   const a = num(amount), r = num(rate);
@@ -302,8 +308,8 @@ function TaxCalculator({ taxName, amountLabel, presets, splitLabels, defaultRate
   );
 }
 export const VatCalculator = () => <TaxCalculator taxName="VAT" amountLabel="Price" presets={[5, 10, 20, 23]} defaultRate="20" />;
-export const SalesTaxCalculator = () => <TaxCalculator taxName="sales tax" amountLabel="Price" presets={[4, 6, 7, 8.25, 10]} defaultRate="" />;
-export const GstCalculator = () => <TaxCalculator taxName="GST" amountLabel="Price" presets={[5, 10, 15, 18]} splitLabels={['CGST', 'SGST']} defaultRate="" />;
+export const SalesTaxCalculator = () => <TaxCalculator taxName="sales tax" amountLabel="Price" presets={[4, 6, 7, 8.25, 10]} defaultRate="7" />;
+export const GstCalculator = () => <TaxCalculator taxName="GST" amountLabel="Price" presets={[5, 10, 15, 18]} splitLabels={['CGST', 'SGST']} defaultRate="18" />;
 
 export function ShippingCostCalculator() {
   const [system, setSystem] = useState<'metric' | 'imperial'>('metric');

@@ -8,8 +8,8 @@ import { Card, Field, num } from './CalcParts';
 const pct = (x: number) => x.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
 export function RoiCalculator() {
-  const [invested, setInvested] = useState('');
-  const [finalValue, setFinalValue] = useState('');
+  const [invested, setInvested] = useState('1000');
+  const [finalValue, setFinalValue] = useState('1500');
   const [years, setYears] = useState('');
 
   const i = num(invested), f = num(finalValue), y = num(years);

@@ -1,18 +1,23 @@
 import Link from 'next/link';
+import { navTools } from '@/lib/nav';
 import { SITE_NAME } from '@/lib/site';
+import { Logo } from './Logo';
+import { SiteSearch } from './SiteSearch';
+
+const LINKS = [['PDF', '/tools/pdf'], ['Images', '/tools/images'], ['Calculators', '/tools/calculators'], ['Converters', '/tools/converters'], ['All tools', '/#all-tools']];
 
 export function Header() {
   return (
     <header className="site-header">
-      <div className="container header-inner">
+      <div className="header-inner">
         <Link href="/" className="logo">
-          <span className="logo-mark" aria-hidden="true">T</span>
+          <Logo />
           <span>{SITE_NAME}</span>
         </Link>
+        <SiteSearch tools={navTools()} />
         <nav aria-label="Main">
           <ul className="nav-list">
-            <li><Link href="/#all-tools">All tools</Link></li>
-            <li><Link href="/about">About</Link></li>
+            {LINKS.map(([name, href]) => <li key={href}><Link href={href}>{name}</Link></li>)}
           </ul>
         </nav>
       </div>

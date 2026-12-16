@@ -8,8 +8,8 @@ import { Card, Field, num } from './CalcParts';
 const f2 = (x: number) => x.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
 export function RoasCalculator() {
-  const [spend, setSpend] = useState('');
-  const [revenue, setRevenue] = useState('');
+  const [spend, setSpend] = useState('500');
+  const [revenue, setRevenue] = useState('2000');
   const [margin, setMargin] = useState('');
 
   const s = num(spend), v = num(revenue), mg = margin.trim() === '' ? null : num(margin);

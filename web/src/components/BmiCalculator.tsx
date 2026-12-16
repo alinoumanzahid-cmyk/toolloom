@@ -6,8 +6,8 @@ import { Card, Field, num } from './CalcParts';
 
 export function BmiCalculator() {
   const [unit, setUnit] = useState<'metric' | 'imperial'>('metric');
-  const [kg, setKg] = useState('');
-  const [cm, setCm] = useState('');
+  const [kg, setKg] = useState('70');
+  const [cm, setCm] = useState('175');
   const [lb, setLb] = useState('');
   const [ft, setFt] = useState('');
   const [inch, setInch] = useState('');

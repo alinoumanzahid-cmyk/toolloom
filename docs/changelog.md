@@ -181,3 +181,9 @@
 
 ## 2026-12-16 - Category sidebar on the home page
 - Home page lists all tools by category in a sidebar (sticky on computers, behind a "Browse tools by category" button on phones). Categories fold open; all links are in the page.
+
+## 2026-12-16 - Redesign
+- Header: new logo, search on every page, category links.
+- Home: popular tools and category cards; new category pages at /tools/<category>.
+- Short footer; "More in this category" beside each tool; calculators open with a worked example.
+- Social share image; About page rewritten.

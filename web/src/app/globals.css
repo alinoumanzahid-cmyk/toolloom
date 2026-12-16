@@ -281,7 +281,7 @@ h2 { padding-top: 0.2em; }
 
 /* Home page: category sidebar */
 .home-layout { display: grid; grid-template-columns: minmax(0, 1fr); }
-.home-layout > section, .home-layout > nav { min-width: 0; padding-left: 16px; padding-right: 16px; }
+.home-layout > section, .home-layout > nav, .home-layout > .home-tools { min-width: 0; padding-left: 16px; padding-right: 16px; }
 /* Phones: introduction, then the category button, then the tools */
 .home-layout > .hero { order: 1; }
 .home-layout > .sidebar { order: 2; }
@@ -315,3 +315,36 @@ h2 { padding-top: 0.2em; }
 .sidebar-chevron { width: 16px; height: 16px; flex: none; color: var(--brand); transition: transform 0.15s ease; }
 .sidebar-group[open] > summary .sidebar-chevron { transform: rotate(90deg); }
 .sidebar-group summary:hover { background: rgba(45, 212, 191, 0.08); }
+
+/* Header: logo, search, category links */
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px 20px; min-height: 60px; flex-wrap: wrap; padding: 0 16px; max-width: none; }
+.logo-mark { width: 32px; height: 32px; padding: 0; border: 0; background: none; }
+.site-search { position: relative; flex: 1 1 200px; max-width: 460px; }
+.site-search input { width: 100%; min-height: 40px; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); color: var(--ink); font: inherit; }
+.search-results { position: absolute; top: calc(100% + 6px); left: 0; right: 0; background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 12px 30px rgba(0,0,0,0.45); max-height: 60vh; overflow-y: auto; z-index: 20; }
+.search-results ul { list-style: none; margin: 0; padding: 4px; }
+.search-results li a { display: block; padding: 9px 10px; border-radius: 8px; color: var(--ink); text-decoration: none; }
+.search-results li a:hover, .search-results li a:focus-visible { background: rgba(45,212,191,0.12); }
+.search-results p { margin: 0; padding: 10px 14px; }
+.footer-cats { columns: 2; }
+.home-tools h2 { margin-top: 24px; }
+.category-page { padding-bottom: 24px; }
+/* Tool page: tool and text, with more of the same category beside it */
+.tool-page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.tool-main { min-width: 0; }
+.tool-aside h2 { font-size: 1rem; margin: 0 0 8px; }
+.tool-aside ul { list-style: none; margin: 0; padding: 0; }
+.tool-aside li a { display: block; padding: 7px 0; border-bottom: 1px solid var(--border); color: var(--ink); text-decoration: none; }
+.tool-aside li a:hover { color: var(--brand-dark); }
+@media (min-width: 1000px) {
+  .tool-page { max-width: 1200px; grid-template-columns: minmax(0, 1fr) 230px; }
+  .tool-aside { margin-top: 56px; align-self: start; position: sticky; top: calc(var(--header-h) + 16px); }
+}
+@media (max-width: 719px) {
+  .site-search { order: 3; flex-basis: 100%; max-width: none; }
+  .header-inner nav { order: 2; width: 100%; }
+  .site-header { position: static; }
+}
+@media (max-width: 719px) {
+  .header-inner .nav-list { gap: 12px; font-size: 0.86rem; justify-content: space-between; }
+}
