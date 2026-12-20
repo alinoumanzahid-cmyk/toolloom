@@ -187,3 +187,9 @@
 - Home: popular tools and category cards; new category pages at /tools/<category>.
 - Short footer; "More in this category" beside each tool; calculators open with a worked example.
 - Social share image; About page rewritten.
+
+## 2026-12-21 - Website analytics
+- Google Analytics 4 added behind a consent banner. Nothing from Google loads until the visitor presses Accept; Decline sets no analytics cookies; a "Privacy settings" button in the footer reopens the choice (stored in the browser as `toolloom-consent`).
+- Off unless `NEXT_PUBLIC_GA_ID` is set (production value is the ToolLoom web stream's measurement ID). CSP allows Google Analytics hosts only when it is set.
+- Privacy policy updated (analytics section, anchor `#cookies`, date 21 December 2026).
+- Tests: unit test for the config and consent parsing; `e2e/analytics.spec.ts` runs when built with `NEXT_PUBLIC_GA_ID`.

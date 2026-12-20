@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { PrivacySettingsButton } from '@/components/Analytics';
 import { navGroups } from '@/lib/nav';
 import { SITE_NAME } from '@/lib/site';
 
@@ -29,6 +30,7 @@ export function Footer() {
       </div>
       <div className="container footer-bottom">
         <small>© {new Date().getFullYear()} {SITE_NAME}</small>
+        <PrivacySettingsButton />
       </div>
     </footer>
   );

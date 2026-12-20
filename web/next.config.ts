@@ -1,7 +1,13 @@
 import type { NextConfig } from 'next';
 import { adsConfig } from './src/lib/ads';
+import { gaId } from './src/lib/analytics';
 
 const ads = adsConfig(process.env).enabled;
+const ga = Boolean(gaId(process.env.NEXT_PUBLIC_GA_ID));
+// Google Analytics hosts. Only allowed when NEXT_PUBLIC_GA_ID is set (the script itself still waits for consent).
+const GA_SCRIPT = ' https://www.googletagmanager.com';
+const GA_CONNECT = ' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com';
+const GA_IMG = ' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com';
 // Google ad and consent-message hosts. Only allowed when ads are switched on.
 // TEST WITH REAL ADS after AdSense approval: Google changes these hosts from time to time.
 const G_SCRIPT = ' https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://fundingchoicesmessages.google.com https://ep2.adtrafficquality.google';
@@ -14,12 +20,12 @@ const G_CONNECT = ' https://pagead2.googlesyndication.com https://fundingchoices
 // 'wasm-unsafe-eval' lets the HEIC decoder (WebAssembly) run. It does not allow eval() of JavaScript.
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'" + (process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : '') + (ads ? G_SCRIPT : ''),
+  "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'" + (process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : '') + (ads ? G_SCRIPT : '') + (ga ? GA_SCRIPT : ''),
   "style-src 'self' 'unsafe-inline'",
-  "img-src 'self' data: blob:" + (ads ? ' https:' : ''),
+  "img-src 'self' data: blob:" + (ads ? ' https:' : '') + (ga && !ads ? GA_IMG : ''),
   "font-src 'self'",
   // open.er-api.com: daily exchange-rate table for the Currency Converter (no user data is sent).
-  "connect-src 'self' https://open.er-api.com" + (ads ? G_CONNECT : ''),
+  "connect-src 'self' https://open.er-api.com" + (ads ? G_CONNECT : '') + (ga ? GA_CONNECT : ''),
   ads ? "frame-src" + G_FRAME : "frame-src 'none'",
   "worker-src 'self' blob:",
   "object-src 'none'",

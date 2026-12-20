@@ -5,4 +5,4 @@ export const SITE_TAGLINE = 'Free online tools that run privately in your browse
 export const CONTACT_EMAIL = 'contact@toolloom.pro';
 export const OPERATOR = 'an individual based in Pakistan'; // no registered business yet; change to the company name if one is registered
 export const COUNTRY = 'Pakistan';
-export const POLICY_UPDATED = '20 December 2026';
+export const POLICY_UPDATED = '21 December 2026';
