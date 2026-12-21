@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Trascina le immagini nell'area di caricamento oppure cliccaci sopra per scegliere i file. Puoi aggiungerne più di una alla volta.",
+    "Scegli un formato di output e muovi il cursore della qualità. Una qualità più bassa dà un file più piccolo.",
+    "Confronta le anteprime dell'originale e della versione compressa e controlla lo spazio risparmiato accanto a ogni immagine.",
+    "Scarica una singola immagine, oppure scegli Scarica tutto per avere tutte le immagini compresse in un unico file ZIP."
+  ],
+  "benefits": [
+    "Riservato: le immagini vengono elaborate sul tuo dispositivo e non vengono mai inviate a un server.",
+    "Pagine ed email più veloci: le immagini più piccole si caricano prima e rientrano nei limiti degli allegati.",
+    "Pieno controllo: regoli tu la qualità e vedi il risultato esatto prima di scaricare.",
+    "Nessuna registrazione, nessuna filigrana e nessun limite al numero di immagini."
+  ],
+  "examples": [
+    "Una foto da 4,2 MB scattata con il telefono e salvata in WebP con qualità 75% pesa in genere ben meno di 1 MB, senza differenze visibili alla normale dimensione di visualizzazione.",
+    "Un JPG da 2 MB per il banner di un sito si può spesso ridurre del 60-80% con qualità 70-80."
+  ],
+  "faq": [
+    {
+      "q": "Le mie immagini vengono caricate su un server?",
+      "a": "No. La compressione avviene nel tuo browser, usando il tuo dispositivo. Le immagini non vengono inviate da nessuna parte, quindi le foto private restano private."
+    },
+    {
+      "q": "Quali tipi di file sono supportati?",
+      "a": "JPG, JPEG, PNG e WebP. Altri tipi, come GIF o HEIC, non sono supportati e vengono saltati con un messaggio."
+    },
+    {
+      "q": "Perché il mio PNG non è diventato molto più piccolo?",
+      "a": "Il PNG è un formato senza perdita di qualità, quindi il cursore della qualità non ha effetto. Per ridurre un PNG, scegli WebP o JPG come formato di output. Se il risultato fosse più grande dell'originale, lo strumento mantiene la dimensione del file originale e te lo comunica."
+    },
+    {
+      "q": "Quale qualità devo usare?",
+      "a": "Tra 70 e 85 è un buon punto di partenza per le foto. Scendi per le miniature e sali per le immagini che vuoi modificare di nuovo."
+    },
+    {
+      "q": "La compressione riduce le dimensioni dell'immagine?",
+      "a": "No. Larghezza e altezza restano uguali. Per cambiare le dimensioni usa il Ridimensionatore di immagini."
+    },
+    {
+      "q": "C'è un limite alla dimensione dei file?",
+      "a": "Sono accettati file fino a 50 MB ciascuno. Le immagini molto grandi possono essere lente sui telefoni meno recenti, perché il lavoro lo fa il tuo dispositivo."
+    }
+  ]
+}

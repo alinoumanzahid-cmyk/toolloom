@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan file PDF yang ingin digabungkan. Anda bisa menambahkan beberapa sekaligus.",
+    "Gunakan tanda panah untuk mengatur urutannya.",
+    "Tekan Gabungkan PDF.",
+    "Unduh PDF gabungannya."
+  ],
+  "benefits": [
+    "Gabungkan hingga 20 PDF dengan ukuran maksimal 50 MB per file, tanpa batas jumlah halaman selain memori perangkat Anda.",
+    "Teks tetap tajam karena halaman disalin, bukan diubah menjadi gambar.",
+    "Menampilkan jumlah halaman setiap file dan hasil akhirnya.",
+    "Privat: dokumen Anda tidak pernah keluar dari perangkat, penting untuk kontrak, faktur, dan identitas."
+  ],
+  "examples": [
+    "Faktur 2 halaman dan kwitansi 1 halaman digabung menjadi satu PDF 3 halaman.",
+    "Bab-bab yang tersimpan sebagai PDF terpisah bisa digabung menjadi satu buku dengan urutan yang benar."
+  ],
+  "faq": [
+    {
+      "q": "Apakah PDF saya diunggah?",
+      "a": "Tidak. Penggabungan berjalan di browser Anda, jadi file tetap berada di perangkat Anda."
+    },
+    {
+      "q": "Apakah penggabungan menurunkan kualitas?",
+      "a": "Tidak. Halaman disalin apa adanya, jadi teks dan gambar tetap berkualitas. Ukuran file kurang lebih sama dengan jumlah ukuran file aslinya."
+    },
+    {
+      "q": "Bagaimana dengan PDF yang dilindungi kata sandi?",
+      "a": "PDF seperti itu tidak dapat digabung di sini. Hapus dulu kata sandinya di aplikasi yang Anda gunakan untuk melindunginya."
+    },
+    {
+      "q": "Apakah penanda, kolom formulir, dan tautan tetap ada?",
+      "a": "Isi halaman, teks, dan gambar tetap ada. Penanda, kolom formulir, dan tautan ke halaman lain mungkin tidak ikut terbawa ke file gabungan."
+    },
+    {
+      "q": "Apakah ada batas halaman atau file?",
+      "a": "Maksimal 20 file dengan ukuran 50 MB per file. Dokumen yang sangat besar mungkin lambat di ponsel lama."
+    },
+    {
+      "q": "Bisakah saya mengubah urutan setelahnya?",
+      "a": "Bisa, sebelum menggabungkan. Gunakan tanda panah atas dan bawah di samping setiap file."
+    }
+  ]
+}

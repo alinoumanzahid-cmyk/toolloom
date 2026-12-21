@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "Mensuelle",
+    "freq.4": "Trimestrielle",
+    "freq.2": "Semestrielle",
+    "freq.1": "Annuelle",
+    "error.principalNegative": "Le capital de départ ne peut pas être négatif.",
+    "error.rateRange": "Le taux d'intérêt doit être compris entre 0 et 100.",
+    "error.yearsRange": "Le nombre d'années doit être supérieur à 0 et ne pas dépasser 100.",
+    "error.monthlyNegative": "Le versement mensuel ne peut pas être négatif.",
+    "error.monthlyNaN": "Le versement mensuel doit être un nombre.",
+    "card.savings": "Votre épargne",
+    "card.balance": "Votre solde",
+    "field.principal": "Capital de départ",
+    "field.rate": "Taux d'intérêt par an (%)",
+    "field.years": "Nombre d'années",
+    "field.monthly": "Versement mensuel",
+    "field.monthlyHint": "facultatif",
+    "field.frequency": "Les intérêts sont ajoutés",
+    "result.final": "Solde final",
+    "result.contributed": "Total versé",
+    "result.interest": "Intérêts gagnés",
+    "result.empty": "Saisissez le capital de départ, le taux et la durée.",
+    "schedule.label": "Année par année",
+    "schedule.summary": "Solde année par année",
+    "schedule.year": "Année",
+    "schedule.balance": "Solde en fin d'année"
+  }
+}

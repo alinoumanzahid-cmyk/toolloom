@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Unisci PDF",
+    "filesInOrder": "File in ordine",
+    "pageCount.one": "{n} pagina",
+    "pageCount.other": "{n} pagine",
+    "moveUp": "Sposta {name} in su",
+    "moveDown": "Sposta {name} in giù",
+    "removeNamed": "Rimuovi {name}",
+    "total.oneFileOnePage": "{files} file, {pages} pagina in totale. Aggiungi almeno un altro file per unire.",
+    "total.oneFileManyPages": "{files} file, {pages} pagine in totale. Aggiungi almeno un altro file per unire.",
+    "total.manyFilesOnePage": "{files} file, {pages} pagina in totale.",
+    "total.manyFilesManyPages": "{files} file, {pages} pagine in totale.",
+    "merging": "Unione in corso…",
+    "merge": "Unisci PDF",
+    "clearAll": "Cancella tutto",
+    "result": "Uniti {files} file in un unico PDF di {pages} pagine ({size}).",
+    "error.tooMany": "Solo {max} file alla volta. {name} è stato saltato.",
+    "error.unreadable": "Impossibile leggere {name}.",
+    "error.mergeFailed": "Impossibile unire i PDF."
+  }
+}

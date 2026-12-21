@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "Isi kode QR Anda",
+    "textLabel": "Teks atau tautan",
+    "eccLabel": "Koreksi kesalahan",
+    "ecc.L": "Rendah (7%)",
+    "ecc.M": "Sedang (15%)",
+    "ecc.Q": "Kuartil (25%)",
+    "ecc.H": "Tinggi (30%)",
+    "sizeLabel": "Ukuran:",
+    "sizeValue": "{size} px",
+    "sizeAria": "Ukuran gambar",
+    "marginLabel": "Margin:",
+    "marginValue": "{margin} modul",
+    "marginAria": "Margin",
+    "codeColour": "Warna kode",
+    "bgColour": "Warna latar",
+    "warn.similar": "Warna-warna ini terlalu mirip. Kode mungkin tidak dapat dipindai. Gunakan kode gelap di atas latar terang.",
+    "warn.darker": "Banyak pemindai membutuhkan kode yang lebih gelap di atas latar yang lebih terang. Coba dengan ponsel Anda.",
+    "resultTitle": "Kode QR Anda",
+    "qrAria": "Kode QR Anda",
+    "info": "Versi {version} ({modules} × {modules} modul)",
+    "downloadPng": "Unduh PNG",
+    "downloadSvg": "Unduh SVG",
+    "error.image": "Gambar tidak dapat dibuat.",
+    "error.generic": "Terjadi kesalahan."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez ou collez le lien ou le texte à mettre dans le code.",
+    "Choisissez la taille, la marge et le niveau de correction d'erreurs. Les réglages par défaut conviennent à la plupart des usages.",
+    "Vous pouvez changer les couleurs. Gardez un code foncé sur un fond clair pour que les téléphones puissent le lire.",
+    "Téléchargez le code en PNG pour le partager ou en SVG pour l'impression, et testez-le avec votre téléphone."
+  ],
+  "benefits": [
+    "Ce sont des codes statiques : ils contiennent directement votre texte, n'expirent jamais et ne dépendent d'aucun site web ni abonnement.",
+    "Téléchargez un PNG, ou un SVG qui reste net à toutes les tailles d'impression.",
+    "Choisissez une correction d'erreurs de 7 % à 30 % pour que le code reste lisible s'il est sale ou en partie masqué.",
+    "Confidentiel : le code est généré sur votre appareil, rien n'est envoyé."
+  ],
+  "examples": [
+    "Un lien comme https://example.com donne un petit code de 25 par 25 modules, facile à scanner.",
+    "Une correction d'erreurs plus élevée rend le code plus dense : 19 caractères occupent 25 modules de large au niveau par défaut."
+  ],
+  "faq": [
+    {
+      "q": "Les QR codes expirent-ils ?",
+      "a": "Non. Le code contient votre texte lui-même, il fonctionne donc pour toujours. Il ne passe pas par un service de redirection qui pourrait être désactivé."
+    },
+    {
+      "q": "Qu'est-ce que la correction d'erreurs ?",
+      "a": "Elle ajoute des données supplémentaires pour que le code reste lisible si une partie est abîmée ou masquée. Les niveaux L, M, Q et H récupèrent environ 7 %, 15 %, 25 % et 30 %. Les niveaux plus élevés rendent le code plus grand."
+    },
+    {
+      "q": "Que puis-je mettre dans un QR code ?",
+      "a": "N'importe quel texte : une adresse web, un numéro de téléphone, une adresse e-mail, un simple message, ou les informations Wi-Fi écrites ainsi : WIFI:T:WPA;S:NomDuReseau;P:MotDePasse;;"
+    },
+    {
+      "q": "Quelle taille d'impression prévoir ?",
+      "a": "Au moins 2 cm (environ 0,8 pouce) de large pour un scan de près. Plus grand pour les affiches ou les panneaux. Utilisez le téléchargement SVG pour l'impression, car il ne devient jamais flou."
+    },
+    {
+      "q": "Pourquoi mon code ne se scanne-t-il pas ?",
+      "a": "Vérifiez le contraste : utilisez un code foncé sur un fond clair et laissez la marge vide autour. Un texte très long donne des codes denses, plus difficiles à scanner : raccourcissez le texte ou utilisez un lien."
+    },
+    {
+      "q": "Mon texte est-il envoyé quelque part ?",
+      "a": "Non. Le code est généré dans votre navigateur. QR Code est une marque déposée de DENSO WAVE INCORPORATED."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "Your date of birth",
+    "birthLabel": "Date of birth",
+    "ageAtLabel": "Age at",
+    "ageAtHint": "(leave empty for today)",
+    "error.order": "The date of birth must be before the \"Age at\" date.",
+    "error.invalid": "Please enter a valid date.",
+    "ageCardTitle": "Your age",
+    "result": "{years} years, {months} months, {days} days",
+    "totalMonths": "Total months: {n}",
+    "totalWeeks": "Total weeks: {n}",
+    "totalDays": "Total days: {n}",
+    "birthdayToday": "Today is the birthday! Turning {turning}.",
+    "nextBirthdayOne": "Next birthday: {date}, turning {turning}, in {n} day.",
+    "nextBirthdayOther": "Next birthday: {date}, turning {turning}, in {n} days.",
+    "empty": "Enter a date of birth to see the result."
+  }
+}

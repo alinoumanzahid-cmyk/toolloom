@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "Contenuto del tuo codice QR",
+    "textLabel": "Testo o link",
+    "eccLabel": "Correzione degli errori",
+    "ecc.L": "Bassa (7%)",
+    "ecc.M": "Media (15%)",
+    "ecc.Q": "Quartile (25%)",
+    "ecc.H": "Alta (30%)",
+    "sizeLabel": "Dimensione:",
+    "sizeValue": "{size} px",
+    "sizeAria": "Dimensione dell'immagine",
+    "marginLabel": "Margine:",
+    "marginValue": "{margin} moduli",
+    "marginAria": "Margine",
+    "codeColour": "Colore del codice",
+    "bgColour": "Colore dello sfondo",
+    "warn.similar": "Questi colori sono troppo simili. Il codice potrebbe non essere letto. Usa un codice scuro su sfondo chiaro.",
+    "warn.darker": "Molti lettori richiedono un codice più scuro su uno sfondo più chiaro. Provalo con il telefono.",
+    "resultTitle": "Il tuo codice QR",
+    "qrAria": "Il tuo codice QR",
+    "info": "Versione {version} ({modules} × {modules} moduli)",
+    "downloadPng": "Scarica PNG",
+    "downloadSvg": "Scarica SVG",
+    "error.image": "Impossibile creare l'immagine.",
+    "error.generic": "Qualcosa è andato storto."
+  }
+}

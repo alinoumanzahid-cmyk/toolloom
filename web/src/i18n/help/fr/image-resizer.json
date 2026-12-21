@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez une ou plusieurs images en les glissant ou en cliquant sur la zone d'ajout.",
+    "Choisissez un mode : pixels exacts, pourcentage, ou un préréglage comme 1080 x 1080 pour une publication carrée sur les réseaux sociaux.",
+    "Gardez l'option Conserver les proportions activée pour éviter de déformer l'image. Modifiez la largeur et la hauteur suit automatiquement.",
+    "Sélectionnez un format de sortie si vous le souhaitez, vérifiez l'aperçu et téléchargez vos images redimensionnées."
+  ],
+  "benefits": [
+    "Confidentiel : rien n'est envoyé, tout le redimensionnement se fait sur votre appareil.",
+    "Résultats exacts : saisissez la taille en pixels demandée par un formulaire, un site ou une plateforme.",
+    "Pratique en lot : redimensionnez plusieurs images à la fois et téléchargez-les ensemble dans un ZIP.",
+    "Sans filigrane, sans inscription et sans limite quotidienne."
+  ],
+  "examples": [
+    "Redimensionnez une photo de 4000 x 3000 en 1600 x 1200 pour un article de blog, ou à 50 % pour une pièce jointe rapide.",
+    "Utilisez le préréglage 1080 x 1080 pour préparer une image carrée pour les réseaux sociaux."
+  ],
+  "faq": [
+    {
+      "q": "Mes images sont-elles envoyées sur un serveur ?",
+      "a": "Non. Le redimensionnement se fait dans votre navigateur. Vos images ne quittent jamais votre appareil."
+    },
+    {
+      "q": "Que signifie conserver les proportions ?",
+      "a": "Cela garde le rapport d'origine entre la largeur et la hauteur pour que l'image ne soit ni étirée ni écrasée. Quand l'option est activée, modifier une dimension met l'autre à jour."
+    },
+    {
+      "q": "Le redimensionnement réduit-il la qualité de l'image ?",
+      "a": "Réduire une image la garde nette. Agrandir une image au-delà de l'original ne peut pas ajouter de détails, elle peut donc paraître floue."
+    },
+    {
+      "q": "Quels formats de sortie sont disponibles ?",
+      "a": "JPG, PNG et WebP. Certains navigateurs ne peuvent pas enregistrer en WebP ; dans ce cas, l'outil vous le dit et utilise le PNG à la place."
+    },
+    {
+      "q": "Que deviennent les fonds transparents des PNG ?",
+      "a": "La transparence est conservée pour le PNG et le WebP. Le JPG ne gère pas la transparence, les zones transparentes deviennent donc blanches."
+    },
+    {
+      "q": "Quelle taille peut avoir le résultat ?",
+      "a": "La sortie est limitée à 16 000 pixels par côté et à 100 mégapixels au total, pour garder votre navigateur stable."
+    }
+  ]
+}

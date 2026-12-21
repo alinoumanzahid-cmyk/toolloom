@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Scegli metrico (kg e cm) o imperiale (libbre, piedi e pollici).",
+    "Inserisci il tuo peso e la tua altezza.",
+    "Leggi il tuo BMI e la sua categoria.",
+    "Usa l'intervallo di peso sano per vedere cosa significa un BMI da 18,5 a 24,9 per la tua altezza."
+  ],
+  "benefits": [
+    "Funziona in chilogrammi e centimetri o in libbre, piedi e pollici.",
+    "Mostra l'intervallo di peso che corrisponde a un BMI normale per la tua altezza.",
+    "Usa le categorie standard per adulti dell'Organizzazione Mondiale della Sanità.",
+    "Riservato: le tue misure non lasciano mai il tuo dispositivo."
+  ],
+  "examples": [
+    "70 kg con 175 cm danno un BMI di 22,9, che rientra nell'intervallo di normopeso.",
+    "6 ft (72 in) e 200 lb danno un BMI di 27,1, che rientra nell'intervallo di sovrappeso."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola il BMI?",
+      "a": "Il BMI è il tuo peso in chilogrammi diviso per l'altezza in metri al quadrato. In libbre e pollici la formula è la stessa dopo la conversione in metrico."
+    },
+    {
+      "q": "Quali sono le categorie del BMI?",
+      "a": "Per gli adulti: sotto 18,5 è sottopeso, da 18,5 a 24,9 è normopeso, da 25 a 29,9 è sovrappeso e da 30 in su è obesità."
+    },
+    {
+      "q": "Il BMI è accurato per tutti?",
+      "a": "No. Il BMI non distingue il muscolo dal grasso, quindi gli atleti possono ottenere valori alti. Inoltre non è adatto allo stesso modo a bambini, adolescenti, donne in gravidanza e anziani. Consideralo un'indicazione di massima."
+    },
+    {
+      "q": "Questa è una consulenza medica?",
+      "a": "No. È un semplice calcolatore generico. Parla con un medico o un dietista della tua salute e del tuo peso."
+    },
+    {
+      "q": "Le categorie cambiano da paese a paese?",
+      "a": "Le categorie dell'OMS sono usate quasi ovunque. Alcuni paesi, tra cui parti dell'Asia, suggeriscono soglie più basse per il rischio per la salute, quindi chiedi al tuo medico quali valgono per te."
+    }
+  ]
+}

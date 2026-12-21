@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "HEIC to JPG 변환기",
+    "error.wrongType": "{name}: 이 도구는 HEIC 또는 HEIF 사진만 사용할 수 있습니다.",
+    "error.empty": "{name}: 빈 파일입니다.",
+    "error.tooLarge": "{name}: 50 MB를 초과합니다.",
+    "drop.title": "HEIC 사진을 여기로 끌어다 놓으세요",
+    "drop.reading": "사진을 읽는 중…",
+    "drop.hint": "HEIC 또는 HEIF, 파일당 최대 50 MB. 첫 번째 사진은 몇 초 걸릴 수 있습니다.",
+    "drop.button": "HEIC 사진 선택",
+    "convertToLabel": "변환 형식",
+    "convertTo": "{format}(으)로 변환",
+    "quality": "품질:",
+    "qualityLabel": "JPG 품질",
+    "downloadAll": "모두 다운로드 (ZIP)",
+    "clearAll": "모두 지우기"
+  }
+}

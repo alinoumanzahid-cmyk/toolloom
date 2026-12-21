@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Fusion de PDF",
+    "filesInOrder": "Fichiers dans l'ordre",
+    "pageCount.one": "{n} page",
+    "pageCount.other": "{n} pages",
+    "moveUp": "Monter {name}",
+    "moveDown": "Descendre {name}",
+    "removeNamed": "Supprimer {name}",
+    "total.oneFileOnePage": "{files} fichier, {pages} page au total. Ajoutez au moins un fichier de plus pour fusionner.",
+    "total.oneFileManyPages": "{files} fichier, {pages} pages au total. Ajoutez au moins un fichier de plus pour fusionner.",
+    "total.manyFilesOnePage": "{files} fichiers, {pages} page au total.",
+    "total.manyFilesManyPages": "{files} fichiers, {pages} pages au total.",
+    "merging": "Fusion…",
+    "merge": "Fusionner les PDF",
+    "clearAll": "Tout effacer",
+    "result": "{files} fichiers fusionnés en un seul PDF de {pages} pages ({size}).",
+    "error.tooMany": "Seulement {max} fichiers à la fois. {name} a été ignoré.",
+    "error.unreadable": "{name} n'a pas pu être lu.",
+    "error.mergeFailed": "Les PDF n'ont pas pu être fusionnés."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "label": "Сжатие PDF",
+    "error.failed": "Не удалось сжать PDF.",
+    "progress": "Сжатие изображения {n} из {total}…",
+    "pages.one": "{n} страница",
+    "pages.few": "{n} страницы",
+    "pages.many": "{n} страниц",
+    "pages.other": "{n} страницы",
+    "level.legend": "Степень сжатия",
+    "level.low": "Слабое",
+    "level.low.hint": "лучшее качество, файл поменьше",
+    "level.medium": "Среднее",
+    "level.medium.hint": "хорошее качество, файл намного меньше",
+    "level.high": "Сильное",
+    "level.high.hint": "самый маленький файл, изображения мягче",
+    "compress": "Сжать PDF",
+    "compressing": "Сжатие…",
+    "chooseAnother": "Выбрать другой PDF",
+    "saved": "(экономия {percent})",
+    "recompressed": "Пересжато изображений: {replaced} из {images}.",
+    "downloadCompressed": "Скачать сжатый PDF",
+    "noSave.noImages": "Этот PDF не удалось уменьшить. В нём нет картинок, это в основном текст, и он уже компактный.",
+    "noSave.withImages": "Этот PDF не удалось уменьшить. Можно было пересжать изображений: {eligible} из {images}, но ни одно не стало меньше. Попробуйте более сильное сжатие."
+  }
+}

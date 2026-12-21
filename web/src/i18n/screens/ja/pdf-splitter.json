@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "PDF分割",
+    "error.wholeNumber": "1以上の整数でページ数を入力してください。",
+    "error.tooMany": "{count}ファイルになってしまいます。上限は{max}ファイルです。",
+    "error.splitFailed": "PDFを分割できませんでした。",
+    "result.single": "PDFを1つ作成しました。",
+    "result.zip": "{count}個のPDFをZIPファイルにまとめました。",
+    "pages.other": "{n}ページ",
+    "howToSplit": "分割方法",
+    "mode.each": "1ページごとに1ファイル",
+    "mode.every": "Nページごとに新しいファイル",
+    "mode.ranges": "ページ範囲を指定",
+    "pagesPerFile": "1ファイルあたりのページ数",
+    "pageRanges": "ページ範囲",
+    "pageRangesHint": "例：1-3, 4-6",
+    "plan.other": "{n}個のファイルが作成されます。",
+    "plan.empty": "分割するページ範囲を入力してください。",
+    "splitting": "分割中…",
+    "split": "PDFを分割",
+    "chooseAnother": "別のPDFを選択"
+  }
+}

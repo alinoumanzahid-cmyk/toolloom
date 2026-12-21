@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Wählen Sie den Rechner, der zu Ihrer Frage passt, zum Beispiel „Wie viel sind X % von Y“.",
+    "Geben Sie Ihre zwei Zahlen ein. Die Antwort erscheint sofort.",
+    "Ändern Sie eine Zahl, um einen anderen Fall auszuprobieren. Dezimalzahlen sind kein Problem.",
+    "Nutzen Sie den Rechner für die prozentuale Veränderung, um einen alten und einen neuen Wert zu vergleichen."
+  ],
+  "benefits": [
+    "Vier Rechner auf einer Seite: Prozent von, wie viel Prozent, prozentuale Veränderung sowie Erhöhung oder Verringerung.",
+    "Sofortige Ergebnisse, ohne dass Sie eine Taste drücken müssen.",
+    "Verarbeitet Dezimalzahlen und negative Werte und warnt Sie, wenn eine Berechnung nicht möglich ist, etwa bei einer Division durch null.",
+    "Privat und kostenlos, ohne Anmeldung."
+  ],
+  "examples": [
+    "Wie viel sind 15 % von 200? Die Antwort ist 30, nützlich für Trinkgeld und Rabatte.",
+    "Ein Preis steigt von 80 auf 100. Das ist eine Erhöhung um 25 %.",
+    "20 % Rabatt auf einen Preis von 150: Verringern Sie 150 um 20 %, und Sie erhalten 120."
+  ],
+  "faq": [
+    {
+      "q": "Wie berechne ich einen Prozentsatz einer Zahl?",
+      "a": "Multiplizieren Sie die Zahl mit dem Prozentsatz und teilen Sie durch 100. Zum Beispiel sind 15 % von 200 gleich 200 x 15 / 100 = 30."
+    },
+    {
+      "q": "Wie ermittle ich die prozentuale Veränderung?",
+      "a": "Ziehen Sie den alten Wert vom neuen Wert ab, teilen Sie durch den alten Wert und multiplizieren Sie mit 100. Ein positives Ergebnis ist eine Erhöhung, ein negatives eine Verringerung."
+    },
+    {
+      "q": "Warum lässt sich die prozentuale Veränderung nicht von null aus berechnen?",
+      "a": "Die Formel teilt durch den Ausgangswert, und eine Division durch null hat kein Ergebnis. Jede Veränderung von null aus ist als Prozentwert nicht definiert."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Prozent und Prozentpunkten?",
+      "a": "Steigt ein Satz von 10 % auf 15 %, ist er um 5 Prozentpunkte gestiegen, was einer Erhöhung des Satzes um 50 % entspricht."
+    },
+    {
+      "q": "Wie ziehe ich einen Rabatt von einem Preis ab?",
+      "a": "Nutzen Sie den Rechner für die Verringerung: Geben Sie den Preis und den Rabatt in Prozent ein. Das Ergebnis ist der Preis nach dem Rabatt."
+    },
+    {
+      "q": "Wie viele Dezimalstellen werden angezeigt?",
+      "a": "Die Ergebnisse werden auf höchstens 4 Dezimalstellen gerundet."
+    }
+  ]
+}

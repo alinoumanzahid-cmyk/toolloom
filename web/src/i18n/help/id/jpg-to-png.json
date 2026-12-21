@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Tambahkan satu gambar JPG atau JPEG atau lebih.",
+    "Tunggu sebentar selagi gambar dikonversi di perangkat Anda.",
+    "Unduh tiap PNG, atau semuanya sebagai ZIP."
+  ],
+  "benefits": [
+    "Mengonversi banyak gambar sekaligus dan mengunduhnya dalam ZIP.",
+    "Privat: foto Anda tidak pernah keluar dari perangkat.",
+    "Mempertahankan ukuran piksel penuh dari aslinya.",
+    "Gratis, tanpa pendaftaran dan tanpa watermark."
+  ],
+  "examples": [
+    "Foto 3 MB photo.jpg menjadi photo.png, biasanya file yang lebih besar karena PNG bersifat lossless.",
+    "Ubah logo yang tersimpan sebagai JPG menjadi PNG agar bisa diedit tanpa kehilangan kualitas lebih jauh."
+  ],
+  "faq": [
+    {
+      "q": "Apakah mengonversi JPG ke PNG membuat gambar lebih baik?",
+      "a": "Tidak. JPG sudah kehilangan sebagian detail, dan PNG tidak dapat mengembalikannya. PNG hanya mencegah kehilangan lebih lanjut saat Anda menyimpan dan mengedit lagi."
+    },
+    {
+      "q": "Mengapa PNG lebih besar dari JPG?",
+      "a": "PNG menyimpan setiap piksel dengan persis, sedangkan JPG membuang detail untuk menghemat ruang. Foto sering menjadi 3 sampai 10 kali lebih besar sebagai PNG."
+    },
+    {
+      "q": "Apakah PNG akan memiliki latar belakang transparan?",
+      "a": "Tidak. JPG tidak memiliki transparansi, jadi PNG memiliki latar belakang padat yang sama. Gunakan penghapus latar belakang untuk membuat bagian tertentu transparan."
+    },
+    {
+      "q": "Apakah ada batas ukuran file?",
+      "a": "Setiap gambar bisa hingga 50 MB dan 100 megapiksel, dan Anda bisa menambahkan hingga 50 gambar sekaligus."
+    },
+    {
+      "q": "Apakah gambar saya diunggah?",
+      "a": "Tidak. Gambar dikonversi di browser Anda dan tidak pernah dikirim ke server."
+    }
+  ]
+}

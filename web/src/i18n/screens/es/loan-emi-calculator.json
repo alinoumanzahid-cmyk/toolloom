@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "El monto del préstamo debe ser mayor que cero.",
+    "error.rateRange": "La tasa de interés debe estar entre 0 y 100%.",
+    "error.termRange": "El plazo debe estar entre 1 mes y {years} años.",
+    "error.tooLarge": "Ese monto es demasiado grande.",
+    "details.title": "Datos del préstamo",
+    "label.amount": "Monto del préstamo",
+    "label.rate": "Tasa de interés anual (%)",
+    "label.term": "Plazo del préstamo",
+    "label.unit": "Unidad del plazo",
+    "unit.years": "Años",
+    "unit.months": "Meses",
+    "repayment.title": "Tu pago",
+    "monthlyPayment": "Cuota mensual:",
+    "totalInterest": "Interés total",
+    "totalRepaid": "Total pagado",
+    "estimateNote": "Es solo una estimación. Las cifras de tu prestamista pueden variar ligeramente.",
+    "enterPrompt": "Introduce el monto, la tasa y el plazo.",
+    "schedule.title": "Tabla de amortización",
+    "schedule.yearlyCaption": "Resumen anual",
+    "schedule.monthlyCaption": "Pagos mensuales",
+    "col.year": "Año",
+    "col.month": "Mes",
+    "col.paid": "Pagado",
+    "col.payment": "Cuota",
+    "col.interest": "Interés",
+    "col.principal": "Capital",
+    "col.balance": "Saldo",
+    "schedule.showAll": "Mostrar todos los pagos mensuales ({n})"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "label": "画像をPDFに変換",
+    "jpg.dropTitle": "ここにJPG写真をドラッグ＆ドロップ",
+    "jpg.dropHint": "JPGまたはJPEG（1枚あたり最大50 MB）",
+    "jpg.dropButton": "JPG写真を選択",
+    "error.unreadable": "{name}を読み込めませんでした。",
+    "error.createFailed": "PDFを作成できませんでした。",
+    "result": "{n}ページのPDFを作成しました（{size}）。",
+    "pagesInOrder": "ページの順番",
+    "moveUp": "{name}を上へ移動",
+    "moveDown": "{name}を下へ移動",
+    "pageSize": "ページサイズ",
+    "size.a4": "A4",
+    "size.letter": "USレター",
+    "size.fit": "画像に合わせる",
+    "orientation": "向き",
+    "orientation.auto": "自動",
+    "orientation.portrait": "縦",
+    "orientation.landscape": "横",
+    "margin": "余白",
+    "margin.none": "なし",
+    "margin.small": "小",
+    "margin.large": "大",
+    "creating": "作成中…",
+    "create.other": "PDFを作成（{n}ページ）",
+    "clearAll": "すべてクリア"
+  }
+}

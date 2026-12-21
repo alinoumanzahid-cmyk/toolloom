@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade una o más imágenes arrastrándolas o haciendo clic en el área de carga.",
+    "Elige un modo: píxeles exactos, porcentaje o un preajuste como 1080 x 1080 para una publicación cuadrada en redes sociales.",
+    "Deja activada la opción Mantener la proporción para evitar deformaciones. Cambia el ancho y el alto se ajusta automáticamente.",
+    "Elige un formato de salida si quieres uno, revisa la vista previa y descarga tus imágenes redimensionadas."
+  ],
+  "benefits": [
+    "Privado: no se sube nada, todo el cambio de tamaño se hace en tu dispositivo.",
+    "Resultados exactos: introduce el tamaño en píxeles que pide un formulario, un sitio web o una plataforma.",
+    "Ideal para varias imágenes: cambia el tamaño de muchas a la vez y descárgalas juntas en un ZIP.",
+    "Sin marcas de agua, sin registro y sin límites diarios."
+  ],
+  "examples": [
+    "Cambia una foto de 4000 x 3000 a 1600 x 1200 para una entrada de blog, o al 50% para un adjunto de correo rápido.",
+    "Usa el preajuste de 1080 x 1080 para preparar una imagen cuadrada para redes sociales."
+  ],
+  "faq": [
+    {
+      "q": "¿Se suben mis imágenes a un servidor?",
+      "a": "No. El cambio de tamaño se hace en tu navegador. Tus imágenes nunca salen de tu dispositivo."
+    },
+    {
+      "q": "¿Qué significa mantener la proporción?",
+      "a": "Mantiene la relación original entre ancho y alto para que la imagen no se estire ni se aplaste. Cuando está activada, al cambiar una dimensión se actualiza la otra."
+    },
+    {
+      "q": "¿Cambiar el tamaño reduce la calidad de la imagen?",
+      "a": "Hacer una imagen más pequeña la mantiene nítida. Hacerla más grande que la original no puede añadir detalle, así que las imágenes ampliadas pueden verse borrosas."
+    },
+    {
+      "q": "¿Qué formatos de salida hay?",
+      "a": "JPG, PNG y WebP. Algunos navegadores no pueden guardar WebP; en ese caso la herramienta te avisa y usa PNG."
+    },
+    {
+      "q": "¿Qué pasa con los fondos transparentes de los PNG?",
+      "a": "La transparencia se conserva en PNG y WebP. JPG no admite transparencia, así que las zonas transparentes se vuelven blancas."
+    },
+    {
+      "q": "¿Qué tan grande puede ser el resultado?",
+      "a": "El resultado está limitado a 16,000 píxeles por lado y 100 megapíxeles en total, para mantener estable tu navegador."
+    }
+  ]
+}

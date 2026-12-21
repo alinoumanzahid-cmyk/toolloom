@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "PDF-Trenner",
+    "error.wholeNumber": "Geben Sie eine ganze Seitenzahl ein, mindestens 1.",
+    "error.tooMany": "Das würde {count} Dateien ergeben. Das Limit liegt bei {max}.",
+    "error.splitFailed": "Die PDF konnte nicht geteilt werden.",
+    "result.single": "1 PDF erstellt.",
+    "result.zip": "{count} PDFs in einer ZIP-Datei erstellt.",
+    "pages.one": "{n} Seite",
+    "pages.other": "{n} Seiten",
+    "howToSplit": "Art der Teilung",
+    "mode.each": "Eine Datei pro Seite",
+    "mode.every": "Neue Datei alle N Seiten",
+    "mode.ranges": "Eigene Seitenbereiche",
+    "pagesPerFile": "Seiten pro Datei",
+    "pageRanges": "Seitenbereiche",
+    "pageRangesHint": "zum Beispiel 1-3, 4-6",
+    "plan.one": "Dabei entsteht {n} Datei.",
+    "plan.other": "Dabei entstehen {n} Dateien.",
+    "plan.empty": "Geben Sie die Seitenbereiche ein, an denen geteilt werden soll.",
+    "splitting": "Wird geteilt…",
+    "split": "PDF teilen",
+    "chooseAnother": "Andere PDF auswählen"
+  }
+}

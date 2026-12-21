@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "두 숫자를 모두 입력하세요",
+    "percent": "퍼센트 (%)",
+    "ofNumber": "기준 숫자",
+    "number": "숫자",
+    "direction": "방향",
+    "increase": "증가",
+    "decrease": "감소",
+    "card.percentOf.title": "Y의 X%는 얼마일까요?",
+    "card.whatPercent.title": "X는 Y의 몇 %일까요?",
+    "card.change.title": "X에서 Y로의 변화율",
+    "card.adjust.title": "숫자를 퍼센트만큼 늘리거나 줄이기",
+    "numberX": "숫자 (X)",
+    "totalY": "전체 (Y)",
+    "oldValueX": "이전 값 (X)",
+    "newValueY": "새 값 (Y)",
+    "error.divideByZero": "0으로 나눌 수 없습니다.",
+    "error.fromZero": "0에서의 변화는 퍼센트로 나타낼 수 없습니다."
+  }
+}

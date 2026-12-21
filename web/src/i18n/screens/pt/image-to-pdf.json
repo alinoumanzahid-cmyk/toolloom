@@ -1,0 +1,5 @@
+{"strings":{
+"label":"Imagem para PDF","jpg.dropTitle":"Arraste e solte fotos JPG aqui","jpg.dropHint":"JPG ou JPEG, até 50 MB cada","jpg.dropButton":"Escolher fotos JPG",
+"error.unreadable":"Não foi possível ler {name}.","error.createFailed":"Não foi possível criar o PDF.","result":"PDF de {n} páginas criado ({size}).","pagesInOrder":"Páginas em ordem","moveUp":"Mover {name} para cima","moveDown":"Mover {name} para baixo",
+"pageSize":"Tamanho da página","size.a4":"A4","size.letter":"Carta (EUA)","size.fit":"Ajustar à imagem","orientation":"Orientação","orientation.auto":"Automática","orientation.portrait":"Retrato","orientation.landscape":"Paisagem",
+"margin":"Margem","margin.none":"Nenhuma","margin.small":"Pequena","margin.large":"Grande","creating":"Criando…","create.one":"Criar PDF ({n} página)","create.other":"Criar PDF ({n} páginas)","clearAll":"Limpar tudo"}}

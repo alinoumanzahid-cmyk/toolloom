@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "贷款金额必须大于零。",
+    "error.rateRange": "利率必须在 0 到 100% 之间。",
+    "error.termRange": "贷款期限必须在 1 个月到 {years} 年之间。",
+    "error.tooLarge": "金额太大。",
+    "details.title": "贷款信息",
+    "label.amount": "贷款金额",
+    "label.rate": "年利率（%）",
+    "label.term": "贷款期限",
+    "label.unit": "期限单位",
+    "unit.years": "年",
+    "unit.months": "月",
+    "repayment.title": "你的还款",
+    "monthlyPayment": "每月还款额：",
+    "totalInterest": "利息总额",
+    "totalRepaid": "还款总额",
+    "estimateNote": "仅为估算。贷款机构给出的数字可能略有不同。",
+    "enterPrompt": "请输入金额、利率和期限。",
+    "schedule.title": "还款计划",
+    "schedule.yearlyCaption": "年度汇总",
+    "schedule.monthlyCaption": "每月还款",
+    "col.year": "年",
+    "col.month": "月",
+    "col.paid": "已还",
+    "col.payment": "还款额",
+    "col.interest": "利息",
+    "col.principal": "本金",
+    "col.balance": "余额",
+    "schedule.showAll": "显示每一期还款（{n}）"
+  }
+}

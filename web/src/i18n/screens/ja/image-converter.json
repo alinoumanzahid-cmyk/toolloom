@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "画像変換",
+    "preset.jpgToPng": "JPGからPNGへの変換",
+    "preset.pngToJpg": "PNGからJPGへの変換",
+    "preset.webp": "WebP変換",
+    "fellBack": "お使いのブラウザでは選択した形式で保存できないため、PNGを使用しました。",
+    "dropHint": "{label}（1枚あたり最大50 MB）",
+    "convertToGroup": "変換後の形式",
+    "convertTo": "{label}に変換",
+    "quality": "画質：",
+    "qualityLabel": "変換の画質",
+    "downloadAll": "すべてダウンロード（ZIP）",
+    "clearAll": "すべてクリア"
+  }
+}

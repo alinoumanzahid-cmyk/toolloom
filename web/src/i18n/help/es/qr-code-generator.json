@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Escribe o pega el enlace o el texto que quieres en el código.",
+    "Elige el tamaño, el margen y el nivel de corrección de errores. La configuración predeterminada sirve para la mayoría de los usos.",
+    "Si quieres, cambia los colores. Mantén un código oscuro sobre un fondo claro para que los teléfonos puedan escanearlo.",
+    "Descarga el código como PNG para compartirlo o como SVG para imprimirlo, y pruébalo con tu teléfono."
+  ],
+  "benefits": [
+    "Son códigos estáticos: contienen tu texto directamente, nunca caducan y no dependen de ningún sitio web ni suscripción.",
+    "Descarga un PNG o un SVG que se ve nítido en cualquier tamaño de impresión.",
+    "Elige una corrección de errores del 7% al 30% para que el código se pueda escanear aunque esté sucio o parcialmente tapado.",
+    "Privado: el código se genera en tu dispositivo y no se sube nada."
+  ],
+  "examples": [
+    "Un enlace como https://example.com genera un código pequeño de 25 por 25 módulos, fácil de escanear.",
+    "Una corrección de errores más alta hace el código más denso: 19 caracteres ocupan 25 módulos de ancho con el nivel predeterminado."
+  ],
+  "faq": [
+    {
+      "q": "¿Los códigos QR caducan?",
+      "a": "No. El código contiene tu texto en sí, así que funciona para siempre. No pasa por un servicio de redirección que se pueda desactivar."
+    },
+    {
+      "q": "¿Qué es la corrección de errores?",
+      "a": "Añade datos adicionales para que el código se pueda leer aunque una parte esté dañada o tapada. Los niveles L, M, Q y H recuperan aproximadamente el 7%, 15%, 25% y 30%. Los niveles más altos hacen el código más grande."
+    },
+    {
+      "q": "¿Qué puedo poner en un código QR?",
+      "a": "Cualquier texto: una dirección web, un número de teléfono, un correo electrónico, un mensaje sencillo o los datos de una red Wi-Fi escritos como WIFI:T:WPA;S:NombreDeRed;P:Contraseña;;"
+    },
+    {
+      "q": "¿De qué tamaño debo imprimirlo?",
+      "a": "Al menos 2 cm (unas 0.8 pulgadas) de ancho para escanearlo de cerca. Más grande para carteles o letreros. Usa la descarga en SVG para imprimir, porque nunca se ve borroso."
+    },
+    {
+      "q": "¿Por qué no se escanea mi código?",
+      "a": "Revisa el contraste: usa un código oscuro sobre un fondo claro y deja el margen vacío alrededor. Un texto muy largo genera códigos densos que cuestan más de escanear, así que acorta el texto o usa un enlace."
+    },
+    {
+      "q": "¿Mi texto se envía a algún sitio?",
+      "a": "No. El código se genera en tu navegador. QR Code es una marca registrada de DENSO WAVE INCORPORATED."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "折后价格",
+    "card.find": "计算折扣百分比",
+    "field.originalPrice": "原价",
+    "field.discount": "折扣（%）",
+    "field.extraDiscount": "额外折扣（%）",
+    "field.tax": "销售税或增值税（%）",
+    "field.salePrice": "售价",
+    "hint.optional": "可选",
+    "error.negative": "价格不能为负数。",
+    "error.discountRange": "折扣必须在 0 到 100% 之间。",
+    "error.taxRange": "税率必须在 0 到 100% 之间。",
+    "error.originalZero": "原价必须大于零。",
+    "result.salePrice": "售价",
+    "result.save": "你节省",
+    "result.saveValue": "{amount}（{percent}%）",
+    "result.tax": "税额",
+    "result.total": "应付总额",
+    "prompt.enterPrice": "请输入价格和折扣。",
+    "prompt.enterBoth": "请输入两个价格",
+    "found.increase": "涨价 {value}",
+    "found.off": "优惠 {value}"
+  }
+}

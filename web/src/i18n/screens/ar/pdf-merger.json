@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ariaLabel": "دمج ملفات PDF",
+    "filesInOrder": "الملفات بالترتيب",
+    "pageCount.zero": "{n} صفحة",
+    "pageCount.one": "{n} صفحة",
+    "pageCount.two": "صفحتان",
+    "pageCount.few": "{n} صفحات",
+    "pageCount.many": "{n} صفحة",
+    "pageCount.other": "{n} صفحة",
+    "moveUp": "نقل {name} للأعلى",
+    "moveDown": "نقل {name} للأسفل",
+    "removeNamed": "إزالة {name}",
+    "total.oneFileOnePage": "{files} ملف، {pages} صفحة في المجموع. أضف ملفًا آخر على الأقل للدمج.",
+    "total.oneFileManyPages": "{files} ملف، {pages} صفحة في المجموع. أضف ملفًا آخر على الأقل للدمج.",
+    "total.manyFilesOnePage": "{files} ملفات، {pages} صفحة في المجموع.",
+    "total.manyFilesManyPages": "{files} ملفات، {pages} صفحة في المجموع.",
+    "merging": "جارٍ الدمج…",
+    "merge": "دمج ملفات PDF",
+    "clearAll": "مسح الكل",
+    "result": "تم دمج {files} ملفات في ملف PDF واحد من {pages} صفحة ({size}).",
+    "error.tooMany": "يمكن إضافة {max} ملفًا فقط في المرة الواحدة. تم تخطي {name}.",
+    "error.unreadable": "تعذرت قراءة {name}.",
+    "error.mergeFailed": "تعذر دمج ملفات PDF."
+  }
+}

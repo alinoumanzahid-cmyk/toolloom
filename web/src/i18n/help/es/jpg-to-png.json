@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Añade una o más imágenes JPG o JPEG.",
+    "Espera un momento mientras se convierten en tu dispositivo.",
+    "Descarga cada PNG o todos en un ZIP."
+  ],
+  "benefits": [
+    "Convierte muchas imágenes a la vez y las descarga en un ZIP.",
+    "Privado: tus fotos nunca salen de tu dispositivo.",
+    "Mantiene el tamaño completo en píxeles del original.",
+    "Gratis, sin registro y sin marca de agua."
+  ],
+  "examples": [
+    "Una foto.jpg de 3 MB se convierte en foto.png, normalmente un archivo más grande porque PNG no pierde calidad.",
+    "Convierte un logotipo guardado como JPG a PNG para poder editarlo sin perder más calidad."
+  ],
+  "faq": [
+    {
+      "q": "¿Convertir de JPG a PNG mejora la imagen?",
+      "a": "No. Un JPG ya ha perdido algo de detalle, y PNG no puede recuperarlo. PNG solo evita más pérdidas cuando lo guardas y lo editas de nuevo."
+    },
+    {
+      "q": "¿Por qué el PNG es más grande que el JPG?",
+      "a": "PNG guarda cada píxel exactamente, mientras que JPG descarta detalle para ahorrar espacio. Las fotos suelen ser de 3 a 10 veces más grandes en PNG."
+    },
+    {
+      "q": "¿El PNG tendrá fondo transparente?",
+      "a": "No. Un JPG no tiene transparencia, así que el PNG conserva el mismo fondo sólido. Usa un removedor de fondo para hacer transparentes algunas partes."
+    },
+    {
+      "q": "¿Hay un límite de tamaño de archivo?",
+      "a": "Cada imagen puede ser de hasta 50 MB y 100 megapíxeles, y puedes añadir hasta 50 imágenes a la vez."
+    },
+    {
+      "q": "¿Se suben mis imágenes?",
+      "a": "No. Se convierten en tu navegador y nunca se envían a un servidor."
+    }
+  ]
+}

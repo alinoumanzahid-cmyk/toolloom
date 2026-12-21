@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "生年月日",
+    "birthLabel": "生年月日",
+    "ageAtLabel": "基準日",
+    "ageAtHint": "（空欄の場合は今日）",
+    "error.order": "生年月日は「基準日」より前の日付にしてください。",
+    "error.invalid": "正しい日付を入力してください。",
+    "ageCardTitle": "あなたの年齢",
+    "result": "{years}歳{months}か月{days}日",
+    "totalMonths": "合計月数：{n}",
+    "totalWeeks": "合計週数：{n}",
+    "totalDays": "合計日数：{n}",
+    "birthdayToday": "今日は誕生日です！{turning}歳になります。",
+    "nextBirthdayOne": "次の誕生日：{date}（{turning}歳）、あと{n}日。",
+    "nextBirthdayOther": "次の誕生日：{date}（{turning}歳）、あと{n}日。",
+    "empty": "生年月日を入力すると結果が表示されます。"
+  }
+}

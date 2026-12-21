@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez le montant à convertir.",
+    "Choisissez la devise que vous avez et celle que vous voulez.",
+    "Lisez le montant converti et le taux de change.",
+    "Utilisez le bouton d'inversion pour convertir dans l'autre sens."
+  ],
+  "benefits": [
+    "Plus de 160 devises, dont le dollar américain, l'euro, la livre, la roupie pakistanaise, la roupie indienne, le dirham des Émirats, le riyal saoudien et le yen.",
+    "Les taux sont mis à jour une fois par jour, et la page indique la date de la dernière mise à jour.",
+    "Vos montants ne sont jamais envoyés. Seul le tableau des taux est téléchargé, puis conservé sur votre appareil pendant quelques heures.",
+    "Instantané : le convertisseur fonctionne pendant que vous saisissez."
+  ],
+  "examples": [
+    "100 dollars américains à un taux de 276,80 font environ 27 680 roupies pakistanaises.",
+    "1 euro vaut environ 0,85 livre sterling quand le taux est de 0,85."
+  ],
+  "faq": [
+    {
+      "q": "À quelle fréquence les taux sont-ils mis à jour ?",
+      "a": "Les taux sont mis à jour une fois par jour. La page indique l'heure de la dernière mise à jour. Ce ne sont pas des taux de marché en direct, ils peuvent donc différer de ce que propose une banque ou un bureau de change."
+    },
+    {
+      "q": "Puis-je utiliser ces taux pour une vraie transaction ?",
+      "a": "Non. Ce sont des taux de référence du marché interbancaire, à titre indicatif uniquement. Les banques, les sociétés de cartes et les bureaux de change ajoutent des frais et utilisent leurs propres taux."
+    },
+    {
+      "q": "D'où viennent les taux ?",
+      "a": "D'ExchangeRate-API, un service de données de devises. La page renvoie vers eux comme l'exigent leurs conditions."
+    },
+    {
+      "q": "Quelles données quittent mon appareil ?",
+      "a": "Seulement une demande du tableau des taux, comme toute visite d'un site web. Cette demande révèle votre adresse IP à ExchangeRate-API. Les montants et les devises que vous choisissez ne sont jamais envoyés."
+    },
+    {
+      "q": "Pourquoi indique-t-il que les taux n'ont pas pu être chargés ?",
+      "a": "Le service de taux est peut-être inaccessible ou vous êtes peut-être hors ligne. Si vous avez utilisé le convertisseur récemment, les taux enregistrés lors de votre dernière visite sont utilisés et clairement signalés."
+    },
+    {
+      "q": "Fonctionne-t-il hors ligne ?",
+      "a": "Seulement avec les taux enregistrés lors d'une visite récente. Ils sont conservés sur votre appareil pendant six heures avant que la page essaie d'en télécharger de nouveaux."
+    }
+  ]
+}

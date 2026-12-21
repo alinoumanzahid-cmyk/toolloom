@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ketik atau tempel teks Anda ke kotak masukan.",
+    "Pilih gaya huruf, seperti Huruf Judul atau snake_case.",
+    "Teks hasil konversi muncul seketika di kotak hasil.",
+    "Tekan Salin untuk menyalinnya, atau Bersihkan untuk mulai dari awal."
+  ],
+  "benefits": [
+    "Sepuluh gaya di satu tempat, dari HURUF BESAR biasa hingga camelCase, PascalCase, snake_case, dan kebab-case.",
+    "Huruf Judul mempertahankan kata kecil seperti of, the, dan and dalam huruf kecil, seperti kebanyakan panduan gaya.",
+    "Cocok untuk memperbaiki teks yang diketik dengan caps lock menyala, merapikan judul, atau menamai variabel dan URL.",
+    "Privat dan instan: teks Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "war and peace menjadi War and Peace dalam Huruf Judul.",
+    "Hello World example menjadi helloWorldExample dalam camelCase dan hello_world_example dalam snake_case."
+  ],
+  "faq": [
+    {
+      "q": "Apa perbedaan Huruf Judul dan Awal Setiap Kata Kapital?",
+      "a": "Huruf Judul membiarkan kata kecil seperti a, of, the, dan and dalam huruf kecil kecuali jika berada di awal atau akhir teks. Awal Setiap Kata Kapital mengkapitalkan setiap kata."
+    },
+    {
+      "q": "Bagaimana Huruf kalimat bekerja?",
+      "a": "Semuanya diubah menjadi huruf kecil, lalu huruf pertama teks dan huruf pertama setiap kalimat setelah titik, tanda tanya, atau tanda seru dikapitalkan."
+    },
+    {
+      "q": "Apa itu camelCase, PascalCase, snake_case, dan kebab-case?",
+      "a": "Itu adalah gaya penamaan yang digunakan dalam pemrograman. camelCase menyambung kata dengan setiap kata berikutnya dikapitalkan, PascalCase mengkapitalkan setiap kata, snake_case memakai garis bawah, dan kebab-case memakai tanda hubung."
+    },
+    {
+      "q": "Apakah kata yang sudah tersambung, seperti helloWorld, dipisah?",
+      "a": "Ya. Gaya pemrograman mendeteksi batas kata pada huruf kapital, spasi, tanda hubung, dan garis bawah."
+    },
+    {
+      "q": "Apakah tanda baca saya akan berubah?",
+      "a": "Gaya huruf besar, huruf kecil, judul, dan kalimat mempertahankan tanda baca Anda. Gaya pemrograman menghapus tanda baca dan spasi lalu menyambung kata."
+    },
+    {
+      "q": "Apakah teks saya disimpan atau dikirim ke mana pun?",
+      "a": "Tidak. Semuanya terjadi di browser Anda."
+    }
+  ]
+}

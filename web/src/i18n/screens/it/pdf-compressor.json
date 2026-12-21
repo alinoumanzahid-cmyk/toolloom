@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "label": "Compressore PDF",
+    "error.failed": "Impossibile comprimere il PDF.",
+    "progress": "Compressione dell'immagine {n} di {total}…",
+    "pages.one": "{n} pagina",
+    "pages.other": "{n} pagine",
+    "level.legend": "Livello di compressione",
+    "level.low": "Leggera",
+    "level.low.hint": "qualità migliore, file più piccolo",
+    "level.medium": "Media",
+    "level.medium.hint": "buona qualità, file molto più piccolo",
+    "level.high": "Forte",
+    "level.high.hint": "file più piccolo possibile, immagini meno nitide",
+    "compress": "Comprimi PDF",
+    "compressing": "Compressione in corso…",
+    "chooseAnother": "Scegli un altro PDF",
+    "saved": "(risparmiato {percent})",
+    "recompressed": "{replaced} immagini su {images} sono state ricompresse.",
+    "downloadCompressed": "Scarica il PDF compresso",
+    "noSave.noImages": "Non è stato possibile ridurre questo PDF. Non contiene immagini, quindi è soprattutto testo ed è già compatto.",
+    "noSave.withImages": "Non è stato possibile ridurre questo PDF. {eligible} delle sue {images} immagini potevano essere ricompresse, ma nessuna è diventata più piccola. Prova un livello più forte."
+  }
+}

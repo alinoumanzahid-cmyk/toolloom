@@ -1,0 +1,12 @@
+{"strings":{
+"label":"Kelime sayacı",
+"textLabel":"Metniniz",
+"placeholder":"Metninizi buraya yazın veya yapıştırın…",
+"stat.words":"Kelime",
+"stat.characters":"Karakter",
+"stat.charactersNoSpaces":"Karakter (boşluksuz)",
+"stat.sentences":"Cümle",
+"stat.paragraphs":"Paragraf",
+"stat.readingTime":"Okuma süresi",
+"stat.speakingTime":"Konuşma süresi"
+}}

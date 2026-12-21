@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "体重必须大于零。",
+    "error.heightZero": "身高必须大于零。",
+    "error.implausible": "请检查数字：对于一个人来说似乎太大或太小。",
+    "range.metric": "{min} 至 {max} kg",
+    "range.imperial": "{min} 至 {max} lb",
+    "card.measurements": "你的身体数据",
+    "units.label": "单位",
+    "units.metric": "公制（kg、cm）",
+    "units.imperial": "英制（lb、ft、in）",
+    "field.weightKg": "体重（kg）",
+    "field.heightCm": "身高（cm）",
+    "field.weightLb": "体重（lb）",
+    "field.heightFt": "身高（ft）",
+    "field.heightIn": "身高（in）",
+    "card.bmi": "你的 BMI",
+    "result.bmi": "BMI",
+    "result.category": "类别",
+    "result.range": "你的身高对应的正常体重范围",
+    "category.underweight": "偏瘦",
+    "category.normal": "正常体重",
+    "category.overweight": "超重",
+    "category.obese": "肥胖",
+    "note": "适用于 20 岁及以上的成年人。BMI 只是粗略参考，不是诊断。",
+    "empty": "请输入你的体重和身高。"
+  }
+}

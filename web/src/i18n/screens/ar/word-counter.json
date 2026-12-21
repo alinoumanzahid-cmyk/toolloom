@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "عدّاد الكلمات",
+    "textLabel": "نصك",
+    "placeholder": "اكتب نصك أو الصقه هنا…",
+    "stat.words": "الكلمات",
+    "stat.characters": "الأحرف",
+    "stat.charactersNoSpaces": "الأحرف (بدون مسافات)",
+    "stat.sentences": "الجمل",
+    "stat.paragraphs": "الفقرات",
+    "stat.readingTime": "وقت القراءة",
+    "stat.speakingTime": "وقت الإلقاء"
+  }
+}

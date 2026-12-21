@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Счётчик слов",
+    "textLabel": "Ваш текст",
+    "placeholder": "Введите или вставьте текст…",
+    "stat.words": "Слова",
+    "stat.characters": "Символы",
+    "stat.charactersNoSpaces": "Символы (без пробелов)",
+    "stat.sentences": "Предложения",
+    "stat.paragraphs": "Абзацы",
+    "stat.readingTime": "Время чтения",
+    "stat.speakingTime": "Время речи"
+  }
+}

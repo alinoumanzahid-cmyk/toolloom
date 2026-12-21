@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Penghitung kata",
+    "textLabel": "Teks Anda",
+    "placeholder": "Ketik atau tempel teks Anda di sini…",
+    "stat.words": "Kata",
+    "stat.characters": "Karakter",
+    "stat.charactersNoSpaces": "Karakter (tanpa spasi)",
+    "stat.sentences": "Kalimat",
+    "stat.paragraphs": "Paragraf",
+    "stat.readingTime": "Waktu baca",
+    "stat.speakingTime": "Waktu bicara"
+  }
+}

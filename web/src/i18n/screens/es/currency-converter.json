@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "title": "Convertir moneda",
+    "loading": "Cargando los tipos de cambio más recientes…",
+    "amount": "Cantidad",
+    "from": "De",
+    "to": "A",
+    "swap": "Intercambiar monedas",
+    "enterAmount": "Introduce una cantidad igual o mayor que cero.",
+    "staleNote": "Se usan los tipos de cambio guardados de tu última visita porque no se pudieron cargar los más recientes. ",
+    "updated": "Tipos de cambio actualizados: {when}. Solo informativos, no para operaciones reales.",
+    "unknown": "desconocido",
+    "credit": "Tipos de cambio por Exchange Rate API"
+  }
+}

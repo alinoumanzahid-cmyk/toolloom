@@ -1,11 +1,14 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { download } from '@/lib/image/codec';
 import { ECC_LEVELS, contrastRatio, isHex, makeQr, qrCanvas, qrPath, qrSvg, type Ecc } from '@/lib/qr/qr';
 import { Card } from './CalcParts';
 
 export function QrCodeGenerator() {
+  const { s } = useScreen();
+  const eccLabels: Record<Ecc, string> = { L: s('ecc.L'), M: s('ecc.M'), Q: s('ecc.Q'), H: s('ecc.H') };
   const [text, setText] = useState('');
   const [ecc, setEcc] = useState<Ecc>('M');
   const [size, setSize] = useState(512);
@@ -23,11 +26,11 @@ export function QrCodeGenerator() {
     try {
       const canvas = qrCanvas(qr.dark, margin, size, fg, bg);
       const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, 'image/png'));
-      if (!blob) throw new Error('The image could not be created.');
+      if (!blob) throw new Error(s('error.image'));
       download(blob, 'qr-code.png');
       setError('');
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Something went wrong.');
+      setError(e instanceof Error ? e.message : s('error.generic'));
     }
   };
   const saveSvg = () => {
@@ -38,41 +41,41 @@ export function QrCodeGenerator() {
   const total = qr.ok ? qr.modules + margin * 2 : 0;
   return (
     <div className="calc-grid">
-      <Card title="Your QR code content">
-        <label htmlFor="qr-text" className="visually-hidden">Text or link</label>
+      <Card title={s('contentTitle')}>
+        <label htmlFor="qr-text" className="visually-hidden">{s('textLabel')}</label>
         <textarea id="qr-text" className="wc-text" rows={4} placeholder="https://example.com" value={text} onChange={(e) => setText(e.target.value)} />
         <div className="controls">
           <label className="field">
-            <span>Error correction</span>
+            <span>{s('eccLabel')}</span>
             <select value={ecc} onChange={(e) => setEcc(e.target.value as Ecc)}>
-              {ECC_LEVELS.map((l) => <option key={l.id} value={l.id}>{l.label}</option>)}
+              {ECC_LEVELS.map((l) => <option key={l.id} value={l.id}>{eccLabels[l.id]}</option>)}
             </select>
           </label>
           <label className="field">
-            <span>Size: <strong>{size} px</strong></span>
-            <input type="range" min={128} max={1024} step={32} value={size} onChange={(e) => setSize(Number(e.target.value))} aria-label="Image size" />
+            <span>{s('sizeLabel')} <strong>{s('sizeValue', { size })}</strong></span>
+            <input type="range" min={128} max={1024} step={32} value={size} onChange={(e) => setSize(Number(e.target.value))} aria-label={s('sizeAria')} />
           </label>
           <label className="field">
-            <span>Margin: <strong>{margin} modules</strong></span>
-            <input type="range" min={0} max={8} value={margin} onChange={(e) => setMargin(Number(e.target.value))} aria-label="Margin" />
+            <span>{s('marginLabel')} <strong>{s('marginValue', { margin })}</strong></span>
+            <input type="range" min={0} max={8} value={margin} onChange={(e) => setMargin(Number(e.target.value))} aria-label={s('marginAria')} />
           </label>
-          <label className="field"><span>Code colour</span><input type="color" value={fg} onChange={(e) => setFg(e.target.value)} aria-label="Code colour" /></label>
-          <label className="field"><span>Background colour</span><input type="color" value={bg} onChange={(e) => setBg(e.target.value)} aria-label="Background colour" /></label>
+          <label className="field"><span>{s('codeColour')}</span><input type="color" value={fg} onChange={(e) => setFg(e.target.value)} aria-label={s('codeColour')} /></label>
+          <label className="field"><span>{s('bgColour')}</span><input type="color" value={bg} onChange={(e) => setBg(e.target.value)} aria-label={s('bgColour')} /></label>
         </div>
-        {colours && ratio < 3 && <p className="error" role="status">These colours are too similar. The code may not scan. Use a dark code on a light background.</p>}
-        {colours && ratio >= 3 && fg.toLowerCase() > bg.toLowerCase() && <p className="muted note" role="status">Many scanners need a darker code on a lighter background. Test it with your phone.</p>}
+        {colours && ratio < 3 && <p className="error" role="status">{s('warn.similar')}</p>}
+        {colours && ratio >= 3 && fg.toLowerCase() > bg.toLowerCase() && <p className="muted note" role="status">{s('warn.darker')}</p>}
       </Card>
-      <Card title="Your QR code">
+      <Card title={s('resultTitle')}>
         {qr.ok ? (
           <div>
-            <svg className="qr-preview" viewBox={`0 0 ${total} ${total}`} shapeRendering="crispEdges" role="img" aria-label="Your QR code" data-testid="qr-svg">
+            <svg className="qr-preview" viewBox={`0 0 ${total} ${total}`} shapeRendering="crispEdges" role="img" aria-label={s('qrAria')} data-testid="qr-svg">
               <rect width={total} height={total} fill={colours ? bg : '#ffffff'} />
               <path d={qrPath(qr.dark, margin)} fill={colours ? fg : '#000000'} />
             </svg>
-            <p className="muted note" data-testid="qr-info">Version {qr.version} ({qr.modules} × {qr.modules} modules)</p>
+            <p className="muted note" data-testid="qr-info">{s('info', { version: qr.version, modules: qr.modules })}</p>
             <div className="actions">
-              <button type="button" className="btn btn-primary" onClick={savePng}>Download PNG</button>
-              <button type="button" className="btn" onClick={saveSvg}>Download SVG</button>
+              <button type="button" className="btn btn-primary" onClick={savePng}>{s('downloadPng')}</button>
+              <button type="button" className="btn" onClick={saveSvg}>{s('downloadSvg')}</button>
             </div>
             {error && <p className="error" role="alert">{error}</p>}
           </div>

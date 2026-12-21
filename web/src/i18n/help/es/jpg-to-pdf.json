@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Añade una o más fotos JPG.",
+    "Colócalas en el orden que quieras.",
+    "Elige el tamaño de página, la orientación y el margen.",
+    "Pulsa Crear PDF y descárgalo."
+  ],
+  "benefits": [
+    "Un solo PDF a partir de muchas fotos, una foto por página.",
+    "A4, Carta o una página que se ajusta exactamente a cada foto.",
+    "Reordena, gira y quita fotos antes de crear el PDF.",
+    "Privado: tus fotos nunca salen de tu dispositivo."
+  ],
+  "examples": [
+    "Convierte 6 fotos de un formulario firmado en un solo PDF para enviar por correo.",
+    "Combina fotos de recibos hechas con el teléfono en un solo PDF para reportar gastos."
+  ],
+  "faq": [
+    {
+      "q": "¿Cambia la calidad?",
+      "a": "Las fotos se colocan en el PDF con su tamaño y calidad originales, con un pequeño ahorro de tamaño de archivo cuando son muy grandes."
+    },
+    {
+      "q": "¿Puedo añadir también imágenes PNG?",
+      "a": "Esta página admite archivos JPG. La herramienta Imagen a PDF admite JPG, PNG y WebP."
+    },
+    {
+      "q": "¿Cuántas fotos puedo añadir?",
+      "a": "Hasta 50 a la vez, de hasta 50 MB cada una."
+    },
+    {
+      "q": "¿Puedo elegir el tamaño de página?",
+      "a": "Sí. Elige A4, Carta o ajusta la página a la foto."
+    },
+    {
+      "q": "¿Es gratis y privado?",
+      "a": "Sí. Tus fotos se procesan en tu navegador y nunca se suben."
+    }
+  ]
+}

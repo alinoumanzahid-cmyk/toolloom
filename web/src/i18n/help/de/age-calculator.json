@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie das Geburtsdatum in das erste Feld ein.",
+    "Lassen Sie das zweite Feld leer, um das Alter für heute zu berechnen, oder wählen Sie ein anderes Datum, um das Alter an diesem Tag zu ermitteln.",
+    "Lesen Sie das genaue Alter in Jahren, Monaten und Tagen ab, dazu die Summen in Monaten, Wochen und Tagen.",
+    "Sehen Sie sich den nächsten Geburtstag an: das Datum, das erreichte Alter und die verbleibenden Tage."
+  ],
+  "benefits": [
+    "Das genaue Alter, nicht nur das Jahr: Jahre, Monate und Tage.",
+    "Funktioniert für jedes vergangene Datum und für jedes Datum, an dem Sie das Alter messen möchten, etwa ein künftiges Ereignis oder einen Stichtag der Schule.",
+    "Geht sinnvoll mit Schaltjahren und Geburtstagen am 29. Februar um.",
+    "Privat: Das eingegebene Datum verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "Geboren am 15. Januar 2000? Am 15. Dezember 2026 beträgt das genaue Alter 26 Jahre, 11 Monate und 0 Tage.",
+    "Planen Sie eine Schul- oder Sportanmeldung? Setzen Sie das zweite Datum auf den Stichtag, um das Alter an diesem Tag zu sehen."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird das Alter genau berechnet?",
+      "a": "Der Rechner zählt volle Jahre und Monate ab dem Geburtsdatum und danach die verbleibenden Tage. Wenn der Geburtstag in einem Monat nicht existiert, etwa der 31. in einem Monat mit 30 Tagen, wird der letzte Tag dieses Monats verwendet."
+    },
+    {
+      "q": "Was passiert, wenn ich am 29. Februar geboren wurde?",
+      "a": "In Jahren ohne 29. Februar wird der Geburtstag wie der 28. Februar behandelt. Der Rechner verwendet dieselbe Regel für den Countdown zum nächsten Geburtstag."
+    },
+    {
+      "q": "Kann ich das Alter an einem vergangenen oder künftigen Datum ermitteln?",
+      "a": "Ja. Füllen Sie das zweite Datum aus, um das Alter an diesem Tag statt heute zu messen."
+    },
+    {
+      "q": "Warum weichen Gesamtmonate und Gesamttage von meinem Alter in Jahren ab?",
+      "a": "Die Summen zählen alles seit der Geburt in einer einzigen Einheit und sind daher viel größer als die Aufteilung in Jahre, Monate und Tage."
+    },
+    {
+      "q": "Wird mein Geburtsdatum irgendwo gespeichert?",
+      "a": "Nein. Die Berechnung geschieht in Ihrem Browser, und nichts wird an uns gesendet."
+    },
+    {
+      "q": "Funktioniert es auch für Daten vor 1970 oder 1900?",
+      "a": "Ja. Es verwendet einfache Kalenderdaten, daher funktionieren auch ältere Geburtsdaten."
+    }
+  ]
+}

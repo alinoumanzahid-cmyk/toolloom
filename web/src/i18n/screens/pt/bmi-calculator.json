@@ -1,0 +1,7 @@
+{"strings":{
+"error.weightZero":"O peso deve ser maior que zero.","error.heightZero":"A altura deve ser maior que zero.","error.implausible":"Confira os números: parecem grandes ou pequenos demais para uma pessoa.",
+"range.metric":"{min} a {max} kg","range.imperial":"{min} a {max} lb","card.measurements":"Suas medidas","units.label":"Unidades","units.metric":"Métrico (kg, cm)","units.imperial":"Imperial (lb, ft, in)",
+"field.weightKg":"Peso (kg)","field.heightCm":"Altura (cm)","field.weightLb":"Peso (lb)","field.heightFt":"Altura (ft)","field.heightIn":"Altura (in)",
+"card.bmi":"Seu IMC","result.bmi":"IMC","result.category":"Categoria","result.range":"Faixa de peso normal para sua altura",
+"category.underweight":"Abaixo do peso","category.normal":"Peso normal","category.overweight":"Sobrepeso","category.obese":"Obesidade",
+"note":"Para adultos de 20 anos ou mais. O IMC é apenas uma referência aproximada, não um diagnóstico.","empty":"Digite seu peso e sua altura."}}

@@ -1,0 +1,13 @@
+{"strings":{
+"ariaLabel":"Büyük/küçük harf dönüştürücü",
+"yourText":"Metniniz",
+"placeholder.input":"Metninizi buraya yazın veya yapıştırın…",
+"caseStyle":"Harf biçimi",
+"result":"Sonuç",
+"placeholder.output":"Dönüştürülen metin burada görünür.",
+"mode.upper":"BÜYÜK HARF",
+"mode.lower":"küçük harf",
+"mode.title":"Başlık Biçimi",
+"mode.capitalize":"Her Kelimenin Baş Harfi Büyük",
+"mode.sentence":"Cümle biçimi"
+}}

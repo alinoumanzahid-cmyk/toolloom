@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "امیج کمپریسر",
+    "quality": "معیار: {value}",
+    "qualityAria": "کمپریشن کا معیار",
+    "outputFormat": "آؤٹ پٹ فارمیٹ",
+    "format.original": "اصل فارمیٹ رکھیں",
+    "format.webp": "WebP (سب سے چھوٹی)",
+    "format.jpeg": "JPG",
+    "images.one": "{n} تصویر",
+    "images.other": "{n} تصاویر",
+    "summary.saved": "{original} → {result} ({percent}% بچت)",
+    "downloadAll": "سب ڈاؤن لوڈ کریں (ZIP)",
+    "clearAll": "سب صاف کریں",
+    "stat.original": "اصل: {value}",
+    "stat.compressed": "کمپریس شدہ: {value}",
+    "stat.saved": "{percent}% بچت",
+    "note.pngLossless": "PNG لاس لیس ہے، اس لیے معیار لاگو نہیں ہوتا۔ چھوٹی کرنے کے لیے WebP یا JPG منتخب کریں۔ اصل فائل رکھی گئی۔",
+    "note.alreadyOptimized": "یہ تصویر پہلے ہی اچھی طرح آپٹمائز ہے۔ اصل فائل رکھی گئی۔",
+    "note.fellBack": "آپ کا براؤزر منتخب فارمیٹ محفوظ نہیں کر سکتا، اس لیے PNG استعمال ہوا۔"
+  }
+}

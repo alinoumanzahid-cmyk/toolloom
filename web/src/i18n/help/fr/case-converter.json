@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez ou collez votre texte dans la zone de saisie.",
+    "Choisissez un style de casse, comme la casse de titre ou snake_case.",
+    "Le texte converti apparaît instantanément dans la zone de résultat.",
+    "Cliquez sur Copier pour le copier, ou sur Effacer pour recommencer."
+  ],
+  "benefits": [
+    "Dix styles au même endroit, des simples MAJUSCULES à camelCase, PascalCase, snake_case et kebab-case.",
+    "La casse de titre garde les petits mots comme de, le et et en minuscules, comme le font la plupart des guides de style.",
+    "Idéal pour corriger un texte tapé avec le verrouillage des majuscules, mettre en forme des titres, ou nommer des variables et des URL.",
+    "Confidentiel et instantané : votre texte ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "guerre et paix devient Guerre et Paix en casse de titre.",
+    "Hello World example devient helloWorldExample en camelCase et hello_world_example en snake_case."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre la casse de titre et Majuscule À Chaque Mot ?",
+      "a": "La casse de titre laisse en minuscules les petits mots comme à, de, le et et, sauf s'ils commencent ou terminent le texte. Majuscule À Chaque Mot met une majuscule à chaque mot."
+    },
+    {
+      "q": "Comment fonctionne la casse de phrase ?",
+      "a": "Elle met tout en minuscules, puis met en majuscule la première lettre du texte et de chaque phrase après un point, un point d'interrogation ou un point d'exclamation."
+    },
+    {
+      "q": "Que sont camelCase, PascalCase, snake_case et kebab-case ?",
+      "a": "Ce sont des styles de nommage utilisés en programmation. camelCase assemble les mots en mettant une majuscule à chaque mot suivant, PascalCase met une majuscule à chaque mot, snake_case utilise des tirets bas et kebab-case des traits d'union."
+    },
+    {
+      "q": "Sépare-t-il les mots déjà collés, comme helloWorld ?",
+      "a": "Oui. Les styles de programmation détectent les limites de mots aux majuscules, aux espaces, aux traits d'union et aux tirets bas."
+    },
+    {
+      "q": "Va-t-il modifier ma ponctuation ?",
+      "a": "Les styles majuscules, minuscules, titre et phrase conservent votre ponctuation. Les styles de programmation suppriment la ponctuation et les espaces et assemblent les mots."
+    },
+    {
+      "q": "Mon texte est-il enregistré ou envoyé quelque part ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

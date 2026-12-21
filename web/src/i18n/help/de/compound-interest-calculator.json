@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie Ihren Startbetrag und den jährlichen Zinssatz ein.",
+    "Geben Sie ein, wie viele Jahre Sie sparen werden.",
+    "Wählen Sie, wie oft Zinsen gutgeschrieben werden, und eine eventuelle monatliche Einzahlung.",
+    "Lesen Sie Ihr Endguthaben, die gesamten Einzahlungen und die erhaltenen Zinsen ab."
+  ],
+  "benefits": [
+    "Zeigt, wie viel Ihres Endguthabens Zinsen sind und nicht eingezahltes Geld.",
+    "Unterstützt jährliche, halbjährliche, vierteljährliche und monatliche Verzinsung.",
+    "Enthält optionale monatliche Einzahlungen und eine Tabelle Jahr für Jahr.",
+    "Privat: Nichts, was Sie eingeben, wird irgendwohin gesendet."
+  ],
+  "examples": [
+    "1.000 mit 5 % über 10 Jahre bei monatlicher Verzinsung wachsen auf etwa 1.647,01.",
+    "10.000 mit 7 % über 20 Jahre bei jährlicher Verzinsung werden zu etwa 38.696,84."
+  ],
+  "faq": [
+    {
+      "q": "Was ist Zinseszins?",
+      "a": "Das sind Zinsen sowohl auf Ihr ursprüngliches Geld als auch auf die bereits gutgeschriebenen Zinsen. Über lange Zeiträume lässt das Guthaben schneller wachsen als bei einfachen Zinsen."
+    },
+    {
+      "q": "Wann werden Einzahlungen und Zinsen hinzugefügt?",
+      "a": "Einzahlungen erfolgen am Ende jedes Monats. Zinsen werden am Ende jeder Verzinsungsperiode auf das Guthaben zu diesem Zeitpunkt gutgeschrieben, vor der Einzahlung dieses Monats."
+    },
+    {
+      "q": "Sind Steuern, Gebühren oder Inflation berücksichtigt?",
+      "a": "Nein. Das Ergebnis gilt vor Steuern, Gebühren und Inflation und setzt voraus, dass der Zinssatz über die gesamte Laufzeit gleich bleibt."
+    },
+    {
+      "q": "Ist das Ergebnis ein Versprechen?",
+      "a": "Nein. Echte Spareinlagen und Geldanlagen verändern sich im Lauf der Zeit. Verwenden Sie das Ergebnis als Schätzung."
+    },
+    {
+      "q": "Warum hilft häufigere Verzinsung nur wenig?",
+      "a": "Der Wechsel von jährlicher zu monatlicher Verzinsung bringt nur einen kleinen Betrag mehr. Der Zinssatz und die Dauer sind viel wichtiger."
+    }
+  ]
+}

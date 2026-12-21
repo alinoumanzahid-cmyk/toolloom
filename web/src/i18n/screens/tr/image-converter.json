@@ -1,0 +1,14 @@
+{"strings":{
+"title":"Görsel dönüştürücü",
+"preset.jpgToPng":"JPG - PNG dönüştürücü",
+"preset.pngToJpg":"PNG - JPG dönüştürücü",
+"preset.webp":"WebP dönüştürücü",
+"fellBack":"Tarayıcınız seçilen biçimi kaydedemiyor, bu yüzden PNG kullanıldı.",
+"dropHint":"{label}, her biri en fazla 50 MB",
+"convertToGroup":"Dönüştür",
+"convertTo":"{label} biçimine dönüştür",
+"quality":"Kalite:",
+"qualityLabel":"Dönüştürme kalitesi",
+"downloadAll":"Tümünü indir (ZIP)",
+"clearAll":"Tümünü temizle"
+}}

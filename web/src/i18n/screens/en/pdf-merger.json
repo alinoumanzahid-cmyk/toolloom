@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "PDF merger",
+    "filesInOrder": "Files in order",
+    "pageCount.one": "{n} page",
+    "pageCount.other": "{n} pages",
+    "moveUp": "Move {name} up",
+    "moveDown": "Move {name} down",
+    "removeNamed": "Remove {name}",
+    "total.oneFileOnePage": "{files} file, {pages} page in total. Add at least one more file to merge.",
+    "total.oneFileManyPages": "{files} file, {pages} pages in total. Add at least one more file to merge.",
+    "total.manyFilesOnePage": "{files} files, {pages} page in total.",
+    "total.manyFilesManyPages": "{files} files, {pages} pages in total.",
+    "merging": "Merging…",
+    "merge": "Merge PDFs",
+    "clearAll": "Clear all",
+    "result": "Merged {files} files into one {pages} page PDF ({size}).",
+    "error.tooMany": "Only {max} files at a time. Skipped {name}.",
+    "error.unreadable": "{name} could not be read.",
+    "error.mergeFailed": "The PDFs could not be merged."
+  }
+}

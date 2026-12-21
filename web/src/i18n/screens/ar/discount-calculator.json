@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "السعر بعد الخصم",
+    "card.find": "احسب نسبة الخصم",
+    "field.originalPrice": "السعر الأصلي",
+    "field.discount": "الخصم (%)",
+    "field.extraDiscount": "خصم إضافي (%)",
+    "field.tax": "ضريبة المبيعات أو القيمة المضافة (%)",
+    "field.salePrice": "سعر التخفيض",
+    "hint.optional": "اختياري",
+    "error.negative": "لا يمكن أن يكون السعر سالبًا.",
+    "error.discountRange": "يجب أن تكون الخصومات بين 0 و100%.",
+    "error.taxRange": "يجب أن تكون الضريبة بين 0 و100%.",
+    "error.originalZero": "يجب أن يكون السعر الأصلي أكبر من صفر.",
+    "result.salePrice": "سعر التخفيض",
+    "result.save": "توفّر",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "الضريبة",
+    "result.total": "الإجمالي المطلوب دفعه",
+    "prompt.enterPrice": "أدخل السعر ونسبة الخصم.",
+    "prompt.enterBoth": "أدخل السعرين",
+    "found.increase": "زيادة في السعر بمقدار {value}",
+    "found.off": "خصم {value}"
+  }
+}

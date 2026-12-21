@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "محوّل حالة الأحرف",
+    "yourText": "نصك",
+    "placeholder.input": "اكتب نصك أو الصقه هنا…",
+    "caseStyle": "نمط الأحرف",
+    "result": "النتيجة",
+    "placeholder.output": "يظهر النص المحوّل هنا.",
+    "mode.upper": "UPPER CASE",
+    "mode.lower": "lower case",
+    "mode.title": "Title Case",
+    "mode.capitalize": "Capitalize Each Word",
+    "mode.sentence": "Sentence case"
+  }
+}

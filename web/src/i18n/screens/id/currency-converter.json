@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "title": "Konversi mata uang",
+    "loading": "Memuat kurs terbaru…",
+    "amount": "Jumlah",
+    "from": "Dari",
+    "to": "Ke",
+    "swap": "Tukar mata uang",
+    "enterAmount": "Masukkan jumlah nol atau lebih.",
+    "staleNote": "Kurs tersimpan dari kunjungan terakhir Anda digunakan karena kurs terbaru tidak dapat dimuat. ",
+    "updated": "Kurs terakhir diperbarui: {when}. Hanya sebagai informasi, bukan untuk transaksi sebenarnya.",
+    "unknown": "tidak diketahui",
+    "credit": "Kurs oleh Exchange Rate API"
+  }
+}

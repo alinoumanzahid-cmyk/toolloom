@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Compresor de imágenes",
+    "quality": "Calidad: {value}",
+    "qualityAria": "Calidad de compresión",
+    "outputFormat": "Formato de salida",
+    "format.original": "Mantener el formato original",
+    "format.webp": "WebP (el más pequeño)",
+    "format.jpeg": "JPG",
+    "images.one": "{n} imagen",
+    "images.other": "{n} imágenes",
+    "summary.saved": "{original} → {result} (ahorro del {percent}%)",
+    "downloadAll": "Descargar todo (ZIP)",
+    "clearAll": "Borrar todo",
+    "stat.original": "Original: {value}",
+    "stat.compressed": "Comprimida: {value}",
+    "stat.saved": "Ahorro del {percent}%",
+    "note.pngLossless": "PNG no pierde calidad, así que la calidad no se aplica. Elige WebP o JPG para reducir el tamaño. Se conservó el original.",
+    "note.alreadyOptimized": "Esta imagen ya está bien optimizada. Se conservó el original.",
+    "note.fellBack": "Tu navegador no puede guardar el formato elegido, así que se usó PNG."
+  }
+}

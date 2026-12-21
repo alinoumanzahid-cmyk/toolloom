@@ -1,0 +1,16 @@
+{"strings":{
+"ariaLabel":"HEIC - JPG dönüştürücü",
+"error.wrongType":"{name}: bu araç HEIC veya HEIF fotoğrafları kabul eder.",
+"error.empty":"{name}: dosya boş.",
+"error.tooLarge":"{name}: 50 MB’tan büyük.",
+"drop.title":"HEIC fotoğraflarını buraya sürükleyip bırakın",
+"drop.reading":"Fotoğraflar okunuyor…",
+"drop.hint":"HEIC veya HEIF, her biri en fazla 50 MB. İlk fotoğraf birkaç saniye sürebilir.",
+"drop.button":"HEIC fotoğrafı seç",
+"convertToLabel":"Dönüştür",
+"convertTo":"{format} biçimine dönüştür",
+"quality":"Kalite:",
+"qualityLabel":"JPG kalitesi",
+"downloadAll":"Tümünü indir (ZIP)",
+"clearAll":"Tümünü temizle"
+}}

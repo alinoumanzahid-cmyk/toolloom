@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "PDF स्प्लिटर",
+    "error.wholeNumber": "पेजों की पूरी संख्या डालें, 1 या ज़्यादा।",
+    "error.tooMany": "इससे {count} फ़ाइलें बनेंगी। सीमा {max} है।",
+    "error.splitFailed": "PDF अलग नहीं की जा सकी।",
+    "result.single": "1 PDF बन गई।",
+    "result.zip": "ZIP फ़ाइल में {count} PDF बन गईं।",
+    "pages.one": "{n} पेज",
+    "pages.other": "{n} पेज",
+    "howToSplit": "कैसे अलग करें",
+    "mode.each": "हर पेज की एक फ़ाइल",
+    "mode.every": "हर N पेज पर नई फ़ाइल",
+    "mode.ranges": "अपनी पसंद की पेज रेंज",
+    "pagesPerFile": "हर फ़ाइल में पेज",
+    "pageRanges": "पेज रेंज",
+    "pageRangesHint": "जैसे 1-3, 4-6",
+    "plan.one": "इससे {n} फ़ाइल बनेगी।",
+    "plan.other": "इससे {n} फ़ाइलें बनेंगी।",
+    "plan.empty": "जहाँ अलग करना है, वो पेज रेंज लिखें।",
+    "splitting": "अलग हो रही है…",
+    "split": "PDF अलग करें",
+    "chooseAnother": "दूसरी PDF चुनें"
+  }
+}

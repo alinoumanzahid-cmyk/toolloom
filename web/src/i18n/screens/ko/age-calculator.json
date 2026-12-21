@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "생년월일",
+    "birthLabel": "생년월일",
+    "ageAtLabel": "기준일",
+    "ageAtHint": "(비워 두면 오늘)",
+    "error.order": "생년월일은 \"기준일\"보다 이전이어야 합니다.",
+    "error.invalid": "올바른 날짜를 입력해 주세요.",
+    "ageCardTitle": "내 나이",
+    "result": "{years}년 {months}개월 {days}일",
+    "totalMonths": "총 개월 수: {n}",
+    "totalWeeks": "총 주 수: {n}",
+    "totalDays": "총 일 수: {n}",
+    "birthdayToday": "오늘은 생일입니다! {turning}살이 됩니다.",
+    "nextBirthdayOne": "다음 생일: {date}, {turning}살, {n}일 남음",
+    "nextBirthdayOther": "다음 생일: {date}, {turning}살, {n}일 남음",
+    "empty": "생년월일을 입력하면 결과가 표시됩니다."
+  }
+}

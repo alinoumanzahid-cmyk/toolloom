@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "آپ کی تاریخ پیدائش",
+    "birthLabel": "تاریخ پیدائش",
+    "ageAtLabel": "عمر کی تاریخ",
+    "ageAtHint": "(آج کے لیے خالی چھوڑیں)",
+    "error.order": "تاریخ پیدائش \"عمر کی تاریخ\" سے پہلے کی ہونی چاہیے۔",
+    "error.invalid": "براہ کرم درست تاریخ درج کریں۔",
+    "ageCardTitle": "آپ کی عمر",
+    "result": "{years} سال، {months} ماہ، {days} دن",
+    "totalMonths": "کل مہینے: {n}",
+    "totalWeeks": "کل ہفتے: {n}",
+    "totalDays": "کل دن: {n}",
+    "birthdayToday": "آج سالگرہ ہے! عمر {turning} سال ہو گئی۔",
+    "nextBirthdayOne": "اگلی سالگرہ: {date}، عمر {turning} سال ہو گی، {n} دن باقی۔",
+    "nextBirthdayOther": "اگلی سالگرہ: {date}، عمر {turning} سال ہو گی، {n} دن باقی۔",
+    "empty": "نتیجہ دیکھنے کے لیے تاریخ پیدائش درج کریں۔"
+  }
+}

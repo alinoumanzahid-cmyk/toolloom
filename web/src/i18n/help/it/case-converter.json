@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Scrivi o incolla il testo nella casella di input.",
+    "Scegli uno stile, ad esempio Maiuscole Del Titolo o snake_case.",
+    "Il testo convertito appare subito nella casella del risultato.",
+    "Premi Copia per copiarlo, oppure Cancella per ricominciare."
+  ],
+  "benefits": [
+    "Dieci stili in un solo posto, dal semplice MAIUSCOLO a camelCase, PascalCase, snake_case e kebab-case.",
+    "Maiuscole Del Titolo lascia in minuscolo le parole piccole come di, il e e, come fanno la maggior parte delle guide di stile.",
+    "Ottimo per correggere testi scritti con il blocco maiuscole attivo, sistemare i titoli o dare nomi a variabili e URL.",
+    "Riservato e immediato: il tuo testo non lascia mai il tuo browser."
+  ],
+  "examples": [
+    "guerra e pace diventa Guerra e Pace con Maiuscole Del Titolo.",
+    "Hello World example diventa helloWorldExample in camelCase e hello_world_example in snake_case."
+  ],
+  "faq": [
+    {
+      "q": "Qual è la differenza tra Maiuscole Del Titolo e Iniziali Maiuscole?",
+      "a": "Maiuscole Del Titolo lascia in minuscolo le parole piccole come a, di, il e e, a meno che non siano all'inizio o alla fine del testo. Iniziali Maiuscole mette la maiuscola a ogni parola."
+    },
+    {
+      "q": "Come funziona Come una frase?",
+      "a": "Mette tutto in minuscolo, poi mette la maiuscola alla prima lettera del testo e di ogni frase dopo un punto, un punto interrogativo o un punto esclamativo."
+    },
+    {
+      "q": "Cosa sono camelCase, PascalCase, snake_case e kebab-case?",
+      "a": "Sono stili di nomi usati nella programmazione. camelCase unisce le parole con la maiuscola su ogni parola dopo la prima, PascalCase mette la maiuscola a ogni parola, snake_case usa i trattini bassi e kebab-case usa i trattini."
+    },
+    {
+      "q": "Separa le parole già unite, come helloWorld?",
+      "a": "Sì. Gli stili da programmatore riconoscono i confini tra le parole dalle lettere maiuscole, dagli spazi, dai trattini e dai trattini bassi."
+    },
+    {
+      "q": "Cambierà la mia punteggiatura?",
+      "a": "Gli stili maiuscolo, minuscolo, titolo e frase mantengono la punteggiatura. Gli stili da programmatore eliminano punteggiatura e spazi e uniscono le parole."
+    },
+    {
+      "q": "Il mio testo viene salvato o inviato da qualche parte?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

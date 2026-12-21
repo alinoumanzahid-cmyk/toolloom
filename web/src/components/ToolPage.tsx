@@ -1,7 +1,9 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { asLocale, getUi, localizeTool, t } from '@/i18n';
+import { ScreenProvider } from '@/i18n/Screen';
 import { DEFAULT_LOCALE, localeHref } from '@/i18n/config';
+import { isScreenTool, loadHelp, loadScreen } from '@/i18n/screens';
 import { categoryLabel } from '@/lib/nav';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { getTool, relatedTools } from '@/lib/tools';
@@ -14,7 +16,7 @@ function jsonLd(data: unknown) {
   return JSON.stringify(data).replace(/</g, '\\u003c');
 }
 
-export function ToolPage({ slug, locale: rawLocale = 'en', children }: { slug: string; locale?: string; children: ReactNode }) {
+export async function ToolPage({ slug, locale: rawLocale = 'en', children }: { slug: string; locale?: string; children: ReactNode }) {
   const locale = asLocale(rawLocale);
   const ui = getUi(locale);
   const english = getTool(slug);
@@ -25,6 +27,12 @@ export function ToolPage({ slug, locale: rawLocale = 'en', children }: { slug: s
   const category = categoryLabel(tool.category, locale);
   const related = relatedTools(english).map((x) => localizeTool(x, locale));
   const translated = locale !== DEFAULT_LOCALE;
+  // Tools whose screen and help text are translated show them in the visitor's language; the rest stay English with a note.
+  const full = translated && isScreenTool(slug);
+  const help = full ? await loadHelp(locale, slug) : null;
+  const screen = isScreenTool(slug) ? await loadScreen(locale, slug) : null;
+  const text = help ?? english;
+  const bodyLang = full ? locale : 'en';
   // Start after the current tool and wrap round, so every tool in a long category gets linked from somewhere.
   const siblings = navGroups(locale).find((g) => g.category === tool.category)?.tools ?? [];
   const at = siblings.findIndex((t) => t.slug === tool.slug);
@@ -55,8 +63,8 @@ export function ToolPage({ slug, locale: rawLocale = 'en', children }: { slug: s
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      inLanguage: 'en',
-      mainEntity: tool.faq.map((f) => ({
+      inLanguage: bodyLang,
+      mainEntity: text.faq.map((f) => ({
         '@type': 'Question',
         name: f.q,
         acceptedAnswer: { '@type': 'Answer', text: f.a },
@@ -71,25 +79,27 @@ export function ToolPage({ slug, locale: rawLocale = 'en', children }: { slug: s
       <h1>{tool.name}</h1>
       <p className="lead">{tool.summary}</p>
       <p className="privacy-note">{tool.privacy ?? '🔒 Your files stay on your device. Nothing is uploaded.'}</p>
-      {translated && <p className="muted lang-note">{t(ui, 'tool.englishNote')}</p>}
+      {translated && !full && <p className="muted lang-note">{t(ui, 'tool.englishNote')}</p>}
 
-      <div lang="en" dir="ltr" className="tool-body">{children}</div>
+      <div lang={bodyLang} dir={bodyLang === 'en' ? 'ltr' : undefined} className="tool-body">
+        {screen ? <ScreenProvider locale={locale} strings={screen}>{children}</ScreenProvider> : children}
+      </div>
 
       <AdSlot />
 
       <article className="content">
-        <div lang="en" dir="ltr">
-        <h2>How to use the {english.name}</h2>
-        <ol>{english.howTo.map((s) => <li key={s}>{s}</li>)}</ol>
+        <div lang={bodyLang} dir={bodyLang === 'en' ? 'ltr' : undefined}>
+        <h2>{full ? t(ui, 'tool.howTo', { name: tool.name }) : `How to use the ${english.name}`}</h2>
+        <ol>{text.howTo.map((s) => <li key={s}>{s}</li>)}</ol>
 
-        <h2>Why use this tool</h2>
-        <ul>{english.benefits.map((s) => <li key={s}>{s}</li>)}</ul>
+        <h2>{full ? t(ui, 'tool.why') : 'Why use this tool'}</h2>
+        <ul>{text.benefits.map((s) => <li key={s}>{s}</li>)}</ul>
 
-        <h2>Examples</h2>
-        <ul>{english.examples.map((s) => <li key={s}>{s}</li>)}</ul>
+        <h2>{full ? t(ui, 'tool.examples') : 'Examples'}</h2>
+        <ul>{text.examples.map((s) => <li key={s}>{s}</li>)}</ul>
 
-        <h2>Frequently asked questions</h2>
-        {english.faq.map((f) => (
+        <h2>{full ? t(ui, 'tool.faq') : 'Frequently asked questions'}</h2>
+        {text.faq.map((f) => (
           <details key={f.q}>
             <summary>{f.q}</summary>
             <p>{f.a}</p>

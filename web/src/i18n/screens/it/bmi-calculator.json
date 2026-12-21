@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "Il peso deve essere maggiore di zero.",
+    "error.heightZero": "L'altezza deve essere maggiore di zero.",
+    "error.implausible": "Controlla i numeri: sembrano troppo grandi o troppo piccoli per una persona.",
+    "range.metric": "da {min} a {max} kg",
+    "range.imperial": "da {min} a {max} lb",
+    "card.measurements": "Le tue misure",
+    "units.label": "Unità",
+    "units.metric": "Metrico (kg, cm)",
+    "units.imperial": "Imperiale (lb, ft, in)",
+    "field.weightKg": "Peso (kg)",
+    "field.heightCm": "Altezza (cm)",
+    "field.weightLb": "Peso (lb)",
+    "field.heightFt": "Altezza (ft)",
+    "field.heightIn": "Altezza (in)",
+    "card.bmi": "Il tuo BMI",
+    "result.bmi": "BMI",
+    "result.category": "Categoria",
+    "result.range": "Intervallo di peso normale per la tua altezza",
+    "category.underweight": "Sottopeso",
+    "category.normal": "Normopeso",
+    "category.overweight": "Sovrappeso",
+    "category.obese": "Obesità",
+    "note": "Per adulti dai 20 anni in su. Il BMI è solo un'indicazione di massima, non una diagnosi.",
+    "empty": "Inserisci peso e altezza."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "تاريخ ميلادك",
+    "birthLabel": "تاريخ الميلاد",
+    "ageAtLabel": "العمر في تاريخ",
+    "ageAtHint": "(اتركه فارغًا لاحتساب اليوم)",
+    "error.order": "يجب أن يكون تاريخ الميلاد قبل تاريخ «العمر في تاريخ».",
+    "error.invalid": "يرجى إدخال تاريخ صحيح.",
+    "ageCardTitle": "عمرك",
+    "result": "{years} سنة و{months} شهرًا و{days} يومًا",
+    "totalMonths": "إجمالي الأشهر: {n}",
+    "totalWeeks": "إجمالي الأسابيع: {n}",
+    "totalDays": "إجمالي الأيام: {n}",
+    "birthdayToday": "اليوم عيد ميلادك! تبلغ {turning} عامًا.",
+    "nextBirthdayOne": "عيد الميلاد القادم: {date}، تبلغ {turning} عامًا، بعد {n} يوم.",
+    "nextBirthdayOther": "عيد الميلاد القادم: {date}، تبلغ {turning} عامًا، بعد {n} يومًا.",
+    "empty": "أدخل تاريخ الميلاد لعرض النتيجة."
+  }
+}

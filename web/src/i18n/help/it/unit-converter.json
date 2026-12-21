@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Scegli una categoria, come lunghezza, peso o temperatura.",
+    "Inserisci il valore che vuoi convertire.",
+    "Scegli l'unità di partenza e quella che vuoi ottenere.",
+    "Leggi il risultato. Usa il pulsante di inversione per fare la conversione opposta."
+  ],
+  "benefits": [
+    "Copre le esigenze di tutti i giorni: miglia e chilometri, libbre e chilogrammi, Fahrenheit e Celsius, tazze e millilitri.",
+    "Galloni, pinte e once fluide USA e UK (imperiali) sono separati, perché hanno dimensioni diverse.",
+    "Usa le definizioni internazionali esatte, con risultati mostrati fino a 10 cifre significative.",
+    "Immediato e riservato: nessuna registrazione e nulla lascia il tuo browser."
+  ],
+  "examples": [
+    "1 miglio sono 1,609344 chilometri, e 100 gradi Celsius sono 212 gradi Fahrenheit.",
+    "Un gallone USA è 3,785 litri, ma un gallone UK è 4,546 litri.",
+    "60 miglia orarie sono circa 26,82 metri al secondo."
+  ],
+  "faq": [
+    {
+      "q": "Le conversioni sono esatte?",
+      "a": "Usano le definizioni internazionali ufficiali, come 1 pollice = 25,4 mm e 1 libbra = 0,45359237 kg. I risultati mostrano fino a 10 cifre significative, quindi gli arrotondamenti sono molto al di sotto di ciò che conta nell'uso quotidiano."
+    },
+    {
+      "q": "Qual è la differenza tra galloni USA e UK?",
+      "a": "Un gallone USA è circa 3,785 litri e un gallone UK (imperiale) è circa 4,546 litri. Pinte e once fluide differiscono allo stesso modo, quindi scegli quella giusta per la tua ricetta o per i dati sul carburante."
+    },
+    {
+      "q": "Come converto i Fahrenheit in Celsius?",
+      "a": "Sottrai 32, poi moltiplica per 5 e dividi per 9. Ad esempio, 98,6 gradi Fahrenheit sono 37 gradi Celsius."
+    },
+    {
+      "q": "Perché la temperatura viene trattata in modo diverso?",
+      "a": "Le scale di temperatura hanno punti zero diversi, quindi serve una formula e non una semplice moltiplicazione."
+    },
+    {
+      "q": "Quali unità sono incluse?",
+      "a": "Lunghezza, massa, temperatura, volume, area, velocità e tempo. In futuro potrebbero essere aggiunte altre categorie."
+    },
+    {
+      "q": "Viene inviato qualcosa a un server?",
+      "a": "No. La conversione avviene nel tuo browser."
+    }
+  ]
+}

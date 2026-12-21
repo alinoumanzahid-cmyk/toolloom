@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "آپ کے QR کوڈ کا مواد",
+    "textLabel": "متن یا لنک",
+    "eccLabel": "غلطی کی درستی",
+    "ecc.L": "کم (7%)",
+    "ecc.M": "درمیانی (15%)",
+    "ecc.Q": "کوارٹائل (25%)",
+    "ecc.H": "زیادہ (30%)",
+    "sizeLabel": "سائز:",
+    "sizeValue": "{size} px",
+    "sizeAria": "تصویر کا سائز",
+    "marginLabel": "حاشیہ:",
+    "marginValue": "{margin} ماڈیولز",
+    "marginAria": "حاشیہ",
+    "codeColour": "کوڈ کا رنگ",
+    "bgColour": "پس منظر کا رنگ",
+    "warn.similar": "یہ رنگ بہت ملتے جلتے ہیں۔ ہو سکتا ہے کوڈ اسکین نہ ہو۔ ہلکے پس منظر پر گہرا کوڈ استعمال کریں۔",
+    "warn.darker": "کئی اسکینرز کو ہلکے پس منظر پر گہرا کوڈ چاہیے ہوتا ہے۔ اپنے فون سے آزما لیں۔",
+    "resultTitle": "آپ کا QR کوڈ",
+    "qrAria": "آپ کا QR کوڈ",
+    "info": "ورژن {version} ({modules} × {modules} ماڈیولز)",
+    "downloadPng": "PNG ڈاؤن لوڈ کریں",
+    "downloadSvg": "SVG ڈاؤن لوڈ کریں",
+    "error.image": "تصویر نہیں بن سکی۔",
+    "error.generic": "کچھ غلط ہو گیا۔"
+  }
+}

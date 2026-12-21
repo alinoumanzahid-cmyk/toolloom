@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "体重は0より大きい値にしてください。",
+    "error.heightZero": "身長は0より大きい値にしてください。",
+    "error.implausible": "数値を確認してください。人の値としては大きすぎるか小さすぎるようです。",
+    "range.metric": "{min}～{max} kg",
+    "range.imperial": "{min}～{max} lb",
+    "card.measurements": "身体の測定値",
+    "units.label": "単位",
+    "units.metric": "メートル法（kg、cm）",
+    "units.imperial": "ヤード・ポンド法（lb、ft、in）",
+    "field.weightKg": "体重（kg）",
+    "field.heightCm": "身長（cm）",
+    "field.weightLb": "体重（lb）",
+    "field.heightFt": "身長（ft）",
+    "field.heightIn": "身長（in）",
+    "card.bmi": "あなたのBMI",
+    "result.bmi": "BMI",
+    "result.category": "区分",
+    "result.range": "身長に対する標準体重の範囲",
+    "category.underweight": "低体重",
+    "category.normal": "標準体重",
+    "category.overweight": "過体重",
+    "category.obese": "肥満",
+    "note": "20歳以上の成人向けです。BMIはおおよその目安であり、診断ではありません。",
+    "empty": "体重と身長を入力してください。"
+  }
+}

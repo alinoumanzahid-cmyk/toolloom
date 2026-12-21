@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan satu gambar atau lebih dengan menyeretnya atau mengeklik area unggah.",
+    "Pilih mode: piksel persis, persentase, atau preset seperti 1080 x 1080 untuk postingan media sosial persegi.",
+    "Biarkan Pertahankan rasio aspek aktif agar gambar tidak melar. Ubah lebar dan tinggi mengikuti otomatis.",
+    "Pilih format keluaran jika perlu, periksa pratinjau, lalu unduh gambar yang sudah diubah ukurannya."
+  ],
+  "benefits": [
+    "Privat: tidak ada yang diunggah, semua perubahan ukuran berjalan di perangkat Anda.",
+    "Hasil persis: masukkan ukuran piksel yang diminta formulir, situs web, atau platform.",
+    "Mendukung banyak file: ubah ukuran banyak gambar sekaligus dan unduh bersama sebagai ZIP.",
+    "Bebas watermark, pendaftaran, dan batas harian."
+  ],
+  "examples": [
+    "Ubah ukuran foto 4000 x 3000 menjadi 1600 x 1200 untuk artikel blog, atau menjadi 50% untuk lampiran email cepat.",
+    "Gunakan preset 1080 x 1080 untuk menyiapkan gambar persegi untuk media sosial."
+  ],
+  "faq": [
+    {
+      "q": "Apakah gambar saya diunggah ke server?",
+      "a": "Tidak. Perubahan ukuran berjalan di browser Anda. Gambar tidak pernah keluar dari perangkat Anda."
+    },
+    {
+      "q": "Apa arti pertahankan rasio aspek?",
+      "a": "Fitur ini mempertahankan proporsi lebar terhadap tinggi asli agar gambar tidak melar atau gepeng. Saat aktif, mengubah satu dimensi akan memperbarui dimensi lainnya."
+    },
+    {
+      "q": "Apakah mengubah ukuran menurunkan kualitas gambar?",
+      "a": "Memperkecil gambar membuatnya tetap tajam. Memperbesar melebihi ukuran asli tidak dapat menambah detail, jadi gambar yang diperbesar mungkin terlihat lembut."
+    },
+    {
+      "q": "Format keluaran apa yang tersedia?",
+      "a": "JPG, PNG, dan WebP. Beberapa browser tidak dapat menyimpan WebP; dalam hal itu alat ini memberi tahu Anda dan menggunakan PNG."
+    },
+    {
+      "q": "Apa yang terjadi pada latar belakang transparan PNG?",
+      "a": "Transparansi dipertahankan untuk PNG dan WebP. JPG tidak mendukung transparansi, jadi area transparan menjadi putih."
+    },
+    {
+      "q": "Seberapa besar keluaran yang bisa dibuat?",
+      "a": "Keluaran dibatasi 16.000 piksel per sisi dan 100 megapiksel secara total, agar browser Anda tetap stabil."
+    }
+  ]
+}

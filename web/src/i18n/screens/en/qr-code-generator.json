@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "Your QR code content",
+    "textLabel": "Text or link",
+    "eccLabel": "Error correction",
+    "ecc.L": "Low (7%)",
+    "ecc.M": "Medium (15%)",
+    "ecc.Q": "Quartile (25%)",
+    "ecc.H": "High (30%)",
+    "sizeLabel": "Size:",
+    "sizeValue": "{size} px",
+    "sizeAria": "Image size",
+    "marginLabel": "Margin:",
+    "marginValue": "{margin} modules",
+    "marginAria": "Margin",
+    "codeColour": "Code colour",
+    "bgColour": "Background colour",
+    "warn.similar": "These colours are too similar. The code may not scan. Use a dark code on a light background.",
+    "warn.darker": "Many scanners need a darker code on a lighter background. Test it with your phone.",
+    "resultTitle": "Your QR code",
+    "qrAria": "Your QR code",
+    "info": "Version {version} ({modules} × {modules} modules)",
+    "downloadPng": "Download PNG",
+    "downloadSvg": "Download SVG",
+    "error.image": "The image could not be created.",
+    "error.generic": "Something went wrong."
+  }
+}

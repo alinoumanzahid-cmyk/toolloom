@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { checkFile } from '@/lib/image/validate';
 import { decodeImage, download, type Decoded } from '@/lib/image/codec';
 import { buildZip } from '@/lib/zip';
@@ -39,6 +40,8 @@ export function useImageBatch<S>(
   options: { allowed?: { types: string[]; label: string }; decode?: (file: File) => Promise<Decoded>; check?: (file: File) => string | null } = {},
 ) {
   const { allowed, decode = decodeImage, check = null } = options;
+  const { s } = useScreen();
+  const sRef = useRef(s);
   const [items, setItems] = useState<Item[]>([]);
   const [messages, setMessages] = useState<string[]>([]);
   const [loading, setLoading] = useState(false);
@@ -60,6 +63,7 @@ export function useImageBatch<S>(
     allowedRef.current = allowed;
     decodeRef.current = decode;
     checkRef.current = check;
+    sRef.current = s;
   });
 
   useEffect(() => {
@@ -82,7 +86,7 @@ export function useImageBatch<S>(
           );
         } catch (e) {
           if (run.current !== myRun) return;
-          const error = e instanceof Error ? e.message : 'Something went wrong.';
+          const error = e instanceof Error ? e.message : sRef.current('common.batch.error');
           setItems((p) => p.map((x) => (x.id === it.id ? { ...x, status: 'error', key, error } : x)));
         }
       }
@@ -114,11 +118,11 @@ export function useImageBatch<S>(
       }
       const only = allowedRef.current;
       if (only && !only.types.includes(file.type)) {
-        msgs.push(`${file.name}: this tool takes ${only.label} files.`);
+        msgs.push(sRef.current('common.batch.wrongType', { name: file.name, label: only.label }));
         continue;
       }
       if (added.length >= room) {
-        msgs.push(`Only ${MAX_ITEMS} images at a time. Skipped ${file.name}.`);
+        msgs.push(sRef.current('common.batch.tooMany', { max: MAX_ITEMS, name: file.name }));
         continue;
       }
       try {
@@ -135,7 +139,7 @@ export function useImageBatch<S>(
           key: '',
         });
       } catch (e) {
-        msgs.push(e instanceof Error ? e.message : `${file.name}: could not be read.`);
+        msgs.push(e instanceof Error ? e.message : sRef.current('common.batch.unreadable', { name: file.name }));
       }
     }
     setMessages(msgs);

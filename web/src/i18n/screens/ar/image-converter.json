@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "محوّل الصور",
+    "preset.jpgToPng": "محوّل JPG إلى PNG",
+    "preset.pngToJpg": "محوّل PNG إلى JPG",
+    "preset.webp": "محوّل WebP",
+    "fellBack": "متصفحك لا يستطيع حفظ الصيغة المختارة، لذلك تم استخدام PNG.",
+    "dropHint": "{label}، حتى 50 MB لكل صورة",
+    "convertToGroup": "التحويل إلى",
+    "convertTo": "التحويل إلى {label}",
+    "quality": "الجودة:",
+    "qualityLabel": "جودة التحويل",
+    "downloadAll": "تنزيل الكل (ZIP)",
+    "clearAll": "مسح الكل"
+  }
+}

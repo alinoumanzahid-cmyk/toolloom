@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Aggiungi una o più immagini PNG.",
+    "Scegli la qualità del JPG. Il 90% è un buon equilibrio.",
+    "Scarica ogni JPG, oppure tutti in un file ZIP."
+  ],
+  "benefits": [
+    "Di solito riduce molto il peso di grandi screenshot e foto in PNG.",
+    "Cursore della qualità, così scegli tu tra dimensione e nitidezza.",
+    "Converte molte immagini insieme e le scarica in un file ZIP.",
+    "Riservato: le tue immagini non lasciano mai il tuo dispositivo."
+  ],
+  "examples": [
+    "Uno screenshot PNG da 4 MB può diventare un JPG di circa 400 KB con qualità 90%.",
+    "Converti le foto PNG prima di caricarle su un sito o un modulo che accetta solo JPG."
+  ],
+  "faq": [
+    {
+      "q": "Cosa succede alle aree trasparenti?",
+      "a": "Il JPG non può essere trasparente, quindi le aree trasparenti diventano bianche."
+    },
+    {
+      "q": "Quale qualità devo scegliere?",
+      "a": "Il 90% è quasi identico all'originale per la maggior parte delle immagini. Dal 70 all'80% i file sono più piccoli con una leggera morbidezza. Sotto il 60% potresti notare una struttura a blocchi."
+    },
+    {
+      "q": "Il JPG è meglio del PNG?",
+      "a": "Per le foto il JPG dà file molto più piccoli. Per loghi, screenshot con testo e grafiche con bordi nitidi o trasparenza, di solito è meglio il PNG."
+    },
+    {
+      "q": "C'è un limite alla dimensione dei file?",
+      "a": "Ogni immagine può arrivare a 50 MB e 100 megapixel, e puoi aggiungere fino a 50 immagini alla volta."
+    },
+    {
+      "q": "Le mie immagini vengono caricate?",
+      "a": "No. Vengono convertite nel tuo browser e non vengono mai inviate a un server."
+    }
+  ]
+}

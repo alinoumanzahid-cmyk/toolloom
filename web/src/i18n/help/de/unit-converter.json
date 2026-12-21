@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Wählen Sie eine Kategorie, etwa Länge, Gewicht oder Temperatur.",
+    "Geben Sie den Wert ein, den Sie umrechnen möchten.",
+    "Wählen Sie die Einheit, von der Sie umrechnen, und die gewünschte Einheit.",
+    "Lesen Sie das Ergebnis ab. Mit der Tauschtaste kehren Sie die Umrechnung um."
+  ],
+  "benefits": [
+    "Deckt den Alltag ab: Meilen und Kilometer, Pfund und Kilogramm, Fahrenheit und Celsius, Cups und Milliliter.",
+    "Getrennte US- und UK-Einheiten (imperial) für Gallonen, Pints und Flüssigunzen, die unterschiedlich groß sind.",
+    "Verwendet exakte internationale Definitionen, mit Ergebnissen auf bis zu 10 signifikante Stellen.",
+    "Sofort und privat: ohne Anmeldung, und nichts verlässt Ihren Browser."
+  ],
+  "examples": [
+    "1 Meile sind 1,609344 Kilometer, und 100 Grad Celsius sind 212 Grad Fahrenheit.",
+    "Eine US-Gallone sind 3,785 Liter, eine UK-Gallone aber 4,546 Liter.",
+    "60 Meilen pro Stunde sind etwa 26,82 Meter pro Sekunde."
+  ],
+  "faq": [
+    {
+      "q": "Sind die Umrechnungen exakt?",
+      "a": "Sie verwenden die offiziellen internationalen Definitionen, etwa 1 Zoll = 25,4 mm und 1 Pfund = 0,45359237 kg. Die Ergebnisse zeigen bis zu 10 signifikante Stellen, sodass eine Rundung weit unter dem liegt, was im Alltag eine Rolle spielt."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen US- und UK-Gallonen?",
+      "a": "Eine US-Gallone sind etwa 3,785 Liter und eine UK-Gallone (imperial) etwa 4,546 Liter. Pints und Flüssigunzen unterscheiden sich auf dieselbe Weise, wählen Sie also die richtige für Ihr Rezept oder Ihre Kraftstoffangaben."
+    },
+    {
+      "q": "Wie rechne ich Fahrenheit in Celsius um?",
+      "a": "Ziehen Sie 32 ab, multiplizieren Sie dann mit 5 und teilen Sie durch 9. Zum Beispiel sind 98,6 Grad Fahrenheit gleich 37 Grad Celsius."
+    },
+    {
+      "q": "Warum wird die Temperatur anders behandelt?",
+      "a": "Temperaturskalen haben unterschiedliche Nullpunkte, daher brauchen sie eine Formel statt einer einfachen Multiplikation."
+    },
+    {
+      "q": "Welche Einheiten sind enthalten?",
+      "a": "Länge, Masse, Temperatur, Volumen, Fläche, Geschwindigkeit und Zeit. Weitere Kategorien können später hinzukommen."
+    },
+    {
+      "q": "Wird etwas an einen Server gesendet?",
+      "a": "Nein. Die Umrechnung läuft in Ihrem Browser."
+    }
+  ]
+}

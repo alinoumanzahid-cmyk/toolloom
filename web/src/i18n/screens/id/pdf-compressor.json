@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "label": "Kompresor PDF",
+    "error.failed": "PDF tidak dapat dikompres.",
+    "progress": "Mengompres gambar {n} dari {total}…",
+    "pages.other": "{n} halaman",
+    "level.legend": "Tingkat kompresi",
+    "level.low": "Ringan",
+    "level.low.hint": "kualitas terbaik, file lebih kecil",
+    "level.medium": "Sedang",
+    "level.medium.hint": "kualitas bagus, jauh lebih kecil",
+    "level.high": "Kuat",
+    "level.high.hint": "file terkecil, gambar lebih lembut",
+    "compress": "Kompres PDF",
+    "compressing": "Mengompres…",
+    "chooseAnother": "Pilih PDF lain",
+    "saved": "(hemat {percent})",
+    "recompressed": "{replaced} dari {images} gambar dikompres ulang.",
+    "downloadCompressed": "Unduh PDF terkompres",
+    "noSave.noImages": "PDF ini tidak dapat diperkecil. Tidak ada gambar di dalamnya, jadi sebagian besar teks dan sudah ringkas.",
+    "noSave.withImages": "PDF ini tidak dapat diperkecil. {eligible} dari {images} gambarnya bisa dikompres ulang, tetapi tidak ada yang menjadi lebih kecil. Coba tingkat yang lebih kuat."
+  }
+}

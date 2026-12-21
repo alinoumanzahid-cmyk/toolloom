@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan file PDF Anda. Jumlah halaman akan ditampilkan.",
+    "Pilih cara memisahkan: satu file per halaman, setiap N halaman, atau rentang khusus seperti 1-3, 4-6.",
+    "Tekan Pisahkan PDF.",
+    "Unduh hasilnya: satu PDF, atau ZIP berisi semua bagian."
+  ],
+  "benefits": [
+    "Tiga cara memisahkan: setiap halaman, setiap N halaman, atau rentang yang Anda ketik.",
+    "Bagian diberi nama berurutan, sehingga terurut dengan benar di folder Anda.",
+    "Teks tetap tajam karena halaman disalin apa adanya.",
+    "Privat: dokumen Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "PDF 10 halaman yang dipisah setiap 4 halaman menghasilkan tiga file berisi halaman 1-4, 5-8, dan 9-10.",
+    "Rentang 1-3, 4-6 mengubah PDF 6 halaman menjadi dua file 3 halaman."
+  ],
+  "faq": [
+    {
+      "q": "Apakah PDF saya diunggah?",
+      "a": "Tidak. Pemisahan berjalan di browser Anda, jadi file tetap berada di perangkat Anda."
+    },
+    {
+      "q": "Bagaimana cara menulis rentang halaman?",
+      "a": "Pisahkan bagian dengan koma dan gunakan tanda hubung untuk rentang. 1-3, 4-6 menghasilkan dua file. 1, 3, 5 menghasilkan tiga file masing-masing satu halaman. Nomor halaman dimulai dari 1."
+    },
+    {
+      "q": "Bisakah rentangnya saling tumpang tindih?",
+      "a": "Bisa. 1-3, 3-5 menghasilkan dua file yang keduanya berisi halaman 3."
+    },
+    {
+      "q": "Bagaimana dengan PDF yang dilindungi kata sandi?",
+      "a": "PDF seperti itu tidak dapat dipisah di sini. Hapus dulu kata sandinya di aplikasi yang Anda gunakan untuk melindunginya."
+    },
+    {
+      "q": "Apakah penanda, kolom formulir, dan tautan tetap ada?",
+      "a": "Isi halaman, teks, dan gambar tetap ada. Penanda, kolom formulir, dan tautan ke halaman lain mungkin tidak ikut terbawa."
+    },
+    {
+      "q": "Mengapa saya mendapat file ZIP?",
+      "a": "Jika hasilnya beberapa PDF, semuanya dikemas dalam satu ZIP agar Anda cukup mengunduh sekali. Hasil tunggal diunduh sebagai PDF."
+    }
+  ]
+}

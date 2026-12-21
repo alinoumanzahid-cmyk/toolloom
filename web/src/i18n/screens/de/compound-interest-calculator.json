@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "Monatlich",
+    "freq.4": "Vierteljährlich",
+    "freq.2": "Halbjährlich",
+    "freq.1": "Jährlich",
+    "error.principalNegative": "Der Startbetrag darf nicht negativ sein.",
+    "error.rateRange": "Der Zinssatz muss zwischen 0 und 100 liegen.",
+    "error.yearsRange": "Die Anzahl der Jahre muss größer als 0 und höchstens 100 sein.",
+    "error.monthlyNegative": "Die monatliche Einzahlung darf nicht negativ sein.",
+    "error.monthlyNaN": "Die monatliche Einzahlung muss eine Zahl sein.",
+    "card.savings": "Ihr Sparplan",
+    "card.balance": "Ihr Guthaben",
+    "field.principal": "Startbetrag",
+    "field.rate": "Zinssatz pro Jahr (%)",
+    "field.years": "Anzahl der Jahre",
+    "field.monthly": "Monatliche Einzahlung",
+    "field.monthlyHint": "optional",
+    "field.frequency": "Zinsen werden gutgeschrieben",
+    "result.final": "Endguthaben",
+    "result.contributed": "Ihre Einzahlungen insgesamt",
+    "result.interest": "Erhaltene Zinsen",
+    "result.empty": "Geben Sie Startbetrag, Zinssatz und Laufzeit ein.",
+    "schedule.label": "Jahr für Jahr",
+    "schedule.summary": "Guthaben Jahr für Jahr",
+    "schedule.year": "Jahr",
+    "schedule.balance": "Guthaben am Jahresende"
+  }
+}

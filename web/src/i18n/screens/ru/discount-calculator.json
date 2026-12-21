@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "Цена после скидки",
+    "card.find": "Найти процент скидки",
+    "field.originalPrice": "Исходная цена",
+    "field.discount": "Скидка (%)",
+    "field.extraDiscount": "Дополнительная скидка (%)",
+    "field.tax": "Налог с продаж или НДС (%)",
+    "field.salePrice": "Цена со скидкой",
+    "hint.optional": "необязательно",
+    "error.negative": "Цена не может быть отрицательной.",
+    "error.discountRange": "Скидка должна быть от 0 до 100%.",
+    "error.taxRange": "Налог должен быть от 0 до 100%.",
+    "error.originalZero": "Исходная цена должна быть больше нуля.",
+    "result.salePrice": "Цена со скидкой",
+    "result.save": "Вы экономите",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "Налог",
+    "result.total": "К оплате",
+    "prompt.enterPrice": "Введите цену и скидку.",
+    "prompt.enterBoth": "Введите обе цены",
+    "found.increase": "Цена выросла на {value}",
+    "found.off": "Скидка {value}"
+  }
+}

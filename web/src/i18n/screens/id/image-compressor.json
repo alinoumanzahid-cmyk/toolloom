@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "Kompresor gambar",
+    "quality": "Kualitas: {value}",
+    "qualityAria": "Kualitas kompresi",
+    "outputFormat": "Format keluaran",
+    "format.original": "Pertahankan format asli",
+    "format.webp": "WebP (terkecil)",
+    "format.jpeg": "JPG",
+    "images.other": "{n} gambar",
+    "summary.saved": "{original} → {result} (hemat {percent}%)",
+    "downloadAll": "Unduh semua (ZIP)",
+    "clearAll": "Bersihkan semua",
+    "stat.original": "Asli: {value}",
+    "stat.compressed": "Terkompresi: {value}",
+    "stat.saved": "Hemat {percent}%",
+    "note.pngLossless": "PNG bersifat lossless, jadi kualitas tidak berlaku. Pilih WebP atau JPG agar lebih kecil. File asli dipertahankan.",
+    "note.alreadyOptimized": "Gambar ini sudah sangat optimal. File asli dipertahankan.",
+    "note.fellBack": "Browser Anda tidak dapat menyimpan format yang dipilih, jadi PNG digunakan."
+  }
+}

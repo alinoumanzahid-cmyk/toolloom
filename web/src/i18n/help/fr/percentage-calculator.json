@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Choisissez la calculatrice qui correspond à votre question, par exemple Combien font X % de Y.",
+    "Saisissez vos deux nombres. La réponse s'affiche immédiatement.",
+    "Modifiez un nombre pour essayer un autre cas. Les décimales sont acceptées.",
+    "Utilisez la calculatrice de variation en pourcentage pour comparer une ancienne et une nouvelle valeur."
+  ],
+  "benefits": [
+    "Quatre calculatrices sur une seule page : pourcentage d'un nombre, quel pourcentage, variation en pourcentage, et augmentation ou diminution.",
+    "Résultats instantanés, sans bouton à presser.",
+    "Gère les décimales et les valeurs négatives, et vous prévient quand un calcul est impossible, comme une division par zéro.",
+    "Confidentiel et gratuit, sans inscription."
+  ],
+  "examples": [
+    "Combien font 15 % de 200 ? La réponse est 30, utile pour les pourboires et les remises.",
+    "Un prix passe de 80 à 100. C'est une hausse de 25 %.",
+    "Pour retirer 20 % d'un prix de 150, diminuez 150 de 20 % pour obtenir 120."
+  ],
+  "faq": [
+    {
+      "q": "Comment calculer le pourcentage d'un nombre ?",
+      "a": "Multipliez le nombre par le pourcentage et divisez par 100. Par exemple, 15 % de 200, c'est 200 x 15 / 100 = 30."
+    },
+    {
+      "q": "Comment calculer une variation en pourcentage ?",
+      "a": "Soustrayez l'ancienne valeur de la nouvelle, divisez par l'ancienne valeur, puis multipliez par 100. Un résultat positif est une augmentation, un résultat négatif une diminution."
+    },
+    {
+      "q": "Pourquoi la variation en pourcentage est-elle impossible à partir de zéro ?",
+      "a": "La formule divise par la valeur de départ, et la division par zéro n'a pas de réponse. Toute variation à partir de zéro est indéfinie en pourcentage."
+    },
+    {
+      "q": "Quelle est la différence entre pourcentage et points de pourcentage ?",
+      "a": "Si un taux passe de 10 % à 15 %, il a augmenté de 5 points de pourcentage, soit une hausse de 50 % du taux."
+    },
+    {
+      "q": "Comment retirer une remise d'un prix ?",
+      "a": "Utilisez la calculatrice de diminution : saisissez le prix et le pourcentage de remise. Le résultat est le prix après remise."
+    },
+    {
+      "q": "Combien de décimales sont affichées ?",
+      "a": "Les résultats sont arrondis à 4 décimales au maximum."
+    }
+  ]
+}

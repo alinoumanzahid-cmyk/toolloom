@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "二维码内容",
+    "textLabel": "文字或链接",
+    "eccLabel": "纠错级别",
+    "ecc.L": "低（7%）",
+    "ecc.M": "中（15%）",
+    "ecc.Q": "较高（25%）",
+    "ecc.H": "高（30%）",
+    "sizeLabel": "大小：",
+    "sizeValue": "{size} px",
+    "sizeAria": "图片大小",
+    "marginLabel": "边距：",
+    "marginValue": "{margin} 个模块",
+    "marginAria": "边距",
+    "codeColour": "二维码颜色",
+    "bgColour": "背景颜色",
+    "warn.similar": "这两种颜色太接近，二维码可能无法扫描。请使用深色二维码和浅色背景。",
+    "warn.darker": "许多扫码器需要深色二维码搭配浅色背景。请用手机测试一下。",
+    "resultTitle": "你的二维码",
+    "qrAria": "你的二维码",
+    "info": "版本 {version}（{modules} × {modules} 个模块）",
+    "downloadPng": "下载 PNG",
+    "downloadSvg": "下载 SVG",
+    "error.image": "无法创建图片。",
+    "error.generic": "出错了。"
+  }
+}

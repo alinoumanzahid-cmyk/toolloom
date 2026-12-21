@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "The loan amount must be above zero.",
+    "error.rateRange": "The interest rate must be between 0 and 100%.",
+    "error.termRange": "The term must be between 1 month and {years} years.",
+    "error.tooLarge": "That amount is too large.",
+    "details.title": "Loan details",
+    "label.amount": "Loan amount",
+    "label.rate": "Interest rate per year (%)",
+    "label.term": "Loan term",
+    "label.unit": "Term unit",
+    "unit.years": "Years",
+    "unit.months": "Months",
+    "repayment.title": "Your repayment",
+    "monthlyPayment": "Monthly payment:",
+    "totalInterest": "Total interest",
+    "totalRepaid": "Total repaid",
+    "estimateNote": "Estimate only. Your lender's figures may differ slightly.",
+    "enterPrompt": "Enter the amount, rate and term.",
+    "schedule.title": "Repayment schedule",
+    "schedule.yearlyCaption": "Yearly summary",
+    "schedule.monthlyCaption": "Monthly payments",
+    "col.year": "Year",
+    "col.month": "Month",
+    "col.paid": "Paid",
+    "col.payment": "Payment",
+    "col.interest": "Interest",
+    "col.principal": "Principal",
+    "col.balance": "Balance",
+    "schedule.showAll": "Show every monthly payment ({n})"
+  }
+}

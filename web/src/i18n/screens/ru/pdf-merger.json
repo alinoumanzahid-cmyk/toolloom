@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaLabel": "Объединение PDF",
+    "filesInOrder": "Файлы по порядку",
+    "pageCount.one": "{n} страница",
+    "pageCount.few": "{n} страницы",
+    "pageCount.many": "{n} страниц",
+    "pageCount.other": "{n} страницы",
+    "moveUp": "Переместить {name} вверх",
+    "moveDown": "Переместить {name} вниз",
+    "removeNamed": "Удалить {name}",
+    "total.oneFileOnePage": "Файлов: {files}, страниц всего: {pages}. Добавьте ещё хотя бы один файл для объединения.",
+    "total.oneFileManyPages": "Файлов: {files}, страниц всего: {pages}. Добавьте ещё хотя бы один файл для объединения.",
+    "total.manyFilesOnePage": "Файлов: {files}, страниц всего: {pages}.",
+    "total.manyFilesManyPages": "Файлов: {files}, страниц всего: {pages}.",
+    "merging": "Объединение…",
+    "merge": "Объединить PDF",
+    "clearAll": "Очистить всё",
+    "result": "Файлов объединено: {files}. Получился один PDF, страниц: {pages} ({size}).",
+    "error.tooMany": "Не больше {max} файлов за раз. Пропущен файл {name}.",
+    "error.unreadable": "Не удалось прочитать {name}.",
+    "error.mergeFailed": "Не удалось объединить PDF."
+  }
+}

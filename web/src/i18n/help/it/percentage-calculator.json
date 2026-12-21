@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Scegli il calcolatore che corrisponde alla tua domanda, ad esempio Quanto fa il X% di Y.",
+    "Scrivi i due numeri. La risposta compare subito.",
+    "Cambia un numero per provare un altro caso. I decimali vanno bene.",
+    "Usa il calcolatore di variazione percentuale per confrontare un valore vecchio e uno nuovo."
+  ],
+  "benefits": [
+    "Quattro calcolatori in una pagina: percentuale di un numero, che percentuale è, variazione percentuale, aumento o diminuzione.",
+    "Risultati immediati, senza nessun pulsante da premere.",
+    "Gestisce decimali e valori negativi e ti avvisa quando un calcolo non è possibile, ad esempio una divisione per zero.",
+    "Riservato e gratuito, senza registrazione."
+  ],
+  "examples": [
+    "Quanto fa il 15% di 200? La risposta è 30, utile per mance e sconti.",
+    "Un prezzo sale da 80 a 100. È un aumento del 25%.",
+    "Togli il 20% a un prezzo di 150: diminuisci 150 del 20% e ottieni 120."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola la percentuale di un numero?",
+      "a": "Moltiplica il numero per la percentuale e dividi per 100. Ad esempio, il 15% di 200 è 200 x 15 / 100 = 30."
+    },
+    {
+      "q": "Come si calcola la variazione percentuale?",
+      "a": "Sottrai il valore vecchio dal valore nuovo, dividi per il valore vecchio e moltiplica per 100. Un risultato positivo è un aumento, uno negativo è una diminuzione."
+    },
+    {
+      "q": "Perché non si può calcolare la variazione percentuale a partire da zero?",
+      "a": "La formula divide per il valore iniziale, e la divisione per zero non ha risultato. Qualsiasi variazione a partire da zero non è definita in percentuale."
+    },
+    {
+      "q": "Qual è la differenza tra percentuale e punti percentuali?",
+      "a": "Se un tasso passa dal 10% al 15%, è salito di 5 punti percentuali, che corrisponde a un aumento del 50% del tasso."
+    },
+    {
+      "q": "Come tolgo uno sconto da un prezzo?",
+      "a": "Usa il calcolatore di diminuzione: inserisci il prezzo e la percentuale di sconto. Il risultato è il prezzo dopo lo sconto."
+    },
+    {
+      "q": "Quanti decimali vengono mostrati?",
+      "a": "I risultati sono arrotondati a un massimo di 4 cifre decimali."
+    }
+  ]
+}

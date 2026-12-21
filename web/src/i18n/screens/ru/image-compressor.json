@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaLabel": "Сжатие изображений",
+    "quality": "Качество: {value}",
+    "qualityAria": "Качество сжатия",
+    "outputFormat": "Формат результата",
+    "format.original": "Оставить исходный формат",
+    "format.webp": "WebP (самый маленький)",
+    "format.jpeg": "JPG",
+    "images.one": "{n} изображение",
+    "images.few": "{n} изображения",
+    "images.many": "{n} изображений",
+    "images.other": "{n} изображения",
+    "summary.saved": "{original} → {result} (экономия {percent}%)",
+    "downloadAll": "Скачать всё (ZIP)",
+    "clearAll": "Очистить всё",
+    "stat.original": "Оригинал: {value}",
+    "stat.compressed": "После сжатия: {value}",
+    "stat.saved": "Экономия {percent}%",
+    "note.pngLossless": "PNG — формат без потерь, поэтому качество на него не влияет. Выберите WebP или JPG, чтобы уменьшить файл. Оригинал сохранён.",
+    "note.alreadyOptimized": "Это изображение уже хорошо оптимизировано. Оригинал сохранён.",
+    "note.fellBack": "Ваш браузер не может сохранить выбранный формат, поэтому использован PNG."
+  }
+}

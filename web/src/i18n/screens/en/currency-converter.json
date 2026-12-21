@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "title": "Convert currency",
+    "loading": "Loading the latest exchange rates…",
+    "amount": "Amount",
+    "from": "From",
+    "to": "To",
+    "swap": "Swap currencies",
+    "enterAmount": "Enter an amount of zero or more.",
+    "staleNote": "Saved rates from your last visit are being used because the latest could not be loaded. ",
+    "updated": "Rates last updated: {when}. For information only, not for real transactions.",
+    "unknown": "unknown",
+    "credit": "Rates By Exchange Rate API"
+  }
+}

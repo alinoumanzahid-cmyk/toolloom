@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi il tuo file PDF. Viene mostrato il numero di pagine.",
+    "Scegli come dividere: un file per pagina, ogni N pagine, oppure intervalli personalizzati come 1-3, 4-6.",
+    "Premi Dividi PDF.",
+    "Scarica il risultato: un PDF, oppure uno ZIP con tutte le parti."
+  ],
+  "benefits": [
+    "Tre modi di dividere: ogni pagina, ogni N pagine, o gli intervalli che scrivi tu.",
+    "Le parti sono numerate in ordine, così si ordinano correttamente nelle tue cartelle.",
+    "Il testo resta nitido, perché le pagine vengono copiate così come sono.",
+    "Riservato: il tuo documento non lascia mai il tuo dispositivo."
+  ],
+  "examples": [
+    "Un PDF di 10 pagine diviso ogni 4 pagine dà tre file con le pagine 1-4, 5-8 e 9-10.",
+    "Gli intervalli 1-3, 4-6 trasformano un PDF di 6 pagine in due file da 3 pagine."
+  ],
+  "faq": [
+    {
+      "q": "I miei PDF vengono caricati?",
+      "a": "No. La divisione avviene nel tuo browser, quindi il file resta sul tuo dispositivo."
+    },
+    {
+      "q": "Come scrivo gli intervalli di pagine?",
+      "a": "Separa le parti con le virgole e usa il trattino per un intervallo. 1-3, 4-6 crea due file. 1, 3, 5 crea tre file da una pagina ciascuno. I numeri di pagina iniziano da 1."
+    },
+    {
+      "q": "Gli intervalli possono sovrapporsi?",
+      "a": "Sì. 1-3, 3-5 crea due file che contengono entrambi la pagina 3."
+    },
+    {
+      "q": "E i PDF protetti da password?",
+      "a": "Non si possono dividere qui. Prima rimuovi la password nell'app con cui li hai protetti."
+    },
+    {
+      "q": "Segnalibri, campi modulo e link vengono mantenuti?",
+      "a": "Il contenuto delle pagine, testo e immagini, viene mantenuto. Segnalibri, campi modulo e link ad altre pagine potrebbero non essere riportati."
+    },
+    {
+      "q": "Perché ricevo un file ZIP?",
+      "a": "Quando il risultato è composto da più PDF, vengono raccolti in un unico ZIP così scarichi una sola volta. Un risultato singolo viene scaricato come PDF."
+    }
+  ]
+}

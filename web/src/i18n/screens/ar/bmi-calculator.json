@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "يجب أن يكون الوزن أكبر من صفر.",
+    "error.heightZero": "يجب أن يكون الطول أكبر من صفر.",
+    "error.implausible": "تحقق من الأرقام: تبدو كبيرة جدًا أو صغيرة جدًا بالنسبة لشخص.",
+    "range.metric": "من {min} إلى {max} كغ",
+    "range.imperial": "من {min} إلى {max} رطل",
+    "card.measurements": "قياساتك",
+    "units.label": "الوحدات",
+    "units.metric": "متري (كغ، سم)",
+    "units.imperial": "إمبراطوري (رطل، قدم، بوصة)",
+    "field.weightKg": "الوزن (كغ)",
+    "field.heightCm": "الطول (سم)",
+    "field.weightLb": "الوزن (رطل)",
+    "field.heightFt": "الطول (قدم)",
+    "field.heightIn": "الطول (بوصة)",
+    "card.bmi": "مؤشر كتلة جسمك",
+    "result.bmi": "مؤشر كتلة الجسم",
+    "result.category": "الفئة",
+    "result.range": "نطاق الوزن الطبيعي لطولك",
+    "category.underweight": "نقص في الوزن",
+    "category.normal": "وزن طبيعي",
+    "category.overweight": "زيادة في الوزن",
+    "category.obese": "سمنة",
+    "note": "للبالغين من عمر 20 عامًا فأكثر. مؤشر كتلة الجسم دليل تقريبي وليس تشخيصًا.",
+    "empty": "أدخل وزنك وطولك."
+  }
+}

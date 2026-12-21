@@ -1,0 +1,20 @@
+{"strings":{
+"ariaLabel":"PDF birleştirici",
+"filesInOrder":"Dosya sırası",
+"pageCount.one":"{n} sayfa",
+"pageCount.other":"{n} sayfa",
+"moveUp":"{name} dosyasını yukarı taşı",
+"moveDown":"{name} dosyasını aşağı taşı",
+"removeNamed":"{name} dosyasını kaldır",
+"total.oneFileOnePage":"Toplam {files} dosya, {pages} sayfa. Birleştirmek için en az bir dosya daha ekleyin.",
+"total.oneFileManyPages":"Toplam {files} dosya, {pages} sayfa. Birleştirmek için en az bir dosya daha ekleyin.",
+"total.manyFilesOnePage":"Toplam {files} dosya, {pages} sayfa.",
+"total.manyFilesManyPages":"Toplam {files} dosya, {pages} sayfa.",
+"merging":"Birleştiriliyor…",
+"merge":"PDF’leri birleştir",
+"clearAll":"Tümünü temizle",
+"result":"{files} dosya, {pages} sayfalık tek bir PDF’te birleştirildi ({size}).",
+"error.tooMany":"Aynı anda en fazla {max} dosya eklenebilir. {name} atlandı.",
+"error.unreadable":"{name} okunamadı.",
+"error.mergeFailed":"PDF’ler birleştirilemedi."
+}}

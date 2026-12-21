@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "Konverter gambar",
+    "preset.jpgToPng": "Konverter JPG ke PNG",
+    "preset.pngToJpg": "Konverter PNG ke JPG",
+    "preset.webp": "Konverter WebP",
+    "fellBack": "Browser Anda tidak dapat menyimpan format yang dipilih, jadi PNG digunakan.",
+    "dropHint": "{label}, maksimal 50 MB per file",
+    "convertToGroup": "Konversi ke",
+    "convertTo": "Konversi ke {label}",
+    "quality": "Kualitas:",
+    "qualityLabel": "Kualitas konversi",
+    "downloadAll": "Unduh semua (ZIP)",
+    "clearAll": "Bersihkan semua"
+  }
+}

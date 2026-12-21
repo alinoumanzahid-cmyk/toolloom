@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "label": "Изображения в PDF",
+    "jpg.dropTitle": "Перетащите фото JPG сюда",
+    "jpg.dropHint": "JPG или JPEG, до 50 MB каждое",
+    "jpg.dropButton": "Выбрать фото JPG",
+    "error.unreadable": "Не удалось прочитать {name}.",
+    "error.createFailed": "Не удалось создать PDF.",
+    "result": "Создан PDF из страниц: {n} ({size}).",
+    "pagesInOrder": "Страницы по порядку",
+    "moveUp": "Переместить {name} вверх",
+    "moveDown": "Переместить {name} вниз",
+    "pageSize": "Размер страницы",
+    "size.a4": "A4",
+    "size.letter": "US Letter",
+    "size.fit": "По размеру изображения",
+    "orientation": "Ориентация",
+    "orientation.auto": "Автоматически",
+    "orientation.portrait": "Книжная",
+    "orientation.landscape": "Альбомная",
+    "margin": "Поля",
+    "margin.none": "Без полей",
+    "margin.small": "Маленькие",
+    "margin.large": "Большие",
+    "creating": "Создание…",
+    "create.one": "Создать PDF ({n} страница)",
+    "create.few": "Создать PDF ({n} страницы)",
+    "create.many": "Создать PDF ({n} страниц)",
+    "create.other": "Создать PDF ({n} страницы)",
+    "clearAll": "Очистить всё"
+  }
+}

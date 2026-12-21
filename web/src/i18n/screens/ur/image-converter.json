@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "امیج کنورٹر",
+    "preset.jpgToPng": "JPG سے PNG کنورٹر",
+    "preset.pngToJpg": "PNG سے JPG کنورٹر",
+    "preset.webp": "WebP کنورٹر",
+    "fellBack": "آپ کا براؤزر منتخب فارمیٹ محفوظ نہیں کر سکتا، اس لیے PNG استعمال ہوا۔",
+    "dropHint": "{label}، ہر ایک 50 MB تک",
+    "convertToGroup": "اس میں تبدیل کریں",
+    "convertTo": "{label} میں تبدیل کریں",
+    "quality": "معیار:",
+    "qualityLabel": "تبدیلی کا معیار",
+    "downloadAll": "سب ڈاؤن لوڈ کریں (ZIP)",
+    "clearAll": "سب صاف کریں"
+  }
+}

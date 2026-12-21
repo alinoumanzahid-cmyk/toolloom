@@ -1,0 +1,19 @@
+{"strings":{
+"enterBoth":"İki sayıyı da girin",
+"percent":"Yüzde (%)",
+"ofNumber":"Sayının",
+"number":"Sayı",
+"direction":"Yön",
+"increase":"Artır",
+"decrease":"Azalt",
+"card.percentOf.title":"Y sayısının %X’i kaçtır?",
+"card.whatPercent.title":"X, Y’nin yüzde kaçıdır?",
+"card.change.title":"X’ten Y’ye yüzde değişim",
+"card.adjust.title":"Bir sayıyı yüzde kadar artır veya azalt",
+"numberX":"Sayı (X)",
+"totalY":"Toplam (Y)",
+"oldValueX":"Eski değer (X)",
+"newValueY":"Yeni değer (Y)",
+"error.divideByZero":"Sıfıra bölünemez.",
+"error.fromZero":"Sıfırdan başlayan bir değişim yüzde olarak gösterilemez."
+}}

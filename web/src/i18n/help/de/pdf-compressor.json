@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre PDF-Datei hinzu.",
+    "Wählen Sie eine Stufe: „Leicht“ behält die beste Qualität, „Stark“ erzeugt die kleinste Datei.",
+    "Klicken Sie auf „PDF komprimieren“ und prüfen Sie die neue Größe.",
+    "Wenn Sie zufrieden sind, laden Sie die kleinere PDF herunter."
+  ],
+  "benefits": [
+    "Verkleinert bildlastige PDFs wie Scans, Fotoalben, Broschüren und Präsentationen.",
+    "Drei Stufen, damit Sie Qualität gegen Größe abwägen können.",
+    "Macht eine Datei nie größer: Ein Bild wird nur ersetzt, wenn die neue Version kleiner ist.",
+    "Privat: Ihr Dokument verlässt Ihr Gerät nie."
+  ],
+  "examples": [
+    "Ein Scan mit 10 Seiten und 12 MB kann auf der Stufe „Mittel“ oft auf 2 bis 4 MB schrumpfen.",
+    "Eine reine Text-PDF ist schon klein, daher ändert sich wenig oder nichts."
+  ],
+  "faq": [
+    {
+      "q": "Warum hat sich meine PDF kaum verändert?",
+      "a": "Dieses Tool verkleinert die Bilder in einer PDF. Eine PDF, die hauptsächlich aus Text und Vektorgrafiken besteht oder deren Bilder schon klein sind, bietet wenig Einsparpotenzial."
+    },
+    {
+      "q": "Welche Bilder werden neu komprimiert?",
+      "a": "JPEG-Bilder, so werden die meisten Scans und Fotos gespeichert. Andere Bildarten, etwa PNG-artige oder Schwarz-Weiß-Scans, bleiben unverändert, und das Ergebnis zeigt, wie viele Bilder geändert wurden."
+    },
+    {
+      "q": "Bleibt der Text scharf?",
+      "a": "Ja. Text und Zeichnungen werden nicht angetastet. Nur die Fotos werden in der Qualität und bei größeren Formaten auch in der Pixelzahl verringert."
+    },
+    {
+      "q": "Was bedeuten die Stufen?",
+      "a": "„Leicht“ verwendet hohe Qualität und behält Bilder bis 3.000 Pixel. „Mittel“ verwendet gute Qualität und 2.000 Pixel. „Stark“ verwendet niedrigere Qualität und 1.400 Pixel, was am Bildschirm noch gut aussieht, bei großem Ausdruck aber weich wirken kann."
+    },
+    {
+      "q": "Wird meine PDF hochgeladen?",
+      "a": "Nein. Die PDF wird in Ihrem Browser verarbeitet und nie an einen Server gesendet."
+    },
+    {
+      "q": "Was ist mit passwortgeschützten PDFs?",
+      "a": "Sie können hier nicht komprimiert werden. Entfernen Sie zuerst das Passwort in der App, mit der Sie es gesetzt haben."
+    }
+  ]
+}

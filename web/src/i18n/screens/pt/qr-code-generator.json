@@ -1,0 +1,5 @@
+{"strings":{
+"contentTitle":"Conteúdo do seu QR code","textLabel":"Texto ou link","eccLabel":"Correção de erros","ecc.L":"Baixa (7%)","ecc.M":"Média (15%)","ecc.Q":"Quartil (25%)","ecc.H":"Alta (30%)",
+"sizeLabel":"Tamanho:","sizeValue":"{size} px","sizeAria":"Tamanho da imagem","marginLabel":"Margem:","marginValue":"{margin} módulos","marginAria":"Margem","codeColour":"Cor do código","bgColour":"Cor do fundo",
+"warn.similar":"Essas cores são parecidas demais. O código pode não ser lido. Use um código escuro sobre fundo claro.","warn.darker":"Muitos leitores precisam de um código mais escuro sobre um fundo mais claro. Teste com o seu celular.",
+"resultTitle":"Seu QR code","qrAria":"Seu QR code","info":"Versão {version} ({modules} × {modules} módulos)","downloadPng":"Baixar PNG","downloadSvg":"Baixar SVG","error.image":"Não foi possível criar a imagem.","error.generic":"Algo deu errado."}}

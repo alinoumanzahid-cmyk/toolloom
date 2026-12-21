@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Arrastra tus imágenes al área de carga o haz clic para elegir archivos. Puedes añadir varias a la vez.",
+    "Elige un formato de salida y mueve el control de calidad. Menos calidad da un archivo más pequeño.",
+    "Compara las vistas previas de la original y la comprimida y mira el espacio ahorrado junto a cada imagen.",
+    "Descarga una imagen o elige Descargar todo para obtener todas las imágenes comprimidas en un solo archivo ZIP."
+  ],
+  "benefits": [
+    "Privado: las imágenes se procesan en tu dispositivo y nunca se envían a un servidor.",
+    "Páginas y correos más rápidos: las imágenes más pequeñas cargan antes y caben en los límites de los archivos adjuntos.",
+    "Control total: ajusta la calidad tú mismo y mira el resultado exacto antes de descargar.",
+    "Sin registro, sin marca de agua y sin límite en el número de imágenes."
+  ],
+  "examples": [
+    "Una foto de teléfono de 4.2 MB guardada como WebP con calidad 75% suele quedar muy por debajo de 1 MB, sin diferencia visible al verla en un tamaño normal.",
+    "Un JPG de 2 MB para el banner de un sitio web a menudo se puede reducir entre un 60 y un 80% con calidad 70-80."
+  ],
+  "faq": [
+    {
+      "q": "¿Se suben mis imágenes a un servidor?",
+      "a": "No. La compresión se hace en tu navegador, con tu propio dispositivo. Las imágenes no se envían a ninguna parte, así que las fotos privadas siguen siendo privadas."
+    },
+    {
+      "q": "¿Qué tipos de archivo se admiten?",
+      "a": "JPG, JPEG, PNG y WebP. Otros tipos, como GIF o HEIC, no se admiten y se omiten con un mensaje."
+    },
+    {
+      "q": "¿Por qué mi PNG no se redujo mucho?",
+      "a": "PNG es un formato sin pérdida de calidad, así que el control de calidad no le afecta. Para reducir un PNG, elige WebP o JPG como formato de salida. Si el resultado fuera más grande que el original, la herramienta conserva el tamaño original y te avisa."
+    },
+    {
+      "q": "¿Qué calidad debo usar?",
+      "a": "Entre 70 y 85 es un buen punto de partida para fotos. Usa menos para miniaturas y más para imágenes que piensas volver a editar."
+    },
+    {
+      "q": "¿La compresión reduce las dimensiones de la imagen?",
+      "a": "No. El ancho y el alto se mantienen. Para cambiar las dimensiones, usa el Cambiador de tamaño de imágenes."
+    },
+    {
+      "q": "¿Hay un límite de tamaño de archivo?",
+      "a": "Se aceptan archivos de hasta 50 MB cada uno. Las imágenes muy grandes pueden ir lentas en teléfonos antiguos porque el trabajo lo hace tu dispositivo."
+    }
+  ]
+}

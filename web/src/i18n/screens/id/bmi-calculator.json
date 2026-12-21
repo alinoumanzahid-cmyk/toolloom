@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "Berat badan harus lebih dari nol.",
+    "error.heightZero": "Tinggi badan harus lebih dari nol.",
+    "error.implausible": "Periksa angkanya: terlalu besar atau terlalu kecil untuk ukuran tubuh manusia.",
+    "range.metric": "{min} sampai {max} kg",
+    "range.imperial": "{min} sampai {max} lb",
+    "card.measurements": "Ukuran tubuh Anda",
+    "units.label": "Satuan",
+    "units.metric": "Metrik (kg, cm)",
+    "units.imperial": "Imperial (lb, ft, in)",
+    "field.weightKg": "Berat badan (kg)",
+    "field.heightCm": "Tinggi badan (cm)",
+    "field.weightLb": "Berat badan (lb)",
+    "field.heightFt": "Tinggi badan (ft)",
+    "field.heightIn": "Tinggi badan (in)",
+    "card.bmi": "BMI Anda",
+    "result.bmi": "BMI",
+    "result.category": "Kategori",
+    "result.range": "Kisaran berat badan normal untuk tinggi Anda",
+    "category.underweight": "Kurus",
+    "category.normal": "Berat badan normal",
+    "category.overweight": "Berat badan berlebih",
+    "category.obese": "Obesitas",
+    "note": "Untuk orang dewasa berusia 20 tahun ke atas. BMI hanya panduan kasar, bukan diagnosis.",
+    "empty": "Masukkan berat dan tinggi badan Anda."
+  }
+}

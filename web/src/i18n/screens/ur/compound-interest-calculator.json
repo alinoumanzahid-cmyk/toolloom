@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "ماہانہ",
+    "freq.4": "سہ ماہی",
+    "freq.2": "ششماہی",
+    "freq.1": "سالانہ",
+    "error.principalNegative": "ابتدائی رقم منفی نہیں ہو سکتی۔",
+    "error.rateRange": "شرح سود 0 اور 100 کے درمیان ہونی چاہیے۔",
+    "error.yearsRange": "سالوں کی تعداد 0 سے زیادہ اور 100 سے زیادہ نہیں ہونی چاہیے۔",
+    "error.monthlyNegative": "ماہانہ جمع رقم منفی نہیں ہو سکتی۔",
+    "error.monthlyNaN": "ماہانہ جمع رقم عدد ہونی چاہیے۔",
+    "card.savings": "آپ کی بچت",
+    "card.balance": "آپ کا بیلنس",
+    "field.principal": "ابتدائی رقم",
+    "field.rate": "سالانہ شرح سود (%)",
+    "field.years": "سالوں کی تعداد",
+    "field.monthly": "ماہانہ جمع رقم",
+    "field.monthlyHint": "اختیاری",
+    "field.frequency": "سود شامل ہوتا ہے",
+    "result.final": "آخری بیلنس",
+    "result.contributed": "آپ کی کل جمع رقم",
+    "result.interest": "کمایا گیا سود",
+    "result.empty": "ابتدائی رقم، شرح اور سال درج کریں۔",
+    "schedule.label": "سال بہ سال",
+    "schedule.summary": "سال بہ سال بیلنس",
+    "schedule.year": "سال",
+    "schedule.balance": "سال کے آخر میں بیلنس"
+  }
+}

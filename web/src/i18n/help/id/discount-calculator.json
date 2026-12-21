@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Masukkan harga asli dan persen diskon.",
+    "Jika mau, tambahkan diskon kedua, misalnya kupon tambahan, dan persen pajak penjualan atau PPN.",
+    "Lihat harga diskon, jumlah yang dihemat, pajak, dan total akhir.",
+    "Untuk membandingkan dua harga, gunakan kalkulator kedua: masukkan harga asli dan harga diskon untuk mendapatkan persen diskon."
+  ],
+  "benefits": [
+    "Menampilkan harga akhir, penghematan, dan diskon efektif sekaligus.",
+    "Menumpuk dua diskon dengan benar: persen kedua berlaku pada harga yang sudah dikurangi.",
+    "Menambahkan pajak penjualan atau PPN setelah diskon, seperti kebanyakan toko.",
+    "Berfungsi di mata uang apa pun, dan apa pun yang Anda ketik tidak keluar dari browser."
+  ],
+  "examples": [
+    "Barang 200 dengan diskon 25% berharga 150 dan menghemat 50.",
+    "Barang 200 dengan diskon 25% dan kupon tambahan 10% berharga 135. Itu diskon 32,5% secara total, bukan 35%.",
+    "Jaket yang turun dari 80 menjadi 60 adalah diskon 25%."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara menghitung diskon?",
+      "a": "Kalikan harga dengan persen diskon lalu bagi 100 untuk mendapatkan penghematan, lalu kurangkan dari harga. Untuk diskon 25% dari 200, penghematannya 50 dan harga barunya 150."
+    },
+    {
+      "q": "Mengapa diskon 20% ditambah 10% bukan 30%?",
+      "a": "Diskon kedua berlaku pada harga yang sudah dikurangi, bukan harga asli. Diskon 20% lalu 10% dari 100 menghasilkan 100 x 0,8 x 0,9 = 72, yaitu diskon 28%."
+    },
+    {
+      "q": "Apakah pajak ditambahkan sebelum atau sesudah diskon?",
+      "a": "Di kebanyakan tempat pajak dikenakan pada harga setelah diskon. Kalkulator menerapkan persen pajak setelah diskon."
+    },
+    {
+      "q": "Bagaimana cara mencari persen diskon dari dua harga?",
+      "a": "Kurangkan harga diskon dari harga asli, bagi dengan harga asli, lalu kalikan 100. Kalkulator kedua melakukannya untuk Anda."
+    },
+    {
+      "q": "Bagaimana jika harga diskon lebih tinggi dari harga asli?",
+      "a": "Hasilnya menampilkan diskon negatif, yang berarti harga naik."
+    },
+    {
+      "q": "Bagaimana jumlah dibulatkan?",
+      "a": "Uang dibulatkan ke dua angka desimal di setiap langkah, sehingga angka di layar cocok jika dijumlahkan."
+    }
+  ]
+}

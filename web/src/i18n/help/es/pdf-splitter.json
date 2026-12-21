@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade tu archivo PDF. Se muestra el número de páginas.",
+    "Elige cómo dividir: un archivo por página, cada N páginas o rangos personalizados como 1-3, 4-6.",
+    "Pulsa Dividir PDF.",
+    "Descarga el resultado: un PDF o un ZIP con todas las partes."
+  ],
+  "benefits": [
+    "Tres formas de dividir: cada página, cada N páginas o los rangos que escribas.",
+    "Las partes se nombran en orden, para que se ordenen bien en tus carpetas.",
+    "Mantiene el texto nítido, porque las páginas se copian tal cual.",
+    "Privado: tu documento nunca sale de tu dispositivo."
+  ],
+  "examples": [
+    "Un PDF de 10 páginas dividido cada 4 páginas da tres archivos con las páginas 1-4, 5-8 y 9-10.",
+    "Los rangos 1-3, 4-6 convierten un PDF de 6 páginas en dos archivos de 3 páginas."
+  ],
+  "faq": [
+    {
+      "q": "¿Se suben mis PDF?",
+      "a": "No. La división se hace en tu navegador, así que tu archivo se queda en tu dispositivo."
+    },
+    {
+      "q": "¿Cómo escribo los rangos de páginas?",
+      "a": "Separa las partes con comas y usa un guion para un rango. 1-3, 4-6 crea dos archivos. 1, 3, 5 crea tres archivos de una página cada uno. Los números de página empiezan en 1."
+    },
+    {
+      "q": "¿Pueden superponerse los rangos?",
+      "a": "Sí. 1-3, 3-5 crea dos archivos que contienen la página 3."
+    },
+    {
+      "q": "¿Qué pasa con los PDF protegidos con contraseña?",
+      "a": "No se pueden dividir aquí. Primero quita la contraseña en la aplicación con la que los protegiste."
+    },
+    {
+      "q": "¿Se conservan los marcadores, los campos de formulario y los enlaces?",
+      "a": "Se conserva el contenido de las páginas, el texto y las imágenes. Los marcadores, los campos de formulario y los enlaces a otras páginas pueden no pasar al nuevo archivo."
+    },
+    {
+      "q": "¿Por qué recibo un archivo ZIP?",
+      "a": "Cuando el resultado son varios PDF, se empaquetan en un solo ZIP para que descargues una sola vez. Un único resultado se descarga como PDF."
+    }
+  ]
+}

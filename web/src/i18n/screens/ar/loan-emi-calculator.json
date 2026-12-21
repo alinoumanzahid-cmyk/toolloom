@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "يجب أن يكون مبلغ القرض أكبر من صفر.",
+    "error.rateRange": "يجب أن تكون نسبة الفائدة بين 0 و100%.",
+    "error.termRange": "يجب أن تكون المدة بين شهر واحد و{years} سنة.",
+    "error.tooLarge": "هذا المبلغ كبير جدًا.",
+    "details.title": "تفاصيل القرض",
+    "label.amount": "مبلغ القرض",
+    "label.rate": "نسبة الفائدة السنوية (%)",
+    "label.term": "مدة القرض",
+    "label.unit": "وحدة المدة",
+    "unit.years": "سنوات",
+    "unit.months": "أشهر",
+    "repayment.title": "سدادك",
+    "monthlyPayment": "القسط الشهري:",
+    "totalInterest": "إجمالي الفائدة",
+    "totalRepaid": "إجمالي المسدَّد",
+    "estimateNote": "تقدير فقط. قد تختلف أرقام الجهة المقرضة قليلًا.",
+    "enterPrompt": "أدخل المبلغ والنسبة والمدة.",
+    "schedule.title": "جدول السداد",
+    "schedule.yearlyCaption": "ملخص سنوي",
+    "schedule.monthlyCaption": "الأقساط الشهرية",
+    "col.year": "السنة",
+    "col.month": "الشهر",
+    "col.paid": "المدفوع",
+    "col.payment": "القسط",
+    "col.interest": "الفائدة",
+    "col.principal": "أصل الدين",
+    "col.balance": "الرصيد",
+    "schedule.showAll": "عرض كل الأقساط الشهرية ({n})"
+  }
+}

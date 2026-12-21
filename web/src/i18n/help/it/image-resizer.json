@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi una o più immagini trascinandole o cliccando sull'area di caricamento.",
+    "Scegli una modalità: pixel esatti, percentuale o un formato predefinito come 1080 x 1080 per un post quadrato sui social.",
+    "Lascia attiva l'opzione Mantieni le proporzioni per evitare deformazioni. Cambia la larghezza e l'altezza si adegua da sola.",
+    "Se vuoi, seleziona un formato di output, controlla l'anteprima e scarica le immagini ridimensionate."
+  ],
+  "benefits": [
+    "Riservato: non viene caricato nulla, tutto il ridimensionamento avviene sul tuo dispositivo.",
+    "Risultati precisi: inserisci la dimensione in pixel richiesta da un modulo, un sito o una piattaforma.",
+    "Pensato per più file: ridimensiona molte immagini insieme e scaricale in un unico ZIP.",
+    "Senza filigrane, registrazioni o limiti giornalieri."
+  ],
+  "examples": [
+    "Ridimensiona una foto da 4000 x 3000 a 1600 x 1200 per un articolo del blog, oppure al 50% per un allegato email leggero.",
+    "Usa il formato predefinito 1080 x 1080 per preparare un'immagine quadrata per i social."
+  ],
+  "faq": [
+    {
+      "q": "Le mie immagini vengono caricate su un server?",
+      "a": "No. Il ridimensionamento avviene nel tuo browser. Le immagini non lasciano mai il tuo dispositivo."
+    },
+    {
+      "q": "Cosa significa mantenere le proporzioni?",
+      "a": "Mantiene il rapporto originale tra larghezza e altezza, così l'immagine non viene allungata né schiacciata. Quando è attivo, cambiando una dimensione si aggiorna l'altra."
+    },
+    {
+      "q": "Ridimensionare riduce la qualità dell'immagine?",
+      "a": "Rimpicciolire un'immagine la mantiene nitida. Ingrandirla oltre l'originale non può aggiungere dettagli, quindi le immagini ingrandite possono apparire sfocate."
+    },
+    {
+      "q": "Quali formati di output sono disponibili?",
+      "a": "JPG, PNG e WebP. Alcuni browser non riescono a salvare in WebP: in quel caso lo strumento te lo dice e usa il PNG."
+    },
+    {
+      "q": "Cosa succede agli sfondi trasparenti dei PNG?",
+      "a": "La trasparenza viene mantenuta per PNG e WebP. Il JPG non supporta la trasparenza, quindi le aree trasparenti diventano bianche."
+    },
+    {
+      "q": "Quanto può essere grande il risultato?",
+      "a": "Il risultato è limitato a 16.000 pixel per lato e 100 megapixel in totale, per mantenere stabile il browser."
+    }
+  ]
+}

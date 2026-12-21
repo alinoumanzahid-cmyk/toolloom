@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "Tanggal lahir Anda",
+    "birthLabel": "Tanggal lahir",
+    "ageAtLabel": "Usia pada tanggal",
+    "ageAtHint": "(kosongkan untuk hari ini)",
+    "error.order": "Tanggal lahir harus sebelum tanggal \"Usia pada tanggal\".",
+    "error.invalid": "Masukkan tanggal yang valid.",
+    "ageCardTitle": "Usia Anda",
+    "result": "{years} tahun, {months} bulan, {days} hari",
+    "totalMonths": "Total bulan: {n}",
+    "totalWeeks": "Total minggu: {n}",
+    "totalDays": "Total hari: {n}",
+    "birthdayToday": "Hari ini ulang tahun! Genap {turning} tahun.",
+    "nextBirthdayOne": "Ulang tahun berikutnya: {date}, genap {turning} tahun, dalam {n} hari.",
+    "nextBirthdayOther": "Ulang tahun berikutnya: {date}, genap {turning} tahun, dalam {n} hari.",
+    "empty": "Masukkan tanggal lahir untuk melihat hasilnya."
+  }
+}

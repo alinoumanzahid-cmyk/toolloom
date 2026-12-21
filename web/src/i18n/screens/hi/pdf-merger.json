@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "PDF मर्जर",
+    "filesInOrder": "फ़ाइलें क्रम में",
+    "pageCount.one": "{n} पेज",
+    "pageCount.other": "{n} पेज",
+    "moveUp": "{name} ऊपर ले जाएँ",
+    "moveDown": "{name} नीचे ले जाएँ",
+    "removeNamed": "{name} हटाएँ",
+    "total.oneFileOnePage": "कुल {files} फ़ाइल, {pages} पेज। जोड़ने के लिए कम से कम एक और फ़ाइल जोड़ें।",
+    "total.oneFileManyPages": "कुल {files} फ़ाइल, {pages} पेज। जोड़ने के लिए कम से कम एक और फ़ाइल जोड़ें।",
+    "total.manyFilesOnePage": "कुल {files} फ़ाइलें, {pages} पेज।",
+    "total.manyFilesManyPages": "कुल {files} फ़ाइलें, {pages} पेज।",
+    "merging": "जोड़ी जा रही हैं…",
+    "merge": "PDF जोड़ें",
+    "clearAll": "सब साफ़ करें",
+    "result": "{files} फ़ाइलें जोड़कर {pages} पेज की एक PDF बनी ({size})।",
+    "error.tooMany": "एक बार में सिर्फ़ {max} फ़ाइलें। {name} छोड़ दी गई।",
+    "error.unreadable": "{name} पढ़ी नहीं जा सकी।",
+    "error.mergeFailed": "PDF जोड़ी नहीं जा सकीं।"
+  }
+}

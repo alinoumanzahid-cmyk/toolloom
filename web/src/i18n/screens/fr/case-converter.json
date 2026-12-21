@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "Convertisseur de casse",
+    "yourText": "Votre texte",
+    "placeholder.input": "Saisissez ou collez votre texte ici…",
+    "caseStyle": "Style de casse",
+    "result": "Résultat",
+    "placeholder.output": "Le texte converti apparaît ici.",
+    "mode.upper": "MAJUSCULES",
+    "mode.lower": "minuscules",
+    "mode.title": "Casse de titre",
+    "mode.capitalize": "Majuscule À Chaque Mot",
+    "mode.sentence": "Casse de phrase"
+  }
+}

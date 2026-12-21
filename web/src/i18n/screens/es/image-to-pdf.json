@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "label": "Imagen a PDF",
+    "jpg.dropTitle": "Arrastra y suelta las fotos JPG aquí",
+    "jpg.dropHint": "JPG o JPEG, hasta 50 MB cada una",
+    "jpg.dropButton": "Elegir fotos JPG",
+    "error.unreadable": "No se pudo leer {name}.",
+    "error.createFailed": "No se pudo crear el PDF.",
+    "result": "Se creó un PDF de {n} páginas ({size}).",
+    "pagesInOrder": "Páginas en orden",
+    "moveUp": "Subir {name}",
+    "moveDown": "Bajar {name}",
+    "pageSize": "Tamaño de página",
+    "size.a4": "A4",
+    "size.letter": "Carta (EE. UU.)",
+    "size.fit": "Ajustar a la imagen",
+    "orientation": "Orientación",
+    "orientation.auto": "Automática",
+    "orientation.portrait": "Vertical",
+    "orientation.landscape": "Horizontal",
+    "margin": "Margen",
+    "margin.none": "Ninguno",
+    "margin.small": "Pequeño",
+    "margin.large": "Grande",
+    "creating": "Creando…",
+    "create.one": "Crear PDF ({n} página)",
+    "create.other": "Crear PDF ({n} páginas)",
+    "clearAll": "Borrar todo"
+  }
+}

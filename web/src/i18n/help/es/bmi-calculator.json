@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Elige métrico (kg y cm) o imperial (libras, pies y pulgadas).",
+    "Introduce tu peso y tu estatura.",
+    "Consulta tu IMC y su categoría.",
+    "Usa el rango de peso saludable para ver qué significa un IMC de 18.5 a 24.9 para tu estatura."
+  ],
+  "benefits": [
+    "Funciona en kilogramos y centímetros o en libras, pies y pulgadas.",
+    "Muestra el rango de peso que corresponde a un IMC normal para tu estatura.",
+    "Usa las categorías estándar para adultos de la Organización Mundial de la Salud.",
+    "Privado: tus medidas nunca salen de tu dispositivo."
+  ],
+  "examples": [
+    "70 kg con 175 cm dan un IMC de 22.9, que está en el rango de peso normal.",
+    "6 ft (72 in) y 200 lb dan un IMC de 27.1, que está en el rango de sobrepeso."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula el IMC?",
+      "a": "El IMC es tu peso en kilogramos dividido entre tu estatura en metros al cuadrado. En libras y pulgadas es la misma fórmula después de convertir a métrico."
+    },
+    {
+      "q": "¿Cuáles son las categorías del IMC?",
+      "a": "Para adultos: menos de 18.5 es bajo peso, de 18.5 a 24.9 es peso normal, de 25 a 29.9 es sobrepeso y 30 o más es obesidad."
+    },
+    {
+      "q": "¿El IMC es preciso para todos?",
+      "a": "No. El IMC no distingue entre músculo y grasa, así que los deportistas pueden obtener un valor alto. Tampoco es igual de adecuado para niños, adolescentes, mujeres embarazadas ni adultos mayores. Tómalo como una guía aproximada."
+    },
+    {
+      "q": "¿Esto es consejo médico?",
+      "a": "No. Es una calculadora general. Habla con un médico o un nutricionista sobre tu salud y tu peso."
+    },
+    {
+      "q": "¿Las categorías cambian según el país?",
+      "a": "Las categorías de la OMS se usan casi en todas partes. Algunos países, incluidas partes de Asia, sugieren límites más bajos para el riesgo de salud, así que pregunta a tu médico cuál te corresponde."
+    }
+  ]
+}

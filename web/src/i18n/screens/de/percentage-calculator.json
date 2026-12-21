@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "Geben Sie beide Zahlen ein",
+    "percent": "Prozent (%)",
+    "ofNumber": "Von der Zahl",
+    "number": "Zahl",
+    "direction": "Richtung",
+    "increase": "Erhöhung",
+    "decrease": "Verringerung",
+    "card.percentOf.title": "Wie viel sind X % von Y?",
+    "card.whatPercent.title": "X sind wie viel Prozent von Y?",
+    "card.change.title": "Prozentuale Veränderung von X auf Y",
+    "card.adjust.title": "Zahl um einen Prozentsatz erhöhen oder verringern",
+    "numberX": "Zahl (X)",
+    "totalY": "Gesamtwert (Y)",
+    "oldValueX": "Alter Wert (X)",
+    "newValueY": "Neuer Wert (Y)",
+    "error.divideByZero": "Durch null kann nicht geteilt werden.",
+    "error.fromZero": "Eine Veränderung von null kann nicht als Prozentwert dargestellt werden."
+  }
+}

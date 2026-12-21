@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "Preis nach Rabatt",
+    "card.find": "Rabatt in Prozent ermitteln",
+    "field.originalPrice": "Originalpreis",
+    "field.discount": "Rabatt (%)",
+    "field.extraDiscount": "Zusätzlicher Rabatt (%)",
+    "field.tax": "Umsatzsteuer / MwSt. (%)",
+    "field.salePrice": "Angebotspreis",
+    "hint.optional": "optional",
+    "error.negative": "Der Preis darf nicht negativ sein.",
+    "error.discountRange": "Rabatte müssen zwischen 0 und 100 % liegen.",
+    "error.taxRange": "Die Steuer muss zwischen 0 und 100 % liegen.",
+    "error.originalZero": "Der Originalpreis muss größer als null sein.",
+    "result.salePrice": "Angebotspreis",
+    "result.save": "Sie sparen",
+    "result.saveValue": "{amount} ({percent} %)",
+    "result.tax": "Steuer",
+    "result.total": "Gesamtbetrag",
+    "prompt.enterPrice": "Geben Sie einen Preis und einen Rabatt ein.",
+    "prompt.enterBoth": "Geben Sie beide Preise ein",
+    "found.increase": "Preiserhöhung um {value}",
+    "found.off": "{value} Rabatt"
+  }
+}

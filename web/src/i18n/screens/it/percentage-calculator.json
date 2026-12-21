@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "Inserisci entrambi i numeri",
+    "percent": "Percentuale (%)",
+    "ofNumber": "Del numero",
+    "number": "Numero",
+    "direction": "Direzione",
+    "increase": "Aumento",
+    "decrease": "Diminuzione",
+    "card.percentOf.title": "Quanto fa il X% di Y?",
+    "card.whatPercent.title": "X è che percentuale di Y?",
+    "card.change.title": "Variazione percentuale da X a Y",
+    "card.adjust.title": "Aumenta o diminuisci un numero di una percentuale",
+    "numberX": "Numero (X)",
+    "totalY": "Totale (Y)",
+    "oldValueX": "Valore vecchio (X)",
+    "newValueY": "Valore nuovo (Y)",
+    "error.divideByZero": "Impossibile dividere per zero.",
+    "error.fromZero": "Una variazione a partire da zero non può essere espressa in percentuale."
+  }
+}

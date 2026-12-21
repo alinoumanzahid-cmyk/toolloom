@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "label": "이미지를 PDF로",
+    "jpg.dropTitle": "JPG 사진을 여기로 끌어다 놓으세요",
+    "jpg.dropHint": "JPG 또는 JPEG, 파일당 최대 50 MB",
+    "jpg.dropButton": "JPG 사진 선택",
+    "error.unreadable": "{name} 파일을 읽을 수 없습니다.",
+    "error.createFailed": "PDF를 만들 수 없습니다.",
+    "result": "{n}페이지 PDF를 만들었습니다 ({size}).",
+    "pagesInOrder": "페이지 순서",
+    "moveUp": "{name} 위로 이동",
+    "moveDown": "{name} 아래로 이동",
+    "pageSize": "페이지 크기",
+    "size.a4": "A4",
+    "size.letter": "US Letter",
+    "size.fit": "이미지에 맞춤",
+    "orientation": "방향",
+    "orientation.auto": "자동",
+    "orientation.portrait": "세로",
+    "orientation.landscape": "가로",
+    "margin": "여백",
+    "margin.none": "없음",
+    "margin.small": "작게",
+    "margin.large": "크게",
+    "creating": "만드는 중…",
+    "create.other": "PDF 만들기 ({n}페이지)",
+    "clearAll": "모두 지우기"
+  }
+}

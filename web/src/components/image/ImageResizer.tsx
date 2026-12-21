@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { encodeImage } from '@/lib/image/codec';
 import { formatBytes, outputName } from '@/lib/image/format';
 import {
@@ -51,6 +52,8 @@ const toNumber = (v: string): number | null => {
 };
 
 export function ImageResizer() {
+  const { s } = useScreen();
+  const presetLabels = [s('preset.0'), s('preset.1'), s('preset.2'), s('preset.3'), s('preset.4'), s('preset.5'), s('preset.6'), s('preset.7'), s('preset.8')];
   const [mode, setMode] = useState<Mode>('pixels');
   const [width, setWidth] = useState<number | null>(null);
   const [height, setHeight] = useState<number | null>(null);
@@ -75,11 +78,11 @@ export function ImageResizer() {
 
   const { items, messages, loading, addFiles, remove, clear, downloadAll } = useImageBatch<Settings>(
     settings,
-    async (d, file, s): Promise<ProcessResult> => {
-      const size = outputSize({ width: d.width, height: d.height }, s);
+    async (d, file, cfg): Promise<ProcessResult> => {
+      const size = outputSize({ width: d.width, height: d.height }, cfg);
       const check = validateOutput(size.width, size.height);
       if (!check.ok) throw new Error(check.reason);
-      const target = s.format === 'original' ? file.type : s.format;
+      const target = cfg.format === 'original' ? file.type : cfg.format;
       const enc = await encodeImage(d.bitmap, size.width, size.height, target, 0.92);
       return {
         blob: enc.blob,
@@ -87,7 +90,7 @@ export function ImageResizer() {
         name: outputName(file.name, enc.mime, `-${size.width}x${size.height}`),
         width: size.width,
         height: size.height,
-        note: enc.fellBack ? 'Your browser cannot save the chosen format, so PNG was used.' : undefined,
+        note: enc.fellBack ? s('note.fellBack') : undefined,
       };
     },
   );
@@ -98,7 +101,7 @@ export function ImageResizer() {
   const invalid = shown ? validateOutput(shown.width, shown.height) : { ok: true };
 
   return (
-    <section className="tool-box" aria-label="Image resizer">
+    <section className="tool-box" aria-label={s('ariaLabel')}>
       <Dropzone onFiles={addFiles} loading={loading} />
       {messages.length > 0 && (
         <ul className="error-list" role="alert">
@@ -108,8 +111,8 @@ export function ImageResizer() {
         </ul>
       )}
 
-      <div className="tabs" role="tablist" aria-label="Resize method">
-        {([['pixels', 'Pixels'], ['percent', 'Percentage'], ['preset', 'Presets']] as [Mode, string][]).map(([m, label]) => (
+      <div className="tabs" role="tablist" aria-label={s('methodLabel')}>
+        {([['pixels', s('mode.pixels')], ['percent', s('mode.percent')], ['preset', s('mode.preset')]] as [Mode, string][]).map(([m, label]) => (
           <button key={m} role="tab" aria-selected={mode === m} className={`tab${mode === m ? ' tab-active' : ''}`} onClick={() => setMode(m)}>
             {label}
           </button>
@@ -120,13 +123,13 @@ export function ImageResizer() {
         {mode === 'pixels' && (
           <>
             <label className="field">
-              <span>Width (px)</span>
+              <span>{s('width')}</span>
               <input
                 type="number"
                 min={1}
                 inputMode="numeric"
                 value={keepAspect && driver === 'height' && shown ? shown.width : (width ?? '')}
-                placeholder={first ? String(first.width) : 'Auto'}
+                placeholder={first ? String(first.width) : s('auto')}
                 onChange={(e) => {
                   setWidth(toNumber(e.target.value));
                   setDriver('width');
@@ -134,13 +137,13 @@ export function ImageResizer() {
               />
             </label>
             <label className="field">
-              <span>Height (px)</span>
+              <span>{s('height')}</span>
               <input
                 type="number"
                 min={1}
                 inputMode="numeric"
                 value={keepAspect && driver === 'width' && shown && width ? shown.height : (height ?? '')}
-                placeholder={first ? String(first.height) : 'Auto'}
+                placeholder={first ? String(first.height) : s('auto')}
                 onChange={(e) => {
                   setHeight(toNumber(e.target.value));
                   setDriver('height');
@@ -149,39 +152,39 @@ export function ImageResizer() {
             </label>
             <label className="check">
               <input type="checkbox" checked={keepAspect} onChange={(e) => setKeepAspect(e.target.checked)} />
-              <span>Maintain aspect ratio</span>
+              <span>{s('keepAspect')}</span>
             </label>
           </>
         )}
         {mode === 'percent' && (
           <label className="field">
-            <span>Scale: <strong>{percent}%</strong></span>
-            <input type="range" min={1} max={200} value={percent} onChange={(e) => setPercent(Number(e.target.value))} aria-label="Resize percentage" />
+            <span>{s('scale')} <strong>{percent}%</strong></span>
+            <input type="range" min={1} max={200} value={percent} onChange={(e) => setPercent(Number(e.target.value))} aria-label={s('percentLabel')} />
           </label>
         )}
         {mode === 'preset' && (
           <>
             <label className="field">
-              <span>Preset</span>
+              <span>{s('preset')}</span>
               <select value={presetIndex} onChange={(e) => setPresetIndex(Number(e.target.value))}>
-                {PRESETS.map((p, i) => (
-                  <option key={p.label} value={i}>{p.label}</option>
+                {PRESETS.map((pr, i) => (
+                  <option key={pr.label} value={i}>{presetLabels[i] ?? pr.label}</option>
                 ))}
               </select>
             </label>
             <label className="field">
-              <span>If the shape differs</span>
+              <span>{s('shapeDiffers')}</span>
               <select value={presetFit ? 'fit' : 'stretch'} onChange={(e) => setPresetFit(e.target.value === 'fit')}>
-                <option value="fit">Fit inside (keep shape)</option>
-                <option value="stretch">Stretch to exact size</option>
+                <option value="fit">{s('fit')}</option>
+                <option value="stretch">{s('stretch')}</option>
               </select>
             </label>
           </>
         )}
         <label className="field">
-          <span>Output format</span>
+          <span>{s('outputFormat')}</span>
           <select value={format} onChange={(e) => setFormat(e.target.value as Format)}>
-            <option value="original">Keep original format</option>
+            <option value="original">{s('keepFormat')}</option>
             <option value="image/jpeg">JPG</option>
             <option value="image/png">PNG</option>
             <option value="image/webp">WebP</option>
@@ -190,7 +193,7 @@ export function ImageResizer() {
       </div>
       {shown && (
         <p className={invalid.ok ? 'muted' : 'error'} role={invalid.ok ? undefined : 'alert'} aria-live="polite">
-          {invalid.ok ? `First image will be ${shown.width} × ${shown.height} px.` : (invalid as { reason?: string }).reason}
+          {invalid.ok ? s('firstImage', { width: String(shown.width), height: String(shown.height) }) : (invalid as { reason?: string }).reason}
         </p>
       )}
 
@@ -198,17 +201,17 @@ export function ImageResizer() {
         <>
           <div className="actions">
             <button type="button" className="btn btn-primary" disabled={done.length === 0} onClick={() => downloadAll('resized-images.zip')}>
-              {done.length > 1 ? 'Download all (ZIP)' : 'Download'}
+              {done.length > 1 ? s('downloadAll') : s('common.download')}
             </button>
-            <button type="button" className="btn" onClick={clear}>Clear all</button>
+            <button type="button" className="btn" onClick={clear}>{s('clearAll')}</button>
           </div>
           <ImageList
             items={items}
             onRemove={remove}
             stats={(it) => (
               <>
-                <span>Before: <strong>{it.width} × {it.height}</strong> · {formatBytes(it.file.size)}</span>
-                <span>After: <strong data-testid="after-dims">{it.result!.width} × {it.result!.height}</strong> · {formatBytes(it.result!.blob.size)}</span>
+                <span>{s('before')} <strong>{it.width} × {it.height}</strong> · {formatBytes(it.file.size)}</span>
+                <span>{s('after')} <strong data-testid="after-dims">{it.result!.width} × {it.result!.height}</strong> · {formatBytes(it.result!.blob.size)}</span>
               </>
             )}
           />

@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "Der Kreditbetrag muss größer als null sein.",
+    "error.rateRange": "Der Zinssatz muss zwischen 0 und 100 % liegen.",
+    "error.termRange": "Die Laufzeit muss zwischen 1 Monat und {years} Jahren liegen.",
+    "error.tooLarge": "Dieser Betrag ist zu groß.",
+    "details.title": "Kreditdetails",
+    "label.amount": "Kreditbetrag",
+    "label.rate": "Zinssatz pro Jahr (%)",
+    "label.term": "Laufzeit",
+    "label.unit": "Einheit der Laufzeit",
+    "unit.years": "Jahre",
+    "unit.months": "Monate",
+    "repayment.title": "Ihre Rückzahlung",
+    "monthlyPayment": "Monatliche Rate:",
+    "totalInterest": "Zinsen insgesamt",
+    "totalRepaid": "Gesamtrückzahlung",
+    "estimateNote": "Nur eine Schätzung. Die Zahlen Ihrer Bank können leicht abweichen.",
+    "enterPrompt": "Geben Sie Betrag, Zinssatz und Laufzeit ein.",
+    "schedule.title": "Tilgungsplan",
+    "schedule.yearlyCaption": "Jahresübersicht",
+    "schedule.monthlyCaption": "Monatliche Raten",
+    "col.year": "Jahr",
+    "col.month": "Monat",
+    "col.paid": "Gezahlt",
+    "col.payment": "Rate",
+    "col.interest": "Zinsen",
+    "col.principal": "Tilgung",
+    "col.balance": "Restschuld",
+    "schedule.showAll": "Jede monatliche Rate anzeigen ({n})"
+  }
+}

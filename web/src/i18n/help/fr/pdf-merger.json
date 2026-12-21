@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez les fichiers PDF à assembler. Vous pouvez en ajouter plusieurs à la fois.",
+    "Utilisez les flèches pour les mettre dans l'ordre souhaité.",
+    "Cliquez sur Fusionner les PDF.",
+    "Téléchargez le PDF combiné."
+  ],
+  "benefits": [
+    "Combinez jusqu'à 20 PDF de 50 MB chacun, sans limite de pages autre que la mémoire de votre appareil.",
+    "Le texte reste net, car les pages sont copiées et non transformées en images.",
+    "Affiche le nombre de pages de chaque fichier et du résultat.",
+    "Confidentiel : vos documents ne quittent jamais votre appareil, ce qui compte pour les contrats, les factures et les pièces d'identité."
+  ],
+  "examples": [
+    "Une facture de 2 pages et un reçu de 1 page forment un seul PDF de 3 pages.",
+    "Des chapitres enregistrés en PDF séparés peuvent être réunis en un seul livre dans le bon ordre."
+  ],
+  "faq": [
+    {
+      "q": "Mes PDF sont-ils envoyés sur un serveur ?",
+      "a": "Non. La fusion s'effectue dans votre navigateur, vos fichiers restent donc sur votre appareil."
+    },
+    {
+      "q": "La fusion réduit-elle la qualité ?",
+      "a": "Non. Les pages sont copiées telles quelles, le texte et les images gardent donc leur qualité. La taille du fichier est à peu près la somme des originaux."
+    },
+    {
+      "q": "Et les PDF protégés par mot de passe ?",
+      "a": "Ils ne peuvent pas être fusionnés ici. Retirez d'abord le mot de passe dans l'application que vous avez utilisée pour les protéger."
+    },
+    {
+      "q": "Les signets, champs de formulaire et liens seront-ils conservés ?",
+      "a": "Le contenu des pages, le texte et les images sont conservés. Les signets, les champs de formulaire et les liens vers d'autres pages peuvent ne pas être repris dans le fichier fusionné."
+    },
+    {
+      "q": "Y a-t-il une limite de pages ou de fichiers ?",
+      "a": "Jusqu'à 20 fichiers de 50 MB chacun. Les très gros documents peuvent être lents sur les téléphones plus anciens."
+    },
+    {
+      "q": "Puis-je changer l'ordre ensuite ?",
+      "a": "Oui, avant de fusionner. Utilisez les flèches haut et bas à côté de chaque fichier."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Word counter",
+    "textLabel": "Your text",
+    "placeholder": "Type or paste your text here…",
+    "stat.words": "Words",
+    "stat.characters": "Characters",
+    "stat.charactersNoSpaces": "Characters (no spaces)",
+    "stat.sentences": "Sentences",
+    "stat.paragraphs": "Paragraphs",
+    "stat.readingTime": "Reading time",
+    "stat.speakingTime": "Speaking time"
+  }
+}

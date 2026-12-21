@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi il tuo file PDF.",
+    "Scegli un livello: Leggera mantiene la qualità migliore, Forte crea il file più piccolo.",
+    "Premi Comprimi PDF e controlla la nuova dimensione.",
+    "Se il risultato ti convince, scarica il PDF più piccolo."
+  ],
+  "benefits": [
+    "Riduce i PDF ricchi di immagini, come scansioni, album fotografici, brochure e presentazioni.",
+    "Tre livelli, così scegli quanta qualità cedere in cambio di spazio.",
+    "Non rende mai un file più grande: un'immagine viene sostituita solo quando la nuova versione è più piccola.",
+    "Riservato: il tuo documento non lascia mai il tuo dispositivo."
+  ],
+  "examples": [
+    "Una scansione di 10 pagine da 12 MB può spesso scendere a 2-4 MB con il livello Media.",
+    "Un PDF di solo testo è già piccolo, quindi cambia poco o niente."
+  ],
+  "faq": [
+    {
+      "q": "Perché il mio PDF è cambiato appena?",
+      "a": "Questo strumento riduce le immagini contenute in un PDF. Un PDF fatto soprattutto di testo e grafica vettoriale, o con immagini già piccole, ha poco da ridurre."
+    },
+    {
+      "q": "Quali immagini vengono ricompresse?",
+      "a": "Le immagini JPEG, che è il modo in cui sono salvate la maggior parte delle scansioni e delle foto. Altri tipi di immagini, come quelle di tipo PNG o le scansioni in bianco e nero, restano invariate, e il risultato ti dice quante immagini sono state modificate."
+    },
+    {
+      "q": "Il testo resterà nitido?",
+      "a": "Sì. Testo e disegni non vengono toccati. Solo le foto vengono ridotte in qualità e, per le dimensioni maggiori, in pixel."
+    },
+    {
+      "q": "Cosa significano i livelli?",
+      "a": "Leggera usa alta qualità e mantiene le immagini fino a 3.000 pixel. Media usa una buona qualità e 2.000 pixel. Forte usa una qualità più bassa e 1.400 pixel: a schermo si vede ancora bene, ma stampata in grande può risultare sfocata."
+    },
+    {
+      "q": "Il mio PDF viene caricato?",
+      "a": "No. Il PDF viene elaborato nel tuo browser e non viene mai inviato a un server."
+    },
+    {
+      "q": "E i PDF protetti da password?",
+      "a": "Non si possono comprimere qui. Prima rimuovi la password nell'app con cui li hai protetti."
+    }
+  ]
+}

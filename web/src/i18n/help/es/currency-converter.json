@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Introduce la cantidad que quieres convertir.",
+    "Elige la moneda que tienes y la moneda que quieres.",
+    "Consulta la cantidad convertida y el tipo de cambio.",
+    "Usa el botón de intercambiar para convertir en sentido contrario."
+  ],
+  "benefits": [
+    "Más de 160 monedas, incluidos el dólar estadounidense, el euro, la libra, la rupia paquistaní, la rupia india, el dírham de los EAU, el riyal saudí y el yen.",
+    "Los tipos de cambio se actualizan una vez al día, y la página muestra cuándo fue la última actualización.",
+    "Tus cantidades nunca se envían a ninguna parte. Solo se descarga la tabla de tipos de cambio, que luego se guarda en tu dispositivo durante unas horas.",
+    "Instantáneo: el convertidor funciona mientras escribes."
+  ],
+  "examples": [
+    "100 dólares estadounidenses a un tipo de cambio de 276.80 son unas 27,680 rupias paquistaníes.",
+    "1 euro equivale a unas 0.85 libras esterlinas cuando el tipo de cambio es 0.85."
+  ],
+  "faq": [
+    {
+      "q": "¿Con qué frecuencia se actualizan los tipos de cambio?",
+      "a": "Los tipos de cambio se actualizan una vez al día. La página muestra la hora de la última actualización. No son tipos de cambio de mercado en vivo, así que pueden diferir de lo que ofrece un banco o una casa de cambio."
+    },
+    {
+      "q": "¿Puedo usar estos tipos de cambio para una operación real?",
+      "a": "No. Son tipos de cambio de referencia del mercado medio, solo informativos. Los bancos, las compañías de tarjetas y las casas de cambio añaden comisiones y usan sus propios tipos."
+    },
+    {
+      "q": "¿De dónde vienen los tipos de cambio?",
+      "a": "De ExchangeRate-API, un servicio de datos de divisas. La página enlaza con ellos como exigen sus términos."
+    },
+    {
+      "q": "¿Qué datos salen de mi dispositivo?",
+      "a": "Solo una solicitud de la tabla de tipos de cambio, algo que ocurre en cualquier visita a un sitio web. Esa solicitud revela tu dirección IP a ExchangeRate-API. Las cantidades y las monedas que eliges nunca se envían."
+    },
+    {
+      "q": "¿Por qué dice que no se pudieron cargar los tipos de cambio?",
+      "a": "Puede que el servicio de tipos de cambio no esté disponible o que no tengas conexión. Si usaste el convertidor hace poco, se usan los tipos guardados de tu última visita y se indica claramente."
+    },
+    {
+      "q": "¿Funciona sin conexión?",
+      "a": "Solo con los tipos de cambio guardados de una visita reciente. Se conservan en tu dispositivo durante seis horas antes de que la página intente descargar otros nuevos."
+    }
+  ]
+}

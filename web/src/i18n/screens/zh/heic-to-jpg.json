@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "HEIC 转 JPG 转换器",
+    "error.wrongType": "{name}：此工具只支持 HEIC 或 HEIF 照片。",
+    "error.empty": "{name}：文件为空。",
+    "error.tooLarge": "{name}：超过 50 MB。",
+    "drop.title": "将 HEIC 照片拖放到这里",
+    "drop.reading": "正在读取照片…",
+    "drop.hint": "HEIC 或 HEIF，每张最大 50 MB。第一张照片可能需要几秒钟。",
+    "drop.button": "选择 HEIC 照片",
+    "convertToLabel": "转换为",
+    "convertTo": "转换为 {format}",
+    "quality": "质量：",
+    "qualityLabel": "JPG 质量",
+    "downloadAll": "全部下载（ZIP）",
+    "clearAll": "全部清除"
+  }
+}

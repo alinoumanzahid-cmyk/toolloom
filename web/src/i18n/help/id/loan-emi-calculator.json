@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Masukkan jumlah pinjaman.",
+    "Masukkan suku bunga tahunan dalam persen.",
+    "Masukkan jangka waktu pinjaman dan pilih tahun atau bulan.",
+    "Lihat angsuran bulanan, total bunga, dan total pembayaran, lalu buka jadwal untuk melihat setiap angsuran terbagi menjadi bunga dan pokok."
+  ],
+  "benefits": [
+    "Menampilkan angsuran bulanan (EMI) dan biaya bunga sebenarnya dari pinjaman.",
+    "Jadwal angsuran lengkap, dengan ringkasan tahunan dan setiap angsuran bulanan.",
+    "Bandingkan jangka waktu dan suku bunga dengan cepat hanya dengan mengubah satu angka.",
+    "Berfungsi di mata uang apa pun, dan angka Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Pinjaman 100.000 dengan bunga 6% selama 30 tahun memiliki angsuran bulanan 599,55 dan menghabiskan sekitar 115.838 bunga selama masa pinjaman.",
+    "Pinjaman 100.000 yang sama dengan bunga 6% selama 15 tahun membutuhkan 843,86 per bulan tetapi sekitar 51.900 bunga."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu EMI?",
+      "a": "EMI adalah singkatan dari equated monthly instalment: jumlah tetap yang Anda bayar setiap bulan untuk melunasi pinjaman beserta bunganya selama jangka waktunya."
+    },
+    {
+      "q": "Rumus apa yang digunakan kalkulator ini?",
+      "a": "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), dengan P adalah jumlah pinjaman, r adalah suku bunga bulanan (suku bunga tahunan dibagi 12), dan n adalah jumlah angsuran bulanan."
+    },
+    {
+      "q": "Mengapa jangka waktu yang lebih panjang berbiaya lebih besar secara total?",
+      "a": "Angsuran bulanan yang lebih kecil tersebar di lebih banyak bulan, dan bunga dikenakan pada sisa pinjaman lebih lama, sehingga total bunga naik."
+    },
+    {
+      "q": "Bagaimana jika suku bunganya 0%?",
+      "a": "Angsurannya hanyalah jumlah pinjaman dibagi jumlah bulan."
+    },
+    {
+      "q": "Apakah angka dari pemberi pinjaman saya akan sama persis?",
+      "a": "Bisa sedikit berbeda. Pemberi pinjaman dapat menggunakan aturan hitungan hari, biaya, pembulatan, atau tanggal pembayaran yang berbeda. Anggap hasilnya sebagai perkiraan dan tanyakan kepada pemberi pinjaman Anda. Ini bukan saran keuangan."
+    },
+    {
+      "q": "Apakah sudah termasuk biaya, asuransi, atau pajak?",
+      "a": "Tidak. Hanya mencakup pokok dan bunga."
+    }
+  ]
+}

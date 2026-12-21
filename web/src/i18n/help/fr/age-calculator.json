@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez la date de naissance dans la première case.",
+    "Laissez la deuxième case vide pour calculer l'âge à aujourd'hui, ou choisissez une autre date pour connaître l'âge à ce jour.",
+    "Lisez l'âge exact en années, mois et jours, ainsi que les totaux en mois, semaines et jours.",
+    "Consultez le prochain anniversaire : la date, l'âge atteint et le nombre de jours restants."
+  ],
+  "benefits": [
+    "Âge exact, pas seulement l'année : années, mois et jours.",
+    "Fonctionne pour toute date passée, et pour toute date à laquelle vous voulez mesurer l'âge, comme un événement futur ou une date limite d'inscription scolaire.",
+    "Gère correctement les années bissextiles et les anniversaires du 29 février.",
+    "Confidentiel : la date que vous saisissez ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "Né le 15 janvier 2000 ? Au 15 décembre 2026, l'âge exact est de 26 ans, 11 mois et 0 jour.",
+    "Vous préparez une inscription scolaire ou sportive ? Mettez la deuxième date au jour limite pour voir l'âge à cette date."
+  ],
+  "faq": [
+    {
+      "q": "Comment l'âge est-il calculé exactement ?",
+      "a": "La calculatrice compte les années et les mois entiers depuis la date de naissance, puis les jours restants. Quand le jour de naissance n'existe pas dans un mois, comme le 31 dans un mois de 30 jours, elle utilise le dernier jour de ce mois."
+    },
+    {
+      "q": "Que se passe-t-il si je suis né un 29 février ?",
+      "a": "Les années sans 29 février, l'anniversaire est considéré comme le 28 février. La calculatrice applique la même règle pour le compte à rebours du prochain anniversaire."
+    },
+    {
+      "q": "Puis-je connaître un âge à une date passée ou future ?",
+      "a": "Oui. Remplissez la deuxième date pour mesurer l'âge à ce jour plutôt qu'aujourd'hui."
+    },
+    {
+      "q": "Pourquoi le total de mois et de jours diffère-t-il de mon âge en années ?",
+      "a": "Les totaux comptent tout depuis la naissance dans une seule unité, ils sont donc bien plus grands que le détail en années, mois et jours."
+    },
+    {
+      "q": "Ma date de naissance est-elle enregistrée quelque part ?",
+      "a": "Non. Le calcul se fait dans votre navigateur et rien ne nous est envoyé."
+    },
+    {
+      "q": "Cela fonctionne-t-il pour les dates avant 1970 ou 1900 ?",
+      "a": "Oui. L'outil utilise de simples dates du calendrier, les dates de naissance plus anciennes fonctionnent donc aussi."
+    }
+  ]
+}

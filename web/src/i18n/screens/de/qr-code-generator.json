@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "Inhalt Ihres QR-Codes",
+    "textLabel": "Text oder Link",
+    "eccLabel": "Fehlerkorrektur",
+    "ecc.L": "Niedrig (7 %)",
+    "ecc.M": "Mittel (15 %)",
+    "ecc.Q": "Quartil (25 %)",
+    "ecc.H": "Hoch (30 %)",
+    "sizeLabel": "Größe:",
+    "sizeValue": "{size} px",
+    "sizeAria": "Bildgröße",
+    "marginLabel": "Rand:",
+    "marginValue": "{margin} Module",
+    "marginAria": "Rand",
+    "codeColour": "Farbe des Codes",
+    "bgColour": "Hintergrundfarbe",
+    "warn.similar": "Diese Farben sind zu ähnlich. Der Code lässt sich möglicherweise nicht scannen. Verwenden Sie einen dunklen Code auf hellem Hintergrund.",
+    "warn.darker": "Viele Scanner brauchen einen dunkleren Code auf hellerem Hintergrund. Testen Sie ihn mit Ihrem Handy.",
+    "resultTitle": "Ihr QR-Code",
+    "qrAria": "Ihr QR-Code",
+    "info": "Version {version} ({modules} × {modules} Module)",
+    "downloadPng": "PNG herunterladen",
+    "downloadSvg": "SVG herunterladen",
+    "error.image": "Das Bild konnte nicht erstellt werden.",
+    "error.generic": "Etwas ist schiefgelaufen."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "label": "PDF-Komprimierer",
+    "error.failed": "Die PDF konnte nicht komprimiert werden.",
+    "progress": "Bild {n} von {total} wird komprimiert…",
+    "pages.one": "{n} Seite",
+    "pages.other": "{n} Seiten",
+    "level.legend": "Komprimierungsstufe",
+    "level.low": "Leicht",
+    "level.low.hint": "beste Qualität, kleinere Datei",
+    "level.medium": "Mittel",
+    "level.medium.hint": "gute Qualität, deutlich kleiner",
+    "level.high": "Stark",
+    "level.high.hint": "kleinste Datei, weichere Bilder",
+    "compress": "PDF komprimieren",
+    "compressing": "Wird komprimiert…",
+    "chooseAnother": "Andere PDF auswählen",
+    "saved": "({percent} gespart)",
+    "recompressed": "{replaced} von {images} Bildern wurden neu komprimiert.",
+    "downloadCompressed": "Komprimierte PDF herunterladen",
+    "noSave.noImages": "Diese PDF konnte nicht verkleinert werden. Sie enthält keine Bilder, besteht also hauptsächlich aus Text und ist bereits kompakt.",
+    "noSave.withImages": "Diese PDF konnte nicht verkleinert werden. {eligible} ihrer {images} Bilder konnten neu komprimiert werden, aber keines wurde kleiner. Versuchen Sie eine stärkere Stufe."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan gambar Anda. Anda bisa menambahkan beberapa sekaligus.",
+    "Gunakan tanda panah untuk mengatur urutan halaman, dan hapus yang tidak diperlukan.",
+    "Pilih ukuran halaman (A4, Letter, atau sesuai gambar), orientasi, dan margin.",
+    "Tekan Buat PDF lalu unduh."
+  ],
+  "benefits": [
+    "Menggabungkan banyak gambar menjadi satu PDF, satu gambar per halaman.",
+    "Halaman A4 dan US Letter, atau halaman yang sesuai persis dengan tiap gambar, dengan margin opsional.",
+    "Foto tetap berkualitas: setiap gambar disimpan sebagai JPEG berkualitas tinggi di dalam PDF.",
+    "Privat: PDF dibuat di browser Anda dan tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Tiga foto ponsel menjadi PDF A4 3 halaman yang bisa Anda kirim lewat email.",
+    "Foto lanskap 1200 kali 800 pada A4 dengan margin 36 poin diperkecil agar muat di dalam margin dan diletakkan di tengah."
+  ],
+  "faq": [
+    {
+      "q": "Apakah gambar saya diunggah?",
+      "a": "Tidak. PDF dibuat oleh browser Anda, jadi gambar tidak pernah keluar dari perangkat Anda."
+    },
+    {
+      "q": "Ukuran halaman apa yang tersedia?",
+      "a": "A4, US Letter, atau Sesuai gambar, yaitu setiap halaman berukuran sama dengan gambarnya. Halaman A4 dan Letter otomatis berputar menyamping untuk gambar yang lebar kecuali Anda memilih orientasi."
+    },
+    {
+      "q": "Apakah kualitasnya akan turun?",
+      "a": "Gambar disimpan sebagai JPEG berkualitas tinggi (92%). Foto yang sangat besar diperkecil hingga paling banyak 4.000 piksel pada sisi terpanjang agar ukuran PDF tetap wajar. Area transparan menjadi putih."
+    },
+    {
+      "q": "Berapa banyak gambar yang bisa saya tambahkan?",
+      "a": "Hingga 50 sekaligus, masing-masing hingga 50 MB."
+    },
+    {
+      "q": "Bisakah saya mengubah urutan halaman?",
+      "a": "Bisa. Gunakan tanda panah atas dan bawah di samping setiap gambar."
+    },
+    {
+      "q": "Apa itu poin?",
+      "a": "Poin adalah 1/72 inci, satuan yang digunakan halaman PDF. A4 berukuran 595 kali 842 poin, dan Letter 612 kali 792."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{"strings":{
+"common.copy":"Copiar","common.copied":"Copiado","common.download":"Baixar","common.remove":"Remover","common.clear":"Limpar","common.reset":"Redefinir",
+"common.dropImages.title":"Arraste e solte imagens aqui","common.dropImages.reading":"Lendo imagens…","common.dropImages.hint":"JPG, PNG ou WebP, até 50 MB cada","common.dropImages.button":"Escolher imagens","common.dropImages.label":"Escolher imagens",
+"common.dropPdfs.title":"Arraste e solte arquivos PDF aqui","common.dropPdf.title":"Arraste e solte um PDF aqui","common.dropPdf.reading":"Lendo PDF…","common.dropPdf.hint":"Arquivos PDF de até 50 MB cada","common.dropPdfs.button":"Escolher arquivos PDF","common.dropPdf.button":"Escolher um PDF",
+"common.images.list":"Suas imagens","common.images.removeNamed":"Remover {name}","common.images.original":"Original","common.images.originalNamed":"Original {name}","common.images.result":"Resultado","common.images.resultNamed":"Resultado de {name}","common.images.failed":"Falhou","common.images.working":"Processando…","common.images.processing":"Processando…",
+"common.batch.wrongType":"{name}: esta ferramenta aceita arquivos {label}.","common.batch.tooMany":"Apenas {max} imagens por vez. {name} foi ignorada.","common.batch.unreadable":"{name}: não foi possível ler.","common.batch.error":"Algo deu errado.",
+"common.pdf.onlyFirst":"Apenas o primeiro PDF é usado.","common.pdf.unreadable":"Não foi possível ler o PDF."}}

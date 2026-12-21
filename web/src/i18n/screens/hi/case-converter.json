@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "केस कन्वर्टर",
+    "yourText": "आपका टेक्स्ट",
+    "placeholder.input": "अपना टेक्स्ट यहाँ लिखें या पेस्ट करें…",
+    "caseStyle": "केस स्टाइल",
+    "result": "नतीजा",
+    "placeholder.output": "बदला हुआ टेक्स्ट यहाँ दिखेगा।",
+    "mode.upper": "UPPER CASE",
+    "mode.lower": "lower case",
+    "mode.title": "Title Case",
+    "mode.capitalize": "Capitalize Each Word",
+    "mode.sentence": "Sentence case"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "이미지 압축기",
+    "quality": "품질: {value}",
+    "qualityAria": "압축 품질",
+    "outputFormat": "출력 형식",
+    "format.original": "원본 형식 유지",
+    "format.webp": "WebP (가장 작음)",
+    "format.jpeg": "JPG",
+    "images.other": "이미지 {n}개",
+    "summary.saved": "{original} → {result} ({percent}% 절약)",
+    "downloadAll": "모두 다운로드 (ZIP)",
+    "clearAll": "모두 지우기",
+    "stat.original": "원본: {value}",
+    "stat.compressed": "압축 후: {value}",
+    "stat.saved": "{percent}% 절약",
+    "note.pngLossless": "PNG는 무손실 형식이라 품질 설정이 적용되지 않습니다. 용량을 줄이려면 WebP나 JPG를 선택하세요. 원본을 유지했습니다.",
+    "note.alreadyOptimized": "이 이미지는 이미 충분히 최적화되어 있습니다. 원본을 유지했습니다.",
+    "note.fellBack": "브라우저에서 선택한 형식으로 저장할 수 없어 PNG로 저장했습니다."
+  }
+}

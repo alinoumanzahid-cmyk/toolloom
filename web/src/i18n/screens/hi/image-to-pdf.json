@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "label": "इमेज से PDF",
+    "jpg.dropTitle": "JPG फ़ोटो यहाँ खींचकर छोड़ें",
+    "jpg.dropHint": "JPG या JPEG, हर फ़ाइल 50 MB तक",
+    "jpg.dropButton": "JPG फ़ोटो चुनें",
+    "error.unreadable": "{name} पढ़ी नहीं जा सकी।",
+    "error.createFailed": "PDF बनाई नहीं जा सकी।",
+    "result": "{n} पेज की PDF बन गई ({size})।",
+    "pagesInOrder": "पेज क्रम में",
+    "moveUp": "{name} ऊपर ले जाएँ",
+    "moveDown": "{name} नीचे ले जाएँ",
+    "pageSize": "पेज साइज़",
+    "size.a4": "A4",
+    "size.letter": "US Letter",
+    "size.fit": "इमेज के हिसाब से",
+    "orientation": "ओरिएंटेशन",
+    "orientation.auto": "अपने आप",
+    "orientation.portrait": "पोर्ट्रेट",
+    "orientation.landscape": "लैंडस्केप",
+    "margin": "मार्जिन",
+    "margin.none": "कोई नहीं",
+    "margin.small": "छोटा",
+    "margin.large": "बड़ा",
+    "creating": "बन रही है…",
+    "create.one": "PDF बनाएँ ({n} पेज)",
+    "create.other": "PDF बनाएँ ({n} पेज)",
+    "clearAll": "सब साफ़ करें"
+  }
+}

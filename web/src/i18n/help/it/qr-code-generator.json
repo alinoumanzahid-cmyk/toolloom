@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Scrivi o incolla il link o il testo che vuoi inserire nel codice.",
+    "Scegli la dimensione, il margine e il livello di correzione degli errori. Le impostazioni predefinite vanno bene per la maggior parte degli usi.",
+    "Se vuoi, cambia i colori. Mantieni un codice scuro su sfondo chiaro, così i telefoni riescono a leggerlo.",
+    "Scarica il codice in PNG per condividerlo o in SVG per stamparlo, e provalo con il telefono."
+  ],
+  "benefits": [
+    "Sono codici statici: contengono direttamente il tuo testo, non scadono mai e non dipendono da nessun sito o abbonamento.",
+    "Scarica un PNG, oppure un SVG che resta nitido a qualsiasi dimensione di stampa.",
+    "Scegli una correzione degli errori dal 7% al 30%, così il codice si legge anche se è sporco o parzialmente coperto.",
+    "Riservato: il codice viene generato sul tuo dispositivo e non viene caricato nulla."
+  ],
+  "examples": [
+    "Un link come https://example.com crea un piccolo codice di 25 per 25 moduli, facile da leggere.",
+    "Una correzione degli errori più alta rende il codice più fitto: 19 caratteri occupano 25 moduli di larghezza al livello predefinito."
+  ],
+  "faq": [
+    {
+      "q": "I codici QR scadono?",
+      "a": "No. Il codice contiene direttamente il tuo testo, quindi funziona per sempre. Non passa da un servizio di reindirizzamento che potrebbe essere disattivato."
+    },
+    {
+      "q": "Cos'è la correzione degli errori?",
+      "a": "Aggiunge dati extra, così il codice si può leggere anche se una parte è danneggiata o coperta. I livelli L, M, Q e H recuperano circa il 7%, 15%, 25% e 30%. I livelli più alti rendono il codice più grande."
+    },
+    {
+      "q": "Cosa posso inserire in un codice QR?",
+      "a": "Qualsiasi testo: un indirizzo web, un numero di telefono, un indirizzo email, un semplice messaggio o i dati di una rete Wi-Fi scritti come WIFI:T:WPA;S:NomeRete;P:Password;;"
+    },
+    {
+      "q": "Quanto grande devo stamparlo?",
+      "a": "Almeno 2 cm (circa 0,8 pollici) di larghezza per la lettura da vicino. Più grande per manifesti o cartelli. Per la stampa usa il download SVG, che non sfoca mai."
+    },
+    {
+      "q": "Perché il mio codice non viene letto?",
+      "a": "Controlla il contrasto: usa un codice scuro su sfondo chiaro e lascia il margine vuoto intorno. Un testo molto lungo crea codici fitti e più difficili da leggere, quindi accorcia il testo o usa un link."
+    },
+    {
+      "q": "Il mio testo viene inviato da qualche parte?",
+      "a": "No. Il codice viene generato nel tuo browser. QR Code è un marchio registrato di DENSO WAVE INCORPORATED."
+    }
+  ]
+}

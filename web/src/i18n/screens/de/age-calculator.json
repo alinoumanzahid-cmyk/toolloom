@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "Ihr Geburtsdatum",
+    "birthLabel": "Geburtsdatum",
+    "ageAtLabel": "Alter am",
+    "ageAtHint": "(leer lassen für heute)",
+    "error.order": "Das Geburtsdatum muss vor dem Datum „Alter am“ liegen.",
+    "error.invalid": "Bitte geben Sie ein gültiges Datum ein.",
+    "ageCardTitle": "Ihr Alter",
+    "result": "{years} Jahre, {months} Monate, {days} Tage",
+    "totalMonths": "Monate insgesamt: {n}",
+    "totalWeeks": "Wochen insgesamt: {n}",
+    "totalDays": "Tage insgesamt: {n}",
+    "birthdayToday": "Heute ist Geburtstag! Sie werden {turning}.",
+    "nextBirthdayOne": "Nächster Geburtstag: {date}, Sie werden {turning}, in {n} Tag.",
+    "nextBirthdayOther": "Nächster Geburtstag: {date}, Sie werden {turning}, in {n} Tagen.",
+    "empty": "Geben Sie ein Geburtsdatum ein, um das Ergebnis zu sehen."
+  }
+}

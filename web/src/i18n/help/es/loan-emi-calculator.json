@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Introduce el monto del préstamo.",
+    "Introduce la tasa de interés anual como porcentaje.",
+    "Introduce el plazo del préstamo y elige años o meses.",
+    "Consulta la cuota mensual, el interés total y el total pagado, y abre la tabla para ver cómo se divide cada pago entre interés y capital."
+  ],
+  "benefits": [
+    "Muestra la cuota mensual y lo que realmente cuesta el préstamo en intereses.",
+    "Tabla de amortización completa, con un resumen anual y cada pago mensual.",
+    "Compara plazos y tasas rápidamente cambiando un solo número.",
+    "Funciona con cualquier moneda, y tus cifras nunca salen de tu navegador."
+  ],
+  "examples": [
+    "Un préstamo de 100,000 al 6% a 30 años tiene una cuota mensual de 599.55 y cuesta unos 115,838 en intereses durante el plazo.",
+    "Los mismos 100,000 al 6% a 15 años cuestan 843.86 al mes, pero unos 51,900 en intereses."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es la cuota mensual?",
+      "a": "Es el importe fijo que pagas cada mes para devolver un préstamo con sus intereses a lo largo del plazo. En inglés se abrevia EMI (equated monthly instalment)."
+    },
+    {
+      "q": "¿Qué fórmula usa la calculadora?",
+      "a": "Cuota = P x r x (1 + r)^n / ((1 + r)^n - 1), donde P es el monto del préstamo, r es la tasa mensual (la tasa anual dividida entre 12) y n es el número de pagos mensuales."
+    },
+    {
+      "q": "¿Por qué un plazo más largo cuesta más en total?",
+      "a": "Una cuota mensual menor se reparte en más meses, y se cobran intereses sobre el saldo durante más tiempo, así que el interés total aumenta."
+    },
+    {
+      "q": "¿Qué pasa si la tasa de interés es 0%?",
+      "a": "La cuota es simplemente el monto del préstamo dividido entre el número de meses."
+    },
+    {
+      "q": "¿La cifra de mi prestamista coincidirá exactamente?",
+      "a": "Puede variar ligeramente. Los prestamistas pueden usar distintas reglas de conteo de días, comisiones, redondeos o fechas de pago. Toma el resultado como una estimación y confírmalo con tu prestamista. Esto no es asesoría financiera."
+    },
+    {
+      "q": "¿Incluye comisiones, seguros o impuestos?",
+      "a": "No. Solo incluye capital e intereses."
+    }
+  ]
+}

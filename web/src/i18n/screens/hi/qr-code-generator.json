@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "आपके QR कोड की सामग्री",
+    "textLabel": "टेक्स्ट या लिंक",
+    "eccLabel": "त्रुटि सुधार",
+    "ecc.L": "कम (7%)",
+    "ecc.M": "मध्यम (15%)",
+    "ecc.Q": "क्वार्टाइल (25%)",
+    "ecc.H": "ज़्यादा (30%)",
+    "sizeLabel": "साइज़:",
+    "sizeValue": "{size} px",
+    "sizeAria": "इमेज साइज़",
+    "marginLabel": "मार्जिन:",
+    "marginValue": "{margin} मॉड्यूल",
+    "marginAria": "मार्जिन",
+    "codeColour": "कोड का रंग",
+    "bgColour": "बैकग्राउंड का रंग",
+    "warn.similar": "ये रंग बहुत मिलते-जुलते हैं। कोड स्कैन नहीं हो सकता। हल्के बैकग्राउंड पर गहरा कोड रखें।",
+    "warn.darker": "कई स्कैनर को हल्के बैकग्राउंड पर गहरा कोड चाहिए। अपने फ़ोन से जाँचकर देखें।",
+    "resultTitle": "आपका QR कोड",
+    "qrAria": "आपका QR कोड",
+    "info": "वर्ज़न {version} ({modules} × {modules} मॉड्यूल)",
+    "downloadPng": "PNG डाउनलोड करें",
+    "downloadSvg": "SVG डाउनलोड करें",
+    "error.image": "इमेज बनाई नहीं जा सकी।",
+    "error.generic": "कुछ गड़बड़ हो गई।"
+  }
+}

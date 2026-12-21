@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie ein oder mehrere JPG-Fotos hinzu.",
+    "Bringen Sie sie in die gewünschte Reihenfolge.",
+    "Wählen Sie Seitengröße, Ausrichtung und Rand.",
+    "Klicken Sie auf „PDF erstellen“ und laden Sie die Datei herunter."
+  ],
+  "benefits": [
+    "Eine PDF aus vielen Fotos, ein Foto pro Seite.",
+    "A4, Letter oder eine Seite, die genau zu jedem Foto passt.",
+    "Sortieren, drehen und entfernen Sie Fotos, bevor Sie die PDF erstellen.",
+    "Privat: Ihre Fotos verlassen Ihr Gerät nie."
+  ],
+  "examples": [
+    "Machen Sie aus 6 Fotos eines unterschriebenen Formulars eine PDF, die Sie per E-Mail verschicken können.",
+    "Fassen Sie Handyfotos von Belegen für die Spesenabrechnung in einer einzigen PDF zusammen."
+  ],
+  "faq": [
+    {
+      "q": "Ändert sich die Qualität?",
+      "a": "Die Fotos werden in Originalgröße und -qualität in die PDF eingefügt, bei sehr großen Fotos mit einer kleinen Ersparnis bei der Dateigröße."
+    },
+    {
+      "q": "Kann ich auch PNG-Bilder hinzufügen?",
+      "a": "Diese Seite verarbeitet JPG-Dateien. Das Tool „Bild zu PDF“ verarbeitet JPG, PNG und WebP."
+    },
+    {
+      "q": "Wie viele Fotos kann ich hinzufügen?",
+      "a": "Bis zu 50 auf einmal, jedes bis zu 50 MB."
+    },
+    {
+      "q": "Kann ich die Seitengröße wählen?",
+      "a": "Ja. Wählen Sie A4, Letter oder passen Sie die Seite an das Foto an."
+    },
+    {
+      "q": "Ist es kostenlos und privat?",
+      "a": "Ja. Ihre Fotos werden in Ihrem Browser verarbeitet und nie hochgeladen."
+    }
+  ]
+}

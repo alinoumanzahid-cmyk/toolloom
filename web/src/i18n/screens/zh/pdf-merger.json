@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 合并器",
+    "filesInOrder": "文件顺序",
+    "pageCount.other": "{n} 页",
+    "moveUp": "上移 {name}",
+    "moveDown": "下移 {name}",
+    "removeNamed": "移除 {name}",
+    "total.oneFileOnePage": "共 {files} 个文件，{pages} 页。请至少再添加一个文件才能合并。",
+    "total.oneFileManyPages": "共 {files} 个文件，{pages} 页。请至少再添加一个文件才能合并。",
+    "total.manyFilesOnePage": "共 {files} 个文件，{pages} 页。",
+    "total.manyFilesManyPages": "共 {files} 个文件，{pages} 页。",
+    "merging": "正在合并…",
+    "merge": "合并 PDF",
+    "clearAll": "全部清除",
+    "result": "已将 {files} 个文件合并为一个 {pages} 页的 PDF（{size}）。",
+    "error.tooMany": "一次最多 {max} 个文件，已跳过 {name}。",
+    "error.unreadable": "无法读取 {name}。",
+    "error.mergeFailed": "无法合并这些 PDF。"
+  }
+}

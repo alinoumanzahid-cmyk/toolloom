@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "Saisissez les deux nombres",
+    "percent": "Pourcentage (%)",
+    "ofNumber": "Du nombre",
+    "number": "Nombre",
+    "direction": "Sens",
+    "increase": "Augmentation",
+    "decrease": "Diminution",
+    "card.percentOf.title": "Combien font X % de Y ?",
+    "card.whatPercent.title": "X représente quel pourcentage de Y ?",
+    "card.change.title": "Variation en pourcentage de X à Y",
+    "card.adjust.title": "Augmenter ou diminuer un nombre d'un pourcentage",
+    "numberX": "Nombre (X)",
+    "totalY": "Total (Y)",
+    "oldValueX": "Ancienne valeur (X)",
+    "newValueY": "Nouvelle valeur (Y)",
+    "error.divideByZero": "Impossible de diviser par zéro.",
+    "error.fromZero": "Une variation à partir de zéro ne peut pas être exprimée en pourcentage."
+  }
+}

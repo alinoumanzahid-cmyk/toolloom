@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez le montant du prêt.",
+    "Saisissez le taux d'intérêt annuel en pourcentage.",
+    "Saisissez la durée du prêt et choisissez des années ou des mois.",
+    "Lisez la mensualité, le total des intérêts et le total remboursé, puis ouvrez le tableau pour voir chaque paiement réparti entre intérêts et capital."
+  ],
+  "benefits": [
+    "Affiche la mensualité (EMI) et ce que le prêt coûte réellement en intérêts.",
+    "Tableau d'amortissement complet, avec un récapitulatif annuel et chaque mensualité.",
+    "Comparez rapidement des durées et des taux en changeant un seul chiffre.",
+    "Fonctionne dans n'importe quelle devise, et vos chiffres ne quittent jamais votre navigateur."
+  ],
+  "examples": [
+    "Un prêt de 100 000 à 6 % sur 30 ans a une mensualité de 599,55 et coûte environ 115 838 d'intérêts sur la durée.",
+    "Les mêmes 100 000 à 6 % sur 15 ans coûtent 843,86 par mois, mais environ 51 900 d'intérêts."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'une EMI ?",
+      "a": "EMI signifie « equated monthly instalment », soit mensualité constante : le montant fixe que vous payez chaque mois pour rembourser un prêt avec ses intérêts sur sa durée."
+    },
+    {
+      "q": "Quelle formule la calculatrice utilise-t-elle ?",
+      "a": "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), où P est le montant du prêt, r le taux mensuel (le taux annuel divisé par 12) et n le nombre de mensualités."
+    },
+    {
+      "q": "Pourquoi une durée plus longue coûte-t-elle plus cher au total ?",
+      "a": "Une mensualité plus petite est étalée sur plus de mois, et les intérêts sont calculés plus longtemps sur le capital restant, donc le total des intérêts augmente."
+    },
+    {
+      "q": "Que se passe-t-il si le taux d'intérêt est de 0 % ?",
+      "a": "La mensualité est simplement le montant du prêt divisé par le nombre de mois."
+    },
+    {
+      "q": "Le chiffre de mon prêteur sera-t-il identique ?",
+      "a": "Il peut différer légèrement. Les prêteurs peuvent appliquer d'autres règles de calcul des jours, des frais, des arrondis ou des dates de paiement. Considérez le résultat comme une estimation et vérifiez auprès de votre prêteur. Ce n'est pas un conseil financier."
+    },
+    {
+      "q": "Les frais, l'assurance ou les taxes sont-ils inclus ?",
+      "a": "Non. Seuls le capital et les intérêts sont pris en compte."
+    }
+  ]
+}

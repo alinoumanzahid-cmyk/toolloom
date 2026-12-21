@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "Prezzo dopo lo sconto",
+    "card.find": "Trova la percentuale di sconto",
+    "field.originalPrice": "Prezzo originale",
+    "field.discount": "Sconto (%)",
+    "field.extraDiscount": "Sconto extra (%)",
+    "field.tax": "IVA o imposta sulle vendite (%)",
+    "field.salePrice": "Prezzo scontato",
+    "hint.optional": "facoltativo",
+    "error.negative": "Il prezzo non può essere negativo.",
+    "error.discountRange": "Gli sconti devono essere compresi tra 0 e 100%.",
+    "error.taxRange": "L'imposta deve essere compresa tra 0 e 100%.",
+    "error.originalZero": "Il prezzo originale deve essere maggiore di zero.",
+    "result.salePrice": "Prezzo scontato",
+    "result.save": "Risparmi",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "IVA",
+    "result.total": "Totale da pagare",
+    "prompt.enterPrice": "Inserisci un prezzo e uno sconto.",
+    "prompt.enterBoth": "Inserisci entrambi i prezzi",
+    "found.increase": "Aumento di prezzo del {value}",
+    "found.off": "{value} di sconto"
+  }
+}

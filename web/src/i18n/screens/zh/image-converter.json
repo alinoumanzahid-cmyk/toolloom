@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "图片格式转换器",
+    "preset.jpgToPng": "JPG 转 PNG 转换器",
+    "preset.pngToJpg": "PNG 转 JPG 转换器",
+    "preset.webp": "WebP 转换器",
+    "fellBack": "你的浏览器无法保存所选格式，因此改用了 PNG。",
+    "dropHint": "{label}，每张最大 50 MB",
+    "convertToGroup": "转换为",
+    "convertTo": "转换为 {label}",
+    "quality": "质量：",
+    "qualityLabel": "转换质量",
+    "downloadAll": "全部下载（ZIP）",
+    "clearAll": "全部清除"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan file PDF Anda.",
+    "Pilih tingkat: Ringan mempertahankan kualitas terbaik, Kuat menghasilkan file terkecil.",
+    "Tekan Kompres PDF dan periksa ukuran barunya.",
+    "Jika sudah puas, unduh PDF yang lebih kecil."
+  ],
+  "benefits": [
+    "Memperkecil PDF yang banyak gambar seperti hasil pindai, album foto, brosur, dan slide presentasi.",
+    "Tiga tingkat, sehingga Anda bisa menukar kualitas dengan ukuran.",
+    "Tidak pernah membuat file lebih besar: gambar hanya diganti jika versi barunya lebih kecil.",
+    "Privat: dokumen Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "Hasil pindai 10 halaman sebesar 12 MB sering kali bisa turun menjadi 2 sampai 4 MB pada tingkat Sedang.",
+    "PDF yang hanya berisi teks sudah kecil, jadi hanya sedikit atau tidak ada yang berubah."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa PDF saya hampir tidak berubah?",
+      "a": "Alat ini memperkecil gambar di dalam PDF. PDF yang sebagian besar berisi teks dan grafik vektor, atau yang gambarnya sudah kecil, hanya sedikit yang bisa diperkecil."
+    },
+    {
+      "q": "Gambar mana yang dikompres ulang?",
+      "a": "Gambar JPEG, yang merupakan cara kebanyakan hasil pindai dan foto disimpan. Jenis gambar lain, seperti hasil pindai bergaya PNG atau hitam putih, dibiarkan apa adanya, dan hasilnya memberi tahu berapa gambar yang diubah."
+    },
+    {
+      "q": "Apakah teks tetap tajam?",
+      "a": "Ya. Teks dan gambar garis tidak disentuh. Hanya foto yang diturunkan kualitasnya dan, pada ukuran yang lebih besar, jumlah pikselnya."
+    },
+    {
+      "q": "Apa arti tingkat-tingkatnya?",
+      "a": "Ringan menggunakan kualitas tinggi dan mempertahankan gambar hingga 3.000 piksel. Sedang menggunakan kualitas bagus dan 2.000 piksel. Kuat menggunakan kualitas lebih rendah dan 1.400 piksel, yang masih terlihat baik di layar tetapi mungkin tampak lembut jika dicetak besar."
+    },
+    {
+      "q": "Apakah PDF saya diunggah?",
+      "a": "Tidak. PDF diproses di browser Anda dan tidak pernah dikirim ke server."
+    },
+    {
+      "q": "Bagaimana dengan PDF yang dilindungi kata sandi?",
+      "a": "PDF seperti itu tidak dapat dikompres di sini. Hapus dulu kata sandinya di aplikasi yang Anda gunakan untuk melindunginya."
+    }
+  ]
+}

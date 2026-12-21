@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "title": "Convertir des devises",
+    "loading": "Chargement des derniers taux de change…",
+    "amount": "Montant",
+    "from": "De",
+    "to": "Vers",
+    "swap": "Inverser les devises",
+    "enterAmount": "Saisissez un montant supérieur ou égal à zéro.",
+    "staleNote": "Les taux enregistrés lors de votre dernière visite sont utilisés, car les plus récents n'ont pas pu être chargés. ",
+    "updated": "Taux mis à jour le : {when}. À titre indicatif uniquement, pas pour de vraies transactions.",
+    "unknown": "inconnu",
+    "credit": "Taux fournis par Exchange Rate API"
+  }
+}

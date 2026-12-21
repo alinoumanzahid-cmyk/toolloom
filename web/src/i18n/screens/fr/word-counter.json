@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Compteur de mots",
+    "textLabel": "Votre texte",
+    "placeholder": "Saisissez ou collez votre texte ici…",
+    "stat.words": "Mots",
+    "stat.characters": "Caractères",
+    "stat.charactersNoSpaces": "Caractères (sans espaces)",
+    "stat.sentences": "Phrases",
+    "stat.paragraphs": "Paragraphes",
+    "stat.readingTime": "Temps de lecture",
+    "stat.speakingTime": "Temps de parole"
+  }
+}

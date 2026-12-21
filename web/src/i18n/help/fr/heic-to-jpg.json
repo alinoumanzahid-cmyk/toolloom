@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez une ou plusieurs photos HEIC ou HEIF. La première peut prendre quelques secondes, le temps que le convertisseur se charge.",
+    "Choisissez JPG ou PNG. Pour le JPG, réglez la qualité (90 % est un bon compromis).",
+    "Attendez la fin de la conversion sur votre appareil.",
+    "Téléchargez chaque photo, ou toutes ensemble dans un ZIP."
+  ],
+  "benefits": [
+    "Transforme les photos d'iPhone en fichiers JPG qui s'ouvrent sous Windows, Android et sur tous les sites web.",
+    "Convertit plusieurs photos à la fois et les télécharge dans un ZIP.",
+    "Fonctionne dans Chrome, Edge, Firefox et Safari, car le décodage est effectué par la page elle-même.",
+    "Confidentiel : vos photos ne quittent jamais votre appareil."
+  ],
+  "examples": [
+    "IMG_1234.HEIC d'un iPhone devient IMG_1234.jpg, prêt à être envoyé par e-mail ou téléversé.",
+    "Convertissez un dossier entier de photos de vacances HEIC en JPG et téléchargez un seul ZIP."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un fichier HEIC ?",
+      "a": "Le HEIC est le format de photo utilisé par défaut par les iPhone et certains téléphones Android. Il donne des fichiers plus légers que le JPG à qualité égale, mais de nombreux programmes, sites web et anciens ordinateurs ne peuvent pas l'ouvrir."
+    },
+    {
+      "q": "Vais-je perdre en qualité ?",
+      "a": "À 90 % de qualité, un JPG paraît presque identique à l'original pour une visualisation normale, et le fichier est souvent plus lourd que le HEIC. Choisissez le PNG pour éviter toute perte supplémentaire, avec un fichier bien plus gros."
+    },
+    {
+      "q": "Mes photos sont-elles envoyées ?",
+      "a": "Non. Un petit décodeur est téléchargé dans votre navigateur la première fois que vous ajoutez une photo, et vos photos y sont converties. Elles ne sont jamais envoyées à un serveur."
+    },
+    {
+      "q": "Pourquoi la première photo prend-elle plus de temps ?",
+      "a": "Le convertisseur, environ 2 MB, n'est téléchargé que lorsque vous ajoutez votre première photo HEIC. Ensuite, votre navigateur le conserve et les conversions sont rapides."
+    },
+    {
+      "q": "Les informations de la photo sont-elles conservées ?",
+      "a": "L'image est conservée. Les informations supplémentaires comme le lieu, la date et les détails de l'appareil ne sont pas copiées dans le nouveau fichier, ce qui est aussi meilleur pour la confidentialité."
+    },
+    {
+      "q": "Et les Live Photos et les rafales ?",
+      "a": "Seule la photo fixe principale est convertie. La courte vidéo d'une Live Photo n'est pas incluse."
+    }
+  ]
+}

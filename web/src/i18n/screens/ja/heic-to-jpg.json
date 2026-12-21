@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "HEICからJPGへの変換",
+    "error.wrongType": "{name}：このツールで使えるのはHEICまたはHEIFの写真です。",
+    "error.empty": "{name}：ファイルが空です。",
+    "error.tooLarge": "{name}：50 MBを超えています。",
+    "drop.title": "ここにHEIC写真をドラッグ＆ドロップ",
+    "drop.reading": "写真を読み込み中…",
+    "drop.hint": "HEICまたはHEIF（1枚あたり最大50 MB）。最初の1枚は数秒かかることがあります。",
+    "drop.button": "HEIC写真を選択",
+    "convertToLabel": "変換後の形式",
+    "convertTo": "{format}に変換",
+    "quality": "画質：",
+    "qualityLabel": "JPGの画質",
+    "downloadAll": "すべてダウンロード（ZIP）",
+    "clearAll": "すべてクリア"
+  }
+}

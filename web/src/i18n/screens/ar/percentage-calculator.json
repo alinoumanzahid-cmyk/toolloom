@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "أدخل الرقمين",
+    "percent": "النسبة (%)",
+    "ofNumber": "من العدد",
+    "number": "العدد",
+    "direction": "الاتجاه",
+    "increase": "زيادة",
+    "decrease": "نقصان",
+    "card.percentOf.title": "كم يساوي X% من Y؟",
+    "card.whatPercent.title": "X تساوي كم بالمئة من Y؟",
+    "card.change.title": "نسبة التغيّر من X إلى Y",
+    "card.adjust.title": "زيادة عدد أو إنقاصه بنسبة مئوية",
+    "numberX": "العدد (X)",
+    "totalY": "الإجمالي (Y)",
+    "oldValueX": "القيمة القديمة (X)",
+    "newValueY": "القيمة الجديدة (Y)",
+    "error.divideByZero": "لا يمكن القسمة على صفر.",
+    "error.fromZero": "لا يمكن التعبير عن التغيّر من الصفر بنسبة مئوية."
+  }
+}

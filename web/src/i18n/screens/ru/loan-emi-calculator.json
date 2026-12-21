@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "Сумма кредита должна быть больше нуля.",
+    "error.rateRange": "Процентная ставка должна быть от 0 до 100%.",
+    "error.termRange": "Срок должен быть от 1 месяца до {years} лет.",
+    "error.tooLarge": "Слишком большая сумма.",
+    "details.title": "Параметры кредита",
+    "label.amount": "Сумма кредита",
+    "label.rate": "Процентная ставка в год (%)",
+    "label.term": "Срок кредита",
+    "label.unit": "Единица срока",
+    "unit.years": "Годы",
+    "unit.months": "Месяцы",
+    "repayment.title": "Ваши выплаты",
+    "monthlyPayment": "Ежемесячный платёж:",
+    "totalInterest": "Всего процентов",
+    "totalRepaid": "Всего выплачено",
+    "estimateNote": "Расчёт приблизительный. Цифры вашего банка могут немного отличаться.",
+    "enterPrompt": "Введите сумму, ставку и срок.",
+    "schedule.title": "График платежей",
+    "schedule.yearlyCaption": "Итоги по годам",
+    "schedule.monthlyCaption": "Ежемесячные платежи",
+    "col.year": "Год",
+    "col.month": "Месяц",
+    "col.paid": "Выплачено",
+    "col.payment": "Платёж",
+    "col.interest": "Проценты",
+    "col.principal": "Основной долг",
+    "col.balance": "Остаток",
+    "schedule.showAll": "Показать все ежемесячные платежи ({n})"
+  }
+}

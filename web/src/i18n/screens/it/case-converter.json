@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "Convertitore maiuscole e minuscole",
+    "yourText": "Il tuo testo",
+    "placeholder.input": "Scrivi o incolla qui il tuo testo…",
+    "caseStyle": "Stile",
+    "result": "Risultato",
+    "placeholder.output": "Il testo convertito appare qui.",
+    "mode.upper": "MAIUSCOLO",
+    "mode.lower": "minuscolo",
+    "mode.title": "Maiuscole Del Titolo",
+    "mode.capitalize": "Iniziali Maiuscole",
+    "mode.sentence": "Come una frase"
+  }
+}

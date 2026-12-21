@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ketik atau tempel tautan atau teks yang ingin dimasukkan ke dalam kode.",
+    "Pilih ukuran, margin, dan tingkat koreksi kesalahan. Pengaturan bawaan cocok untuk sebagian besar keperluan.",
+    "Jika mau, ubah warnanya. Pertahankan kode gelap di atas latar terang agar ponsel dapat memindainya.",
+    "Unduh kode sebagai PNG untuk dibagikan atau SVG untuk dicetak, lalu coba pindai dengan ponsel Anda."
+  ],
+  "benefits": [
+    "Ini adalah kode statis: berisi teks Anda secara langsung, tidak pernah kedaluwarsa, dan tidak bergantung pada situs web atau langganan apa pun.",
+    "Unduh PNG, atau SVG yang tetap tajam pada ukuran cetak berapa pun.",
+    "Pilih koreksi kesalahan dari 7% hingga 30% agar kode tetap terbaca jika kotor atau tertutup sebagian.",
+    "Privat: kode dibuat di perangkat Anda dan tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Tautan seperti https://example.com menghasilkan kode kecil 25 kali 25 modul yang mudah dipindai.",
+    "Koreksi kesalahan yang lebih tinggi membuat kode lebih padat: 19 karakter selebar 25 modul pada tingkat bawaan."
+  ],
+  "faq": [
+    {
+      "q": "Apakah kode QR kedaluwarsa?",
+      "a": "Tidak. Kode menyimpan teks Anda langsung, jadi berfungsi selamanya. Kode tidak melewati layanan pengalihan yang bisa dimatikan."
+    },
+    {
+      "q": "Apa itu koreksi kesalahan?",
+      "a": "Fitur ini menambahkan data ekstra agar kode tetap terbaca jika sebagian rusak atau tertutup. Tingkat L, M, Q, dan H memulihkan sekitar 7%, 15%, 25%, dan 30%. Tingkat yang lebih tinggi membuat kode lebih besar."
+    },
+    {
+      "q": "Apa saja yang bisa dimasukkan ke kode QR?",
+      "a": "Teks apa pun: alamat web, nomor telepon, alamat email, pesan biasa, atau detail Wi-Fi yang ditulis sebagai WIFI:T:WPA;S:NamaJaringan;P:KataSandi;;"
+    },
+    {
+      "q": "Seberapa besar sebaiknya dicetak?",
+      "a": "Lebar minimal 2 cm (sekitar 0,8 inci) untuk pemindaian jarak dekat. Lebih besar untuk poster atau papan. Gunakan unduhan SVG untuk cetak, karena tidak pernah buram."
+    },
+    {
+      "q": "Mengapa kode saya tidak bisa dipindai?",
+      "a": "Periksa kontrasnya: gunakan kode gelap di atas latar terang, dan sisakan margin kosong di sekelilingnya. Teks yang sangat panjang membuat kode padat yang lebih sulit dipindai, jadi persingkat teksnya atau gunakan tautan."
+    },
+    {
+      "q": "Apakah teks saya dikirim ke mana pun?",
+      "a": "Tidak. Kode dibuat di browser Anda. QR Code adalah merek dagang terdaftar milik DENSO WAVE INCORPORATED."
+    }
+  ]
+}

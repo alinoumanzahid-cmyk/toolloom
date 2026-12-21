@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Pilih kategori, seperti panjang, berat, atau suhu.",
+    "Masukkan nilai yang ingin dikonversi.",
+    "Pilih satuan asal dan satuan tujuan.",
+    "Lihat hasilnya. Gunakan tombol tukar untuk membalik konversi."
+  ],
+  "benefits": [
+    "Mencakup kebutuhan sehari-hari: mil dan kilometer, pon dan kilogram, Fahrenheit dan Celsius, cangkir dan mililiter.",
+    "Memisahkan galon, pint, dan ons cairan AS dan Inggris (imperial), yang ukurannya berbeda.",
+    "Menggunakan definisi internasional yang tepat, dengan hasil hingga 10 angka signifikan.",
+    "Instan dan privat: tanpa pendaftaran, dan tidak ada yang keluar dari browser."
+  ],
+  "examples": [
+    "1 mil adalah 1,609344 kilometer, dan 100 derajat Celsius adalah 212 derajat Fahrenheit.",
+    "Galon AS adalah 3,785 liter, tetapi galon Inggris adalah 4,546 liter.",
+    "60 mil per jam sekitar 26,82 meter per detik."
+  ],
+  "faq": [
+    {
+      "q": "Apakah konversinya tepat?",
+      "a": "Konversi memakai definisi internasional resmi, seperti 1 inci = 25,4 mm dan 1 pon = 0,45359237 kg. Hasil menampilkan hingga 10 angka signifikan, jadi pembulatan apa pun jauh di bawah yang penting dalam penggunaan sehari-hari."
+    },
+    {
+      "q": "Apa perbedaan galon AS dan Inggris?",
+      "a": "Galon AS sekitar 3,785 liter dan galon Inggris (imperial) sekitar 4,546 liter. Pint dan ons cairan juga berbeda dengan cara yang sama, jadi pilih yang tepat untuk resep atau angka bahan bakar Anda."
+    },
+    {
+      "q": "Bagaimana cara mengonversi Fahrenheit ke Celsius?",
+      "a": "Kurangkan 32, lalu kalikan 5 dan bagi 9. Misalnya, 98,6 derajat Fahrenheit adalah 37 derajat Celsius."
+    },
+    {
+      "q": "Mengapa suhu ditangani secara berbeda?",
+      "a": "Skala suhu memiliki titik nol yang berbeda, jadi memerlukan rumus, bukan perkalian sederhana."
+    },
+    {
+      "q": "Satuan apa saja yang tersedia?",
+      "a": "Panjang, massa, suhu, volume, luas, kecepatan, dan waktu. Kategori lain mungkin ditambahkan nanti."
+    },
+    {
+      "q": "Apakah ada yang dikirim ke server?",
+      "a": "Tidak. Konversi berjalan di browser Anda."
+    }
+  ]
+}

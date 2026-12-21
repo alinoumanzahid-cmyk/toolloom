@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "छूट के बाद कीमत",
+    "card.find": "छूट का प्रतिशत निकालें",
+    "field.originalPrice": "मूल कीमत",
+    "field.discount": "छूट (%)",
+    "field.extraDiscount": "अतिरिक्त छूट (%)",
+    "field.tax": "सेल्स टैक्स या VAT (%)",
+    "field.salePrice": "सेल की कीमत",
+    "hint.optional": "वैकल्पिक",
+    "error.negative": "कीमत ऋणात्मक नहीं हो सकती।",
+    "error.discountRange": "छूट 0 से 100% के बीच होनी चाहिए।",
+    "error.taxRange": "टैक्स 0 से 100% के बीच होना चाहिए।",
+    "error.originalZero": "मूल कीमत शून्य से ज़्यादा होनी चाहिए।",
+    "result.salePrice": "सेल की कीमत",
+    "result.save": "आपकी बचत",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "टैक्स",
+    "result.total": "कुल देय राशि",
+    "prompt.enterPrice": "कीमत और छूट डालें।",
+    "prompt.enterBoth": "दोनों कीमतें डालें",
+    "found.increase": "कीमत में {value} की बढ़ोतरी",
+    "found.off": "{value} की छूट"
+  }
+}

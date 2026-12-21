@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "Pengubah huruf besar kecil",
+    "yourText": "Teks Anda",
+    "placeholder.input": "Ketik atau tempel teks Anda di sini…",
+    "caseStyle": "Gaya huruf",
+    "result": "Hasil",
+    "placeholder.output": "Teks hasil konversi muncul di sini.",
+    "mode.upper": "HURUF BESAR",
+    "mode.lower": "huruf kecil",
+    "mode.title": "Huruf Judul",
+    "mode.capitalize": "Awal Setiap Kata Kapital",
+    "mode.sentence": "Huruf kalimat"
+  }
+}

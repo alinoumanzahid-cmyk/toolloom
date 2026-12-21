@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie Ihren Text in das Eingabefeld ein oder fügen Sie ihn ein.",
+    "Wählen Sie eine Schreibweise, etwa Titel-Schreibweise oder snake_case.",
+    "Der umgewandelte Text erscheint sofort im Ergebnisfeld.",
+    "Klicken Sie auf „Kopieren“, um ihn zu kopieren, oder auf „Leeren“, um von vorn zu beginnen."
+  ],
+  "benefits": [
+    "Zehn Schreibweisen an einem Ort, von einfachen GROSSBUCHSTABEN bis zu camelCase, PascalCase, snake_case und kebab-case.",
+    "Die Titel-Schreibweise lässt kleine Wörter wie „und“, „der“ und „von“ klein, wie es die meisten Stilregeln vorsehen.",
+    "Ideal, um Text zu korrigieren, der mit Feststelltaste getippt wurde, Überschriften aufzuräumen oder Variablen und URLs zu benennen.",
+    "Privat und sofort: Ihr Text verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "krieg und frieden wird in der Titel-Schreibweise zu Krieg und Frieden.",
+    "Hello World example wird in camelCase zu helloWorldExample und in snake_case zu hello_world_example."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Titel-Schreibweise und „Jedes Wort Großschreiben“?",
+      "a": "Die Titel-Schreibweise lässt kleine Wörter wie „und“, „der“ und „von“ klein, es sei denn, sie stehen am Anfang oder Ende des Textes. „Jedes Wort Großschreiben“ schreibt jedes Wort groß."
+    },
+    {
+      "q": "Wie funktioniert „Satzanfang groß“?",
+      "a": "Es schreibt zuerst alles klein und dann den ersten Buchstaben des Textes sowie jedes Satzes nach einem Punkt, Fragezeichen oder Ausrufezeichen groß."
+    },
+    {
+      "q": "Was sind camelCase, PascalCase, snake_case und kebab-case?",
+      "a": "Das sind Benennungsstile aus der Programmierung. camelCase verbindet Wörter, wobei jedes weitere Wort großgeschrieben wird, PascalCase schreibt jedes Wort groß, snake_case verwendet Unterstriche und kebab-case verwendet Bindestriche."
+    },
+    {
+      "q": "Trennt es bereits verbundene Wörter wie helloWorld?",
+      "a": "Ja. Die Programmierstile erkennen Wortgrenzen an Großbuchstaben, Leerzeichen, Bindestrichen und Unterstrichen."
+    },
+    {
+      "q": "Ändert es meine Satzzeichen?",
+      "a": "Die Stile für Groß-, Klein-, Titel- und Satzschreibung behalten Ihre Satzzeichen bei. Die Programmierstile entfernen Satzzeichen und Leerzeichen und verbinden die Wörter."
+    },
+    {
+      "q": "Wird mein Text gespeichert oder irgendwohin gesendet?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

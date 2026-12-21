@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "محتوى رمز QR",
+    "textLabel": "نص أو رابط",
+    "eccLabel": "تصحيح الأخطاء",
+    "ecc.L": "منخفض (7%)",
+    "ecc.M": "متوسط (15%)",
+    "ecc.Q": "ربعي (25%)",
+    "ecc.H": "عالٍ (30%)",
+    "sizeLabel": "الحجم:",
+    "sizeValue": "{size} px",
+    "sizeAria": "حجم الصورة",
+    "marginLabel": "الهامش:",
+    "marginValue": "{margin} وحدة",
+    "marginAria": "الهامش",
+    "codeColour": "لون الرمز",
+    "bgColour": "لون الخلفية",
+    "warn.similar": "هذان اللونان متقاربان جدًا، وقد لا يُمسح الرمز. استخدم رمزًا داكنًا على خلفية فاتحة.",
+    "warn.darker": "تحتاج كثير من الماسحات إلى رمز أغمق على خلفية أفتح. جرّبه بهاتفك.",
+    "resultTitle": "رمز QR الخاص بك",
+    "qrAria": "رمز QR الخاص بك",
+    "info": "الإصدار {version} ({modules} × {modules} وحدة)",
+    "downloadPng": "تنزيل PNG",
+    "downloadSvg": "تنزيل SVG",
+    "error.image": "تعذر إنشاء الصورة.",
+    "error.generic": "حدث خطأ ما."
+  }
+}

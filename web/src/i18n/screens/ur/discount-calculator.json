@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "رعایت کے بعد قیمت",
+    "card.find": "رعایت کا فیصد معلوم کریں",
+    "field.originalPrice": "اصل قیمت",
+    "field.discount": "رعایت (%)",
+    "field.extraDiscount": "اضافی رعایت (%)",
+    "field.tax": "سیلز ٹیکس یا VAT (%)",
+    "field.salePrice": "سیل کی قیمت",
+    "hint.optional": "اختیاری",
+    "error.negative": "قیمت منفی نہیں ہو سکتی۔",
+    "error.discountRange": "رعایت 0 اور 100% کے درمیان ہونی چاہیے۔",
+    "error.taxRange": "ٹیکس 0 اور 100% کے درمیان ہونا چاہیے۔",
+    "error.originalZero": "اصل قیمت صفر سے زیادہ ہونی چاہیے۔",
+    "result.salePrice": "سیل کی قیمت",
+    "result.save": "آپ کی بچت",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "ٹیکس",
+    "result.total": "ادا کرنے کی کل رقم",
+    "prompt.enterPrice": "قیمت اور رعایت درج کریں۔",
+    "prompt.enterBoth": "دونوں قیمتیں درج کریں",
+    "found.increase": "قیمت میں {value} اضافہ",
+    "found.off": "{value} رعایت"
+  }
+}

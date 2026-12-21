@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "PDF結合",
+    "filesInOrder": "ファイルの順番",
+    "pageCount.other": "{n}ページ",
+    "moveUp": "{name}を上へ移動",
+    "moveDown": "{name}を下へ移動",
+    "removeNamed": "{name}を削除",
+    "total.oneFileOnePage": "合計{files}ファイル、{pages}ページ。結合するにはあと1ファイル以上追加してください。",
+    "total.oneFileManyPages": "合計{files}ファイル、{pages}ページ。結合するにはあと1ファイル以上追加してください。",
+    "total.manyFilesOnePage": "合計{files}ファイル、{pages}ページ。",
+    "total.manyFilesManyPages": "合計{files}ファイル、{pages}ページ。",
+    "merging": "結合中…",
+    "merge": "PDFを結合",
+    "clearAll": "すべてクリア",
+    "result": "{files}ファイルを{pages}ページの1つのPDFに結合しました（{size}）。",
+    "error.tooMany": "一度に扱えるのは{max}ファイルまでです。{name}はスキップしました。",
+    "error.unreadable": "{name}を読み込めませんでした。",
+    "error.mergeFailed": "PDFを結合できませんでした。"
+  }
+}

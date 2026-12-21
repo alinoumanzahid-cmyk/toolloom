@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Convertitore da HEIC a JPG",
+    "error.wrongType": "{name}: questo strumento accetta foto HEIC o HEIF.",
+    "error.empty": "{name}: il file è vuoto.",
+    "error.tooLarge": "{name}: supera i 50 MB.",
+    "drop.title": "Trascina qui le foto HEIC",
+    "drop.reading": "Lettura delle foto…",
+    "drop.hint": "HEIC o HEIF, fino a 50 MB ciascuna. La prima foto può richiedere qualche secondo.",
+    "drop.button": "Scegli foto HEIC",
+    "convertToLabel": "Converti in",
+    "convertTo": "Converti in {format}",
+    "quality": "Qualità:",
+    "qualityLabel": "Qualità JPG",
+    "downloadAll": "Scarica tutto (ZIP)",
+    "clearAll": "Cancella tutto"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "इमेज कंप्रेसर",
+    "quality": "क्वालिटी: {value}",
+    "qualityAria": "कंप्रेशन क्वालिटी",
+    "outputFormat": "आउटपुट फ़ॉर्मैट",
+    "format.original": "मूल फ़ॉर्मैट रखें",
+    "format.webp": "WebP (सबसे छोटा)",
+    "format.jpeg": "JPG",
+    "images.one": "{n} इमेज",
+    "images.other": "{n} इमेज",
+    "summary.saved": "{original} → {result} ({percent}% बचत)",
+    "downloadAll": "सब डाउनलोड करें (ZIP)",
+    "clearAll": "सब साफ़ करें",
+    "stat.original": "मूल: {value}",
+    "stat.compressed": "कंप्रेस्ड: {value}",
+    "stat.saved": "{percent}% बचत",
+    "note.pngLossless": "PNG लॉसलेस होता है, इसलिए क्वालिटी लागू नहीं होती। छोटा करने के लिए WebP या JPG चुनें। मूल इमेज रखी गई।",
+    "note.alreadyOptimized": "यह इमेज पहले से अच्छी तरह ऑप्टिमाइज़ है। मूल इमेज रखी गई।",
+    "note.fellBack": "आपका ब्राउज़र चुना हुआ फ़ॉर्मैट सेव नहीं कर सकता, इसलिए PNG इस्तेमाल हुआ।"
+  }
+}

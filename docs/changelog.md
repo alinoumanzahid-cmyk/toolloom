@@ -243,3 +243,9 @@
 - Translated: interface, home and category pages, and every tool's name, title, summary and privacy line. Tool screens and help text stay English for now. About, contact and legal pages are English only.
 - SEO: `/es/...` style addresses, hreflang on every page, sitemap with all languages (about 2,000 addresses).
 - Tests: unit tests for every language's completeness, browser tests for the menu, detection, RTL, 404 and hreflang. ADR 0012.
+
+## 2026-12-21 - Translated tool screens (first 24 pages)
+- On-screen text (labels, buttons, messages, units) and the how-to, benefits, examples and FAQ are now translated into all 14 languages for: PDF Merger, Image Compressor, QR Code Generator, Word Counter, Percentage, Loan EMI, Image Resizer, Image/JPG/PNG/WebP converters, Image to PDF and JPG to PDF, PDF Compressor, PDF Splitter, Age, BMI, Discount, Password Generator, Unit Converter, Case Converter, Currency Converter, Compound Interest, HEIC to JPG.
+- Messages produced inside shared code (some file errors, currency names, strength words) are still English.
+- How it works: `useScreen()` in each component; text in `web/src/i18n/screens/<code>/` and `help/<code>/`; list of translated pages in `i18n/screens.ts`. `node scripts/check-screens.mjs --locale <code>` validates a language. Other tools still show English screens with a note.
+- AI first drafts, not yet reviewed by native speakers.

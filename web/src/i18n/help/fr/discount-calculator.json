@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Saisissez le prix initial et le pourcentage de remise.",
+    "Vous pouvez ajouter une deuxième remise, par exemple un coupon supplémentaire, ainsi qu'un pourcentage de TVA ou de taxe de vente.",
+    "Lisez le prix soldé, le montant économisé, la taxe et le total final.",
+    "Pour comparer deux prix, utilisez la deuxième calculatrice : saisissez le prix initial et le prix soldé pour obtenir le pourcentage de remise."
+  ],
+  "benefits": [
+    "Affiche le prix final, l'économie et la remise effective en une seule fois.",
+    "Cumule correctement deux remises : le deuxième pourcentage s'applique au prix déjà réduit.",
+    "Ajoute la TVA ou la taxe de vente après la remise, comme le font la plupart des magasins.",
+    "Fonctionne dans n'importe quelle devise, et rien de ce que vous saisissez ne quitte votre navigateur."
+  ],
+  "examples": [
+    "Un article à 200 avec 25 % de remise coûte 150 et fait économiser 50.",
+    "Un article à 200 avec 25 % de remise et un coupon supplémentaire de 10 % coûte 135. Cela fait 32,5 % de remise au total, et non 35 %.",
+    "Un manteau passé de 80 à 60 représente une remise de 25 %."
+  ],
+  "faq": [
+    {
+      "q": "Comment calculer une remise ?",
+      "a": "Multipliez le prix par le pourcentage de remise et divisez par 100 pour obtenir l'économie, puis soustrayez-la du prix. Pour 25 % de remise sur 200, l'économie est de 50 et le nouveau prix de 150."
+    },
+    {
+      "q": "Pourquoi 20 % de remise plus 10 % de remise ne font-ils pas 30 % ?",
+      "a": "La deuxième remise s'applique au prix réduit, pas au prix initial. 20 % puis 10 % sur 100 donnent 100 x 0,8 x 0,9 = 72, soit 28 % de remise."
+    },
+    {
+      "q": "La taxe est-elle ajoutée avant ou après la remise ?",
+      "a": "Dans la plupart des pays, la taxe est calculée sur le prix remisé. La calculatrice applique le pourcentage de taxe après la remise."
+    },
+    {
+      "q": "Comment trouver le pourcentage de remise à partir de deux prix ?",
+      "a": "Soustrayez le prix soldé du prix initial, divisez par le prix initial et multipliez par 100. La deuxième calculatrice le fait pour vous."
+    },
+    {
+      "q": "Que se passe-t-il si le prix soldé est supérieur au prix initial ?",
+      "a": "Le résultat affiche une remise négative, ce qui signifie que le prix a augmenté."
+    },
+    {
+      "q": "Comment les montants sont-ils arrondis ?",
+      "a": "Les montants sont arrondis à deux décimales à chaque étape, pour que les chiffres affichés s'additionnent correctement."
+    }
+  ]
+}

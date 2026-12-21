@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "Prix après remise",
+    "card.find": "Trouver le pourcentage de remise",
+    "field.originalPrice": "Prix initial",
+    "field.discount": "Remise (%)",
+    "field.extraDiscount": "Remise supplémentaire (%)",
+    "field.tax": "TVA ou taxe de vente (%)",
+    "field.salePrice": "Prix soldé",
+    "hint.optional": "facultatif",
+    "error.negative": "Le prix ne peut pas être négatif.",
+    "error.discountRange": "Les remises doivent être comprises entre 0 et 100 %.",
+    "error.taxRange": "La taxe doit être comprise entre 0 et 100 %.",
+    "error.originalZero": "Le prix initial doit être supérieur à zéro.",
+    "result.salePrice": "Prix soldé",
+    "result.save": "Vous économisez",
+    "result.saveValue": "{amount} ({percent} %)",
+    "result.tax": "Taxe",
+    "result.total": "Total à payer",
+    "prompt.enterPrice": "Saisissez un prix et une remise.",
+    "prompt.enterBoth": "Saisissez les deux prix",
+    "found.increase": "Hausse de prix de {value}",
+    "found.off": "{value} de remise"
+  }
+}

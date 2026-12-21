@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Tambahkan satu gambar PNG atau lebih.",
+    "Pilih kualitas JPG. 90% adalah keseimbangan yang baik.",
+    "Unduh tiap JPG, atau semuanya sebagai ZIP."
+  ],
+  "benefits": [
+    "Biasanya memperkecil tangkapan layar dan foto PNG yang besar secara signifikan.",
+    "Slider kualitas agar Anda menentukan antara ukuran dan ketajaman.",
+    "Mengonversi banyak gambar sekaligus dan mengunduhnya dalam ZIP.",
+    "Privat: gambar Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "Tangkapan layar PNG 4 MB bisa menjadi JPG sekitar 400 KB pada kualitas 90%.",
+    "Ubah foto PNG sebelum mengunggahnya ke situs web atau formulir yang hanya menerima JPG."
+  ],
+  "faq": [
+    {
+      "q": "Apa yang terjadi pada area transparan?",
+      "a": "JPG tidak bisa transparan, jadi area transparan menjadi putih."
+    },
+    {
+      "q": "Kualitas berapa yang sebaiknya saya pilih?",
+      "a": "90% terlihat hampir identik dengan aslinya untuk sebagian besar gambar. 70 sampai 80% menghasilkan file lebih kecil dengan sedikit kelembutan. Di bawah 60% Anda mungkin melihat efek kotak-kotak."
+    },
+    {
+      "q": "Apakah JPG lebih baik daripada PNG?",
+      "a": "Untuk foto, JPG menghasilkan file jauh lebih kecil. Untuk logo, tangkapan layar berisi teks, dan grafik dengan tepi tajam atau transparansi, PNG biasanya pilihan yang lebih baik."
+    },
+    {
+      "q": "Apakah ada batas ukuran file?",
+      "a": "Setiap gambar bisa hingga 50 MB dan 100 megapiksel, dan Anda bisa menambahkan hingga 50 gambar sekaligus."
+    },
+    {
+      "q": "Apakah gambar saya diunggah?",
+      "a": "Tidak. Gambar dikonversi di browser Anda dan tidak pernah dikirim ke server."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Konverter HEIC ke JPG",
+    "error.wrongType": "{name}: alat ini hanya menerima foto HEIC atau HEIF.",
+    "error.empty": "{name}: file kosong.",
+    "error.tooLarge": "{name}: lebih besar dari 50 MB.",
+    "drop.title": "Seret dan lepas foto HEIC di sini",
+    "drop.reading": "Membaca foto…",
+    "drop.hint": "HEIC atau HEIF, maksimal 50 MB per file. Foto pertama bisa memakan waktu beberapa detik.",
+    "drop.button": "Pilih foto HEIC",
+    "convertToLabel": "Konversi ke",
+    "convertTo": "Konversi ke {format}",
+    "quality": "Kualitas:",
+    "qualityLabel": "Kualitas JPG",
+    "downloadAll": "Unduh semua (ZIP)",
+    "clearAll": "Bersihkan semua"
+  }
+}

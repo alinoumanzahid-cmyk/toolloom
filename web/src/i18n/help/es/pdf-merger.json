@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade los archivos PDF que quieres unir. Puedes añadir varios a la vez.",
+    "Usa las flechas para ponerlos en el orden que prefieras.",
+    "Pulsa Unir PDF.",
+    "Descarga el PDF combinado."
+  ],
+  "benefits": [
+    "Une hasta 20 PDF de hasta 50 MB cada uno, sin límite de páginas más allá de la memoria de tu dispositivo.",
+    "Mantiene el texto nítido, porque las páginas se copian, no se convierten en imágenes.",
+    "Muestra el número de páginas de cada archivo y del resultado.",
+    "Privado: tus documentos nunca salen de tu dispositivo, algo importante para contratos, facturas y documentos de identidad."
+  ],
+  "examples": [
+    "Una factura de 2 páginas y un recibo de 1 página se unen en un solo PDF de 3 páginas.",
+    "Los capítulos guardados como PDF separados se pueden unir en un solo libro en el orden correcto."
+  ],
+  "faq": [
+    {
+      "q": "¿Se suben mis PDF?",
+      "a": "No. La unión se hace en tu navegador, así que tus archivos se quedan en tu dispositivo."
+    },
+    {
+      "q": "¿Unir los PDF reduce la calidad?",
+      "a": "No. Las páginas se copian tal cual, así que el texto y las imágenes conservan su calidad. El tamaño del archivo es aproximadamente la suma de los originales."
+    },
+    {
+      "q": "¿Qué pasa con los PDF protegidos con contraseña?",
+      "a": "No se pueden unir aquí. Primero quita la contraseña en la aplicación con la que los protegiste."
+    },
+    {
+      "q": "¿Se conservan los marcadores, los campos de formulario y los enlaces?",
+      "a": "Se conserva el contenido de las páginas, el texto y las imágenes. Los marcadores, los campos de formulario y los enlaces a otras páginas pueden no pasar al archivo unido."
+    },
+    {
+      "q": "¿Hay un límite de páginas o de archivos?",
+      "a": "Hasta 20 archivos de 50 MB cada uno. Los documentos muy grandes pueden ir lentos en teléfonos antiguos."
+    },
+    {
+      "q": "¿Puedo cambiar el orden después?",
+      "a": "Sí, antes de unir. Usa las flechas hacia arriba y hacia abajo junto a cada archivo."
+    }
+  ]
+}

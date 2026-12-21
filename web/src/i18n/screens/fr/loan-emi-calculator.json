@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "Le montant du prêt doit être supérieur à zéro.",
+    "error.rateRange": "Le taux d'intérêt doit être compris entre 0 et 100 %.",
+    "error.termRange": "La durée doit être comprise entre 1 mois et {years} ans.",
+    "error.tooLarge": "Ce montant est trop élevé.",
+    "details.title": "Détails du prêt",
+    "label.amount": "Montant du prêt",
+    "label.rate": "Taux d'intérêt par an (%)",
+    "label.term": "Durée du prêt",
+    "label.unit": "Unité de durée",
+    "unit.years": "Années",
+    "unit.months": "Mois",
+    "repayment.title": "Votre remboursement",
+    "monthlyPayment": "Mensualité :",
+    "totalInterest": "Total des intérêts",
+    "totalRepaid": "Total remboursé",
+    "estimateNote": "Simple estimation. Les chiffres de votre prêteur peuvent différer légèrement.",
+    "enterPrompt": "Saisissez le montant, le taux et la durée.",
+    "schedule.title": "Tableau d'amortissement",
+    "schedule.yearlyCaption": "Récapitulatif annuel",
+    "schedule.monthlyCaption": "Mensualités",
+    "col.year": "Année",
+    "col.month": "Mois",
+    "col.paid": "Payé",
+    "col.payment": "Mensualité",
+    "col.interest": "Intérêts",
+    "col.principal": "Capital",
+    "col.balance": "Solde restant",
+    "schedule.showAll": "Afficher toutes les mensualités ({n})"
+  }
+}

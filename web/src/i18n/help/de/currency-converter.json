@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie den Betrag ein, den Sie umrechnen möchten.",
+    "Wählen Sie die Währung, die Sie haben, und die Währung, die Sie möchten.",
+    "Lesen Sie den umgerechneten Betrag und den Wechselkurs ab.",
+    "Mit der Tauschtaste rechnen Sie in die andere Richtung um."
+  ],
+  "benefits": [
+    "Mehr als 160 Währungen, darunter US-Dollar, Euro, Pfund, Pakistanische Rupie, Indische Rupie, VAE-Dirham, Saudi-Riyal und Yen.",
+    "Die Kurse werden einmal täglich aktualisiert, und die Seite zeigt an, wann sie zuletzt aktualisiert wurden.",
+    "Ihre Beträge werden nie irgendwohin gesendet. Nur die Kurstabelle wird heruntergeladen und dann für einige Stunden auf Ihrem Gerät gespeichert.",
+    "Sofort: Der Umrechner arbeitet schon, während Sie tippen."
+  ],
+  "examples": [
+    "100 US-Dollar bei einem Kurs von 276,80 sind etwa 27.680 Pakistanische Rupien.",
+    "1 Euro ist etwa 0,85 Britische Pfund wert, wenn der Kurs 0,85 beträgt."
+  ],
+  "faq": [
+    {
+      "q": "Wie oft werden die Kurse aktualisiert?",
+      "a": "Die Kurse werden einmal täglich aktualisiert. Die Seite zeigt den Zeitpunkt der letzten Aktualisierung an. Es sind keine Live-Marktkurse, daher können sie von dem abweichen, was eine Bank oder Wechselstube anbietet."
+    },
+    {
+      "q": "Kann ich diese Kurse für eine echte Transaktion verwenden?",
+      "a": "Nein. Es sind Referenzkurse (Mittelkurse) nur zur Information. Banken, Kartenunternehmen und Wechselstuben erheben Gebühren und verwenden eigene Kurse."
+    },
+    {
+      "q": "Woher stammen die Kurse?",
+      "a": "Von ExchangeRate-API, einem Dienst für Währungsdaten. Die Seite verlinkt auf ihn, wie es seine Bedingungen verlangen."
+    },
+    {
+      "q": "Welche Daten verlassen mein Gerät?",
+      "a": "Nur eine Anfrage nach der Kurstabelle, wie sie bei jedem Website-Besuch anfällt. Diese Anfrage verrät ExchangeRate-API Ihre IP-Adresse. Die Beträge und Währungen, die Sie wählen, werden nie gesendet."
+    },
+    {
+      "q": "Warum steht dort, dass die Kurse nicht geladen werden konnten?",
+      "a": "Der Kursdienst ist möglicherweise nicht erreichbar, oder Sie sind offline. Wenn Sie den Umrechner kürzlich benutzt haben, werden die gespeicherten Kurse von Ihrem letzten Besuch verwendet und deutlich gekennzeichnet."
+    },
+    {
+      "q": "Funktioniert es offline?",
+      "a": "Nur mit Kursen, die bei einem kürzlichen Besuch gespeichert wurden. Sie bleiben sechs Stunden auf Ihrem Gerät, bevor die Seite versucht, neue herunterzuladen."
+    }
+  ]
+}

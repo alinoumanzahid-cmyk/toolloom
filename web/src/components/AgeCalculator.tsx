@@ -1,10 +1,19 @@
 'use client';
 
-import { useState } from 'react';
+import { Fragment, useState, type ReactNode } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { ageBetween, daysBetween, longDate, nextBirthday, parseDate, todayISO } from '@/lib/dates/age';
 import { Card, Field } from './CalcParts';
 
+function rich(text: string, values: Record<string, ReactNode>): ReactNode {
+  return text.split(/(\{\w+\})/).map((part, i) => {
+    const m = /^\{(\w+)\}$/.exec(part);
+    return m && m[1] in values ? <Fragment key={i}>{values[m[1]]}</Fragment> : part;
+  });
+}
+
 export function AgeCalculator() {
+  const { s } = useScreen();
   const [birth, setBirth] = useState('');
   const [onDate, setOnDate] = useState('');
   const [today, setToday] = useState('');
@@ -17,31 +26,33 @@ export function AgeCalculator() {
 
   return (
     <div className="calc-grid">
-      <Card title="Your date of birth">
+      <Card title={s('birthCardTitle')}>
         <div className="controls">
-          <Field label="Date of birth" type="date" value={birth} onChange={(v) => { setBirth(v); setToday(todayISO()); }} />
-          <Field label="Age at" hint="(leave empty for today)" type="date" value={onDate} onChange={(v) => { setOnDate(v); setToday(todayISO()); }} />
+          <Field label={s('birthLabel')} type="date" value={birth} onChange={(v) => { setBirth(v); setToday(todayISO()); }} />
+          <Field label={s('ageAtLabel')} hint={s('ageAtHint')} type="date" value={onDate} onChange={(v) => { setOnDate(v); setToday(todayISO()); }} />
         </div>
-        {negative && <p className="error" role="status">The date of birth must be before the &quot;Age at&quot; date.</p>}
-        {!b && birth !== '' && <p className="error" role="status">Please enter a valid date.</p>}
+        {negative && <p className="error" role="status">{s('error.order')}</p>}
+        {!b && birth !== '' && <p className="error" role="status">{s('error.invalid')}</p>}
       </Card>
-      <Card title="Your age">
+      <Card title={s('ageCardTitle')}>
         {age ? (
           <div role="status" aria-live="polite">
-            <p className="calc-result" data-testid="age-main"><strong>{age.years}</strong> years, <strong>{age.months}</strong> months, <strong>{age.days}</strong> days</p>
+            <p className="calc-result" data-testid="age-main">{rich(s('result'), { years: <strong>{age.years}</strong>, months: <strong>{age.months}</strong>, days: <strong>{age.days}</strong> })}</p>
             <ul className="plain-list">
-              <li>Total months: <strong data-testid="age-months">{age.totalMonths.toLocaleString('en-US')}</strong></li>
-              <li>Total weeks: <strong data-testid="age-weeks">{age.totalWeeks.toLocaleString('en-US')}</strong></li>
-              <li>Total days: <strong data-testid="age-days">{age.totalDays.toLocaleString('en-US')}</strong></li>
+              <li>{rich(s('totalMonths'), { n: <strong data-testid="age-months">{age.totalMonths.toLocaleString('en-US')}</strong> })}</li>
+              <li>{rich(s('totalWeeks'), { n: <strong data-testid="age-weeks">{age.totalWeeks.toLocaleString('en-US')}</strong> })}</li>
+              <li>{rich(s('totalDays'), { n: <strong data-testid="age-days">{age.totalDays.toLocaleString('en-US')}</strong> })}</li>
             </ul>
             {next && (
               <p data-testid="age-next">
-                {next.daysUntil === 0 ? <>Today is the birthday! Turning <strong>{next.turning}</strong>.</> : <>Next birthday: <strong>{longDate(next.date)}</strong>, turning {next.turning}, in <strong>{next.daysUntil}</strong> {next.daysUntil === 1 ? 'day' : 'days'}.</>}
+                {next.daysUntil === 0
+                  ? rich(s('birthdayToday'), { turning: <strong>{next.turning}</strong> })
+                  : rich(next.daysUntil === 1 ? s('nextBirthdayOne') : s('nextBirthdayOther'), { date: <strong>{longDate(next.date)}</strong>, turning: next.turning, n: <strong>{next.daysUntil}</strong> })}
               </p>
             )}
           </div>
         ) : (
-          <p className="muted">Enter a date of birth to see the result.</p>
+          <p className="muted">{s('empty')}</p>
         )}
       </Card>
     </div>

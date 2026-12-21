@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "लोन की राशि शून्य से ज़्यादा होनी चाहिए।",
+    "error.rateRange": "ब्याज दर 0 से 100% के बीच होनी चाहिए।",
+    "error.termRange": "अवधि 1 महीने से {years} साल के बीच होनी चाहिए।",
+    "error.tooLarge": "यह राशि बहुत बड़ी है।",
+    "details.title": "लोन की जानकारी",
+    "label.amount": "लोन राशि",
+    "label.rate": "सालाना ब्याज दर (%)",
+    "label.term": "लोन अवधि",
+    "label.unit": "अवधि की इकाई",
+    "unit.years": "साल",
+    "unit.months": "महीने",
+    "repayment.title": "आपकी चुकौती",
+    "monthlyPayment": "मासिक EMI:",
+    "totalInterest": "कुल ब्याज",
+    "totalRepaid": "कुल चुकाई गई राशि",
+    "estimateNote": "सिर्फ़ अनुमान। आपके बैंक या ऋणदाता के आँकड़े थोड़े अलग हो सकते हैं।",
+    "enterPrompt": "राशि, दर और अवधि डालें।",
+    "schedule.title": "चुकौती तालिका",
+    "schedule.yearlyCaption": "सालाना सारांश",
+    "schedule.monthlyCaption": "मासिक किस्तें",
+    "col.year": "साल",
+    "col.month": "महीना",
+    "col.paid": "चुकाया",
+    "col.payment": "किस्त",
+    "col.interest": "ब्याज",
+    "col.principal": "मूलधन",
+    "col.balance": "बकाया",
+    "schedule.showAll": "हर मासिक किस्त दिखाएँ ({n})"
+  }
+}

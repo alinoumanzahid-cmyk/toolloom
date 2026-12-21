@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "इमेज कन्वर्टर",
+    "preset.jpgToPng": "JPG से PNG कन्वर्टर",
+    "preset.pngToJpg": "PNG से JPG कन्वर्टर",
+    "preset.webp": "WebP कन्वर्टर",
+    "fellBack": "आपका ब्राउज़र चुना हुआ फ़ॉर्मैट सेव नहीं कर सकता, इसलिए PNG इस्तेमाल हुआ।",
+    "dropHint": "{label}, हर फ़ाइल 50 MB तक",
+    "convertToGroup": "इसमें बदलें",
+    "convertTo": "{label} में बदलें",
+    "quality": "क्वालिटी:",
+    "qualityLabel": "कन्वर्ज़न क्वालिटी",
+    "downloadAll": "सब डाउनलोड करें (ZIP)",
+    "clearAll": "सब साफ़ करें"
+  }
+}

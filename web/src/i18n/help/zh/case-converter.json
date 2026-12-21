@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "在输入框中输入或粘贴你的文本。",
+    "选择一种大小写样式，例如 Title Case 或 snake_case。",
+    "转换后的文本会立即显示在结果框中。",
+    "点击“复制”进行复制，或点击“清除”重新开始。"
+  ],
+  "benefits": [
+    "十种样式集于一处，从普通的 UPPERCASE 到 camelCase、PascalCase、snake_case 和 kebab-case。",
+    "Title Case 会像大多数文体指南一样，让 of、the、and 这类小词保持小写。",
+    "适合修正开着大写锁定输入的文字、整理标题，或为变量和网址命名。",
+    "保护隐私且即时：你的文本不会离开浏览器。"
+  ],
+  "examples": [
+    "war and peace 用 Title Case 会变成 War and Peace。",
+    "Hello World example 用 camelCase 会变成 helloWorldExample，用 snake_case 会变成 hello_world_example。"
+  ],
+  "faq": [
+    {
+      "q": "Title Case 和 Capitalize Each Word 有什么区别？",
+      "a": "Title Case 会让 a、of、the、and 这类小词保持小写，除非它们位于文本的开头或结尾。Capitalize Each Word 会把每个单词都首字母大写。"
+    },
+    {
+      "q": "Sentence case 是怎么工作的？",
+      "a": "它先把所有内容变成小写，然后把文本的第一个字母，以及每个句号、问号或感叹号之后的句子的第一个字母大写。"
+    },
+    {
+      "q": "camelCase、PascalCase、snake_case 和 kebab-case 是什么？",
+      "a": "它们是编程中使用的命名样式。camelCase 把单词连在一起，除第一个词外每个词首字母大写；PascalCase 每个词首字母都大写；snake_case 使用下划线；kebab-case 使用连字符。"
+    },
+    {
+      "q": "它能拆分已经连在一起的单词吗，比如 helloWorld？",
+      "a": "可以。编程样式会根据大写字母、空格、连字符和下划线来识别单词边界。"
+    },
+    {
+      "q": "它会改动我的标点吗？",
+      "a": "大写、小写、Title 和 Sentence 样式会保留你的标点。编程样式会删除标点和空格，并把单词连在一起。"
+    },
+    {
+      "q": "我的文本会被保存或发送到别处吗？",
+      "a": "不会。一切都在你的浏览器中完成。"
+    }
+  ]
+}

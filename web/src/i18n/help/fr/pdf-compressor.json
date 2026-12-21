@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez votre fichier PDF.",
+    "Choisissez un niveau : Légère garde la meilleure qualité, Forte donne le fichier le plus léger.",
+    "Cliquez sur Compresser le PDF et vérifiez la nouvelle taille.",
+    "Si le résultat vous convient, téléchargez le PDF allégé."
+  ],
+  "benefits": [
+    "Allège les PDF riches en images, comme les scans, les albums photo, les brochures et les présentations.",
+    "Trois niveaux, pour choisir entre qualité et taille.",
+    "Ne rend jamais un fichier plus lourd : une image n'est remplacée que si la nouvelle version est plus légère.",
+    "Confidentiel : votre document ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Un scan de 10 pages de 12 MB peut souvent passer à 2 à 4 MB au niveau Moyenne.",
+    "Un PDF contenant uniquement du texte est déjà léger, donc peu ou rien ne change."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi mon PDF a-t-il à peine changé ?",
+      "a": "Cet outil réduit les images à l'intérieur d'un PDF. Un PDF composé surtout de texte et de graphiques vectoriels, ou dont les images sont déjà petites, a peu à gagner."
+    },
+    {
+      "q": "Quelles images sont recompressées ?",
+      "a": "Les images JPEG, qui est le format utilisé pour la plupart des scans et des photos. Les autres types d'images, comme les scans de type PNG ou en noir et blanc, sont laissés tels quels, et le résultat vous indique combien d'images ont été modifiées."
+    },
+    {
+      "q": "Le texte restera-t-il net ?",
+      "a": "Oui. Le texte et les dessins ne sont pas touchés. Seules les photos voient leur qualité réduite et, pour les plus grandes, leur nombre de pixels."
+    },
+    {
+      "q": "Que signifient les niveaux ?",
+      "a": "Légère utilise une haute qualité et garde les images jusqu'à 3 000 pixels. Moyenne utilise une bonne qualité et 2 000 pixels. Forte utilise une qualité plus basse et 1 400 pixels, ce qui reste correct à l'écran mais peut paraître flou en grand format imprimé."
+    },
+    {
+      "q": "Mon PDF est-il envoyé ?",
+      "a": "Non. Le PDF est traité dans votre navigateur et n'est jamais envoyé à un serveur."
+    },
+    {
+      "q": "Et les PDF protégés par mot de passe ?",
+      "a": "Ils ne peuvent pas être compressés ici. Retirez d'abord le mot de passe dans l'application que vous avez utilisée pour les protéger."
+    }
+  ]
+}

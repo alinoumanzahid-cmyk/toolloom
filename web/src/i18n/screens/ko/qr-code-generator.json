@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "QR 코드 내용",
+    "textLabel": "텍스트 또는 링크",
+    "eccLabel": "오류 정정",
+    "ecc.L": "낮음 (7%)",
+    "ecc.M": "보통 (15%)",
+    "ecc.Q": "높음 (25%)",
+    "ecc.H": "가장 높음 (30%)",
+    "sizeLabel": "크기:",
+    "sizeValue": "{size} px",
+    "sizeAria": "이미지 크기",
+    "marginLabel": "여백:",
+    "marginValue": "{margin}모듈",
+    "marginAria": "여백",
+    "codeColour": "코드 색상",
+    "bgColour": "배경 색상",
+    "warn.similar": "두 색이 너무 비슷해서 코드가 인식되지 않을 수 있습니다. 밝은 배경에 어두운 코드를 사용하세요.",
+    "warn.darker": "많은 스캐너는 밝은 배경에 어두운 코드가 필요합니다. 휴대폰으로 직접 확인해 보세요.",
+    "resultTitle": "내 QR 코드",
+    "qrAria": "내 QR 코드",
+    "info": "버전 {version} ({modules} × {modules} 모듈)",
+    "downloadPng": "PNG 다운로드",
+    "downloadSvg": "SVG 다운로드",
+    "error.image": "이미지를 만들 수 없습니다.",
+    "error.generic": "문제가 발생했습니다."
+  }
+}

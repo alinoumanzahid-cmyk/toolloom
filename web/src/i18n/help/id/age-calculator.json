@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Masukkan tanggal lahir di kotak pertama.",
+    "Kosongkan kotak kedua untuk menghitung usia per hari ini, atau pilih tanggal lain untuk mengetahui usia pada hari itu.",
+    "Lihat usia tepat dalam tahun, bulan, dan hari, plus total dalam bulan, minggu, dan hari.",
+    "Periksa ulang tahun berikutnya: tanggalnya, usia yang dicapai, dan sisa harinya."
+  ],
+  "benefits": [
+    "Usia tepat, bukan hanya tahunnya: tahun, bulan, dan hari.",
+    "Berfungsi untuk tanggal lampau mana pun, dan untuk tanggal pengukuran usia yang Anda pilih, seperti acara mendatang atau batas usia sekolah.",
+    "Menangani tahun kabisat dan ulang tahun 29 Februari dengan wajar.",
+    "Privat: tanggal yang Anda masukkan tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Lahir pada 15 Januari 2000? Pada 15 Desember 2026 usia tepatnya adalah 26 tahun, 11 bulan, dan 0 hari.",
+    "Merencanakan pendaftaran sekolah atau olahraga? Atur tanggal kedua ke hari batas untuk melihat usia pada tanggal itu."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana usia dihitung dengan tepat?",
+      "a": "Kalkulator menghitung tahun dan bulan penuh dari tanggal lahir, lalu sisa harinya. Jika tanggal lahir tidak ada di suatu bulan, seperti tanggal 31 di bulan 30 hari, kalkulator memakai hari terakhir bulan itu."
+    },
+    {
+      "q": "Bagaimana jika saya lahir pada 29 Februari?",
+      "a": "Pada tahun tanpa 29 Februari, ulang tahun dianggap jatuh pada 28 Februari. Kalkulator memakai aturan yang sama untuk hitung mundur ulang tahun berikutnya."
+    },
+    {
+      "q": "Bisakah saya mengetahui usia pada tanggal lampau atau mendatang?",
+      "a": "Bisa. Isi tanggal kedua untuk mengukur usia pada hari itu, bukan hari ini."
+    },
+    {
+      "q": "Mengapa total bulan dan total hari berbeda dari usia dalam tahun?",
+      "a": "Total menghitung semuanya sejak lahir dalam satu satuan, jadi jauh lebih besar daripada rincian tahun, bulan, dan hari."
+    },
+    {
+      "q": "Apakah tanggal lahir saya disimpan di suatu tempat?",
+      "a": "Tidak. Perhitungan berjalan di browser Anda dan tidak ada yang dikirim kepada kami."
+    },
+    {
+      "q": "Apakah berfungsi untuk tanggal sebelum 1970 atau 1900?",
+      "a": "Ya. Kalkulator memakai tanggal kalender biasa, jadi tanggal lahir yang lebih lama juga berfungsi."
+    }
+  ]
+}

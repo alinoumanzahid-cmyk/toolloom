@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "Bulanan",
+    "freq.4": "Per kuartal",
+    "freq.2": "Per semester",
+    "freq.1": "Tahunan",
+    "error.principalNegative": "Jumlah awal tidak boleh negatif.",
+    "error.rateRange": "Suku bunga harus antara 0 dan 100.",
+    "error.yearsRange": "Jumlah tahun harus lebih dari 0 dan tidak lebih dari 100.",
+    "error.monthlyNegative": "Setoran bulanan tidak boleh negatif.",
+    "error.monthlyNaN": "Setoran bulanan harus berupa angka.",
+    "card.savings": "Tabungan Anda",
+    "card.balance": "Saldo Anda",
+    "field.principal": "Jumlah awal",
+    "field.rate": "Suku bunga per tahun (%)",
+    "field.years": "Jumlah tahun",
+    "field.monthly": "Setoran bulanan",
+    "field.monthlyHint": "opsional",
+    "field.frequency": "Bunga ditambahkan",
+    "result.final": "Saldo akhir",
+    "result.contributed": "Total yang Anda setor",
+    "result.interest": "Bunga yang diperoleh",
+    "result.empty": "Masukkan jumlah awal, suku bunga, dan jumlah tahun.",
+    "schedule.label": "Per tahun",
+    "schedule.summary": "Saldo per tahun",
+    "schedule.year": "Tahun",
+    "schedule.balance": "Saldo akhir tahun"
+  }
+}

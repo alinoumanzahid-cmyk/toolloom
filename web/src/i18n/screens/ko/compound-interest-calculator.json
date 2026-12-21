@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "매월",
+    "freq.4": "분기마다",
+    "freq.2": "반기마다",
+    "freq.1": "매년",
+    "error.principalNegative": "시작 금액은 음수일 수 없습니다.",
+    "error.rateRange": "이자율은 0에서 100 사이여야 합니다.",
+    "error.yearsRange": "기간은 0년보다 크고 100년 이하여야 합니다.",
+    "error.monthlyNegative": "월 납입액은 음수일 수 없습니다.",
+    "error.monthlyNaN": "월 납입액은 숫자여야 합니다.",
+    "card.savings": "내 저축",
+    "card.balance": "내 잔액",
+    "field.principal": "시작 금액",
+    "field.rate": "연 이자율 (%)",
+    "field.years": "기간 (년)",
+    "field.monthly": "월 납입액",
+    "field.monthlyHint": "선택 사항",
+    "field.frequency": "이자 지급 주기",
+    "result.final": "최종 잔액",
+    "result.contributed": "총 납입액",
+    "result.interest": "발생한 이자",
+    "result.empty": "시작 금액, 이자율, 기간을 입력하세요.",
+    "schedule.label": "연도별",
+    "schedule.summary": "연도별 잔액",
+    "schedule.year": "연차",
+    "schedule.balance": "연말 잔액"
+  }
+}

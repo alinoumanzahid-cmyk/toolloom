@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie die PDF-Dateien hinzu, die Sie verbinden möchten. Sie können mehrere auf einmal hinzufügen.",
+    "Bringen Sie sie mit den Pfeilen in die gewünschte Reihenfolge.",
+    "Klicken Sie auf „PDFs zusammenführen“.",
+    "Laden Sie die zusammengeführte PDF herunter."
+  ],
+  "benefits": [
+    "Führen Sie bis zu 20 PDFs mit je bis zu 50 MB zusammen, ohne Seitenbegrenzung außer dem Speicher Ihres Geräts.",
+    "Der Text bleibt gestochen scharf, weil die Seiten kopiert und nicht in Bilder umgewandelt werden.",
+    "Zeigt die Seitenzahl jeder Datei und des Ergebnisses an.",
+    "Privat: Ihre Dokumente verlassen Ihr Gerät nie, was bei Verträgen, Rechnungen und Ausweisen wichtig ist."
+  ],
+  "examples": [
+    "Eine Rechnung mit 2 Seiten und ein Beleg mit 1 Seite werden zu einer PDF mit 3 Seiten.",
+    "Kapitel, die als einzelne PDFs gespeichert sind, lassen sich in der richtigen Reihenfolge zu einem Buch verbinden."
+  ],
+  "faq": [
+    {
+      "q": "Werden meine PDFs hochgeladen?",
+      "a": "Nein. Das Zusammenführen läuft in Ihrem Browser, Ihre Dateien bleiben also auf Ihrem Gerät."
+    },
+    {
+      "q": "Verschlechtert das Zusammenführen die Qualität?",
+      "a": "Nein. Die Seiten werden unverändert kopiert, Text und Bilder behalten ihre Qualität. Die Dateigröße entspricht ungefähr der Summe der Originale."
+    },
+    {
+      "q": "Was ist mit passwortgeschützten PDFs?",
+      "a": "Sie können hier nicht zusammengeführt werden. Entfernen Sie zuerst das Passwort in der App, mit der Sie es gesetzt haben."
+    },
+    {
+      "q": "Bleiben Lesezeichen, Formularfelder und Links erhalten?",
+      "a": "Seiteninhalt, Text und Bilder bleiben erhalten. Lesezeichen, Formularfelder und Links zu anderen Seiten werden eventuell nicht in die zusammengeführte Datei übernommen."
+    },
+    {
+      "q": "Gibt es ein Seiten- oder Dateilimit?",
+      "a": "Bis zu 20 Dateien mit je 50 MB. Sehr große Dokumente können auf älteren Handys langsam sein."
+    },
+    {
+      "q": "Kann ich die Reihenfolge später noch ändern?",
+      "a": "Ja, vor dem Zusammenführen. Nutzen Sie die Pfeile nach oben und unten neben jeder Datei."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Glissez vos images dans la zone d'ajout, ou cliquez dessus pour choisir des fichiers. Vous pouvez en ajouter plusieurs à la fois.",
+    "Choisissez un format de sortie et déplacez le curseur de qualité. Une qualité plus basse donne un fichier plus léger.",
+    "Comparez les aperçus de l'original et de l'image compressée, et vérifiez le gain de taille à côté de chaque image.",
+    "Téléchargez une image, ou choisissez Tout télécharger pour obtenir toutes les images compressées dans un seul fichier ZIP."
+  ],
+  "benefits": [
+    "Confidentiel : les images sont traitées sur votre appareil et ne sont jamais envoyées à un serveur.",
+    "Pages et e-mails plus rapides : des images plus légères se chargent plus vite et passent sous les limites de pièces jointes.",
+    "Contrôle total : réglez la qualité vous-même et voyez le résultat exact avant de télécharger.",
+    "Sans inscription, sans filigrane et sans limite sur le nombre d'images."
+  ],
+  "examples": [
+    "Une photo de téléphone de 4,2 MB enregistrée en WebP avec une qualité de 75 % pèse en général bien moins de 1 MB, sans différence visible à la taille d'affichage normale.",
+    "Un JPG de 2 MB pour une bannière de site peut souvent être réduit de 60 à 80 % avec une qualité de 70 à 80."
+  ],
+  "faq": [
+    {
+      "q": "Mes images sont-elles envoyées sur un serveur ?",
+      "a": "Non. La compression se fait dans votre navigateur, avec votre propre appareil. Les images ne sont envoyées nulle part, vos photos privées le restent donc."
+    },
+    {
+      "q": "Quels types de fichiers sont pris en charge ?",
+      "a": "JPG, JPEG, PNG et WebP. Les autres types, comme GIF ou HEIC, ne sont pas pris en charge et seront ignorés avec un message."
+    },
+    {
+      "q": "Pourquoi mon PNG n'a-t-il pas beaucoup diminué ?",
+      "a": "Le PNG est un format sans perte, le curseur de qualité n'a donc aucun effet dessus. Pour alléger un PNG, choisissez WebP ou JPG comme format de sortie. Si le résultat était plus lourd que l'original, l'outil garde la taille du fichier d'origine et vous le signale."
+    },
+    {
+      "q": "Quelle qualité choisir ?",
+      "a": "Entre 70 et 85, c'est un bon point de départ pour les photos. Allez plus bas pour les miniatures et plus haut pour les images que vous comptez retoucher."
+    },
+    {
+      "q": "La compression réduit-elle les dimensions de l'image ?",
+      "a": "Non. La largeur et la hauteur restent identiques. Pour changer les dimensions, utilisez le redimensionneur d'images."
+    },
+    {
+      "q": "Y a-t-il une limite de taille de fichier ?",
+      "a": "Les fichiers jusqu'à 50 MB chacun sont acceptés. Les très grandes images peuvent être lentes sur les téléphones plus anciens, car c'est votre appareil qui fait le travail."
+    }
+  ]
+}

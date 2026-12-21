@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "Le poids doit être supérieur à zéro.",
+    "error.heightZero": "La taille doit être supérieure à zéro.",
+    "error.implausible": "Vérifiez les chiffres : ils semblent trop grands ou trop petits pour une personne.",
+    "range.metric": "{min} à {max} kg",
+    "range.imperial": "{min} à {max} lb",
+    "card.measurements": "Vos mesures",
+    "units.label": "Unités",
+    "units.metric": "Métrique (kg, cm)",
+    "units.imperial": "Impérial (lb, ft, in)",
+    "field.weightKg": "Poids (kg)",
+    "field.heightCm": "Taille (cm)",
+    "field.weightLb": "Poids (lb)",
+    "field.heightFt": "Taille (ft)",
+    "field.heightIn": "Taille (in)",
+    "card.bmi": "Votre IMC",
+    "result.bmi": "IMC",
+    "result.category": "Catégorie",
+    "result.range": "Poids normal pour votre taille",
+    "category.underweight": "Insuffisance pondérale",
+    "category.normal": "Poids normal",
+    "category.overweight": "Surpoids",
+    "category.obese": "Obésité",
+    "note": "Pour les adultes de 20 ans et plus. L'IMC est un repère approximatif, pas un diagnostic.",
+    "empty": "Saisissez votre poids et votre taille."
+  }
+}

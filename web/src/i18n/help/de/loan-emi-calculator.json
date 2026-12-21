@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie den Kreditbetrag ein.",
+    "Geben Sie den Jahreszinssatz in Prozent ein.",
+    "Geben Sie die Laufzeit ein und wählen Sie Jahre oder Monate.",
+    "Lesen Sie die monatliche Rate, die gesamten Zinsen und die Gesamtrückzahlung ab und öffnen Sie den Tilgungsplan, um zu sehen, wie sich jede Rate in Zinsen und Tilgung aufteilt."
+  ],
+  "benefits": [
+    "Zeigt die monatliche Rate (EMI) und was der Kredit Sie wirklich an Zinsen kostet.",
+    "Vollständiger Tilgungsplan mit Jahresübersicht und jeder einzelnen Monatsrate.",
+    "Vergleichen Sie Laufzeiten und Zinssätze schnell, indem Sie nur eine Zahl ändern.",
+    "Funktioniert in jeder Währung, und Ihre Zahlen verlassen Ihren Browser nie."
+  ],
+  "examples": [
+    "Ein Kredit über 100.000 mit 6 % über 30 Jahre hat eine monatliche Rate von 599,55 und kostet über die Laufzeit etwa 115.838 an Zinsen.",
+    "Dieselben 100.000 mit 6 % über 15 Jahre kosten 843,86 im Monat, aber nur etwa 51.900 an Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Was ist eine EMI?",
+      "a": "EMI steht für „equated monthly instalment“, also die feste monatliche Rate, mit der Sie einen Kredit samt Zinsen über die Laufzeit zurückzahlen."
+    },
+    {
+      "q": "Welche Formel verwendet der Rechner?",
+      "a": "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), wobei P der Kreditbetrag ist, r der Monatszins (der Jahreszins geteilt durch 12) und n die Anzahl der Monatsraten."
+    },
+    {
+      "q": "Warum kostet eine längere Laufzeit insgesamt mehr?",
+      "a": "Eine kleinere Monatsrate wird auf mehr Monate verteilt, und Zinsen fallen länger auf die Restschuld an, sodass die gesamten Zinsen steigen."
+    },
+    {
+      "q": "Was ist, wenn der Zinssatz 0 % beträgt?",
+      "a": "Dann ist die Rate einfach der Kreditbetrag geteilt durch die Anzahl der Monate."
+    },
+    {
+      "q": "Stimmt die Zahl meiner Bank genau überein?",
+      "a": "Sie kann leicht abweichen. Banken können andere Zinstagregeln, Gebühren, Rundungen oder Zahlungstermine verwenden. Betrachten Sie das Ergebnis als Schätzung und fragen Sie bei Ihrer Bank nach. Das ist keine Finanzberatung."
+    },
+    {
+      "q": "Sind Gebühren, Versicherungen oder Steuern enthalten?",
+      "a": "Nein. Es werden nur Tilgung und Zinsen berücksichtigt."
+    }
+  ]
+}

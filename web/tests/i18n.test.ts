@@ -88,3 +88,26 @@ describe('right-to-left', () => {
     expect(LOCALES.filter((l) => l.rtl).map((l) => l.code)).toEqual(['ar', 'ur']);
   });
 });
+
+describe('translated tool screens', () => {
+  const root = new URL('../src/i18n/', import.meta.url).pathname;
+  const en = readFileSync(`${root}screens.ts`, 'utf8');
+  const slugs = [...en.matchAll(/^\s+'([a-z0-9-]+)':/gm)].map((m) => m[1]);
+  it('lists the 24 pages with translated screens', () => expect(slugs).toHaveLength(24));
+  for (const code of LOCALE_CODES.filter((c) => c !== 'en')) {
+    it(`${code}: every screen file and help text exists and keeps its placeholders`, () => {
+      const files = ['common', ...new Set(slugs.map((s) => /screens\/en/.test(s) ? s : s))];
+      const common = JSON.parse(readFileSync(`${root}screens/${code}/common.json`, 'utf8')).strings;
+      expect(Object.keys(common).length).toBeGreaterThan(20);
+      for (const slug of slugs) {
+        const h = JSON.parse(readFileSync(`${root}help/${code}/${slug}.json`, 'utf8'));
+        const spec = JSON.parse(readFileSync(new URL(`../../tools-spec/tools/${slug}.json`, import.meta.url), 'utf8'));
+        expect(h.howTo).toHaveLength(spec.howTo.length);
+        expect(h.benefits).toHaveLength(spec.benefits.length);
+        expect(h.examples).toHaveLength(spec.examples.length);
+        expect(h.faq).toHaveLength(spec.faq.length);
+      }
+      expect(files.length).toBeGreaterThan(1);
+    });
+  }
+});

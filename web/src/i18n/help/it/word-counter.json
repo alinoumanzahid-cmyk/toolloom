@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Scrivi o incolla il testo nella casella.",
+    "Guarda i conteggi aggiornarsi subito mentre modifichi.",
+    "Controlla i caratteri con e senza spazi se devi rispettare un limite.",
+    "Usa il tempo di lettura e di esposizione per pianificare un articolo, un discorso o un copione video. Premi Cancella per ricominciare."
+  ],
+  "benefits": [
+    "Conteggi immediati di parole, caratteri, frasi e paragrafi.",
+    "Caratteri contati con e senza spazi, utile per moduli e post sui social.",
+    "Tempo stimato di lettura e di esposizione.",
+    "Il tuo testo non viene mai inviato da nessuna parte, quindi va bene per bozze e appunti privati."
+  ],
+  "examples": [
+    "Controlla che un saggio rientri nel limite di 500 parole.",
+    "Assicurati che un post resti sotto il limite di caratteri prima di pubblicarlo."
+  ],
+  "faq": [
+    {
+      "q": "Il mio testo viene salvato o inviato a un server?",
+      "a": "No. Il conteggio avviene nel tuo browser e il testo sparisce quando chiudi la pagina."
+    },
+    {
+      "q": "Come vengono contate le parole?",
+      "a": "Le parole sono gruppi di caratteri separati da spazi, tabulazioni o a capo. Una parola con trattino come well-known conta come una parola."
+    },
+    {
+      "q": "Le emoji contano come un carattere?",
+      "a": "Sì. Ogni emoji conta come un carattere, anche se alcuni sistemi le contano come due."
+    },
+    {
+      "q": "Come viene stimato il tempo di lettura?",
+      "a": "Il tempo di lettura presuppone circa 200 parole al minuto e quello di esposizione circa 130 parole al minuto. Le velocità reali variano da persona a persona."
+    },
+    {
+      "q": "Come vengono contate le frasi?",
+      "a": "Una frase termina con un punto, un punto interrogativo o un punto esclamativo seguito da uno spazio o dalla fine del testo. I numeri come 3.14 non vengono divisi."
+    },
+    {
+      "q": "Cosa conta come paragrafo?",
+      "a": "Un blocco di testo separato dal successivo da almeno una riga vuota."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "文字数カウント",
+    "textLabel": "テキスト",
+    "placeholder": "ここにテキストを入力または貼り付け…",
+    "stat.words": "単語数",
+    "stat.characters": "文字数",
+    "stat.charactersNoSpaces": "文字数（スペースなし）",
+    "stat.sentences": "文数",
+    "stat.paragraphs": "段落数",
+    "stat.readingTime": "読む時間",
+    "stat.speakingTime": "話す時間"
+  }
+}

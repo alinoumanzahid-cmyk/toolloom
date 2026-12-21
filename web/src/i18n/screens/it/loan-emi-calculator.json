@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "L'importo del prestito deve essere maggiore di zero.",
+    "error.rateRange": "Il tasso di interesse deve essere compreso tra 0 e 100%.",
+    "error.termRange": "La durata deve essere compresa tra 1 mese e {years} anni.",
+    "error.tooLarge": "Questo importo è troppo grande.",
+    "details.title": "Dettagli del prestito",
+    "label.amount": "Importo del prestito",
+    "label.rate": "Tasso di interesse annuo (%)",
+    "label.term": "Durata del prestito",
+    "label.unit": "Unità di durata",
+    "unit.years": "Anni",
+    "unit.months": "Mesi",
+    "repayment.title": "Il tuo rimborso",
+    "monthlyPayment": "Rata mensile:",
+    "totalInterest": "Interessi totali",
+    "totalRepaid": "Totale rimborsato",
+    "estimateNote": "Solo una stima. I valori della tua banca potrebbero differire leggermente.",
+    "enterPrompt": "Inserisci importo, tasso e durata.",
+    "schedule.title": "Piano di ammortamento",
+    "schedule.yearlyCaption": "Riepilogo annuale",
+    "schedule.monthlyCaption": "Rate mensili",
+    "col.year": "Anno",
+    "col.month": "Mese",
+    "col.paid": "Pagato",
+    "col.payment": "Rata",
+    "col.interest": "Interessi",
+    "col.principal": "Capitale",
+    "col.balance": "Debito residuo",
+    "schedule.showAll": "Mostra tutte le rate mensili ({n})"
+  }
+}

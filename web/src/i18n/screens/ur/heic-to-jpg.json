@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "HEIC سے JPG کنورٹر",
+    "error.wrongType": "{name}: یہ ٹول صرف HEIC یا HEIF تصاویر لیتا ہے۔",
+    "error.empty": "{name}: فائل خالی ہے۔",
+    "error.tooLarge": "{name}: 50 MB سے بڑی ہے۔",
+    "drop.title": "HEIC تصاویر یہاں کھینچ کر چھوڑیں",
+    "drop.reading": "تصاویر پڑھی جا رہی ہیں…",
+    "drop.hint": "HEIC یا HEIF، ہر ایک 50 MB تک۔ پہلی تصویر میں چند سیکنڈ لگ سکتے ہیں۔",
+    "drop.button": "HEIC تصاویر منتخب کریں",
+    "convertToLabel": "اس میں تبدیل کریں",
+    "convertTo": "{format} میں تبدیل کریں",
+    "quality": "معیار:",
+    "qualityLabel": "JPG کا معیار",
+    "downloadAll": "سب ڈاؤن لوڈ کریں (ZIP)",
+    "clearAll": "سب صاف کریں"
+  }
+}

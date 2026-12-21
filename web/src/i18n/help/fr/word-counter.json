@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez ou collez votre texte dans la zone.",
+    "Les compteurs se mettent à jour instantanément pendant que vous modifiez le texte.",
+    "Vérifiez les caractères avec et sans espaces si vous avez une limite à respecter.",
+    "Utilisez le temps de lecture et de parole pour préparer un article, un discours ou un script vidéo. Cliquez sur Effacer pour recommencer."
+  ],
+  "benefits": [
+    "Compteurs instantanés pour les mots, les caractères, les phrases et les paragraphes.",
+    "Caractères comptés avec et sans espaces, pratique pour les formulaires et les publications sur les réseaux sociaux.",
+    "Estimation du temps de lecture et du temps de parole.",
+    "Votre texte n'est jamais envoyé nulle part, vous pouvez donc l'utiliser pour des brouillons et des notes privées."
+  ],
+  "examples": [
+    "Vérifiez qu'une dissertation respecte une limite de 500 mots.",
+    "Assurez-vous qu'une publication reste sous une limite de caractères avant de la publier."
+  ],
+  "faq": [
+    {
+      "q": "Mon texte est-il enregistré ou envoyé à un serveur ?",
+      "a": "Non. Le comptage se fait dans votre navigateur et le texte disparaît quand vous fermez la page."
+    },
+    {
+      "q": "Comment les mots sont-ils comptés ?",
+      "a": "Les mots sont des groupes de caractères séparés par des espaces, des tabulations ou des sauts de ligne. Un mot avec trait d'union comme porte-monnaie compte pour un seul mot."
+    },
+    {
+      "q": "Un emoji compte-t-il pour un seul caractère ?",
+      "a": "Oui. Chaque emoji compte pour un caractère, même si certains systèmes le comptent pour deux."
+    },
+    {
+      "q": "Comment le temps de lecture est-il estimé ?",
+      "a": "Le temps de lecture suppose environ 200 mots par minute et le temps de parole environ 130 mots par minute. Les vitesses réelles varient d'une personne à l'autre."
+    },
+    {
+      "q": "Comment les phrases sont-elles comptées ?",
+      "a": "Une phrase se termine par un point, un point d'interrogation ou un point d'exclamation suivi d'une espace ou de la fin du texte. Les nombres comme 3.14 ne sont pas coupés."
+    },
+    {
+      "q": "Qu'est-ce qui compte comme un paragraphe ?",
+      "a": "Un bloc de texte séparé du suivant par au moins une ligne vide."
+    }
+  ]
+}

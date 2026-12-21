@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "Ежемесячно",
+    "freq.4": "Ежеквартально",
+    "freq.2": "Раз в полгода",
+    "freq.1": "Ежегодно",
+    "error.principalNegative": "Начальная сумма не может быть отрицательной.",
+    "error.rateRange": "Процентная ставка должна быть от 0 до 100.",
+    "error.yearsRange": "Срок в годах должен быть больше 0 и не более 100.",
+    "error.monthlyNegative": "Ежемесячный взнос не может быть отрицательным.",
+    "error.monthlyNaN": "Ежемесячный взнос должен быть числом.",
+    "card.savings": "Ваши накопления",
+    "card.balance": "Ваш баланс",
+    "field.principal": "Начальная сумма",
+    "field.rate": "Процентная ставка в год (%)",
+    "field.years": "Срок в годах",
+    "field.monthly": "Ежемесячный взнос",
+    "field.monthlyHint": "необязательно",
+    "field.frequency": "Проценты начисляются",
+    "result.final": "Итоговая сумма",
+    "result.contributed": "Всего вы внесли",
+    "result.interest": "Начислено процентов",
+    "result.empty": "Введите начальную сумму, ставку и срок.",
+    "schedule.label": "По годам",
+    "schedule.summary": "Баланс по годам",
+    "schedule.year": "Год",
+    "schedule.balance": "Баланс на конец года"
+  }
+}

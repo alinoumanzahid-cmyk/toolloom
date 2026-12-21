@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "대출 금액은 0보다 커야 합니다.",
+    "error.rateRange": "이자율은 0에서 100% 사이여야 합니다.",
+    "error.termRange": "기간은 1개월에서 {years}년 사이여야 합니다.",
+    "error.tooLarge": "금액이 너무 큽니다.",
+    "details.title": "대출 정보",
+    "label.amount": "대출 금액",
+    "label.rate": "연 이자율 (%)",
+    "label.term": "대출 기간",
+    "label.unit": "기간 단위",
+    "unit.years": "년",
+    "unit.months": "개월",
+    "repayment.title": "상환 내역",
+    "monthlyPayment": "월 상환액:",
+    "totalInterest": "총 이자",
+    "totalRepaid": "총 상환액",
+    "estimateNote": "예상치입니다. 실제 금융기관의 금액과 조금 다를 수 있습니다.",
+    "enterPrompt": "금액, 이자율, 기간을 입력하세요.",
+    "schedule.title": "상환 일정",
+    "schedule.yearlyCaption": "연도별 요약",
+    "schedule.monthlyCaption": "월별 상환",
+    "col.year": "연차",
+    "col.month": "월",
+    "col.paid": "납부 누계",
+    "col.payment": "상환액",
+    "col.interest": "이자",
+    "col.principal": "원금",
+    "col.balance": "잔액",
+    "schedule.showAll": "월별 상환 내역 모두 보기 ({n})"
+  }
+}

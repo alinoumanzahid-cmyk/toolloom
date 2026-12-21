@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "दोनों संख्याएँ डालें",
+    "percent": "प्रतिशत (%)",
+    "ofNumber": "इस संख्या का",
+    "number": "संख्या",
+    "direction": "दिशा",
+    "increase": "बढ़ाएँ",
+    "decrease": "घटाएँ",
+    "card.percentOf.title": "Y का X% क्या है?",
+    "card.whatPercent.title": "X, Y का कितना प्रतिशत है?",
+    "card.change.title": "X से Y तक प्रतिशत बदलाव",
+    "card.adjust.title": "किसी संख्या को प्रतिशत से बढ़ाएँ या घटाएँ",
+    "numberX": "संख्या (X)",
+    "totalY": "कुल (Y)",
+    "oldValueX": "पुराना मान (X)",
+    "newValueY": "नया मान (Y)",
+    "error.divideByZero": "शून्य से भाग नहीं दिया जा सकता।",
+    "error.fromZero": "शून्य से हुए बदलाव को प्रतिशत में नहीं दिखाया जा सकता।"
+  }
+}

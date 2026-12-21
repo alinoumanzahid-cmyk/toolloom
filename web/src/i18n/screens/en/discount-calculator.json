@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "Price after discount",
+    "card.find": "Find the discount percent",
+    "field.originalPrice": "Original price",
+    "field.discount": "Discount (%)",
+    "field.extraDiscount": "Extra discount (%)",
+    "field.tax": "Sales tax or VAT (%)",
+    "field.salePrice": "Sale price",
+    "hint.optional": "optional",
+    "error.negative": "The price cannot be negative.",
+    "error.discountRange": "Discounts must be between 0 and 100%.",
+    "error.taxRange": "Tax must be between 0 and 100%.",
+    "error.originalZero": "The original price must be above zero.",
+    "result.salePrice": "Sale price",
+    "result.save": "You save",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "Tax",
+    "result.total": "Total to pay",
+    "prompt.enterPrice": "Enter a price and a discount.",
+    "prompt.enterBoth": "Enter both prices",
+    "found.increase": "Price increase of {value}",
+    "found.off": "{value} off"
+  }
+}

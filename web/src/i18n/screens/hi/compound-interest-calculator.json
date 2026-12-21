@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "हर महीने",
+    "freq.4": "हर तिमाही",
+    "freq.2": "हर छह महीने",
+    "freq.1": "हर साल",
+    "error.principalNegative": "शुरुआती रकम ऋणात्मक नहीं हो सकती।",
+    "error.rateRange": "ब्याज दर 0 से 100 के बीच होनी चाहिए।",
+    "error.yearsRange": "सालों की संख्या 0 से ज़्यादा और 100 से ज़्यादा नहीं होनी चाहिए।",
+    "error.monthlyNegative": "मासिक जमा ऋणात्मक नहीं हो सकता।",
+    "error.monthlyNaN": "मासिक जमा एक संख्या होनी चाहिए।",
+    "card.savings": "आपकी बचत",
+    "card.balance": "आपका बैलेंस",
+    "field.principal": "शुरुआती रकम",
+    "field.rate": "सालाना ब्याज दर (%)",
+    "field.years": "सालों की संख्या",
+    "field.monthly": "मासिक जमा",
+    "field.monthlyHint": "वैकल्पिक",
+    "field.frequency": "ब्याज जुड़ता है",
+    "result.final": "अंतिम बैलेंस",
+    "result.contributed": "आपकी कुल जमा रकम",
+    "result.interest": "कमाया हुआ ब्याज",
+    "result.empty": "शुरुआती रकम, दर और साल डालें।",
+    "schedule.label": "साल दर साल",
+    "schedule.summary": "साल दर साल बैलेंस",
+    "schedule.year": "साल",
+    "schedule.balance": "साल के अंत में बैलेंस"
+  }
+}

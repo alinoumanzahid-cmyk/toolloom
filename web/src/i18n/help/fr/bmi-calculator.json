@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez le système métrique (kg et cm) ou impérial (livres, pieds et pouces).",
+    "Saisissez votre poids et votre taille.",
+    "Lisez votre IMC et sa catégorie.",
+    "Utilisez la plage de poids santé pour voir ce que signifie un IMC de 18,5 à 24,9 pour votre taille."
+  ],
+  "benefits": [
+    "Fonctionne en kilogrammes et centimètres ou en livres, pieds et pouces.",
+    "Affiche la plage de poids correspondant à un IMC normal pour votre taille.",
+    "Utilise les catégories standard de l'Organisation mondiale de la santé pour les adultes.",
+    "Confidentiel : vos mesures ne quittent jamais votre appareil."
+  ],
+  "examples": [
+    "70 kg pour 175 cm donne un IMC de 22,9, ce qui correspond à un poids normal.",
+    "6 ft (72 in) et 200 lb donnent un IMC de 27,1, ce qui correspond à un surpoids."
+  ],
+  "faq": [
+    {
+      "q": "Comment l'IMC est-il calculé ?",
+      "a": "L'IMC est votre poids en kilogrammes divisé par votre taille en mètres au carré. En livres et en pouces, c'est la même formule après conversion en mesures métriques."
+    },
+    {
+      "q": "Quelles sont les catégories d'IMC ?",
+      "a": "Pour les adultes : moins de 18,5, insuffisance pondérale ; de 18,5 à 24,9, poids normal ; de 25 à 29,9, surpoids ; 30 ou plus, obésité."
+    },
+    {
+      "q": "L'IMC est-il précis pour tout le monde ?",
+      "a": "Non. L'IMC ne distingue pas le muscle de la graisse, les sportifs peuvent donc avoir un score élevé. Il ne convient pas non plus de la même façon aux enfants, aux adolescents, aux femmes enceintes ni aux personnes âgées. Considérez-le comme un repère approximatif."
+    },
+    {
+      "q": "Est-ce un avis médical ?",
+      "a": "Non. C'est une calculatrice générale. Parlez de votre santé et de votre poids à un médecin ou à un diététicien."
+    },
+    {
+      "q": "Les catégories diffèrent-elles selon les pays ?",
+      "a": "Les catégories de l'OMS sont utilisées presque partout. Certains pays, dont une partie de l'Asie, suggèrent des seuils plus bas pour le risque pour la santé, demandez donc à votre médecin lesquels s'appliquent à vous."
+    }
+  ]
+}

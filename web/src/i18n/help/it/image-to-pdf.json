@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi le tue immagini. Puoi aggiungerne più di una alla volta.",
+    "Usa le frecce per mettere le pagine nell'ordine che vuoi e rimuovi quelle che non ti servono.",
+    "Scegli il formato della pagina (A4, Letter o adatta all'immagine), l'orientamento e il margine.",
+    "Premi Crea PDF e scaricalo."
+  ],
+  "benefits": [
+    "Unisce molte immagini in un solo PDF, un'immagine per pagina.",
+    "Pagine A4 e US Letter, oppure pagine che corrispondono esattamente a ogni immagine, con margini facoltativi.",
+    "Le foto mantengono la qualità: ogni immagine viene salvata come JPEG di alta qualità dentro il PDF.",
+    "Riservato: il PDF viene creato nel tuo browser e non viene caricato nulla."
+  ],
+  "examples": [
+    "Tre foto scattate con il telefono diventano un PDF A4 di 3 pagine da inviare per email.",
+    "Una foto orizzontale di 1200 per 800 su A4 con un margine di 36 punti viene ridimensionata per stare dentro i margini e centrata."
+  ],
+  "faq": [
+    {
+      "q": "Le mie immagini vengono caricate?",
+      "a": "No. Il PDF viene creato dal tuo browser, quindi le immagini non lasciano mai il tuo dispositivo."
+    },
+    {
+      "q": "Quali formati di pagina sono disponibili?",
+      "a": "A4, US Letter oppure Adatta all'immagine, dove ogni pagina ha la dimensione della sua immagine. Le pagine A4 e Letter si girano automaticamente in orizzontale per le immagini larghe, a meno che tu non scelga un orientamento."
+    },
+    {
+      "q": "La qualità peggiora?",
+      "a": "Le immagini sono salvate come JPEG ad alta qualità (92%). Le foto molto grandi vengono ridotte a un massimo di 4.000 pixel sul lato più lungo, per mantenere il PDF di dimensioni ragionevoli. Le aree trasparenti diventano bianche."
+    },
+    {
+      "q": "Quante immagini posso aggiungere?",
+      "a": "Fino a 50 alla volta, ciascuna fino a 50 MB."
+    },
+    {
+      "q": "Posso cambiare l'ordine delle pagine?",
+      "a": "Sì. Usa le frecce su e giù accanto a ogni immagine."
+    },
+    {
+      "q": "Cos'è un punto?",
+      "a": "Un punto è 1/72 di pollice, l'unità usata dalle pagine PDF. L'A4 misura 595 per 842 punti e il Letter 612 per 792."
+    }
+  ]
+}

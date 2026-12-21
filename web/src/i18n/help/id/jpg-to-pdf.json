@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tambahkan satu foto JPG atau lebih.",
+    "Atur urutannya sesuai keinginan Anda.",
+    "Pilih ukuran halaman, orientasi, dan margin.",
+    "Tekan Buat PDF lalu unduh."
+  ],
+  "benefits": [
+    "Satu PDF dari banyak foto, satu foto per halaman.",
+    "A4, Letter, atau halaman yang pas persis dengan tiap foto.",
+    "Ubah urutan, putar, dan hapus foto sebelum membuat PDF.",
+    "Privat: foto Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "Ubah 6 foto formulir bertanda tangan menjadi satu PDF untuk dikirim lewat email.",
+    "Gabungkan foto kwitansi dari ponsel menjadi satu PDF untuk pengajuan biaya."
+  ],
+  "faq": [
+    {
+      "q": "Apakah kualitasnya berubah?",
+      "a": "Foto ditempatkan di PDF dengan ukuran dan kualitas aslinya, dengan sedikit penghematan ukuran file jika fotonya sangat besar."
+    },
+    {
+      "q": "Bisakah saya menambahkan gambar PNG juga?",
+      "a": "Halaman ini menerima file JPG. Alat Gambar ke PDF menerima JPG, PNG, dan WebP."
+    },
+    {
+      "q": "Berapa banyak foto yang bisa saya tambahkan?",
+      "a": "Hingga 50 sekaligus, masing-masing hingga 50 MB."
+    },
+    {
+      "q": "Bisakah saya memilih ukuran halaman?",
+      "a": "Bisa. Pilih A4, Letter, atau sesuaikan halaman dengan foto."
+    },
+    {
+      "q": "Apakah gratis dan privat?",
+      "a": "Ya. Foto Anda diproses di browser dan tidak pernah diunggah."
+    }
+  ]
+}

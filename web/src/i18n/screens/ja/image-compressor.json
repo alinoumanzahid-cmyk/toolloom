@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "画像圧縮",
+    "quality": "画質：{value}",
+    "qualityAria": "圧縮の画質",
+    "outputFormat": "出力形式",
+    "format.original": "元の形式を維持",
+    "format.webp": "WebP（最小サイズ）",
+    "format.jpeg": "JPG",
+    "images.other": "{n}枚の画像",
+    "summary.saved": "{original} → {result}（{percent}%削減）",
+    "downloadAll": "すべてダウンロード（ZIP）",
+    "clearAll": "すべてクリア",
+    "stat.original": "元のサイズ：{value}",
+    "stat.compressed": "圧縮後：{value}",
+    "stat.saved": "{percent}%削減",
+    "note.pngLossless": "PNGは可逆圧縮のため、画質の設定は反映されません。小さくするにはWebPまたはJPGを選んでください。元の画像を保持しました。",
+    "note.alreadyOptimized": "この画像はすでに十分に最適化されています。元の画像を保持しました。",
+    "note.fellBack": "お使いのブラウザでは選択した形式で保存できないため、PNGを使用しました。"
+  }
+}

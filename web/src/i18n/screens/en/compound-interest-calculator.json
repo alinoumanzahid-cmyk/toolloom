@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "Monthly",
+    "freq.4": "Quarterly",
+    "freq.2": "Half-yearly",
+    "freq.1": "Yearly",
+    "error.principalNegative": "The starting amount cannot be negative.",
+    "error.rateRange": "The interest rate must be between 0 and 100.",
+    "error.yearsRange": "The number of years must be above 0 and no more than 100.",
+    "error.monthlyNegative": "The monthly deposit cannot be negative.",
+    "error.monthlyNaN": "The monthly deposit must be a number.",
+    "card.savings": "Your savings",
+    "card.balance": "Your balance",
+    "field.principal": "Starting amount",
+    "field.rate": "Interest rate per year (%)",
+    "field.years": "Number of years",
+    "field.monthly": "Monthly deposit",
+    "field.monthlyHint": "optional",
+    "field.frequency": "Interest is added",
+    "result.final": "Final balance",
+    "result.contributed": "Total you put in",
+    "result.interest": "Interest earned",
+    "result.empty": "Enter the starting amount, rate and years.",
+    "schedule.label": "Year by year",
+    "schedule.summary": "Year-by-year balance",
+    "schedule.year": "Year",
+    "schedule.balance": "Balance at end of year"
+  }
+}

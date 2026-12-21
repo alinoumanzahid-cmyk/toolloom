@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi una o più immagini JPG, PNG o WebP trascinandole o cliccando sull'area di caricamento.",
+    "Scegli il formato in cui convertire: JPG, PNG o WebP.",
+    "Per JPG e WebP, muovi il cursore della qualità. Una qualità più alta mantiene più dettagli e dà un file più grande.",
+    "Controlla le anteprime e le nuove dimensioni dei file, poi scarica ogni immagine oppure tutte in un file ZIP."
+  ],
+  "benefits": [
+    "Riservato: le tue immagini vengono convertite sul tuo dispositivo e non vengono mai caricate.",
+    "Utile per le esigenze più comuni, come da WebP a JPG per le app che non supportano WebP, o da PNG a JPG per risparmiare spazio.",
+    "Conversione di più file insieme con un unico download ZIP.",
+    "Le dimensioni in pixel restano esattamente uguali all'originale."
+  ],
+  "examples": [
+    "Converti un'immagine WebP salvata da un sito in un JPG che qualsiasi app può aprire.",
+    "Converti un grande screenshot PNG in WebP e dimezza e più il peso del file."
+  ],
+  "faq": [
+    {
+      "q": "Le mie immagini vengono caricate su un server?",
+      "a": "No. La conversione avviene nel tuo browser. Le immagini non lasciano mai il tuo dispositivo."
+    },
+    {
+      "q": "Cosa succede agli sfondi trasparenti?",
+      "a": "PNG e WebP possono essere trasparenti, il JPG no. Quando converti in JPG, le aree trasparenti diventano bianche."
+    },
+    {
+      "q": "Quale formato devo scegliere?",
+      "a": "Usa il JPG per le foto che devono funzionare ovunque, il PNG per grafiche, loghi e screenshot che richiedono bordi nitidi o trasparenza, e il WebP per i file più leggeri sui siti moderni."
+    },
+    {
+      "q": "La conversione cambia la dimensione dell'immagine in pixel?",
+      "a": "No. Larghezza e altezza restano uguali. Usa il Ridimensionatore di immagini per cambiare le dimensioni."
+    },
+    {
+      "q": "Perché il mio PNG è più grande del JPG originale?",
+      "a": "Il PNG è senza perdita di qualità, quindi memorizza ogni pixel esattamente. Le foto convertite da JPG a PNG di solito diventano più grandi, senza guadagnare qualità."
+    },
+    {
+      "q": "Posso convertire file GIF, HEIC o SVG?",
+      "a": "Per ora no. Il convertitore supporta JPG, JPEG, PNG e WebP."
+    }
+  ]
+}

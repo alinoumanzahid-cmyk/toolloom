@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "Groß-/Kleinschreibung ändern",
+    "yourText": "Ihr Text",
+    "placeholder.input": "Text hier eingeben oder einfügen…",
+    "caseStyle": "Schreibweise",
+    "result": "Ergebnis",
+    "placeholder.output": "Der umgewandelte Text erscheint hier.",
+    "mode.upper": "GROSSBUCHSTABEN",
+    "mode.lower": "kleinbuchstaben",
+    "mode.title": "Titel-Schreibweise",
+    "mode.capitalize": "Jedes Wort Großschreiben",
+    "mode.sentence": "Satzanfang groß"
+  }
+}

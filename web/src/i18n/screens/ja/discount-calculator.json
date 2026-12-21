@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "割引後の価格",
+    "card.find": "割引率を求める",
+    "field.originalPrice": "元の価格",
+    "field.discount": "割引率（%）",
+    "field.extraDiscount": "追加の割引率（%）",
+    "field.tax": "消費税・VAT（%）",
+    "field.salePrice": "セール価格",
+    "hint.optional": "任意",
+    "error.negative": "価格はマイナスにできません。",
+    "error.discountRange": "割引率は0～100%の間で入力してください。",
+    "error.taxRange": "税率は0～100%の間で入力してください。",
+    "error.originalZero": "元の価格は0より大きい値にしてください。",
+    "result.salePrice": "セール価格",
+    "result.save": "割引額",
+    "result.saveValue": "{amount}（{percent}%）",
+    "result.tax": "税額",
+    "result.total": "お支払い合計",
+    "prompt.enterPrice": "価格と割引率を入力してください。",
+    "prompt.enterBoth": "両方の価格を入力してください",
+    "found.increase": "{value}の値上がり",
+    "found.off": "{value}オフ"
+  }
+}

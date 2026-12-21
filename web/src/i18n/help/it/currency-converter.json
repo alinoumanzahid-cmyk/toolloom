@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Inserisci l'importo che vuoi convertire.",
+    "Scegli la valuta che hai e quella che vuoi ottenere.",
+    "Leggi l'importo convertito e il tasso di cambio.",
+    "Usa il pulsante di inversione per convertire nel senso opposto."
+  ],
+  "benefits": [
+    "Più di 160 valute, tra cui dollaro USA, euro, sterlina, rupia pakistana, rupia indiana, dirham degli Emirati, riyal saudita e yen.",
+    "I tassi vengono aggiornati una volta al giorno e la pagina mostra quando sono stati aggiornati l'ultima volta.",
+    "I tuoi importi non vengono mai inviati da nessuna parte. Viene scaricata solo la tabella dei tassi, poi salvata sul tuo dispositivo per qualche ora.",
+    "Immediato: il convertitore funziona mentre scrivi."
+  ],
+  "examples": [
+    "100 dollari USA a un tasso di 276,80 sono circa 27.680 rupie pakistane.",
+    "1 euro vale circa 0,85 sterline quando il tasso è 0,85."
+  ],
+  "faq": [
+    {
+      "q": "Ogni quanto vengono aggiornati i tassi?",
+      "a": "I tassi vengono aggiornati una volta al giorno. La pagina mostra l'ora dell'ultimo aggiornamento. Non sono tassi di mercato in tempo reale, quindi possono differire da quelli offerti da una banca o da un cambiavalute."
+    },
+    {
+      "q": "Posso usare questi tassi per un'operazione reale?",
+      "a": "No. Sono tassi di riferimento medi di mercato, solo a scopo informativo. Banche, società di carte e cambiavalute aggiungono commissioni e usano i propri tassi."
+    },
+    {
+      "q": "Da dove arrivano i tassi?",
+      "a": "Da ExchangeRate-API, un servizio di dati sulle valute. La pagina rimanda a loro come richiesto dai loro termini."
+    },
+    {
+      "q": "Quali dati lasciano il mio dispositivo?",
+      "a": "Solo una richiesta della tabella dei tassi, come avviene con qualsiasi visita a un sito. Questa richiesta rivela il tuo indirizzo IP a ExchangeRate-API. Gli importi e le valute che scegli non vengono mai inviati."
+    },
+    {
+      "q": "Perché dice che non è stato possibile caricare i tassi?",
+      "a": "Il servizio dei tassi potrebbe non essere raggiungibile oppure potresti essere offline. Se hai usato il convertitore di recente, vengono usati i tassi salvati dalla tua ultima visita, e la cosa è indicata chiaramente."
+    },
+    {
+      "q": "Funziona offline?",
+      "a": "Solo con i tassi salvati da una visita recente. Restano sul tuo dispositivo per sei ore prima che la pagina provi a scaricarne di nuovi."
+    }
+  ]
+}

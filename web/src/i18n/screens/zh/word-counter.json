@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "字数统计",
+    "textLabel": "你的文本",
+    "placeholder": "在此输入或粘贴文本…",
+    "stat.words": "词数",
+    "stat.characters": "字符数",
+    "stat.charactersNoSpaces": "字符数（不含空格）",
+    "stat.sentences": "句数",
+    "stat.paragraphs": "段落数",
+    "stat.readingTime": "阅读时间",
+    "stat.speakingTime": "朗读时间"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "Penggabung PDF",
+    "filesInOrder": "File berurutan",
+    "pageCount.other": "{n} halaman",
+    "moveUp": "Pindahkan {name} ke atas",
+    "moveDown": "Pindahkan {name} ke bawah",
+    "removeNamed": "Hapus {name}",
+    "total.oneFileOnePage": "{files} file, total {pages} halaman. Tambahkan setidaknya satu file lagi untuk digabung.",
+    "total.oneFileManyPages": "{files} file, total {pages} halaman. Tambahkan setidaknya satu file lagi untuk digabung.",
+    "total.manyFilesOnePage": "{files} file, total {pages} halaman.",
+    "total.manyFilesManyPages": "{files} file, total {pages} halaman.",
+    "merging": "Menggabungkan…",
+    "merge": "Gabungkan PDF",
+    "clearAll": "Bersihkan semua",
+    "result": "{files} file digabung menjadi satu PDF {pages} halaman ({size}).",
+    "error.tooMany": "Hanya {max} file sekaligus. {name} dilewati.",
+    "error.unreadable": "{name} tidak dapat dibaca.",
+    "error.mergeFailed": "PDF tidak dapat digabungkan."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Escribe o pega tu texto en el cuadro de entrada.",
+    "Elige un estilo, como Formato de Título o snake_case.",
+    "El texto convertido aparece al instante en el cuadro de resultado.",
+    "Pulsa Copiar para copiarlo o Borrar para empezar de nuevo."
+  ],
+  "benefits": [
+    "Diez estilos en un solo lugar, desde MAYÚSCULAS simples hasta camelCase, PascalCase, snake_case y kebab-case.",
+    "El Formato de Título deja en minúscula las palabras pequeñas como de, la y y, como hacen la mayoría de las guías de estilo.",
+    "Ideal para corregir texto escrito con el bloqueo de mayúsculas activado, ordenar títulos o nombrar variables y URL.",
+    "Privado e instantáneo: tu texto nunca sale de tu navegador."
+  ],
+  "examples": [
+    "guerra y paz se convierte en Guerra y Paz en Formato de Título.",
+    "Hello World example se convierte en helloWorldExample en camelCase y en hello_world_example en snake_case."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre Formato de Título y Cada Palabra En Mayúscula?",
+      "a": "El Formato de Título deja en minúscula las palabras pequeñas como a, de, la y y, a menos que estén al principio o al final del texto. Cada Palabra En Mayúscula pone en mayúscula todas las palabras."
+    },
+    {
+      "q": "¿Cómo funciona el Formato de oración?",
+      "a": "Pone todo en minúscula y luego pone en mayúscula la primera letra del texto y la de cada oración después de un punto, un signo de interrogación o un signo de exclamación."
+    },
+    {
+      "q": "¿Qué son camelCase, PascalCase, snake_case y kebab-case?",
+      "a": "Son estilos de nombres usados en programación. camelCase une las palabras con cada palabra posterior en mayúscula, PascalCase pone en mayúscula todas las palabras, snake_case usa guiones bajos y kebab-case usa guiones."
+    },
+    {
+      "q": "¿Separa palabras que ya están unidas, como helloWorld?",
+      "a": "Sí. Los estilos de programación detectan los límites de las palabras en las letras mayúsculas, los espacios, los guiones y los guiones bajos."
+    },
+    {
+      "q": "¿Cambiará mi puntuación?",
+      "a": "Los estilos de mayúsculas, minúsculas, título y oración conservan tu puntuación. Los estilos de programación quitan la puntuación y los espacios y unen las palabras."
+    },
+    {
+      "q": "¿Mi texto se guarda o se envía a algún sitio?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

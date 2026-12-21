@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "你的出生日期",
+    "birthLabel": "出生日期",
+    "ageAtLabel": "计算截至",
+    "ageAtHint": "（留空表示今天）",
+    "error.order": "出生日期必须早于“计算截至”的日期。",
+    "error.invalid": "请输入有效的日期。",
+    "ageCardTitle": "你的年龄",
+    "result": "{years} 岁 {months} 个月 {days} 天",
+    "totalMonths": "总月数：{n}",
+    "totalWeeks": "总周数：{n}",
+    "totalDays": "总天数：{n}",
+    "birthdayToday": "今天是生日！即将满 {turning} 岁。",
+    "nextBirthdayOne": "下一个生日：{date}，满 {turning} 岁，还有 {n} 天。",
+    "nextBirthdayOther": "下一个生日：{date}，满 {turning} 岁，还有 {n} 天。",
+    "empty": "输入出生日期即可查看结果。"
+  }
+}

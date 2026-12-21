@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "Mensile",
+    "freq.4": "Trimestrale",
+    "freq.2": "Semestrale",
+    "freq.1": "Annuale",
+    "error.principalNegative": "L'importo iniziale non può essere negativo.",
+    "error.rateRange": "Il tasso di interesse deve essere compreso tra 0 e 100.",
+    "error.yearsRange": "Il numero di anni deve essere maggiore di 0 e non superiore a 100.",
+    "error.monthlyNegative": "Il versamento mensile non può essere negativo.",
+    "error.monthlyNaN": "Il versamento mensile deve essere un numero.",
+    "card.savings": "I tuoi risparmi",
+    "card.balance": "Il tuo saldo",
+    "field.principal": "Importo iniziale",
+    "field.rate": "Tasso di interesse annuo (%)",
+    "field.years": "Numero di anni",
+    "field.monthly": "Versamento mensile",
+    "field.monthlyHint": "facoltativo",
+    "field.frequency": "Gli interessi vengono aggiunti",
+    "result.final": "Saldo finale",
+    "result.contributed": "Totale versato",
+    "result.interest": "Interessi maturati",
+    "result.empty": "Inserisci importo iniziale, tasso e anni.",
+    "schedule.label": "Anno per anno",
+    "schedule.summary": "Saldo anno per anno",
+    "schedule.year": "Anno",
+    "schedule.balance": "Saldo a fine anno"
+  }
+}

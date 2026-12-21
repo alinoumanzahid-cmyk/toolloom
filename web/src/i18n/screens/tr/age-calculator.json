@@ -1,0 +1,17 @@
+{"strings":{
+"birthCardTitle":"Doğum tarihiniz",
+"birthLabel":"Doğum tarihi",
+"ageAtLabel":"Yaş hesaplanacak tarih",
+"ageAtHint":"(bugün için boş bırakın)",
+"error.order":"Doğum tarihi, “Yaş hesaplanacak tarih”ten önce olmalıdır.",
+"error.invalid":"Lütfen geçerli bir tarih girin.",
+"ageCardTitle":"Yaşınız",
+"result":"{years} yıl, {months} ay, {days} gün",
+"totalMonths":"Toplam ay: {n}",
+"totalWeeks":"Toplam hafta: {n}",
+"totalDays":"Toplam gün: {n}",
+"birthdayToday":"Bugün doğum günü! {turning} yaşına giriyor.",
+"nextBirthdayOne":"Sonraki doğum günü: {date}, {turning} yaşına girilecek, {n} gün sonra.",
+"nextBirthdayOther":"Sonraki doğum günü: {date}, {turning} yaşına girilecek, {n} gün sonra.",
+"empty":"Sonucu görmek için doğum tarihini girin."
+}}

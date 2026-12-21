@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Introduce el precio original y el porcentaje de descuento.",
+    "Si quieres, añade un segundo descuento, por ejemplo un cupón adicional, y un porcentaje de impuesto sobre ventas o IVA.",
+    "Consulta el precio de oferta, el ahorro, el impuesto y el total final.",
+    "Para comparar dos precios, usa la segunda calculadora: introduce el precio original y el de oferta para obtener el porcentaje de descuento."
+  ],
+  "benefits": [
+    "Muestra el precio final, el ahorro y el descuento efectivo de una sola vez.",
+    "Combina dos descuentos correctamente: el segundo porcentaje se aplica al precio ya rebajado.",
+    "Añade el impuesto sobre ventas o el IVA después del descuento, como hacen la mayoría de las tiendas.",
+    "Funciona con cualquier moneda, y nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "Un artículo de 200 con 25% de descuento cuesta 150 y ahorras 50.",
+    "Un artículo de 200 con 25% de descuento y un cupón adicional del 10% cuesta 135. Eso es un 32.5% de descuento en total, no 35%.",
+    "Un abrigo rebajado de 80 a 60 tiene un descuento del 25%."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo calculo un descuento?",
+      "a": "Multiplica el precio por el porcentaje de descuento y divide entre 100 para obtener el ahorro, y luego réstalo al precio. Con 25% de descuento sobre 200, el ahorro es 50 y el nuevo precio es 150."
+    },
+    {
+      "q": "¿Por qué 20% de descuento más 10% de descuento no es 30%?",
+      "a": "El segundo descuento se aplica al precio rebajado, no al original. 20% y luego 10% sobre 100 da 100 x 0.8 x 0.9 = 72, que es un 28% de descuento."
+    },
+    {
+      "q": "¿El impuesto se suma antes o después del descuento?",
+      "a": "En la mayoría de los lugares el impuesto se cobra sobre el precio con descuento. La calculadora aplica el porcentaje de impuesto después del descuento."
+    },
+    {
+      "q": "¿Cómo encuentro el porcentaje de descuento a partir de dos precios?",
+      "a": "Resta el precio de oferta al original, divide entre el original y multiplica por 100. La segunda calculadora lo hace por ti."
+    },
+    {
+      "q": "¿Qué pasa si el precio de oferta es mayor que el original?",
+      "a": "El resultado muestra un descuento negativo, lo que significa que el precio subió."
+    },
+    {
+      "q": "¿Cómo se redondean los importes?",
+      "a": "El dinero se redondea a dos decimales en cada paso, para que los números en pantalla cuadren."
+    }
+  ]
+}

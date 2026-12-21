@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Elige la calculadora que corresponda a tu pregunta, como ¿Cuánto es el X% de Y?",
+    "Escribe tus dos números. La respuesta aparece de inmediato.",
+    "Cambia un número para probar otro caso. Los decimales son válidos.",
+    "Usa la calculadora de variación porcentual para comparar un valor anterior con uno nuevo."
+  ],
+  "benefits": [
+    "Cuatro calculadoras en una sola página: porcentaje de un número, qué porcentaje es, variación porcentual, y aumento o disminución.",
+    "Resultados al instante, sin botón que pulsar.",
+    "Admite decimales y valores negativos, y te avisa cuando un cálculo no es posible, como dividir entre cero.",
+    "Privada y gratuita, sin registro."
+  ],
+  "examples": [
+    "¿Cuánto es el 15% de 200? La respuesta es 30, útil para propinas y descuentos.",
+    "Un precio sube de 80 a 100. Eso es un aumento del 25%.",
+    "Quita el 20% a un precio de 150: disminuye 150 en un 20% y obtienes 120."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo calculo el porcentaje de un número?",
+      "a": "Multiplica el número por el porcentaje y divide entre 100. Por ejemplo, el 15% de 200 es 200 x 15 / 100 = 30."
+    },
+    {
+      "q": "¿Cómo calculo la variación porcentual?",
+      "a": "Resta el valor anterior al valor nuevo, divide entre el valor anterior y multiplica por 100. Un resultado positivo es un aumento y uno negativo es una disminución."
+    },
+    {
+      "q": "¿Por qué no se puede calcular la variación porcentual a partir de cero?",
+      "a": "La fórmula divide entre el valor inicial, y dividir entre cero no tiene respuesta. Cualquier cambio a partir de cero no está definido como porcentaje."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre porcentaje y puntos porcentuales?",
+      "a": "Si una tasa pasa del 10% al 15%, subió 5 puntos porcentuales, lo que es un aumento del 50% en la tasa."
+    },
+    {
+      "q": "¿Cómo descuento un porcentaje a un precio?",
+      "a": "Usa la calculadora de disminución: introduce el precio y el porcentaje de descuento. El resultado es el precio con el descuento aplicado."
+    },
+    {
+      "q": "¿Cuántos decimales se muestran?",
+      "a": "Los resultados se redondean a un máximo de 4 decimales."
+    }
+  ]
+}

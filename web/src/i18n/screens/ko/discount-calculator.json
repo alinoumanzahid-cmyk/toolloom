@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "할인 후 가격",
+    "card.find": "할인율 구하기",
+    "field.originalPrice": "정가",
+    "field.discount": "할인율 (%)",
+    "field.extraDiscount": "추가 할인율 (%)",
+    "field.tax": "판매세 또는 부가세 (%)",
+    "field.salePrice": "할인가",
+    "hint.optional": "선택 사항",
+    "error.negative": "가격은 음수일 수 없습니다.",
+    "error.discountRange": "할인율은 0에서 100% 사이여야 합니다.",
+    "error.taxRange": "세율은 0에서 100% 사이여야 합니다.",
+    "error.originalZero": "정가는 0보다 커야 합니다.",
+    "result.salePrice": "할인가",
+    "result.save": "절약 금액",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "세금",
+    "result.total": "최종 결제 금액",
+    "prompt.enterPrice": "가격과 할인율을 입력하세요.",
+    "prompt.enterBoth": "두 가격을 모두 입력하세요",
+    "found.increase": "{value} 인상",
+    "found.off": "{value} 할인"
+  }
+}

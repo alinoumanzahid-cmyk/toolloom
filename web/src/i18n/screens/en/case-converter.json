@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "Case converter",
+    "yourText": "Your text",
+    "placeholder.input": "Type or paste your text here…",
+    "caseStyle": "Case style",
+    "result": "Result",
+    "placeholder.output": "The converted text appears here.",
+    "mode.upper": "UPPER CASE",
+    "mode.lower": "lower case",
+    "mode.title": "Title Case",
+    "mode.capitalize": "Capitalize Each Word",
+    "mode.sentence": "Sentence case"
+  }
+}

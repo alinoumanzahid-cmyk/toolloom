@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi i file PDF che vuoi unire. Puoi aggiungerne più di uno alla volta.",
+    "Usa le frecce per metterli nell'ordine che preferisci.",
+    "Premi Unisci PDF.",
+    "Scarica il PDF unito."
+  ],
+  "benefits": [
+    "Unisci fino a 20 PDF da 50 MB ciascuno, senza limiti di pagine oltre alla memoria del tuo dispositivo.",
+    "Il testo resta nitido, perché le pagine vengono copiate e non trasformate in immagini.",
+    "Mostra il numero di pagine di ogni file e del risultato.",
+    "Riservato: i tuoi documenti non lasciano mai il tuo dispositivo, cosa importante per contratti, fatture e documenti d'identità."
+  ],
+  "examples": [
+    "Una fattura di 2 pagine e una ricevuta di 1 pagina diventano un unico PDF di 3 pagine.",
+    "I capitoli salvati come PDF separati si possono unire in un solo libro, nell'ordine giusto."
+  ],
+  "faq": [
+    {
+      "q": "I miei PDF vengono caricati?",
+      "a": "No. L'unione avviene nel tuo browser, quindi i file restano sul tuo dispositivo."
+    },
+    {
+      "q": "Unire i file riduce la qualità?",
+      "a": "No. Le pagine vengono copiate così come sono, quindi testo e immagini mantengono la qualità. La dimensione del file è circa la somma degli originali."
+    },
+    {
+      "q": "E i PDF protetti da password?",
+      "a": "Non si possono unire qui. Prima rimuovi la password nell'app con cui li hai protetti."
+    },
+    {
+      "q": "Segnalibri, campi modulo e link vengono mantenuti?",
+      "a": "Il contenuto delle pagine, testo e immagini, viene mantenuto. Segnalibri, campi modulo e link ad altre pagine potrebbero non essere riportati nel file unito."
+    },
+    {
+      "q": "C'è un limite di pagine o di file?",
+      "a": "Fino a 20 file da 50 MB ciascuno. I documenti molto grandi possono essere lenti sui telefoni meno recenti."
+    },
+    {
+      "q": "Posso cambiare l'ordine dopo?",
+      "a": "Sì, prima di unire. Usa le frecce su e giù accanto a ogni file."
+    }
+  ]
+}

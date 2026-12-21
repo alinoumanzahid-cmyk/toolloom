@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "label": "Gambar ke PDF",
+    "jpg.dropTitle": "Seret dan lepas foto JPG di sini",
+    "jpg.dropHint": "JPG atau JPEG, maksimal 50 MB per file",
+    "jpg.dropButton": "Pilih foto JPG",
+    "error.unreadable": "{name} tidak dapat dibaca.",
+    "error.createFailed": "PDF tidak dapat dibuat.",
+    "result": "PDF {n} halaman berhasil dibuat ({size}).",
+    "pagesInOrder": "Halaman berurutan",
+    "moveUp": "Pindahkan {name} ke atas",
+    "moveDown": "Pindahkan {name} ke bawah",
+    "pageSize": "Ukuran halaman",
+    "size.a4": "A4",
+    "size.letter": "US Letter",
+    "size.fit": "Sesuai gambar",
+    "orientation": "Orientasi",
+    "orientation.auto": "Otomatis",
+    "orientation.portrait": "Potret",
+    "orientation.landscape": "Lanskap",
+    "margin": "Margin",
+    "margin.none": "Tanpa",
+    "margin.small": "Kecil",
+    "margin.large": "Besar",
+    "creating": "Membuat…",
+    "create.other": "Buat PDF ({n} halaman)",
+    "clearAll": "Bersihkan semua"
+  }
+}

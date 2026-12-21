@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie ein oder mehrere HEIC- oder HEIF-Fotos hinzu. Das erste kann ein paar Sekunden dauern, während der Konverter geladen wird.",
+    "Wählen Sie JPG oder PNG. Stellen Sie bei JPG die Qualität ein (90 % sind ein guter Kompromiss).",
+    "Warten Sie, bis die Umwandlung auf Ihrem Gerät abgeschlossen ist.",
+    "Laden Sie jedes Foto einzeln oder alle als ZIP herunter."
+  ],
+  "benefits": [
+    "Macht aus iPhone-Fotos JPG-Dateien, die unter Windows, Android und auf jeder Website geöffnet werden können.",
+    "Wandelt viele Fotos auf einmal um und lädt sie als ZIP herunter.",
+    "Funktioniert in Chrome, Edge, Firefox und Safari, weil die Dekodierung von der Seite selbst übernommen wird.",
+    "Privat: Ihre Fotos verlassen Ihr Gerät nie."
+  ],
+  "examples": [
+    "IMG_1234.HEIC von einem iPhone wird zu IMG_1234.jpg, bereit zum Versenden per E-Mail oder zum Hochladen.",
+    "Wandeln Sie einen ganzen Urlaubsordner mit HEIC-Fotos in JPG um und laden Sie ein einziges ZIP herunter."
+  ],
+  "faq": [
+    {
+      "q": "Was ist eine HEIC-Datei?",
+      "a": "HEIC ist das Fotoformat, das iPhones und einige Android-Handys standardmäßig verwenden. Es ergibt bei gleicher Qualität kleinere Dateien als JPG, aber viele Programme, Websites und ältere Computer können es nicht öffnen."
+    },
+    {
+      "q": "Verliere ich Qualität?",
+      "a": "Bei 90 % Qualität sieht ein JPG bei normaler Ansicht fast identisch mit dem Original aus, und die Datei ist oft größer als die HEIC. Wählen Sie PNG für keinen weiteren Verlust, mit einer viel größeren Datei."
+    },
+    {
+      "q": "Werden meine Fotos hochgeladen?",
+      "a": "Nein. Beim ersten Hinzufügen eines Fotos wird ein kleiner Decoder in Ihren Browser geladen, und Ihre Fotos werden dort umgewandelt. Sie werden nie an einen Server gesendet."
+    },
+    {
+      "q": "Warum dauert das erste Foto länger?",
+      "a": "Der Konverter, etwa 2 MB groß, wird erst heruntergeladen, wenn Sie Ihr erstes HEIC-Foto hinzufügen. Danach wird er von Ihrem Browser gespeichert, und die Umwandlungen gehen schnell."
+    },
+    {
+      "q": "Bleiben die Fotoinformationen erhalten?",
+      "a": "Das Bild bleibt erhalten. Zusätzliche Informationen wie Standort, Datum und Kameradetails werden nicht in die neue Datei übernommen, was auch für den Datenschutz besser ist."
+    },
+    {
+      "q": "Was ist mit Live Photos und Serienbildern?",
+      "a": "Nur das Hauptfoto wird umgewandelt. Das kurze Video eines Live Photos ist nicht enthalten."
+    }
+  ]
+}

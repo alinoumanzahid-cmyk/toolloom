@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Wortzähler",
+    "textLabel": "Ihr Text",
+    "placeholder": "Text hier eingeben oder einfügen…",
+    "stat.words": "Wörter",
+    "stat.characters": "Zeichen",
+    "stat.charactersNoSpaces": "Zeichen (ohne Leerzeichen)",
+    "stat.sentences": "Sätze",
+    "stat.paragraphs": "Absätze",
+    "stat.readingTime": "Lesezeit",
+    "stat.speakingTime": "Sprechzeit"
+  }
+}

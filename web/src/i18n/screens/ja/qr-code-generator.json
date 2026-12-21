@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "QRコードの内容",
+    "textLabel": "テキストまたはリンク",
+    "eccLabel": "誤り訂正レベル",
+    "ecc.L": "低（7%）",
+    "ecc.M": "中（15%）",
+    "ecc.Q": "やや高（25%）",
+    "ecc.H": "高（30%）",
+    "sizeLabel": "サイズ：",
+    "sizeValue": "{size} px",
+    "sizeAria": "画像サイズ",
+    "marginLabel": "余白：",
+    "marginValue": "{margin}モジュール",
+    "marginAria": "余白",
+    "codeColour": "コードの色",
+    "bgColour": "背景色",
+    "warn.similar": "色が近すぎるため、コードを読み取れない可能性があります。明るい背景に暗い色のコードを使ってください。",
+    "warn.darker": "多くのリーダーは、明るい背景の上の暗いコードを想定しています。スマートフォンで試してみてください。",
+    "resultTitle": "QRコード",
+    "qrAria": "あなたのQRコード",
+    "info": "バージョン{version}（{modules} × {modules}モジュール）",
+    "downloadPng": "PNGをダウンロード",
+    "downloadSvg": "SVGをダウンロード",
+    "error.image": "画像を作成できませんでした。",
+    "error.generic": "問題が発生しました。"
+  }
+}

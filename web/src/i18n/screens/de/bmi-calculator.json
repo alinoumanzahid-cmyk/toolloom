@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "Das Gewicht muss größer als null sein.",
+    "error.heightZero": "Die Größe muss größer als null sein.",
+    "error.implausible": "Bitte prüfen Sie die Zahlen: Sie wirken für einen Menschen zu groß oder zu klein.",
+    "range.metric": "{min} bis {max} kg",
+    "range.imperial": "{min} bis {max} lb",
+    "card.measurements": "Ihre Angaben",
+    "units.label": "Einheiten",
+    "units.metric": "Metrisch (kg, cm)",
+    "units.imperial": "Imperial (lb, ft, in)",
+    "field.weightKg": "Gewicht (kg)",
+    "field.heightCm": "Größe (cm)",
+    "field.weightLb": "Gewicht (lb)",
+    "field.heightFt": "Größe (ft)",
+    "field.heightIn": "Größe (in)",
+    "card.bmi": "Ihr BMI",
+    "result.bmi": "BMI",
+    "result.category": "Kategorie",
+    "result.range": "Normalgewichtsbereich für Ihre Größe",
+    "category.underweight": "Untergewicht",
+    "category.normal": "Normalgewicht",
+    "category.overweight": "Übergewicht",
+    "category.obese": "Adipositas",
+    "note": "Für Erwachsene ab 20 Jahren. Der BMI ist nur ein grober Richtwert, keine Diagnose.",
+    "empty": "Geben Sie Ihr Gewicht und Ihre Größe ein."
+  }
+}

@@ -1,0 +1,20 @@
+{"strings":{
+"ariaLabel":"Görsel sıkıştırıcı",
+"quality":"Kalite: {value}",
+"qualityAria":"Sıkıştırma kalitesi",
+"outputFormat":"Çıktı biçimi",
+"format.original":"Orijinal biçimi koru",
+"format.webp":"WebP (en küçük)",
+"format.jpeg":"JPG",
+"images.one":"{n} görsel",
+"images.other":"{n} görsel",
+"summary.saved":"{original} → {result} (%{percent} kazanç)",
+"downloadAll":"Tümünü indir (ZIP)",
+"clearAll":"Tümünü temizle",
+"stat.original":"Orijinal: {value}",
+"stat.compressed":"Sıkıştırılmış: {value}",
+"stat.saved":"%{percent} kazanç",
+"note.pngLossless":"PNG kayıpsız olduğu için kalite ayarı geçerli değildir. Küçültmek için WebP veya JPG seçin. Orijinal korundu.",
+"note.alreadyOptimized":"Bu görsel zaten iyi optimize edilmiş. Orijinal korundu.",
+"note.fellBack":"Tarayıcınız seçilen biçimi kaydedemiyor, bu yüzden PNG kullanıldı."
+}}

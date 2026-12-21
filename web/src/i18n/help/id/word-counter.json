@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ketik atau tempel teks Anda ke dalam kotak.",
+    "Lihat hitungan diperbarui seketika saat Anda mengedit.",
+    "Periksa karakter dengan dan tanpa spasi jika ada batas yang harus dipenuhi.",
+    "Gunakan waktu baca dan waktu bicara untuk merencanakan artikel, pidato, atau naskah video. Tekan Bersihkan untuk mulai dari awal."
+  ],
+  "benefits": [
+    "Hitungan instan untuk kata, karakter, kalimat, dan paragraf.",
+    "Karakter dihitung dengan dan tanpa spasi, berguna untuk formulir dan postingan media sosial.",
+    "Perkiraan waktu baca dan waktu bicara.",
+    "Teks Anda tidak pernah dikirim ke mana pun, jadi aman untuk draf dan catatan pribadi."
+  ],
+  "examples": [
+    "Pastikan esai tidak melebihi batas 500 kata.",
+    "Pastikan postingan tidak melebihi batas karakter sebelum Anda menerbitkannya."
+  ],
+  "faq": [
+    {
+      "q": "Apakah teks saya disimpan atau dikirim ke server?",
+      "a": "Tidak. Penghitungan berjalan di browser Anda dan teks hilang saat Anda menutup halaman."
+    },
+    {
+      "q": "Bagaimana kata dihitung?",
+      "a": "Kata adalah kelompok karakter yang dipisahkan oleh spasi, tab, atau baris baru. Kata bertanda hubung seperti well-known dihitung sebagai satu kata."
+    },
+    {
+      "q": "Apakah emoji dihitung sebagai satu karakter?",
+      "a": "Ya. Setiap emoji dihitung sebagai satu karakter, meskipun beberapa sistem menghitungnya sebagai dua."
+    },
+    {
+      "q": "Bagaimana waktu baca diperkirakan?",
+      "a": "Waktu baca mengasumsikan sekitar 200 kata per menit dan waktu bicara sekitar 130 kata per menit. Kecepatan sebenarnya berbeda-beda pada tiap orang."
+    },
+    {
+      "q": "Bagaimana kalimat dihitung?",
+      "a": "Kalimat berakhir dengan titik, tanda tanya, atau tanda seru yang diikuti spasi atau akhir teks. Angka seperti 3.14 tidak dipisah."
+    },
+    {
+      "q": "Apa yang dihitung sebagai paragraf?",
+      "a": "Satu blok teks yang dipisahkan dari blok berikutnya oleh setidaknya satu baris kosong."
+    }
+  ]
+}

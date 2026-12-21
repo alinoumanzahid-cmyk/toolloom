@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "글자 수 세기",
+    "textLabel": "내 텍스트",
+    "placeholder": "여기에 텍스트를 입력하거나 붙여넣으세요…",
+    "stat.words": "단어",
+    "stat.characters": "글자 수",
+    "stat.charactersNoSpaces": "글자 수 (공백 제외)",
+    "stat.sentences": "문장",
+    "stat.paragraphs": "문단",
+    "stat.readingTime": "읽는 시간",
+    "stat.speakingTime": "말하는 시간"
+  }
+}

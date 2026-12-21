@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "Contenu de votre QR code",
+    "textLabel": "Texte ou lien",
+    "eccLabel": "Correction d'erreurs",
+    "ecc.L": "Faible (7 %)",
+    "ecc.M": "Moyenne (15 %)",
+    "ecc.Q": "Quartile (25 %)",
+    "ecc.H": "Élevée (30 %)",
+    "sizeLabel": "Taille :",
+    "sizeValue": "{size} px",
+    "sizeAria": "Taille de l'image",
+    "marginLabel": "Marge :",
+    "marginValue": "{margin} modules",
+    "marginAria": "Marge",
+    "codeColour": "Couleur du code",
+    "bgColour": "Couleur du fond",
+    "warn.similar": "Ces couleurs sont trop proches. Le code risque de ne pas être lisible. Utilisez un code foncé sur un fond clair.",
+    "warn.darker": "Beaucoup de lecteurs ont besoin d'un code plus foncé sur un fond plus clair. Testez-le avec votre téléphone.",
+    "resultTitle": "Votre QR code",
+    "qrAria": "Votre QR code",
+    "info": "Version {version} ({modules} × {modules} modules)",
+    "downloadPng": "Télécharger le PNG",
+    "downloadSvg": "Télécharger le SVG",
+    "error.image": "L'image n'a pas pu être créée.",
+    "error.generic": "Une erreur s'est produite."
+  }
+}

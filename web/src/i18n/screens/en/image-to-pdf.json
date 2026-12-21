@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "label": "Image to PDF",
+    "jpg.dropTitle": "Drag and drop JPG photos here",
+    "jpg.dropHint": "JPG or JPEG, up to 50 MB each",
+    "jpg.dropButton": "Choose JPG photos",
+    "error.unreadable": "{name} could not be read.",
+    "error.createFailed": "The PDF could not be created.",
+    "result": "Created a {n} page PDF ({size}).",
+    "pagesInOrder": "Pages in order",
+    "moveUp": "Move {name} up",
+    "moveDown": "Move {name} down",
+    "pageSize": "Page size",
+    "size.a4": "A4",
+    "size.letter": "US Letter",
+    "size.fit": "Fit to image",
+    "orientation": "Orientation",
+    "orientation.auto": "Automatic",
+    "orientation.portrait": "Portrait",
+    "orientation.landscape": "Landscape",
+    "margin": "Margin",
+    "margin.none": "None",
+    "margin.small": "Small",
+    "margin.large": "Large",
+    "creating": "Creating…",
+    "create.one": "Create PDF ({n} page)",
+    "create.other": "Create PDF ({n} pages)",
+    "clearAll": "Clear all"
+  }
+}

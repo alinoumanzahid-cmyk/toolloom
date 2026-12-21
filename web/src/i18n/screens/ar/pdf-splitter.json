@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "ariaLabel": "تقسيم PDF",
+    "error.wholeNumber": "أدخل عددًا صحيحًا من الصفحات، 1 أو أكثر.",
+    "error.tooMany": "سينتج عن ذلك {count} ملفًا. الحد الأقصى {max}.",
+    "error.splitFailed": "تعذر تقسيم ملف PDF.",
+    "result.single": "تم إنشاء ملف PDF واحد.",
+    "result.zip": "تم إنشاء {count} ملفات PDF في ملف ZIP.",
+    "pages.zero": "{n} صفحة",
+    "pages.one": "{n} صفحة",
+    "pages.two": "صفحتان",
+    "pages.few": "{n} صفحات",
+    "pages.many": "{n} صفحة",
+    "pages.other": "{n} صفحة",
+    "howToSplit": "طريقة التقسيم",
+    "mode.each": "ملف لكل صفحة",
+    "mode.every": "ملف جديد كل N صفحة",
+    "mode.ranges": "نطاقات صفحات مخصصة",
+    "pagesPerFile": "عدد الصفحات في كل ملف",
+    "pageRanges": "نطاقات الصفحات",
+    "pageRangesHint": "مثال: 1-3، 4-6",
+    "plan.zero": "لن يتم إنشاء أي ملف.",
+    "plan.one": "سيتم إنشاء {n} ملف.",
+    "plan.two": "سيتم إنشاء ملفين.",
+    "plan.few": "سيتم إنشاء {n} ملفات.",
+    "plan.many": "سيتم إنشاء {n} ملفًا.",
+    "plan.other": "سيتم إنشاء {n} ملف.",
+    "plan.empty": "اكتب نطاقات الصفحات التي تريد التقسيم عندها.",
+    "splitting": "جارٍ التقسيم…",
+    "split": "تقسيم PDF",
+    "chooseAnother": "اختيار ملف PDF آخر"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "両方の数値を入力してください",
+    "percent": "割合（%）",
+    "ofNumber": "対象の数値",
+    "number": "数値",
+    "direction": "増減",
+    "increase": "増やす",
+    "decrease": "減らす",
+    "card.percentOf.title": "YのX%はいくつ？",
+    "card.whatPercent.title": "XはYの何%？",
+    "card.change.title": "XからYへの変化率",
+    "card.adjust.title": "数値をパーセントで増減する",
+    "numberX": "数値（X）",
+    "totalY": "全体（Y）",
+    "oldValueX": "元の値（X）",
+    "newValueY": "新しい値（Y）",
+    "error.divideByZero": "0で割ることはできません。",
+    "error.fromZero": "0からの変化はパーセントで表せません。"
+  }
+}

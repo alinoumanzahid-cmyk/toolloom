@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "contentTitle": "Содержимое QR-кода",
+    "textLabel": "Текст или ссылка",
+    "eccLabel": "Коррекция ошибок",
+    "ecc.L": "Низкая (7%)",
+    "ecc.M": "Средняя (15%)",
+    "ecc.Q": "Повышенная (25%)",
+    "ecc.H": "Высокая (30%)",
+    "sizeLabel": "Размер:",
+    "sizeValue": "{size} px",
+    "sizeAria": "Размер изображения",
+    "marginLabel": "Поля:",
+    "marginValue": "модулей: {margin}",
+    "marginAria": "Поля",
+    "codeColour": "Цвет кода",
+    "bgColour": "Цвет фона",
+    "warn.similar": "Эти цвета слишком похожи. Код может не считаться. Используйте тёмный код на светлом фоне.",
+    "warn.darker": "Многим сканерам нужен тёмный код на более светлом фоне. Проверьте его телефоном.",
+    "resultTitle": "Ваш QR-код",
+    "qrAria": "Ваш QR-код",
+    "info": "Версия {version} ({modules} × {modules} модулей)",
+    "downloadPng": "Скачать PNG",
+    "downloadSvg": "Скачать SVG",
+    "error.image": "Не удалось создать изображение.",
+    "error.generic": "Что-то пошло не так."
+  }
+}

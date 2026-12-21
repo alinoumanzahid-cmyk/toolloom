@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "대소문자 변환기",
+    "yourText": "내 텍스트",
+    "placeholder.input": "여기에 텍스트를 입력하거나 붙여넣으세요…",
+    "caseStyle": "변환 스타일",
+    "result": "결과",
+    "placeholder.output": "변환된 텍스트가 여기에 표시됩니다.",
+    "mode.upper": "UPPER CASE",
+    "mode.lower": "lower case",
+    "mode.title": "Title Case",
+    "mode.capitalize": "Capitalize Each Word",
+    "mode.sentence": "Sentence case"
+  }
+}

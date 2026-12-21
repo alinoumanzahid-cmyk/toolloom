@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "Вес должен быть больше нуля.",
+    "error.heightZero": "Рост должен быть больше нуля.",
+    "error.implausible": "Проверьте числа: они слишком большие или слишком маленькие для человека.",
+    "range.metric": "от {min} до {max} кг",
+    "range.imperial": "от {min} до {max} lb",
+    "card.measurements": "Ваши параметры",
+    "units.label": "Единицы",
+    "units.metric": "Метрические (кг, см)",
+    "units.imperial": "Британские (lb, ft, in)",
+    "field.weightKg": "Вес (кг)",
+    "field.heightCm": "Рост (см)",
+    "field.weightLb": "Вес (lb)",
+    "field.heightFt": "Рост (ft)",
+    "field.heightIn": "Рост (in)",
+    "card.bmi": "Ваш ИМТ",
+    "result.bmi": "ИМТ",
+    "result.category": "Категория",
+    "result.range": "Нормальный вес для вашего роста",
+    "category.underweight": "Недостаточный вес",
+    "category.normal": "Нормальный вес",
+    "category.overweight": "Избыточный вес",
+    "category.obese": "Ожирение",
+    "note": "Для взрослых от 20 лет. ИМТ — приблизительный ориентир, а не диагноз.",
+    "empty": "Введите свой вес и рост."
+  }
+}

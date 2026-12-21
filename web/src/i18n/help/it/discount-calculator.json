@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Inserisci il prezzo originale e la percentuale di sconto.",
+    "Se vuoi, aggiungi un secondo sconto, ad esempio un coupon extra, e una percentuale di IVA o imposta sulle vendite.",
+    "Leggi il prezzo scontato, l'importo risparmiato, l'imposta e il totale finale.",
+    "Per confrontare due prezzi, usa il secondo calcolatore: inserisci il prezzo originale e quello scontato per ottenere la percentuale di sconto."
+  ],
+  "benefits": [
+    "Mostra in un colpo solo il prezzo finale, il risparmio e lo sconto effettivo.",
+    "Somma correttamente due sconti: la seconda percentuale si applica al prezzo già ridotto.",
+    "Aggiunge l'IVA o l'imposta sulle vendite dopo lo sconto, come fanno quasi tutti i negozi.",
+    "Funziona con qualsiasi valuta e quello che scrivi non lascia mai il tuo browser."
+  ],
+  "examples": [
+    "Un articolo da 200 con il 25% di sconto costa 150 e fa risparmiare 50.",
+    "Un articolo da 200 con il 25% di sconto e un coupon extra del 10% costa 135. Lo sconto totale è del 32,5%, non del 35%.",
+    "Un cappotto ridotto da 80 a 60 ha uno sconto del 25%."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola uno sconto?",
+      "a": "Moltiplica il prezzo per la percentuale di sconto e dividi per 100 per ottenere il risparmio, poi sottrailo dal prezzo. Per il 25% di sconto su 200, il risparmio è 50 e il nuovo prezzo è 150."
+    },
+    {
+      "q": "Perché il 20% di sconto più il 10% non fa il 30%?",
+      "a": "Il secondo sconto si applica al prezzo ridotto, non a quello originale. Il 20% e poi il 10% su 100 dà 100 x 0,8 x 0,9 = 72, cioè il 28% di sconto."
+    },
+    {
+      "q": "L'imposta si aggiunge prima o dopo lo sconto?",
+      "a": "Nella maggior parte dei luoghi l'imposta si calcola sul prezzo scontato. Il calcolatore applica la percentuale di imposta dopo lo sconto."
+    },
+    {
+      "q": "Come trovo la percentuale di sconto a partire da due prezzi?",
+      "a": "Sottrai il prezzo scontato da quello originale, dividi per l'originale e moltiplica per 100. Il secondo calcolatore lo fa per te."
+    },
+    {
+      "q": "E se il prezzo scontato è più alto di quello originale?",
+      "a": "Il risultato mostra uno sconto negativo, che significa che il prezzo è aumentato."
+    },
+    {
+      "q": "Come vengono arrotondati gli importi?",
+      "a": "Gli importi in denaro sono arrotondati a due decimali a ogni passaggio, così i numeri a schermo tornano."
+    }
+  ]
+}

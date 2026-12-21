@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Aggiungi una o più foto JPG.",
+    "Mettile nell'ordine che vuoi.",
+    "Scegli formato pagina, orientamento e margine.",
+    "Premi Crea PDF e scarica."
+  ],
+  "benefits": [
+    "Un solo PDF da molte foto, una foto per pagina.",
+    "A4, Letter, oppure una pagina che si adatta esattamente a ogni foto.",
+    "Riordina, ruota e rimuovi le foto prima di creare il PDF.",
+    "Riservato: le tue foto non lasciano mai il tuo dispositivo."
+  ],
+  "examples": [
+    "Trasforma 6 foto di un modulo firmato in un unico PDF da inviare per email.",
+    "Unisci le foto di scontrini fatte con il telefono in un unico PDF per le note spese."
+  ],
+  "faq": [
+    {
+      "q": "La qualità cambia?",
+      "a": "Le foto vengono inserite nel PDF alla loro dimensione e qualità originali, con un piccolo risparmio di peso quando sono molto grandi."
+    },
+    {
+      "q": "Posso aggiungere anche immagini PNG?",
+      "a": "Questa pagina accetta file JPG. Lo strumento Da immagine a PDF accetta JPG, PNG e WebP."
+    },
+    {
+      "q": "Quante foto posso aggiungere?",
+      "a": "Fino a 50 alla volta, ciascuna fino a 50 MB."
+    },
+    {
+      "q": "Posso scegliere il formato della pagina?",
+      "a": "Sì. Scegli A4, Letter oppure adatta la pagina alla foto."
+    },
+    {
+      "q": "È gratuito e riservato?",
+      "a": "Sì. Le tue foto vengono elaborate nel tuo browser e non vengono mai caricate."
+    }
+  ]
+}

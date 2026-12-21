@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Seret gambar ke area unggah, atau klik untuk memilih file. Anda bisa menambahkan beberapa sekaligus.",
+    "Pilih format keluaran dan geser slider kualitas. Kualitas lebih rendah menghasilkan file lebih kecil.",
+    "Bandingkan pratinjau gambar asli dan hasil kompresi, lalu lihat ukuran yang dihemat di samping tiap gambar.",
+    "Unduh satu gambar, atau pilih Unduh semua untuk mendapatkan semua gambar terkompresi dalam satu file ZIP."
+  ],
+  "benefits": [
+    "Privat: gambar diproses di perangkat Anda dan tidak pernah dikirim ke server.",
+    "Halaman dan email lebih cepat: gambar yang lebih kecil dimuat lebih cepat dan muat dalam batas lampiran.",
+    "Kendali penuh: atur kualitas sendiri dan lihat hasil persisnya sebelum mengunduh.",
+    "Tanpa pendaftaran, tanpa watermark, dan tanpa batas jumlah gambar."
+  ],
+  "examples": [
+    "Foto ponsel 4,2 MB yang disimpan sebagai WebP dengan kualitas 75% biasanya jauh di bawah 1 MB, tanpa perbedaan yang terlihat pada ukuran tampilan normal.",
+    "JPG 2 MB untuk banner situs web sering kali bisa diperkecil 60-80% dengan kualitas 70-80."
+  ],
+  "faq": [
+    {
+      "q": "Apakah gambar saya diunggah ke server?",
+      "a": "Tidak. Kompresi berjalan di browser Anda menggunakan perangkat Anda sendiri. Gambar tidak pernah dikirim ke mana pun, jadi foto pribadi tetap privat."
+    },
+    {
+      "q": "Jenis file apa yang didukung?",
+      "a": "JPG, JPEG, PNG, dan WebP. Jenis lain, seperti GIF atau HEIC, tidak didukung dan akan dilewati dengan pesan."
+    },
+    {
+      "q": "Mengapa PNG saya tidak banyak mengecil?",
+      "a": "PNG adalah format lossless, jadi slider kualitas tidak berpengaruh. Untuk memperkecil PNG, pilih WebP atau JPG sebagai format keluaran. Jika hasilnya lebih besar dari aslinya, alat ini mempertahankan ukuran file asli dan memberi tahu Anda."
+    },
+    {
+      "q": "Pengaturan kualitas berapa yang sebaiknya saya pakai?",
+      "a": "Antara 70 dan 85 adalah titik awal yang baik untuk foto. Pilih lebih rendah untuk thumbnail dan lebih tinggi untuk gambar yang akan Anda edit lagi."
+    },
+    {
+      "q": "Apakah kompresi mengurangi dimensi gambar?",
+      "a": "Tidak. Lebar dan tinggi tetap sama. Untuk mengubah dimensi, gunakan Pengubah Ukuran Gambar."
+    },
+    {
+      "q": "Apakah ada batas ukuran file?",
+      "a": "File hingga 50 MB per file diterima. Gambar yang sangat besar mungkin lambat di ponsel lama karena perangkat Andalah yang bekerja."
+    }
+  ]
+}

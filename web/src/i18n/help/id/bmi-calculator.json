@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih metrik (kg dan cm) atau imperial (pon, kaki, dan inci).",
+    "Masukkan berat dan tinggi badan Anda.",
+    "Lihat BMI Anda dan kategorinya.",
+    "Gunakan kisaran berat badan sehat untuk melihat arti BMI 18,5 sampai 24,9 bagi tinggi badan Anda."
+  ],
+  "benefits": [
+    "Berfungsi dalam kilogram dan sentimeter atau dalam pon, kaki, dan inci.",
+    "Menampilkan kisaran berat badan yang sesuai dengan BMI normal untuk tinggi badan Anda.",
+    "Menggunakan kategori dewasa standar Organisasi Kesehatan Dunia (WHO).",
+    "Privat: ukuran tubuh Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "70 kg pada 175 cm menghasilkan BMI 22,9, yang berada dalam kisaran berat badan normal.",
+    "6 kaki (72 in) dan 200 lb menghasilkan BMI 27,1, yang berada dalam kisaran berat badan berlebih."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana BMI dihitung?",
+      "a": "BMI adalah berat badan Anda dalam kilogram dibagi tinggi badan dalam meter kuadrat. Dalam pon dan inci rumusnya sama setelah dikonversi ke metrik."
+    },
+    {
+      "q": "Apa saja kategori BMI?",
+      "a": "Untuk orang dewasa: di bawah 18,5 adalah kurus, 18,5 sampai 24,9 adalah berat badan normal, 25 sampai 29,9 adalah berat badan berlebih, dan 30 atau lebih adalah obesitas."
+    },
+    {
+      "q": "Apakah BMI akurat untuk semua orang?",
+      "a": "Tidak. BMI tidak membedakan otot dari lemak, jadi atlet bisa mendapat skor tinggi. BMI juga tidak cocok dengan cara yang sama untuk anak-anak, remaja, ibu hamil, atau lansia. Anggap sebagai panduan kasar."
+    },
+    {
+      "q": "Apakah ini saran medis?",
+      "a": "Tidak. Ini kalkulator umum. Bicarakan kesehatan dan berat badan Anda dengan dokter atau ahli gizi."
+    },
+    {
+      "q": "Apakah kategorinya berbeda di tiap negara?",
+      "a": "Kategori WHO digunakan hampir di mana-mana. Beberapa negara, termasuk sebagian Asia, menyarankan batas yang lebih rendah untuk risiko kesehatan, jadi tanyakan kepada dokter Anda mana yang berlaku untuk Anda."
+    }
+  ]
+}

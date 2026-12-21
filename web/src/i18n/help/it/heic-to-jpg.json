@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi una o più foto HEIC o HEIF. La prima può richiedere qualche secondo mentre il convertitore si carica.",
+    "Scegli JPG o PNG. Per il JPG imposta la qualità (il 90% è un buon equilibrio).",
+    "Attendi che la conversione finisca sul tuo dispositivo.",
+    "Scarica ogni foto, oppure tutte in un file ZIP."
+  ],
+  "benefits": [
+    "Trasforma le foto dell'iPhone in file JPG che si aprono su Windows, Android e su qualsiasi sito.",
+    "Converte molte foto insieme e le scarica in un file ZIP.",
+    "Funziona in Chrome, Edge, Firefox e Safari, perché la decodifica la fa la pagina stessa.",
+    "Riservato: le tue foto non lasciano mai il tuo dispositivo."
+  ],
+  "examples": [
+    "IMG_1234.HEIC di un iPhone diventa IMG_1234.jpg, pronta da inviare per email o da caricare.",
+    "Converti in JPG un'intera cartella di foto HEIC delle vacanze e scarica un unico ZIP."
+  ],
+  "faq": [
+    {
+      "q": "Cos'è un file HEIC?",
+      "a": "L'HEIC è il formato di foto usato di default dagli iPhone e da alcuni telefoni Android. Dà file più piccoli del JPG a parità di qualità, ma molti programmi, siti e computer meno recenti non riescono ad aprirlo."
+    },
+    {
+      "q": "Perderò qualità?",
+      "a": "Con qualità 90% un JPG appare quasi identico all'originale nella visualizzazione normale, e il file è spesso più grande dell'HEIC. Scegli PNG per non avere altre perdite, con un file molto più grande."
+    },
+    {
+      "q": "Le mie foto vengono caricate?",
+      "a": "No. Un piccolo decodificatore viene scaricato nel tuo browser la prima volta che aggiungi una foto, e le foto vengono convertite lì. Non vengono mai inviate a un server."
+    },
+    {
+      "q": "Perché la prima foto ci mette di più?",
+      "a": "Il convertitore, di circa 2 MB, viene scaricato solo quando aggiungi la prima foto HEIC. Poi viene salvato dal tuo browser e le conversioni sono rapide."
+    },
+    {
+      "q": "Le informazioni della foto vengono mantenute?",
+      "a": "L'immagine viene mantenuta. Le informazioni extra come posizione, data e dati della fotocamera non vengono copiate nel nuovo file, il che è meglio anche per la privacy."
+    },
+    {
+      "q": "E le Live Photo e le raffiche?",
+      "a": "Viene convertita solo la foto statica principale. Il breve video di una Live Photo non è incluso."
+    }
+  ]
+}

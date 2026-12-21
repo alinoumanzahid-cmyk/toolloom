@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ziehen Sie Ihre Bilder in den Upload-Bereich oder klicken Sie darauf, um Dateien auszuwählen. Sie können mehrere auf einmal hinzufügen.",
+    "Wählen Sie ein Ausgabeformat und bewegen Sie den Qualitätsregler. Niedrigere Qualität ergibt eine kleinere Datei.",
+    "Vergleichen Sie die Vorschau von Original und komprimiertem Bild und prüfen Sie die Ersparnis neben jedem Bild.",
+    "Laden Sie ein Bild herunter oder wählen Sie „Alle herunterladen“, um alle komprimierten Bilder in einer ZIP-Datei zu erhalten."
+  ],
+  "benefits": [
+    "Privat: Bilder werden auf Ihrem Gerät verarbeitet und nie an einen Server gesendet.",
+    "Schnellere Seiten und E-Mails: Kleinere Bilder laden schneller und passen unter Anhangslimits.",
+    "Volle Kontrolle: Stellen Sie die Qualität selbst ein und sehen Sie das genaue Ergebnis vor dem Download.",
+    "Keine Anmeldung, kein Wasserzeichen und keine Begrenzung der Bildanzahl."
+  ],
+  "examples": [
+    "Ein Handyfoto mit 4,2 MB, als WebP mit 75 % Qualität gespeichert, ist meist deutlich kleiner als 1 MB, ohne sichtbaren Unterschied bei normaler Ansicht.",
+    "Ein JPG mit 2 MB für ein Website-Banner lässt sich bei Qualität 70-80 oft um 60-80 % verkleinern."
+  ],
+  "faq": [
+    {
+      "q": "Werden meine Bilder auf einen Server hochgeladen?",
+      "a": "Nein. Die Komprimierung läuft in Ihrem Browser auf Ihrem eigenen Gerät. Die Bilder werden nirgendwohin gesendet, private Fotos bleiben also privat."
+    },
+    {
+      "q": "Welche Dateitypen werden unterstützt?",
+      "a": "JPG, JPEG, PNG und WebP. Andere Typen wie GIF oder HEIC werden nicht unterstützt und mit einer Meldung übersprungen."
+    },
+    {
+      "q": "Warum wurde mein PNG kaum kleiner?",
+      "a": "PNG ist ein verlustfreies Format, daher hat der Qualitätsregler keine Wirkung. Um ein PNG zu verkleinern, wählen Sie WebP oder JPG als Ausgabeformat. Wäre das Ergebnis größer als das Original, behält das Tool die ursprüngliche Datei und sagt es Ihnen."
+    },
+    {
+      "q": "Welche Qualitätseinstellung sollte ich verwenden?",
+      "a": "Zwischen 70 und 85 ist ein guter Startwert für Fotos. Für Vorschaubilder darf es niedriger sein, für Bilder, die Sie noch einmal bearbeiten möchten, höher."
+    },
+    {
+      "q": "Verringert die Komprimierung die Bildabmessungen?",
+      "a": "Nein. Breite und Höhe bleiben gleich. Um die Abmessungen zu ändern, nutzen Sie den Bildgrößen-Änderer."
+    },
+    {
+      "q": "Gibt es ein Limit für die Dateigröße?",
+      "a": "Dateien bis zu 50 MB pro Stück werden akzeptiert. Sehr große Bilder können auf älteren Handys langsam sein, weil Ihr Gerät die Arbeit erledigt."
+    }
+  ]
+}

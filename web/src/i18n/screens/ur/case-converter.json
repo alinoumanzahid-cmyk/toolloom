@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "کیس کنورٹر",
+    "yourText": "آپ کا متن",
+    "placeholder.input": "اپنا متن یہاں لکھیں یا پیسٹ کریں…",
+    "caseStyle": "کیس کا انداز",
+    "result": "نتیجہ",
+    "placeholder.output": "تبدیل شدہ متن یہاں نظر آئے گا۔",
+    "mode.upper": "UPPER CASE",
+    "mode.lower": "lower case",
+    "mode.title": "Title Case",
+    "mode.capitalize": "Capitalize Each Word",
+    "mode.sentence": "Sentence case"
+  }
+}

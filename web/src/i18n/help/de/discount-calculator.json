@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Geben Sie den Originalpreis und den Rabatt in Prozent ein.",
+    "Fügen Sie optional einen zweiten Rabatt hinzu, zum Beispiel einen zusätzlichen Gutschein, sowie einen Prozentsatz für Umsatzsteuer oder MwSt.",
+    "Lesen Sie den Angebotspreis, den gesparten Betrag, die Steuer und den Endbetrag ab.",
+    "Um stattdessen zwei Preise zu vergleichen, nutzen Sie den zweiten Rechner: Geben Sie Original- und Angebotspreis ein, um den Rabatt in Prozent zu erhalten."
+  ],
+  "benefits": [
+    "Zeigt den Endpreis, die Ersparnis und den effektiven Rabatt auf einen Blick.",
+    "Verrechnet zwei Rabatte korrekt: Der zweite Prozentsatz gilt für den bereits reduzierten Preis.",
+    "Addiert Umsatzsteuer oder MwSt. nach dem Rabatt, wie es die meisten Geschäfte tun.",
+    "Funktioniert in jeder Währung, und nichts, was Sie eingeben, verlässt Ihren Browser."
+  ],
+  "examples": [
+    "Ein Artikel für 200 mit 25 % Rabatt kostet 150 und spart 50.",
+    "Ein Artikel für 200 mit 25 % Rabatt und einem zusätzlichen Gutschein über 10 % kostet 135. Das sind insgesamt 32,5 % Rabatt, nicht 35 %.",
+    "Ein Mantel, der von 80 auf 60 reduziert wurde, hat 25 % Rabatt."
+  ],
+  "faq": [
+    {
+      "q": "Wie berechne ich einen Rabatt?",
+      "a": "Multiplizieren Sie den Preis mit dem Rabatt in Prozent und teilen Sie durch 100, um die Ersparnis zu erhalten, und ziehen Sie sie dann vom Preis ab. Bei 25 % Rabatt auf 200 beträgt die Ersparnis 50 und der neue Preis 150."
+    },
+    {
+      "q": "Warum sind 20 % Rabatt plus 10 % Rabatt nicht 30 % Rabatt?",
+      "a": "Der zweite Rabatt gilt für den reduzierten Preis, nicht für den ursprünglichen. 20 % und dann 10 % Rabatt auf 100 ergeben 100 x 0,8 x 0,9 = 72, also 28 % Rabatt."
+    },
+    {
+      "q": "Wird die Steuer vor oder nach dem Rabatt addiert?",
+      "a": "In den meisten Ländern wird die Steuer auf den rabattierten Preis erhoben. Der Rechner wendet den Steuersatz nach dem Rabatt an."
+    },
+    {
+      "q": "Wie finde ich den Rabatt in Prozent aus zwei Preisen heraus?",
+      "a": "Ziehen Sie den Angebotspreis vom Originalpreis ab, teilen Sie durch den Originalpreis und multiplizieren Sie mit 100. Der zweite Rechner erledigt das für Sie."
+    },
+    {
+      "q": "Was ist, wenn der Angebotspreis höher als der Originalpreis ist?",
+      "a": "Das Ergebnis zeigt einen negativen Rabatt, was bedeutet, dass der Preis gestiegen ist."
+    },
+    {
+      "q": "Wie werden Beträge gerundet?",
+      "a": "Geldbeträge werden bei jedem Schritt auf zwei Dezimalstellen gerundet, damit die Zahlen auf dem Bildschirm zusammenpassen."
+    }
+  ]
+}

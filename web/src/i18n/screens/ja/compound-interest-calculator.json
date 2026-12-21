@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "毎月",
+    "freq.4": "3か月ごと",
+    "freq.2": "半年ごと",
+    "freq.1": "毎年",
+    "error.principalNegative": "元本はマイナスにできません。",
+    "error.rateRange": "利率は0～100の間で入力してください。",
+    "error.yearsRange": "年数は0より大きく100以下にしてください。",
+    "error.monthlyNegative": "毎月の積立額はマイナスにできません。",
+    "error.monthlyNaN": "毎月の積立額は数字で入力してください。",
+    "card.savings": "貯蓄の条件",
+    "card.balance": "あなたの残高",
+    "field.principal": "元本",
+    "field.rate": "年利（%）",
+    "field.years": "運用年数",
+    "field.monthly": "毎月の積立額",
+    "field.monthlyHint": "任意",
+    "field.frequency": "利息の組み入れ",
+    "result.final": "最終残高",
+    "result.contributed": "積立元本の合計",
+    "result.interest": "受け取る利息",
+    "result.empty": "元本、利率、年数を入力してください。",
+    "schedule.label": "年ごとの推移",
+    "schedule.summary": "年ごとの残高",
+    "schedule.year": "年",
+    "schedule.balance": "年末の残高"
+  }
+}

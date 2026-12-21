@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "वज़न शून्य से ज़्यादा होना चाहिए।",
+    "error.heightZero": "लंबाई शून्य से ज़्यादा होनी चाहिए।",
+    "error.implausible": "संख्याएँ जाँचें: ये किसी व्यक्ति के लिए बहुत ज़्यादा या बहुत कम लगती हैं।",
+    "range.metric": "{min} से {max} kg",
+    "range.imperial": "{min} से {max} lb",
+    "card.measurements": "आपका माप",
+    "units.label": "इकाइयाँ",
+    "units.metric": "मीट्रिक (kg, cm)",
+    "units.imperial": "इम्पीरियल (lb, ft, in)",
+    "field.weightKg": "वज़न (kg)",
+    "field.heightCm": "लंबाई (cm)",
+    "field.weightLb": "वज़न (lb)",
+    "field.heightFt": "लंबाई (ft)",
+    "field.heightIn": "लंबाई (in)",
+    "card.bmi": "आपका BMI",
+    "result.bmi": "BMI",
+    "result.category": "श्रेणी",
+    "result.range": "आपकी लंबाई के हिसाब से सामान्य वज़न सीमा",
+    "category.underweight": "कम वज़न",
+    "category.normal": "सामान्य वज़न",
+    "category.overweight": "ज़्यादा वज़न",
+    "category.obese": "मोटापा",
+    "note": "20 साल और उससे ज़्यादा उम्र के वयस्कों के लिए। BMI एक मोटा अंदाज़ा है, बीमारी की जाँच नहीं।",
+    "empty": "अपना वज़न और लंबाई डालें।"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Ajoutez une ou plusieurs images PNG.",
+    "Choisissez la qualité JPG. 90 % est un bon compromis.",
+    "Téléchargez chaque JPG, ou tous ensemble dans un ZIP."
+  ],
+  "benefits": [
+    "Allège en général beaucoup les grandes captures d'écran et photos PNG.",
+    "Curseur de qualité pour choisir entre taille et netteté.",
+    "Convertit plusieurs images à la fois et les télécharge dans un ZIP.",
+    "Confidentiel : vos images ne quittent jamais votre appareil."
+  ],
+  "examples": [
+    "Une capture d'écran PNG de 4 MB peut devenir un JPG d'environ 400 KB avec une qualité de 90 %.",
+    "Convertissez vos photos PNG avant de les envoyer sur un site ou un formulaire qui n'accepte que le JPG."
+  ],
+  "faq": [
+    {
+      "q": "Que deviennent les zones transparentes ?",
+      "a": "Le JPG ne peut pas être transparent, les zones transparentes deviennent donc blanches."
+    },
+    {
+      "q": "Quelle qualité choisir ?",
+      "a": "90 % paraît presque identique à l'original pour la plupart des images. De 70 à 80 %, les fichiers sont plus légers avec un léger flou. En dessous de 60 %, vous pouvez remarquer des blocs."
+    },
+    {
+      "q": "Le JPG est-il meilleur que le PNG ?",
+      "a": "Pour les photos, le JPG donne des fichiers bien plus légers. Pour les logos, les captures d'écran avec du texte et les graphiques aux bords nets ou transparents, le PNG est généralement le meilleur choix."
+    },
+    {
+      "q": "Y a-t-il une limite de taille de fichier ?",
+      "a": "Chaque image peut faire jusqu'à 50 MB et 100 mégapixels, et vous pouvez ajouter jusqu'à 50 images à la fois."
+    },
+    {
+      "q": "Mes images sont-elles envoyées ?",
+      "a": "Non. Elles sont converties dans votre navigateur et ne sont jamais envoyées à un serveur."
+    }
+  ]
+}

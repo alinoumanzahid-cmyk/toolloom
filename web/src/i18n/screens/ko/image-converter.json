@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "이미지 변환기",
+    "preset.jpgToPng": "JPG to PNG 변환기",
+    "preset.pngToJpg": "PNG to JPG 변환기",
+    "preset.webp": "WebP 변환기",
+    "fellBack": "브라우저에서 선택한 형식으로 저장할 수 없어 PNG로 저장했습니다.",
+    "dropHint": "{label}, 파일당 최대 50 MB",
+    "convertToGroup": "변환 형식",
+    "convertTo": "{label}(으)로 변환",
+    "quality": "품질:",
+    "qualityLabel": "변환 품질",
+    "downloadAll": "모두 다운로드 (ZIP)",
+    "clearAll": "모두 지우기"
+  }
+}

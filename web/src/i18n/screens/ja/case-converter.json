@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "大文字・小文字変換",
+    "yourText": "テキスト",
+    "placeholder.input": "ここにテキストを入力または貼り付け…",
+    "caseStyle": "変換スタイル",
+    "result": "結果",
+    "placeholder.output": "変換後のテキストがここに表示されます。",
+    "mode.upper": "UPPER CASE（すべて大文字）",
+    "mode.lower": "lower case（すべて小文字）",
+    "mode.title": "Title Case（タイトル形式）",
+    "mode.capitalize": "Capitalize Each Word（各単語の先頭を大文字）",
+    "mode.sentence": "Sentence case（文頭のみ大文字）"
+  }
+}

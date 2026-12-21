@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Introduce tu monto inicial y la tasa de interés anual.",
+    "Introduce durante cuántos años vas a ahorrar.",
+    "Elige cada cuánto se capitaliza el interés y, si quieres, un depósito mensual.",
+    "Consulta tu saldo final, el total de depósitos y el interés ganado."
+  ],
+  "benefits": [
+    "Muestra cuánto de tu saldo final es interés y no dinero que tú aportaste.",
+    "Admite capitalización anual, semestral, trimestral y mensual.",
+    "Incluye depósitos mensuales opcionales y una tabla año por año.",
+    "Privado: nada de lo que introduces se envía a ninguna parte."
+  ],
+  "examples": [
+    "1,000 al 5% durante 10 años con capitalización mensual crecen hasta unos 1,647.01.",
+    "10,000 al 7% durante 20 años con capitalización anual se convierten en unos 38,696.84."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el interés compuesto?",
+      "a": "Es el interés que se calcula tanto sobre tu dinero original como sobre el interés ya acumulado. A largo plazo, esto hace que los saldos crezcan más rápido que con el interés simple."
+    },
+    {
+      "q": "¿Cuándo se añaden los depósitos y el interés?",
+      "a": "Los depósitos se hacen al final de cada mes. El interés se añade al final de cada periodo de capitalización, sobre el saldo de ese momento, antes del depósito de ese mes."
+    },
+    {
+      "q": "¿Incluye impuestos, comisiones o inflación?",
+      "a": "No. El resultado es antes de impuestos, comisiones e inflación, y supone que la tasa se mantiene igual durante todo el plazo."
+    },
+    {
+      "q": "¿El resultado es una promesa?",
+      "a": "No. Los ahorros y las inversiones reales cambian con el tiempo. Usa el resultado como una estimación."
+    },
+    {
+      "q": "¿Por qué capitalizar con más frecuencia ayuda solo un poco?",
+      "a": "Pasar de capitalización anual a mensual añade una cantidad pequeña. La tasa y el tiempo importan mucho más."
+    }
+  ]
+}

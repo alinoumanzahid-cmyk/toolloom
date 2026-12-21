@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ajoutez vos images. Elles peuvent être en JPG, PNG ou WebP.",
+    "Choisissez le format de conversion. WebP est sélectionné par défaut.",
+    "Réglez la qualité pour le WebP et le JPG.",
+    "Téléchargez chaque fichier, ou tous ensemble dans un ZIP."
+  ],
+  "benefits": [
+    "Les fichiers WebP sont souvent 25 à 35 % plus légers que les JPG pour une qualité similaire.",
+    "Convertit aussi le WebP en JPG ou PNG pour les programmes qui n'ouvrent pas le WebP.",
+    "Convertit plusieurs images à la fois et les télécharge dans un ZIP.",
+    "Confidentiel : vos images ne quittent jamais votre appareil."
+  ],
+  "examples": [
+    "Un JPG de 500 KB devient souvent un WebP d'environ 350 KB sans changement visible.",
+    "Convertissez un WebP téléchargé depuis un site web en JPG que vous pouvez envoyer par e-mail."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi utiliser le WebP ?",
+      "a": "Le WebP donne des fichiers plus légers que le JPG ou le PNG pour une qualité similaire, ce qui accélère le chargement des pages. Il gère aussi la transparence."
+    },
+    {
+      "q": "Tous les navigateurs prennent-ils en charge le WebP ?",
+      "a": "Tous les navigateurs actuels peuvent afficher le WebP. Quelques anciens programmes ne peuvent pas l'ouvrir : c'est là que la conversion en JPG ou PNG aide."
+    },
+    {
+      "q": "Safari peut-il créer du WebP ?",
+      "a": "Certaines versions de Safari ne peuvent pas enregistrer en WebP. Si c'est le cas de la vôtre, l'outil vous le dit et enregistre un PNG à la place."
+    },
+    {
+      "q": "La conversion en WebP conserve-t-elle la transparence ?",
+      "a": "Oui, la transparence est conservée si l'original en a. La conversion en JPG remplit les zones transparentes de blanc."
+    },
+    {
+      "q": "Mes images sont-elles envoyées ?",
+      "a": "Non. Elles sont converties dans votre navigateur et ne sont jamais envoyées à un serveur."
+    }
+  ]
+}

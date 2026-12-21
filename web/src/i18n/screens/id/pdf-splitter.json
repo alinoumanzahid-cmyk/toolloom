@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "Pemisah PDF",
+    "error.wholeNumber": "Masukkan jumlah halaman berupa bilangan bulat, minimal 1.",
+    "error.tooMany": "Itu akan menghasilkan {count} file. Batasnya {max}.",
+    "error.splitFailed": "PDF tidak dapat dipisah.",
+    "result.single": "1 PDF berhasil dibuat.",
+    "result.zip": "{count} PDF berhasil dibuat dalam file ZIP.",
+    "pages.other": "{n} halaman",
+    "howToSplit": "Cara memisahkan",
+    "mode.each": "Satu file untuk setiap halaman",
+    "mode.every": "File baru setiap N halaman",
+    "mode.ranges": "Rentang halaman khusus",
+    "pagesPerFile": "Halaman per file",
+    "pageRanges": "Rentang halaman",
+    "pageRangesHint": "misalnya 1-3, 4-6",
+    "plan.other": "Ini akan membuat {n} file.",
+    "plan.empty": "Ketik rentang halaman untuk memisahkan.",
+    "splitting": "Memisahkan…",
+    "split": "Pisahkan PDF",
+    "chooseAnother": "Pilih PDF lain"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan satu foto HEIC atau HEIF atau lebih. Foto pertama bisa memakan waktu beberapa detik selagi konverter dimuat.",
+    "Pilih JPG atau PNG. Untuk JPG, atur kualitasnya (90% adalah keseimbangan yang baik).",
+    "Tunggu hingga konversi selesai di perangkat Anda.",
+    "Unduh tiap foto, atau semuanya sebagai ZIP."
+  ],
+  "benefits": [
+    "Mengubah foto iPhone menjadi file JPG yang bisa dibuka di Windows, Android, dan setiap situs web.",
+    "Mengonversi banyak foto sekaligus dan mengunduhnya dalam ZIP.",
+    "Berfungsi di Chrome, Edge, Firefox, dan Safari, karena pendekodean dilakukan oleh halaman itu sendiri.",
+    "Privat: foto Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "IMG_1234.HEIC dari iPhone menjadi IMG_1234.jpg, siap dikirim lewat email atau diunggah.",
+    "Ubah satu folder foto liburan HEIC menjadi JPG dan unduh satu ZIP."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu file HEIC?",
+      "a": "HEIC adalah format foto yang digunakan iPhone dan beberapa ponsel Android secara bawaan. Ukuran filenya lebih kecil daripada JPG pada kualitas yang sama, tetapi banyak program, situs web, dan komputer lama tidak dapat membukanya."
+    },
+    {
+      "q": "Apakah kualitasnya akan turun?",
+      "a": "Pada kualitas 90%, JPG terlihat hampir identik dengan aslinya untuk tampilan normal, dan file-nya sering lebih besar daripada HEIC. Pilih PNG agar tidak ada kehilangan lebih lanjut, dengan file yang jauh lebih besar."
+    },
+    {
+      "q": "Apakah foto saya diunggah?",
+      "a": "Tidak. Dekoder kecil diunduh ke browser Anda saat pertama kali Anda menambahkan foto, dan foto Anda dikonversi di sana. Foto tidak pernah dikirim ke server."
+    },
+    {
+      "q": "Mengapa foto pertama lebih lama?",
+      "a": "Konverter, sekitar 2 MB, hanya diunduh saat Anda menambahkan foto HEIC pertama. Setelah itu disimpan oleh browser Anda dan konversi berjalan cepat."
+    },
+    {
+      "q": "Apakah informasi foto tetap ada?",
+      "a": "Gambarnya tetap ada. Informasi tambahan seperti lokasi, tanggal, dan detail kamera tidak disalin ke file baru, yang juga lebih baik untuk privasi."
+    },
+    {
+      "q": "Bagaimana dengan Live Photo dan foto beruntun?",
+      "a": "Hanya foto diam utama yang dikonversi. Video pendek dari Live Photo tidak disertakan."
+    }
+  ]
+}

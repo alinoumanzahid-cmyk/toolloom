@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "label": "PDF کمپریسر",
+    "error.failed": "PDF کمپریس نہیں ہو سکی۔",
+    "progress": "تصویر {n} از {total} کمپریس ہو رہی ہے…",
+    "pages.one": "{n} صفحہ",
+    "pages.other": "{n} صفحات",
+    "level.legend": "کمپریشن کی سطح",
+    "level.low": "ہلکی",
+    "level.low.hint": "بہترین معیار، فائل کچھ چھوٹی",
+    "level.medium": "درمیانی",
+    "level.medium.hint": "اچھا معیار، فائل کافی چھوٹی",
+    "level.high": "سخت",
+    "level.high.hint": "سب سے چھوٹی فائل، تصاویر قدرے دھندلی",
+    "compress": "PDF کمپریس کریں",
+    "compressing": "کمپریس ہو رہی ہے…",
+    "chooseAnother": "دوسری PDF منتخب کریں",
+    "saved": "({percent} بچت)",
+    "recompressed": "{images} میں سے {replaced} تصاویر دوبارہ کمپریس ہوئیں۔",
+    "downloadCompressed": "کمپریس شدہ PDF ڈاؤن لوڈ کریں",
+    "noSave.noImages": "یہ PDF چھوٹی نہیں ہو سکی۔ اس میں تصاویر نہیں ہیں، یعنی زیادہ تر متن ہے اور پہلے ہی مختصر ہے۔",
+    "noSave.withImages": "یہ PDF چھوٹی نہیں ہو سکی۔ اس کی {images} تصاویر میں سے {eligible} دوبارہ کمپریس ہو سکتی تھیں، لیکن کوئی بھی چھوٹی نہیں ہوئی۔ زیادہ سخت سطح آزمائیں۔"
+  }
+}

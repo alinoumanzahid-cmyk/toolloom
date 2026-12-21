@@ -1,0 +1,23 @@
+{"strings":{
+"card.after":"İndirimli fiyat",
+"card.find":"İndirim yüzdesini bul",
+"field.originalPrice":"Etiket fiyatı",
+"field.discount":"İndirim (%)",
+"field.extraDiscount":"Ek indirim (%)",
+"field.tax":"KDV veya satış vergisi (%)",
+"field.salePrice":"İndirimli fiyat",
+"hint.optional":"isteğe bağlı",
+"error.negative":"Fiyat negatif olamaz.",
+"error.discountRange":"İndirimler %0 ile %100 arasında olmalıdır.",
+"error.taxRange":"Vergi %0 ile %100 arasında olmalıdır.",
+"error.originalZero":"Etiket fiyatı sıfırdan büyük olmalıdır.",
+"result.salePrice":"İndirimli fiyat",
+"result.save":"Tasarrufunuz",
+"result.saveValue":"{amount} (%{percent})",
+"result.tax":"Vergi",
+"result.total":"Ödenecek toplam",
+"prompt.enterPrice":"Bir fiyat ve bir indirim girin.",
+"prompt.enterBoth":"İki fiyatı da girin",
+"found.increase":"{value} fiyat artışı",
+"found.off":"{value} indirim"
+}}

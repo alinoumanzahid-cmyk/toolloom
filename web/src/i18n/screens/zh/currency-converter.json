@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "title": "货币换算",
+    "loading": "正在加载最新汇率…",
+    "amount": "金额",
+    "from": "从",
+    "to": "到",
+    "swap": "互换货币",
+    "enterAmount": "请输入大于或等于零的金额。",
+    "staleNote": "无法加载最新汇率，正在使用你上次访问时保存的汇率。",
+    "updated": "汇率最后更新时间：{when}。仅供参考，不适用于实际交易。",
+    "unknown": "未知",
+    "credit": "汇率由 Exchange Rate API 提供"
+  }
+}

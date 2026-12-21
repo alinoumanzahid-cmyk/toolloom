@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Fügen Sie ein oder mehrere PNG-Bilder hinzu.",
+    "Wählen Sie die JPG-Qualität. 90 % sind ein guter Kompromiss.",
+    "Laden Sie jedes JPG einzeln oder alle als ZIP herunter."
+  ],
+  "benefits": [
+    "Verkleinert große PNG-Screenshots und Fotos meist deutlich.",
+    "Qualitätsregler, damit Sie zwischen Größe und Schärfe entscheiden.",
+    "Wandelt viele Bilder auf einmal um und lädt sie als ZIP herunter.",
+    "Privat: Ihre Bilder verlassen Ihr Gerät nie."
+  ],
+  "examples": [
+    "Ein PNG-Screenshot mit 4 MB kann bei 90 % Qualität ein JPG mit etwa 400 KB werden.",
+    "Wandeln Sie PNG-Fotos um, bevor Sie sie auf eine Website oder in ein Formular hochladen, die nur JPG akzeptieren."
+  ],
+  "faq": [
+    {
+      "q": "Was passiert mit transparenten Bereichen?",
+      "a": "JPG kann nicht transparent sein, daher werden transparente Bereiche weiß."
+    },
+    {
+      "q": "Welche Qualität sollte ich wählen?",
+      "a": "90 % sehen bei den meisten Bildern fast identisch mit dem Original aus. 70 bis 80 % ergeben kleinere Dateien mit leichter Unschärfe. Unter 60 % kann Blockbildung sichtbar werden."
+    },
+    {
+      "q": "Ist JPG besser als PNG?",
+      "a": "Für Fotos liefert JPG deutlich kleinere Dateien. Für Logos, Screenshots mit Text und Grafiken mit scharfen Kanten oder Transparenz ist PNG meist die bessere Wahl."
+    },
+    {
+      "q": "Gibt es ein Limit für die Dateigröße?",
+      "a": "Jedes Bild darf bis zu 50 MB und 100 Megapixel groß sein, und Sie können bis zu 50 Bilder auf einmal hinzufügen."
+    },
+    {
+      "q": "Werden meine Bilder hochgeladen?",
+      "a": "Nein. Sie werden in Ihrem Browser umgewandelt und nie an einen Server gesendet."
+    }
+  ]
+}

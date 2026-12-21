@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "card.after": "Harga setelah diskon",
+    "card.find": "Cari persentase diskon",
+    "field.originalPrice": "Harga asli",
+    "field.discount": "Diskon (%)",
+    "field.extraDiscount": "Diskon tambahan (%)",
+    "field.tax": "Pajak penjualan atau PPN (%)",
+    "field.salePrice": "Harga diskon",
+    "hint.optional": "opsional",
+    "error.negative": "Harga tidak boleh negatif.",
+    "error.discountRange": "Diskon harus antara 0 dan 100%.",
+    "error.taxRange": "Pajak harus antara 0 dan 100%.",
+    "error.originalZero": "Harga asli harus lebih dari nol.",
+    "result.salePrice": "Harga diskon",
+    "result.save": "Anda hemat",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "Pajak",
+    "result.total": "Total yang dibayar",
+    "prompt.enterPrice": "Masukkan harga dan diskon.",
+    "prompt.enterBoth": "Masukkan kedua harga",
+    "found.increase": "Harga naik {value}",
+    "found.off": "Diskon {value}"
+  }
+}

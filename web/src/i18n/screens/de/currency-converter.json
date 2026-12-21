@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "title": "Währung umrechnen",
+    "loading": "Aktuelle Wechselkurse werden geladen…",
+    "amount": "Betrag",
+    "from": "Von",
+    "to": "Nach",
+    "swap": "Währungen tauschen",
+    "enterAmount": "Geben Sie einen Betrag von null oder mehr ein.",
+    "staleNote": "Es werden gespeicherte Kurse von Ihrem letzten Besuch verwendet, weil die aktuellen nicht geladen werden konnten. ",
+    "updated": "Kurse zuletzt aktualisiert: {when}. Nur zur Information, nicht für echte Transaktionen.",
+    "unknown": "unbekannt",
+    "credit": "Kurse von Exchange Rate API"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "label": "تصویر سے PDF",
+    "jpg.dropTitle": "JPG تصاویر یہاں کھینچ کر چھوڑیں",
+    "jpg.dropHint": "JPG یا JPEG، ہر ایک 50 MB تک",
+    "jpg.dropButton": "JPG تصاویر منتخب کریں",
+    "error.unreadable": "{name} پڑھی نہیں جا سکی۔",
+    "error.createFailed": "PDF نہیں بن سکی۔",
+    "result": "{n} صفحات کی PDF بن گئی ({size})۔",
+    "pagesInOrder": "صفحات ترتیب سے",
+    "moveUp": "{name} اوپر لے جائیں",
+    "moveDown": "{name} نیچے لے جائیں",
+    "pageSize": "صفحے کا سائز",
+    "size.a4": "A4",
+    "size.letter": "US Letter",
+    "size.fit": "تصویر کے مطابق",
+    "orientation": "رخ",
+    "orientation.auto": "خودکار",
+    "orientation.portrait": "عمودی",
+    "orientation.landscape": "افقی",
+    "margin": "حاشیہ",
+    "margin.none": "کوئی نہیں",
+    "margin.small": "چھوٹا",
+    "margin.large": "بڑا",
+    "creating": "بن رہی ہے…",
+    "create.one": "PDF بنائیں ({n} صفحہ)",
+    "create.other": "PDF بنائیں ({n} صفحات)",
+    "clearAll": "سب صاف کریں"
+  }
+}

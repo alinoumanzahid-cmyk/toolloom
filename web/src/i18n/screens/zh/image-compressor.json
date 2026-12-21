@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "图片压缩器",
+    "quality": "质量：{value}",
+    "qualityAria": "压缩质量",
+    "outputFormat": "输出格式",
+    "format.original": "保持原格式",
+    "format.webp": "WebP（最小）",
+    "format.jpeg": "JPG",
+    "images.other": "{n} 张图片",
+    "summary.saved": "{original} → {result}（节省 {percent}%）",
+    "downloadAll": "全部下载（ZIP）",
+    "clearAll": "全部清除",
+    "stat.original": "原始大小：{value}",
+    "stat.compressed": "压缩后：{value}",
+    "stat.saved": "节省 {percent}%",
+    "note.pngLossless": "PNG 是无损格式，因此质量设置不起作用。请选择 WebP 或 JPG 以减小体积。已保留原图。",
+    "note.alreadyOptimized": "这张图片已经优化得很好。已保留原图。",
+    "note.fellBack": "你的浏览器无法保存所选格式，因此改用了 PNG。"
+  }
+}

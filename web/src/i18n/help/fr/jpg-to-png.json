@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Ajoutez une ou plusieurs images JPG ou JPEG.",
+    "Patientez un instant pendant la conversion sur votre appareil.",
+    "Téléchargez chaque PNG, ou tous ensemble dans un ZIP."
+  ],
+  "benefits": [
+    "Convertit plusieurs images à la fois et les télécharge dans un ZIP.",
+    "Confidentiel : vos photos ne quittent jamais votre appareil.",
+    "Conserve toute la taille en pixels de l'original.",
+    "Gratuit, sans inscription et sans filigrane."
+  ],
+  "examples": [
+    "Un fichier photo.jpg de 3 MB devient photo.png, en général plus lourd car le PNG est sans perte.",
+    "Convertissez un logo enregistré en JPG en PNG pour pouvoir le retoucher sans perdre davantage de qualité."
+  ],
+  "faq": [
+    {
+      "q": "Convertir un JPG en PNG améliore-t-il l'image ?",
+      "a": "Non. Un JPG a déjà perdu des détails et le PNG ne peut pas les récupérer. Le PNG évite simplement toute perte supplémentaire quand vous l'enregistrez et le retouchez à nouveau."
+    },
+    {
+      "q": "Pourquoi le PNG est-il plus lourd que le JPG ?",
+      "a": "Le PNG stocke chaque pixel exactement, alors que le JPG supprime des détails pour gagner de la place. Les photos sont souvent 3 à 10 fois plus lourdes en PNG."
+    },
+    {
+      "q": "Le PNG aura-t-il un fond transparent ?",
+      "a": "Non. Un JPG n'a pas de transparence, le PNG a donc le même fond uni. Utilisez un outil de suppression d'arrière-plan pour rendre certaines parties transparentes."
+    },
+    {
+      "q": "Y a-t-il une limite de taille de fichier ?",
+      "a": "Chaque image peut faire jusqu'à 50 MB et 100 mégapixels, et vous pouvez ajouter jusqu'à 50 images à la fois."
+    },
+    {
+      "q": "Mes images sont-elles envoyées ?",
+      "a": "Non. Elles sont converties dans votre navigateur et ne sont jamais envoyées à un serveur."
+    }
+  ]
+}

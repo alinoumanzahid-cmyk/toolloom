@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "La tua data di nascita",
+    "birthLabel": "Data di nascita",
+    "ageAtLabel": "Età al",
+    "ageAtHint": "(lascia vuoto per oggi)",
+    "error.order": "La data di nascita deve essere precedente alla data «Età al».",
+    "error.invalid": "Inserisci una data valida.",
+    "ageCardTitle": "La tua età",
+    "result": "{years} anni, {months} mesi, {days} giorni",
+    "totalMonths": "Mesi totali: {n}",
+    "totalWeeks": "Settimane totali: {n}",
+    "totalDays": "Giorni totali: {n}",
+    "birthdayToday": "Oggi è il tuo compleanno! Compi {turning} anni.",
+    "nextBirthdayOne": "Prossimo compleanno: {date}, compirai {turning} anni, tra {n} giorno.",
+    "nextBirthdayOther": "Prossimo compleanno: {date}, compirai {turning} anni, tra {n} giorni.",
+    "empty": "Inserisci una data di nascita per vedere il risultato."
+  }
+}

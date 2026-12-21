@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade tus imágenes. Puedes añadir varias a la vez.",
+    "Usa las flechas para poner las páginas en el orden que quieras y quita las que no necesites.",
+    "Elige el tamaño de página (A4, Carta o ajustar a la imagen), la orientación y el margen.",
+    "Pulsa Crear PDF y descárgalo."
+  ],
+  "benefits": [
+    "Combina muchas imágenes en un solo PDF, una imagen por página.",
+    "Páginas A4 y Carta de EE. UU., o páginas que se ajustan exactamente a cada imagen, con márgenes opcionales.",
+    "Las fotos conservan su calidad: cada imagen se guarda como JPEG de alta calidad dentro del PDF.",
+    "Privado: el PDF se crea en tu navegador y no se sube nada."
+  ],
+  "examples": [
+    "Tres fotos de teléfono se convierten en un PDF A4 de 3 páginas que puedes enviar por correo.",
+    "Una foto horizontal de 1200 por 800 en A4 con un margen de 36 puntos se escala para caber dentro de los márgenes y se centra."
+  ],
+  "faq": [
+    {
+      "q": "¿Se suben mis imágenes?",
+      "a": "No. El PDF lo crea tu navegador, así que tus imágenes nunca salen de tu dispositivo."
+    },
+    {
+      "q": "¿Qué tamaños de página hay?",
+      "a": "A4, Carta de EE. UU. o Ajustar a la imagen, donde cada página tiene el tamaño de su imagen. Las páginas A4 y Carta giran automáticamente a horizontal con las imágenes anchas, a menos que elijas una orientación."
+    },
+    {
+      "q": "¿Bajará la calidad?",
+      "a": "Las imágenes se guardan como JPEG de alta calidad (92%). Las fotos muy grandes se reducen a un máximo de 4,000 píxeles en el lado más largo para que el PDF tenga un tamaño razonable. Las zonas transparentes se vuelven blancas."
+    },
+    {
+      "q": "¿Cuántas imágenes puedo añadir?",
+      "a": "Hasta 50 a la vez, de hasta 50 MB cada una."
+    },
+    {
+      "q": "¿Puedo cambiar el orden de las páginas?",
+      "a": "Sí. Usa las flechas hacia arriba y hacia abajo junto a cada imagen."
+    },
+    {
+      "q": "¿Qué es un punto?",
+      "a": "Un punto es 1/72 de pulgada, la unidad que usan las páginas PDF. A4 mide 595 por 842 puntos y Carta mide 612 por 792."
+    }
+  ]
+}

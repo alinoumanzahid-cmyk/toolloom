@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "每月",
+    "freq.4": "每季度",
+    "freq.2": "每半年",
+    "freq.1": "每年",
+    "error.principalNegative": "初始金额不能为负数。",
+    "error.rateRange": "利率必须在 0 到 100 之间。",
+    "error.yearsRange": "年数必须大于 0 且不超过 100。",
+    "error.monthlyNegative": "每月存入金额不能为负数。",
+    "error.monthlyNaN": "每月存入金额必须是数字。",
+    "card.savings": "你的储蓄",
+    "card.balance": "你的余额",
+    "field.principal": "初始金额",
+    "field.rate": "年利率（%）",
+    "field.years": "年数",
+    "field.monthly": "每月存入",
+    "field.monthlyHint": "可选",
+    "field.frequency": "计息频率",
+    "result.final": "最终余额",
+    "result.contributed": "你投入的总额",
+    "result.interest": "赚取的利息",
+    "result.empty": "请输入初始金额、利率和年数。",
+    "schedule.label": "逐年明细",
+    "schedule.summary": "逐年余额",
+    "schedule.year": "年",
+    "schedule.balance": "年末余额"
+  }
+}

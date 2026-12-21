@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "title": "Converti valuta",
+    "loading": "Caricamento degli ultimi tassi di cambio…",
+    "amount": "Importo",
+    "from": "Da",
+    "to": "A",
+    "swap": "Inverti valute",
+    "enterAmount": "Inserisci un importo pari o superiore a zero.",
+    "staleNote": "Vengono usati i tassi salvati dalla tua ultima visita perché non è stato possibile caricare quelli più recenti. ",
+    "updated": "Ultimo aggiornamento dei tassi: {when}. Solo a scopo informativo, non per operazioni reali.",
+    "unknown": "sconosciuto",
+    "credit": "Tassi forniti da Exchange Rate API"
+  }
+}

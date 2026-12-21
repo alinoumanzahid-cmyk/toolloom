@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "Enter both numbers",
+    "percent": "Percent (%)",
+    "ofNumber": "Of the number",
+    "number": "Number",
+    "direction": "Direction",
+    "increase": "Increase",
+    "decrease": "Decrease",
+    "card.percentOf.title": "What is X% of Y?",
+    "card.whatPercent.title": "X is what percent of Y?",
+    "card.change.title": "Percentage change from X to Y",
+    "card.adjust.title": "Increase or decrease a number by a percent",
+    "numberX": "Number (X)",
+    "totalY": "Total (Y)",
+    "oldValueX": "Old value (X)",
+    "newValueY": "New value (Y)",
+    "error.divideByZero": "Cannot divide by zero.",
+    "error.fromZero": "A change from zero cannot be shown as a percentage."
+  }
+}

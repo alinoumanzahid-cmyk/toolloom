@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "وزن صفر سے زیادہ ہونا چاہیے۔",
+    "error.heightZero": "قد صفر سے زیادہ ہونا چاہیے۔",
+    "error.implausible": "اعداد چیک کریں: یہ کسی انسان کے لیے بہت زیادہ یا بہت کم لگتے ہیں۔",
+    "range.metric": "{min} سے {max} kg",
+    "range.imperial": "{min} سے {max} lb",
+    "card.measurements": "آپ کی پیمائشیں",
+    "units.label": "اکائیاں",
+    "units.metric": "میٹرک (kg، cm)",
+    "units.imperial": "امپیریل (lb، ft، in)",
+    "field.weightKg": "وزن (kg)",
+    "field.heightCm": "قد (cm)",
+    "field.weightLb": "وزن (lb)",
+    "field.heightFt": "قد (ft)",
+    "field.heightIn": "قد (in)",
+    "card.bmi": "آپ کا BMI",
+    "result.bmi": "BMI",
+    "result.category": "زمرہ",
+    "result.range": "آپ کے قد کے لیے نارمل وزن کی حد",
+    "category.underweight": "کم وزن",
+    "category.normal": "نارمل وزن",
+    "category.overweight": "زائد وزن",
+    "category.obese": "موٹاپا",
+    "note": "20 سال اور اس سے زیادہ عمر کے بالغوں کے لیے۔ BMI ایک موٹا اندازہ ہے، تشخیص نہیں۔",
+    "empty": "اپنا وزن اور قد درج کریں۔"
+  }
+}

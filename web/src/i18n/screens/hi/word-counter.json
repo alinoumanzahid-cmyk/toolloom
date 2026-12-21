@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "वर्ड काउंटर",
+    "textLabel": "आपका टेक्स्ट",
+    "placeholder": "अपना टेक्स्ट यहाँ लिखें या पेस्ट करें…",
+    "stat.words": "शब्द",
+    "stat.characters": "अक्षर",
+    "stat.charactersNoSpaces": "अक्षर (स्पेस के बिना)",
+    "stat.sentences": "वाक्य",
+    "stat.paragraphs": "अनुच्छेद",
+    "stat.readingTime": "पढ़ने का समय",
+    "stat.speakingTime": "बोलने का समय"
+  }
+}

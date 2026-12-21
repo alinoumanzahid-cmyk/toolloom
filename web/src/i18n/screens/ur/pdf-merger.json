@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "PDF مرجر",
+    "filesInOrder": "فائلیں ترتیب سے",
+    "pageCount.one": "{n} صفحہ",
+    "pageCount.other": "{n} صفحات",
+    "moveUp": "{name} اوپر لے جائیں",
+    "moveDown": "{name} نیچے لے جائیں",
+    "removeNamed": "{name} ہٹائیں",
+    "total.oneFileOnePage": "{files} فائل، کل {pages} صفحہ۔ ملانے کے لیے کم از کم ایک اور فائل شامل کریں۔",
+    "total.oneFileManyPages": "{files} فائل، کل {pages} صفحات۔ ملانے کے لیے کم از کم ایک اور فائل شامل کریں۔",
+    "total.manyFilesOnePage": "{files} فائلیں، کل {pages} صفحہ۔",
+    "total.manyFilesManyPages": "{files} فائلیں، کل {pages} صفحات۔",
+    "merging": "ملائی جا رہی ہیں…",
+    "merge": "PDFs ملائیں",
+    "clearAll": "سب صاف کریں",
+    "result": "{files} فائلیں ملا کر {pages} صفحات کی ایک PDF بن گئی ({size})۔",
+    "error.tooMany": "ایک وقت میں صرف {max} فائلیں۔ {name} چھوڑ دی گئی۔",
+    "error.unreadable": "{name} پڑھی نہیں جا سکی۔",
+    "error.mergeFailed": "PDFs ملائی نہیں جا سکیں۔"
+  }
+}

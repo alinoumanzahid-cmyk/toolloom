@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tambahkan gambar Anda. Bisa berupa JPG, PNG, atau WebP.",
+    "Pilih format tujuan. WebP terpilih lebih dulu.",
+    "Atur kualitas untuk WebP dan JPG.",
+    "Unduh tiap file, atau semuanya sebagai ZIP."
+  ],
+  "benefits": [
+    "File WebP sering kali 25 sampai 35% lebih kecil daripada JPG pada kualitas yang mirip.",
+    "Juga mengonversi WebP kembali ke JPG atau PNG untuk program yang tidak bisa membuka WebP.",
+    "Mengonversi banyak gambar sekaligus dan mengunduhnya dalam ZIP.",
+    "Privat: gambar Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "JPG 500 KB sering menjadi WebP sekitar 350 KB tanpa perubahan yang terlihat.",
+    "Ubah WebP yang diunduh dari situs web menjadi JPG yang bisa Anda kirim lewat email."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa menggunakan WebP?",
+      "a": "WebP menghasilkan file lebih kecil daripada JPG atau PNG pada kualitas yang mirip, sehingga halaman dimuat lebih cepat. WebP juga mendukung transparansi."
+    },
+    {
+      "q": "Apakah semua browser mendukung WebP?",
+      "a": "Semua browser terkini dapat menampilkan WebP. Beberapa program lama tidak dapat membukanya, dan saat itulah konversi ke JPG atau PNG membantu."
+    },
+    {
+      "q": "Bisakah Safari membuat WebP?",
+      "a": "Beberapa versi Safari tidak dapat menyimpan WebP. Jika milik Anda tidak bisa, alat ini memberi tahu Anda dan menyimpan PNG sebagai gantinya."
+    },
+    {
+      "q": "Apakah konversi ke WebP mempertahankan transparansi?",
+      "a": "Ya, transparansi dipertahankan jika aslinya memilikinya. Konversi ke JPG mengisi area transparan dengan warna putih."
+    },
+    {
+      "q": "Apakah gambar saya diunggah?",
+      "a": "Tidak. Gambar dikonversi di browser Anda dan tidak pernah dikirim ke server."
+    }
+  ]
+}

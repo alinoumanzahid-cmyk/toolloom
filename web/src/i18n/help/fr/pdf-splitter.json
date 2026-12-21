@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez votre fichier PDF. Le nombre de pages s'affiche.",
+    "Choisissez comment découper : un fichier par page, toutes les N pages, ou des plages personnalisées comme 1-3, 4-6.",
+    "Cliquez sur Découper le PDF.",
+    "Téléchargez le résultat : un PDF, ou un ZIP avec toutes les parties."
+  ],
+  "benefits": [
+    "Trois façons de découper : chaque page, toutes les N pages, ou les plages que vous saisissez.",
+    "Les parties sont nommées dans l'ordre, elles se trient donc correctement dans vos dossiers.",
+    "Le texte reste net, car les pages sont copiées telles quelles.",
+    "Confidentiel : votre document ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Un PDF de 10 pages découpé toutes les 4 pages donne trois fichiers avec les pages 1-4, 5-8 et 9-10.",
+    "Les plages 1-3, 4-6 transforment un PDF de 6 pages en deux fichiers de 3 pages."
+  ],
+  "faq": [
+    {
+      "q": "Mes PDF sont-ils envoyés ?",
+      "a": "Non. Le découpage s'effectue dans votre navigateur, votre fichier reste donc sur votre appareil."
+    },
+    {
+      "q": "Comment écrire les plages de pages ?",
+      "a": "Séparez les parties par des virgules et utilisez un tiret pour une plage. 1-3, 4-6 crée deux fichiers. 1, 3, 5 crée trois fichiers d'une page chacun. La numérotation des pages commence à 1."
+    },
+    {
+      "q": "Les plages peuvent-elles se chevaucher ?",
+      "a": "Oui. 1-3, 3-5 crée deux fichiers qui contiennent tous les deux la page 3."
+    },
+    {
+      "q": "Et les PDF protégés par mot de passe ?",
+      "a": "Ils ne peuvent pas être découpés ici. Retirez d'abord le mot de passe dans l'application que vous avez utilisée pour les protéger."
+    },
+    {
+      "q": "Les signets, champs de formulaire et liens seront-ils conservés ?",
+      "a": "Le contenu des pages, le texte et les images sont conservés. Les signets, les champs de formulaire et les liens vers d'autres pages peuvent ne pas être repris."
+    },
+    {
+      "q": "Pourquoi obtiens-je un fichier ZIP ?",
+      "a": "Quand le résultat est composé de plusieurs PDF, ils sont regroupés dans un seul ZIP pour que vous ne téléchargiez qu'une fois. Un résultat unique est téléchargé en PDF."
+    }
+  ]
+}

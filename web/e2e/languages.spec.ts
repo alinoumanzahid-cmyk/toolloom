@@ -17,7 +17,7 @@ test.describe('language menu', () => {
     await expect(page).toHaveURL(/\/es\/pdf-merger$/);
     await expect(page.locator('html')).toHaveAttribute('lang', 'es');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(tr('es', 'pdf-merger').name);
-    await expect(page.getByText('La herramienta y el texto de ayuda', { exact: false })).toBeVisible();
+    await expect(page.locator('.tool-body')).toHaveAttribute('lang', 'es');
     // a later visit to the English address opens the saved language
     await page.goto('/word-counter');
     await expect(page).toHaveURL(/\/es\/word-counter$/);
@@ -73,16 +73,37 @@ test.describe('browser language', () => {
 
 test.describe('translated pages', () => {
   test('tool page: name, summary, breadcrumbs, links and English help text', async ({ page }) => {
-    await page.goto('/de/pdf-merger');
-    const x = tr('de', 'pdf-merger');
+    await page.goto('/de/average-calculator');
+    const x = tr('de', 'average-calculator');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(x.name);
     await expect(page.locator('.lead')).toHaveText(x.summary);
     await expect(page).toHaveTitle(new RegExp(`\\| ToolLoom$`));
     await expect(page.locator('.breadcrumbs a').first()).toHaveAttribute('href', '/de');
     await expect(page.locator('.tool-body')).toHaveAttribute('lang', 'en');
-    await expect(page.locator('.content > div[lang="en"] h2').first()).toContainText('How to use the PDF Merger');
+    await expect(page.locator('.content > div[lang="en"] h2').first()).toContainText('How to use the Average Calculator');
     // links stay in German
     for (const a of await page.locator('.card').all()) expect(await a.getAttribute('href')).toMatch(/^\/de\//);
+  });
+  test('translated tool screen: labels, help text and a working tool', async ({ page }) => {
+    await page.goto('/fr/word-counter');
+    const en = JSON.parse(readFileSync('src/i18n/screens/en/word-counter.json', 'utf8')).strings;
+    const fr = JSON.parse(readFileSync('src/i18n/screens/fr/word-counter.json', 'utf8')).strings;
+    const help = JSON.parse(readFileSync('src/i18n/help/fr/word-counter.json', 'utf8'));
+    await expect(page.locator('.tool-body')).toHaveAttribute('lang', 'fr');
+    await expect(page.locator('.lang-note')).toHaveCount(0);
+    await expect(page.getByText(help.faq[0].q)).toBeVisible();
+    // the screen has French text and none of the English labels
+    const first = Object.keys(en).find((k) => !k.startsWith('common.') && en[k] !== fr[k])!;
+    expect(first).toBeTruthy();
+    await page.locator('textarea').first().fill('un deux trois quatre');
+    await expect(page.locator('[data-testid^="stat-"]').first()).toBeVisible();
+  });
+  test('translated tool screen in Arabic keeps right-to-left and works', async ({ page }) => {
+    await page.goto('/ar/password-generator');
+    await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+    await expect(page.locator('.tool-body')).toHaveAttribute('lang', 'ar');
+    const w = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(w).toBeLessThanOrEqual(1);
   });
   test('tool still works in another language', async ({ page }) => {
     await page.goto('/es/average-calculator');

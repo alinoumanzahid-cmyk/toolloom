@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Conta parole",
+    "textLabel": "Il tuo testo",
+    "placeholder": "Scrivi o incolla qui il tuo testo…",
+    "stat.words": "Parole",
+    "stat.characters": "Caratteri",
+    "stat.charactersNoSpaces": "Caratteri (senza spazi)",
+    "stat.sentences": "Frasi",
+    "stat.paragraphs": "Paragrafi",
+    "stat.readingTime": "Tempo di lettura",
+    "stat.speakingTime": "Tempo di esposizione"
+  }
+}

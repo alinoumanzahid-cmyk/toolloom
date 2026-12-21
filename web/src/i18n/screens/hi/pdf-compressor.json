@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "label": "PDF कंप्रेसर",
+    "error.failed": "PDF कंप्रेस नहीं हो सकी।",
+    "progress": "इमेज {n}/{total} कंप्रेस हो रही है…",
+    "pages.one": "{n} पेज",
+    "pages.other": "{n} पेज",
+    "level.legend": "कंप्रेशन स्तर",
+    "level.low": "हल्का",
+    "level.low.hint": "बेहतरीन क्वालिटी, फ़ाइल थोड़ी छोटी",
+    "level.medium": "मध्यम",
+    "level.medium.hint": "अच्छी क्वालिटी, फ़ाइल काफ़ी छोटी",
+    "level.high": "तेज़",
+    "level.high.hint": "सबसे छोटी फ़ाइल, इमेज थोड़ी धुंधली",
+    "compress": "PDF कंप्रेस करें",
+    "compressing": "कंप्रेस हो रही है…",
+    "chooseAnother": "दूसरी PDF चुनें",
+    "saved": "({percent} बचत)",
+    "recompressed": "{images} में से {replaced} इमेज दोबारा कंप्रेस की गईं।",
+    "downloadCompressed": "कंप्रेस की हुई PDF डाउनलोड करें",
+    "noSave.noImages": "यह PDF छोटी नहीं की जा सकी। इसमें कोई तस्वीर नहीं है, ज़्यादातर टेक्स्ट है और पहले से छोटी है।",
+    "noSave.withImages": "यह PDF छोटी नहीं की जा सकी। इसकी {images} इमेज में से {eligible} दोबारा कंप्रेस हो सकती थीं, पर कोई छोटी नहीं हुई। ज़्यादा तेज़ स्तर आज़माएँ।"
+  }
+}

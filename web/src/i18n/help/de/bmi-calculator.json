@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie metrisch (kg und cm) oder imperial (Pfund, Fuß und Zoll).",
+    "Geben Sie Ihr Gewicht und Ihre Größe ein.",
+    "Lesen Sie Ihren BMI und seine Kategorie ab.",
+    "Nutzen Sie den gesunden Gewichtsbereich, um zu sehen, was ein BMI von 18,5 bis 24,9 für Ihre Größe bedeutet."
+  ],
+  "benefits": [
+    "Funktioniert in Kilogramm und Zentimetern oder in Pfund, Fuß und Zoll.",
+    "Zeigt den Gewichtsbereich, der für Ihre Größe einem normalen BMI entspricht.",
+    "Verwendet die Standardkategorien der Weltgesundheitsorganisation für Erwachsene.",
+    "Privat: Ihre Angaben verlassen Ihr Gerät nie."
+  ],
+  "examples": [
+    "70 kg bei 175 cm ergeben einen BMI von 22,9, was im Normalgewichtsbereich liegt.",
+    "6 ft (72 in) und 200 lb ergeben einen BMI von 27,1, was im Bereich des Übergewichts liegt."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird der BMI berechnet?",
+      "a": "Der BMI ist Ihr Gewicht in Kilogramm geteilt durch Ihre Größe in Metern zum Quadrat. In Pfund und Zoll gilt dieselbe Formel nach der Umrechnung ins metrische System."
+    },
+    {
+      "q": "Welche BMI-Kategorien gibt es?",
+      "a": "Für Erwachsene: unter 18,5 ist Untergewicht, 18,5 bis 24,9 ist Normalgewicht, 25 bis 29,9 ist Übergewicht und 30 oder mehr ist Adipositas."
+    },
+    {
+      "q": "Ist der BMI für alle genau?",
+      "a": "Nein. Der BMI unterscheidet nicht zwischen Muskeln und Fett, daher können Sportler hohe Werte erreichen. Er eignet sich auch nicht in gleicher Weise für Kinder, Jugendliche, Schwangere oder ältere Menschen. Betrachten Sie ihn als groben Richtwert."
+    },
+    {
+      "q": "Ist das eine medizinische Beratung?",
+      "a": "Nein. Es ist ein allgemeiner Rechner. Sprechen Sie mit einer Ärztin, einem Arzt oder einer Ernährungsberatung über Ihre Gesundheit und Ihr Gewicht."
+    },
+    {
+      "q": "Unterscheiden sich die Kategorien je nach Land?",
+      "a": "Die WHO-Kategorien werden fast überall verwendet. Einige Länder, auch in Teilen Asiens, empfehlen niedrigere Grenzwerte für das Gesundheitsrisiko. Fragen Sie Ihren Arzt, welche für Sie gelten."
+    }
+  ]
+}

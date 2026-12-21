@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "El peso debe ser mayor que cero.",
+    "error.heightZero": "La estatura debe ser mayor que cero.",
+    "error.implausible": "Revisa los números: parecen demasiado grandes o demasiado pequeños para una persona.",
+    "range.metric": "De {min} a {max} kg",
+    "range.imperial": "De {min} a {max} lb",
+    "card.measurements": "Tus medidas",
+    "units.label": "Unidades",
+    "units.metric": "Métrico (kg, cm)",
+    "units.imperial": "Imperial (lb, ft, in)",
+    "field.weightKg": "Peso (kg)",
+    "field.heightCm": "Estatura (cm)",
+    "field.weightLb": "Peso (lb)",
+    "field.heightFt": "Estatura (ft)",
+    "field.heightIn": "Estatura (in)",
+    "card.bmi": "Tu IMC",
+    "result.bmi": "IMC",
+    "result.category": "Categoría",
+    "result.range": "Rango de peso normal para tu estatura",
+    "category.underweight": "Bajo peso",
+    "category.normal": "Peso normal",
+    "category.overweight": "Sobrepeso",
+    "category.obese": "Obesidad",
+    "note": "Para adultos de 20 años o más. El IMC es una guía aproximada, no un diagnóstico.",
+    "empty": "Introduce tu peso y tu estatura."
+  }
+}

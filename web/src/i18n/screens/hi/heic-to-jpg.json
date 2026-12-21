@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "HEIC से JPG कन्वर्टर",
+    "error.wrongType": "{name}: यह टूल HEIC या HEIF फ़ोटो लेता है।",
+    "error.empty": "{name}: फ़ाइल खाली है।",
+    "error.tooLarge": "{name}: 50 MB से बड़ी है।",
+    "drop.title": "HEIC फ़ोटो यहाँ खींचकर छोड़ें",
+    "drop.reading": "फ़ोटो पढ़ी जा रही हैं…",
+    "drop.hint": "HEIC या HEIF, हर फ़ाइल 50 MB तक। पहली फ़ोटो में कुछ सेकंड लग सकते हैं।",
+    "drop.button": "HEIC फ़ोटो चुनें",
+    "convertToLabel": "इसमें बदलें",
+    "convertTo": "{format} में बदलें",
+    "quality": "क्वालिटी:",
+    "qualityLabel": "JPG क्वालिटी",
+    "downloadAll": "सब डाउनलोड करें (ZIP)",
+    "clearAll": "सब साफ़ करें"
+  }
+}

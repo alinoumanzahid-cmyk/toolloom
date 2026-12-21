@@ -3,16 +3,19 @@
 import { useState } from 'react';
 import { MAX_LENGTH, MIN_LENGTH, buildCharset, entropyBits, generatePassword, strengthLabel, type PasswordOptions } from '@/lib/security/password';
 import { Card } from './CalcParts';
+import { useScreen } from '@/i18n/Screen';
 
-const TYPES: { key: keyof PasswordOptions; label: string }[] = [
-  { key: 'lowercase', label: 'Lowercase (a-z)' },
-  { key: 'uppercase', label: 'Uppercase (A-Z)' },
-  { key: 'numbers', label: 'Numbers (0-9)' },
-  { key: 'symbols', label: 'Symbols (!@#$…)' },
-  { key: 'excludeAmbiguous', label: 'Exclude look-alikes (l, 1, I, O, 0)' },
-];
+const TYPE_KEYS: (keyof PasswordOptions)[] = ['lowercase', 'uppercase', 'numbers', 'symbols', 'excludeAmbiguous'];
 
 export function PasswordGenerator() {
+  const { s } = useScreen();
+  const typeLabels: Record<keyof PasswordOptions, string> = {
+    lowercase: s('type.lowercase'),
+    uppercase: s('type.uppercase'),
+    numbers: s('type.numbers'),
+    symbols: s('type.symbols'),
+    excludeAmbiguous: s('type.excludeAmbiguous'),
+  };
   const [length, setLength] = useState(16);
   const [opts, setOpts] = useState<PasswordOptions>({ lowercase: true, uppercase: true, numbers: true, symbols: true, excludeAmbiguous: false });
   const [password, setPassword] = useState('');
@@ -34,28 +37,28 @@ export function PasswordGenerator() {
   };
 
   return (
-    <Card title="Generate a password">
+    <Card title={s('title')}>
       <label className="field">
-        <span>Length: <strong data-testid="pw-length">{length}</strong></span>
-        <input type="range" min={MIN_LENGTH} max={MAX_LENGTH} value={length} onChange={(e) => changeLength(Number(e.target.value))} aria-label="Password length" />
+        <span>{s('length')} <strong data-testid="pw-length">{length}</strong></span>
+        <input type="range" min={MIN_LENGTH} max={MAX_LENGTH} value={length} onChange={(e) => changeLength(Number(e.target.value))} aria-label={s('lengthAria')} />
       </label>
       <fieldset className="checks">
-        <legend>Characters to include</legend>
-        {TYPES.map((t) => (
-          <label key={t.key} className="check">
-            <input type="checkbox" checked={opts[t.key]} onChange={() => toggle(t.key)} /> {t.label}
+        <legend>{s('charactersLegend')}</legend>
+        {TYPE_KEYS.map((k) => (
+          <label key={k} className="check">
+            <input type="checkbox" checked={opts[k]} onChange={() => toggle(k)} /> {typeLabels[k]}
           </label>
         ))}
       </fieldset>
-      {noType && <p className="error" role="status">Choose at least one type of character.</p>}
-      <label htmlFor="pw-out" className="visually-hidden">Your password</label>
-      <input id="pw-out" className="pw-out" type="text" readOnly value={password} placeholder="Press Generate" spellCheck={false} autoComplete="off" data-testid="pw-out" />
+      {noType && <p className="error" role="status">{s('error.noType')}</p>}
+      <label htmlFor="pw-out" className="visually-hidden">{s('yourPassword')}</label>
+      <input id="pw-out" className="pw-out" type="text" readOnly value={password} placeholder={s('placeholder')} spellCheck={false} autoComplete="off" data-testid="pw-out" />
       {password && (
-        <p role="status" aria-live="polite">Strength: <strong data-testid="pw-strength">{strengthLabel(bits)}</strong> <span className="muted">(about {bits} bits)</span></p>
+        <p role="status" aria-live="polite">{s('strength')} <strong data-testid="pw-strength">{strengthLabel(bits)}</strong> <span className="muted">{s('aboutBits', { bits })}</span></p>
       )}
       <div className="actions">
-        <button type="button" className="btn btn-primary" onClick={() => regenerate(length, opts)} disabled={noType}>Generate</button>
-        <button type="button" className="btn" onClick={copy} disabled={!password}>{copied ? 'Copied' : 'Copy'}</button>
+        <button type="button" className="btn btn-primary" onClick={() => regenerate(length, opts)} disabled={noType}>{s('generate')}</button>
+        <button type="button" className="btn" onClick={copy} disabled={!password}>{copied ? s('common.copied') : s('common.copy')}</button>
       </div>
     </Card>
   );

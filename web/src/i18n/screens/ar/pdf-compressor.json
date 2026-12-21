@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "label": "ضاغط PDF",
+    "error.failed": "تعذر ضغط ملف PDF.",
+    "progress": "جارٍ ضغط الصورة {n} من {total}…",
+    "pages.zero": "{n} صفحة",
+    "pages.one": "{n} صفحة",
+    "pages.two": "صفحتان",
+    "pages.few": "{n} صفحات",
+    "pages.many": "{n} صفحة",
+    "pages.other": "{n} صفحة",
+    "level.legend": "مستوى الضغط",
+    "level.low": "خفيف",
+    "level.low.hint": "أفضل جودة، حجم أصغر",
+    "level.medium": "متوسط",
+    "level.medium.hint": "جودة جيدة، حجم أصغر بكثير",
+    "level.high": "قوي",
+    "level.high.hint": "أصغر حجم، صور أقل وضوحًا",
+    "compress": "ضغط PDF",
+    "compressing": "جارٍ الضغط…",
+    "chooseAnother": "اختيار ملف PDF آخر",
+    "saved": "(تم توفير {percent})",
+    "recompressed": "تمت إعادة ضغط {replaced} من {images} صورة.",
+    "downloadCompressed": "تنزيل ملف PDF المضغوط",
+    "noSave.noImages": "تعذر تصغير هذا الملف. لا يحتوي على صور، فهو نصي في معظمه وصغير أصلًا.",
+    "noSave.withImages": "تعذر تصغير هذا الملف. أمكن إعادة ضغط {eligible} من أصل {images} صورة، ولم تصغر أي منها. جرّب مستوى أقوى."
+  }
+}

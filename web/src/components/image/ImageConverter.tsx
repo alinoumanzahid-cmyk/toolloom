@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { encodeImage } from '@/lib/image/codec';
 import { convertNote, formatLabel } from '@/lib/image/convert';
 import { formatBytes, outputName } from '@/lib/image/format';
+import { useScreen } from '@/i18n/Screen';
 import { Dropzone } from './Dropzone';
 import { ImageList } from './ImageList';
 import { useImageBatch, type ProcessResult } from './useImageBatch';
@@ -13,7 +14,7 @@ const ALL_TARGETS: [Target, string][] = [['image/jpeg', 'JPG'], ['image/png', 'P
 
 /** Settings for the single-purpose pages (JPG to PNG and so on). With none, it is the general converter. */
 export type ConverterPreset = {
-  label: string;
+  id: 'jpgToPng' | 'pngToJpg' | 'webp';
   targets: Target[];
   /** Input types accepted. Others are refused with a clear message. */
   from?: { types: string[]; label: string; accept: string };
@@ -21,16 +22,17 @@ export type ConverterPreset = {
 };
 
 export function ImageConverter({ preset }: { preset?: ConverterPreset }) {
+  const { s } = useScreen();
   const TARGETS = preset ? preset.targets.map((t) => ALL_TARGETS.find(([m]) => m === t)!) : ALL_TARGETS;
   const [target, setTarget] = useState<Target>(TARGETS[0][0]);
   const [quality, setQuality] = useState(90);
 
   const { items, messages, loading, addFiles, remove, clear, downloadAll } = useImageBatch(
     { target, quality },
-    async (d, file, s): Promise<ProcessResult> => {
-      const enc = await encodeImage(d.bitmap, d.width, d.height, s.target, s.quality / 100);
+    async (d, file, st): Promise<ProcessResult> => {
+      const enc = await encodeImage(d.bitmap, d.width, d.height, st.target, st.quality / 100);
       const notes = [convertNote(file.type, enc.mime)];
-      if (enc.fellBack) notes.push('Your browser cannot save the chosen format, so PNG was used.');
+      if (enc.fellBack) notes.push(s('fellBack'));
       return {
         blob: enc.blob,
         mime: enc.mime,
@@ -45,25 +47,25 @@ export function ImageConverter({ preset }: { preset?: ConverterPreset }) {
   const done = items.filter((i) => i.result);
 
   return (
-    <section className="tool-box" aria-label={preset?.label ?? 'Image converter'}>
-      <Dropzone onFiles={addFiles} loading={loading} text={preset?.from ? { hint: `${preset.from.label}, up to 50 MB each`, accept: preset.from.accept } : undefined} />
+    <section className="tool-box" aria-label={!preset ? s('title') : preset.id === 'jpgToPng' ? s('preset.jpgToPng') : preset.id === 'pngToJpg' ? s('preset.pngToJpg') : s('preset.webp')}>
+      <Dropzone onFiles={addFiles} loading={loading} text={preset?.from ? { hint: s('dropHint', { label: preset.from.label }), accept: preset.from.accept } : undefined} />
       {messages.length > 0 && (
         <ul className="error-list" role="alert">
           {messages.map((m) => <li key={m}>{m}</li>)}
         </ul>
       )}
-      {TARGETS.length > 1 && <div className="tabs" role="tablist" aria-label="Convert to">
+      {TARGETS.length > 1 && <div className="tabs" role="tablist" aria-label={s('convertToGroup')}>
         {TARGETS.map(([m, label]) => (
           <button key={m} role="tab" aria-selected={target === m} className={`tab${target === m ? ' tab-active' : ''}`} onClick={() => setTarget(m)}>
-            Convert to {label}
+            {s('convertTo', { label })}
           </button>
         ))}
       </div>}
       {target !== 'image/png' && (
         <div className="controls">
           <label className="field">
-            <span>Quality: <strong>{quality}%</strong></span>
-            <input type="range" min={10} max={100} value={quality} onChange={(e) => setQuality(Number(e.target.value))} aria-label="Conversion quality" />
+            <span>{s('quality')} <strong>{quality}%</strong></span>
+            <input type="range" min={10} max={100} value={quality} onChange={(e) => setQuality(Number(e.target.value))} aria-label={s('qualityLabel')} />
           </label>
         </div>
       )}
@@ -71,9 +73,9 @@ export function ImageConverter({ preset }: { preset?: ConverterPreset }) {
         <>
           <div className="actions">
             <button type="button" className="btn btn-primary" disabled={done.length === 0} onClick={() => downloadAll(preset?.zip ?? 'converted-images.zip')}>
-              {done.length > 1 ? 'Download all (ZIP)' : 'Download'}
+              {done.length > 1 ? s('downloadAll') : s('common.download')}
             </button>
-            <button type="button" className="btn" onClick={clear}>Clear all</button>
+            <button type="button" className="btn" onClick={clear}>{s('clearAll')}</button>
           </div>
           <ImageList
             items={items}

@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Pilih kalkulator yang sesuai dengan pertanyaan Anda, misalnya Berapa X% dari Y.",
+    "Ketik dua angka Anda. Jawaban langsung muncul.",
+    "Ubah angka untuk mencoba kasus lain. Desimal tidak masalah.",
+    "Gunakan kalkulator perubahan persentase untuk membandingkan nilai lama dan nilai baru."
+  ],
+  "benefits": [
+    "Empat kalkulator dalam satu halaman: persen dari, berapa persen, perubahan persen, dan kenaikan atau penurunan.",
+    "Hasil instan tanpa tombol yang perlu ditekan.",
+    "Mendukung desimal dan nilai negatif, serta memperingatkan Anda jika perhitungan tidak mungkin dilakukan, seperti pembagian dengan nol.",
+    "Privat dan gratis, tanpa pendaftaran."
+  ],
+  "examples": [
+    "Berapa 15% dari 200? Jawabannya 30, berguna untuk tip dan diskon.",
+    "Harga naik dari 80 menjadi 100. Itu kenaikan 25%.",
+    "Potong 20% dari harga 150: turunkan 150 sebesar 20% menjadi 120."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara menghitung persentase dari sebuah angka?",
+      "a": "Kalikan angka dengan persentasenya lalu bagi 100. Misalnya, 15% dari 200 adalah 200 x 15 / 100 = 30."
+    },
+    {
+      "q": "Bagaimana cara menghitung perubahan persentase?",
+      "a": "Kurangkan nilai lama dari nilai baru, bagi dengan nilai lama, lalu kalikan 100. Hasil positif berarti kenaikan dan hasil negatif berarti penurunan."
+    },
+    {
+      "q": "Mengapa perubahan persen tidak bisa dihitung dari nol?",
+      "a": "Rumusnya membagi dengan nilai awal, dan pembagian dengan nol tidak memiliki jawaban. Perubahan apa pun dari nol tidak terdefinisi sebagai persentase."
+    },
+    {
+      "q": "Apa perbedaan antara persen dan poin persentase?",
+      "a": "Jika suatu tingkat naik dari 10% menjadi 15%, berarti naik 5 poin persentase, yaitu kenaikan 50% pada tingkat tersebut."
+    },
+    {
+      "q": "Bagaimana cara memotong diskon dari harga?",
+      "a": "Gunakan kalkulator penurunan: masukkan harga dan persen diskon. Hasilnya adalah harga setelah diskon."
+    },
+    {
+      "q": "Berapa banyak desimal yang ditampilkan?",
+      "a": "Hasil dibulatkan hingga paling banyak 4 angka desimal."
+    }
+  ]
+}

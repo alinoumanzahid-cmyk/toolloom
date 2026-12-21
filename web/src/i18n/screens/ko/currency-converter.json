@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "title": "환율 계산",
+    "loading": "최신 환율을 불러오는 중…",
+    "amount": "금액",
+    "from": "보내는 통화",
+    "to": "받는 통화",
+    "swap": "통화 바꾸기",
+    "enterAmount": "0 이상의 금액을 입력하세요.",
+    "staleNote": "최신 환율을 불러오지 못해 지난 방문 때 저장된 환율을 사용하고 있습니다. ",
+    "updated": "환율 최종 업데이트: {when}. 참고용이며 실제 거래에는 사용할 수 없습니다.",
+    "unknown": "알 수 없음",
+    "credit": "환율 제공: Exchange Rate API"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci l'importo iniziale e il tasso di interesse annuo.",
+    "Inserisci per quanti anni risparmierai.",
+    "Scegli ogni quanto vengono aggiunti gli interessi ed eventuali versamenti mensili.",
+    "Leggi il saldo finale, il totale versato e gli interessi maturati."
+  ],
+  "benefits": [
+    "Mostra quanta parte del saldo finale è fatta di interessi e non di denaro che hai versato tu.",
+    "Supporta la capitalizzazione annuale, semestrale, trimestrale e mensile.",
+    "Include versamenti mensili facoltativi e una tabella anno per anno.",
+    "Riservato: nulla di ciò che inserisci viene inviato da nessuna parte."
+  ],
+  "examples": [
+    "1.000 al 5% per 10 anni con capitalizzazione mensile crescono fino a circa 1.647,01.",
+    "10.000 al 7% per 20 anni con capitalizzazione annuale diventano circa 38.696,84."
+  ],
+  "faq": [
+    {
+      "q": "Cos'è l'interesse composto?",
+      "a": "È l'interesse calcolato sia sul denaro iniziale sia sugli interessi già aggiunti. Su lunghi periodi fa crescere i saldi più in fretta dell'interesse semplice."
+    },
+    {
+      "q": "Quando vengono aggiunti versamenti e interessi?",
+      "a": "I versamenti si fanno alla fine di ogni mese. Gli interessi vengono aggiunti alla fine di ogni periodo di capitalizzazione, sul saldo di quel momento, prima del versamento del mese."
+    },
+    {
+      "q": "Include imposte, commissioni o inflazione?",
+      "a": "No. Il risultato è al lordo di imposte, commissioni e inflazione, e presuppone che il tasso resti uguale per tutta la durata."
+    },
+    {
+      "q": "Il risultato è una promessa?",
+      "a": "No. Risparmi e investimenti reali cambiano nel tempo. Usa il risultato come una stima."
+    },
+    {
+      "q": "Perché una capitalizzazione più frequente aiuta solo un po'?",
+      "a": "Passare dalla capitalizzazione annuale a quella mensile aggiunge poco. Il tasso e la durata contano molto di più."
+    }
+  ]
+}

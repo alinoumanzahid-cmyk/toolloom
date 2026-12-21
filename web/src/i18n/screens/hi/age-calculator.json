@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "birthCardTitle": "आपकी जन्म तिथि",
+    "birthLabel": "जन्म तिथि",
+    "ageAtLabel": "इस तारीख़ पर उम्र",
+    "ageAtHint": "(आज के लिए खाली छोड़ें)",
+    "error.order": "जन्म तिथि \"इस तारीख़ पर उम्र\" की तारीख़ से पहले की होनी चाहिए।",
+    "error.invalid": "कृपया सही तारीख़ डालें।",
+    "ageCardTitle": "आपकी उम्र",
+    "result": "{years} साल, {months} महीने, {days} दिन",
+    "totalMonths": "कुल महीने: {n}",
+    "totalWeeks": "कुल हफ़्ते: {n}",
+    "totalDays": "कुल दिन: {n}",
+    "birthdayToday": "आज जन्मदिन है! {turning} साल के हो गए।",
+    "nextBirthdayOne": "अगला जन्मदिन: {date}, {turning} साल के होंगे, {n} दिन बाकी।",
+    "nextBirthdayOther": "अगला जन्मदिन: {date}, {turning} साल के होंगे, {n} दिन बाकी।",
+    "empty": "नतीजा देखने के लिए जन्म तिथि डालें।"
+  }
+}

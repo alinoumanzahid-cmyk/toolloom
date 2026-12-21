@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "label": "图片转 PDF",
+    "jpg.dropTitle": "将 JPG 照片拖放到这里",
+    "jpg.dropHint": "JPG 或 JPEG，每张最大 50 MB",
+    "jpg.dropButton": "选择 JPG 照片",
+    "error.unreadable": "无法读取 {name}。",
+    "error.createFailed": "无法创建 PDF。",
+    "result": "已创建 {n} 页的 PDF（{size}）。",
+    "pagesInOrder": "页面顺序",
+    "moveUp": "上移 {name}",
+    "moveDown": "下移 {name}",
+    "pageSize": "页面大小",
+    "size.a4": "A4",
+    "size.letter": "US Letter",
+    "size.fit": "适应图片",
+    "orientation": "方向",
+    "orientation.auto": "自动",
+    "orientation.portrait": "纵向",
+    "orientation.landscape": "横向",
+    "margin": "页边距",
+    "margin.none": "无",
+    "margin.small": "小",
+    "margin.large": "大",
+    "creating": "正在创建…",
+    "create.other": "创建 PDF（{n} 页）",
+    "clearAll": "全部清除"
+  }
+}

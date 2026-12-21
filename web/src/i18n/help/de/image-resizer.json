@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie ein oder mehrere Bilder hinzu, indem Sie sie hineinziehen oder auf den Upload-Bereich klicken.",
+    "Wählen Sie einen Modus: exakte Pixel, Prozent oder eine Vorgabe wie 1080 x 1080 für einen quadratischen Social-Media-Beitrag.",
+    "Lassen Sie „Seitenverhältnis beibehalten“ eingeschaltet, damit nichts verzerrt wird. Ändern Sie die Breite, und die Höhe folgt automatisch.",
+    "Wählen Sie bei Bedarf ein Ausgabeformat, prüfen Sie die Vorschau und laden Sie Ihre verkleinerten Bilder herunter."
+  ],
+  "benefits": [
+    "Privat: Nichts wird hochgeladen, die gesamte Größenänderung läuft auf Ihrem Gerät.",
+    "Exakte Ergebnisse: Geben Sie die Pixelgröße ein, die ein Formular, eine Website oder eine Plattform verlangt.",
+    "Stapelfreundlich: Ändern Sie viele Bilder auf einmal und laden Sie sie zusammen als ZIP herunter.",
+    "Ohne Wasserzeichen, Anmeldung und Tageslimits."
+  ],
+  "examples": [
+    "Verkleinern Sie ein Foto mit 4000 x 3000 auf 1600 x 1200 für einen Blogbeitrag oder auf 50 % für einen schnellen E-Mail-Anhang.",
+    "Nutzen Sie die Vorgabe 1080 x 1080, um ein quadratisches Bild für soziale Medien vorzubereiten."
+  ],
+  "faq": [
+    {
+      "q": "Werden meine Bilder auf einen Server hochgeladen?",
+      "a": "Nein. Die Größenänderung geschieht in Ihrem Browser. Ihre Bilder verlassen Ihr Gerät nie."
+    },
+    {
+      "q": "Was bedeutet „Seitenverhältnis beibehalten“?",
+      "a": "Es behält das ursprüngliche Verhältnis von Breite zu Höhe bei, damit das Bild nicht gestreckt oder gestaucht wird. Ist es eingeschaltet, aktualisiert die Änderung einer Abmessung die andere."
+    },
+    {
+      "q": "Verringert die Größenänderung die Bildqualität?",
+      "a": "Wenn Sie ein Bild verkleinern, bleibt es scharf. Wenn Sie es größer als das Original machen, entstehen keine neuen Details, daher können vergrößerte Bilder weich wirken."
+    },
+    {
+      "q": "Welche Ausgabeformate gibt es?",
+      "a": "JPG, PNG und WebP. Manche Browser können WebP nicht speichern. In diesem Fall teilt Ihnen das Tool das mit und verwendet stattdessen PNG."
+    },
+    {
+      "q": "Was passiert mit transparenten PNG-Hintergründen?",
+      "a": "Die Transparenz bleibt bei PNG und WebP erhalten. JPG unterstützt keine Transparenz, daher werden transparente Bereiche weiß."
+    },
+    {
+      "q": "Wie groß darf das Ergebnis sein?",
+      "a": "Die Ausgabe ist auf 16.000 Pixel pro Seite und insgesamt 100 Megapixel begrenzt, damit Ihr Browser stabil bleibt."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Masukkan jumlah yang ingin dikonversi.",
+    "Pilih mata uang yang Anda miliki dan mata uang yang Anda inginkan.",
+    "Lihat jumlah hasil konversi dan kurs.",
+    "Gunakan tombol tukar untuk mengonversi ke arah sebaliknya."
+  ],
+  "benefits": [
+    "Lebih dari 160 mata uang, termasuk dolar AS, euro, pound, rupee Pakistan, rupee India, dirham UEA, riyal Saudi, dan yen.",
+    "Kurs diperbarui sekali sehari, dan halaman menampilkan kapan terakhir diperbarui.",
+    "Jumlah Anda tidak pernah dikirim ke mana pun. Hanya tabel kurs yang diunduh, lalu disimpan di perangkat Anda selama beberapa jam.",
+    "Instan: konverter bekerja saat Anda mengetik."
+  ],
+  "examples": [
+    "100 dolar AS dengan kurs 276,80 sekitar 27.680 rupee Pakistan.",
+    "1 euro bernilai sekitar 0,85 pound Inggris jika kursnya 0,85."
+  ],
+  "faq": [
+    {
+      "q": "Seberapa sering kurs diperbarui?",
+      "a": "Kurs diperbarui sekali sehari. Halaman menampilkan waktu pembaruan terakhir. Kurs ini bukan kurs pasar langsung, jadi bisa berbeda dari yang ditawarkan bank atau tempat penukaran uang."
+    },
+    {
+      "q": "Bisakah saya memakai kurs ini untuk transaksi sebenarnya?",
+      "a": "Tidak. Ini adalah kurs referensi pasar tengah hanya sebagai informasi. Bank, perusahaan kartu, dan tempat penukaran uang menambahkan biaya dan memakai kurs mereka sendiri."
+    },
+    {
+      "q": "Dari mana kurs berasal?",
+      "a": "Dari ExchangeRate-API, layanan data mata uang. Halaman ini menautkan ke mereka sesuai persyaratan mereka."
+    },
+    {
+      "q": "Data apa yang keluar dari perangkat saya?",
+      "a": "Hanya permintaan untuk tabel kurs, yang terjadi pada setiap kunjungan situs web. Permintaan itu memperlihatkan alamat IP Anda kepada ExchangeRate-API. Jumlah dan mata uang yang Anda pilih tidak pernah dikirim."
+    },
+    {
+      "q": "Mengapa muncul pesan kurs tidak dapat dimuat?",
+      "a": "Layanan kurs mungkin tidak dapat dijangkau atau Anda sedang offline. Jika Anda baru-baru ini memakai konverter, kurs tersimpan dari kunjungan terakhir digunakan dan diberi tanda dengan jelas."
+    },
+    {
+      "q": "Apakah berfungsi secara offline?",
+      "a": "Hanya dengan kurs yang tersimpan dari kunjungan baru-baru ini. Kurs disimpan di perangkat Anda selama enam jam sebelum halaman mencoba mengunduh yang baru."
+    }
+  ]
+}

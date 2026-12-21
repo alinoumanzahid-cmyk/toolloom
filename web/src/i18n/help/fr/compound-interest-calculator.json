@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez votre capital de départ et le taux d'intérêt annuel.",
+    "Saisissez le nombre d'années d'épargne.",
+    "Choisissez la fréquence d'ajout des intérêts, et un éventuel versement mensuel.",
+    "Lisez votre solde final, le total des versements et les intérêts gagnés."
+  ],
+  "benefits": [
+    "Montre quelle part de votre solde final provient des intérêts plutôt que de l'argent versé.",
+    "Prend en charge la capitalisation annuelle, semestrielle, trimestrielle et mensuelle.",
+    "Inclut des versements mensuels facultatifs et un tableau année par année.",
+    "Confidentiel : rien de ce que vous saisissez n'est envoyé."
+  ],
+  "examples": [
+    "1 000 à 5 % pendant 10 ans avec capitalisation mensuelle deviennent environ 1 647,01.",
+    "10 000 à 7 % pendant 20 ans capitalisés chaque année deviennent environ 38 696,84."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que l'intérêt composé ?",
+      "a": "C'est l'intérêt calculé à la fois sur votre argent de départ et sur les intérêts déjà ajoutés. Sur de longues périodes, les soldes croissent ainsi plus vite qu'avec des intérêts simples."
+    },
+    {
+      "q": "Quand les versements et les intérêts sont-ils ajoutés ?",
+      "a": "Les versements sont effectués à la fin de chaque mois. Les intérêts sont ajoutés à la fin de chaque période de capitalisation, sur le solde à ce moment-là, avant le versement du mois."
+    },
+    {
+      "q": "Cela inclut-il les impôts, les frais ou l'inflation ?",
+      "a": "Non. Le résultat est avant impôts, frais et inflation, et suppose que le taux reste le même pendant toute la durée."
+    },
+    {
+      "q": "Le résultat est-il une promesse ?",
+      "a": "Non. L'épargne et les placements réels évoluent avec le temps. Utilisez le résultat comme une estimation."
+    },
+    {
+      "q": "Pourquoi une capitalisation plus fréquente n'aide-t-elle que peu ?",
+      "a": "Passer d'une capitalisation annuelle à mensuelle ajoute une petite somme. Le taux et la durée comptent bien plus."
+    }
+  ]
+}

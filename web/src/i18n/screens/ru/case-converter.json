@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "Смена регистра",
+    "yourText": "Ваш текст",
+    "placeholder.input": "Введите или вставьте текст…",
+    "caseStyle": "Стиль регистра",
+    "result": "Результат",
+    "placeholder.output": "Здесь появится преобразованный текст.",
+    "mode.upper": "ВЕРХНИЙ РЕГИСТР",
+    "mode.lower": "нижний регистр",
+    "mode.title": "Заголовок Как В Книге",
+    "mode.capitalize": "Каждое Слово С Заглавной",
+    "mode.sentence": "Как в предложении"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "error.weightZero": "몸무게는 0보다 커야 합니다.",
+    "error.heightZero": "키는 0보다 커야 합니다.",
+    "error.implausible": "숫자를 확인해 주세요. 사람 기준으로 너무 크거나 작습니다.",
+    "range.metric": "{min} ~ {max} kg",
+    "range.imperial": "{min} ~ {max} lb",
+    "card.measurements": "내 신체 정보",
+    "units.label": "단위",
+    "units.metric": "미터법 (kg, cm)",
+    "units.imperial": "야드파운드법 (lb, ft, in)",
+    "field.weightKg": "몸무게 (kg)",
+    "field.heightCm": "키 (cm)",
+    "field.weightLb": "몸무게 (lb)",
+    "field.heightFt": "키 (ft)",
+    "field.heightIn": "키 (in)",
+    "card.bmi": "내 BMI",
+    "result.bmi": "BMI",
+    "result.category": "분류",
+    "result.range": "내 키의 정상 체중 범위",
+    "category.underweight": "저체중",
+    "category.normal": "정상 체중",
+    "category.overweight": "과체중",
+    "category.obese": "비만",
+    "note": "만 20세 이상 성인 기준입니다. BMI는 대략적인 참고 지표이며 진단이 아닙니다.",
+    "empty": "몸무게와 키를 입력하세요."
+  }
+}

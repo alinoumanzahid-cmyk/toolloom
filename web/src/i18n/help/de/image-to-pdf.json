@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre Bilder hinzu. Sie können mehrere auf einmal hinzufügen.",
+    "Bringen Sie die Seiten mit den Pfeilen in die gewünschte Reihenfolge und entfernen Sie Seiten, die Sie nicht brauchen.",
+    "Wählen Sie die Seitengröße (A4, Letter oder an das Bild angepasst), die Ausrichtung und den Rand.",
+    "Klicken Sie auf „PDF erstellen“ und laden Sie sie herunter."
+  ],
+  "benefits": [
+    "Fasst viele Bilder in einer PDF zusammen, ein Bild pro Seite.",
+    "A4- und US-Letter-Seiten oder Seiten, die genau zu jedem Bild passen, mit optionalen Rändern.",
+    "Fotos behalten ihre Qualität: Jedes Bild wird als hochwertiges JPEG in der PDF gespeichert.",
+    "Privat: Die PDF wird in Ihrem Browser erstellt, nichts wird hochgeladen."
+  ],
+  "examples": [
+    "Drei Handyfotos werden zu einer A4-PDF mit 3 Seiten, die Sie per E-Mail verschicken können.",
+    "Ein Querformatfoto mit 1200 mal 800 auf A4 mit 36 Punkt Rand wird so skaliert, dass es in die Ränder passt, und zentriert."
+  ],
+  "faq": [
+    {
+      "q": "Werden meine Bilder hochgeladen?",
+      "a": "Nein. Die PDF wird von Ihrem Browser erstellt, Ihre Bilder verlassen Ihr Gerät also nie."
+    },
+    {
+      "q": "Welche Seitengrößen gibt es?",
+      "a": "A4, US Letter oder „An Bild anpassen“, wobei jede Seite so groß ist wie ihr Bild. A4- und Letter-Seiten drehen sich bei breiten Bildern automatisch ins Querformat, es sei denn, Sie wählen eine Ausrichtung."
+    },
+    {
+      "q": "Sinkt die Qualität?",
+      "a": "Bilder werden als JPEG in hoher Qualität (92 %) gespeichert. Sehr große Fotos werden auf höchstens 4.000 Pixel an der längsten Seite verkleinert, damit die PDF eine sinnvolle Größe behält. Transparente Bereiche werden weiß."
+    },
+    {
+      "q": "Wie viele Bilder kann ich hinzufügen?",
+      "a": "Bis zu 50 auf einmal, jedes bis zu 50 MB."
+    },
+    {
+      "q": "Kann ich die Seitenreihenfolge ändern?",
+      "a": "Ja. Nutzen Sie die Pfeile nach oben und unten neben jedem Bild."
+    },
+    {
+      "q": "Was ist ein Punkt?",
+      "a": "Ein Punkt ist 1/72 Zoll, die Einheit, die PDF-Seiten verwenden. A4 hat 595 mal 842 Punkte, Letter 612 mal 792."
+    }
+  ]
+}

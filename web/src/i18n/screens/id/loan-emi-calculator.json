@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "Jumlah pinjaman harus lebih dari nol.",
+    "error.rateRange": "Suku bunga harus antara 0 dan 100%.",
+    "error.termRange": "Jangka waktu harus antara 1 bulan dan {years} tahun.",
+    "error.tooLarge": "Jumlah itu terlalu besar.",
+    "details.title": "Detail pinjaman",
+    "label.amount": "Jumlah pinjaman",
+    "label.rate": "Suku bunga per tahun (%)",
+    "label.term": "Jangka waktu pinjaman",
+    "label.unit": "Satuan jangka waktu",
+    "unit.years": "Tahun",
+    "unit.months": "Bulan",
+    "repayment.title": "Angsuran Anda",
+    "monthlyPayment": "Angsuran per bulan:",
+    "totalInterest": "Total bunga",
+    "totalRepaid": "Total pembayaran",
+    "estimateNote": "Hanya perkiraan. Angka dari pemberi pinjaman Anda bisa sedikit berbeda.",
+    "enterPrompt": "Masukkan jumlah, suku bunga, dan jangka waktu.",
+    "schedule.title": "Jadwal angsuran",
+    "schedule.yearlyCaption": "Ringkasan tahunan",
+    "schedule.monthlyCaption": "Angsuran bulanan",
+    "col.year": "Tahun",
+    "col.month": "Bulan",
+    "col.paid": "Dibayar",
+    "col.payment": "Angsuran",
+    "col.interest": "Bunga",
+    "col.principal": "Pokok",
+    "col.balance": "Sisa pinjaman",
+    "schedule.showAll": "Tampilkan semua angsuran bulanan ({n})"
+  }
+}

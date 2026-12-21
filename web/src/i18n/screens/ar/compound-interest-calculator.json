@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "شهريًا",
+    "freq.4": "كل 3 أشهر",
+    "freq.2": "كل 6 أشهر",
+    "freq.1": "سنويًا",
+    "error.principalNegative": "لا يمكن أن يكون المبلغ الابتدائي سالبًا.",
+    "error.rateRange": "يجب أن تكون نسبة الفائدة بين 0 و100.",
+    "error.yearsRange": "يجب أن يكون عدد السنوات أكبر من 0 وألا يتجاوز 100.",
+    "error.monthlyNegative": "لا يمكن أن تكون الدفعة الشهرية سالبة.",
+    "error.monthlyNaN": "يجب أن تكون الدفعة الشهرية رقمًا.",
+    "card.savings": "مدخراتك",
+    "card.balance": "رصيدك",
+    "field.principal": "المبلغ الابتدائي",
+    "field.rate": "نسبة الفائدة السنوية (%)",
+    "field.years": "عدد السنوات",
+    "field.monthly": "الدفعة الشهرية",
+    "field.monthlyHint": "اختياري",
+    "field.frequency": "تُضاف الفائدة",
+    "result.final": "الرصيد النهائي",
+    "result.contributed": "إجمالي ما أودعته",
+    "result.interest": "الفائدة المكتسبة",
+    "result.empty": "أدخل المبلغ الابتدائي والنسبة وعدد السنوات.",
+    "schedule.label": "سنة بسنة",
+    "schedule.summary": "الرصيد سنة بسنة",
+    "schedule.year": "السنة",
+    "schedule.balance": "الرصيد في نهاية السنة"
+  }
+}

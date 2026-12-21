@@ -1,0 +1,22 @@
+{"strings":{
+"label":"PDF sıkıştırıcı",
+"error.failed":"PDF sıkıştırılamadı.",
+"progress":"Görsel sıkıştırılıyor: {n} / {total}…",
+"pages.one":"{n} sayfa",
+"pages.other":"{n} sayfa",
+"level.legend":"Sıkıştırma düzeyi",
+"level.low":"Hafif",
+"level.low.hint":"en iyi kalite, daha küçük dosya",
+"level.medium":"Orta",
+"level.medium.hint":"iyi kalite, çok daha küçük",
+"level.high":"Güçlü",
+"level.high.hint":"en küçük dosya, daha yumuşak görseller",
+"compress":"PDF’i sıkıştır",
+"compressing":"Sıkıştırılıyor…",
+"chooseAnother":"Başka bir PDF seç",
+"saved":"({percent} kazanç)",
+"recompressed":"{images} görselden {replaced} tanesi yeniden sıkıştırıldı.",
+"downloadCompressed":"Sıkıştırılmış PDF’i indir",
+"noSave.noImages":"Bu PDF küçültülemedi. İçinde resim yok, çoğunlukla metinden oluşuyor ve zaten küçük.",
+"noSave.withImages":"Bu PDF küçültülemedi. {images} görselden {eligible} tanesi yeniden sıkıştırılabildi ama hiçbiri küçülmedi. Daha güçlü bir düzey deneyin."
+}}

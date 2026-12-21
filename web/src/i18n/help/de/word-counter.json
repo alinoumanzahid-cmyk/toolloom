@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie Ihren Text in das Feld ein oder fügen Sie ihn ein.",
+    "Die Zählung aktualisiert sich sofort, während Sie bearbeiten.",
+    "Prüfen Sie die Zeichen mit und ohne Leerzeichen, wenn Sie ein Limit einhalten müssen.",
+    "Nutzen Sie Lese- und Sprechzeit, um einen Artikel, eine Rede oder ein Videoskript zu planen. Mit „Leeren“ beginnen Sie von vorn."
+  ],
+  "benefits": [
+    "Sofortige Zählung von Wörtern, Zeichen, Sätzen und Absätzen.",
+    "Zeichen mit und ohne Leerzeichen gezählt, praktisch für Formulare und Social-Media-Beiträge.",
+    "Geschätzte Lese- und Sprechzeit.",
+    "Ihr Text wird nirgendwohin gesendet, daher sicher für Entwürfe und private Notizen."
+  ],
+  "examples": [
+    "Prüfen Sie, ob ein Aufsatz innerhalb von 500 Wörtern bleibt.",
+    "Stellen Sie sicher, dass ein Beitrag unter einem Zeichenlimit bleibt, bevor Sie ihn veröffentlichen."
+  ],
+  "faq": [
+    {
+      "q": "Wird mein Text gespeichert oder an einen Server gesendet?",
+      "a": "Nein. Das Zählen geschieht in Ihrem Browser, und der Text ist weg, sobald Sie die Seite schließen."
+    },
+    {
+      "q": "Wie werden Wörter gezählt?",
+      "a": "Wörter sind Zeichengruppen, die durch Leerzeichen, Tabulatoren oder Zeilenumbrüche getrennt sind. Ein Wort mit Bindestrich wie „Rot-Weiß“ zählt als ein Wort."
+    },
+    {
+      "q": "Werden Emojis als ein Zeichen gezählt?",
+      "a": "Ja. Jedes Emoji zählt als ein Zeichen, auch wenn manche Systeme es als zwei zählen."
+    },
+    {
+      "q": "Wie wird die Lesezeit geschätzt?",
+      "a": "Die Lesezeit geht von etwa 200 Wörtern pro Minute aus, die Sprechzeit von etwa 130 Wörtern pro Minute. Die tatsächliche Geschwindigkeit ist von Person zu Person verschieden."
+    },
+    {
+      "q": "Wie werden Sätze gezählt?",
+      "a": "Ein Satz endet mit Punkt, Fragezeichen oder Ausrufezeichen, gefolgt von einem Leerzeichen oder dem Textende. Zahlen wie 3.14 werden nicht getrennt."
+    },
+    {
+      "q": "Was zählt als Absatz?",
+      "a": "Ein Textblock, der durch mindestens eine Leerzeile vom nächsten getrennt ist."
+    }
+  ]
+}

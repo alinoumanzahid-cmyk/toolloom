@@ -1,0 +1,4 @@
+{"strings":{
+"title":"Converter moeda","loading":"Carregando as cotações mais recentes…","amount":"Valor","from":"De","to":"Para","swap":"Inverter moedas","enterAmount":"Digite um valor igual ou maior que zero.",
+"staleNote":"Estamos usando as cotações salvas da sua última visita porque não foi possível carregar as mais recentes. ",
+"updated":"Cotações atualizadas em: {when}. Apenas para informação, não para transações reais.","unknown":"desconhecido","credit":"Cotações por Exchange Rate API"}}

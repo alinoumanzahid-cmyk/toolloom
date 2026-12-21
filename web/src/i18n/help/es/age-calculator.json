@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Introduce la fecha de nacimiento en el primer cuadro.",
+    "Deja vacío el segundo cuadro para calcular la edad a hoy, o elige otra fecha para saber la edad en ese día.",
+    "Consulta la edad exacta en años, meses y días, además de los totales en meses, semanas y días.",
+    "Revisa el próximo cumpleaños: la fecha, la edad que cumplirás y los días que faltan."
+  ],
+  "benefits": [
+    "Edad exacta, no solo el año: años, meses y días.",
+    "Funciona con cualquier fecha pasada y con cualquier fecha en la que quieras medir la edad, como un evento futuro o la fecha límite de una escuela.",
+    "Maneja correctamente los años bisiestos y los cumpleaños del 29 de febrero.",
+    "Privado: la fecha que introduces nunca sale de tu navegador."
+  ],
+  "examples": [
+    "¿Naciste el 15 de enero de 2000? El 15 de diciembre de 2026 tu edad exacta es de 26 años, 11 meses y 0 días.",
+    "¿Estás planeando una inscripción escolar o deportiva? Pon la segunda fecha en el día límite para ver la edad en esa fecha."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula exactamente la edad?",
+      "a": "La calculadora cuenta los años y meses completos desde la fecha de nacimiento y luego los días restantes. Cuando el día de nacimiento no existe en un mes, como el 31 en un mes de 30 días, usa el último día de ese mes."
+    },
+    {
+      "q": "¿Qué pasa si nací el 29 de febrero?",
+      "a": "En los años sin 29 de febrero, el cumpleaños se considera el 28 de febrero. La calculadora usa la misma regla para la cuenta regresiva del próximo cumpleaños."
+    },
+    {
+      "q": "¿Puedo saber la edad en una fecha pasada o futura?",
+      "a": "Sí. Rellena la segunda fecha para medir la edad en ese día en lugar de hoy."
+    },
+    {
+      "q": "¿Por qué los meses y días totales son distintos de mi edad en años?",
+      "a": "Los totales cuentan todo desde el nacimiento en una sola unidad, así que son mucho mayores que el desglose en años, meses y días."
+    },
+    {
+      "q": "¿Mi fecha de nacimiento se guarda en algún sitio?",
+      "a": "No. El cálculo se hace en tu navegador y no se nos envía nada."
+    },
+    {
+      "q": "¿Funciona con fechas anteriores a 1970 o 1900?",
+      "a": "Sí. Usa fechas de calendario simples, así que las fechas de nacimiento antiguas también funcionan."
+    }
+  ]
+}

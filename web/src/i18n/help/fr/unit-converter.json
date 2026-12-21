@@ -1,0 +1,45 @@
+{
+  "howTo": [
+    "Choisissez une catégorie, comme la longueur, le poids ou la température.",
+    "Saisissez la valeur à convertir.",
+    "Choisissez l'unité de départ et l'unité souhaitée.",
+    "Lisez le résultat. Utilisez le bouton d'inversion pour convertir dans l'autre sens."
+  ],
+  "benefits": [
+    "Couvre les besoins courants : miles et kilomètres, livres et kilogrammes, Fahrenheit et Celsius, tasses et millilitres.",
+    "Distingue les gallons, pintes et onces liquides US et UK (impériaux), qui n'ont pas la même taille.",
+    "Utilise les définitions internationales exactes, avec des résultats affichés jusqu'à 10 chiffres significatifs.",
+    "Instantané et confidentiel : sans inscription, et rien ne quitte votre navigateur."
+  ],
+  "examples": [
+    "1 mile fait 1,609344 kilomètre, et 100 degrés Celsius font 212 degrés Fahrenheit.",
+    "Un gallon US fait 3,785 litres, mais un gallon UK en fait 4,546.",
+    "60 miles par heure font environ 26,82 mètres par seconde."
+  ],
+  "faq": [
+    {
+      "q": "Les conversions sont-elles exactes ?",
+      "a": "Elles utilisent les définitions internationales officielles, comme 1 pouce = 25,4 mm et 1 livre = 0,45359237 kg. Les résultats affichent jusqu'à 10 chiffres significatifs, donc tout arrondi est bien en dessous de ce qui compte dans la vie quotidienne."
+    },
+    {
+      "q": "Quelle est la différence entre les gallons US et UK ?",
+      "a": "Un gallon US fait environ 3,785 litres et un gallon UK (impérial) environ 4,546 litres. Les pintes et les onces liquides diffèrent de la même façon, choisissez donc la bonne unité pour votre recette ou vos chiffres de carburant."
+    },
+    {
+      "q": "Comment convertir des Fahrenheit en Celsius ?",
+      "a": "Soustrayez 32, puis multipliez par 5 et divisez par 9. Par exemple, 98,6 degrés Fahrenheit font 37 degrés Celsius."
+    },
+    {
+      "q": "Pourquoi la température est-elle traitée différemment ?",
+      "a": "Les échelles de température n'ont pas le même zéro, elles nécessitent donc une formule plutôt qu'une simple multiplication."
+    },
+    {
+      "q": "Quelles unités sont incluses ?",
+      "a": "Longueur, masse, température, volume, surface, vitesse et temps. D'autres catégories pourront être ajoutées plus tard."
+    },
+    {
+      "q": "Quelque chose est-il envoyé à un serveur ?",
+      "a": "Non. La conversion s'effectue dans votre navigateur."
+    }
+  ]
+}

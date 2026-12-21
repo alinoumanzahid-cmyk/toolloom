@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Escribe o pega tu texto en el cuadro.",
+    "Mira cómo se actualizan los recuentos al instante mientras editas.",
+    "Revisa los caracteres con y sin espacios si tienes un límite que cumplir.",
+    "Usa el tiempo de lectura y de habla para planear un artículo, un discurso o un guion de video. Pulsa Borrar para empezar de nuevo."
+  ],
+  "benefits": [
+    "Recuentos al instante de palabras, caracteres, oraciones y párrafos.",
+    "Caracteres contados con y sin espacios, útil para formularios y publicaciones en redes sociales.",
+    "Tiempo estimado de lectura y de habla.",
+    "Tu texto nunca se envía a ninguna parte, así que es seguro para borradores y notas privadas."
+  ],
+  "examples": [
+    "Comprueba que un ensayo esté dentro del límite de 500 palabras.",
+    "Asegúrate de que una publicación no pase del límite de caracteres antes de publicarla."
+  ],
+  "faq": [
+    {
+      "q": "¿Mi texto se guarda o se envía a un servidor?",
+      "a": "No. El recuento se hace en tu navegador y el texto desaparece al cerrar la página."
+    },
+    {
+      "q": "¿Cómo se cuentan las palabras?",
+      "a": "Las palabras son grupos de caracteres separados por espacios, tabulaciones o saltos de línea. Una palabra con guion, como well-known, cuenta como una sola palabra."
+    },
+    {
+      "q": "¿Los emojis cuentan como un solo carácter?",
+      "a": "Sí. Cada emoji cuenta como un carácter, aunque algunos sistemas los cuentan como dos."
+    },
+    {
+      "q": "¿Cómo se estima el tiempo de lectura?",
+      "a": "El tiempo de lectura supone unas 200 palabras por minuto y el de habla unas 130 palabras por minuto. Las velocidades reales varían de una persona a otra."
+    },
+    {
+      "q": "¿Cómo se cuentan las oraciones?",
+      "a": "Una oración termina con un punto, un signo de interrogación o un signo de exclamación seguido de un espacio o del final del texto. Los números como 3.14 no se dividen."
+    },
+    {
+      "q": "¿Qué cuenta como párrafo?",
+      "a": "Un bloque de texto separado del siguiente por al menos una línea en blanco."
+    }
+  ]
+}

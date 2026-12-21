@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "ورڈ کاؤنٹر",
+    "textLabel": "آپ کا متن",
+    "placeholder": "اپنا متن یہاں لکھیں یا پیسٹ کریں…",
+    "stat.words": "الفاظ",
+    "stat.characters": "حروف",
+    "stat.charactersNoSpaces": "حروف (خالی جگہوں کے بغیر)",
+    "stat.sentences": "جملے",
+    "stat.paragraphs": "پیراگراف",
+    "stat.readingTime": "پڑھنے کا وقت",
+    "stat.speakingTime": "بولنے کا وقت"
+  }
+}

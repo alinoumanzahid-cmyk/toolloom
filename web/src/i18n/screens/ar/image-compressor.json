@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ariaLabel": "ضاغط الصور",
+    "quality": "الجودة: {value}",
+    "qualityAria": "جودة الضغط",
+    "outputFormat": "صيغة الإخراج",
+    "format.original": "الاحتفاظ بالصيغة الأصلية",
+    "format.webp": "WebP (الأصغر حجمًا)",
+    "format.jpeg": "JPG",
+    "images.zero": "لا توجد صور",
+    "images.one": "{n} صورة",
+    "images.two": "صورتان",
+    "images.few": "{n} صور",
+    "images.many": "{n} صورة",
+    "images.other": "{n} صورة",
+    "summary.saved": "{original} ← {result} (تم توفير {percent}%)",
+    "downloadAll": "تنزيل الكل (ZIP)",
+    "clearAll": "مسح الكل",
+    "stat.original": "الأصلي: {value}",
+    "stat.compressed": "بعد الضغط: {value}",
+    "stat.saved": "تم توفير {percent}%",
+    "note.pngLossless": "صيغة PNG بلا فقدان في الجودة، لذلك لا ينطبق عليها خيار الجودة. اختر WebP أو JPG لتصغير الحجم. تم الاحتفاظ بالأصل.",
+    "note.alreadyOptimized": "هذه الصورة محسّنة بالفعل. تم الاحتفاظ بالأصل.",
+    "note.fellBack": "متصفحك لا يستطيع حفظ الصيغة المختارة، لذلك تم استخدام PNG."
+  }
+}

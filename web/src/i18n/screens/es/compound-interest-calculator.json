@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "freq.12": "Mensual",
+    "freq.4": "Trimestral",
+    "freq.2": "Semestral",
+    "freq.1": "Anual",
+    "error.principalNegative": "El monto inicial no puede ser negativo.",
+    "error.rateRange": "La tasa de interés debe estar entre 0 y 100.",
+    "error.yearsRange": "El número de años debe ser mayor que 0 y no más de 100.",
+    "error.monthlyNegative": "El depósito mensual no puede ser negativo.",
+    "error.monthlyNaN": "El depósito mensual debe ser un número.",
+    "card.savings": "Tus ahorros",
+    "card.balance": "Tu saldo",
+    "field.principal": "Monto inicial",
+    "field.rate": "Tasa de interés anual (%)",
+    "field.years": "Número de años",
+    "field.monthly": "Depósito mensual",
+    "field.monthlyHint": "opcional",
+    "field.frequency": "El interés se capitaliza",
+    "result.final": "Saldo final",
+    "result.contributed": "Total que aportaste",
+    "result.interest": "Interés ganado",
+    "result.empty": "Introduce el monto inicial, la tasa y los años.",
+    "schedule.label": "Año por año",
+    "schedule.summary": "Saldo año por año",
+    "schedule.year": "Año",
+    "schedule.balance": "Saldo al final del año"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre PDF-Datei hinzu. Die Seitenzahl wird angezeigt.",
+    "Wählen Sie die Art der Teilung: eine Datei pro Seite, alle N Seiten oder eigene Bereiche wie 1-3, 4-6.",
+    "Klicken Sie auf „PDF teilen“.",
+    "Laden Sie das Ergebnis herunter: eine PDF oder eine ZIP-Datei mit allen Teilen."
+  ],
+  "benefits": [
+    "Drei Arten der Teilung: jede Seite, alle N Seiten oder Bereiche, die Sie eingeben.",
+    "Die Teile werden der Reihe nach benannt und sortieren sich so in Ihren Ordnern richtig.",
+    "Der Text bleibt scharf, weil die Seiten unverändert kopiert werden.",
+    "Privat: Ihr Dokument verlässt Ihr Gerät nie."
+  ],
+  "examples": [
+    "Eine PDF mit 10 Seiten, alle 4 Seiten geteilt, ergibt drei Dateien mit den Seiten 1-4, 5-8 und 9-10.",
+    "Die Bereiche 1-3, 4-6 machen aus einer PDF mit 6 Seiten zwei Dateien mit je 3 Seiten."
+  ],
+  "faq": [
+    {
+      "q": "Werden meine PDFs hochgeladen?",
+      "a": "Nein. Das Teilen läuft in Ihrem Browser, Ihre Datei bleibt also auf Ihrem Gerät."
+    },
+    {
+      "q": "Wie schreibe ich Seitenbereiche?",
+      "a": "Trennen Sie die Teile mit Kommas und verwenden Sie einen Bindestrich für einen Bereich. 1-3, 4-6 ergibt zwei Dateien. 1, 3, 5 ergibt drei Dateien mit je einer Seite. Die Seitennummern beginnen bei 1."
+    },
+    {
+      "q": "Dürfen sich die Bereiche überschneiden?",
+      "a": "Ja. 1-3, 3-5 ergibt zwei Dateien, die beide Seite 3 enthalten."
+    },
+    {
+      "q": "Was ist mit passwortgeschützten PDFs?",
+      "a": "Sie können hier nicht geteilt werden. Entfernen Sie zuerst das Passwort in der App, mit der Sie es gesetzt haben."
+    },
+    {
+      "q": "Bleiben Lesezeichen, Formularfelder und Links erhalten?",
+      "a": "Seiteninhalt, Text und Bilder bleiben erhalten. Lesezeichen, Formularfelder und Links zu anderen Seiten werden eventuell nicht übernommen."
+    },
+    {
+      "q": "Warum erhalte ich eine ZIP-Datei?",
+      "a": "Wenn das Ergebnis aus mehreren PDFs besteht, werden sie in einer ZIP-Datei gebündelt, damit Sie nur einmal herunterladen müssen. Ein einzelnes Ergebnis wird als PDF heruntergeladen."
+    }
+  ]
+}

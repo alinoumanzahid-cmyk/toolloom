@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "label": "PDF圧縮",
+    "error.failed": "PDFを圧縮できませんでした。",
+    "progress": "画像を圧縮中（{n}/{total}）…",
+    "pages.other": "{n}ページ",
+    "level.legend": "圧縮レベル",
+    "level.low": "弱",
+    "level.low.hint": "高画質、ファイルはやや小さく",
+    "level.medium": "中",
+    "level.medium.hint": "良い画質で、かなり小さく",
+    "level.high": "強",
+    "level.high.hint": "最小サイズ、画像はやや粗く",
+    "compress": "PDFを圧縮",
+    "compressing": "圧縮中…",
+    "chooseAnother": "別のPDFを選択",
+    "saved": "（{percent}削減）",
+    "recompressed": "{images}枚中{replaced}枚の画像を再圧縮しました。",
+    "downloadCompressed": "圧縮したPDFをダウンロード",
+    "noSave.noImages": "このPDFはこれ以上小さくできませんでした。画像がなく、ほぼ文字だけで、すでにコンパクトです。",
+    "noSave.withImages": "このPDFはこれ以上小さくできませんでした。{images}枚中{eligible}枚の画像は再圧縮できましたが、どれも小さくなりませんでした。圧縮レベルを上げてみてください。"
+  }
+}

@@ -6,9 +6,9 @@ const JPG = { types: ['image/jpeg'], label: 'JPG', accept: '.jpg,.jpeg,image/jpe
 const PNG = { types: ['image/png'], label: 'PNG', accept: '.png,image/png' };
 
 const PRESETS: Record<string, ConverterPreset> = {
-  'jpg-to-png': { label: 'JPG to PNG converter', targets: ['image/png'], from: JPG, zip: 'png-images.zip' },
-  'png-to-jpg': { label: 'PNG to JPG converter', targets: ['image/jpeg'], from: PNG, zip: 'jpg-images.zip' },
-  'webp-converter': { label: 'WebP converter', targets: ['image/webp', 'image/jpeg', 'image/png'], zip: 'converted-images.zip' },
+  'jpg-to-png': { id: 'jpgToPng', targets: ['image/png'], from: JPG, zip: 'png-images.zip' },
+  'png-to-jpg': { id: 'pngToJpg', targets: ['image/jpeg'], from: PNG, zip: 'jpg-images.zip' },
+  'webp-converter': { id: 'webp', targets: ['image/webp', 'image/jpeg', 'image/png'], zip: 'converted-images.zip' },
 };
 
 export const JpgToPng = () => <ImageConverter preset={PRESETS['jpg-to-png']} />;

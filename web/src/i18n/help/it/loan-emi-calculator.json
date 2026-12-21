@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Inserisci l'importo del prestito.",
+    "Inserisci il tasso di interesse annuo in percentuale.",
+    "Inserisci la durata del prestito e scegli anni o mesi.",
+    "Leggi la rata mensile, gli interessi totali e il totale rimborsato, e apri il piano per vedere come ogni rata si divide tra interessi e capitale."
+  ],
+  "benefits": [
+    "Mostra la rata mensile (EMI) e quanto ti costa davvero il prestito in interessi.",
+    "Piano di ammortamento completo, con riepilogo annuale e tutte le rate mensili.",
+    "Confronta durate e tassi in un attimo cambiando un solo numero.",
+    "Funziona con qualsiasi valuta e i tuoi dati non lasciano mai il browser."
+  ],
+  "examples": [
+    "Un prestito di 100.000 al 6% per 30 anni ha una rata mensile di 599,55 e costa circa 115.838 di interessi in tutta la durata.",
+    "Gli stessi 100.000 al 6% in 15 anni costano 843,86 al mese ma circa 51.900 di interessi."
+  ],
+  "faq": [
+    {
+      "q": "Cos'è l'EMI?",
+      "a": "EMI sta per equated monthly instalment, cioè rata mensile costante: l'importo fisso che paghi ogni mese per rimborsare un prestito con gli interessi durante la sua durata."
+    },
+    {
+      "q": "Quale formula usa il calcolatore?",
+      "a": "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), dove P è l'importo del prestito, r è il tasso mensile (il tasso annuo diviso per 12) e n è il numero di rate mensili."
+    },
+    {
+      "q": "Perché una durata più lunga costa di più in totale?",
+      "a": "Una rata mensile più bassa viene distribuita su più mesi e gli interessi si pagano più a lungo sul debito residuo, quindi gli interessi totali aumentano."
+    },
+    {
+      "q": "E se il tasso di interesse è 0%?",
+      "a": "La rata è semplicemente l'importo del prestito diviso per il numero di mesi."
+    },
+    {
+      "q": "Il valore della mia banca sarà identico?",
+      "a": "Può differire leggermente. Le banche possono usare regole diverse per il conteggio dei giorni, commissioni, arrotondamenti o date di pagamento. Considera il risultato una stima e verifica con la tua banca. Non è una consulenza finanziaria."
+    },
+    {
+      "q": "Include commissioni, assicurazione o imposte?",
+      "a": "No. Considera solo capitale e interessi."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{"strings":{
+"birthCardTitle":"Sua data de nascimento","birthLabel":"Data de nascimento","ageAtLabel":"Idade em","ageAtHint":"(deixe vazio para hoje)",
+"error.order":"A data de nascimento deve ser anterior à data de \"Idade em\".","error.invalid":"Digite uma data válida.",
+"ageCardTitle":"Sua idade","result":"{years} anos, {months} meses, {days} dias","totalMonths":"Total de meses: {n}","totalWeeks":"Total de semanas: {n}","totalDays":"Total de dias: {n}",
+"birthdayToday":"Hoje é aniversário! Completando {turning} anos.",
+"nextBirthdayOne":"Próximo aniversário: {date}, completando {turning} anos, em {n} dia.",
+"nextBirthdayOther":"Próximo aniversário: {date}, completando {turning} anos, em {n} dias.",
+"empty":"Digite uma data de nascimento para ver o resultado."}}

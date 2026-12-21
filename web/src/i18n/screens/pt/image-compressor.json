@@ -1,0 +1,6 @@
+{"strings":{
+"ariaLabel":"Compressor de imagens","quality":"Qualidade: {value}","qualityAria":"Qualidade da compressão","outputFormat":"Formato de saída","format.original":"Manter o formato original","format.webp":"WebP (menor)","format.jpeg":"JPG",
+"images.one":"{n} imagem","images.other":"{n} imagens","summary.saved":"{original} → {result} (economia de {percent}%)","downloadAll":"Baixar tudo (ZIP)","clearAll":"Limpar tudo",
+"stat.original":"Original: {value}","stat.compressed":"Comprimida: {value}","stat.saved":"Economia de {percent}%",
+"note.pngLossless":"O PNG não tem perda de qualidade, então a qualidade não se aplica. Escolha WebP ou JPG para reduzir o tamanho. Original mantido.",
+"note.alreadyOptimized":"Esta imagem já está bem otimizada. Original mantido.","note.fellBack":"Seu navegador não consegue salvar o formato escolhido, então foi usado PNG."}}

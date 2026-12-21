@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "Convertitore di immagini",
+    "preset.jpgToPng": "Convertitore da JPG a PNG",
+    "preset.pngToJpg": "Convertitore da PNG a JPG",
+    "preset.webp": "Convertitore WebP",
+    "fellBack": "Il tuo browser non può salvare il formato scelto, quindi è stato usato il PNG.",
+    "dropHint": "{label}, fino a 50 MB ciascuna",
+    "convertToGroup": "Converti in",
+    "convertTo": "Converti in {label}",
+    "quality": "Qualità:",
+    "qualityLabel": "Qualità di conversione",
+    "downloadAll": "Scarica tutto (ZIP)",
+    "clearAll": "Cancella tutto"
+  }
+}

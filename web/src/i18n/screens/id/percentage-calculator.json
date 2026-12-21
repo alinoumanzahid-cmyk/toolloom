@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "Masukkan kedua angka",
+    "percent": "Persen (%)",
+    "ofNumber": "Dari angka",
+    "number": "Angka",
+    "direction": "Arah",
+    "increase": "Naik",
+    "decrease": "Turun",
+    "card.percentOf.title": "Berapa X% dari Y?",
+    "card.whatPercent.title": "X adalah berapa persen dari Y?",
+    "card.change.title": "Perubahan persentase dari X ke Y",
+    "card.adjust.title": "Naikkan atau turunkan angka dengan persentase",
+    "numberX": "Angka (X)",
+    "totalY": "Total (Y)",
+    "oldValueX": "Nilai lama (X)",
+    "newValueY": "Nilai baru (Y)",
+    "error.divideByZero": "Tidak dapat dibagi dengan nol.",
+    "error.fromZero": "Perubahan dari nol tidak dapat ditampilkan sebagai persentase."
+  }
+}

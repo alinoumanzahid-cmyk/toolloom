@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "title": "Конвертер изображений",
+    "preset.jpgToPng": "Конвертер JPG в PNG",
+    "preset.pngToJpg": "Конвертер PNG в JPG",
+    "preset.webp": "Конвертер WebP",
+    "fellBack": "Ваш браузер не может сохранить выбранный формат, поэтому использован PNG.",
+    "dropHint": "{label}, до 50 MB каждое",
+    "convertToGroup": "Преобразовать в",
+    "convertTo": "Преобразовать в {label}",
+    "quality": "Качество:",
+    "qualityLabel": "Качество преобразования",
+    "downloadAll": "Скачать всё (ZIP)",
+    "clearAll": "Очистить всё"
+  }
+}

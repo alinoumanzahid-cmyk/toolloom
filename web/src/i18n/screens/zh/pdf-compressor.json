@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "label": "PDF 压缩器",
+    "error.failed": "无法压缩该 PDF。",
+    "progress": "正在压缩第 {n} 张图片，共 {total} 张…",
+    "pages.other": "{n} 页",
+    "level.legend": "压缩级别",
+    "level.low": "轻度",
+    "level.low.hint": "画质最好，文件稍小",
+    "level.medium": "中度",
+    "level.medium.hint": "画质良好，文件小很多",
+    "level.high": "强力",
+    "level.high.hint": "文件最小，图片较模糊",
+    "compress": "压缩 PDF",
+    "compressing": "正在压缩…",
+    "chooseAnother": "选择其他 PDF",
+    "saved": "（节省 {percent}）",
+    "recompressed": "{images} 张图片中有 {replaced} 张已重新压缩。",
+    "downloadCompressed": "下载压缩后的 PDF",
+    "noSave.noImages": "无法让这个 PDF 变得更小。它没有图片，主要是文字，本身已经很小了。",
+    "noSave.withImages": "无法让这个 PDF 变得更小。它的 {images} 张图片中有 {eligible} 张可以重新压缩，但都没有变小。请尝试更强的级别。"
+  }
+}

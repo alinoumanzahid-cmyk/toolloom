@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "借入額は0より大きい値にしてください。",
+    "error.rateRange": "金利は0～100%の間で入力してください。",
+    "error.termRange": "返済期間は1か月から{years}年の間で入力してください。",
+    "error.tooLarge": "金額が大きすぎます。",
+    "details.title": "ローンの条件",
+    "label.amount": "借入額",
+    "label.rate": "年利（%）",
+    "label.term": "返済期間",
+    "label.unit": "期間の単位",
+    "unit.years": "年",
+    "unit.months": "か月",
+    "repayment.title": "返済額",
+    "monthlyPayment": "毎月の返済額：",
+    "totalInterest": "利息の合計",
+    "totalRepaid": "返済総額",
+    "estimateNote": "あくまで目安です。金融機関の数値とは多少異なる場合があります。",
+    "enterPrompt": "借入額、金利、返済期間を入力してください。",
+    "schedule.title": "返済スケジュール",
+    "schedule.yearlyCaption": "年ごとのまとめ",
+    "schedule.monthlyCaption": "毎月の返済",
+    "col.year": "年",
+    "col.month": "月",
+    "col.paid": "返済済み",
+    "col.payment": "返済額",
+    "col.interest": "利息",
+    "col.principal": "元金",
+    "col.balance": "残高",
+    "schedule.showAll": "毎月の返済をすべて表示（{n}）"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade tu archivo PDF.",
+    "Elige un nivel: Ligera mantiene la mejor calidad, Fuerte genera el archivo más pequeño.",
+    "Pulsa Comprimir PDF y revisa el nuevo tamaño.",
+    "Si estás conforme, descarga el PDF más pequeño."
+  ],
+  "benefits": [
+    "Reduce los PDF con muchas imágenes, como escaneos, álbumes de fotos, folletos y presentaciones.",
+    "Tres niveles para que elijas entre calidad y tamaño.",
+    "Nunca hace un archivo más grande: una imagen solo se reemplaza cuando la nueva versión es más pequeña.",
+    "Privado: tu documento nunca sale de tu dispositivo."
+  ],
+  "examples": [
+    "Un escaneo de 12 MB con 10 páginas a menudo puede bajar a 2-4 MB con el nivel Media.",
+    "Un PDF con solo texto ya es pequeño, así que cambia poco o nada."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué mi PDF casi no cambió?",
+      "a": "Esta herramienta reduce las imágenes dentro de un PDF. Un PDF que es sobre todo texto y gráficos vectoriales, o cuyas imágenes ya son pequeñas, tiene poco que reducir."
+    },
+    {
+      "q": "¿Qué imágenes se recomprimen?",
+      "a": "Las imágenes JPEG, que es como se guardan la mayoría de los escaneos y las fotos. Otros tipos de imágenes, como las de estilo PNG o los escaneos en blanco y negro, se dejan como están, y el resultado te indica cuántas imágenes se modificaron."
+    },
+    {
+      "q": "¿El texto seguirá nítido?",
+      "a": "Sí. El texto y los dibujos no se tocan. Solo se reduce la calidad de las fotos y, en tamaños grandes, sus píxeles."
+    },
+    {
+      "q": "¿Qué significan los niveles?",
+      "a": "Ligera usa calidad alta y conserva imágenes de hasta 3,000 píxeles. Media usa buena calidad y 2,000 píxeles. Fuerte usa menor calidad y 1,400 píxeles, lo que aún se ve bien en pantalla pero puede verse borroso si se imprime en grande."
+    },
+    {
+      "q": "¿Se sube mi PDF?",
+      "a": "No. El PDF se procesa en tu navegador y nunca se envía a un servidor."
+    },
+    {
+      "q": "¿Qué pasa con los PDF protegidos con contraseña?",
+      "a": "No se pueden comprimir aquí. Primero quita la contraseña en la aplicación con la que los protegiste."
+    }
+  ]
+}

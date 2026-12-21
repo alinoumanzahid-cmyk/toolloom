@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "enterBoth": "Введите оба числа",
+    "percent": "Процент (%)",
+    "ofNumber": "От числа",
+    "number": "Число",
+    "direction": "Направление",
+    "increase": "Увеличить",
+    "decrease": "Уменьшить",
+    "card.percentOf.title": "Сколько составляет X% от Y?",
+    "card.whatPercent.title": "Сколько процентов составляет X от Y?",
+    "card.change.title": "Изменение в процентах от X до Y",
+    "card.adjust.title": "Увеличить или уменьшить число на процент",
+    "numberX": "Число (X)",
+    "totalY": "Целое (Y)",
+    "oldValueX": "Старое значение (X)",
+    "newValueY": "Новое значение (Y)",
+    "error.divideByZero": "На ноль делить нельзя.",
+    "error.fromZero": "Изменение от нуля нельзя выразить в процентах."
+  }
+}

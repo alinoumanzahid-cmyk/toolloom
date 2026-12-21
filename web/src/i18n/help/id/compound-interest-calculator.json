@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan jumlah awal dan suku bunga tahunan.",
+    "Masukkan berapa tahun Anda akan menabung.",
+    "Pilih seberapa sering bunga ditambahkan, dan setoran bulanan jika ada.",
+    "Lihat saldo akhir, total setoran, dan bunga yang diperoleh."
+  ],
+  "benefits": [
+    "Menunjukkan berapa bagian saldo akhir Anda yang berupa bunga, bukan uang yang Anda setor.",
+    "Mendukung bunga majemuk tahunan, per semester, per kuartal, dan bulanan.",
+    "Termasuk setoran bulanan opsional dan tabel per tahun.",
+    "Privat: apa pun yang Anda masukkan tidak dikirim ke mana pun."
+  ],
+  "examples": [
+    "1.000 dengan bunga 5% selama 10 tahun dengan bunga majemuk bulanan tumbuh menjadi sekitar 1.647,01.",
+    "10.000 dengan bunga 7% selama 20 tahun dengan bunga majemuk tahunan menjadi sekitar 38.696,84."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu bunga majemuk?",
+      "a": "Bunga atas uang awal Anda dan atas bunga yang sudah ditambahkan. Dalam jangka panjang, ini membuat saldo tumbuh lebih cepat daripada bunga sederhana."
+    },
+    {
+      "q": "Kapan setoran dan bunga ditambahkan?",
+      "a": "Setoran dilakukan pada akhir setiap bulan. Bunga ditambahkan pada akhir setiap periode pemajemukan, pada saldo saat itu, sebelum setoran bulan tersebut."
+    },
+    {
+      "q": "Apakah ini termasuk pajak, biaya, atau inflasi?",
+      "a": "Tidak. Hasilnya sebelum pajak, biaya, dan inflasi, dan mengasumsikan suku bunga tetap sama selama seluruh jangka waktu."
+    },
+    {
+      "q": "Apakah hasilnya merupakan janji?",
+      "a": "Tidak. Tabungan dan investasi nyata berubah seiring waktu. Gunakan hasilnya sebagai perkiraan."
+    },
+    {
+      "q": "Mengapa pemajemukan yang lebih sering hanya membantu sedikit?",
+      "a": "Beralih dari pemajemukan tahunan ke bulanan hanya menambah sedikit. Suku bunga dan lamanya waktu jauh lebih berpengaruh."
+    }
+  ]
+}

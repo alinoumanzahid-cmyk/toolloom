@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "PDF-Zusammenführer",
+    "filesInOrder": "Dateien in Reihenfolge",
+    "pageCount.one": "{n} Seite",
+    "pageCount.other": "{n} Seiten",
+    "moveUp": "{name} nach oben",
+    "moveDown": "{name} nach unten",
+    "removeNamed": "{name} entfernen",
+    "total.oneFileOnePage": "{files} Datei, insgesamt {pages} Seite. Fügen Sie mindestens eine weitere Datei zum Zusammenführen hinzu.",
+    "total.oneFileManyPages": "{files} Datei, insgesamt {pages} Seiten. Fügen Sie mindestens eine weitere Datei zum Zusammenführen hinzu.",
+    "total.manyFilesOnePage": "{files} Dateien, insgesamt {pages} Seite.",
+    "total.manyFilesManyPages": "{files} Dateien, insgesamt {pages} Seiten.",
+    "merging": "Wird zusammengeführt…",
+    "merge": "PDFs zusammenführen",
+    "clearAll": "Alle leeren",
+    "result": "{files} Dateien zu einer PDF mit {pages} Seiten zusammengeführt ({size}).",
+    "error.tooMany": "Nur {max} Dateien auf einmal. {name} wurde übersprungen.",
+    "error.unreadable": "{name} konnte nicht gelesen werden.",
+    "error.mergeFailed": "Die PDFs konnten nicht zusammengeführt werden."
+  }
+}

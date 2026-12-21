@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "error.amountZero": "قرض کی رقم صفر سے زیادہ ہونی چاہیے۔",
+    "error.rateRange": "شرح سود 0 اور 100% کے درمیان ہونی چاہیے۔",
+    "error.termRange": "مدت 1 مہینے اور {years} سال کے درمیان ہونی چاہیے۔",
+    "error.tooLarge": "یہ رقم بہت زیادہ ہے۔",
+    "details.title": "قرض کی تفصیل",
+    "label.amount": "قرض کی رقم",
+    "label.rate": "سالانہ شرح سود (%)",
+    "label.term": "قرض کی مدت",
+    "label.unit": "مدت کی اکائی",
+    "unit.years": "سال",
+    "unit.months": "مہینے",
+    "repayment.title": "آپ کی واپسی",
+    "monthlyPayment": "ماہانہ قسط:",
+    "totalInterest": "کل سود",
+    "totalRepaid": "کل واپس شدہ رقم",
+    "estimateNote": "صرف اندازہ ہے۔ آپ کے قرض دینے والے کے اعداد قدرے مختلف ہو سکتے ہیں۔",
+    "enterPrompt": "رقم، شرح اور مدت درج کریں۔",
+    "schedule.title": "واپسی کا شیڈول",
+    "schedule.yearlyCaption": "سالانہ خلاصہ",
+    "schedule.monthlyCaption": "ماہانہ اقساط",
+    "col.year": "سال",
+    "col.month": "مہینہ",
+    "col.paid": "ادا شدہ",
+    "col.payment": "قسط",
+    "col.interest": "سود",
+    "col.principal": "اصل رقم",
+    "col.balance": "بقایا",
+    "schedule.showAll": "ہر ماہانہ قسط دکھائیں ({n})"
+  }
+}
