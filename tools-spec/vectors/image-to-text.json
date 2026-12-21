@@ -138,6 +138,56 @@
         "label": "English",
         "rtl": null
       }
+    },
+    {
+      "name": "removes spaces between Chinese characters",
+      "input": {
+        "fn": "removeCjkSpaces",
+        "text": "你 好 世界 ， 这 是"
+      },
+      "expected": {
+        "text": "你好世界，这是"
+      }
+    },
+    {
+      "name": "removes spaces between Japanese characters",
+      "input": {
+        "fn": "removeCjkSpaces",
+        "text": "こん に ち は 世 界 。"
+      },
+      "expected": {
+        "text": "こんにちは世界。"
+      }
+    },
+    {
+      "name": "keeps spaces between Latin words",
+      "input": {
+        "fn": "removeCjkSpaces",
+        "text": "Hello  world"
+      },
+      "expected": {
+        "text": "Hello  world"
+      }
+    },
+    {
+      "name": "keeps a space between Latin and Chinese",
+      "input": {
+        "fn": "removeCjkSpaces",
+        "text": "ToolLoom 你好"
+      },
+      "expected": {
+        "text": "ToolLoom 你好"
+      }
+    },
+    {
+      "name": "keeps line breaks",
+      "input": {
+        "fn": "removeCjkSpaces",
+        "text": "你 好\n世 界"
+      },
+      "expected": {
+        "text": "你好\n世界"
+      }
     }
   ]
 }

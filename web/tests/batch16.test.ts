@@ -5,7 +5,7 @@ import { checkDueDate, dueDate } from '@/lib/dates/duedate';
 import { durationMs, formatCountdown, formatStopwatch, lapTimes } from '@/lib/dates/clock';
 import { colorFormats, parseColor } from '@/lib/dev/colorconv';
 import { formatBytes, outputName } from '@/lib/image/format';
-import { LANGUAGES, countWords, languageOf, ocrSize, textFileName, tidyText } from '@/lib/image/ocr';
+import { LANGUAGES, countWords, languageOf, ocrSize, removeCjkSpaces, textFileName, tidyText } from '@/lib/image/ocr';
 import { digest, sameHash, type Algorithm } from '@/lib/security/hash';
 import { formatTime, passwordStrength } from '@/lib/security/strength';
 import { decodeText, encodeText, type Base } from '@/lib/text/binary';
@@ -54,6 +54,7 @@ async function run(c: Case['input']): Promise<Record<string, unknown>> {
     case 'ocrSize': return { ...ocrSize(i.w, i.h) };
     case 'textFileName': return { name: textFileName(i.name) };
     case 'languageOf': { const l = languageOf(i.code); return { label: l.label, rtl: l.rtl ?? null }; }
+    case 'removeCjkSpaces': return { text: removeCjkSpaces(i.text) };
     default: throw new Error(`unknown fn ${c.fn}`);
   }
 }

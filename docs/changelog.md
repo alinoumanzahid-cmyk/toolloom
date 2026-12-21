@@ -221,3 +221,7 @@
 
 ## 2026-12-21 - OCR languages
 - Image to Text now reads 14 languages (English, Spanish, French, German, Portuguese, Italian, Russian, Turkish, Arabic, Urdu, Hindi, Chinese Simplified, Japanese, Korean) with a language picker. Each is loaded only when chosen (about 3 to 8 MB). 13 new `@tesseract.js-data/*` packages (MIT), `npm audit` clean. Real Spanish OCR browser test.
+
+## 2026-12-21 - OCR tested in all 14 languages
+- Tested on the live site with generated pictures: French, German, Portuguese, Italian, Turkish, Russian, Hindi, Korean, Arabic and Urdu were read with no mistakes; Japanese was correct and Chinese 96% correct (one extra character). Test pictures used clean system fonts, so real photos will score lower.
+- Fix: the reader puts spaces between Chinese and Japanese characters. They are now removed for those two languages.

@@ -22,6 +22,10 @@ export function tidyText(raw: string): string {
     .trim();
 }
 
+/** Chinese and Japanese are written without spaces, but the reader puts one between characters. This takes those out. */
+const CJK = '\\u3000-\\u30ff\\u3400-\\u9fff\\uff00-\\uffef';
+export const removeCjkSpaces = (text: string): string => text.replace(new RegExp(`(?<=[${CJK}])[ \\t]+(?=[${CJK}])`, 'g'), '');
+
 export const countWords = (text: string): number => (text.trim() ? text.trim().split(/\s+/).length : 0);
 
 /** The size to draw the picture at: unchanged unless the longest side is over the limit. */
@@ -59,7 +63,8 @@ export async function recognize(file: File, lang: string, onProgress: (percent: 
   });
   try {
     const { data } = await worker.recognize(canvas);
-    return { text: tidyText(data.text), confidence: Math.round(data.confidence) };
+    const text = tidyText(data.text);
+    return { text: lang === 'chi_sim' || lang === 'jpn' ? removeCjkSpaces(text) : text, confidence: Math.round(data.confidence) };
   } finally {
     await worker.terminate();
   }
