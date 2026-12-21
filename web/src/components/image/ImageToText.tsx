@@ -17,6 +17,7 @@ export function ImageToText() {
   const [text, setText] = useState('');
   const [error, setError] = useState('');
   const [lang, setLang] = useState('eng');
+  const [evenLight, setEvenLight] = useState(false);
 
   useEffect(() => {
     if (!file) return;
@@ -37,7 +38,7 @@ export function ImageToText() {
     if (!file) return;
     setBusy(true); setError(''); setResult(null); setProgress({ percent: 0, status: 'Getting the reader ready…' });
     try {
-      const r = await recognize(file, lang, (percent, status) => setProgress({ percent, status }));
+      const r = await recognize(file, lang, { evenLight }, (percent, status) => setProgress({ percent, status }));
       setResult(r); setText(r.text);
     } catch (e) {
       setError(e instanceof Error && /could not be read|larger than/.test(e.message) ? e.message : 'The text could not be read from this image. Try a clearer picture.');
@@ -62,6 +63,7 @@ export function ImageToText() {
               {LANGUAGES.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}
             </select>
           </label>
+          <label className="check"><input type="checkbox" checked={evenLight} onChange={(e) => setEvenLight(e.target.checked)} disabled={busy} data-testid="ocr-even" /> Even out shadows and uneven light</label>
           <div className="actions">
             <button type="button" className="btn btn-primary" onClick={run} disabled={busy}>{busy ? 'Reading…' : result ? 'Read it again' : 'Extract text'}</button>
             <button type="button" className="btn" onClick={clear} disabled={busy}>Choose another picture</button>
@@ -79,6 +81,7 @@ export function ImageToText() {
           {result.text ? (
             <>
               <p data-testid="ocr-confidence">Found <strong>{countWords(text)}</strong> words. Confidence about <strong>{result.confidence}%</strong>. Check the text, since small mistakes are normal. You can edit it below.</p>
+              {result.confidence < 75 && !evenLight && <p className="muted" data-testid="ocr-hint">Low confidence. If the picture has a shadow or uneven light, tick Even out shadows and uneven light, then read it again.</p>}
               <label className="field"><span>Your text</span>
                 <textarea className="wc-text" rows={12} dir={languageOf(lang).rtl ? 'rtl' : 'auto'} value={text} onChange={(e) => setText(e.target.value)} data-testid="ocr-text" />
               </label>

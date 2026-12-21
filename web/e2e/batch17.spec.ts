@@ -246,6 +246,29 @@ test.describe('image to text (real OCR)', () => {
     await page.getByTestId('file-input').setInputFiles({ name: 'a.png', mimeType: 'image/png', buffer: Buffer.from('x') });
     await expect(page.getByTestId('ocr-lang').locator('option')).toHaveCount(14);
   });
+  test('even out shadows reads a page with a dark side', async ({ page }, info) => {
+    if (info.project.name !== 'desktop') test.skip();
+    test.setTimeout(180_000);
+    await page.goto('/image-to-text');
+    const b64 = await page.evaluate(() => {
+      const c = document.createElement('canvas'); c.width = 1000; c.height = 420;
+      const x = c.getContext('2d')!; x.fillStyle = '#f4f1e8'; x.fillRect(0, 0, 1000, 420);
+      x.fillStyle = '#222'; x.font = 'bold 34px "Courier New", monospace'; x.textBaseline = 'top';
+      ['Receipt No. 48213 Date: 14/03/2026', 'Coffee latte x2 ........ 7.50', 'Chocolate croissant ..... 3.20', 'Total due: 10.70 USD'].forEach((l, i) => x.fillText(l, 40, 40 + i * 90));
+      const g = x.createLinearGradient(0, 0, 1000, 0); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.55)');
+      x.fillStyle = g; x.fillRect(0, 0, 1000, 420);
+      return c.toDataURL('image/png').split(',')[1];
+    });
+    await page.getByTestId('file-input').setInputFiles({ name: 'shadow.png', mimeType: 'image/png', buffer: Buffer.from(b64, 'base64') });
+    await page.getByTestId('ocr-even').check();
+    await page.getByRole('button', { name: 'Extract text' }).click();
+    const text = page.getByTestId('ocr-text');
+    await expect(text).toBeVisible({ timeout: 150_000 });
+    const got = await text.inputValue();
+    expect(got).toContain('14/03/2026');
+    expect(got).toContain('3.20');
+    expect(got).toContain('10.70');
+  });
   test('says so when there is no text', async ({ page }, info) => {
     if (info.project.name !== 'desktop') test.skip();
     test.setTimeout(180_000);

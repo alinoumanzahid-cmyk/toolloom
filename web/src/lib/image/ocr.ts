@@ -26,6 +26,39 @@ export function tidyText(raw: string): string {
 const CJK = '\\u3000-\\u30ff\\u3400-\\u9fff\\uff00-\\uffef';
 export const removeCjkSpaces = (text: string): string => text.replace(new RegExp(`(?<=[${CJK}])[ \\t]+(?=[${CJK}])`, 'g'), '');
 
+/**
+ * Makes pixels black or white by comparing each one with the average of the area around it, so a shadow or uneven light
+ * does not swallow the text. `data` is RGBA pixels and is changed in place.
+ */
+export function evenOutLight(data: Uint8ClampedArray, width: number, height: number, sensitivity = 0.15): void {
+  const w1 = width + 1;
+  const sum = new Uint32Array(w1 * (height + 1)); // running totals, so any area's average costs four lookups
+  const gray = new Uint8Array(width * height);
+  for (let y = 0; y < height; y++) {
+    let row = 0;
+    for (let x = 0; x < width; x++) {
+      const i = (y * width + x) * 4;
+      const g = Math.round(0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2]);
+      gray[y * width + x] = g;
+      row += g;
+      sum[(y + 1) * w1 + x + 1] = sum[y * w1 + x + 1] + row;
+    }
+  }
+  const half = Math.max(8, Math.round(Math.max(width, height) / 16));
+  for (let y = 0; y < height; y++) {
+    const y0 = Math.max(0, y - half), y1 = Math.min(height, y + half + 1);
+    for (let x = 0; x < width; x++) {
+      const x0 = Math.max(0, x - half), x1 = Math.min(width, x + half + 1);
+      const total = sum[y1 * w1 + x1] - sum[y0 * w1 + x1] - sum[y1 * w1 + x0] + sum[y0 * w1 + x0];
+      const mean = total / ((x1 - x0) * (y1 - y0));
+      const v = gray[y * width + x] < mean * (1 - sensitivity) ? 0 : 255;
+      const i = (y * width + x) * 4;
+      data[i] = data[i + 1] = data[i + 2] = v;
+      data[i + 3] = 255;
+    }
+  }
+}
+
 export const countWords = (text: string): number => (text.trim() ? text.trim().split(/\s+/).length : 0);
 
 /** The size to draw the picture at: unchanged unless the longest side is over the limit. */
@@ -38,7 +71,7 @@ export const textFileName = (name: string): string => `${name.replace(/\.[^.]+$/
 
 export type OcrResult = { text: string; confidence: number };
 
-export async function recognize(file: File, lang: string, onProgress: (percent: number, status: string) => void): Promise<OcrResult> {
+export async function recognize(file: File, lang: string, options: { evenLight?: boolean }, onProgress: (percent: number, status: string) => void): Promise<OcrResult> {
   const d = await decodeImage(file); // applies the photo's rotation and refuses damaged files
   const { width, height } = ocrSize(d.width, d.height);
   const canvas = document.createElement('canvas');
@@ -49,6 +82,11 @@ export async function recognize(file: File, lang: string, onProgress: (percent: 
   ctx.fillRect(0, 0, width, height);
   ctx.drawImage(d.bitmap, 0, 0, width, height);
   d.bitmap.close();
+  if (options.evenLight) {
+    const img = ctx.getImageData(0, 0, width, height);
+    evenOutLight(img.data, width, height);
+    ctx.putImageData(img, 0, 0);
+  }
 
   const { createWorker } = await import('tesseract.js');
   const worker = await createWorker(languageOf(lang).code, 1, {

@@ -225,3 +225,6 @@
 ## 2026-12-21 - OCR tested in all 14 languages
 - Tested on the live site with generated pictures: French, German, Portuguese, Italian, Turkish, Russian, Hindi, Korean, Arabic and Urdu were read with no mistakes; Japanese was correct and Chinese 96% correct (one extra character). Test pictures used clean system fonts, so real photos will score lower.
 - Fix: the reader puts spaces between Chinese and Japanese characters. They are now removed for those two languages.
+
+## 2026-12-21 - Image to Text: even out shadows
+- New option "Even out shadows and uneven light": turns the picture black and white by comparing each pixel with its surroundings (adaptive threshold, integral image), so a shadow no longer hides text. Off by default. A hint suggests it when confidence is under 75%. Unit tests on a synthetic shadowed page and a real-OCR browser test.
