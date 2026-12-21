@@ -1,0 +1,54 @@
+{
+  "slug": "color-converter",
+  "name": "Colour Converter",
+  "category": "converters",
+  "title": "Colour Converter - HEX, RGB, HSL and CMYK",
+  "description": "Convert a colour between HEX, RGB, HSL and CMYK. Type a code in any format or pick a colour, then copy the value you need for CSS or design work.",
+  "summary": "Type or pick a colour and get its HEX, RGB, HSL and CMYK values at once, ready to copy.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type a colour such as #1E90FF, rgb(30, 144, 255) or hsl(210, 100%, 56%), or use the colour picker.",
+    "Read the HEX, RGB, HSL and CMYK values.",
+    "Press Copy next to the one you need."
+  ],
+  "benefits": [
+    "Understands HEX (3 or 6 digits), rgb() and hsl() as input.",
+    "Shows all four formats side by side.",
+    "Live swatch so you can see the colour.",
+    "Free and private, with nothing sent anywhere."
+  ],
+  "examples": [
+    "#1E90FF is rgb(30, 144, 255), hsl(210, 100%, 56%) and cmyk(88%, 44%, 0%, 0%).",
+    "The short code #ABC means #AABBCC.",
+    "hsl(120, 100%, 25%) is a dark green, #008000."
+  ],
+  "faq": [
+    {
+      "q": "What are HEX, RGB, HSL and CMYK?",
+      "a": "HEX and RGB describe a colour by its red, green and blue amounts and are used on screens. HSL describes hue, saturation and lightness, which is easier to adjust by hand. CMYK uses cyan, magenta, yellow and black inks for printing."
+    },
+    {
+      "q": "Will CMYK match what my printer prints?",
+      "a": "Not exactly. The CMYK here is a simple screen-based estimate. Printers use colour profiles, so ask your printer for exact values."
+    },
+    {
+      "q": "Can I type a colour name like blue?",
+      "a": "Not yet. Use a HEX code, rgb() or hsl() value, or the colour picker."
+    },
+    {
+      "q": "Why are the values rounded?",
+      "a": "HSL and CMYK are shown as whole numbers, which is how they are usually written, so converting back can differ by one step."
+    }
+  ],
+  "related": [
+    "color-picker",
+    "image-to-base64",
+    "css-minifier"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "tool": "stopwatch",
+  "cases": [
+    {
+      "name": "zero",
+      "input": {
+        "fn": "formatStopwatch",
+        "ms": 0
+      },
+      "expected": {
+        "text": "00:00.00"
+      }
+    },
+    {
+      "name": "1 min 23.45 s",
+      "input": {
+        "fn": "formatStopwatch",
+        "ms": 83450
+      },
+      "expected": {
+        "text": "01:23.45"
+      }
+    },
+    {
+      "name": "under a second",
+      "input": {
+        "fn": "formatStopwatch",
+        "ms": 990
+      },
+      "expected": {
+        "text": "00:00.99"
+      }
+    },
+    {
+      "name": "over an hour",
+      "input": {
+        "fn": "formatStopwatch",
+        "ms": 3723400
+      },
+      "expected": {
+        "text": "1:02:03.40"
+      }
+    },
+    {
+      "name": "lap times from totals",
+      "input": {
+        "fn": "lapTimes",
+        "splits": [
+          1000,
+          2500,
+          6000
+        ]
+      },
+      "expected": {
+        "laps": [
+          1000,
+          1500,
+          3500
+        ]
+      }
+    },
+    {
+      "name": "no laps",
+      "input": {
+        "fn": "lapTimes",
+        "splits": []
+      },
+      "expected": {
+        "laps": []
+      }
+    }
+  ]
+}

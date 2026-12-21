@@ -204,3 +204,13 @@
 - Video (FFmpeg, same GPL setup as ADR 0010): MP4 to MP3 and Video Compressor (three levels).
 - Found and fixed while testing: the signature export used `fetch()` on a data address, which the site's security policy blocks. It now decodes the image directly.
 - Tests: unit tests against shared vectors (`tests/batch15.test.ts`), 15 browser tests (`e2e/batch16.spec.ts`) including real FFmpeg runs. No new dependencies.
+
+## 2026-12-21 - Batch 16: 12 more tools (115 published)
+- Security: Hash Generator (SHA-1/256/384/512 for text and files, with checksum compare), Password Strength Checker.
+- Dates and time: Due Date Calculator, Online Timer (with beep and tab title), Stopwatch (laps).
+- Calculators: Calorie Calculator (Mifflin-St Jeor, metric or US units).
+- Converters: Colour Converter (HEX, RGB, HSL, CMYK), Number to Words (including cheque amounts), Roman Numeral Converter, Text to Binary (binary, hex, decimal, octal, UTF-8).
+- Text: Slug Generator. Images: AVIF to JPG/PNG.
+- Left out on purpose: OCR (needs a new roughly 10 MB library, waiting for approval) and AVIF encoding (browsers cannot encode it reliably).
+- Found while testing: "-0" was read as "minus zero" in Number to Words. Fixed.
+- Tests: unit vectors in `tests/batch16.test.ts`, 14 browser tests in `e2e/batch17.spec.ts` including a real AVIF file and fake-clock timer tests. No new dependencies.

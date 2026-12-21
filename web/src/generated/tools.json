@@ -299,6 +299,61 @@
     ]
   },
   {
+    "slug": "avif-to-jpg",
+    "name": "AVIF to JPG Converter",
+    "category": "images",
+    "title": "AVIF to JPG Converter - Free, on Your Device",
+    "description": "Convert AVIF images to JPG or PNG in your browser. Pick the quality, convert several at once and download a ZIP. Your images are never uploaded.",
+    "summary": "Turn AVIF images into JPG or PNG files that open everywhere, without uploading them anywhere.",
+    "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Drag your AVIF images onto the page, or press Choose AVIF images.",
+      "Choose JPG or PNG. For JPG you can set the quality.",
+      "Wait a moment while each image is converted on your device.",
+      "Download one file, or all of them as a ZIP."
+    ],
+    "benefits": [
+      "Works on your device, so your photos stay private.",
+      "Converts many images at once.",
+      "Choose JPG for small files or PNG for sharp graphics.",
+      "Free, with no sign-up and no watermark."
+    ],
+    "examples": [
+      "A 90 KB AVIF photo becomes a JPG that opens in any editor or app.",
+      "Choose PNG for a screenshot or logo saved as AVIF.",
+      "Convert ten AVIF images at once and download them in one ZIP."
+    ],
+    "faq": [
+      {
+        "q": "Why convert AVIF to JPG?",
+        "a": "AVIF makes small files, but some older apps, printers and websites cannot open it. JPG and PNG work almost everywhere."
+      },
+      {
+        "q": "Will the quality get worse?",
+        "a": "JPG is a lossy format, so a very small amount of detail is lost. At 90% quality the difference is usually invisible. PNG keeps every pixel but makes larger files."
+      },
+      {
+        "q": "Why does my browser say it cannot read the image?",
+        "a": "Your browser needs to support AVIF. All current versions of Chrome, Edge, Firefox and Safari do. Update an older browser and try again."
+      },
+      {
+        "q": "Is there a file size limit?",
+        "a": "Each file can be up to 50 MB."
+      }
+    ],
+    "related": [
+      "heic-to-jpg",
+      "webp-converter",
+      "image-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "background-remover",
     "name": "Background Remover",
     "category": "images",
@@ -592,6 +647,61 @@
     ]
   },
   {
+    "slug": "calorie-calculator",
+    "name": "Calorie Calculator",
+    "category": "calculators",
+    "title": "Calorie Calculator - Daily Calories to Lose or Gain",
+    "description": "Estimate how many calories you burn a day and how many to eat to maintain, lose or gain weight, using the Mifflin-St Jeor equation, in metric or US units.",
+    "summary": "Find your daily calorie needs from your age, sex, height, weight and activity level, with targets for losing or gaining weight.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose metric or US units.",
+      "Enter your sex, age, weight and height.",
+      "Pick the activity level that best matches a normal week.",
+      "Read the calories to maintain your weight, plus targets to lose or gain about 0.5 kg (1 lb) a week."
+    ],
+    "benefits": [
+      "Uses the Mifflin-St Jeor equation, common in nutrition practice.",
+      "Shows your resting needs (BMR) as well as the full daily figure.",
+      "Warns when a weight-loss target falls below commonly advised minimums.",
+      "Your body details stay in your browser."
+    ],
+    "examples": [
+      "A 30-year-old woman, 70 kg and 170 cm, exercising 1 to 3 days a week, burns about 1,996 calories a day.",
+      "Eating about 500 fewer a day (1,496 here) leads to roughly 0.5 kg a week of loss.",
+      "A 40-year-old man, 80 kg and 180 cm, with little exercise has a resting rate of 1,730 and needs about 2,076 a day."
+    ],
+    "faq": [
+      {
+        "q": "How does the calculator work?",
+        "a": "It estimates your basal metabolic rate (BMR) with the Mifflin-St Jeor equation, then multiplies by an activity factor to estimate your total daily energy use."
+      },
+      {
+        "q": "Why does losing 0.5 kg a week mean 500 fewer calories a day?",
+        "a": "A kilogram of body fat holds roughly 7,700 calories, so a deficit of about 500 a day over a week gives about half a kilogram. Real results vary from person to person."
+      },
+      {
+        "q": "Is it safe to eat very few calories?",
+        "a": "Going below about 1,200 a day for women or 1,500 for men is generally not advised without medical supervision. The results are marked when a target is that low."
+      },
+      {
+        "q": "Is this medical advice?",
+        "a": "No. It is a general estimate. For a plan that suits your health, ask a doctor or registered dietitian."
+      }
+    ],
+    "related": [
+      "bmi-calculator",
+      "percentage-calculator",
+      "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "case-converter",
     "name": "Case Converter",
     "category": "text",
@@ -704,6 +814,60 @@
     ],
     "related": [
       "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "color-converter",
+    "name": "Colour Converter",
+    "category": "converters",
+    "title": "Colour Converter - HEX, RGB, HSL and CMYK",
+    "description": "Convert a colour between HEX, RGB, HSL and CMYK. Type a code in any format or pick a colour, then copy the value you need for CSS or design work.",
+    "summary": "Type or pick a colour and get its HEX, RGB, HSL and CMYK values at once, ready to copy.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type a colour such as #1E90FF, rgb(30, 144, 255) or hsl(210, 100%, 56%), or use the colour picker.",
+      "Read the HEX, RGB, HSL and CMYK values.",
+      "Press Copy next to the one you need."
+    ],
+    "benefits": [
+      "Understands HEX (3 or 6 digits), rgb() and hsl() as input.",
+      "Shows all four formats side by side.",
+      "Live swatch so you can see the colour.",
+      "Free and private, with nothing sent anywhere."
+    ],
+    "examples": [
+      "#1E90FF is rgb(30, 144, 255), hsl(210, 100%, 56%) and cmyk(88%, 44%, 0%, 0%).",
+      "The short code #ABC means #AABBCC.",
+      "hsl(120, 100%, 25%) is a dark green, #008000."
+    ],
+    "faq": [
+      {
+        "q": "What are HEX, RGB, HSL and CMYK?",
+        "a": "HEX and RGB describe a colour by its red, green and blue amounts and are used on screens. HSL describes hue, saturation and lightness, which is easier to adjust by hand. CMYK uses cyan, magenta, yellow and black inks for printing."
+      },
+      {
+        "q": "Will CMYK match what my printer prints?",
+        "a": "Not exactly. The CMYK here is a simple screen-based estimate. Printers use colour profiles, so ask your printer for exact values."
+      },
+      {
+        "q": "Can I type a colour name like blue?",
+        "a": "Not yet. Use a HEX code, rgb() or hsl() value, or the colour picker."
+      },
+      {
+        "q": "Why are the values rounded?",
+        "a": "HSL and CMYK are shown as whole numbers, which is how they are usually written, so converting back can differ by one step."
+      }
+    ],
+    "related": [
+      "color-picker",
+      "image-to-base64",
+      "css-minifier"
     ],
     "platforms": [
       "web",
@@ -1119,6 +1283,61 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "due-date-calculator",
+    "name": "Due Date Calculator",
+    "category": "dates",
+    "title": "Due Date Calculator - Pregnancy Due Date and Weeks",
+    "description": "Find your estimated pregnancy due date from the first day of your last period and your cycle length, and see how many weeks pregnant you are today.",
+    "summary": "Estimate your due date from your last period, see how far along you are, which trimester you are in and how many days remain.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Pick the first day of your last period.",
+      "Enter your average cycle length. Leave it at 28 if you are unsure.",
+      "Read your estimated due date, how many weeks and days pregnant you are, and the days to go.",
+      "Confirm your date with your midwife or doctor, who may adjust it after a scan."
+    ],
+    "benefits": [
+      "Adjusts the date for cycles longer or shorter than 28 days.",
+      "Shows weeks and days, trimester and days remaining.",
+      "Estimates the conception date too.",
+      "Your dates are never stored or sent anywhere."
+    ],
+    "examples": [
+      "A last period starting on 1 January 2026 with a 28-day cycle gives a due date of 8 October 2026.",
+      "The same start date with a 32-day cycle gives 12 October 2026, four days later.",
+      "Six weeks after that start date you are 6 weeks 0 days pregnant, in the first trimester."
+    ],
+    "faq": [
+      {
+        "q": "How is the due date worked out?",
+        "a": "It uses Naegele's rule: 280 days (40 weeks) after the first day of your last period, moved earlier or later if your cycle is shorter or longer than 28 days."
+      },
+      {
+        "q": "How accurate is it?",
+        "a": "It is an estimate. Only about 5% of babies are born on the due date, and a normal birth can happen between 37 and 42 weeks. A dating scan can give a more precise date."
+      },
+      {
+        "q": "What if I do not know my last period date?",
+        "a": "Ask your midwife or doctor. They can date the pregnancy with an ultrasound scan instead."
+      },
+      {
+        "q": "When does each trimester start?",
+        "a": "This tool counts the first trimester up to the end of week 13, the second from week 14 to week 27, and the third from week 28 onward."
+      }
+    ],
+    "related": [
+      "age-calculator",
+      "countdown-calculator",
+      "date-difference-calculator"
+    ],
     "platforms": [
       "web",
       "android",
@@ -1587,6 +1806,61 @@
       "vat-calculator",
       "sales-tax-calculator",
       "discount-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "hash-generator",
+    "name": "Hash Generator",
+    "category": "security",
+    "title": "Hash Generator - SHA-256, SHA-1, SHA-512 Online",
+    "description": "Make a SHA-256, SHA-1, SHA-384 or SHA-512 hash from text or a file and compare it with a checksum, all in your browser with nothing uploaded.",
+    "summary": "Create SHA-1, SHA-256, SHA-384 and SHA-512 hashes of text or any file, and check a download against the checksum you were given.",
+    "privacy": "🔒 Hashing happens in your browser. Your text and files are never uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Text to type or paste something, or File to pick a file from your device.",
+      "Read the four hashes. They update as you type.",
+      "To check a download, paste the checksum the publisher gave you into the compare box.",
+      "Press Copy next to any hash to use it."
+    ],
+    "benefits": [
+      "Hashes files up to 500 MB without uploading them.",
+      "Shows four algorithms at once.",
+      "Compares against a checksum and tells you which algorithm matched.",
+      "Uses your browser's built-in cryptography, so there is nothing extra to load."
+    ],
+    "examples": [
+      "The SHA-256 hash of the text abc starts with ba7816bf and is 64 characters long.",
+      "Hash an installer you downloaded and compare it with the SHA-256 on the vendor's page to confirm it was not changed.",
+      "An empty text gives a SHA-256 hash starting e3b0c442."
+    ],
+    "faq": [
+      {
+        "q": "What is a hash?",
+        "a": "A hash is a fixed-length fingerprint of some data. The same input always gives the same hash, and even a one-character change gives a completely different one."
+      },
+      {
+        "q": "Why is MD5 not included?",
+        "a": "MD5 is broken for security use and is not available in browsers' built-in cryptography. SHA-256 is the usual choice today."
+      },
+      {
+        "q": "Can a hash be turned back into the original text?",
+        "a": "No. A hash is one-way. Short or common inputs can be guessed by trying many options, so do not use a plain hash to store passwords."
+      },
+      {
+        "q": "How do I check a downloaded file?",
+        "a": "Hash the file here, then compare the result with the checksum on the publisher's page. If they match, the file is the one they published."
+      }
+    ],
+    "related": [
+      "password-generator",
+      "uuid-generator",
+      "base64-encoder-decoder"
     ],
     "platforms": [
       "web",
@@ -3387,6 +3661,116 @@
     ]
   },
   {
+    "slug": "number-to-words",
+    "name": "Number to Words Converter",
+    "category": "converters",
+    "title": "Number to Words Converter - Numbers and Cheque Amounts",
+    "description": "Write any number in words, or an amount of money as it is written on a cheque, in US or British style. Copy the result with one click.",
+    "summary": "Turn numbers into words, including negative numbers, decimals and cheque amounts in dollars, pounds or euros.",
+    "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Number, or Money for a cheque amount.",
+      "Type the number or amount. Commas are fine.",
+      "For money, choose the currency. Tick British style if you want the word and, as in one hundred and twenty.",
+      "Press Copy to use the words."
+    ],
+    "benefits": [
+      "Handles numbers up to 999 quadrillion.",
+      "Cheque mode with dollars, pounds or euros and the cents or pence.",
+      "US and British wording.",
+      "Free and private."
+    ],
+    "examples": [
+      "1234 is one thousand two hundred thirty-four, and in British style one thousand two hundred and thirty-four.",
+      "1234.56 as a US cheque amount is one thousand two hundred thirty-four dollars and fifty-six cents.",
+      "3.14 is three point one four."
+    ],
+    "faq": [
+      {
+        "q": "How do I write an amount on a cheque?",
+        "a": "Write the amount in words on the long line and in figures in the box. Use Money mode here to get the words, for example one hundred dollars and fifty cents."
+      },
+      {
+        "q": "What is the difference between US and British style?",
+        "a": "British English adds and after hundreds, as in one hundred and five. US English usually leaves it out, as in one hundred five."
+      },
+      {
+        "q": "How are decimals read?",
+        "a": "In Number mode each digit after the point is read on its own, so 3.14 is three point one four."
+      },
+      {
+        "q": "How large a number can I use?",
+        "a": "Up to 18 digits, which is 999 quadrillion."
+      }
+    ],
+    "related": [
+      "roman-numeral-converter",
+      "text-to-binary",
+      "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "online-timer",
+    "name": "Online Timer",
+    "category": "dates",
+    "title": "Online Timer - Free Countdown Timer with Alarm",
+    "description": "Set a countdown timer for any time up to 99 hours. See the time in the tab title and hear a beep when it ends. Nothing to install and no account needed.",
+    "summary": "A simple countdown timer with quick presets, pause and resume, and a sound when the time is up.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type the hours, minutes and seconds, or press a quick time such as 5 min or 25 min.",
+      "Press Start. The time counts down and also shows in the browser tab title.",
+      "Use Pause and Resume if you are interrupted, or Reset to stop.",
+      "When it reaches zero you hear a short beep and see Time is up."
+    ],
+    "benefits": [
+      "Quick presets for common times, including 25 minutes for focus sessions.",
+      "Shows the remaining time in the tab title so you can work in another tab.",
+      "Stays accurate by using the clock, not by counting ticks.",
+      "Free, with no sign-up and no app to install."
+    ],
+    "examples": [
+      "A 5-minute timer for boiling eggs counts from 05:00 to 00:00.",
+      "A 25-minute timer suits a focus session, followed by a 5-minute break.",
+      "1 hour 30 minutes shows as 01:30:00 and counts down second by second."
+    ],
+    "faq": [
+      {
+        "q": "Will the timer still work if I switch tabs?",
+        "a": "Yes. It measures time against the clock, so it finishes on time even if the tab is in the background. Browsers may delay the beep slightly in a hidden tab, and the tab title keeps updating."
+      },
+      {
+        "q": "Will I hear the alarm?",
+        "a": "A short beep plays when the time is up, so turn your device sound on. Some browsers need you to have interacted with the page first, which pressing Start does."
+      },
+      {
+        "q": "What is the longest time I can set?",
+        "a": "Up to 99 hours."
+      },
+      {
+        "q": "Does it keep running if I close the tab?",
+        "a": "No. Keep the tab open until the time is up."
+      }
+    ],
+    "related": [
+      "stopwatch",
+      "countdown-calculator",
+      "time-zone-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "password-generator",
     "name": "Password Generator",
     "category": "security",
@@ -3438,6 +3822,60 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "password-strength-checker",
+    "name": "Password Strength Checker",
+    "category": "security",
+    "title": "Password Strength Checker - How Strong Is It?",
+    "description": "Test how strong a password is, see an estimate of how long it would take to crack and get tips to improve it. The check runs on your device and is never sent.",
+    "summary": "Find out how strong your password is and how to make it stronger. Everything is checked on your device.",
+    "privacy": "🔒 Your password is checked in your browser. It is never sent or saved.",
+    "status": "published",
+    "howTo": [
+      "Type or paste a password into the box. Use Show the password to see what you typed.",
+      "Read the strength rating, the estimated number of bits and the time to crack.",
+      "Follow the tips to make it stronger."
+    ],
+    "benefits": [
+      "Spots common passwords, keyboard runs, repeats and word-plus-number patterns.",
+      "Shows an estimated crack time against a fast offline attack.",
+      "Gives plain tips instead of strict rules.",
+      "The password never leaves your browser."
+    ],
+    "examples": [
+      "The text password is rated Very weak because it is one of the most common passwords.",
+      "A random 16-character mix of letters, numbers and symbols is rated Very strong.",
+      "Summer2024 is rated Weak, because a word followed by numbers is a pattern attackers try first."
+    ],
+    "faq": [
+      {
+        "q": "Is it safe to type my password here?",
+        "a": "The check runs on your device and nothing is sent or stored. Even so, it is wise not to test a password you use for something important. Test a similar one instead."
+      },
+      {
+        "q": "What makes a password strong?",
+        "a": "Length and unpredictability. A long random password, or four or more unrelated words, is much harder to guess than a short one with a few symbols."
+      },
+      {
+        "q": "How is the crack time worked out?",
+        "a": "It estimates the number of guesses needed and divides by ten billion guesses a second, which is a fast attack on a leaked file of stored passwords. Online sites limit guessing, so they are harder to attack."
+      },
+      {
+        "q": "Is the result a guarantee?",
+        "a": "No. It is an estimate based on patterns. A password that appears in a data breach is unsafe however it scores, so use a different password for every site and a password manager."
+      }
+    ],
+    "related": [
+      "password-generator",
+      "hash-generator",
+      "uuid-generator"
+    ],
     "platforms": [
       "web",
       "android",
@@ -4765,6 +5203,60 @@
     ]
   },
   {
+    "slug": "roman-numeral-converter",
+    "name": "Roman Numeral Converter",
+    "category": "converters",
+    "title": "Roman Numeral Converter - Numbers to Roman and Back",
+    "description": "Convert numbers to Roman numerals and Roman numerals back to numbers, from 1 to 3999. It works out which way to convert from what you type.",
+    "summary": "Type a number or a Roman numeral and get the other one straight away.",
+    "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type a number from 1 to 3999, or a Roman numeral such as XIV.",
+      "The converted value appears below at once.",
+      "Press Copy to use it."
+    ],
+    "benefits": [
+      "Converts both ways without choosing a mode.",
+      "Checks that a Roman numeral is written in the standard form.",
+      "Starts with the current year as an example.",
+      "Free and private."
+    ],
+    "examples": [
+      "2026 is MMXXVI.",
+      "MCMXCIV is 1994.",
+      "49 is XLIX, which is 40 (XL) plus 9 (IX)."
+    ],
+    "faq": [
+      {
+        "q": "How do Roman numerals work?",
+        "a": "I is 1, V is 5, X is 10, L is 50, C is 100, D is 500 and M is 1000. A smaller symbol before a larger one is subtracted, so IV is 4 and IX is 9."
+      },
+      {
+        "q": "Why is 4000 not allowed?",
+        "a": "The standard system has no single symbol above M, so numbers run from 1 to 3999."
+      },
+      {
+        "q": "Why is IIII or VX rejected?",
+        "a": "The standard form writes 4 as IV, and V can never be subtracted. Only the standard form is accepted so the result is unambiguous. Some clock faces do use IIII."
+      },
+      {
+        "q": "Is there a Roman numeral for zero?",
+        "a": "No. The Romans had no symbol for zero."
+      }
+    ],
+    "related": [
+      "number-to-words",
+      "text-to-binary",
+      "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "salary-calculator",
     "name": "Salary Calculator",
     "category": "calculators",
@@ -5047,6 +5539,116 @@
       "pdf-watermark",
       "add-page-numbers-to-pdf",
       "pdf-rotator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "slug-generator",
+    "name": "Slug Generator",
+    "category": "text",
+    "title": "Slug Generator - Make a URL Slug From Any Title",
+    "description": "Turn a title into a clean URL slug. Accents are removed, symbols dropped and words joined with dashes. Set a length limit and remove small words.",
+    "summary": "Make a tidy, search-friendly URL slug from a page title or any text.",
+    "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type or paste your title.",
+      "Choose dash or underscore, and set the options you want.",
+      "Optionally set the longest slug length.",
+      "Press Copy to use the slug."
+    ],
+    "benefits": [
+      "Removes accents, symbols and extra spaces.",
+      "Optional length limit that cuts on a whole word.",
+      "Optional removal of small words such as the, a and of.",
+      "Free and private."
+    ],
+    "examples": [
+      "How to Make the Perfect Cup of Coffee becomes how-to-make-the-perfect-cup-of-coffee.",
+      "Café Münster & Co. becomes cafe-munster-and-co.",
+      "With small words removed, The Art of War becomes art-war."
+    ],
+    "faq": [
+      {
+        "q": "What is a slug?",
+        "a": "The slug is the part of a web address that names a page, such as how-to-make-coffee in example.com/how-to-make-coffee."
+      },
+      {
+        "q": "Should I use dashes or underscores?",
+        "a": "Dashes are the usual choice, and search engines treat them as word separators."
+      },
+      {
+        "q": "How long should a slug be?",
+        "a": "Short and clear is best. Keeping it to a few words, and under about 60 characters, helps readers and looks tidy in search results."
+      },
+      {
+        "q": "What happens to non-Latin letters?",
+        "a": "Letters from alphabets such as Arabic, Chinese or Cyrillic are not converted, so a title written only in those scripts gives an empty slug. Write a short Latin-letter slug by hand in that case."
+      }
+    ],
+    "related": [
+      "case-converter",
+      "url-encoder-decoder",
+      "text-formatter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "stopwatch",
+    "name": "Stopwatch",
+    "category": "dates",
+    "title": "Online Stopwatch - Free Stopwatch with Lap Times",
+    "description": "A free online stopwatch with hundredths of a second, start, stop and resume, and lap times that show your fastest and slowest laps.",
+    "summary": "Time anything with a precise stopwatch. Record laps and see the fastest and slowest at a glance.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Press Start to begin timing.",
+      "Press Lap to record a lap without stopping the clock.",
+      "Press Stop to pause, then Resume to carry on from the same time.",
+      "Press Reset to clear the time and the laps."
+    ],
+    "benefits": [
+      "Shows hundredths of a second.",
+      "Lap table with each lap time and the running total.",
+      "Marks your fastest and slowest laps.",
+      "Free, with no account and nothing to install."
+    ],
+    "examples": [
+      "After 1 minute 23.45 seconds it shows 01:23.45.",
+      "Laps at 20 s, 45 s and 80 s give lap times of 20, 25 and 35 seconds.",
+      "Past an hour it shows the hours too, for example 1:02:03.40."
+    ],
+    "faq": [
+      {
+        "q": "How accurate is it?",
+        "a": "It uses the browser's high-resolution clock and shows hundredths of a second. Display refreshes are slightly slower than that, but the time recorded when you press a button is exact."
+      },
+      {
+        "q": "What is the difference between a lap and a total?",
+        "a": "A lap time is how long that lap took. The total is the time since you started."
+      },
+      {
+        "q": "Does it keep running in another tab?",
+        "a": "Yes. It measures real elapsed time, so the reading is correct when you return to the tab."
+      },
+      {
+        "q": "Are my laps saved?",
+        "a": "No. They stay on the page until you reset or close it."
+      }
+    ],
+    "related": [
+      "online-timer",
+      "countdown-calculator",
+      "date-difference-calculator"
     ],
     "platforms": [
       "web",
@@ -5342,6 +5944,61 @@
       "remove-duplicate-lines",
       "text-formatter",
       "text-reverser"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "text-to-binary",
+    "name": "Text to Binary Converter",
+    "category": "converters",
+    "title": "Text to Binary Converter - Binary, Hex and Decimal",
+    "description": "Convert text to binary, hex, decimal or octal, and decode it back to text. It handles any language and emoji using UTF-8, in your browser.",
+    "summary": "Turn text into binary, hexadecimal, decimal or octal codes and back again.",
+    "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Text to code or Code to text.",
+      "Choose the base: binary, hex, decimal or octal.",
+      "Type or paste your text or code. The result updates as you type.",
+      "Press Copy to use the result."
+    ],
+    "benefits": [
+      "Four bases in one tool.",
+      "Works with accents, other alphabets and emoji, using UTF-8.",
+      "Decodes codes with or without spaces.",
+      "Free and private."
+    ],
+    "examples": [
+      "Hi in binary is 01001000 01101001.",
+      "Hi in hex is 48 69, and in decimal is 72 105.",
+      "The letter é is two bytes in UTF-8: C3 A9 in hex."
+    ],
+    "faq": [
+      {
+        "q": "How does text become binary?",
+        "a": "Each character is turned into one or more bytes using UTF-8, and each byte is written as eight binary digits."
+      },
+      {
+        "q": "Why does one character sometimes give several codes?",
+        "a": "In UTF-8, plain English letters take one byte, but accented letters, other alphabets and emoji take two to four bytes."
+      },
+      {
+        "q": "Can I paste the binary without spaces?",
+        "a": "Yes. Binary and hex with no spaces are cut into whole bytes automatically, as long as the length is a multiple of 8 or 2 digits."
+      },
+      {
+        "q": "Why do I see an error when decoding?",
+        "a": "The code may have a digit that does not belong to the chosen base, a value larger than 255, or bytes that are not valid text. Check the base you picked."
+      }
+    ],
+    "related": [
+      "base64-encoder-decoder",
+      "url-encoder-decoder",
+      "number-to-words"
     ],
     "platforms": [
       "web",

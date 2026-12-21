@@ -1,0 +1,249 @@
+{
+  "tool": "text-to-binary",
+  "cases": [
+    {
+      "name": "Hi to binary",
+      "input": {
+        "fn": "encodeText",
+        "text": "Hi",
+        "base": 2
+      },
+      "expected": {
+        "out": "01001000 01101001"
+      }
+    },
+    {
+      "name": "Hi to hex",
+      "input": {
+        "fn": "encodeText",
+        "text": "Hi",
+        "base": 16
+      },
+      "expected": {
+        "out": "48 69"
+      }
+    },
+    {
+      "name": "Hi to decimal",
+      "input": {
+        "fn": "encodeText",
+        "text": "Hi",
+        "base": 10
+      },
+      "expected": {
+        "out": "72 105"
+      }
+    },
+    {
+      "name": "Hi to octal",
+      "input": {
+        "fn": "encodeText",
+        "text": "Hi",
+        "base": 8
+      },
+      "expected": {
+        "out": "110 151"
+      }
+    },
+    {
+      "name": "accent uses two bytes",
+      "input": {
+        "fn": "encodeText",
+        "text": "é",
+        "base": 16
+      },
+      "expected": {
+        "out": "C3 A9"
+      }
+    },
+    {
+      "name": "emoji uses four bytes",
+      "input": {
+        "fn": "encodeText",
+        "text": "😀",
+        "base": 16
+      },
+      "expected": {
+        "out": "F0 9F 98 80"
+      }
+    },
+    {
+      "name": "empty text",
+      "input": {
+        "fn": "encodeText",
+        "text": "",
+        "base": 2
+      },
+      "expected": {
+        "out": ""
+      }
+    },
+    {
+      "name": "decode binary",
+      "input": {
+        "fn": "decodeText",
+        "input": "01001000 01101001",
+        "base": 2
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hi"
+      }
+    },
+    {
+      "name": "decode binary without spaces",
+      "input": {
+        "fn": "decodeText",
+        "input": "0100100001101001",
+        "base": 2
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hi"
+      }
+    },
+    {
+      "name": "decode hex",
+      "input": {
+        "fn": "decodeText",
+        "input": "48 69",
+        "base": 16
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hi"
+      }
+    },
+    {
+      "name": "decode hex with 0x",
+      "input": {
+        "fn": "decodeText",
+        "input": "0x48, 0x69",
+        "base": 16
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hi"
+      }
+    },
+    {
+      "name": "decode hex without spaces",
+      "input": {
+        "fn": "decodeText",
+        "input": "4869",
+        "base": 16
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hi"
+      }
+    },
+    {
+      "name": "decode decimal",
+      "input": {
+        "fn": "decodeText",
+        "input": "72 105",
+        "base": 10
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hi"
+      }
+    },
+    {
+      "name": "decode octal",
+      "input": {
+        "fn": "decodeText",
+        "input": "110 151",
+        "base": 8
+      },
+      "expected": {
+        "ok": true,
+        "text": "Hi"
+      }
+    },
+    {
+      "name": "decode UTF-8",
+      "input": {
+        "fn": "decodeText",
+        "input": "C3 A9",
+        "base": 16
+      },
+      "expected": {
+        "ok": true,
+        "text": "é"
+      }
+    },
+    {
+      "name": "decode empty",
+      "input": {
+        "fn": "decodeText",
+        "input": "",
+        "base": 2
+      },
+      "expected": {
+        "ok": true,
+        "text": ""
+      }
+    },
+    {
+      "name": "bad binary digit",
+      "input": {
+        "fn": "decodeText",
+        "input": "012",
+        "base": 2
+      },
+      "expected": {
+        "ok": false,
+        "error": "\"012\" is not valid binary."
+      }
+    },
+    {
+      "name": "value over 255",
+      "input": {
+        "fn": "decodeText",
+        "input": "256",
+        "base": 10
+      },
+      "expected": {
+        "ok": false,
+        "error": "\"256\" is larger than one byte (255)."
+      }
+    },
+    {
+      "name": "binary length not a multiple of 8",
+      "input": {
+        "fn": "decodeText",
+        "input": "010010000",
+        "base": 2
+      },
+      "expected": {
+        "ok": false,
+        "error": "Without spaces, the length must be a multiple of 8 digits."
+      }
+    },
+    {
+      "name": "not UTF-8",
+      "input": {
+        "fn": "decodeText",
+        "input": "FF",
+        "base": 16
+      },
+      "expected": {
+        "ok": false,
+        "error": "Those bytes are not valid UTF-8 text."
+      }
+    },
+    {
+      "name": "round trip with emoji",
+      "input": {
+        "fn": "roundTrip",
+        "text": "Grüße 😀 – こんにちは",
+        "base": 2
+      },
+      "expected": {
+        "ok": true
+      }
+    }
+  ]
+}

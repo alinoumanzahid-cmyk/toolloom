@@ -1,0 +1,55 @@
+{
+  "slug": "online-timer",
+  "name": "Online Timer",
+  "category": "dates",
+  "title": "Online Timer - Free Countdown Timer with Alarm",
+  "description": "Set a countdown timer for any time up to 99 hours. See the time in the tab title and hear a beep when it ends. Nothing to install and no account needed.",
+  "summary": "A simple countdown timer with quick presets, pause and resume, and a sound when the time is up.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type the hours, minutes and seconds, or press a quick time such as 5 min or 25 min.",
+    "Press Start. The time counts down and also shows in the browser tab title.",
+    "Use Pause and Resume if you are interrupted, or Reset to stop.",
+    "When it reaches zero you hear a short beep and see Time is up."
+  ],
+  "benefits": [
+    "Quick presets for common times, including 25 minutes for focus sessions.",
+    "Shows the remaining time in the tab title so you can work in another tab.",
+    "Stays accurate by using the clock, not by counting ticks.",
+    "Free, with no sign-up and no app to install."
+  ],
+  "examples": [
+    "A 5-minute timer for boiling eggs counts from 05:00 to 00:00.",
+    "A 25-minute timer suits a focus session, followed by a 5-minute break.",
+    "1 hour 30 minutes shows as 01:30:00 and counts down second by second."
+  ],
+  "faq": [
+    {
+      "q": "Will the timer still work if I switch tabs?",
+      "a": "Yes. It measures time against the clock, so it finishes on time even if the tab is in the background. Browsers may delay the beep slightly in a hidden tab, and the tab title keeps updating."
+    },
+    {
+      "q": "Will I hear the alarm?",
+      "a": "A short beep plays when the time is up, so turn your device sound on. Some browsers need you to have interacted with the page first, which pressing Start does."
+    },
+    {
+      "q": "What is the longest time I can set?",
+      "a": "Up to 99 hours."
+    },
+    {
+      "q": "Does it keep running if I close the tab?",
+      "a": "No. Keep the tab open until the time is up."
+    }
+  ],
+  "related": [
+    "stopwatch",
+    "countdown-calculator",
+    "time-zone-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "hash-generator",
+  "name": "Hash Generator",
+  "category": "security",
+  "title": "Hash Generator - SHA-256, SHA-1, SHA-512 Online",
+  "description": "Make a SHA-256, SHA-1, SHA-384 or SHA-512 hash from text or a file and compare it with a checksum, all in your browser with nothing uploaded.",
+  "summary": "Create SHA-1, SHA-256, SHA-384 and SHA-512 hashes of text or any file, and check a download against the checksum you were given.",
+  "privacy": "🔒 Hashing happens in your browser. Your text and files are never uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Text to type or paste something, or File to pick a file from your device.",
+    "Read the four hashes. They update as you type.",
+    "To check a download, paste the checksum the publisher gave you into the compare box.",
+    "Press Copy next to any hash to use it."
+  ],
+  "benefits": [
+    "Hashes files up to 500 MB without uploading them.",
+    "Shows four algorithms at once.",
+    "Compares against a checksum and tells you which algorithm matched.",
+    "Uses your browser's built-in cryptography, so there is nothing extra to load."
+  ],
+  "examples": [
+    "The SHA-256 hash of the text abc starts with ba7816bf and is 64 characters long.",
+    "Hash an installer you downloaded and compare it with the SHA-256 on the vendor's page to confirm it was not changed.",
+    "An empty text gives a SHA-256 hash starting e3b0c442."
+  ],
+  "faq": [
+    {
+      "q": "What is a hash?",
+      "a": "A hash is a fixed-length fingerprint of some data. The same input always gives the same hash, and even a one-character change gives a completely different one."
+    },
+    {
+      "q": "Why is MD5 not included?",
+      "a": "MD5 is broken for security use and is not available in browsers' built-in cryptography. SHA-256 is the usual choice today."
+    },
+    {
+      "q": "Can a hash be turned back into the original text?",
+      "a": "No. A hash is one-way. Short or common inputs can be guessed by trying many options, so do not use a plain hash to store passwords."
+    },
+    {
+      "q": "How do I check a downloaded file?",
+      "a": "Hash the file here, then compare the result with the checksum on the publisher's page. If they match, the file is the one they published."
+    }
+  ],
+  "related": [
+    "password-generator",
+    "uuid-generator",
+    "base64-encoder-decoder"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

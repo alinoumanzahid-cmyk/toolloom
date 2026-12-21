@@ -1,0 +1,193 @@
+{
+  "tool": "slug-generator",
+  "cases": [
+    {
+      "name": "basic",
+      "input": {
+        "fn": "slugify",
+        "text": "Hello World"
+      },
+      "expected": {
+        "slug": "hello-world"
+      }
+    },
+    {
+      "name": "accents and ampersand",
+      "input": {
+        "fn": "slugify",
+        "text": "Café Münster & Co."
+      },
+      "expected": {
+        "slug": "cafe-munster-and-co"
+      }
+    },
+    {
+      "name": "apostrophes vanish",
+      "input": {
+        "fn": "slugify",
+        "text": "Don't Stop"
+      },
+      "expected": {
+        "slug": "dont-stop"
+      }
+    },
+    {
+      "name": "curly apostrophe",
+      "input": {
+        "fn": "slugify",
+        "text": "Beginner’s Guide"
+      },
+      "expected": {
+        "slug": "beginners-guide"
+      }
+    },
+    {
+      "name": "extra spaces and symbols",
+      "input": {
+        "fn": "slugify",
+        "text": "  --Multiple   spaces!! "
+      },
+      "expected": {
+        "slug": "multiple-spaces"
+      }
+    },
+    {
+      "name": "german sharp s",
+      "input": {
+        "fn": "slugify",
+        "text": "Straße"
+      },
+      "expected": {
+        "slug": "strasse"
+      }
+    },
+    {
+      "name": "nordic letters",
+      "input": {
+        "fn": "slugify",
+        "text": "Ørsted Æble"
+      },
+      "expected": {
+        "slug": "orsted-aeble"
+      }
+    },
+    {
+      "name": "underscore",
+      "input": {
+        "fn": "slugify",
+        "text": "a b c",
+        "separator": "_"
+      },
+      "expected": {
+        "slug": "a_b_c"
+      }
+    },
+    {
+      "name": "keep case",
+      "input": {
+        "fn": "slugify",
+        "text": "Hello World",
+        "lowercase": false
+      },
+      "expected": {
+        "slug": "Hello-World"
+      }
+    },
+    {
+      "name": "remove small words",
+      "input": {
+        "fn": "slugify",
+        "text": "The Art of War",
+        "removeStopWords": true
+      },
+      "expected": {
+        "slug": "art-war"
+      }
+    },
+    {
+      "name": "only small words are kept",
+      "input": {
+        "fn": "slugify",
+        "text": "the and",
+        "removeStopWords": true
+      },
+      "expected": {
+        "slug": "the-and"
+      }
+    },
+    {
+      "name": "length limit cuts on a word",
+      "input": {
+        "fn": "slugify",
+        "text": "hello world foo",
+        "maxLength": 12
+      },
+      "expected": {
+        "slug": "hello-world"
+      }
+    },
+    {
+      "name": "length limit exactly on a word",
+      "input": {
+        "fn": "slugify",
+        "text": "hello world foo",
+        "maxLength": 11
+      },
+      "expected": {
+        "slug": "hello-world"
+      }
+    },
+    {
+      "name": "length limit mid word keeps most of it",
+      "input": {
+        "fn": "slugify",
+        "text": "extraordinary",
+        "maxLength": 5
+      },
+      "expected": {
+        "slug": "extra"
+      }
+    },
+    {
+      "name": "length limit never leaves a trailing dash",
+      "input": {
+        "fn": "slugify",
+        "text": "ab cd ef",
+        "maxLength": 6
+      },
+      "expected": {
+        "slug": "ab-cd"
+      }
+    },
+    {
+      "name": "emoji dropped",
+      "input": {
+        "fn": "slugify",
+        "text": "I ❤ coffee"
+      },
+      "expected": {
+        "slug": "i-coffee"
+      }
+    },
+    {
+      "name": "non-Latin text gives nothing",
+      "input": {
+        "fn": "slugify",
+        "text": "日本語"
+      },
+      "expected": {
+        "slug": ""
+      }
+    },
+    {
+      "name": "numbers kept",
+      "input": {
+        "fn": "slugify",
+        "text": "10 Tips for 2026"
+      },
+      "expected": {
+        "slug": "10-tips-for-2026"
+      }
+    }
+  ]
+}

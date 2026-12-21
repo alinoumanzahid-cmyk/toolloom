@@ -1,0 +1,115 @@
+{
+  "tool": "online-timer",
+  "cases": [
+    {
+      "name": "5 minutes",
+      "input": {
+        "fn": "durationMs",
+        "h": 0,
+        "m": 5,
+        "s": 0
+      },
+      "expected": {
+        "ms": 300000
+      }
+    },
+    {
+      "name": "1h 30m 15s",
+      "input": {
+        "fn": "durationMs",
+        "h": 1,
+        "m": 30,
+        "s": 15
+      },
+      "expected": {
+        "ms": 5415000
+      }
+    },
+    {
+      "name": "zero is not allowed",
+      "input": {
+        "fn": "durationMs",
+        "h": 0,
+        "m": 0,
+        "s": 0
+      },
+      "expected": {
+        "ms": null
+      }
+    },
+    {
+      "name": "negative is not allowed",
+      "input": {
+        "fn": "durationMs",
+        "h": 0,
+        "m": -1,
+        "s": 0
+      },
+      "expected": {
+        "ms": null
+      }
+    },
+    {
+      "name": "over 99 hours is not allowed",
+      "input": {
+        "fn": "durationMs",
+        "h": 100,
+        "m": 0,
+        "s": 0
+      },
+      "expected": {
+        "ms": null
+      }
+    },
+    {
+      "name": "countdown 65 s",
+      "input": {
+        "fn": "formatCountdown",
+        "ms": 65000
+      },
+      "expected": {
+        "text": "01:05"
+      }
+    },
+    {
+      "name": "countdown with hours",
+      "input": {
+        "fn": "formatCountdown",
+        "ms": 3661000
+      },
+      "expected": {
+        "text": "01:01:01"
+      }
+    },
+    {
+      "name": "countdown rounds up",
+      "input": {
+        "fn": "formatCountdown",
+        "ms": 500
+      },
+      "expected": {
+        "text": "00:01"
+      }
+    },
+    {
+      "name": "countdown zero",
+      "input": {
+        "fn": "formatCountdown",
+        "ms": 0
+      },
+      "expected": {
+        "text": "00:00"
+      }
+    },
+    {
+      "name": "countdown never negative",
+      "input": {
+        "fn": "formatCountdown",
+        "ms": -50
+      },
+      "expected": {
+        "text": "00:00"
+      }
+    }
+  ]
+}

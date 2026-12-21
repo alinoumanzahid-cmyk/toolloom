@@ -1,0 +1,54 @@
+{
+  "slug": "roman-numeral-converter",
+  "name": "Roman Numeral Converter",
+  "category": "converters",
+  "title": "Roman Numeral Converter - Numbers to Roman and Back",
+  "description": "Convert numbers to Roman numerals and Roman numerals back to numbers, from 1 to 3999. It works out which way to convert from what you type.",
+  "summary": "Type a number or a Roman numeral and get the other one straight away.",
+  "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type a number from 1 to 3999, or a Roman numeral such as XIV.",
+    "The converted value appears below at once.",
+    "Press Copy to use it."
+  ],
+  "benefits": [
+    "Converts both ways without choosing a mode.",
+    "Checks that a Roman numeral is written in the standard form.",
+    "Starts with the current year as an example.",
+    "Free and private."
+  ],
+  "examples": [
+    "2026 is MMXXVI.",
+    "MCMXCIV is 1994.",
+    "49 is XLIX, which is 40 (XL) plus 9 (IX)."
+  ],
+  "faq": [
+    {
+      "q": "How do Roman numerals work?",
+      "a": "I is 1, V is 5, X is 10, L is 50, C is 100, D is 500 and M is 1000. A smaller symbol before a larger one is subtracted, so IV is 4 and IX is 9."
+    },
+    {
+      "q": "Why is 4000 not allowed?",
+      "a": "The standard system has no single symbol above M, so numbers run from 1 to 3999."
+    },
+    {
+      "q": "Why is IIII or VX rejected?",
+      "a": "The standard form writes 4 as IV, and V can never be subtracted. Only the standard form is accepted so the result is unambiguous. Some clock faces do use IIII."
+    },
+    {
+      "q": "Is there a Roman numeral for zero?",
+      "a": "No. The Romans had no symbol for zero."
+    }
+  ],
+  "related": [
+    "number-to-words",
+    "text-to-binary",
+    "unit-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

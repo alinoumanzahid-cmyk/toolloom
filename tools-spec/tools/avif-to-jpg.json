@@ -1,0 +1,55 @@
+{
+  "slug": "avif-to-jpg",
+  "name": "AVIF to JPG Converter",
+  "category": "images",
+  "title": "AVIF to JPG Converter - Free, on Your Device",
+  "description": "Convert AVIF images to JPG or PNG in your browser. Pick the quality, convert several at once and download a ZIP. Your images are never uploaded.",
+  "summary": "Turn AVIF images into JPG or PNG files that open everywhere, without uploading them anywhere.",
+  "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Drag your AVIF images onto the page, or press Choose AVIF images.",
+    "Choose JPG or PNG. For JPG you can set the quality.",
+    "Wait a moment while each image is converted on your device.",
+    "Download one file, or all of them as a ZIP."
+  ],
+  "benefits": [
+    "Works on your device, so your photos stay private.",
+    "Converts many images at once.",
+    "Choose JPG for small files or PNG for sharp graphics.",
+    "Free, with no sign-up and no watermark."
+  ],
+  "examples": [
+    "A 90 KB AVIF photo becomes a JPG that opens in any editor or app.",
+    "Choose PNG for a screenshot or logo saved as AVIF.",
+    "Convert ten AVIF images at once and download them in one ZIP."
+  ],
+  "faq": [
+    {
+      "q": "Why convert AVIF to JPG?",
+      "a": "AVIF makes small files, but some older apps, printers and websites cannot open it. JPG and PNG work almost everywhere."
+    },
+    {
+      "q": "Will the quality get worse?",
+      "a": "JPG is a lossy format, so a very small amount of detail is lost. At 90% quality the difference is usually invisible. PNG keeps every pixel but makes larger files."
+    },
+    {
+      "q": "Why does my browser say it cannot read the image?",
+      "a": "Your browser needs to support AVIF. All current versions of Chrome, Edge, Firefox and Safari do. Update an older browser and try again."
+    },
+    {
+      "q": "Is there a file size limit?",
+      "a": "Each file can be up to 50 MB."
+    }
+  ],
+  "related": [
+    "heic-to-jpg",
+    "webp-converter",
+    "image-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

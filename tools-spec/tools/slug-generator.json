@@ -1,0 +1,55 @@
+{
+  "slug": "slug-generator",
+  "name": "Slug Generator",
+  "category": "text",
+  "title": "Slug Generator - Make a URL Slug From Any Title",
+  "description": "Turn a title into a clean URL slug. Accents are removed, symbols dropped and words joined with dashes. Set a length limit and remove small words.",
+  "summary": "Make a tidy, search-friendly URL slug from a page title or any text.",
+  "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type or paste your title.",
+    "Choose dash or underscore, and set the options you want.",
+    "Optionally set the longest slug length.",
+    "Press Copy to use the slug."
+  ],
+  "benefits": [
+    "Removes accents, symbols and extra spaces.",
+    "Optional length limit that cuts on a whole word.",
+    "Optional removal of small words such as the, a and of.",
+    "Free and private."
+  ],
+  "examples": [
+    "How to Make the Perfect Cup of Coffee becomes how-to-make-the-perfect-cup-of-coffee.",
+    "Café Münster & Co. becomes cafe-munster-and-co.",
+    "With small words removed, The Art of War becomes art-war."
+  ],
+  "faq": [
+    {
+      "q": "What is a slug?",
+      "a": "The slug is the part of a web address that names a page, such as how-to-make-coffee in example.com/how-to-make-coffee."
+    },
+    {
+      "q": "Should I use dashes or underscores?",
+      "a": "Dashes are the usual choice, and search engines treat them as word separators."
+    },
+    {
+      "q": "How long should a slug be?",
+      "a": "Short and clear is best. Keeping it to a few words, and under about 60 characters, helps readers and looks tidy in search results."
+    },
+    {
+      "q": "What happens to non-Latin letters?",
+      "a": "Letters from alphabets such as Arabic, Chinese or Cyrillic are not converted, so a title written only in those scripts gives an empty slug. Write a short Latin-letter slug by hand in that case."
+    }
+  ],
+  "related": [
+    "case-converter",
+    "url-encoder-decoder",
+    "text-formatter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

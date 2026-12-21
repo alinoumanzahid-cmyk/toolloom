@@ -1,0 +1,297 @@
+{
+  "tool": "number-to-words",
+  "cases": [
+    {
+      "name": "zero",
+      "input": {
+        "fn": "numberToWords",
+        "input": "0"
+      },
+      "expected": {
+        "words": "zero"
+      }
+    },
+    {
+      "name": "teens",
+      "input": {
+        "fn": "numberToWords",
+        "input": "13"
+      },
+      "expected": {
+        "words": "thirteen"
+      }
+    },
+    {
+      "name": "compound tens",
+      "input": {
+        "fn": "numberToWords",
+        "input": "21"
+      },
+      "expected": {
+        "words": "twenty-one"
+      }
+    },
+    {
+      "name": "a hundred",
+      "input": {
+        "fn": "numberToWords",
+        "input": "100"
+      },
+      "expected": {
+        "words": "one hundred"
+      }
+    },
+    {
+      "name": "hundreds, US",
+      "input": {
+        "fn": "numberToWords",
+        "input": "101"
+      },
+      "expected": {
+        "words": "one hundred one"
+      }
+    },
+    {
+      "name": "hundreds, British",
+      "input": {
+        "fn": "numberToWords",
+        "input": "101",
+        "british": true
+      },
+      "expected": {
+        "words": "one hundred and one"
+      }
+    },
+    {
+      "name": "thousands",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1234"
+      },
+      "expected": {
+        "words": "one thousand two hundred thirty-four"
+      }
+    },
+    {
+      "name": "thousands, British",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1234",
+        "british": true
+      },
+      "expected": {
+        "words": "one thousand two hundred and thirty-four"
+      }
+    },
+    {
+      "name": "British and before a small last group",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1005",
+        "british": true
+      },
+      "expected": {
+        "words": "one thousand and five"
+      }
+    },
+    {
+      "name": "US has no and",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1005"
+      },
+      "expected": {
+        "words": "one thousand five"
+      }
+    },
+    {
+      "name": "a round hundred in the last group",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1100",
+        "british": true
+      },
+      "expected": {
+        "words": "one thousand one hundred"
+      }
+    },
+    {
+      "name": "commas allowed",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1,000,000"
+      },
+      "expected": {
+        "words": "one million"
+      }
+    },
+    {
+      "name": "billion",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1000000000"
+      },
+      "expected": {
+        "words": "one billion"
+      }
+    },
+    {
+      "name": "skips empty groups",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1000001"
+      },
+      "expected": {
+        "words": "one million one"
+      }
+    },
+    {
+      "name": "negative",
+      "input": {
+        "fn": "numberToWords",
+        "input": "-7"
+      },
+      "expected": {
+        "words": "minus seven"
+      }
+    },
+    {
+      "name": "minus zero is zero",
+      "input": {
+        "fn": "numberToWords",
+        "input": "-0"
+      },
+      "expected": {
+        "words": "zero"
+      }
+    },
+    {
+      "name": "decimals read digit by digit",
+      "input": {
+        "fn": "numberToWords",
+        "input": "3.14"
+      },
+      "expected": {
+        "words": "three point one four"
+      }
+    },
+    {
+      "name": "letters are refused",
+      "input": {
+        "fn": "numberToWords",
+        "input": "12abc"
+      },
+      "expected": {
+        "error": "Use digits only, with an optional minus sign and decimal point."
+      }
+    },
+    {
+      "name": "empty",
+      "input": {
+        "fn": "numberToWords",
+        "input": ""
+      },
+      "expected": {
+        "error": "Type a number to see it in words."
+      }
+    },
+    {
+      "name": "too large",
+      "input": {
+        "fn": "numberToWords",
+        "input": "1000000000000000000"
+      },
+      "expected": {
+        "error": "This tool goes up to 999 quadrillion (18 digits)."
+      }
+    },
+    {
+      "name": "largest",
+      "input": {
+        "fn": "numberToWords",
+        "input": "999999999999999999"
+      },
+      "expected": {
+        "words": "nine hundred ninety-nine quadrillion nine hundred ninety-nine trillion nine hundred ninety-nine billion nine hundred ninety-nine million nine hundred ninety-nine thousand nine hundred ninety-nine"
+      }
+    },
+    {
+      "name": "cheque USD",
+      "input": {
+        "fn": "amountToWords",
+        "input": "1234.56",
+        "currency": "USD"
+      },
+      "expected": {
+        "words": "one thousand two hundred thirty-four dollars and fifty-six cents"
+      }
+    },
+    {
+      "name": "cheque singular",
+      "input": {
+        "fn": "amountToWords",
+        "input": "1",
+        "currency": "USD"
+      },
+      "expected": {
+        "words": "one dollar"
+      }
+    },
+    {
+      "name": "cheque one cent",
+      "input": {
+        "fn": "amountToWords",
+        "input": "100.01",
+        "currency": "USD"
+      },
+      "expected": {
+        "words": "one hundred dollars and one cent"
+      }
+    },
+    {
+      "name": "cheque tenths",
+      "input": {
+        "fn": "amountToWords",
+        "input": "2.1",
+        "currency": "EUR"
+      },
+      "expected": {
+        "words": "two euros and ten cents"
+      }
+    },
+    {
+      "name": "cheque pence",
+      "input": {
+        "fn": "amountToWords",
+        "input": "0.50",
+        "currency": "GBP"
+      },
+      "expected": {
+        "words": "zero pounds and fifty pence"
+      }
+    },
+    {
+      "name": "cheque British",
+      "input": {
+        "fn": "amountToWords",
+        "input": "120",
+        "currency": "GBP",
+        "british": true
+      },
+      "expected": {
+        "words": "one hundred and twenty pounds"
+      }
+    },
+    {
+      "name": "cheque refuses three decimals",
+      "input": {
+        "fn": "amountToWords",
+        "input": "1.234",
+        "currency": "USD"
+      },
+      "expected": {
+        "error": "Use digits with at most two decimal places, and no minus sign."
+      }
+    }
+  ]
+}

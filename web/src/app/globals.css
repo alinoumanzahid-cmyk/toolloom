@@ -377,3 +377,12 @@ h2 { padding-top: 0.2em; }
 .sign-preview { position: relative; max-width: 560px; border: 1px solid var(--border); cursor: crosshair; }
 .sign-preview canvas { display: block; width: 100%; height: auto; }
 .sign-preview .sign-mark { position: absolute; pointer-events: none; }
+
+/* Batch 16 tools */
+.hash { word-break: break-all; font-size: 0.85rem; }
+.strength-bar { height: 10px; border-radius: 6px; background: var(--border, #2a3340); overflow: hidden; margin: 0.5rem 0; }
+.strength-bar span { display: block; height: 100%; transition: width 0.2s; }
+.check-list { list-style: none; padding: 0; display: grid; gap: 0.25rem; }
+.words { font-size: 1.5rem; line-height: 1.4; }
+.color-out { display: flex; gap: 1rem; align-items: flex-start; flex-wrap: wrap; }
+.color-out .swatch { width: 96px; height: 96px; }

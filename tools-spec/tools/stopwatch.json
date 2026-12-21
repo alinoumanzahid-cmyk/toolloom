@@ -1,0 +1,55 @@
+{
+  "slug": "stopwatch",
+  "name": "Stopwatch",
+  "category": "dates",
+  "title": "Online Stopwatch - Free Stopwatch with Lap Times",
+  "description": "A free online stopwatch with hundredths of a second, start, stop and resume, and lap times that show your fastest and slowest laps.",
+  "summary": "Time anything with a precise stopwatch. Record laps and see the fastest and slowest at a glance.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Press Start to begin timing.",
+    "Press Lap to record a lap without stopping the clock.",
+    "Press Stop to pause, then Resume to carry on from the same time.",
+    "Press Reset to clear the time and the laps."
+  ],
+  "benefits": [
+    "Shows hundredths of a second.",
+    "Lap table with each lap time and the running total.",
+    "Marks your fastest and slowest laps.",
+    "Free, with no account and nothing to install."
+  ],
+  "examples": [
+    "After 1 minute 23.45 seconds it shows 01:23.45.",
+    "Laps at 20 s, 45 s and 80 s give lap times of 20, 25 and 35 seconds.",
+    "Past an hour it shows the hours too, for example 1:02:03.40."
+  ],
+  "faq": [
+    {
+      "q": "How accurate is it?",
+      "a": "It uses the browser's high-resolution clock and shows hundredths of a second. Display refreshes are slightly slower than that, but the time recorded when you press a button is exact."
+    },
+    {
+      "q": "What is the difference between a lap and a total?",
+      "a": "A lap time is how long that lap took. The total is the time since you started."
+    },
+    {
+      "q": "Does it keep running in another tab?",
+      "a": "Yes. It measures real elapsed time, so the reading is correct when you return to the tab."
+    },
+    {
+      "q": "Are my laps saved?",
+      "a": "No. They stay on the page until you reset or close it."
+    }
+  ],
+  "related": [
+    "online-timer",
+    "countdown-calculator",
+    "date-difference-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

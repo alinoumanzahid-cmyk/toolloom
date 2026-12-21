@@ -1,0 +1,55 @@
+{
+  "slug": "calorie-calculator",
+  "name": "Calorie Calculator",
+  "category": "calculators",
+  "title": "Calorie Calculator - Daily Calories to Lose or Gain",
+  "description": "Estimate how many calories you burn a day and how many to eat to maintain, lose or gain weight, using the Mifflin-St Jeor equation, in metric or US units.",
+  "summary": "Find your daily calorie needs from your age, sex, height, weight and activity level, with targets for losing or gaining weight.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose metric or US units.",
+    "Enter your sex, age, weight and height.",
+    "Pick the activity level that best matches a normal week.",
+    "Read the calories to maintain your weight, plus targets to lose or gain about 0.5 kg (1 lb) a week."
+  ],
+  "benefits": [
+    "Uses the Mifflin-St Jeor equation, common in nutrition practice.",
+    "Shows your resting needs (BMR) as well as the full daily figure.",
+    "Warns when a weight-loss target falls below commonly advised minimums.",
+    "Your body details stay in your browser."
+  ],
+  "examples": [
+    "A 30-year-old woman, 70 kg and 170 cm, exercising 1 to 3 days a week, burns about 1,996 calories a day.",
+    "Eating about 500 fewer a day (1,496 here) leads to roughly 0.5 kg a week of loss.",
+    "A 40-year-old man, 80 kg and 180 cm, with little exercise has a resting rate of 1,730 and needs about 2,076 a day."
+  ],
+  "faq": [
+    {
+      "q": "How does the calculator work?",
+      "a": "It estimates your basal metabolic rate (BMR) with the Mifflin-St Jeor equation, then multiplies by an activity factor to estimate your total daily energy use."
+    },
+    {
+      "q": "Why does losing 0.5 kg a week mean 500 fewer calories a day?",
+      "a": "A kilogram of body fat holds roughly 7,700 calories, so a deficit of about 500 a day over a week gives about half a kilogram. Real results vary from person to person."
+    },
+    {
+      "q": "Is it safe to eat very few calories?",
+      "a": "Going below about 1,200 a day for women or 1,500 for men is generally not advised without medical supervision. The results are marked when a target is that low."
+    },
+    {
+      "q": "Is this medical advice?",
+      "a": "No. It is a general estimate. For a plan that suits your health, ask a doctor or registered dietitian."
+    }
+  ],
+  "related": [
+    "bmi-calculator",
+    "percentage-calculator",
+    "unit-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

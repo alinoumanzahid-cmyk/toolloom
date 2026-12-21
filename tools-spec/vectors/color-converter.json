@@ -1,0 +1,115 @@
+{
+  "tool": "color-converter",
+  "cases": [
+    {
+      "name": "dodger blue from hex",
+      "input": {
+        "fn": "colorFormats",
+        "text": "#1E90FF"
+      },
+      "expected": {
+        "hex": "#1E90FF",
+        "rgb": "rgb(30, 144, 255)",
+        "hsl": "hsl(210, 100%, 56%)",
+        "cmyk": "cmyk(88%, 44%, 0%, 0%)"
+      }
+    },
+    {
+      "name": "red from rgb()",
+      "input": {
+        "fn": "colorFormats",
+        "text": "rgb(255, 0, 0)"
+      },
+      "expected": {
+        "hex": "#FF0000",
+        "hsl": "hsl(0, 100%, 50%)",
+        "cmyk": "cmyk(0%, 100%, 100%, 0%)"
+      }
+    },
+    {
+      "name": "white",
+      "input": {
+        "fn": "colorFormats",
+        "text": "#fff"
+      },
+      "expected": {
+        "hex": "#FFFFFF",
+        "hsl": "hsl(0, 0%, 100%)",
+        "cmyk": "cmyk(0%, 0%, 0%, 0%)"
+      }
+    },
+    {
+      "name": "black",
+      "input": {
+        "fn": "colorFormats",
+        "text": "000000"
+      },
+      "expected": {
+        "hex": "#000000",
+        "hsl": "hsl(0, 0%, 0%)",
+        "cmyk": "cmyk(0%, 0%, 0%, 100%)"
+      }
+    },
+    {
+      "name": "green from hsl()",
+      "input": {
+        "fn": "colorFormats",
+        "text": "hsl(120, 100%, 25%)"
+      },
+      "expected": {
+        "hex": "#008000",
+        "rgb": "rgb(0, 128, 0)"
+      }
+    },
+    {
+      "name": "short hex expands",
+      "input": {
+        "fn": "colorFormats",
+        "text": "#abc"
+      },
+      "expected": {
+        "hex": "#AABBCC"
+      }
+    },
+    {
+      "name": "hue wraps around",
+      "input": {
+        "fn": "colorFormats",
+        "text": "hsl(480, 100%, 50%)"
+      },
+      "expected": {
+        "hex": "#00FF00"
+      }
+    },
+    {
+      "name": "rgb out of range is rejected",
+      "input": {
+        "fn": "colorFormats",
+        "text": "rgb(300, 0, 0)"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "a colour name is rejected",
+      "input": {
+        "fn": "colorFormats",
+        "text": "blue"
+      },
+      "expected": {
+        "valid": false
+      }
+    },
+    {
+      "name": "hsl saturation out of range is rejected",
+      "input": {
+        "fn": "colorFormats",
+        "text": "hsl(120, 150%, 50%)"
+      },
+      "expected": {
+        "valid": false
+      }
+    }
+  ]
+}

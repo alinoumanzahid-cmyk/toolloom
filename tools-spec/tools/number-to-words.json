@@ -1,0 +1,55 @@
+{
+  "slug": "number-to-words",
+  "name": "Number to Words Converter",
+  "category": "converters",
+  "title": "Number to Words Converter - Numbers and Cheque Amounts",
+  "description": "Write any number in words, or an amount of money as it is written on a cheque, in US or British style. Copy the result with one click.",
+  "summary": "Turn numbers into words, including negative numbers, decimals and cheque amounts in dollars, pounds or euros.",
+  "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Number, or Money for a cheque amount.",
+    "Type the number or amount. Commas are fine.",
+    "For money, choose the currency. Tick British style if you want the word and, as in one hundred and twenty.",
+    "Press Copy to use the words."
+  ],
+  "benefits": [
+    "Handles numbers up to 999 quadrillion.",
+    "Cheque mode with dollars, pounds or euros and the cents or pence.",
+    "US and British wording.",
+    "Free and private."
+  ],
+  "examples": [
+    "1234 is one thousand two hundred thirty-four, and in British style one thousand two hundred and thirty-four.",
+    "1234.56 as a US cheque amount is one thousand two hundred thirty-four dollars and fifty-six cents.",
+    "3.14 is three point one four."
+  ],
+  "faq": [
+    {
+      "q": "How do I write an amount on a cheque?",
+      "a": "Write the amount in words on the long line and in figures in the box. Use Money mode here to get the words, for example one hundred dollars and fifty cents."
+    },
+    {
+      "q": "What is the difference between US and British style?",
+      "a": "British English adds and after hundreds, as in one hundred and five. US English usually leaves it out, as in one hundred five."
+    },
+    {
+      "q": "How are decimals read?",
+      "a": "In Number mode each digit after the point is read on its own, so 3.14 is three point one four."
+    },
+    {
+      "q": "How large a number can I use?",
+      "a": "Up to 18 digits, which is 999 quadrillion."
+    }
+  ],
+  "related": [
+    "roman-numeral-converter",
+    "text-to-binary",
+    "unit-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

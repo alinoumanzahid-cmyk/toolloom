@@ -1,0 +1,59 @@
+{
+  "tool": "avif-to-jpg",
+  "cases": [
+    {
+      "name": "keeps the name, changes the extension",
+      "input": {
+        "fn": "outputName",
+        "name": "photo.avif",
+        "mime": "image/jpeg"
+      },
+      "expected": {
+        "name": "photo.jpg"
+      }
+    },
+    {
+      "name": "png output",
+      "input": {
+        "fn": "outputName",
+        "name": "logo.AVIF",
+        "mime": "image/png"
+      },
+      "expected": {
+        "name": "logo.png"
+      }
+    },
+    {
+      "name": "only the last dot is replaced",
+      "input": {
+        "fn": "outputName",
+        "name": "a.b.avif",
+        "mime": "image/jpeg"
+      },
+      "expected": {
+        "name": "a.b.jpg"
+      }
+    },
+    {
+      "name": "no extension",
+      "input": {
+        "fn": "outputName",
+        "name": "scan",
+        "mime": "image/jpeg"
+      },
+      "expected": {
+        "name": "scan.jpg"
+      }
+    },
+    {
+      "name": "fileSizeText",
+      "input": {
+        "fn": "formatBytes",
+        "bytes": 1536
+      },
+      "expected": {
+        "text": "1.5 KB"
+      }
+    }
+  ]
+}

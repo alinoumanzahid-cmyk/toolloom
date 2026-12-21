@@ -1,0 +1,220 @@
+{
+  "tool": "roman-numeral-converter",
+  "cases": [
+    {
+      "name": "1",
+      "input": {
+        "fn": "toRoman",
+        "n": 1
+      },
+      "expected": {
+        "roman": "I"
+      }
+    },
+    {
+      "name": "4",
+      "input": {
+        "fn": "toRoman",
+        "n": 4
+      },
+      "expected": {
+        "roman": "IV"
+      }
+    },
+    {
+      "name": "9",
+      "input": {
+        "fn": "toRoman",
+        "n": 9
+      },
+      "expected": {
+        "roman": "IX"
+      }
+    },
+    {
+      "name": "14",
+      "input": {
+        "fn": "toRoman",
+        "n": 14
+      },
+      "expected": {
+        "roman": "XIV"
+      }
+    },
+    {
+      "name": "49",
+      "input": {
+        "fn": "toRoman",
+        "n": 49
+      },
+      "expected": {
+        "roman": "XLIX"
+      }
+    },
+    {
+      "name": "1994",
+      "input": {
+        "fn": "toRoman",
+        "n": 1994
+      },
+      "expected": {
+        "roman": "MCMXCIV"
+      }
+    },
+    {
+      "name": "2026",
+      "input": {
+        "fn": "toRoman",
+        "n": 2026
+      },
+      "expected": {
+        "roman": "MMXXVI"
+      }
+    },
+    {
+      "name": "3999",
+      "input": {
+        "fn": "toRoman",
+        "n": 3999
+      },
+      "expected": {
+        "roman": "MMMCMXCIX"
+      }
+    },
+    {
+      "name": "0 is not allowed",
+      "input": {
+        "fn": "toRoman",
+        "n": 0
+      },
+      "expected": {
+        "roman": null
+      }
+    },
+    {
+      "name": "4000 is not allowed",
+      "input": {
+        "fn": "toRoman",
+        "n": 4000
+      },
+      "expected": {
+        "roman": null
+      }
+    },
+    {
+      "name": "from XIV",
+      "input": {
+        "fn": "fromRoman",
+        "text": "XIV"
+      },
+      "expected": {
+        "n": 14
+      }
+    },
+    {
+      "name": "from lower case",
+      "input": {
+        "fn": "fromRoman",
+        "text": "mcmxciv"
+      },
+      "expected": {
+        "n": 1994
+      }
+    },
+    {
+      "name": "IIII is not standard",
+      "input": {
+        "fn": "fromRoman",
+        "text": "IIII"
+      },
+      "expected": {
+        "n": null
+      }
+    },
+    {
+      "name": "VX is invalid",
+      "input": {
+        "fn": "fromRoman",
+        "text": "VX"
+      },
+      "expected": {
+        "n": null
+      }
+    },
+    {
+      "name": "IC is invalid",
+      "input": {
+        "fn": "fromRoman",
+        "text": "IC"
+      },
+      "expected": {
+        "n": null
+      }
+    },
+    {
+      "name": "letters outside the set",
+      "input": {
+        "fn": "fromRoman",
+        "text": "ABC"
+      },
+      "expected": {
+        "n": null
+      }
+    },
+    {
+      "name": "convert a number",
+      "input": {
+        "fn": "convertRoman",
+        "input": "2026"
+      },
+      "expected": {
+        "ok": true,
+        "value": "MMXXVI",
+        "direction": "to-roman"
+      }
+    },
+    {
+      "name": "convert a numeral",
+      "input": {
+        "fn": "convertRoman",
+        "input": " xiv "
+      },
+      "expected": {
+        "ok": true,
+        "value": "14",
+        "direction": "to-number"
+      }
+    },
+    {
+      "name": "convert out of range",
+      "input": {
+        "fn": "convertRoman",
+        "input": "4000"
+      },
+      "expected": {
+        "ok": false,
+        "error": "Roman numerals here run from 1 to 3999."
+      }
+    },
+    {
+      "name": "convert empty",
+      "input": {
+        "fn": "convertRoman",
+        "input": " "
+      },
+      "expected": {
+        "ok": false,
+        "error": "Type a number from 1 to 3999, or a Roman numeral such as XIV."
+      }
+    },
+    {
+      "name": "every number round-trips",
+      "input": {
+        "fn": "roundTrip"
+      },
+      "expected": {
+        "ok": true
+      }
+    }
+  ]
+}

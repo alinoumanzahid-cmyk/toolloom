@@ -1,0 +1,55 @@
+{
+  "slug": "due-date-calculator",
+  "name": "Due Date Calculator",
+  "category": "dates",
+  "title": "Due Date Calculator - Pregnancy Due Date and Weeks",
+  "description": "Find your estimated pregnancy due date from the first day of your last period and your cycle length, and see how many weeks pregnant you are today.",
+  "summary": "Estimate your due date from your last period, see how far along you are, which trimester you are in and how many days remain.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Pick the first day of your last period.",
+    "Enter your average cycle length. Leave it at 28 if you are unsure.",
+    "Read your estimated due date, how many weeks and days pregnant you are, and the days to go.",
+    "Confirm your date with your midwife or doctor, who may adjust it after a scan."
+  ],
+  "benefits": [
+    "Adjusts the date for cycles longer or shorter than 28 days.",
+    "Shows weeks and days, trimester and days remaining.",
+    "Estimates the conception date too.",
+    "Your dates are never stored or sent anywhere."
+  ],
+  "examples": [
+    "A last period starting on 1 January 2026 with a 28-day cycle gives a due date of 8 October 2026.",
+    "The same start date with a 32-day cycle gives 12 October 2026, four days later.",
+    "Six weeks after that start date you are 6 weeks 0 days pregnant, in the first trimester."
+  ],
+  "faq": [
+    {
+      "q": "How is the due date worked out?",
+      "a": "It uses Naegele's rule: 280 days (40 weeks) after the first day of your last period, moved earlier or later if your cycle is shorter or longer than 28 days."
+    },
+    {
+      "q": "How accurate is it?",
+      "a": "It is an estimate. Only about 5% of babies are born on the due date, and a normal birth can happen between 37 and 42 weeks. A dating scan can give a more precise date."
+    },
+    {
+      "q": "What if I do not know my last period date?",
+      "a": "Ask your midwife or doctor. They can date the pregnancy with an ultrasound scan instead."
+    },
+    {
+      "q": "When does each trimester start?",
+      "a": "This tool counts the first trimester up to the end of week 13, the second from week 14 to week 27, and the third from week 28 onward."
+    }
+  ],
+  "related": [
+    "age-calculator",
+    "countdown-calculator",
+    "date-difference-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

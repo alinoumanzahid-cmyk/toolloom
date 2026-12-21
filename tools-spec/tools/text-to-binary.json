@@ -1,0 +1,55 @@
+{
+  "slug": "text-to-binary",
+  "name": "Text to Binary Converter",
+  "category": "converters",
+  "title": "Text to Binary Converter - Binary, Hex and Decimal",
+  "description": "Convert text to binary, hex, decimal or octal, and decode it back to text. It handles any language and emoji using UTF-8, in your browser.",
+  "summary": "Turn text into binary, hexadecimal, decimal or octal codes and back again.",
+  "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Text to code or Code to text.",
+    "Choose the base: binary, hex, decimal or octal.",
+    "Type or paste your text or code. The result updates as you type.",
+    "Press Copy to use the result."
+  ],
+  "benefits": [
+    "Four bases in one tool.",
+    "Works with accents, other alphabets and emoji, using UTF-8.",
+    "Decodes codes with or without spaces.",
+    "Free and private."
+  ],
+  "examples": [
+    "Hi in binary is 01001000 01101001.",
+    "Hi in hex is 48 69, and in decimal is 72 105.",
+    "The letter é is two bytes in UTF-8: C3 A9 in hex."
+  ],
+  "faq": [
+    {
+      "q": "How does text become binary?",
+      "a": "Each character is turned into one or more bytes using UTF-8, and each byte is written as eight binary digits."
+    },
+    {
+      "q": "Why does one character sometimes give several codes?",
+      "a": "In UTF-8, plain English letters take one byte, but accented letters, other alphabets and emoji take two to four bytes."
+    },
+    {
+      "q": "Can I paste the binary without spaces?",
+      "a": "Yes. Binary and hex with no spaces are cut into whole bytes automatically, as long as the length is a multiple of 8 or 2 digits."
+    },
+    {
+      "q": "Why do I see an error when decoding?",
+      "a": "The code may have a digit that does not belong to the chosen base, a value larger than 255, or bytes that are not valid text. Check the base you picked."
+    }
+  ],
+  "related": [
+    "base64-encoder-decoder",
+    "url-encoder-decoder",
+    "number-to-words"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

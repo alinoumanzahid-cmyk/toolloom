@@ -1,0 +1,126 @@
+{
+  "tool": "calorie-calculator",
+  "cases": [
+    {
+      "name": "woman, light activity",
+      "input": {
+        "fn": "calories",
+        "sex": "female",
+        "age": 30,
+        "weightKg": 70,
+        "heightCm": 170,
+        "activity": "light"
+      },
+      "expected": {
+        "bmr": 1452,
+        "maintain": 1996,
+        "loseSlow": 1746,
+        "lose": 1496,
+        "loseFast": 996,
+        "gain": 2496,
+        "floor": 1200
+      }
+    },
+    {
+      "name": "man, sedentary",
+      "input": {
+        "fn": "calories",
+        "sex": "male",
+        "age": 40,
+        "weightKg": 80,
+        "heightCm": 180,
+        "activity": "sedentary"
+      },
+      "expected": {
+        "bmr": 1730,
+        "maintain": 2076,
+        "lose": 1576,
+        "floor": 1500
+      }
+    },
+    {
+      "name": "very active raises the total",
+      "input": {
+        "fn": "calories",
+        "sex": "female",
+        "age": 30,
+        "weightKg": 70,
+        "heightCm": 170,
+        "activity": "extra"
+      },
+      "expected": {
+        "maintain": 2758
+      }
+    },
+    {
+      "name": "older age lowers BMR",
+      "input": {
+        "fn": "calories",
+        "sex": "female",
+        "age": 60,
+        "weightKg": 70,
+        "heightCm": 170,
+        "activity": "light"
+      },
+      "expected": {
+        "bmr": 1302
+      }
+    },
+    {
+      "name": "check: ok",
+      "input": {
+        "fn": "checkCalories",
+        "sex": "female",
+        "age": 30,
+        "weightKg": 70,
+        "heightCm": 170,
+        "activity": "light"
+      },
+      "expected": {
+        "error": ""
+      }
+    },
+    {
+      "name": "check: age",
+      "input": {
+        "fn": "checkCalories",
+        "sex": "female",
+        "age": 10,
+        "weightKg": 70,
+        "heightCm": 170,
+        "activity": "light"
+      },
+      "expected": {
+        "error": "This calculator is for adults aged 15 to 100."
+      }
+    },
+    {
+      "name": "check: weight",
+      "input": {
+        "fn": "checkCalories",
+        "sex": "male",
+        "age": 30,
+        "weightKg": 20,
+        "heightCm": 170,
+        "activity": "light"
+      },
+      "expected": {
+        "error": "Enter a weight between 30 and 400 kg (66 to 880 lb)."
+      }
+    },
+    {
+      "name": "check: height",
+      "input": {
+        "fn": "checkCalories",
+        "sex": "male",
+        "age": 30,
+        "weightKg": 70,
+        "heightCm": 100,
+        "activity": "light"
+      },
+      "expected": {
+        "error": "Enter a height between 120 and 250 cm (4 ft to 8 ft 2 in)."
+      }
+    }
+  ]
+}
