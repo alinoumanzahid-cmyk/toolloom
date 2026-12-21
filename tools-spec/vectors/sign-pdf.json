@@ -1,0 +1,105 @@
+{
+  "tool": "sign-pdf",
+  "cases": [
+    {
+      "name": "click in the middle centres the signature",
+      "input": {
+        "fn": "signaturePlacement",
+        "clickX": 200,
+        "clickY": 250,
+        "previewW": 400,
+        "previewH": 500,
+        "pageW": 600,
+        "pageH": 750,
+        "sigW": 120,
+        "sigH": 60
+      },
+      "expected": {
+        "x": 240,
+        "y": 345
+      }
+    },
+    {
+      "name": "click in the top left corner stays on the page",
+      "input": {
+        "fn": "signaturePlacement",
+        "clickX": 0,
+        "clickY": 0,
+        "previewW": 400,
+        "previewH": 500,
+        "pageW": 600,
+        "pageH": 750,
+        "sigW": 120,
+        "sigH": 60
+      },
+      "expected": {
+        "x": 0,
+        "y": 690
+      }
+    },
+    {
+      "name": "click in the bottom right corner stays on the page",
+      "input": {
+        "fn": "signaturePlacement",
+        "clickX": 400,
+        "clickY": 500,
+        "previewW": 400,
+        "previewH": 500,
+        "pageW": 600,
+        "pageH": 750,
+        "sigW": 120,
+        "sigH": 60
+      },
+      "expected": {
+        "x": 480,
+        "y": 0
+      }
+    },
+    {
+      "name": "click near the bottom",
+      "input": {
+        "fn": "signaturePlacement",
+        "clickX": 100,
+        "clickY": 450,
+        "previewW": 400,
+        "previewH": 500,
+        "pageW": 600,
+        "pageH": 750,
+        "sigW": 90,
+        "sigH": 30
+      },
+      "expected": {
+        "x": 105,
+        "y": 60
+      }
+    },
+    {
+      "name": "size from the slider",
+      "input": {
+        "fn": "signatureSize",
+        "pageW": 600,
+        "imgW": 400,
+        "imgH": 100,
+        "percent": 25
+      },
+      "expected": {
+        "w": 150,
+        "h": 37.5
+      }
+    },
+    {
+      "name": "size at the largest setting",
+      "input": {
+        "fn": "signatureSize",
+        "pageW": 612,
+        "imgW": 300,
+        "imgH": 150,
+        "percent": 60
+      },
+      "expected": {
+        "w": 367.2,
+        "h": 183.6
+      }
+    }
+  ]
+}

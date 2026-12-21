@@ -1,0 +1,59 @@
+{
+  "slug": "mortgage-calculator",
+  "name": "Mortgage Calculator",
+  "category": "calculators",
+  "title": "Mortgage Calculator - Monthly Payment with Tax",
+  "description": "Work out your monthly mortgage payment, including property tax, home insurance and HOA fees, plus total interest and a year-by-year balance.",
+  "summary": "See your monthly mortgage payment from the home price, down payment, interest rate and term, with property tax, insurance and HOA fees added in.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the home price and your down payment as an amount.",
+    "Enter the interest rate a year and the loan term in years, for example 30.",
+    "Optionally add property tax and home insurance for a year, and any monthly HOA fee.",
+    "Read the total monthly payment, the loan amount and the total interest. Open the year-by-year balance to see how fast the loan shrinks."
+  ],
+  "benefits": [
+    "Shows the full monthly cost, not only the loan repayment.",
+    "Starts with a worked example you can change, so you see how it works at once.",
+    "Shows how much interest you pay over the whole loan.",
+    "Works in any currency. Nothing you type leaves your browser."
+  ],
+  "examples": [
+    "A 400,000 home with 80,000 down, a 6.5% rate and a 30-year term has a loan of 320,000 and a repayment of 2,022.62 a month.",
+    "Adding 4,800 a year of property tax and 1,500 of insurance adds 400 and 125 a month, so the total is 2,547.62.",
+    "A 300,000 home with 20% down, 5% and 15 years repays 1,897.90 a month, but costs far less interest than the same loan over 30 years."
+  ],
+  "faq": [
+    {
+      "q": "How is a mortgage payment calculated?",
+      "a": "The repayment uses the standard formula for equal monthly payments: the loan amount times the monthly rate, divided by one minus the monthly rate plus one raised to minus the number of months. Tax, insurance and HOA fees are then added."
+    },
+    {
+      "q": "Does this include PMI?",
+      "a": "No. Private mortgage insurance is usually required when your down payment is under 20% in the US. Ask your lender for the amount and add it to the result."
+    },
+    {
+      "q": "Why is so much of my early payment interest?",
+      "a": "Interest is charged on the remaining balance, which is highest at the start. Over time the balance falls, so more of each payment goes to the loan itself. The year-by-year table shows this."
+    },
+    {
+      "q": "What happens if I make a bigger down payment?",
+      "a": "The loan is smaller, so the payment and total interest fall. Try raising the down payment and watch the result change."
+    },
+    {
+      "q": "Is the result a quote from a lender?",
+      "a": "No. It is an estimate for planning. Your lender sets the real rate, fees and insurance."
+    }
+  ],
+  "related": [
+    "loan-emi-calculator",
+    "compound-interest-calculator",
+    "percentage-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

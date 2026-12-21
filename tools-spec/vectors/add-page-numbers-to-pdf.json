@@ -1,0 +1,101 @@
+{
+  "tool": "add-page-numbers-to-pdf",
+  "cases": [
+    {
+      "name": "plain number",
+      "input": {
+        "fn": "pageLabel",
+        "format": "n",
+        "n": 3,
+        "total": 10
+      },
+      "expected": {
+        "text": "3"
+      }
+    },
+    {
+      "name": "Page n",
+      "input": {
+        "fn": "pageLabel",
+        "format": "page-n",
+        "n": 3,
+        "total": 10
+      },
+      "expected": {
+        "text": "Page 3"
+      }
+    },
+    {
+      "name": "n of total",
+      "input": {
+        "fn": "pageLabel",
+        "format": "n-of-total",
+        "n": 3,
+        "total": 10
+      },
+      "expected": {
+        "text": "3 of 10"
+      }
+    },
+    {
+      "name": "Page n of total",
+      "input": {
+        "fn": "pageLabel",
+        "format": "page-n-of-total",
+        "n": 10,
+        "total": 10
+      },
+      "expected": {
+        "text": "Page 10 of 10"
+      }
+    },
+    {
+      "name": "bottom centre on Letter",
+      "input": {
+        "fn": "numberOrigin",
+        "position": "bottom-center",
+        "pageW": 612,
+        "pageH": 792,
+        "textW": 10,
+        "size": 12,
+        "margin": 28
+      },
+      "expected": {
+        "x": 301,
+        "y": 28
+      }
+    },
+    {
+      "name": "top right on Letter",
+      "input": {
+        "fn": "numberOrigin",
+        "position": "top-right",
+        "pageW": 612,
+        "pageH": 792,
+        "textW": 10,
+        "size": 12,
+        "margin": 28
+      },
+      "expected": {
+        "x": 574,
+        "y": 752
+      }
+    },
+    {
+      "name": "bottom left on Letter",
+      "input": {
+        "fn": "numberOrigin",
+        "position": "bottom-left",
+        "pageW": 612,
+        "pageH": 792,
+        "textW": 10,
+        "size": 12,
+        "margin": 28
+      },
+      "expected": {
+        "x": 28,
+        "y": 28
+      }
+    }
+  ]
+}

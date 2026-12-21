@@ -1,0 +1,59 @@
+{
+  "slug": "gpa-calculator",
+  "name": "GPA and Grade Calculator",
+  "category": "calculators",
+  "title": "GPA Calculator and Final Grade Calculator",
+  "description": "Calculate your GPA from your course grades and credits on the 4.0 scale, add it to your current GPA, or find the score you need on your final exam.",
+  "summary": "Work out your GPA from grades and credits, add a new term to your overall GPA, and see what you need on the final to reach the grade you want.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter each course, pick the letter grade and type the credits.",
+    "Add or remove courses with the buttons. The GPA updates as you type.",
+    "To add the term to your overall record, open the extra section and enter your current GPA and the credits so far.",
+    "For the final exam, enter your current grade, the grade you want and how much the final is worth."
+  ],
+  "benefits": [
+    "Handles plus and minus grades such as A- and B+.",
+    "Weights every course by its credits, as schools do.",
+    "Shows what score you need on the final exam to reach a goal.",
+    "Nothing you type is stored or sent anywhere."
+  ],
+  "examples": [
+    "An A in a 3-credit course and a B in another 3-credit course gives a 3.50 GPA.",
+    "With an 82% grade, a final worth 30% and a goal of 85%, you need 92% on the final.",
+    "A 3.0 GPA over 30 credits plus an A in a 3-credit course becomes 3.09."
+  ],
+  "faq": [
+    {
+      "q": "How is GPA calculated?",
+      "a": "Each grade is turned into points (A = 4.0, B = 3.0 and so on). Each course's points are multiplied by its credits, added up, and divided by the total credits."
+    },
+    {
+      "q": "Which grade scale does it use?",
+      "a": "The common US 4.0 scale: A+ and A = 4.0, A- = 3.7, B+ = 3.3, B = 3.0, B- = 2.7, C+ = 2.3, C = 2.0, C- = 1.7, D+ = 1.3, D = 1.0, D- = 0.7 and F = 0. Some schools differ, so check yours."
+    },
+    {
+      "q": "Does it do weighted GPA for honors or AP classes?",
+      "a": "No. It uses the standard unweighted scale. Some schools add an extra point for honors or AP courses."
+    },
+    {
+      "q": "How does the final grade calculator work?",
+      "a": "It solves for the exam score that makes your overall grade equal your goal, given how much the final is worth. The formula is (goal minus current grade times the remaining share) divided by the final's share."
+    },
+    {
+      "q": "What if the answer is over 100%?",
+      "a": "Then the goal is out of reach with this exam alone, unless your teacher offers extra credit."
+    }
+  ],
+  "related": [
+    "percentage-calculator",
+    "age-calculator",
+    "discount-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

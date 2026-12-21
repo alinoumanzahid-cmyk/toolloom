@@ -1,0 +1,59 @@
+{
+  "slug": "reorder-pdf-pages",
+  "name": "Reorder PDF Pages",
+  "category": "pdf",
+  "title": "Reorder PDF Pages - Move and Delete Pages",
+  "description": "Rearrange the pages of a PDF with a page preview. Move pages earlier or later, remove pages, reverse the order and save a new PDF.",
+  "summary": "See every page of your PDF as a small picture, move pages into a new order, remove the ones you do not need and save the result.",
+  "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose a PDF. Small pictures of its pages appear.",
+    "Use the arrows under a page to move it earlier or later. Use the cross to remove it.",
+    "Press Reverse the order to flip the whole document, or Reset to start again.",
+    "Press Save the new PDF."
+  ],
+  "benefits": [
+    "Page previews make it easy to find the right page.",
+    "Move, remove and reverse in one place.",
+    "The original file is never changed. You get a new PDF.",
+    "Everything happens on your device."
+  ],
+  "examples": [
+    "Move the last page to the front to make it a cover.",
+    "Reverse a scanned document that was fed in backwards.",
+    "Remove a blank page and swap two pages in one go."
+  ],
+  "faq": [
+    {
+      "q": "Can I reorder pages without uploading my PDF?",
+      "a": "Yes. The pages are shown and rearranged in your browser, and the new PDF is made on your device."
+    },
+    {
+      "q": "How many pages can it handle?",
+      "a": "Previews are shown for PDFs of up to 60 pages. Longer files still work, but the tiles show page numbers instead of pictures."
+    },
+    {
+      "q": "Can I delete pages here too?",
+      "a": "Yes. Press the cross under a page. For removing many pages by number, the PDF Page Extractor is faster."
+    },
+    {
+      "q": "Will the quality change?",
+      "a": "No. The pages are copied as they are, so text stays sharp and searchable."
+    },
+    {
+      "q": "Why does my PDF not open?",
+      "a": "It may be damaged or password protected. Password-protected files must be unlocked first."
+    }
+  ],
+  "related": [
+    "pdf-page-extractor",
+    "pdf-merger",
+    "pdf-rotator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

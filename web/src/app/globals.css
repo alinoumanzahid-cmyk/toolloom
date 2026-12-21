@@ -356,3 +356,24 @@ h2 { padding-top: 0.2em; }
 .link-button { font: inherit; font-size: 0.85rem; background: none; border: 0; padding: 0; color: var(--muted); text-decoration: underline; cursor: pointer; }
 .link-button:hover { color: var(--ink); }
 .footer-bottom { display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+
+/* New tools: GPA rows, picker wheel, tables */
+.gpa-rows { display: grid; gap: 10px; margin-bottom: 10px; }
+.gpa-row { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) auto; gap: 8px; align-items: end; }
+@media (max-width: 640px) { .gpa-row { grid-template-columns: 1fr 1fr; } .gpa-row .field:first-child { grid-column: 1 / -1; } }
+.picker-grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (max-width: 760px) { .picker-grid { grid-template-columns: 1fr; } }
+.picker-wheel { position: relative; max-width: 340px; margin: 0 auto; width: 100%; }
+.picker-wheel svg { width: 100%; height: auto; display: block; }
+.picker-pointer { position: absolute; top: -6px; left: 50%; transform: translateX(-50%); z-index: 2; color: var(--brand); font-size: 1.6rem; line-height: 1; }
+.picker-empty { text-align: center; padding: 120px 0; }
+.page-grid { list-style: none; padding: 0; margin: 12px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 12px; }
+.page-tile { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel); }
+.page-tile img, .page-blank { width: 100%; max-width: 110px; aspect-ratio: 3 / 4; object-fit: contain; background: #fff; border-radius: 4px; }
+.page-blank { display: grid; place-items: center; color: #334; font-weight: 700; }
+.page-tile-actions { display: flex; gap: 2px; }
+.page-tile-actions .btn { min-height: 36px; min-width: 36px; padding: 2px 8px; }
+.sign-canvas { width: 100%; max-width: 480px; height: 160px; border: 1px dashed var(--border); border-radius: 10px; background: #fff; touch-action: none; display: block; }
+.sign-preview { position: relative; max-width: 560px; border: 1px solid var(--border); cursor: crosshair; }
+.sign-preview canvas { display: block; width: 100%; height: auto; }
+.sign-preview .sign-mark { position: absolute; pointer-events: none; }

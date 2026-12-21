@@ -1,12 +1,21 @@
 import type { FFmpeg as FFmpegClass } from '@ffmpeg/ffmpeg';
 import { VideoError, type Handle, type Progress } from './convert';
 
-export type FfmpegTarget = 'mp4' | 'avi';
+export type FfmpegTarget = 'mp4' | 'avi' | 'mp3';
+
+/** Extra choices for the audio and compression tools. */
+export type FfmpegOptions = { crf?: number; maxHeight?: number; audioKbps?: number; compress?: boolean };
 /** FFmpeg keeps the input and the result in the browser's memory, so the limit is lower than for the other converters. */
 export const FFMPEG_MAX_BYTES = 300 * 1024 * 1024;
 
 /** The FFmpeg command line for a conversion. `input` is the name the file is given inside FFmpeg. */
-export function ffmpegArgs(target: FfmpegTarget, input: string, deinterlace = false): string[] {
+export function ffmpegArgs(target: FfmpegTarget, input: string, deinterlace = false, o: FfmpegOptions = {}): string[] {
+  if (target === 'mp3') return ['-i', input, '-vn', '-map', '0:a:0', '-c:a', 'libmp3lame', '-b:a', `${o.audioKbps ?? 192}k`, 'out.mp3'];
+  if (target === 'mp4' && o.compress) {
+    // Smaller file: a higher CRF number means more compression. -2 keeps the width even.
+    const h = o.maxHeight ?? 720;
+    return ['-i', input, '-map', '0:v:0', '-map', '0:a:0?', '-vf', `scale=-2:'min(ih,${h})'`, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', String(o.crf ?? 28), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', 'out.mp4'];
+  }
   const base = ['-i', input, '-map', '0:v:0', '-map', '0:a:0?'];
   if (target === 'mp4') {
     // H.264 video and AAC sound play almost everywhere. Sizes must be even for H.264.
@@ -22,11 +31,11 @@ export function inputName(fileName: string): string {
   return `input.${m ? m[1].toLowerCase() : 'bin'}`;
 }
 
-const MIME: Record<FfmpegTarget, string> = { mp4: 'video/mp4', avi: 'video/x-msvideo' };
+const MIME: Record<FfmpegTarget, string> = { mp4: 'video/mp4', avi: 'video/x-msvideo', mp3: 'audio/mpeg' };
 
 export type Phase = (text: string) => void;
 
-export async function convertWithFfmpeg(file: File, target: FfmpegTarget, onProgress: Progress, onPhase: Phase, handle: Handle, deinterlace = false): Promise<{ blob: Blob; mime: string; warnings: string[] }> {
+export async function convertWithFfmpeg(file: File, target: FfmpegTarget, onProgress: Progress, onPhase: Phase, handle: Handle, deinterlace = false, options: FfmpegOptions = {}): Promise<{ blob: Blob; mime: string; warnings: string[] }> {
   if (file.size > FFMPEG_MAX_BYTES) throw new VideoError(`This file is larger than ${FFMPEG_MAX_BYTES / 1024 / 1024} MB. Try a smaller file.`);
   // Loaded from our own site at run time (copied to /ffmpeg by scripts/copy-ffmpeg-assets.mjs), not bundled.
   const url = '/ffmpeg/index.js';
@@ -43,10 +52,11 @@ export async function convertWithFfmpeg(file: File, target: FfmpegTarget, onProg
     onPhase('Converting. This can take a while for long videos. Keep this tab open.');
     const name = inputName(file.name);
     await ff.writeFile(name, new Uint8Array(await file.arrayBuffer()));
-    const code = await ff.exec(ffmpegArgs(target, name, deinterlace));
+    const code = await ff.exec(ffmpegArgs(target, name, deinterlace, options));
     if (code !== 0) {
       const text = tail.join(' ');
       if (/Invalid data found|moov atom not found|could not find codec|Unsupported|not supported/i.test(text)) throw new VideoError('This file could not be read. It may be damaged or use an unusual format.');
+      if (target === 'mp3' && /does not contain any stream|Stream map|matches no streams/i.test(text)) throw new VideoError('This video has no sound to extract.');
       throw new VideoError('The conversion failed. The file may be damaged or use an unusual format.');
     }
     const data = (await ff.readFile(`out.${target}`)) as Uint8Array;

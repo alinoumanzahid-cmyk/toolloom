@@ -1,0 +1,59 @@
+{
+  "slug": "mp4-to-mp3",
+  "name": "MP4 to MP3 Converter",
+  "category": "converters",
+  "title": "MP4 to MP3 Converter - Extract Audio Free",
+  "description": "Extract the sound from a video and save it as an MP3. Works with MP4, MOV, MKV, WebM and more. Runs in your browser, nothing is uploaded.",
+  "summary": "Turn the audio of a video into an MP3 file. Choose the quality and download it, without uploading your video.",
+  "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose a video file or drag it onto the box.",
+    "Pick the MP3 quality. 192 kbps is a good balance.",
+    "Press Extract MP3 and wait. The first time, a 30 MB converter is downloaded.",
+    "The MP3 is saved to your downloads."
+  ],
+  "benefits": [
+    "Works with MP4, MOV, MKV, WebM, AVI and other common video formats.",
+    "Four quality levels from 128 to 320 kbps.",
+    "Your video never leaves your device.",
+    "No sign-up, no watermark and no length limit other than the file size."
+  ],
+  "examples": [
+    "Save the audio of a recorded lecture to listen to on the go.",
+    "Pull the music from a video you made yourself.",
+    "Turn a recorded interview into a small MP3 you can share."
+  ],
+  "faq": [
+    {
+      "q": "Why does the first conversion take a while?",
+      "a": "The converter (about 30 MB) is downloaded the first time and then saved by your browser. Later conversions start straight away."
+    },
+    {
+      "q": "What is the largest file I can use?",
+      "a": "300 MB. The video is held in your browser's memory while it is converted."
+    },
+    {
+      "q": "Which quality should I choose?",
+      "a": "128 kbps is fine for speech, 192 kbps suits most music, and 256 or 320 kbps give the best sound at a bigger size."
+    },
+    {
+      "q": "Can I extract audio from a video I do not own?",
+      "a": "Only use videos you made or have permission to use. Copyright law protects most music and recordings."
+    },
+    {
+      "q": "What if the video has no sound?",
+      "a": "The tool tells you there is no audio to extract."
+    }
+  ],
+  "related": [
+    "mp4-to-gif",
+    "video-compressor",
+    "mov-to-mp4"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

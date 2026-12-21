@@ -64,6 +64,65 @@
     ]
   },
   {
+    "slug": "add-page-numbers-to-pdf",
+    "name": "Add Page Numbers to PDF",
+    "category": "pdf",
+    "title": "Add Page Numbers to PDF - Free and Private",
+    "description": "Add page numbers to any PDF. Choose the style, position, size and starting number, or skip the cover page. Nothing is uploaded.",
+    "summary": "Number the pages of a PDF in your browser. Pick the style and position, start on any page, and download the result.",
+    "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose a PDF or drag it onto the box.",
+      "Pick the number style, for example 1, Page 1 or Page 1 of 10, and where it goes on the page.",
+      "Set the text size, the first number, and the page to start on. Use 2 to leave the cover page blank.",
+      "Press Add numbers and download."
+    ],
+    "benefits": [
+      "Six positions: bottom or top, left, centre or right.",
+      "Skip a cover page and begin at any number.",
+      "Keeps the original pages, text and links untouched.",
+      "Works on your device, so private documents stay private."
+    ],
+    "examples": [
+      "Number a 12-page report \"Page 1 of 12\" at the bottom centre.",
+      "Leave the cover page blank and start numbering at 1 on page 2.",
+      "Put plain numbers in the top right corner of a printed handout."
+    ],
+    "faq": [
+      {
+        "q": "Can I skip the first page?",
+        "a": "Yes. Set Start on page to 2. Page 1 stays without a number, and numbering begins at the first number you choose."
+      },
+      {
+        "q": "Can numbering start at a number other than 1?",
+        "a": "Yes. Set First number to any whole number, for example 5 if the PDF continues another document."
+      },
+      {
+        "q": "Will it change the rest of my PDF?",
+        "a": "No. The numbers are added on top of each page. The original text, images and links stay as they were."
+      },
+      {
+        "q": "Can I put numbers on only some pages?",
+        "a": "You can choose where numbering starts. To stop early, split the PDF first with the PDF Splitter."
+      },
+      {
+        "q": "Does it work on password-protected PDFs?",
+        "a": "No. Remove the password first, then add the numbers."
+      }
+    ],
+    "related": [
+      "pdf-watermark",
+      "reorder-pdf-pages",
+      "pdf-merger"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "age-calculator",
     "name": "Age Calculator",
     "category": "dates",
@@ -1419,6 +1478,65 @@
     ]
   },
   {
+    "slug": "gpa-calculator",
+    "name": "GPA and Grade Calculator",
+    "category": "calculators",
+    "title": "GPA Calculator and Final Grade Calculator",
+    "description": "Calculate your GPA from your course grades and credits on the 4.0 scale, add it to your current GPA, or find the score you need on your final exam.",
+    "summary": "Work out your GPA from grades and credits, add a new term to your overall GPA, and see what you need on the final to reach the grade you want.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter each course, pick the letter grade and type the credits.",
+      "Add or remove courses with the buttons. The GPA updates as you type.",
+      "To add the term to your overall record, open the extra section and enter your current GPA and the credits so far.",
+      "For the final exam, enter your current grade, the grade you want and how much the final is worth."
+    ],
+    "benefits": [
+      "Handles plus and minus grades such as A- and B+.",
+      "Weights every course by its credits, as schools do.",
+      "Shows what score you need on the final exam to reach a goal.",
+      "Nothing you type is stored or sent anywhere."
+    ],
+    "examples": [
+      "An A in a 3-credit course and a B in another 3-credit course gives a 3.50 GPA.",
+      "With an 82% grade, a final worth 30% and a goal of 85%, you need 92% on the final.",
+      "A 3.0 GPA over 30 credits plus an A in a 3-credit course becomes 3.09."
+    ],
+    "faq": [
+      {
+        "q": "How is GPA calculated?",
+        "a": "Each grade is turned into points (A = 4.0, B = 3.0 and so on). Each course's points are multiplied by its credits, added up, and divided by the total credits."
+      },
+      {
+        "q": "Which grade scale does it use?",
+        "a": "The common US 4.0 scale: A+ and A = 4.0, A- = 3.7, B+ = 3.3, B = 3.0, B- = 2.7, C+ = 2.3, C = 2.0, C- = 1.7, D+ = 1.3, D = 1.0, D- = 0.7 and F = 0. Some schools differ, so check yours."
+      },
+      {
+        "q": "Does it do weighted GPA for honors or AP classes?",
+        "a": "No. It uses the standard unweighted scale. Some schools add an extra point for honors or AP courses."
+      },
+      {
+        "q": "How does the final grade calculator work?",
+        "a": "It solves for the exam score that makes your overall grade equal your goal, given how much the final is worth. The formula is (goal minus current grade times the remaining share) divided by the final's share."
+      },
+      {
+        "q": "What if the answer is over 100%?",
+        "a": "Then the goal is out of reach with this exam alone, unless your teacher offers extra credit."
+      }
+    ],
+    "related": [
+      "percentage-calculator",
+      "age-calculator",
+      "discount-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "gst-calculator",
     "name": "GST Calculator",
     "category": "calculators",
@@ -2368,6 +2486,65 @@
     ]
   },
   {
+    "slug": "jwt-decoder",
+    "name": "JWT Decoder",
+    "category": "developer",
+    "title": "JWT Decoder - Read a JSON Web Token Online",
+    "description": "Paste a JSON Web Token to read its header, payload and expiry time. Decoding runs in your browser and the token is never sent anywhere.",
+    "summary": "Decode a JWT to see its header, claims and expiry. Your token stays in your browser.",
+    "privacy": "🔒 Your token is decoded in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste the token into the box. A leading \"Bearer \" is removed for you.",
+      "Read the header (the algorithm and type) and the payload (the claims).",
+      "Check the issued, not-before and expiry times, shown as readable dates.",
+      "See whether the token has expired. Remember that the signature is not verified here."
+    ],
+    "benefits": [
+      "Shows header, payload and signature in separate, formatted blocks.",
+      "Turns iat, nbf and exp into readable dates and tells you if the token has expired.",
+      "Safe to use with real tokens, because nothing leaves your browser.",
+      "Clear messages when the token is incomplete or damaged."
+    ],
+    "examples": [
+      "A token with {\"alg\":\"HS256\",\"typ\":\"JWT\"} as its header uses the HS256 signing method.",
+      "A payload with \"exp\":1516242622 expires on 18 January 2018 at 02:30:22 UTC.",
+      "A token ending in a dot with no signature has the \"none\" algorithm and is not signed."
+    ],
+    "faq": [
+      {
+        "q": "What is a JWT?",
+        "a": "A JSON Web Token is a compact string of three parts, separated by dots: a header, a payload of claims and a signature. Websites and APIs use it to show who you are."
+      },
+      {
+        "q": "Is it safe to paste my token here?",
+        "a": "The token is decoded by your browser and not sent to any server. Even so, treat tokens like passwords and avoid pasting live production tokens into tools you do not trust."
+      },
+      {
+        "q": "Does this verify the signature?",
+        "a": "No. Verifying needs the secret or public key. This tool only reads what is inside, which anyone can do, so a decoded token is not proof of who sent it."
+      },
+      {
+        "q": "Why can I read a JWT without a key?",
+        "a": "The header and payload are only encoded, not encrypted. Never put secrets such as passwords inside a JWT."
+      },
+      {
+        "q": "What do iat, nbf and exp mean?",
+        "a": "iat is when the token was issued, nbf is the time before which it is not valid, and exp is when it expires. All three are Unix timestamps in seconds."
+      }
+    ],
+    "related": [
+      "base64-encoder-decoder",
+      "unix-timestamp-converter",
+      "json-formatter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "loan-emi-calculator",
     "name": "Loan EMI Calculator",
     "category": "calculators",
@@ -2601,6 +2778,65 @@
     ],
     "platforms": [
       "web"
+    ]
+  },
+  {
+    "slug": "mortgage-calculator",
+    "name": "Mortgage Calculator",
+    "category": "calculators",
+    "title": "Mortgage Calculator - Monthly Payment with Tax",
+    "description": "Work out your monthly mortgage payment, including property tax, home insurance and HOA fees, plus total interest and a year-by-year balance.",
+    "summary": "See your monthly mortgage payment from the home price, down payment, interest rate and term, with property tax, insurance and HOA fees added in.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the home price and your down payment as an amount.",
+      "Enter the interest rate a year and the loan term in years, for example 30.",
+      "Optionally add property tax and home insurance for a year, and any monthly HOA fee.",
+      "Read the total monthly payment, the loan amount and the total interest. Open the year-by-year balance to see how fast the loan shrinks."
+    ],
+    "benefits": [
+      "Shows the full monthly cost, not only the loan repayment.",
+      "Starts with a worked example you can change, so you see how it works at once.",
+      "Shows how much interest you pay over the whole loan.",
+      "Works in any currency. Nothing you type leaves your browser."
+    ],
+    "examples": [
+      "A 400,000 home with 80,000 down, a 6.5% rate and a 30-year term has a loan of 320,000 and a repayment of 2,022.62 a month.",
+      "Adding 4,800 a year of property tax and 1,500 of insurance adds 400 and 125 a month, so the total is 2,547.62.",
+      "A 300,000 home with 20% down, 5% and 15 years repays 1,897.90 a month, but costs far less interest than the same loan over 30 years."
+    ],
+    "faq": [
+      {
+        "q": "How is a mortgage payment calculated?",
+        "a": "The repayment uses the standard formula for equal monthly payments: the loan amount times the monthly rate, divided by one minus the monthly rate plus one raised to minus the number of months. Tax, insurance and HOA fees are then added."
+      },
+      {
+        "q": "Does this include PMI?",
+        "a": "No. Private mortgage insurance is usually required when your down payment is under 20% in the US. Ask your lender for the amount and add it to the result."
+      },
+      {
+        "q": "Why is so much of my early payment interest?",
+        "a": "Interest is charged on the remaining balance, which is highest at the start. Over time the balance falls, so more of each payment goes to the loan itself. The year-by-year table shows this."
+      },
+      {
+        "q": "What happens if I make a bigger down payment?",
+        "a": "The loan is smaller, so the payment and total interest fall. Try raising the down payment and watch the result change."
+      },
+      {
+        "q": "Is the result a quote from a lender?",
+        "a": "No. It is an estimate for planning. Your lender sets the real rate, fees and insurance."
+      }
+    ],
+    "related": [
+      "loan-emi-calculator",
+      "compound-interest-calculator",
+      "percentage-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
     ]
   },
   {
@@ -2901,6 +3137,65 @@
     ],
     "platforms": [
       "web"
+    ]
+  },
+  {
+    "slug": "mp4-to-mp3",
+    "name": "MP4 to MP3 Converter",
+    "category": "converters",
+    "title": "MP4 to MP3 Converter - Extract Audio Free",
+    "description": "Extract the sound from a video and save it as an MP3. Works with MP4, MOV, MKV, WebM and more. Runs in your browser, nothing is uploaded.",
+    "summary": "Turn the audio of a video into an MP3 file. Choose the quality and download it, without uploading your video.",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose a video file or drag it onto the box.",
+      "Pick the MP3 quality. 192 kbps is a good balance.",
+      "Press Extract MP3 and wait. The first time, a 30 MB converter is downloaded.",
+      "The MP3 is saved to your downloads."
+    ],
+    "benefits": [
+      "Works with MP4, MOV, MKV, WebM, AVI and other common video formats.",
+      "Four quality levels from 128 to 320 kbps.",
+      "Your video never leaves your device.",
+      "No sign-up, no watermark and no length limit other than the file size."
+    ],
+    "examples": [
+      "Save the audio of a recorded lecture to listen to on the go.",
+      "Pull the music from a video you made yourself.",
+      "Turn a recorded interview into a small MP3 you can share."
+    ],
+    "faq": [
+      {
+        "q": "Why does the first conversion take a while?",
+        "a": "The converter (about 30 MB) is downloaded the first time and then saved by your browser. Later conversions start straight away."
+      },
+      {
+        "q": "What is the largest file I can use?",
+        "a": "300 MB. The video is held in your browser's memory while it is converted."
+      },
+      {
+        "q": "Which quality should I choose?",
+        "a": "128 kbps is fine for speech, 192 kbps suits most music, and 256 or 320 kbps give the best sound at a bigger size."
+      },
+      {
+        "q": "Can I extract audio from a video I do not own?",
+        "a": "Only use videos you made or have permission to use. Copyright law protects most music and recordings."
+      },
+      {
+        "q": "What if the video has no sound?",
+        "a": "The tool tells you there is no audio to extract."
+      }
+    ],
+    "related": [
+      "mp4-to-gif",
+      "video-compressor",
+      "mov-to-mp4"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
     ]
   },
   {
@@ -3646,6 +3941,65 @@
     ]
   },
   {
+    "slug": "pdf-to-text",
+    "name": "PDF to Text",
+    "category": "pdf",
+    "title": "PDF to Text - Extract Text from a PDF",
+    "description": "Pull the text out of a PDF and copy it or save it as a .txt file. Runs in your browser, so your document is never uploaded.",
+    "summary": "Extract all the text from a PDF, page by page, then copy it or download it as a plain text file.",
+    "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose a PDF or drag it onto the box.",
+      "Wait while each page is read. The text appears below.",
+      "Tick the box if you want a Page heading before each page.",
+      "Press Copy text, or Download .txt."
+    ],
+    "benefits": [
+      "Works on your device, so confidential documents stay private.",
+      "Copies everything in one click or saves a .txt file.",
+      "Optional page headings keep long documents easy to follow.",
+      "Tells you clearly when a PDF is a scan with no real text."
+    ],
+    "examples": [
+      "Copy the words from a report to paste into an email or a document.",
+      "Save an article as a .txt file for reading or searching.",
+      "Check quickly whether a PDF contains real text or only pictures of pages."
+    ],
+    "faq": [
+      {
+        "q": "Why did it find no text?",
+        "a": "The PDF is probably a scan or a photo, so its words are pictures. This tool reads real text only. Optical character recognition (OCR) is needed for scans."
+      },
+      {
+        "q": "Will it keep the layout?",
+        "a": "It keeps the reading order and line breaks, but not columns, tables or formatting. The result is plain text."
+      },
+      {
+        "q": "Does it read text inside images?",
+        "a": "No. Only text that is stored in the PDF as text is extracted."
+      },
+      {
+        "q": "Is my document uploaded?",
+        "a": "No. The PDF is read inside your browser and never leaves your device."
+      },
+      {
+        "q": "Why do some words look odd?",
+        "a": "Some PDFs store text in an unusual way, which can produce missing spaces or strange characters. Try copying from the PDF reader itself as a check."
+      }
+    ],
+    "related": [
+      "pdf-to-jpg",
+      "pdf-metadata-viewer",
+      "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "pdf-watermark",
     "name": "PDF Watermark Tool",
     "category": "pdf",
@@ -4001,6 +4355,65 @@
     ]
   },
   {
+    "slug": "random-picker-wheel",
+    "name": "Random Picker Wheel",
+    "category": "generators",
+    "title": "Random Picker Wheel - Spin to Choose a Name",
+    "description": "Type a list of names or choices and spin the wheel to pick one at random. Fair, free, works on phones, and nothing is sent anywhere.",
+    "summary": "Enter names or options, spin the wheel, and let chance decide. Remove the winner and spin again to draw several.",
+    "privacy": "🔒 Your list stays in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type or paste your entries, one on each line.",
+      "Press Spin the wheel and wait for it to stop.",
+      "The winner appears under the wheel.",
+      "Press Remove from the list to take the winner out, then spin again to pick a second person."
+    ],
+    "benefits": [
+      "The winner is chosen with your browser's secure random generator, so every entry has an equal chance.",
+      "Works for names, prizes, tasks, lunch ideas and anything else.",
+      "Up to 100 entries, and it works on phones.",
+      "Your list is never stored or sent anywhere."
+    ],
+    "examples": [
+      "Paste a class list and spin to choose who answers next.",
+      "Spin between pizza, sushi and tacos to decide dinner.",
+      "Pick a giveaway winner, remove them, and spin again for second and third prize."
+    ],
+    "faq": [
+      {
+        "q": "Is the wheel really random?",
+        "a": "Yes. The result is chosen first using the secure random generator built into your browser, with no bias, and the wheel is then turned to land on it."
+      },
+      {
+        "q": "How many entries can I add?",
+        "a": "Up to 100. Anything after the first 100 lines is ignored."
+      },
+      {
+        "q": "Can I make some entries more likely?",
+        "a": "Not directly, because every entry has an equal chance. To weight one, type it more than once."
+      },
+      {
+        "q": "Can I pick several winners?",
+        "a": "Yes. After each spin, press Remove from the list and spin again."
+      },
+      {
+        "q": "Is my list saved?",
+        "a": "No. It only exists on this page and disappears when you close or refresh it."
+      }
+    ],
+    "related": [
+      "random-number-generator",
+      "uuid-generator",
+      "password-generator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "remove-duplicate-lines",
     "name": "Remove Duplicate Lines",
     "category": "text",
@@ -4109,6 +4522,65 @@
       "text-formatter",
       "remove-duplicate-lines",
       "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "reorder-pdf-pages",
+    "name": "Reorder PDF Pages",
+    "category": "pdf",
+    "title": "Reorder PDF Pages - Move and Delete Pages",
+    "description": "Rearrange the pages of a PDF with a page preview. Move pages earlier or later, remove pages, reverse the order and save a new PDF.",
+    "summary": "See every page of your PDF as a small picture, move pages into a new order, remove the ones you do not need and save the result.",
+    "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose a PDF. Small pictures of its pages appear.",
+      "Use the arrows under a page to move it earlier or later. Use the cross to remove it.",
+      "Press Reverse the order to flip the whole document, or Reset to start again.",
+      "Press Save the new PDF."
+    ],
+    "benefits": [
+      "Page previews make it easy to find the right page.",
+      "Move, remove and reverse in one place.",
+      "The original file is never changed. You get a new PDF.",
+      "Everything happens on your device."
+    ],
+    "examples": [
+      "Move the last page to the front to make it a cover.",
+      "Reverse a scanned document that was fed in backwards.",
+      "Remove a blank page and swap two pages in one go."
+    ],
+    "faq": [
+      {
+        "q": "Can I reorder pages without uploading my PDF?",
+        "a": "Yes. The pages are shown and rearranged in your browser, and the new PDF is made on your device."
+      },
+      {
+        "q": "How many pages can it handle?",
+        "a": "Previews are shown for PDFs of up to 60 pages. Longer files still work, but the tiles show page numbers instead of pictures."
+      },
+      {
+        "q": "Can I delete pages here too?",
+        "a": "Yes. Press the cross under a page. For removing many pages by number, the PDF Page Extractor is faster."
+      },
+      {
+        "q": "Will the quality change?",
+        "a": "No. The pages are copied as they are, so text stays sharp and searchable."
+      },
+      {
+        "q": "Why does my PDF not open?",
+        "a": "It may be damaged or password protected. Password-protected files must be unlocked first."
+      }
+    ],
+    "related": [
+      "pdf-page-extractor",
+      "pdf-merger",
+      "pdf-rotator"
     ],
     "platforms": [
       "web",
@@ -4524,6 +4996,65 @@
     ]
   },
   {
+    "slug": "sign-pdf",
+    "name": "Sign PDF",
+    "category": "pdf",
+    "title": "Sign PDF Online - Draw or Type Your Signature",
+    "description": "Add your signature to a PDF. Draw it or type your name, click where it should go, and download the signed file. Nothing is uploaded.",
+    "summary": "Draw or type your signature, place it on any page of your PDF and save the signed copy, all in your browser.",
+    "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose a PDF or drag it onto the box.",
+      "Make your signature: draw it with your mouse or finger, or type your name.",
+      "Pick the page, set the size, then click on the page preview where the signature should go.",
+      "Press Sign and download."
+    ],
+    "benefits": [
+      "Draw with a mouse, a trackpad or a finger on a phone.",
+      "See the signature on the page before you save.",
+      "Your document and signature never leave your device.",
+      "No account, no watermark and no limit on use."
+    ],
+    "examples": [
+      "Sign a rental form on the last page and send it back.",
+      "Add a typed name to a short contract.",
+      "Place a signature at the bottom right of a letter."
+    ],
+    "faq": [
+      {
+        "q": "Is this a legally binding signature?",
+        "a": "It adds a picture of your signature, which many people and organisations accept for everyday documents. It is not a certified digital signature. For contracts that need a certified signature, ask the other party what they require."
+      },
+      {
+        "q": "Is my document uploaded?",
+        "a": "No. The PDF and your signature are handled in your browser only."
+      },
+      {
+        "q": "Can I sign more than one page?",
+        "a": "Sign one page, then choose the signed file again and sign the next page."
+      },
+      {
+        "q": "Why can I not sign a rotated page?",
+        "a": "A page that is turned would put the signature in the wrong place. Rotate it upright with the PDF Rotator first."
+      },
+      {
+        "q": "Can I fill in text fields as well?",
+        "a": "Not in this tool. It only adds a signature image."
+      }
+    ],
+    "related": [
+      "pdf-watermark",
+      "add-page-numbers-to-pdf",
+      "pdf-rotator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "storage-calculator",
     "name": "Storage Calculator",
     "category": "converters",
@@ -4879,6 +5410,65 @@
     ]
   },
   {
+    "slug": "tip-calculator",
+    "name": "Tip Calculator",
+    "category": "calculators",
+    "title": "Tip Calculator - Split the Bill and Tip",
+    "description": "Work out the tip and the total on a restaurant bill, split it between any number of people, and round each share up if you like.",
+    "summary": "Add a tip to your bill, pick a percentage, and split the total fairly between everyone at the table.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the bill amount.",
+      "Choose a tip with the quick buttons (10%, 15%, 18%, 20%, 25%) or type your own percent.",
+      "Enter how many people are sharing the bill.",
+      "Read the tip, the total and what each person pays. Tick the box to round each share up to a whole amount."
+    ],
+    "benefits": [
+      "Splits the bill and the tip in one step.",
+      "Quick buttons for the usual tip percentages.",
+      "Optional rounding up so everyone pays a clean amount.",
+      "Works in any currency and never sends your numbers anywhere."
+    ],
+    "examples": [
+      "An 85 bill with an 18% tip is a 15.30 tip and a 100.30 total.",
+      "A 120 bill with a 20% tip shared by 4 people is 36 each.",
+      "A 47.50 bill with a 15% tip, rounded up, is 55 to pay."
+    ],
+    "faq": [
+      {
+        "q": "How much should I tip?",
+        "a": "It depends on the country. In the US 15% to 20% is usual in restaurants, in the UK 10% to 12.5% is common, and in many other countries a tip is small or optional. Check the local custom."
+      },
+      {
+        "q": "How do I work out a tip by hand?",
+        "a": "Multiply the bill by the tip percent and divide by 100. For 18% of 85, that is 85 times 18 divided by 100, which is 15.30."
+      },
+      {
+        "q": "Should I tip on the amount before or after tax?",
+        "a": "Many people tip on the amount before tax, but tipping on the total is also common. Enter whichever amount you want the tip based on."
+      },
+      {
+        "q": "What does rounding up do?",
+        "a": "It rounds each person's share up to the next whole amount, so the tip becomes slightly larger and nobody needs change."
+      },
+      {
+        "q": "Does the calculator include a service charge?",
+        "a": "No. If a service charge is already on the bill, you may not need to tip as well."
+      }
+    ],
+    "related": [
+      "percentage-calculator",
+      "discount-calculator",
+      "salary-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "unit-converter",
     "name": "Unit Converter",
     "category": "converters",
@@ -4931,6 +5521,65 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "unix-timestamp-converter",
+    "name": "Unix Timestamp Converter",
+    "category": "developer",
+    "title": "Unix Timestamp Converter - Epoch to Date",
+    "description": "Convert a Unix timestamp to a readable date and a date back to a timestamp. Handles seconds and milliseconds, UTC and your own time zone.",
+    "summary": "Turn Unix epoch seconds or milliseconds into a date, and a date into a timestamp. See the current time live.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "To read a timestamp, paste it into the first box. The tool detects seconds or milliseconds.",
+      "See the date in UTC (ISO 8601), in your time zone and as a relative time such as 3 hours ago.",
+      "To make a timestamp, choose a date and time and say whether it is UTC or your own time zone.",
+      "Copy the seconds or milliseconds value from the result."
+    ],
+    "benefits": [
+      "Detects seconds and milliseconds on its own.",
+      "Shows UTC, local time and relative time side by side.",
+      "Shows the current Unix time, updating every second.",
+      "Runs in your browser, so nothing is uploaded."
+    ],
+    "examples": [
+      "1700000000 is 14 November 2023, 22:13:20 UTC.",
+      "1700000000000 is the same moment, in milliseconds.",
+      "0 is 1 January 1970, 00:00:00 UTC, the start of Unix time."
+    ],
+    "faq": [
+      {
+        "q": "What is a Unix timestamp?",
+        "a": "It is the number of seconds that have passed since 1 January 1970 at 00:00:00 UTC, known as the Unix epoch. It gives one number for a moment in time that is the same everywhere."
+      },
+      {
+        "q": "How do I tell seconds from milliseconds?",
+        "a": "Current timestamps in seconds have 10 digits and in milliseconds have 13. This tool treats values of 100 billion or more as milliseconds."
+      },
+      {
+        "q": "Does a timestamp have a time zone?",
+        "a": "No. A timestamp is always UTC. Time zones only matter when you show it as a date, which this tool does for UTC and for your own time zone."
+      },
+      {
+        "q": "Can it handle dates before 1970?",
+        "a": "Yes. Negative timestamps are dates before the epoch. For example, -86400 is 31 December 1969."
+      },
+      {
+        "q": "What is the Year 2038 problem?",
+        "a": "Systems that store the timestamp in a signed 32-bit number run out on 19 January 2038. Most modern systems use 64 bits, which lasts for billions of years."
+      }
+    ],
+    "related": [
+      "date-difference-calculator",
+      "time-zone-converter",
+      "jwt-decoder"
+    ],
     "platforms": [
       "web",
       "android",
@@ -5222,6 +5871,65 @@
       "sales-tax-calculator",
       "gst-calculator",
       "discount-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "video-compressor",
+    "name": "Video Compressor",
+    "category": "converters",
+    "title": "Video Compressor - Make a Video File Smaller",
+    "description": "Shrink a video file to a fraction of its size for email, messaging or storage. Choose how much to compress. Runs in your browser, no upload.",
+    "summary": "Reduce the size of a video with three simple levels, from light to strong. Your video is never uploaded.",
+    "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose a video file or drag it onto the box.",
+      "Pick how much to shrink it: light, balanced or strong.",
+      "Press Compress video and keep the tab open. Long videos take a while.",
+      "The smaller MP4 is saved to your downloads and the tool tells you how much smaller it is."
+    ],
+    "benefits": [
+      "Three clear levels, so there are no technical settings to learn.",
+      "Saves a standard MP4 that plays almost everywhere.",
+      "Your video never leaves your device.",
+      "Shows how much space you saved."
+    ],
+    "examples": [
+      "Shrink a phone video so it fits in an email.",
+      "Make a screen recording small enough to share in a chat app.",
+      "Free up space by compressing old clips."
+    ],
+    "faq": [
+      {
+        "q": "How much smaller will my video be?",
+        "a": "It depends on the video. Balanced often makes phone videos several times smaller, and Strong makes them smaller still. The tool shows the saving when it finishes."
+      },
+      {
+        "q": "Will the quality get worse?",
+        "a": "Compressing always removes some detail. Light keeps quality high, Balanced looks good on phones and laptops, and Strong is for when size matters most. It also lowers the resolution to 1080p, 720p or 480p if the video is larger."
+      },
+      {
+        "q": "Why is it slow?",
+        "a": "The work happens on your own computer or phone, not on a server. Long and high-resolution videos can take many minutes."
+      },
+      {
+        "q": "What is the size limit?",
+        "a": "300 MB, because the video is held in your browser's memory."
+      },
+      {
+        "q": "What if the result is bigger?",
+        "a": "Videos that are already compressed can come out the same size or larger. The tool tells you, and you can keep the original."
+      }
+    ],
+    "related": [
+      "mp4-to-mp3",
+      "mp4-to-gif",
+      "mp4-to-webm"
     ],
     "platforms": [
       "web",

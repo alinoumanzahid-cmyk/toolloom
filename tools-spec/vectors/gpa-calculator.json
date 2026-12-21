@@ -1,0 +1,163 @@
+{
+  "tool": "gpa-calculator",
+  "cases": [
+    {
+      "name": "A and B, equal credits",
+      "input": {
+        "fn": "gpa",
+        "courses": [
+          {
+            "grade": "A",
+            "credits": 3
+          },
+          {
+            "grade": "B",
+            "credits": 3
+          }
+        ]
+      },
+      "expected": {
+        "gpa": 3.5,
+        "credits": 6
+      }
+    },
+    {
+      "name": "A- and B+ average to 3.5",
+      "input": {
+        "fn": "gpa",
+        "courses": [
+          {
+            "grade": "A-",
+            "credits": 4
+          },
+          {
+            "grade": "B+",
+            "credits": 4
+          }
+        ]
+      },
+      "expected": {
+        "gpa": 3.5
+      }
+    },
+    {
+      "name": "credits weight the result",
+      "input": {
+        "fn": "gpa",
+        "courses": [
+          {
+            "grade": "A",
+            "credits": 4
+          },
+          {
+            "grade": "C",
+            "credits": 2
+          }
+        ]
+      },
+      "expected": {
+        "gpa": 3.33,
+        "credits": 6
+      }
+    },
+    {
+      "name": "an F pulls the average down",
+      "input": {
+        "fn": "gpa",
+        "courses": [
+          {
+            "grade": "A",
+            "credits": 3
+          },
+          {
+            "grade": "F",
+            "credits": 3
+          }
+        ]
+      },
+      "expected": {
+        "gpa": 2
+      }
+    },
+    {
+      "name": "no credits gives no GPA",
+      "input": {
+        "fn": "gpa",
+        "courses": [
+          {
+            "grade": "A",
+            "credits": 0
+          }
+        ]
+      },
+      "expected": {
+        "gpa": null
+      }
+    },
+    {
+      "name": "adding a term to an existing GPA",
+      "input": {
+        "fn": "combinedGpa",
+        "currentGpa": 3,
+        "currentCredits": 30,
+        "courses": [
+          {
+            "grade": "A",
+            "credits": 3
+          }
+        ]
+      },
+      "expected": {
+        "gpa": 3.09
+      }
+    },
+    {
+      "name": "score needed on a 30% final",
+      "input": {
+        "fn": "neededOnFinal",
+        "current": 82,
+        "target": 85,
+        "weight": 30
+      },
+      "expected": {
+        "needed": 92
+      }
+    },
+    {
+      "name": "score needed on a 25% final",
+      "input": {
+        "fn": "neededOnFinal",
+        "current": 90,
+        "target": 90,
+        "weight": 25
+      },
+      "expected": {
+        "needed": 90
+      }
+    },
+    {
+      "name": "goal out of reach",
+      "input": {
+        "fn": "neededOnFinal",
+        "current": 50,
+        "target": 90,
+        "weight": 10
+      },
+      "expected": {
+        "needed": 450
+      }
+    },
+    {
+      "name": "final weight of zero",
+      "input": {
+        "fn": "neededOnFinal",
+        "current": 80,
+        "target": 90,
+        "weight": 0
+      },
+      "expected": {
+        "needed": null
+      }
+    }
+  ]
+}

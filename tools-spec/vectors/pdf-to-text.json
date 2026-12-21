@@ -1,0 +1,138 @@
+{
+  "tool": "pdf-to-text",
+  "cases": [
+    {
+      "name": "pieces join with line breaks",
+      "input": {
+        "fn": "piecesToText",
+        "items": [
+          {
+            "str": "Hello"
+          },
+          {
+            "str": " world",
+            "hasEOL": true
+          },
+          {
+            "str": "Second line"
+          }
+        ]
+      },
+      "expected": {
+        "text": "Hello world\nSecond line"
+      }
+    },
+    {
+      "name": "trailing spaces before a line break are dropped",
+      "input": {
+        "fn": "piecesToText",
+        "items": [
+          {
+            "str": "One   ",
+            "hasEOL": true
+          },
+          {
+            "str": "Two"
+          }
+        ]
+      },
+      "expected": {
+        "text": "One\nTwo"
+      }
+    },
+    {
+      "name": "runs of blank lines collapse",
+      "input": {
+        "fn": "piecesToText",
+        "items": [
+          {
+            "str": "A",
+            "hasEOL": true
+          },
+          {
+            "str": "",
+            "hasEOL": true
+          },
+          {
+            "str": "",
+            "hasEOL": true
+          },
+          {
+            "str": "",
+            "hasEOL": true
+          },
+          {
+            "str": "B"
+          }
+        ]
+      },
+      "expected": {
+        "text": "A\n\nB"
+      }
+    },
+    {
+      "name": "empty page",
+      "input": {
+        "fn": "piecesToText",
+        "items": []
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "pages with headings",
+      "input": {
+        "fn": "joinPages",
+        "pages": [
+          "aaa",
+          "bbb"
+        ],
+        "headings": true
+      },
+      "expected": {
+        "text": "--- Page 1 ---\naaa\n\n--- Page 2 ---\nbbb"
+      }
+    },
+    {
+      "name": "pages without headings",
+      "input": {
+        "fn": "joinPages",
+        "pages": [
+          "aaa",
+          "bbb"
+        ],
+        "headings": false
+      },
+      "expected": {
+        "text": "aaa\n\nbbb"
+      }
+    },
+    {
+      "name": "a scan has no text",
+      "input": {
+        "fn": "hasAnyText",
+        "pages": [
+          "",
+          "  \n"
+        ]
+      },
+      "expected": {
+        "hasText": false
+      }
+    },
+    {
+      "name": "text found",
+      "input": {
+        "fn": "hasAnyText",
+        "pages": [
+          "",
+          "x"
+        ]
+      },
+      "expected": {
+        "hasText": true
+      }
+    }
+  ]
+}

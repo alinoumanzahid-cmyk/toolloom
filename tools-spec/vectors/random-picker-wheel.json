@@ -1,0 +1,125 @@
+{
+  "tool": "random-picker-wheel",
+  "cases": [
+    {
+      "name": "one entry per line, blanks dropped",
+      "input": {
+        "fn": "parseEntries",
+        "text": "Ann\nBob\n\n  Cy  \n"
+      },
+      "expected": {
+        "entries": [
+          "Ann",
+          "Bob",
+          "Cy"
+        ]
+      }
+    },
+    {
+      "name": "commas separate entries too",
+      "input": {
+        "fn": "parseEntries",
+        "text": "red, green,blue"
+      },
+      "expected": {
+        "entries": [
+          "red",
+          "green",
+          "blue"
+        ]
+      }
+    },
+    {
+      "name": "only the first 100 entries are used",
+      "input": {
+        "fn": "parseEntries",
+        "count": 150
+      },
+      "expected": {
+        "length": 100
+      }
+    },
+    {
+      "name": "wheel at rest points at slice 0",
+      "input": {
+        "fn": "sliceAt",
+        "rotation": 0,
+        "count": 4
+      },
+      "expected": {
+        "slice": 0
+      }
+    },
+    {
+      "name": "a quarter turn clockwise brings the last slice up",
+      "input": {
+        "fn": "sliceAt",
+        "rotation": 90,
+        "count": 4
+      },
+      "expected": {
+        "slice": 3
+      }
+    },
+    {
+      "name": "eight slices, 45 degrees",
+      "input": {
+        "fn": "sliceAt",
+        "rotation": 45,
+        "count": 8
+      },
+      "expected": {
+        "slice": 7
+      }
+    },
+    {
+      "name": "spin target for slice 2 of 4",
+      "input": {
+        "fn": "spinTarget",
+        "current": 0,
+        "count": 4,
+        "winner": 2,
+        "turns": 5
+      },
+      "expected": {
+        "target": 1935
+      }
+    },
+    {
+      "name": "spin lands on the chosen slice",
+      "input": {
+        "fn": "spinRoundTrip",
+        "current": 777,
+        "count": 7,
+        "winner": 5,
+        "turns": 6
+      },
+      "expected": {
+        "slice": 5
+      }
+    },
+    {
+      "name": "spin lands on the chosen slice, two entries",
+      "input": {
+        "fn": "spinRoundTrip",
+        "current": 0,
+        "count": 2,
+        "winner": 1,
+        "turns": 5
+      },
+      "expected": {
+        "slice": 1
+      }
+    },
+    {
+      "name": "randomIndex stays in range and rejects bias",
+      "input": {
+        "fn": "randomIndex",
+        "n": 6
+      },
+      "expected": {
+        "inRange": true
+      }
+    }
+  ]
+}

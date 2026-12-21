@@ -196,3 +196,11 @@
 
 ## 2026-12-21 - GPL compliance for FFmpeg
 - Full GPL-2.0 text now ships with the FFmpeg files (`/ffmpeg/GPL-2.0.txt`); `/ffmpeg/LICENSE.txt` and the `/open-source` page link to the exact source versions and give a three-year source offer.
+
+## 2026-12-21 - Batch of 12 new tools (103 published)
+- Calculators: Mortgage, Tip, GPA and final grade.
+- Generators and developer: Random Picker Wheel, Unix Timestamp Converter, JWT Decoder.
+- PDF: Add Page Numbers, Reorder Pages (with page previews), PDF to Text, Sign PDF (draw or type, placed with a click).
+- Video (FFmpeg, same GPL setup as ADR 0010): MP4 to MP3 and Video Compressor (three levels).
+- Found and fixed while testing: the signature export used `fetch()` on a data address, which the site's security policy blocks. It now decodes the image directly.
+- Tests: unit tests against shared vectors (`tests/batch15.test.ts`), 15 browser tests (`e2e/batch16.spec.ts`) including real FFmpeg runs. No new dependencies.

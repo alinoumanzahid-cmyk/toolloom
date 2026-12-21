@@ -1,0 +1,59 @@
+{
+  "slug": "pdf-to-text",
+  "name": "PDF to Text",
+  "category": "pdf",
+  "title": "PDF to Text - Extract Text from a PDF",
+  "description": "Pull the text out of a PDF and copy it or save it as a .txt file. Runs in your browser, so your document is never uploaded.",
+  "summary": "Extract all the text from a PDF, page by page, then copy it or download it as a plain text file.",
+  "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose a PDF or drag it onto the box.",
+    "Wait while each page is read. The text appears below.",
+    "Tick the box if you want a Page heading before each page.",
+    "Press Copy text, or Download .txt."
+  ],
+  "benefits": [
+    "Works on your device, so confidential documents stay private.",
+    "Copies everything in one click or saves a .txt file.",
+    "Optional page headings keep long documents easy to follow.",
+    "Tells you clearly when a PDF is a scan with no real text."
+  ],
+  "examples": [
+    "Copy the words from a report to paste into an email or a document.",
+    "Save an article as a .txt file for reading or searching.",
+    "Check quickly whether a PDF contains real text or only pictures of pages."
+  ],
+  "faq": [
+    {
+      "q": "Why did it find no text?",
+      "a": "The PDF is probably a scan or a photo, so its words are pictures. This tool reads real text only. Optical character recognition (OCR) is needed for scans."
+    },
+    {
+      "q": "Will it keep the layout?",
+      "a": "It keeps the reading order and line breaks, but not columns, tables or formatting. The result is plain text."
+    },
+    {
+      "q": "Does it read text inside images?",
+      "a": "No. Only text that is stored in the PDF as text is extracted."
+    },
+    {
+      "q": "Is my document uploaded?",
+      "a": "No. The PDF is read inside your browser and never leaves your device."
+    },
+    {
+      "q": "Why do some words look odd?",
+      "a": "Some PDFs store text in an unusual way, which can produce missing spaces or strange characters. Try copying from the PDF reader itself as a check."
+    }
+  ],
+  "related": [
+    "pdf-to-jpg",
+    "pdf-metadata-viewer",
+    "word-counter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

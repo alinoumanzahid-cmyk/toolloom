@@ -1,0 +1,59 @@
+{
+  "slug": "sign-pdf",
+  "name": "Sign PDF",
+  "category": "pdf",
+  "title": "Sign PDF Online - Draw or Type Your Signature",
+  "description": "Add your signature to a PDF. Draw it or type your name, click where it should go, and download the signed file. Nothing is uploaded.",
+  "summary": "Draw or type your signature, place it on any page of your PDF and save the signed copy, all in your browser.",
+  "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose a PDF or drag it onto the box.",
+    "Make your signature: draw it with your mouse or finger, or type your name.",
+    "Pick the page, set the size, then click on the page preview where the signature should go.",
+    "Press Sign and download."
+  ],
+  "benefits": [
+    "Draw with a mouse, a trackpad or a finger on a phone.",
+    "See the signature on the page before you save.",
+    "Your document and signature never leave your device.",
+    "No account, no watermark and no limit on use."
+  ],
+  "examples": [
+    "Sign a rental form on the last page and send it back.",
+    "Add a typed name to a short contract.",
+    "Place a signature at the bottom right of a letter."
+  ],
+  "faq": [
+    {
+      "q": "Is this a legally binding signature?",
+      "a": "It adds a picture of your signature, which many people and organisations accept for everyday documents. It is not a certified digital signature. For contracts that need a certified signature, ask the other party what they require."
+    },
+    {
+      "q": "Is my document uploaded?",
+      "a": "No. The PDF and your signature are handled in your browser only."
+    },
+    {
+      "q": "Can I sign more than one page?",
+      "a": "Sign one page, then choose the signed file again and sign the next page."
+    },
+    {
+      "q": "Why can I not sign a rotated page?",
+      "a": "A page that is turned would put the signature in the wrong place. Rotate it upright with the PDF Rotator first."
+    },
+    {
+      "q": "Can I fill in text fields as well?",
+      "a": "Not in this tool. It only adds a signature image."
+    }
+  ],
+  "related": [
+    "pdf-watermark",
+    "add-page-numbers-to-pdf",
+    "pdf-rotator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "tool": "mp4-to-mp3",
+  "cases": [
+    {
+      "name": "default quality is 192 kbps",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp3",
+        "input": "input.mp4"
+      },
+      "expected": {
+        "args": [
+          "-i",
+          "input.mp4",
+          "-vn",
+          "-map",
+          "0:a:0",
+          "-c:a",
+          "libmp3lame",
+          "-b:a",
+          "192k",
+          "out.mp3"
+        ]
+      }
+    },
+    {
+      "name": "highest quality",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp3",
+        "input": "input.mov",
+        "options": {
+          "audioKbps": 320
+        }
+      },
+      "expected": {
+        "args": [
+          "-i",
+          "input.mov",
+          "-vn",
+          "-map",
+          "0:a:0",
+          "-c:a",
+          "libmp3lame",
+          "-b:a",
+          "320k",
+          "out.mp3"
+        ]
+      }
+    },
+    {
+      "name": "standard quality",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp3",
+        "input": "input.mkv",
+        "options": {
+          "audioKbps": 128
+        }
+      },
+      "expected": {
+        "args": [
+          "-i",
+          "input.mkv",
+          "-vn",
+          "-map",
+          "0:a:0",
+          "-c:a",
+          "libmp3lame",
+          "-b:a",
+          "128k",
+          "out.mp3"
+        ]
+      }
+    },
+    {
+      "name": "video is dropped from the output",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp3",
+        "input": "input.webm"
+      },
+      "expected": {
+        "has": "-vn"
+      }
+    },
+    {
+      "name": "input names keep a safe extension",
+      "input": {
+        "fn": "inputName",
+        "file": "My Holiday (1).MP4"
+      },
+      "expected": {
+        "name": "input.mp4"
+      }
+    },
+    {
+      "name": "unknown extension falls back to bin",
+      "input": {
+        "fn": "inputName",
+        "file": "video"
+      },
+      "expected": {
+        "name": "input.bin"
+      }
+    }
+  ]
+}

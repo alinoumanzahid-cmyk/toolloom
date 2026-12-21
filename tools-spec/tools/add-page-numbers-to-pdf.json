@@ -1,0 +1,59 @@
+{
+  "slug": "add-page-numbers-to-pdf",
+  "name": "Add Page Numbers to PDF",
+  "category": "pdf",
+  "title": "Add Page Numbers to PDF - Free and Private",
+  "description": "Add page numbers to any PDF. Choose the style, position, size and starting number, or skip the cover page. Nothing is uploaded.",
+  "summary": "Number the pages of a PDF in your browser. Pick the style and position, start on any page, and download the result.",
+  "privacy": "🔒 Your files stay on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose a PDF or drag it onto the box.",
+    "Pick the number style, for example 1, Page 1 or Page 1 of 10, and where it goes on the page.",
+    "Set the text size, the first number, and the page to start on. Use 2 to leave the cover page blank.",
+    "Press Add numbers and download."
+  ],
+  "benefits": [
+    "Six positions: bottom or top, left, centre or right.",
+    "Skip a cover page and begin at any number.",
+    "Keeps the original pages, text and links untouched.",
+    "Works on your device, so private documents stay private."
+  ],
+  "examples": [
+    "Number a 12-page report \"Page 1 of 12\" at the bottom centre.",
+    "Leave the cover page blank and start numbering at 1 on page 2.",
+    "Put plain numbers in the top right corner of a printed handout."
+  ],
+  "faq": [
+    {
+      "q": "Can I skip the first page?",
+      "a": "Yes. Set Start on page to 2. Page 1 stays without a number, and numbering begins at the first number you choose."
+    },
+    {
+      "q": "Can numbering start at a number other than 1?",
+      "a": "Yes. Set First number to any whole number, for example 5 if the PDF continues another document."
+    },
+    {
+      "q": "Will it change the rest of my PDF?",
+      "a": "No. The numbers are added on top of each page. The original text, images and links stay as they were."
+    },
+    {
+      "q": "Can I put numbers on only some pages?",
+      "a": "You can choose where numbering starts. To stop early, split the PDF first with the PDF Splitter."
+    },
+    {
+      "q": "Does it work on password-protected PDFs?",
+      "a": "No. Remove the password first, then add the numbers."
+    }
+  ],
+  "related": [
+    "pdf-watermark",
+    "reorder-pdf-pages",
+    "pdf-merger"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

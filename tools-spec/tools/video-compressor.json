@@ -1,0 +1,59 @@
+{
+  "slug": "video-compressor",
+  "name": "Video Compressor",
+  "category": "converters",
+  "title": "Video Compressor - Make a Video File Smaller",
+  "description": "Shrink a video file to a fraction of its size for email, messaging or storage. Choose how much to compress. Runs in your browser, no upload.",
+  "summary": "Reduce the size of a video with three simple levels, from light to strong. Your video is never uploaded.",
+  "privacy": "🔒 Your video stays on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose a video file or drag it onto the box.",
+    "Pick how much to shrink it: light, balanced or strong.",
+    "Press Compress video and keep the tab open. Long videos take a while.",
+    "The smaller MP4 is saved to your downloads and the tool tells you how much smaller it is."
+  ],
+  "benefits": [
+    "Three clear levels, so there are no technical settings to learn.",
+    "Saves a standard MP4 that plays almost everywhere.",
+    "Your video never leaves your device.",
+    "Shows how much space you saved."
+  ],
+  "examples": [
+    "Shrink a phone video so it fits in an email.",
+    "Make a screen recording small enough to share in a chat app.",
+    "Free up space by compressing old clips."
+  ],
+  "faq": [
+    {
+      "q": "How much smaller will my video be?",
+      "a": "It depends on the video. Balanced often makes phone videos several times smaller, and Strong makes them smaller still. The tool shows the saving when it finishes."
+    },
+    {
+      "q": "Will the quality get worse?",
+      "a": "Compressing always removes some detail. Light keeps quality high, Balanced looks good on phones and laptops, and Strong is for when size matters most. It also lowers the resolution to 1080p, 720p or 480p if the video is larger."
+    },
+    {
+      "q": "Why is it slow?",
+      "a": "The work happens on your own computer or phone, not on a server. Long and high-resolution videos can take many minutes."
+    },
+    {
+      "q": "What is the size limit?",
+      "a": "300 MB, because the video is held in your browser's memory."
+    },
+    {
+      "q": "What if the result is bigger?",
+      "a": "Videos that are already compressed can come out the same size or larger. The tool tells you, and you can keep the original."
+    }
+  ],
+  "related": [
+    "mp4-to-mp3",
+    "mp4-to-gif",
+    "mp4-to-webm"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

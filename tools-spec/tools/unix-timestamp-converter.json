@@ -1,0 +1,59 @@
+{
+  "slug": "unix-timestamp-converter",
+  "name": "Unix Timestamp Converter",
+  "category": "developer",
+  "title": "Unix Timestamp Converter - Epoch to Date",
+  "description": "Convert a Unix timestamp to a readable date and a date back to a timestamp. Handles seconds and milliseconds, UTC and your own time zone.",
+  "summary": "Turn Unix epoch seconds or milliseconds into a date, and a date into a timestamp. See the current time live.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "To read a timestamp, paste it into the first box. The tool detects seconds or milliseconds.",
+    "See the date in UTC (ISO 8601), in your time zone and as a relative time such as 3 hours ago.",
+    "To make a timestamp, choose a date and time and say whether it is UTC or your own time zone.",
+    "Copy the seconds or milliseconds value from the result."
+  ],
+  "benefits": [
+    "Detects seconds and milliseconds on its own.",
+    "Shows UTC, local time and relative time side by side.",
+    "Shows the current Unix time, updating every second.",
+    "Runs in your browser, so nothing is uploaded."
+  ],
+  "examples": [
+    "1700000000 is 14 November 2023, 22:13:20 UTC.",
+    "1700000000000 is the same moment, in milliseconds.",
+    "0 is 1 January 1970, 00:00:00 UTC, the start of Unix time."
+  ],
+  "faq": [
+    {
+      "q": "What is a Unix timestamp?",
+      "a": "It is the number of seconds that have passed since 1 January 1970 at 00:00:00 UTC, known as the Unix epoch. It gives one number for a moment in time that is the same everywhere."
+    },
+    {
+      "q": "How do I tell seconds from milliseconds?",
+      "a": "Current timestamps in seconds have 10 digits and in milliseconds have 13. This tool treats values of 100 billion or more as milliseconds."
+    },
+    {
+      "q": "Does a timestamp have a time zone?",
+      "a": "No. A timestamp is always UTC. Time zones only matter when you show it as a date, which this tool does for UTC and for your own time zone."
+    },
+    {
+      "q": "Can it handle dates before 1970?",
+      "a": "Yes. Negative timestamps are dates before the epoch. For example, -86400 is 31 December 1969."
+    },
+    {
+      "q": "What is the Year 2038 problem?",
+      "a": "Systems that store the timestamp in a signed 32-bit number run out on 19 January 2038. Most modern systems use 64 bits, which lasts for billions of years."
+    }
+  ],
+  "related": [
+    "date-difference-calculator",
+    "time-zone-converter",
+    "jwt-decoder"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

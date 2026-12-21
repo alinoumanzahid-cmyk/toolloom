@@ -8,11 +8,11 @@ import { hasExtension, outputName } from '@/lib/video/names';
 import { GIF_LIMITS, videoToGif } from '@/lib/video/to-gif';
 import { VideoDropzone } from './video/VideoDropzone';
 
-const mb = (n: number) => (n >= 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+export const mb = (n: number) => (n >= 1024 * 1024 ? `${(n / 1024 / 1024).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
 
 type Props = { kind: string; accept: string; exts: string[] };
 
-function useJob(maxBytes = MAX_VIDEO_BYTES) {
+export function useJob(maxBytes = MAX_VIDEO_BYTES) {
   const [file, setFile] = useState<File | null>(null);
   const [busy, setBusy] = useState(false);
   const [progress, setProgress] = useState(0);
@@ -41,7 +41,7 @@ function useJob(maxBytes = MAX_VIDEO_BYTES) {
   return { file, setFile, busy, progress, phase, error, done, pick, run, cancel: () => handle.current.cancel(), setDone, setError };
 }
 
-function Status({ j }: { j: ReturnType<typeof useJob> }) {
+export function Status({ j }: { j: ReturnType<typeof useJob> }) {
   return (
     <>
       {j.busy && (

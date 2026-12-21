@@ -1,0 +1,96 @@
+{
+  "tool": "tip-calculator",
+  "cases": [
+    {
+      "name": "15% of 100",
+      "input": {
+        "fn": "tipSplit",
+        "bill": 100,
+        "tipPercent": 15,
+        "people": 1,
+        "roundUp": false
+      },
+      "expected": {
+        "tip": 15,
+        "total": 115,
+        "perPerson": 115,
+        "tipPerPerson": 15
+      }
+    },
+    {
+      "name": "18% of 85",
+      "input": {
+        "fn": "tipSplit",
+        "bill": 85,
+        "tipPercent": 18,
+        "people": 1,
+        "roundUp": false
+      },
+      "expected": {
+        "tip": 15.3,
+        "total": 100.3,
+        "perPerson": 100.3
+      }
+    },
+    {
+      "name": "120 at 20% split four ways",
+      "input": {
+        "fn": "tipSplit",
+        "bill": 120,
+        "tipPercent": 20,
+        "people": 4,
+        "roundUp": false
+      },
+      "expected": {
+        "tip": 24,
+        "total": 144,
+        "perPerson": 36,
+        "tipPerPerson": 6
+      }
+    },
+    {
+      "name": "no tip",
+      "input": {
+        "fn": "tipSplit",
+        "bill": 50,
+        "tipPercent": 0,
+        "people": 2,
+        "roundUp": false
+      },
+      "expected": {
+        "tip": 0,
+        "total": 50,
+        "perPerson": 25
+      }
+    },
+    {
+      "name": "rounding each share up",
+      "input": {
+        "fn": "tipSplit",
+        "bill": 85,
+        "tipPercent": 18,
+        "people": 3,
+        "roundUp": true
+      },
+      "expected": {
+        "perPerson": 34,
+        "total": 102,
+        "tip": 17
+      }
+    },
+    {
+      "name": "rounding up a single payer",
+      "input": {
+        "fn": "tipSplit",
+        "bill": 47.5,
+        "tipPercent": 15,
+        "people": 1,
+        "roundUp": true
+      },
+      "expected": {
+        "perPerson": 55,
+        "total": 55
+      }
+    }
+  ]
+}

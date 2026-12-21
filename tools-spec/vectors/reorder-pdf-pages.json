@@ -1,0 +1,159 @@
+{
+  "tool": "reorder-pdf-pages",
+  "cases": [
+    {
+      "name": "move the first page to the third place",
+      "input": {
+        "fn": "moveItem",
+        "list": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "from": 0,
+        "to": 2
+      },
+      "expected": {
+        "list": [
+          2,
+          3,
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "name": "move the last page to the front",
+      "input": {
+        "fn": "moveItem",
+        "list": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "from": 3,
+        "to": 0
+      },
+      "expected": {
+        "list": [
+          4,
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "moving to the same place changes nothing",
+      "input": {
+        "fn": "moveItem",
+        "list": [
+          1,
+          2,
+          3
+        ],
+        "from": 1,
+        "to": 1
+      },
+      "expected": {
+        "list": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "moving out of range changes nothing",
+      "input": {
+        "fn": "moveItem",
+        "list": [
+          1,
+          2,
+          3
+        ],
+        "from": 0,
+        "to": 5
+      },
+      "expected": {
+        "list": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "reverse",
+      "input": {
+        "fn": "reverseOrder",
+        "list": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "expected": {
+        "list": [
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "name": "remove one page",
+      "input": {
+        "fn": "removeItem",
+        "list": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "index": 1
+      },
+      "expected": {
+        "list": [
+          1,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "name": "unchanged order is detected",
+      "input": {
+        "fn": "isUnchanged",
+        "order": [
+          1,
+          2,
+          3
+        ],
+        "pageCount": 3
+      },
+      "expected": {
+        "unchanged": true
+      }
+    },
+    {
+      "name": "a moved page is detected",
+      "input": {
+        "fn": "isUnchanged",
+        "order": [
+          2,
+          1,
+          3
+        ],
+        "pageCount": 3
+      },
+      "expected": {
+        "unchanged": false
+      }
+    }
+  ]
+}

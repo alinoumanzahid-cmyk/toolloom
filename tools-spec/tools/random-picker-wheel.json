@@ -1,0 +1,59 @@
+{
+  "slug": "random-picker-wheel",
+  "name": "Random Picker Wheel",
+  "category": "generators",
+  "title": "Random Picker Wheel - Spin to Choose a Name",
+  "description": "Type a list of names or choices and spin the wheel to pick one at random. Fair, free, works on phones, and nothing is sent anywhere.",
+  "summary": "Enter names or options, spin the wheel, and let chance decide. Remove the winner and spin again to draw several.",
+  "privacy": "🔒 Your list stays in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type or paste your entries, one on each line.",
+    "Press Spin the wheel and wait for it to stop.",
+    "The winner appears under the wheel.",
+    "Press Remove from the list to take the winner out, then spin again to pick a second person."
+  ],
+  "benefits": [
+    "The winner is chosen with your browser's secure random generator, so every entry has an equal chance.",
+    "Works for names, prizes, tasks, lunch ideas and anything else.",
+    "Up to 100 entries, and it works on phones.",
+    "Your list is never stored or sent anywhere."
+  ],
+  "examples": [
+    "Paste a class list and spin to choose who answers next.",
+    "Spin between pizza, sushi and tacos to decide dinner.",
+    "Pick a giveaway winner, remove them, and spin again for second and third prize."
+  ],
+  "faq": [
+    {
+      "q": "Is the wheel really random?",
+      "a": "Yes. The result is chosen first using the secure random generator built into your browser, with no bias, and the wheel is then turned to land on it."
+    },
+    {
+      "q": "How many entries can I add?",
+      "a": "Up to 100. Anything after the first 100 lines is ignored."
+    },
+    {
+      "q": "Can I make some entries more likely?",
+      "a": "Not directly, because every entry has an equal chance. To weight one, type it more than once."
+    },
+    {
+      "q": "Can I pick several winners?",
+      "a": "Yes. After each spin, press Remove from the list and spin again."
+    },
+    {
+      "q": "Is my list saved?",
+      "a": "No. It only exists on this page and disappears when you close or refresh it."
+    }
+  ],
+  "related": [
+    "random-number-generator",
+    "uuid-generator",
+    "password-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

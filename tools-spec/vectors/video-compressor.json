@@ -1,0 +1,113 @@
+{
+  "tool": "video-compressor",
+  "cases": [
+    {
+      "name": "balanced level",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp4",
+        "input": "input.mp4",
+        "options": {
+          "compress": true,
+          "crf": 28,
+          "maxHeight": 720
+        }
+      },
+      "expected": {
+        "args": [
+          "-i",
+          "input.mp4",
+          "-map",
+          "0:v:0",
+          "-map",
+          "0:a:0?",
+          "-vf",
+          "scale=-2:'min(ih,720)'",
+          "-c:v",
+          "libx264",
+          "-preset",
+          "veryfast",
+          "-crf",
+          "28",
+          "-pix_fmt",
+          "yuv420p",
+          "-c:a",
+          "aac",
+          "-b:a",
+          "96k",
+          "-movflags",
+          "+faststart",
+          "out.mp4"
+        ]
+      }
+    },
+    {
+      "name": "strong level lowers the height cap",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp4",
+        "input": "input.mp4",
+        "options": {
+          "compress": true,
+          "crf": 32,
+          "maxHeight": 480
+        }
+      },
+      "expected": {
+        "has": "scale=-2:'min(ih,480)'"
+      }
+    },
+    {
+      "name": "light level keeps 1080p",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp4",
+        "input": "input.mov",
+        "options": {
+          "compress": true,
+          "crf": 26,
+          "maxHeight": 1080
+        }
+      },
+      "expected": {
+        "has": "scale=-2:'min(ih,1080)'"
+      }
+    },
+    {
+      "name": "compression defaults",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp4",
+        "input": "input.mp4",
+        "options": {
+          "compress": true
+        }
+      },
+      "expected": {
+        "has": "28"
+      }
+    },
+    {
+      "name": "normal conversion to MP4 is unchanged",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "mp4",
+        "input": "input.avi"
+      },
+      "expected": {
+        "has": "scale=trunc(iw/2)*2:trunc(ih/2)*2"
+      }
+    },
+    {
+      "name": "normal conversion to AVI is unchanged",
+      "input": {
+        "fn": "ffmpegArgs",
+        "target": "avi",
+        "input": "input.mp4"
+      },
+      "expected": {
+        "has": "mpeg4"
+      }
+    }
+  ]
+}

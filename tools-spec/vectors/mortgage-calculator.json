@@ -1,0 +1,128 @@
+{
+  "tool": "mortgage-calculator",
+  "cases": [
+    {
+      "name": "400k home, 80k down, 6.5%, 30 years",
+      "input": {
+        "fn": "mortgage",
+        "homePrice": 400000,
+        "downPayment": 80000,
+        "annualRate": 6.5,
+        "years": 30,
+        "propertyTaxPerYear": 0,
+        "insurancePerYear": 0,
+        "hoaPerMonth": 0
+      },
+      "expected": {
+        "loanAmount": 320000,
+        "downPercent": 20,
+        "principalAndInterest": 2022.62,
+        "totalMonthly": 2022.62
+      }
+    },
+    {
+      "name": "zero interest is a straight division",
+      "input": {
+        "fn": "mortgage",
+        "homePrice": 120000,
+        "downPayment": 0,
+        "annualRate": 0,
+        "years": 10,
+        "propertyTaxPerYear": 0,
+        "insurancePerYear": 0,
+        "hoaPerMonth": 0
+      },
+      "expected": {
+        "loanAmount": 120000,
+        "principalAndInterest": 1000,
+        "totalInterest": 0
+      }
+    },
+    {
+      "name": "tax, insurance and HOA are added",
+      "input": {
+        "fn": "mortgage",
+        "homePrice": 400000,
+        "downPayment": 80000,
+        "annualRate": 6.5,
+        "years": 30,
+        "propertyTaxPerYear": 4800,
+        "insurancePerYear": 1500,
+        "hoaPerMonth": 100
+      },
+      "expected": {
+        "tax": 400,
+        "insurance": 125,
+        "hoa": 100,
+        "totalMonthly": 2647.62
+      }
+    },
+    {
+      "name": "300k, 20% down, 5%, 15 years",
+      "input": {
+        "fn": "mortgage",
+        "homePrice": 300000,
+        "downPayment": 60000,
+        "annualRate": 5,
+        "years": 15,
+        "propertyTaxPerYear": 0,
+        "insurancePerYear": 0,
+        "hoaPerMonth": 0
+      },
+      "expected": {
+        "loanAmount": 240000,
+        "principalAndInterest": 1897.9
+      }
+    },
+    {
+      "name": "250k, 10% down, 4%, 30 years",
+      "input": {
+        "fn": "mortgage",
+        "homePrice": 250000,
+        "downPayment": 25000,
+        "annualRate": 4,
+        "years": 30,
+        "propertyTaxPerYear": 0,
+        "insurancePerYear": 0,
+        "hoaPerMonth": 0
+      },
+      "expected": {
+        "loanAmount": 225000,
+        "downPercent": 10,
+        "principalAndInterest": 1074.18
+      }
+    },
+    {
+      "name": "missing price is rejected",
+      "input": {
+        "fn": "checkMortgage",
+        "homePrice": 0,
+        "downPayment": 80000,
+        "annualRate": 6.5,
+        "years": 30,
+        "propertyTaxPerYear": 0,
+        "insurancePerYear": 0,
+        "hoaPerMonth": 0
+      },
+      "expected": {
+        "error": "Enter the home price."
+      }
+    },
+    {
+      "name": "down payment equal to the price is rejected",
+      "input": {
+        "fn": "checkMortgage",
+        "homePrice": 400000,
+        "downPayment": 400000,
+        "annualRate": 6.5,
+        "years": 30,
+        "propertyTaxPerYear": 0,
+        "insurancePerYear": 0,
+        "hoaPerMonth": 0
+      },
+      "expected": {
+        "error": "The down payment must be less than the home price."
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "jwt-decoder",
+  "name": "JWT Decoder",
+  "category": "developer",
+  "title": "JWT Decoder - Read a JSON Web Token Online",
+  "description": "Paste a JSON Web Token to read its header, payload and expiry time. Decoding runs in your browser and the token is never sent anywhere.",
+  "summary": "Decode a JWT to see its header, claims and expiry. Your token stays in your browser.",
+  "privacy": "🔒 Your token is decoded in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste the token into the box. A leading \"Bearer \" is removed for you.",
+    "Read the header (the algorithm and type) and the payload (the claims).",
+    "Check the issued, not-before and expiry times, shown as readable dates.",
+    "See whether the token has expired. Remember that the signature is not verified here."
+  ],
+  "benefits": [
+    "Shows header, payload and signature in separate, formatted blocks.",
+    "Turns iat, nbf and exp into readable dates and tells you if the token has expired.",
+    "Safe to use with real tokens, because nothing leaves your browser.",
+    "Clear messages when the token is incomplete or damaged."
+  ],
+  "examples": [
+    "A token with {\"alg\":\"HS256\",\"typ\":\"JWT\"} as its header uses the HS256 signing method.",
+    "A payload with \"exp\":1516242622 expires on 18 January 2018 at 02:30:22 UTC.",
+    "A token ending in a dot with no signature has the \"none\" algorithm and is not signed."
+  ],
+  "faq": [
+    {
+      "q": "What is a JWT?",
+      "a": "A JSON Web Token is a compact string of three parts, separated by dots: a header, a payload of claims and a signature. Websites and APIs use it to show who you are."
+    },
+    {
+      "q": "Is it safe to paste my token here?",
+      "a": "The token is decoded by your browser and not sent to any server. Even so, treat tokens like passwords and avoid pasting live production tokens into tools you do not trust."
+    },
+    {
+      "q": "Does this verify the signature?",
+      "a": "No. Verifying needs the secret or public key. This tool only reads what is inside, which anyone can do, so a decoded token is not proof of who sent it."
+    },
+    {
+      "q": "Why can I read a JWT without a key?",
+      "a": "The header and payload are only encoded, not encrypted. Never put secrets such as passwords inside a JWT."
+    },
+    {
+      "q": "What do iat, nbf and exp mean?",
+      "a": "iat is when the token was issued, nbf is the time before which it is not valid, and exp is when it expires. All three are Unix timestamps in seconds."
+    }
+  ],
+  "related": [
+    "base64-encoder-decoder",
+    "unix-timestamp-converter",
+    "json-formatter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

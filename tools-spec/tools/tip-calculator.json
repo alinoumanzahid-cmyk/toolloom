@@ -1,0 +1,59 @@
+{
+  "slug": "tip-calculator",
+  "name": "Tip Calculator",
+  "category": "calculators",
+  "title": "Tip Calculator - Split the Bill and Tip",
+  "description": "Work out the tip and the total on a restaurant bill, split it between any number of people, and round each share up if you like.",
+  "summary": "Add a tip to your bill, pick a percentage, and split the total fairly between everyone at the table.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the bill amount.",
+    "Choose a tip with the quick buttons (10%, 15%, 18%, 20%, 25%) or type your own percent.",
+    "Enter how many people are sharing the bill.",
+    "Read the tip, the total and what each person pays. Tick the box to round each share up to a whole amount."
+  ],
+  "benefits": [
+    "Splits the bill and the tip in one step.",
+    "Quick buttons for the usual tip percentages.",
+    "Optional rounding up so everyone pays a clean amount.",
+    "Works in any currency and never sends your numbers anywhere."
+  ],
+  "examples": [
+    "An 85 bill with an 18% tip is a 15.30 tip and a 100.30 total.",
+    "A 120 bill with a 20% tip shared by 4 people is 36 each.",
+    "A 47.50 bill with a 15% tip, rounded up, is 55 to pay."
+  ],
+  "faq": [
+    {
+      "q": "How much should I tip?",
+      "a": "It depends on the country. In the US 15% to 20% is usual in restaurants, in the UK 10% to 12.5% is common, and in many other countries a tip is small or optional. Check the local custom."
+    },
+    {
+      "q": "How do I work out a tip by hand?",
+      "a": "Multiply the bill by the tip percent and divide by 100. For 18% of 85, that is 85 times 18 divided by 100, which is 15.30."
+    },
+    {
+      "q": "Should I tip on the amount before or after tax?",
+      "a": "Many people tip on the amount before tax, but tipping on the total is also common. Enter whichever amount you want the tip based on."
+    },
+    {
+      "q": "What does rounding up do?",
+      "a": "It rounds each person's share up to the next whole amount, so the tip becomes slightly larger and nobody needs change."
+    },
+    {
+      "q": "Does the calculator include a service charge?",
+      "a": "No. If a service charge is already on the bill, you may not need to tip as well."
+    }
+  ],
+  "related": [
+    "percentage-calculator",
+    "discount-calculator",
+    "salary-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

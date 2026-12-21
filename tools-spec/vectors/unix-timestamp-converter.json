@@ -1,0 +1,129 @@
+{
+  "tool": "unix-timestamp-converter",
+  "cases": [
+    {
+      "name": "zero is the epoch",
+      "input": {
+        "fn": "parseTimestamp",
+        "input": "0"
+      },
+      "expected": {
+        "iso": "1970-01-01T00:00:00.000Z",
+        "unit": "seconds"
+      }
+    },
+    {
+      "name": "ten digits are seconds",
+      "input": {
+        "fn": "parseTimestamp",
+        "input": "1700000000"
+      },
+      "expected": {
+        "iso": "2023-11-14T22:13:20.000Z",
+        "unit": "seconds"
+      }
+    },
+    {
+      "name": "thirteen digits are milliseconds",
+      "input": {
+        "fn": "parseTimestamp",
+        "input": "1700000000000"
+      },
+      "expected": {
+        "iso": "2023-11-14T22:13:20.000Z",
+        "unit": "milliseconds"
+      }
+    },
+    {
+      "name": "negative values are before 1970",
+      "input": {
+        "fn": "parseTimestamp",
+        "input": "-86400"
+      },
+      "expected": {
+        "iso": "1969-12-31T00:00:00.000Z",
+        "unit": "seconds"
+      }
+    },
+    {
+      "name": "text is rejected",
+      "input": {
+        "fn": "parseTimestamp",
+        "input": "abc"
+      },
+      "expected": {
+        "iso": null
+      }
+    },
+    {
+      "name": "date parts to epoch milliseconds, UTC",
+      "input": {
+        "fn": "fromParts",
+        "y": 2023,
+        "mo": 11,
+        "d": 14,
+        "h": 22,
+        "mi": 13,
+        "s": 20,
+        "utc": true
+      },
+      "expected": {
+        "ms": 1700000000000
+      }
+    },
+    {
+      "name": "31 February is rejected",
+      "input": {
+        "fn": "fromParts",
+        "y": 2023,
+        "mo": 2,
+        "d": 31,
+        "h": 0,
+        "mi": 0,
+        "s": 0,
+        "utc": true
+      },
+      "expected": {
+        "ms": null
+      }
+    },
+    {
+      "name": "leap day is accepted",
+      "input": {
+        "fn": "fromParts",
+        "y": 2024,
+        "mo": 2,
+        "d": 29,
+        "h": 0,
+        "mi": 0,
+        "s": 0,
+        "utc": true
+      },
+      "expected": {
+        "ms": 1709164800000
+      }
+    },
+    {
+      "name": "relative time in the past",
+      "input": {
+        "fn": "relativeTime",
+        "date": "2024-01-01T09:00:00Z",
+        "now": "2024-01-01T12:00:00Z"
+      },
+      "expected": {
+        "text": "3 hours ago"
+      }
+    },
+    {
+      "name": "relative time in the future",
+      "input": {
+        "fn": "relativeTime",
+        "date": "2024-01-03T12:00:00Z",
+        "now": "2024-01-01T12:00:00Z"
+      },
+      "expected": {
+        "text": "in 2 days"
+      }
+    }
+  ]
+}
