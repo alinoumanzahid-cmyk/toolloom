@@ -1,0 +1,121 @@
+{
+  "tool": "image-to-text",
+  "cases": [
+    {
+      "name": "normalises line breaks",
+      "input": {
+        "fn": "tidyText",
+        "text": "a\r\nb\rc"
+      },
+      "expected": {
+        "text": "a\nb\nc"
+      }
+    },
+    {
+      "name": "trims trailing spaces",
+      "input": {
+        "fn": "tidyText",
+        "text": "one  \ntwo\t\n"
+      },
+      "expected": {
+        "text": "one\ntwo"
+      }
+    },
+    {
+      "name": "keeps one blank line at most",
+      "input": {
+        "fn": "tidyText",
+        "text": "a\n\n\n\n\nb"
+      },
+      "expected": {
+        "text": "a\n\nb"
+      }
+    },
+    {
+      "name": "empty stays empty",
+      "input": {
+        "fn": "tidyText",
+        "text": "  \n \n"
+      },
+      "expected": {
+        "text": ""
+      }
+    },
+    {
+      "name": "counts words",
+      "input": {
+        "fn": "countWords",
+        "text": " Hello   brave\nnew world "
+      },
+      "expected": {
+        "n": 4
+      }
+    },
+    {
+      "name": "counts no words",
+      "input": {
+        "fn": "countWords",
+        "text": "   "
+      },
+      "expected": {
+        "n": 0
+      }
+    },
+    {
+      "name": "small pictures are not resized",
+      "input": {
+        "fn": "ocrSize",
+        "w": 800,
+        "h": 600
+      },
+      "expected": {
+        "width": 800,
+        "height": 600
+      }
+    },
+    {
+      "name": "big pictures are scaled down",
+      "input": {
+        "fn": "ocrSize",
+        "w": 8000,
+        "h": 6000
+      },
+      "expected": {
+        "width": 4000,
+        "height": 3000
+      }
+    },
+    {
+      "name": "tall pictures are scaled down",
+      "input": {
+        "fn": "ocrSize",
+        "w": 1000,
+        "h": 5000
+      },
+      "expected": {
+        "width": 800,
+        "height": 4000
+      }
+    },
+    {
+      "name": "text file name",
+      "input": {
+        "fn": "textFileName",
+        "name": "scan.page1.png"
+      },
+      "expected": {
+        "name": "scan.page1.txt"
+      }
+    },
+    {
+      "name": "text file name without extension",
+      "input": {
+        "fn": "textFileName",
+        "name": "scan"
+      },
+      "expected": {
+        "name": "scan.txt"
+      }
+    }
+  ]
+}

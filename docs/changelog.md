@@ -214,3 +214,7 @@
 - Left out on purpose: OCR (needs a new roughly 10 MB library, waiting for approval) and AVIF encoding (browsers cannot encode it reliably).
 - Found while testing: "-0" was read as "minus zero" in Number to Words. Fixed.
 - Tests: unit vectors in `tests/batch16.test.ts`, 14 browser tests in `e2e/batch17.spec.ts` including a real AVIF file and fake-clock timer tests. No new dependencies.
+
+## 2026-12-21 - Image to Text (OCR), 116 tools published
+- New tool: Image to Text. Reads English text from a photo, screenshot or scan on the device with Tesseract.js; shows confidence, lets the user edit, copy or download a .txt. New dependencies `tesseract.js` and `@tesseract.js-data/eng` (owner approved). All files are served from our own site (`/ocr`), never a CDN. ADR 0011.
+- `/open-source` page lists Tesseract. Real-OCR browser tests check the text and that no other host is called.

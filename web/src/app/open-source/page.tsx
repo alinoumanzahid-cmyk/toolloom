@@ -12,6 +12,7 @@ const LIST: { name: string; use: string; licence: string; href: string }[] = [
   { name: 'FFmpeg (compiled to WebAssembly by ffmpeg.wasm, with x264)', use: 'AVI, WMV, FLV and MPEG converters', licence: 'GNU GPL version 2 or later', href: 'https://github.com/ffmpegwasm/ffmpeg.wasm' },
   { name: 'mediabunny', use: 'MOV, MP4, MKV, WebM, 3GP, MTS and GIF converters', licence: 'MPL 2.0', href: 'https://github.com/Vanilagy/mediabunny' },
   { name: 'libheif-js and libheif', use: 'HEIC to JPG', licence: 'LGPL 3.0', href: 'https://github.com/catdad-experiments/libheif-js' },
+  { name: 'Tesseract.js, Tesseract OCR and the English model', use: 'Image to Text', licence: 'Apache 2.0', href: 'https://github.com/naptha/tesseract.js' },
   { name: 'pdf.js', use: 'PDF to JPG', licence: 'Apache 2.0', href: 'https://github.com/mozilla/pdf.js' },
   { name: 'pdf-lib', use: 'PDF tools and the invoice generator', licence: 'MIT', href: 'https://github.com/Hopding/pdf-lib' },
   { name: 'Terser', use: 'JavaScript Minifier', licence: 'BSD 2-Clause', href: 'https://github.com/terser/terser' },

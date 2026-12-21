@@ -6,3 +6,4 @@ test-results/
 *.tsbuildinfo
 public/pdfjs/
 public/ffmpeg/
+public/ocr/

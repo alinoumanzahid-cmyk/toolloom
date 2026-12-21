@@ -386,3 +386,8 @@ h2 { padding-top: 0.2em; }
 .words { font-size: 1.5rem; line-height: 1.4; }
 .color-out { display: flex; gap: 1rem; align-items: flex-start; flex-wrap: wrap; }
 .color-out .swatch { width: 96px; height: 96px; }
+
+/* Image to text */
+.ocr-file { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+.ocr-preview { max-width: 160px; max-height: 120px; border-radius: 8px; border: 1px solid var(--border, #2a3340); }
+progress { width: 100%; height: 10px; }

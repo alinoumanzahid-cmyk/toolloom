@@ -5,6 +5,7 @@ import { checkDueDate, dueDate } from '@/lib/dates/duedate';
 import { durationMs, formatCountdown, formatStopwatch, lapTimes } from '@/lib/dates/clock';
 import { colorFormats, parseColor } from '@/lib/dev/colorconv';
 import { formatBytes, outputName } from '@/lib/image/format';
+import { countWords, ocrSize, textFileName, tidyText } from '@/lib/image/ocr';
 import { digest, sameHash, type Algorithm } from '@/lib/security/hash';
 import { formatTime, passwordStrength } from '@/lib/security/strength';
 import { decodeText, encodeText, type Base } from '@/lib/text/binary';
@@ -48,11 +49,15 @@ async function run(c: Case['input']): Promise<Record<string, unknown>> {
     case 'encodeText': return { out: encodeText(i.text, i.base) };
     case 'decodeText': return { ...decodeText(i.input, i.base) };
     case 'slugify': return { slug: slugify(i.text, { separator: i.separator, lowercase: i.lowercase, maxLength: i.maxLength, removeStopWords: i.removeStopWords }) };
+    case 'tidyText': return { text: tidyText(i.text) };
+    case 'countWords': return { n: countWords(i.text) };
+    case 'ocrSize': return { ...ocrSize(i.w, i.h) };
+    case 'textFileName': return { name: textFileName(i.name) };
     default: throw new Error(`unknown fn ${c.fn}`);
   }
 }
 
-const SLUGS = ['hash-generator', 'due-date-calculator', 'calorie-calculator', 'online-timer', 'stopwatch', 'color-converter', 'avif-to-jpg', 'number-to-words', 'roman-numeral-converter', 'password-strength-checker', 'text-to-binary', 'slug-generator'];
+const SLUGS = ['hash-generator', 'due-date-calculator', 'calorie-calculator', 'online-timer', 'stopwatch', 'color-converter', 'avif-to-jpg', 'number-to-words', 'roman-numeral-converter', 'password-strength-checker', 'text-to-binary', 'slug-generator', 'image-to-text'];
 for (const slug of SLUGS) {
   describe(slug, () => {
     const cases = load(slug);

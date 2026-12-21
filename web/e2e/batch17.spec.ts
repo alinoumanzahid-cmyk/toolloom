@@ -189,3 +189,54 @@ test('avif to jpg: refuses other files', async ({ page }) => {
   await page.getByTestId('file-input').setInputFiles({ name: 'photo.png', mimeType: 'image/png', buffer: Buffer.from('x') });
   await expect(page.locator('.error-list')).toContainText('this tool takes AVIF images');
 });
+
+test.describe('image to text (real OCR)', () => {
+  test('reads printed text from a picture', async ({ page }, info) => {
+    if (info.project.name !== 'desktop') test.skip();
+    test.setTimeout(180_000);
+    const outside: string[] = [];
+    page.on('request', (r) => { if (!r.url().startsWith('http://localhost') && !r.url().startsWith('data:') && !r.url().startsWith('blob:')) outside.push(r.url()); });
+    await page.goto('/image-to-text');
+    const b64 = await page.evaluate(() => {
+      const c = document.createElement('canvas');
+      c.width = 900; c.height = 260;
+      const x = c.getContext('2d')!;
+      x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height);
+      x.fillStyle = '#000'; x.font = 'bold 64px Arial, Helvetica, sans-serif';
+      x.fillText('Hello ToolLoom', 40, 100);
+      x.fillText('Invoice 2026', 40, 200);
+      return c.toDataURL('image/png').split(',')[1];
+    });
+    await page.getByTestId('file-input').setInputFiles({ name: 'sample.png', mimeType: 'image/png', buffer: Buffer.from(b64, 'base64') });
+    await expect(page.getByTestId('ocr-file')).toContainText('sample.png');
+    await page.getByRole('button', { name: 'Extract text' }).click();
+    const text = page.getByTestId('ocr-text');
+    await expect(text).toBeVisible({ timeout: 150_000 });
+    const got = await text.inputValue();
+    expect(got).toContain('Hello');
+    expect(got).toContain('Invoice');
+    expect(got).toContain('2026');
+    await expect(page.getByTestId('ocr-confidence')).toContainText('words');
+    const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download .txt' }).click()]);
+    expect(dl.suggestedFilename()).toBe('sample.txt');
+    expect(outside, 'OCR must not call any other site').toEqual([]);
+  });
+  test('says so when there is no text', async ({ page }, info) => {
+    if (info.project.name !== 'desktop') test.skip();
+    test.setTimeout(180_000);
+    await page.goto('/image-to-text');
+    const b64 = await page.evaluate(() => {
+      const c = document.createElement('canvas'); c.width = 300; c.height = 200;
+      const x = c.getContext('2d')!; x.fillStyle = '#fff'; x.fillRect(0, 0, 300, 200);
+      return c.toDataURL('image/png').split(',')[1];
+    });
+    await page.getByTestId('file-input').setInputFiles({ name: 'blank.png', mimeType: 'image/png', buffer: Buffer.from(b64, 'base64') });
+    await page.getByRole('button', { name: 'Extract text' }).click();
+    await expect(page.getByTestId('ocr-empty')).toContainText('No text was found', { timeout: 150_000 });
+  });
+  test('refuses an unsupported file', async ({ page }) => {
+    await page.goto('/image-to-text');
+    await page.getByTestId('file-input').setInputFiles({ name: 'notes.pdf', mimeType: 'application/pdf', buffer: Buffer.from('x') });
+    await expect(page.getByTestId('ocr-error')).toContainText('unsupported type');
+  });
+});

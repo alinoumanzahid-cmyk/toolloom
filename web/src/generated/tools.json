@@ -2409,6 +2409,65 @@
     ]
   },
   {
+    "slug": "image-to-text",
+    "name": "Image to Text",
+    "category": "images",
+    "title": "Image to Text - Free OCR That Runs on Your Device",
+    "description": "Extract text from a photo, screenshot or scan with free OCR. It reads English text on your own device, so your picture is never uploaded.",
+    "summary": "Turn a picture of text into text you can copy and edit. The reading is done on your device and nothing is uploaded.",
+    "privacy": "🔒 Your picture is read on your device. It is never uploaded.",
+    "howTo": [
+      "Drag a picture onto the page, or press Choose a picture.",
+      "Press Extract text and wait while it is read. The first time takes a little longer because the reader has to load.",
+      "Check the text and fix any small mistakes in the box.",
+      "Press Copy, or download the text as a .txt file."
+    ],
+    "benefits": [
+      "Private: the picture is read on your device and never uploaded.",
+      "Works with photos of pages, screenshots and scans.",
+      "Lets you edit the text before you copy or download it.",
+      "Free, with no sign-up and no watermark."
+    ],
+    "examples": [
+      "Photograph a printed page and copy the text into a document.",
+      "Pull the text out of a screenshot of an error message or a chat.",
+      "Turn a scanned receipt into text you can search."
+    ],
+    "faq": [
+      {
+        "q": "What is OCR?",
+        "a": "OCR stands for optical character recognition. It is software that reads the letters in a picture and turns them into text you can copy and edit."
+      },
+      {
+        "q": "Is my picture uploaded?",
+        "a": "No. The reader runs on your device, and its files are loaded from this site. Your picture is never sent anywhere."
+      },
+      {
+        "q": "Which languages does it read?",
+        "a": "English only for now. Other languages may be added later."
+      },
+      {
+        "q": "How do I get the best result?",
+        "a": "Use a sharp, well-lit, straight-on picture with dark text on a light background. Crop out anything that is not text. Handwriting, curved pages and very small text are read less accurately."
+      },
+      {
+        "q": "Why does the first run take longer?",
+        "a": "The reader is about 15 MB and loads the first time you use it. Your browser then keeps it, so later runs start faster."
+      }
+    ],
+    "related": [
+      "pdf-to-text",
+      "image-cropper",
+      "image-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "status": "published"
+  },
+  {
     "slug": "invoice-generator",
     "name": "Invoice Generator",
     "category": "generators",

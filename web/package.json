@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "sync": "node ../scripts/sync-specs.mjs",
-    "predev": "node ../scripts/copy-pdfjs-assets.mjs && node ../scripts/copy-ffmpeg-assets.mjs",
+    "predev": "node ../scripts/copy-pdfjs-assets.mjs && node ../scripts/copy-ffmpeg-assets.mjs && node ../scripts/copy-ocr-assets.mjs",
     "dev": "next dev",
-    "prebuild": "node ../scripts/copy-pdfjs-assets.mjs && node ../scripts/copy-ffmpeg-assets.mjs",
+    "prebuild": "node ../scripts/copy-pdfjs-assets.mjs && node ../scripts/copy-ffmpeg-assets.mjs && node ../scripts/copy-ocr-assets.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
@@ -17,6 +17,7 @@
   "dependencies": {
     "@ffmpeg/core": "0.12.10",
     "@ffmpeg/ffmpeg": "0.12.15",
+    "@tesseract.js-data/eng": "^1.0.0",
     "libheif-js": "1.23.7",
     "mediabunny": "1.66.8",
     "next": "^16.5.1",
@@ -25,7 +26,8 @@
     "qrcode-generator": "2.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "terser": "5.51.4"
+    "terser": "5.51.4",
+    "tesseract.js": "^7.0.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.0",
