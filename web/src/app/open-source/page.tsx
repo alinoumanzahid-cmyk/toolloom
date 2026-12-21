@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const LIST: { name: string; use: string; licence: string; href: string }[] = [
-  { name: 'FFmpeg (compiled to WebAssembly by ffmpeg.wasm, with x264)', use: 'AVI, WMV, FLV and MPEG converters', licence: 'GNU GPL version 2 or later', href: 'https://github.com/ffmpegwasm/ffmpeg.wasm' },
+  { name: 'FFmpeg (compiled to WebAssembly by ffmpeg.wasm, with x264)', use: 'AVI, WMV, FLV and MPEG converters, MP4 to MP3 and Video Compressor', licence: 'GNU GPL version 2 or later', href: 'https://github.com/ffmpegwasm/ffmpeg.wasm' },
   { name: 'mediabunny', use: 'MOV, MP4, MKV, WebM, 3GP, MTS and GIF converters', licence: 'MPL 2.0', href: 'https://github.com/Vanilagy/mediabunny' },
   { name: 'libheif-js and libheif', use: 'HEIC to JPG', licence: 'LGPL 3.0', href: 'https://github.com/catdad-experiments/libheif-js' },
   { name: 'Tesseract.js, Tesseract OCR and the English model', use: 'Image to Text', licence: 'Apache 2.0', href: 'https://github.com/naptha/tesseract.js' },
@@ -30,7 +30,7 @@ export default function OpenSource() {
         ))}
       </ul>
       <h2>About the video converters that use FFmpeg</h2>
-      <p>The AVI, WMV, FLV and MPEG converters load FFmpeg as a separate WebAssembly program (<code>/ffmpeg/ffmpeg-core.wasm</code>) the first time you use them. It is licensed under the GNU General Public License version 2 or later, because it includes x264, x265 and other GPL parts. We do not modify it. The files are served unchanged from the ffmpeg.wasm project&apos;s <code>@ffmpeg/core</code> package, version 0.12.10. The full licence text is at <a href="/ffmpeg/GPL-2.0.txt">/ffmpeg/GPL-2.0.txt</a>, with a notice at <a href="/ffmpeg/LICENSE.txt">/ffmpeg/LICENSE.txt</a>.</p>
+      <p>The AVI, WMV, FLV and MPEG converters, MP4 to MP3 and the Video Compressor load FFmpeg as a separate WebAssembly program (<code>/ffmpeg/ffmpeg-core.wasm</code>) the first time you use them. It is licensed under the GNU General Public License version 2 or later, because it includes x264, x265 and other GPL parts. We do not modify it. The files are served unchanged from the ffmpeg.wasm project&apos;s <code>@ffmpeg/core</code> package, version 0.12.10. The full licence text is at <a href="/ffmpeg/GPL-2.0.txt">/ffmpeg/GPL-2.0.txt</a>, with a notice at <a href="/ffmpeg/LICENSE.txt">/ffmpeg/LICENSE.txt</a>.</p>
       <p>Corresponding source code for this exact build:</p>
       <ul>
         <li>Build scripts: <a href="https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v0.12.10" rel="noopener noreferrer">ffmpeg.wasm v0.12.10</a></li>
