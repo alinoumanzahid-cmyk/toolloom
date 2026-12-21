@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel.delete": "PDFページ削除",
+    "ariaLabel.extract": "PDFページ抽出",
+    "pageCount.other": "{n}ページ",
+    "modeLegend": "入力したページの扱い",
+    "modeKeep": "これらのページだけを残す",
+    "modeDelete": "これらのページを削除する",
+    "pagesToDelete": "削除するページ",
+    "pages": "ページ",
+    "pagesHint": "例：1, 3-5, 8",
+    "plan.other": "新しいPDFは{n}ページになります：{list}",
+    "plan.typeDelete": "削除するページを入力してください。",
+    "plan.type": "ページを入力してください。",
+    "creating": "作成中…",
+    "create": "PDFを作成",
+    "chooseAnother": "別のPDFを選択",
+    "created.other": "{n}ページのPDFを作成しました。",
+    "error.create": "PDFを作成できませんでした。"
+  }
+}

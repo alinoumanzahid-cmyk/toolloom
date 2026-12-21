@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "重複行の削除",
+    "yourText": "テキスト",
+    "pasteHere": "ここにテキストを貼り付け…",
+    "result": "結果",
+    "resultHere": "ここに結果が表示されます。",
+    "options": "オプション",
+    "ignoreCase": "大文字と小文字を区別しない",
+    "trim": "行の先頭と末尾のスペースを無視する",
+    "removeEmpty": "空行を削除する",
+    "note.other": "{n}行を削除しました。残りは{kept}行です。"
+  }
+}

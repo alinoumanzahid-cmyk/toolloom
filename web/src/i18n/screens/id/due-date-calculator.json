@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "yourDates": "Tanggal Anda",
+    "lmp": "Hari pertama haid terakhir Anda",
+    "cycle": "Rata-rata panjang siklus (hari)",
+    "cycleHint": "Sebagian besar siklus berlangsung 28 hari. Jika siklus Anda lebih panjang atau lebih pendek, masukkan angkanya agar perkiraan lebih baik.",
+    "result": "Hasil",
+    "estimatedDue": "Hari perkiraan lahir (HPL)",
+    "youAreNow": "Usia kehamilan Anda sekarang",
+    "weeksDays.other": "{weeks} minggu {n} hari",
+    "trimester": "Trimester",
+    "trimester.1": "Trimester pertama",
+    "trimester.2": "Trimester kedua",
+    "trimester.3": "Trimester ketiga",
+    "daysToGo": "Sisa hari",
+    "daysPast": "Hari setelah HPL",
+    "conception": "Perkiraan pembuahan",
+    "note": "Hanya sekitar 5% bayi lahir tepat pada HPL. Persalinan normal bisa terjadi antara minggu ke-37 sampai ke-42. Ini hanya perkiraan, bukan saran medis. Bidan atau dokter Anda akan memastikan tanggalnya, sering kali dengan USG.",
+    "prompt": "Pilih hari pertama haid terakhir Anda untuk melihat HPL.",
+    "error.enterLmp": "Masukkan hari pertama haid terakhir Anda.",
+    "error.cycle": "Panjang siklus harus berupa bilangan bulat dari 20 sampai 45 hari.",
+    "error.future": "Tanggal haid terakhir tidak boleh di masa depan.",
+    "error.old": "Tanggal itu lebih dari 300 hari yang lalu. Periksa tahunnya."
+  }
+}

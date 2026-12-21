@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Pilih PDF atau seret ke dalam kotak.",
+    "Tunggu selagi setiap halaman dibaca. Teks muncul di bawah.",
+    "Centang kotaknya jika Anda ingin judul Halaman sebelum setiap halaman.",
+    "Tekan Salin teks, atau Unduh .txt."
+  ],
+  "benefits": [
+    "Berjalan di perangkat Anda, jadi dokumen rahasia tetap privat.",
+    "Menyalin semuanya dengan satu klik atau menyimpan file .txt.",
+    "Judul halaman opsional membuat dokumen panjang mudah diikuti.",
+    "Memberi tahu dengan jelas jika PDF berupa hasil pindai tanpa teks asli."
+  ],
+  "examples": [
+    "Salin kata-kata dari sebuah laporan untuk ditempel ke email atau dokumen.",
+    "Simpan artikel sebagai file .txt untuk dibaca atau dicari.",
+    "Periksa dengan cepat apakah PDF berisi teks asli atau hanya gambar halaman."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa tidak ada teks yang ditemukan?",
+      "a": "PDF tersebut kemungkinan hasil pindai atau foto, jadi katanya berupa gambar. Alat ini hanya membaca teks asli. Untuk hasil pindai dibutuhkan pengenalan karakter optik (OCR)."
+    },
+    {
+      "q": "Apakah tata letaknya dipertahankan?",
+      "a": "Urutan baca dan pemisah baris dipertahankan, tetapi kolom, tabel, atau pemformatan tidak. Hasilnya berupa teks biasa."
+    },
+    {
+      "q": "Apakah alat ini membaca teks di dalam gambar?",
+      "a": "Tidak. Hanya teks yang tersimpan di PDF sebagai teks yang diekstrak."
+    },
+    {
+      "q": "Apakah dokumen saya diunggah?",
+      "a": "Tidak. PDF dibaca di dalam browser Anda dan tidak pernah keluar dari perangkat Anda."
+    },
+    {
+      "q": "Mengapa beberapa kata tampak aneh?",
+      "a": "Sebagian PDF menyimpan teks dengan cara yang tidak lazim, yang bisa menghasilkan spasi hilang atau karakter aneh. Coba salin dari pembaca PDF itu sendiri sebagai pembanding."
+    }
+  ]
+}

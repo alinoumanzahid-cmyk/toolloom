@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Çevirmek istediğiniz tarihi ve saati seçin.",
+    "Saatin hangi saat diliminde olduğunu seçin veya kendi diliminizi kullanmak için düğmeye basın.",
+    "Dünyadaki şehirlerin yerel saatini görmek için tabloyu okuyun.",
+    "Gün sütununa bakın: tarihin ertesi veya önceki güne denk geldiğini gösterir."
+  ],
+  "benefits": [
+    "Los Angeles’tan Auckland’a kadar her kıtadaki büyük şehirleri kapsar.",
+    "Seçtiğiniz tarih için yaz saati uygulamasını, ABD, Avrupa ve Avustralya’da farklı haftalara düşen değişiklikler dahil, doğru işler.",
+    "Her şehrin UTC’den farkını gösterir ve tarih değiştiğinde belirtir.",
+    "Gizli ve anlık: tarayıcınızın yerleşik saat dilimi verilerini kullanır, hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "15 Aralık 2026’da New York’ta saat 9:00, Karaçi’de 19:00’dur.",
+    "Temmuzda New York, Londra’nın 5 saat gerisindedir; ama Mart başında yalnızca 4 saat olabilir, çünkü ABD ve Birleşik Krallık saatlerini farklı tarihlerde değiştirir."
+  ],
+  "faq": [
+    {
+      "q": "Yaz saati uygulaması sonucu nasıl etkiler?",
+      "a": "Hesaplayıcı seçtiğiniz tarihte geçerli kuralları kullanır; bu yüzden aynı şehir için bir yaz tarihi ve bir kış tarihi farklı sonuçlar verebilir."
+    },
+    {
+      "q": "Var olmayan veya iki kez yaşanan saatler ne olur?",
+      "a": "Saatler ileri alındığında bir saat atlanır, geri alındığında bir saat tekrarlanır. Bu saatler için hesaplayıcı en yakın geçerli ana gider; bu yüzden saat değişimi çevresindeki önemli saatleri iki kez kontrol edin."
+    },
+    {
+      "q": "UTC ne demek?",
+      "a": "UTC, Eş Güdümlü Evrensel Zaman’dır; saat dilimlerinin ölçüldüğü küresel referanstır. UTC+5, UTC’den beş saat ileri demektir."
+    },
+    {
+      "q": "Kendi saat dilimimi kullanabilir miyim?",
+      "a": "Evet. Cihazınızın ayarlı olduğu saat dilimini kullanmak için düğmeye basın."
+    },
+    {
+      "q": "Hangi şehirler var?",
+      "a": "Dünyadaki saat dilimlerinin çoğunu kapsayan büyük şehirlerden bir seçki. Sizinki yoksa aynı saat dilimindeki bir şehri seçin."
+    },
+    {
+      "q": "Verilerim saklanıyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

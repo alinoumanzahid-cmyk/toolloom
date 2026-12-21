@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Introduce el valor inicial de la inversión.",
+    "Introduce el valor final y el número de años entre ambos.",
+    "Lee la tasa de crecimiento anual compuesta y el crecimiento total."
+  ],
+  "benefits": [
+    "Convierte una ganancia total en una tasa anual que puedes comparar.",
+    "Muestra el crecimiento total y una comprobación de que la tasa reproduce tu valor final.",
+    "Acepta años parciales, como 2.5.",
+    "Gratis, sin enviar nada a ninguna parte."
+  ],
+  "examples": [
+    "10,000 que crecen hasta 15,000 en 3 años dan una TCAC (CAGR) del 14.47%.",
+    "1,000 que se duplican a 2,000 en 5 años dan una TCAC del 14.87%.",
+    "10,000 que crecen hasta 18,000 en 5 años equivalen a cerca del 12.47% al año."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué significa CAGR?",
+      "a": "Son las siglas en inglés de tasa de crecimiento anual compuesta (TCAC). Es la tasa constante por año que llevaría un valor de donde empezó a donde terminó, sumando crecimiento sobre crecimiento cada año."
+    },
+    {
+      "q": "¿Cuál es la fórmula?",
+      "a": "CAGR = (valor final ÷ valor inicial) elevado a uno entre el número de años, menos uno."
+    },
+    {
+      "q": "¿El CAGR es lo mismo que el rendimiento promedio?",
+      "a": "No. Un promedio de rendimientos anuales ignora la capitalización y puede verse más alto. El CAGR es lo que realmente ganaste por año, suavizado."
+    },
+    {
+      "q": "¿Predice rendimientos futuros?",
+      "a": "No. Las inversiones reales suben y bajan de un año a otro. El CAGR solo describe el camino pasado entre dos puntos."
+    }
+  ]
+}

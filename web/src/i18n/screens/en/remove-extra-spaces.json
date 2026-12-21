@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "label": "Remove extra spaces",
+    "yourText": "Your text",
+    "pasteHere": "Paste your text here…",
+    "result": "Result",
+    "resultHere": "The result appears here.",
+    "cleanUp": "Clean-up",
+    "collapse": "Replace repeated spaces and tabs with one space",
+    "trimLines": "Remove spaces at the start and end of each line",
+    "fixSpecial": "Fix odd spaces (no-break and zero-width)",
+    "limitBlank": "Reduce several blank lines to one",
+    "note.one": "{n} character removed.",
+    "note.other": "{n} characters removed."
+  }
+}

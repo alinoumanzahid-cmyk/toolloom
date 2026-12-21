@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "Masukan Anda",
+    "result": "Hasil",
+    "resultPlaceholder": "Hasil muncul di sini.",
+    "common.copy": "Salin",
+    "common.copied": "Tersalin",
+    "common.clear": "Bersihkan",
+    "url.label": "Encoder dan decoder URL",
+    "url.placeholderEncode": "Ketik atau tempel teks atau URL untuk di-encode…",
+    "url.placeholderDecode": "Tempel URL atau teks yang sudah di-encode untuk di-decode…",
+    "url.mode": "Mode",
+    "url.encode": "Encode",
+    "url.decode": "Decode",
+    "url.scopeComponent": "Seluruh nilai (juga meng-encode / ? & = dan #)",
+    "url.scopeFull": "URL lengkap (/ ? & = dan # tetap apa adanya)",
+    "options": "Opsi",
+    "url.plus": "Anggap + sebagai spasi (data formulir)"
+  }
+}

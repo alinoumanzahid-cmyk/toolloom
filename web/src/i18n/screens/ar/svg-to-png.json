@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "محوّل SVG إلى PNG",
+    "chooseFile": "اختر ملف SVG",
+    "pasteCode": "أو الصق كود SVG",
+    "format": "الصيغة",
+    "size": "الحجم",
+    "background": "الخلفية",
+    "bg.transparent": "شفافة",
+    "bg.white": "بيضاء",
+    "bg.black": "سوداء",
+    "sizeInfo": "ستكون الصورة بحجم {width} × {height} بكسل (حجم ملف SVG هو {svgWidth} × {svgHeight}).",
+    "error.tooLarge": "هذا الحجم كبير جدًا. اختر حجمًا أصغر.",
+    "error.fileTooBig": "{name}: أكبر من 5 MB.",
+    "error.drawFailed": "تعذر رسم ملف SVG هذا. تأكد من أن الكود كامل وصالح.",
+    "error.notSvg": "لا يبدو هذا كود SVG. يجب أن يبدأ بـ <svg.",
+    "preview": "معاينة",
+    "previewAlt": "ملف SVG الخاص بك",
+    "converting": "جارٍ التحويل…",
+    "downloadFormat": "تنزيل {format}",
+    "privacy": "يُرسم ملف SVG على جهازك ولا يُرفع أبدًا. لا تُنفَّذ السكربتات داخل ملف SVG. ({size})"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "Convertisseur de nombre en lettres",
+    "style": "Style",
+    "tab.number": "Nombre",
+    "tab.money": "Argent (pour les chèques)",
+    "field.number": "Nombre",
+    "field.amount": "Montant",
+    "field.currency": "Devise",
+    "british": "Style britannique (« one hundred and twenty »)",
+    "error.typeNumber": "Saisissez un nombre pour le voir en lettres.",
+    "error.digitsOnly": "Utilisez uniquement des chiffres, avec un signe moins et un séparateur décimal facultatifs.",
+    "error.limit": "Cet outil va jusqu'à 999 quadrillions (18 chiffres).",
+    "error.decimals15": "Utilisez au maximum 15 chiffres après la virgule.",
+    "error.typeAmount": "Saisissez un montant pour le voir en lettres.",
+    "error.amountFormat": "Utilisez des chiffres avec au plus deux décimales, sans signe moins."
+  }
+}

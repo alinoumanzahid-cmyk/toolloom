@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Elige un PDF o arrástralo al cuadro.",
+    "Elige el estilo del número, por ejemplo 1, Página 1 o Página 1 de 10, y dónde va en la página.",
+    "Define el tamaño del texto, el primer número y la página en la que empezar. Usa 2 para dejar la portada sin número.",
+    "Pulsa Añadir números y descargar."
+  ],
+  "benefits": [
+    "Seis posiciones: abajo o arriba, a la izquierda, al centro o a la derecha.",
+    "Omite una portada y empieza en cualquier número.",
+    "Deja intactos las páginas, el texto y los enlaces originales.",
+    "Funciona en tu dispositivo, así que los documentos privados siguen siendo privados."
+  ],
+  "examples": [
+    "Numera un informe de 12 páginas como \"Página 1 de 12\" abajo al centro.",
+    "Deja la portada sin número y empieza a numerar con 1 en la página 2.",
+    "Pon números simples en la esquina superior derecha de un folleto impreso."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo saltarme la primera página?",
+      "a": "Sí. Pon Empezar en la página en 2. La página 1 queda sin número y la numeración comienza con el primer número que elijas."
+    },
+    {
+      "q": "¿La numeración puede empezar en un número distinto de 1?",
+      "a": "Sí. Pon Primer número en cualquier número entero, por ejemplo 5 si el PDF continúa otro documento."
+    },
+    {
+      "q": "¿Cambiará el resto de mi PDF?",
+      "a": "No. Los números se añaden encima de cada página. El texto, las imágenes y los enlaces originales quedan como estaban."
+    },
+    {
+      "q": "¿Puedo poner números solo en algunas páginas?",
+      "a": "Puedes elegir dónde empieza la numeración. Para terminar antes, divide primero el PDF con el Divisor de PDF."
+    },
+    {
+      "q": "¿Funciona con PDF protegidos con contraseña?",
+      "a": "No. Quita primero la contraseña y luego añade los números."
+    }
+  ]
+}

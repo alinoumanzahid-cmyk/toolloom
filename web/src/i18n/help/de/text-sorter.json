@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre Liste ein, ein Eintrag pro Zeile.",
+    "Wählen Sie, wie sortiert werden soll und ob aufsteigend oder absteigend.",
+    "Aktivieren Sie bei Bedarf Leere Zeilen entfernen oder Groß-/Kleinschreibung beachten.",
+    "Lesen Sie das Ergebnis ab und drücken Sie Kopieren."
+  ],
+  "benefits": [
+    "Sortiert von A bis Z oder von Z bis A.",
+    "Die natürliche Reihenfolge stellt item2 vor item10.",
+    "Sortiert Zahlen nach Wert und Zeilen nach Länge.",
+    "Kann Zeilen zufällig mischen."
+  ],
+  "examples": [
+    "Das Sortieren von banana, Apple, cherry ergibt Apple, banana, cherry.",
+    "Die natürliche Reihenfolge sortiert item1, item2, item10 richtig, während einfaches A bis Z item10 nach vorn stellt."
+  ],
+  "faq": [
+    {
+      "q": "Was ist die natürliche Reihenfolge?",
+      "a": "Zahlen innerhalb von Text werden als Zahlen verglichen, item2 kommt also vor item10. Die einfache alphabetische Reihenfolge vergleicht Buchstabe für Buchstabe und stellt item10 nach vorn."
+    },
+    {
+      "q": "Wie funktioniert das Sortieren nach Zahl?",
+      "a": "Zeilen, die Zahlen sind, werden nach Wert sortiert, auch Dezimalzahlen und negative Zahlen. Kommas werden ignoriert, 1,000 zählt also als 1000. Zeilen, die keine Zahlen sind, kommen in ihrer ursprünglichen Reihenfolge ans Ende."
+    },
+    {
+      "q": "Wird bei der Sortierung zwischen Groß- und Kleinschreibung unterschieden?",
+      "a": "Standardmäßig nicht, Apple und banana werden also zusammen sortiert. Aktivieren Sie Groß-/Kleinschreibung beachten, um Großbuchstaben nach vorn zu stellen."
+    },
+    {
+      "q": "Wie zufällig ist das Mischen?",
+      "a": "Es nutzt die sicheren Zufallszahlen Ihres Browsers, jede Reihenfolge ist also gleich wahrscheinlich."
+    },
+    {
+      "q": "Wird mein Text hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

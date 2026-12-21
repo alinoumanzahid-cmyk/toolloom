@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "日付、時刻、タイムゾーン",
+    "field.date": "日付",
+    "field.time": "時刻",
+    "field.timeZone": "タイムゾーン",
+    "yourDevice": "{tz}（お使いのデバイス）",
+    "useMine": "自分のタイムゾーンを使う",
+    "useNow": "現在の時刻を使う",
+    "error.invalid": "有効な日付と時刻を入力してください。",
+    "result.title": "世界各地の同じ瞬間",
+    "col.city": "都市",
+    "col.time": "時刻",
+    "col.date": "日付",
+    "col.offset": "時差",
+    "dayDiff": "（{diff}日）"
+  }
+}

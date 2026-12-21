@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "PDF-Seiten neu anordnen",
+    "count": "{n} von {count} Seiten behalten",
+    "reverse": "Reihenfolge umkehren",
+    "pageAlt": "Seite {p}",
+    "pageLabel": "Seite {p}",
+    "moveEarlier": "Seite {p} nach vorn verschieben",
+    "moveLater": "Seite {p} nach hinten verschieben",
+    "removePage": "Seite {p} entfernen",
+    "saving": "Wird gespeichert…",
+    "save": "Neue PDF speichern",
+    "chooseAnother": "Andere PDF auswählen",
+    "error.saveFailed": "Die PDF konnte nicht gespeichert werden.",
+    "result.one": "Eine PDF mit {n} Seite wurde gespeichert.",
+    "result.other": "Eine PDF mit {n} Seiten wurde gespeichert."
+  }
+}

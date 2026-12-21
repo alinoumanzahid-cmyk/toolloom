@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "آپ کا ایونٹ",
+    "eventName": "ایونٹ کا نام",
+    "optional": "اختیاری",
+    "dateTime": "تاریخ اور وقت",
+    "error.invalid": "براہ کرم درست تاریخ اور وقت درج کریں۔",
+    "timeLeft": "باقی وقت",
+    "heading.untilNamed": "{name} میں باقی وقت",
+    "heading.untilDefault": "آپ کے ایونٹ میں باقی وقت",
+    "heading.sinceNamed": "{name} کو گزرا ہوا وقت",
+    "heading.sinceDefault": "آپ کے ایونٹ کو گزرا ہوا وقت",
+    "unit.days": "دن",
+    "unit.hours": "گھنٹے",
+    "unit.minutes": "منٹ",
+    "unit.seconds": "سیکنڈ",
+    "note.timeZone": "آپ کے آلے کے مقامی ٹائم زون میں۔",
+    "empty": "الٹی گنتی شروع کرنے کے لیے تاریخ اور وقت منتخب کریں۔"
+  }
+}

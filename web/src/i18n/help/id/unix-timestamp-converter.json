@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Untuk membaca timestamp, tempel ke kotak pertama. Alat ini mendeteksi detik atau milidetik.",
+    "Lihat tanggalnya dalam UTC (ISO 8601), dalam zona waktu Anda, dan sebagai waktu relatif seperti 3 jam lalu.",
+    "Untuk membuat timestamp, pilih tanggal dan waktu lalu tentukan apakah itu UTC atau zona waktu Anda sendiri.",
+    "Salin nilai detik atau milidetik dari hasilnya."
+  ],
+  "benefits": [
+    "Mendeteksi detik dan milidetik secara otomatis.",
+    "Menampilkan UTC, waktu lokal, dan waktu relatif berdampingan.",
+    "Menampilkan waktu Unix saat ini, diperbarui setiap detik.",
+    "Berjalan di browser Anda, jadi tidak ada yang diunggah."
+  ],
+  "examples": [
+    "1700000000 adalah 14 November 2023, 22:13:20 UTC.",
+    "1700000000000 adalah saat yang sama, dalam milidetik.",
+    "0 adalah 1 Januari 1970, 00:00:00 UTC, awal waktu Unix."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu timestamp Unix?",
+      "a": "Timestamp Unix adalah jumlah detik yang telah berlalu sejak 1 Januari 1970 pukul 00:00:00 UTC, yang dikenal sebagai epoch Unix. Ini memberi satu angka untuk suatu saat yang sama di mana pun."
+    },
+    {
+      "q": "Bagaimana membedakan detik dari milidetik?",
+      "a": "Timestamp saat ini dalam detik berjumlah 10 digit dan dalam milidetik 13 digit. Alat ini menganggap nilai 100 miliar atau lebih sebagai milidetik."
+    },
+    {
+      "q": "Apakah timestamp punya zona waktu?",
+      "a": "Tidak. Timestamp selalu UTC. Zona waktu hanya berpengaruh saat ditampilkan sebagai tanggal, yang dilakukan alat ini untuk UTC dan zona waktu Anda sendiri."
+    },
+    {
+      "q": "Bisakah menangani tanggal sebelum 1970?",
+      "a": "Bisa. Timestamp negatif adalah tanggal sebelum epoch. Misalnya, -86400 adalah 31 Desember 1969."
+    },
+    {
+      "q": "Apa itu masalah Tahun 2038?",
+      "a": "Sistem yang menyimpan timestamp dalam angka 32-bit bertanda akan kehabisan ruang pada 19 Januari 2038. Sebagian besar sistem modern memakai 64 bit, yang cukup untuk miliaran tahun."
+    }
+  ]
+}

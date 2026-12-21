@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "label": "Find and replace",
+    "yourText": "Your text",
+    "pasteHere": "Paste your text here…",
+    "result": "Result",
+    "resultHere": "The result appears here.",
+    "find": "Find",
+    "replaceWith": "Replace with",
+    "options": "Options",
+    "matchCase": "Match case",
+    "wholeWord": "Whole words only",
+    "regex": "Regular expression",
+    "note.one": "{n} replacement made.",
+    "note.other": "{n} replacements made.",
+    "error.tooLong": "The text is too long. Use 2 million characters or fewer.",
+    "error.badRegex": "This is not a valid regular expression."
+  }
+}

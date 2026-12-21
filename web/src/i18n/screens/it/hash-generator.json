@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "Generatore di hash",
+    "ariaMode": "Che cosa calcolare",
+    "tabText": "Testo",
+    "tabFile": "File",
+    "textLabel": "Testo da cui calcolare l'hash",
+    "fileLabel": "Scegli un file",
+    "error.read": "Impossibile leggere questo file.",
+    "error.tooBig": "{name}: supera i 500 MB.",
+    "compareLabel": "Confronta con un hash che ti hanno dato",
+    "comparePlaceholder": "Incolla un hash da verificare",
+    "matchYes": "Corrisponde all'hash {name}.",
+    "matchNo": "Non corrisponde a nessuno degli hash qui sopra.",
+    "privacy": "L'hash viene calcolato nel tuo browser. Nulla di ciò che scrivi o scegli viene caricato."
+  }
+}

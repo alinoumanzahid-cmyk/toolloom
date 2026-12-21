@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Elige la fecha y la hora que quieres convertir.",
+    "Elige la zona horaria en que está, o pulsa el botón para usar la tuya.",
+    "Lee la tabla para ver la hora local en ciudades de todo el mundo.",
+    "Revisa la columna de fecha: muestra cuándo la fecha es el día siguiente o el anterior."
+  ],
+  "benefits": [
+    "Cubre las principales ciudades de todos los continentes, de Los Ángeles a Auckland.",
+    "Maneja correctamente el horario de verano para la fecha que elijas, incluidos los cambios en semanas distintas en EE. UU., Europa y Australia.",
+    "Muestra la diferencia de cada ciudad con UTC y avisa cuando cambia la fecha.",
+    "Privado e instantáneo: usa los datos de zonas horarias integrados en tu navegador y no se sube nada."
+  ],
+  "examples": [
+    "Las 9:00 en Nueva York el 15 de diciembre de 2026 son las 19:00 en Karachi.",
+    "En julio, Nueva York va 5 horas por detrás de Londres, pero a principios de marzo puede ir solo 4, porque EE. UU. y el Reino Unido cambian la hora en fechas distintas."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo afecta el horario de verano al resultado?",
+      "a": "La calculadora usa las reglas vigentes en la fecha que elijas, así que una fecha de verano y una de invierno de la misma ciudad pueden dar resultados distintos."
+    },
+    {
+      "q": "¿Qué pasa con las horas que no existen o que ocurren dos veces?",
+      "a": "Cuando los relojes se adelantan se salta una hora, y cuando se atrasan una hora se repite. Para esas horas la calculadora elige el momento válido más cercano, así que revisa bien las horas importantes cerca de un cambio de reloj."
+    },
+    {
+      "q": "¿Qué significa UTC?",
+      "a": "UTC es el Tiempo Universal Coordinado, la referencia global a partir de la cual se miden las zonas horarias. UTC+5 significa cinco horas por delante de UTC."
+    },
+    {
+      "q": "¿Puedo usar mi propia zona horaria?",
+      "a": "Sí. Pulsa el botón para usar la zona horaria configurada en tu dispositivo."
+    },
+    {
+      "q": "¿Qué ciudades se incluyen?",
+      "a": "Una selección de ciudades importantes que cubre la mayoría de las zonas horarias del mundo. Si la tuya no aparece, elige una ciudad de la misma zona horaria."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

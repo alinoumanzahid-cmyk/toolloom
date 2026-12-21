@@ -1,0 +1,11 @@
+{
+  "strings": {
+    "roman.aria": "رومن اعداد کنورٹر",
+    "roman.field": "عدد یا رومن عدد",
+    "roman.toRoman": "رومن اعداد میں",
+    "roman.toNumber": "عدد کی صورت میں",
+    "roman.error.empty": "1 سے 3999 تک کا عدد یا XIV جیسا رومن عدد لکھیں۔",
+    "roman.error.range": "یہاں رومن اعداد 1 سے 3999 تک چلتے ہیں۔",
+    "roman.error.invalid": "یہ درست رومن عدد نہیں ہے۔ معیاری صورت میں I، V، X، L، C، D اور M استعمال کریں، جیسے XIV۔"
+  }
+}

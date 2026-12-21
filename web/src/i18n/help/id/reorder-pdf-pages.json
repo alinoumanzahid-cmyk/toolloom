@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Pilih PDF. Gambar kecil halamannya muncul.",
+    "Pakai tanda panah di bawah halaman untuk memindahkannya lebih awal atau lebih akhir. Pakai tanda silang untuk menghapusnya.",
+    "Tekan Balik urutan untuk membalik seluruh dokumen, atau Atur ulang untuk mulai lagi.",
+    "Tekan Simpan PDF baru."
+  ],
+  "benefits": [
+    "Pratinjau halaman memudahkan menemukan halaman yang tepat.",
+    "Pindahkan, hapus, dan balik urutan di satu tempat.",
+    "File asli tidak pernah diubah. Anda mendapat PDF baru.",
+    "Semuanya berjalan di perangkat Anda."
+  ],
+  "examples": [
+    "Pindahkan halaman terakhir ke depan untuk dijadikan sampul.",
+    "Balik dokumen hasil pindai yang dimasukkan terbalik.",
+    "Hapus halaman kosong dan tukar dua halaman sekaligus."
+  ],
+  "faq": [
+    {
+      "q": "Bisakah saya mengatur ulang halaman tanpa mengunggah PDF?",
+      "a": "Bisa. Halaman ditampilkan dan diatur ulang di browser Anda, dan PDF baru dibuat di perangkat Anda."
+    },
+    {
+      "q": "Berapa banyak halaman yang bisa ditangani?",
+      "a": "Pratinjau ditampilkan untuk PDF hingga 60 halaman. File yang lebih panjang tetap berfungsi, tetapi kotaknya menampilkan nomor halaman, bukan gambar."
+    },
+    {
+      "q": "Bisakah saya juga menghapus halaman di sini?",
+      "a": "Bisa. Tekan tanda silang di bawah halaman. Untuk menghapus banyak halaman berdasarkan nomor, Pengambil Halaman PDF lebih cepat."
+    },
+    {
+      "q": "Apakah kualitasnya berubah?",
+      "a": "Tidak. Halaman disalin apa adanya, jadi teks tetap tajam dan bisa dicari."
+    },
+    {
+      "q": "Mengapa PDF saya tidak terbuka?",
+      "a": "PDF mungkin rusak atau dilindungi kata sandi. File yang dilindungi kata sandi harus dibuka kuncinya terlebih dahulu."
+    }
+  ]
+}

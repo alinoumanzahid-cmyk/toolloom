@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "你的输入",
+    "result": "结果",
+    "resultPlaceholder": "结果会显示在这里。",
+    "common.copy": "复制",
+    "common.copied": "已复制",
+    "common.clear": "清除",
+    "url.label": "URL 编码和解码",
+    "url.placeholderEncode": "输入或粘贴要编码的文本或 URL…",
+    "url.placeholderDecode": "粘贴要解码的已编码 URL 或文本…",
+    "url.mode": "模式",
+    "url.encode": "编码",
+    "url.decode": "解码",
+    "url.scopeComponent": "整个值（同时编码 / ? & = 和 #）",
+    "url.scopeFull": "完整 URL（保留 / ? & = 和 # 不变）",
+    "options": "选项",
+    "url.plus": "将 + 视为空格（表单数据）"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.enter": "Enter a number or fraction.",
+    "error.zeroBottom": "A fraction cannot have 0 on the bottom.",
+    "error.digits": "Use at most 9 digits after the decimal point.",
+    "error.divZero": "You cannot divide by zero.",
+    "error.tooLarge": "The numbers are too large for this calculator.",
+    "error.first": "First number: {error}",
+    "error.second": "Second number: {error}",
+    "fractions.title": "Your fractions",
+    "answer.title": "Answer",
+    "first": "First number",
+    "operation": "Operation",
+    "second": "Second number",
+    "hint": "Write 3/4, a mixed number like 1 1/2, a whole number or a decimal like 0.75.",
+    "fraction": "Fraction",
+    "mixed": "Mixed number",
+    "decimal": "Decimal"
+  }
+}

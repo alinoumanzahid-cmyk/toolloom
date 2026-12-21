@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "error.distance": "0より大きい距離を入力してください。",
+    "error.time": "0より大きい時間を入力してください。",
+    "error.max": "距離は1,000以下で入力してください。",
+    "race.5k": "5K",
+    "race.10k": "10K",
+    "race.half": "ハーフマラソン",
+    "race.marathon": "フルマラソン",
+    "run.title": "ランニングの内容",
+    "unit.aria": "距離の単位",
+    "unit.km": "キロメートル",
+    "unit.mi": "マイル",
+    "distance": "距離（{unit}）",
+    "hours": "時間",
+    "minutes": "分",
+    "seconds": "秒",
+    "quick.aria": "よく使う距離",
+    "pace.title": "ペースと速度",
+    "perKm": "1kmあたり",
+    "perMile": "1マイルあたりのペース",
+    "speed": "速度",
+    "speed.value": "{kmh} km/h（{mph} mph）",
+    "estimates": "他の距離での予想タイム",
+    "note": "予想タイムにはリーゲルの公式を使っています。距離が伸びるとペースが少し落ちる前提です。あくまで目安で、長い距離に向けたトレーニングを積んでいることが条件です。"
+  }
+}

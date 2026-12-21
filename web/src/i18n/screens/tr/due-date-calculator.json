@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "yourDates": "Tarihleriniz",
+    "lmp": "Son adet döneminizin ilk günü",
+    "cycle": "Ortalama döngü uzunluğu (gün)",
+    "cycleHint": "Çoğu döngü 28 gündür. Sizinki daha uzun veya kısaysa, daha iyi bir tahmin için onu girin.",
+    "result": "Sonuç",
+    "estimatedDue": "Tahmini doğum tarihi",
+    "youAreNow": "Şu an",
+    "weeksDays.one": "{weeks} hafta {n} gün",
+    "weeksDays.other": "{weeks} hafta {n} gün",
+    "trimester": "Trimester",
+    "trimester.1": "Birinci trimester",
+    "trimester.2": "İkinci trimester",
+    "trimester.3": "Üçüncü trimester",
+    "daysToGo": "Kalan gün",
+    "daysPast": "Doğum tarihinden geçen gün",
+    "conception": "Tahmini gebe kalma tarihi",
+    "note": "Bebeklerin yalnızca yaklaşık %5’i tahmini doğum tarihinde doğar. Normal bir doğum 37 ile 42. haftalar arasında gerçekleşebilir. Bu bir tahmindir, tıbbi tavsiye değildir. Tarihinizi ebeniz veya doktorunuz, çoğu zaman bir ultrasonla, netleştirir.",
+    "prompt": "Doğum tarihinizi görmek için son adet döneminizin ilk gününü seçin.",
+    "error.enterLmp": "Son adet döneminizin ilk gününü girin.",
+    "error.cycle": "Döngü uzunluğu 20 ile 45 gün arasında bir tam sayı olmalıdır.",
+    "error.future": "Son adet tarihiniz gelecekte olamaz.",
+    "error.old": "Bu tarih 300 günden daha eski. Yılı kontrol edin."
+  }
+}

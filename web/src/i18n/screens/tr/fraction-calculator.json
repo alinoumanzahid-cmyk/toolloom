@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.enter": "Bir sayı veya kesir girin.",
+    "error.zeroBottom": "Bir kesrin paydası 0 olamaz.",
+    "error.digits": "Ondalık virgülden sonra en fazla 9 basamak kullanın.",
+    "error.divZero": "Sıfıra bölemezsiniz.",
+    "error.tooLarge": "Sayılar bu hesaplayıcı için çok büyük.",
+    "error.first": "Birinci sayı: {error}",
+    "error.second": "İkinci sayı: {error}",
+    "fractions.title": "Kesirleriniz",
+    "answer.title": "Sonuç",
+    "first": "Birinci sayı",
+    "operation": "İşlem",
+    "second": "İkinci sayı",
+    "hint": "3/4, 1 1/2 gibi bir tam sayılı kesir, bir tam sayı veya 0,75 gibi bir ondalık sayı yazın.",
+    "fraction": "Kesir",
+    "mixed": "Tam sayılı kesir",
+    "decimal": "Ondalık"
+  }
+}

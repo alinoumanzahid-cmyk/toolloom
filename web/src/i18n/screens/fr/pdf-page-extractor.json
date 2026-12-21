@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaLabel.delete": "Suppression de pages PDF",
+    "ariaLabel.extract": "Extraction de pages PDF",
+    "pageCount.one": "{n} page",
+    "pageCount.other": "{n} pages",
+    "modeLegend": "Que faire des pages que vous saisissez",
+    "modeKeep": "Garder uniquement ces pages",
+    "modeDelete": "Supprimer ces pages",
+    "pagesToDelete": "Pages à supprimer",
+    "pages": "Pages",
+    "pagesHint": "par exemple 1, 3-5, 8",
+    "plan.one": "Le nouveau PDF aura {n} page : {list}",
+    "plan.other": "Le nouveau PDF aura {n} pages : {list}",
+    "plan.typeDelete": "Saisissez les pages à supprimer.",
+    "plan.type": "Saisissez les pages.",
+    "creating": "Création…",
+    "create": "Créer le PDF",
+    "chooseAnother": "Choisir un autre PDF",
+    "created.one": "PDF de {n} page créé.",
+    "created.other": "PDF de {n} pages créé.",
+    "error.create": "Le PDF n'a pas pu être créé."
+  }
+}

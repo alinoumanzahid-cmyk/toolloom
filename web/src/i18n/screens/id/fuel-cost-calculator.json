@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "Jarak harus di atas nol.",
+    "error.economy": "Konsumsi bahan bakar harus di atas nol.",
+    "error.price": "Harga bahan bakar tidak boleh negatif.",
+    "tripDetails": "Detail perjalanan",
+    "distance": "Jarak",
+    "distanceUnit": "Satuan jarak",
+    "unit.km": "Kilometer",
+    "unit.mi": "Mil",
+    "economy": "Konsumsi bahan bakar",
+    "economyUnit": "Satuan konsumsi",
+    "eff.l100": "Liter per 100 km",
+    "eff.kml": "Kilometer per liter",
+    "eff.mpgus": "Mil per galon AS",
+    "eff.mpguk": "Mil per galon Inggris",
+    "price": "Harga bahan bakar",
+    "priceUnit": "Satuan harga",
+    "priceUnit.l": "Per liter",
+    "priceUnit.usgal": "Per galon AS",
+    "priceUnit.ukgal": "Per galon Inggris",
+    "tripCost": "Biaya perjalanan",
+    "fuelNeeded": "Bahan bakar yang dibutuhkan",
+    "litres": "{n} liter",
+    "totalCost": "Total biaya",
+    "costPerKm": "Biaya per kilometer",
+    "costPerMile": "Biaya per mil",
+    "enterAll": "Masukkan jarak, konsumsi bahan bakar, dan harga bahan bakar.",
+    "note": "Hanya perkiraan. Pemakaian bahan bakar sebenarnya berbeda menurut kecepatan, lalu lintas, dan beban."
+  }
+}

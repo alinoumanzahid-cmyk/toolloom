@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "Ваш ввод",
+    "result": "Результат",
+    "resultPlaceholder": "Здесь появится результат.",
+    "common.copy": "Копировать",
+    "common.copied": "Скопировано",
+    "common.clear": "Очистить",
+    "url.label": "Кодирование и декодирование URL",
+    "url.placeholderEncode": "Введите или вставьте текст или URL для кодирования…",
+    "url.placeholderDecode": "Вставьте закодированный URL или текст для декодирования…",
+    "url.mode": "Режим",
+    "url.encode": "Кодировать",
+    "url.decode": "Декодировать",
+    "url.scopeComponent": "Всё значение (кодирует также / ? & = и #)",
+    "url.scopeFull": "Полный URL (символы / ? & = и # остаются как есть)",
+    "options": "Параметры",
+    "url.plus": "Считать + пробелом (данные форм)"
+  }
+}

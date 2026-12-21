@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Um einen Zeitstempel zu lesen, fügen Sie ihn in das erste Feld ein. Das Tool erkennt Sekunden oder Millisekunden.",
+    "Sehen Sie das Datum in UTC (ISO 8601), in Ihrer Zeitzone und als relative Zeit wie vor 3 Stunden.",
+    "Um einen Zeitstempel zu erzeugen, wählen Sie Datum und Uhrzeit und geben an, ob es UTC oder Ihre eigene Zeitzone ist.",
+    "Kopieren Sie den Wert in Sekunden oder Millisekunden aus dem Ergebnis."
+  ],
+  "benefits": [
+    "Erkennt Sekunden und Millisekunden von selbst.",
+    "Zeigt UTC, Ortszeit und relative Zeit nebeneinander.",
+    "Zeigt die aktuelle Unix-Zeit, die sich jede Sekunde aktualisiert.",
+    "Läuft in Ihrem Browser, es wird also nichts hochgeladen."
+  ],
+  "examples": [
+    "1700000000 ist der 14. November 2023, 22:13:20 UTC.",
+    "1700000000000 ist derselbe Moment in Millisekunden.",
+    "0 ist der 1. Januar 1970, 00:00:00 UTC, der Beginn der Unix-Zeit."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ein Unix-Zeitstempel?",
+      "a": "Es ist die Anzahl der Sekunden, die seit dem 1. Januar 1970 um 00:00:00 UTC vergangen sind, bekannt als Unix-Epoche. Er liefert für einen Zeitpunkt eine einzige Zahl, die überall gleich ist."
+    },
+    {
+      "q": "Wie unterscheide ich Sekunden von Millisekunden?",
+      "a": "Aktuelle Zeitstempel haben in Sekunden 10 Stellen und in Millisekunden 13. Dieses Tool behandelt Werte ab 100 Milliarden als Millisekunden."
+    },
+    {
+      "q": "Hat ein Zeitstempel eine Zeitzone?",
+      "a": "Nein. Ein Zeitstempel ist immer UTC. Zeitzonen spielen nur eine Rolle, wenn Sie ihn als Datum anzeigen, was dieses Tool für UTC und für Ihre eigene Zeitzone tut."
+    },
+    {
+      "q": "Kann es Daten vor 1970 verarbeiten?",
+      "a": "Ja. Negative Zeitstempel sind Daten vor der Epoche. Zum Beispiel ist -86400 der 31. Dezember 1969."
+    },
+    {
+      "q": "Was ist das Jahr-2038-Problem?",
+      "a": "Systeme, die den Zeitstempel in einer vorzeichenbehafteten 32-Bit-Zahl speichern, laufen am 19. Januar 2038 über. Die meisten modernen Systeme nutzen 64 Bit, was für Milliarden von Jahren reicht."
+    }
+  ]
+}

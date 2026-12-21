@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre PDF hinzu.",
+    "Geben Sie die zu löschenden Seiten ein, zum Beispiel 1, 3-5.",
+    "Prüfen Sie die Zusammenfassung der Seiten, die übrig bleiben.",
+    "Drücken Sie PDF erstellen, um die kürzere Datei herunterzuladen."
+  ],
+  "benefits": [
+    "Entfernen Sie leere Seiten, Deckblätter oder Seiten mit privaten Angaben.",
+    "Zeigt genau, welche Seiten übrig bleiben, bevor Sie herunterladen.",
+    "Verhindert, dass Sie alle Seiten löschen.",
+    "Privat: Ihre PDF verlässt Ihr Gerät nie."
+  ],
+  "examples": [
+    "Löschen Sie Seite 1 eines Berichts mit 10 Seiten, um das Deckblatt zu entfernen und die Seiten 2 bis 10 zu behalten.",
+    "Geben Sie 2, 5-7 ein, um vier Seiten zu entfernen und den Rest in der Reihenfolge zu behalten."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich die gelöschten Seiten zurückbekommen?",
+      "a": "Ihre Originaldatei wird nie verändert, Sie haben sie also noch. Die neue PDF ist ein separater Download."
+    },
+    {
+      "q": "Kann ich Bereiche eingeben?",
+      "a": "Ja. Verwenden Sie Kommas und Bindestriche, etwa 1, 3-5, 9."
+    },
+    {
+      "q": "Ist der Text gelöschter Seiten wirklich weg?",
+      "a": "Ja. Nur die Seiten, die übrig bleiben, werden in die neue PDF kopiert."
+    },
+    {
+      "q": "Bleiben Links und Lesezeichen erhalten?",
+      "a": "Seiteninhalt und sichtbare Links auf den verbleibenden Seiten bleiben erhalten. Lesezeichen (die Gliederung) werden nicht kopiert."
+    },
+    {
+      "q": "Wird meine PDF hochgeladen?",
+      "a": "Nein. Sie wird in Ihrem Browser geändert und nie an einen Server gesendet."
+    },
+    {
+      "q": "Was ist mit passwortgeschützten PDFs?",
+      "a": "Sie können hier nicht geändert werden. Entfernen Sie zuerst das Passwort."
+    }
+  ]
+}

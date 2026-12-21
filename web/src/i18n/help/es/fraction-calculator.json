@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Escribe el primer número, por ejemplo 1 1/2, 3/4 o 0.75.",
+    "Elige suma, resta, multiplicación o división.",
+    "Escribe el segundo número.",
+    "Lee la respuesta como fracción simplificada, como número mixto y como decimal."
+  ],
+  "benefits": [
+    "Entiende fracciones, números mixtos, números enteros y decimales.",
+    "Siempre simplifica la respuesta.",
+    "Muestra también el número mixto y el decimal.",
+    "Explica con claridad cuando algo no se puede hacer, como dividir entre cero."
+  ],
+  "examples": [
+    "1/2 + 1/3 = 5/6.",
+    "1 1/2 + 2 1/4 = 15/4, que es el número mixto 3 3/4 o 3.75.",
+    "1/2 ÷ 1/4 = 2."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo sumo fracciones con distinto denominador?",
+      "a": "Reescríbelas con un denominador común, suma los numeradores y luego simplifica. La calculadora lo hace por ti."
+    },
+    {
+      "q": "¿Cómo escribo un número mixto?",
+      "a": "Escribe el número entero, un espacio y luego la fracción: 2 1/4. Un número mixto negativo empieza con un signo menos: -2 1/4."
+    },
+    {
+      "q": "¿Cómo divido entre una fracción?",
+      "a": "Voltea la segunda fracción y multiplica. Así, 1/2 ÷ 1/4 es 1/2 × 4/1, que es 2."
+    },
+    {
+      "q": "¿Qué pasa si los números son muy grandes?",
+      "a": "La calculadora trabaja con números enteros de hasta unos nueve mil billones y te avisa cuando un resultado es demasiado grande."
+    }
+  ]
+}

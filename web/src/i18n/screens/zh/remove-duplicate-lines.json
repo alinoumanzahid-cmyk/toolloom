@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "删除重复行",
+    "yourText": "你的文本",
+    "pasteHere": "在这里粘贴文本…",
+    "result": "结果",
+    "resultHere": "结果会显示在这里。",
+    "options": "选项",
+    "ignoreCase": "忽略大小写",
+    "trim": "忽略行首和行尾的空格",
+    "removeEmpty": "删除空行",
+    "note.other": "已删除 {n} 行，剩余 {kept} 行。"
+  }
+}

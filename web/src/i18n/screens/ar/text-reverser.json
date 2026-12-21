@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "yourText": "نصك",
+    "pasteHere": "الصق نصك هنا…",
+    "result": "النتيجة",
+    "resultHere": "تظهر النتيجة هنا.",
+    "label": "عاكس النصوص",
+    "whatToReverse": "ما المراد عكسه",
+    "mode.characters": "عكس المحارف",
+    "mode.words": "عكس ترتيب الكلمات",
+    "mode.letters": "عكس حروف كل كلمة",
+    "mode.lines": "عكس ترتيب الأسطر"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wählen Sie Zahl oder Geld für einen Scheckbetrag.",
+    "Geben Sie die Zahl oder den Betrag ein. Kommas sind in Ordnung.",
+    "Wählen Sie bei Geld die Währung. Aktivieren Sie den britischen Stil, wenn Sie das Wort „and“ möchten, wie in one hundred and twenty.",
+    "Drücken Sie Kopieren, um die Worte zu verwenden."
+  ],
+  "benefits": [
+    "Verarbeitet Zahlen bis 999 Billiarden.",
+    "Scheckmodus mit Dollar, Pfund oder Euro und den Cent oder Pence.",
+    "Amerikanische und britische Schreibweise (die Worte erscheinen auf Englisch).",
+    "Kostenlos und privat."
+  ],
+  "examples": [
+    "1234 ist one thousand two hundred thirty-four, und im britischen Stil one thousand two hundred and thirty-four.",
+    "1234.56 als amerikanischer Scheckbetrag ist one thousand two hundred thirty-four dollars and fifty-six cents.",
+    "3.14 ist three point one four."
+  ],
+  "faq": [
+    {
+      "q": "Wie schreibe ich einen Betrag auf einen Scheck?",
+      "a": "Schreiben Sie den Betrag in Worten auf die lange Zeile und in Ziffern in das Kästchen. Nutzen Sie hier den Modus Geld, um die Worte zu erhalten, zum Beispiel one hundred dollars and fifty cents."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen amerikanischem und britischem Stil?",
+      "a": "Britisches Englisch fügt nach Hundertern „and“ ein, wie in one hundred and five. Amerikanisches Englisch lässt es meist weg, wie in one hundred five."
+    },
+    {
+      "q": "Wie werden Dezimalstellen gelesen?",
+      "a": "Im Modus Zahl wird jede Ziffer nach dem Punkt einzeln gelesen, 3.14 ist also three point one four."
+    },
+    {
+      "q": "Wie große Zahlen kann ich verwenden?",
+      "a": "Bis zu 18 Ziffern, das sind 999 Billiarden."
+    }
+  ]
+}

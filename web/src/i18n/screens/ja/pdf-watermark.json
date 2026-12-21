@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "toolLabel": "PDF透かしツール",
+    "color.grey": "グレー",
+    "color.red": "赤",
+    "color.blue": "青",
+    "color.black": "黒",
+    "angle.diagonal": "斜め",
+    "angle.straight": "水平",
+    "angle.diagonalReverse": "斜め（逆向き）",
+    "error.empty": "透かしのテキストを入力してください。",
+    "error.tooLong": "透かしのテキストは60文字以内にしてください。",
+    "error.badChar": "「{c}」は描画できません。西ヨーロッパの言語の文字、数字、句読点を使用してください。",
+    "error.failed": "透かしを追加できませんでした。",
+    "pageCount.other": "{n}ページ",
+    "result.other": "{n}ページに透かしを追加しました。",
+    "plan.all.other": "全{n}ページに透かしを追加します。",
+    "plan.some.other": "{n}ページに透かしを追加します。",
+    "text": "透かしのテキスト",
+    "size": "文字サイズ：{value}",
+    "sizeValue": "{n} pt",
+    "sizeAria": "文字サイズ",
+    "opacity": "濃さ：{value}",
+    "opacityAria": "濃さ",
+    "direction": "向き",
+    "colour": "色",
+    "pages": "ページ",
+    "pagesHint": "空欄ですべてのページ",
+    "add": "透かしを追加してダウンロード",
+    "adding": "追加中…",
+    "another": "別のPDFを選択"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Elige Texto para escribir o pegar algo, o Archivo para elegir un archivo de tu dispositivo.",
+    "Lee los cuatro hashes. Se actualizan mientras escribes.",
+    "Para comprobar una descarga, pega en el cuadro de comparación la suma de verificación que te dio el editor.",
+    "Pulsa Copiar junto a cualquier hash para usarlo."
+  ],
+  "benefits": [
+    "Calcula el hash de archivos de hasta 500 MB sin subirlos.",
+    "Muestra cuatro algoritmos a la vez.",
+    "Compara con una suma de verificación e indica qué algoritmo coincidió.",
+    "Usa la criptografía integrada de tu navegador, así que no hay que cargar nada extra."
+  ],
+  "examples": [
+    "El hash SHA-256 del texto abc empieza con ba7816bf y tiene 64 caracteres.",
+    "Calcula el hash de un instalador que descargaste y compáralo con el SHA-256 de la página del proveedor para confirmar que no fue modificado.",
+    "Un texto vacío da un hash SHA-256 que empieza con e3b0c442."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es un hash?",
+      "a": "Un hash es una huella de longitud fija de unos datos. La misma entrada siempre da el mismo hash, y un cambio de un solo carácter da uno completamente distinto."
+    },
+    {
+      "q": "¿Por qué no se incluye MD5?",
+      "a": "MD5 está roto para usos de seguridad y no está disponible en la criptografía integrada de los navegadores. Hoy lo habitual es SHA-256."
+    },
+    {
+      "q": "¿Se puede convertir un hash de nuevo en el texto original?",
+      "a": "No. Un hash es de un solo sentido. Las entradas cortas o comunes se pueden adivinar probando muchas opciones, así que no uses un hash simple para guardar contraseñas."
+    },
+    {
+      "q": "¿Cómo compruebo un archivo descargado?",
+      "a": "Calcula aquí el hash del archivo y compara el resultado con la suma de verificación de la página del editor. Si coinciden, el archivo es el que publicaron."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Saisissez un nombre de 1 à 3999, ou un chiffre romain comme XIV.",
+    "La valeur convertie s'affiche aussitôt en dessous.",
+    "Appuyez sur Copier pour l'utiliser."
+  ],
+  "benefits": [
+    "Convertit dans les deux sens sans choisir de mode.",
+    "Vérifie qu'un chiffre romain est écrit sous la forme standard.",
+    "Commence avec l'année en cours comme exemple.",
+    "Gratuit et privé."
+  ],
+  "examples": [
+    "2026 s'écrit MMXXVI.",
+    "MCMXCIV vaut 1994.",
+    "49 s'écrit XLIX, soit 40 (XL) plus 9 (IX)."
+  ],
+  "faq": [
+    {
+      "q": "Comment fonctionnent les chiffres romains ?",
+      "a": "I vaut 1, V vaut 5, X vaut 10, L vaut 50, C vaut 100, D vaut 500 et M vaut 1000. Un symbole plus petit placé avant un plus grand se soustrait : IV vaut 4 et IX vaut 9."
+    },
+    {
+      "q": "Pourquoi 4000 n'est-il pas accepté ?",
+      "a": "Le système standard n'a aucun symbole unique au-dessus de M : les nombres vont donc de 1 à 3999."
+    },
+    {
+      "q": "Pourquoi IIII ou VX sont-ils refusés ?",
+      "a": "La forme standard écrit 4 sous la forme IV, et V ne peut jamais être soustrait. Seule la forme standard est acceptée pour que le résultat soit sans ambiguïté. Certains cadrans d'horloge utilisent bien IIII."
+    },
+    {
+      "q": "Existe-t-il un chiffre romain pour zéro ?",
+      "a": "Non. Les Romains n'avaient pas de symbole pour zéro."
+    }
+  ]
+}

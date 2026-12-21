@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Arraste suas imagens AVIF para a página ou toque em Escolher imagens AVIF.",
+  "Escolha JPG ou PNG. Para JPG você pode definir a qualidade.",
+  "Aguarde um instante enquanto cada imagem é convertida no seu dispositivo.",
+  "Baixe um arquivo ou todos em um ZIP."
+ ],
+ "benefits": [
+  "Funciona no seu dispositivo, então suas fotos continuam privadas.",
+  "Converte várias imagens de uma vez.",
+  "Escolha JPG para arquivos pequenos ou PNG para gráficos nítidos.",
+  "Grátis, sem cadastro e sem marca d'água."
+ ],
+ "examples": [
+  "Uma foto AVIF de 90 KB vira um JPG que abre em qualquer editor ou aplicativo.",
+  "Escolha PNG para uma captura de tela ou logotipo salvo como AVIF.",
+  "Converta dez imagens AVIF de uma vez e baixe todas em um único ZIP."
+ ],
+ "faq": [
+  {
+   "q": "Por que converter AVIF em JPG?",
+   "a": "O AVIF gera arquivos pequenos, mas alguns aplicativos, impressoras e sites mais antigos não conseguem abri-lo. JPG e PNG funcionam em quase todo lugar."
+  },
+  {
+   "q": "A qualidade vai piorar?",
+   "a": "O JPG é um formato com perdas, então uma quantidade muito pequena de detalhe se perde. Com 90% de qualidade a diferença costuma ser invisível. O PNG mantém todos os pixels, mas gera arquivos maiores."
+  },
+  {
+   "q": "Por que meu navegador diz que não consegue ler a imagem?",
+   "a": "Seu navegador precisa ter suporte a AVIF. Todas as versões atuais do Chrome, Edge, Firefox e Safari têm. Atualize um navegador mais antigo e tente de novo."
+  },
+  {
+   "q": "Existe limite de tamanho de arquivo?",
+   "a": "Cada arquivo pode ter até 50 MB."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "numbers.title": "Angka Anda",
+    "numbers.label": "Angka, dipisahkan koma, spasi, atau baris baru",
+    "results.title": "Hasil",
+    "mean": "Rata-rata (mean)",
+    "median": "Median",
+    "mode": "Modus",
+    "range": "Rentang",
+    "countSum": "Jumlah data dan total",
+    "sdPop": "Simpangan baku (populasi)",
+    "sdSample": "Simpangan baku (sampel)",
+    "variance": "Varians (populasi / sampel)",
+    "mode.none": "Tidak ada (tidak ada angka yang berulang)",
+    "sd.needTwo": "Perlu minimal 2 angka",
+    "range.fromTo": "{min} sampai {max}",
+    "countSum.value": "{count} angka, total {sum}",
+    "results.empty": "Masukkan beberapa angka untuk melihat hasilnya.",
+    "error.empty": "Ketik atau tempel beberapa angka."
+  }
+}

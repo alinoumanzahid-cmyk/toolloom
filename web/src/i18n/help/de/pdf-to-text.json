@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Wählen Sie eine PDF aus oder ziehen Sie sie auf das Feld.",
+    "Warten Sie, während jede Seite gelesen wird. Der Text erscheint darunter.",
+    "Aktivieren Sie das Kästchen, wenn Sie vor jeder Seite eine Seitenüberschrift möchten.",
+    "Drücken Sie Text kopieren oder .txt herunterladen."
+  ],
+  "benefits": [
+    "Arbeitet auf Ihrem Gerät, vertrauliche Dokumente bleiben also privat.",
+    "Kopiert alles mit einem Klick oder speichert eine .txt-Datei.",
+    "Optionale Seitenüberschriften erleichtern den Überblick bei langen Dokumenten.",
+    "Sagt Ihnen klar, wenn eine PDF ein Scan ohne echten Text ist."
+  ],
+  "examples": [
+    "Kopieren Sie die Wörter aus einem Bericht, um sie in eine E-Mail oder ein Dokument einzufügen.",
+    "Speichern Sie einen Artikel als .txt-Datei zum Lesen oder Durchsuchen.",
+    "Prüfen Sie schnell, ob eine PDF echten Text enthält oder nur Bilder von Seiten."
+  ],
+  "faq": [
+    {
+      "q": "Warum wurde kein Text gefunden?",
+      "a": "Die PDF ist wahrscheinlich ein Scan oder ein Foto, deshalb sind die Wörter Bilder. Dieses Tool liest nur echten Text. Für Scans ist Texterkennung (OCR) nötig."
+    },
+    {
+      "q": "Bleibt das Layout erhalten?",
+      "a": "Es behält die Lesereihenfolge und die Zeilenumbrüche, aber keine Spalten, Tabellen oder Formatierungen. Das Ergebnis ist reiner Text."
+    },
+    {
+      "q": "Liest es Text in Bildern?",
+      "a": "Nein. Nur Text, der in der PDF als Text gespeichert ist, wird extrahiert."
+    },
+    {
+      "q": "Wird mein Dokument hochgeladen?",
+      "a": "Nein. Die PDF wird in Ihrem Browser gelesen und verlässt Ihr Gerät nie."
+    },
+    {
+      "q": "Warum sehen manche Wörter seltsam aus?",
+      "a": "Manche PDFs speichern Text auf ungewöhnliche Weise, was zu fehlenden Leerzeichen oder merkwürdigen Zeichen führen kann. Versuchen Sie zur Kontrolle, direkt im PDF-Reader zu kopieren."
+    }
+  ]
+}

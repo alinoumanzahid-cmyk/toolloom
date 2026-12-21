@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Wählen Sie, was Sie wissen: Kosten und Aufschlag, Kosten und Preis oder Preis und gewünschte Marge.",
+    "Geben Sie die beiden Zahlen ein.",
+    "Lesen Sie Verkaufspreis, Kosten, Gewinn, Aufschlag und Marge ab."
+  ],
+  "benefits": [
+    "Zeigt Aufschlag und Marge nebeneinander, damit sie nie verwechselt werden.",
+    "Funktioniert vorwärts und rückwärts.",
+    "Nützlich für Ladenpreise, Wiederverkauf und Angebote für Aufträge.",
+    "Kostenlos und privat, in jeder Währung."
+  ],
+  "examples": [
+    "Bei Kosten von 50 und 40 % Aufschlag ergibt sich ein Verkaufspreis von 70, ein Gewinn von 20 und eine Marge von 28,57 %.",
+    "Einkauf für 80 und Verkauf für 100 sind 25 % Aufschlag und 20 % Marge.",
+    "Um bei einem Preis von 100 eine Marge von 30 % zu halten, darf das Produkt höchstens 70 kosten."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Aufschlag und Marge?",
+      "a": "Der Aufschlag ist der Gewinn in Prozent der Kosten. Die Marge ist der Gewinn in Prozent des Verkaufspreises. Derselbe Verkauf hat eine niedrigere Marge als Aufschlag, ein Aufschlag von 25 % ist also nur eine Marge von 20 %."
+    },
+    {
+      "q": "Wie berechne ich einen Verkaufspreis aus dem Aufschlag?",
+      "a": "Multiplizieren Sie die Kosten mit eins plus dem Aufschlag. Bei Kosten von 50 und 40 % Aufschlag ist 50 × 1,4 = 70."
+    },
+    {
+      "q": "Was sollte ich zum Festlegen von Preisen nutzen?",
+      "a": "Viele Geschäfte nennen den Aufschlag, weil er von den bekannten Kosten ausgeht. Die Marge ist das, was von jedem Verkauf übrig bleibt, und damit das bessere Maß dafür, wie viel von Ihren Einnahmen Sie behalten."
+    },
+    {
+      "q": "Sind Steuern, Gebühren oder Versand enthalten?",
+      "a": "Nein. Addieren Sie diese Kosten zum Kostenwert, wenn sie im Gewinn berücksichtigt werden sollen."
+    }
+  ]
+}

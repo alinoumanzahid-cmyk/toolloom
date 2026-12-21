@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih Teks untuk mengetik atau menempel sesuatu, atau File untuk memilih file dari perangkat Anda.",
+    "Lihat keempat hash. Hash diperbarui saat Anda mengetik.",
+    "Untuk memeriksa unduhan, tempel checksum dari penerbit ke kotak perbandingan.",
+    "Tekan Salin di samping hash mana pun untuk memakainya."
+  ],
+  "benefits": [
+    "Meng-hash file hingga 500 MB tanpa mengunggahnya.",
+    "Menampilkan empat algoritma sekaligus.",
+    "Membandingkan dengan checksum dan memberi tahu algoritma mana yang cocok.",
+    "Memakai kriptografi bawaan browser Anda, jadi tidak ada yang perlu dimuat tambahan."
+  ],
+  "examples": [
+    "Hash SHA-256 dari teks abc diawali ba7816bf dan panjangnya 64 karakter.",
+    "Hash installer yang Anda unduh lalu bandingkan dengan SHA-256 di halaman vendor untuk memastikan file tidak diubah.",
+    "Teks kosong menghasilkan hash SHA-256 yang diawali e3b0c442."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu hash?",
+      "a": "Hash adalah sidik jari dengan panjang tetap dari suatu data. Masukan yang sama selalu menghasilkan hash yang sama, dan perubahan satu karakter saja menghasilkan hash yang sama sekali berbeda."
+    },
+    {
+      "q": "Mengapa MD5 tidak disertakan?",
+      "a": "MD5 sudah tidak aman untuk keperluan keamanan dan tidak tersedia di kriptografi bawaan browser. SHA-256 adalah pilihan yang umum saat ini."
+    },
+    {
+      "q": "Bisakah hash dikembalikan menjadi teks asli?",
+      "a": "Tidak. Hash bersifat satu arah. Masukan yang pendek atau umum bisa ditebak dengan mencoba banyak kemungkinan, jadi jangan pakai hash biasa untuk menyimpan kata sandi."
+    },
+    {
+      "q": "Bagaimana cara memeriksa file yang diunduh?",
+      "a": "Hash file di sini, lalu bandingkan hasilnya dengan checksum di halaman penerbit. Jika cocok, file tersebut adalah yang mereka terbitkan."
+    }
+  ]
+}

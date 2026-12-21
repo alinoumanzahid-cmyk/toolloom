@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Cole sua lista, um item por linha.",
+  "Escolha como ordenar e se a ordem é crescente ou decrescente.",
+  "Marque Remover linhas vazias ou Diferenciar maiúsculas de minúsculas se precisar.",
+  "Veja o resultado e toque em Copiar."
+ ],
+ "benefits": [
+  "Ordena de A a Z ou de Z a A.",
+  "A ordem natural põe item2 antes de item10.",
+  "Ordena números pelo valor e linhas pelo tamanho.",
+  "Pode embaralhar as linhas ao acaso."
+ ],
+ "examples": [
+  "Ordenar banana, Abacate, cereja dá Abacate, banana, cereja.",
+  "A ordem natural ordena item1, item2, item10 corretamente, onde o A a Z simples põe item10 primeiro."
+ ],
+ "faq": [
+  {
+   "q": "O que é ordem natural?",
+   "a": "Os números dentro do texto são comparados como números, então item2 vem antes de item10. A ordem alfabética simples compara letra por letra e põe item10 primeiro."
+  },
+  {
+   "q": "Como funciona a ordenação por número?",
+   "a": "As linhas que são números são ordenadas pelo valor, inclusive decimais e negativos. As vírgulas são ignoradas, então 1,000 conta como 1000. As linhas que não são números vão para o fim na ordem original."
+  },
+  {
+   "q": "A ordenação diferencia maiúsculas de minúsculas?",
+   "a": "Não por padrão, então Abacate e banana ficam juntos. Marque Diferenciar maiúsculas de minúsculas para pôr as letras maiúsculas primeiro."
+  },
+  {
+   "q": "Como o embaralhamento é aleatório?",
+   "a": "Usa os números aleatórios seguros do seu navegador, então todas as ordens são igualmente prováveis."
+  },
+  {
+   "q": "Meu texto é enviado?",
+   "a": "Não. Tudo acontece no seu navegador."
+  }
+ ]
+}

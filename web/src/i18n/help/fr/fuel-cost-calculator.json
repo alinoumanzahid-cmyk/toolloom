@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez la distance et choisissez les miles ou les kilomètres.",
+    "Saisissez votre consommation et choisissez son unité : L/100 km, km par litre, MPG US ou MPG UK.",
+    "Saisissez le prix du carburant et choisissez par litre, par gallon US ou par gallon UK.",
+    "Lisez le carburant nécessaire, le coût total et le coût par mile ou par kilomètre."
+  ],
+  "benefits": [
+    "Gère toutes les unités de consommation courantes, y compris les MPG US et UK, qui ne sont pas identiques.",
+    "Mélangez librement les unités, par exemple des kilomètres parcourus avec un prix au gallon.",
+    "Affiche le coût par mile ou par kilomètre, pratique pour comparer des voitures ou partager les frais.",
+    "Privé et instantané : rien ne quitte votre navigateur."
+  ],
+  "examples": [
+    "300 km à 7,5 L/100 km demandent 22,5 litres, ce qui coûte 33,75 à 1,50 le litre.",
+    "Un gallon UK est plus grand qu'un gallon US : 40 MPG UK valent donc environ 33,3 MPG US."
+  ],
+  "faq": [
+    {
+      "q": "Comment calculer le coût en carburant d'un trajet ?",
+      "a": "Calculez le carburant utilisé à partir de la distance et de la consommation, puis multipliez par le prix. À 7,5 L/100 km, 300 km consomment 300 x 7,5 / 100 = 22,5 litres."
+    },
+    {
+      "q": "Quelle est la différence entre les MPG US et UK ?",
+      "a": "Un gallon UK (impérial) est environ 20 % plus grand qu'un gallon US : la même voiture affiche donc un chiffre de MPG UK plus élevé. Choisissez l'unité indiquée par votre voiture."
+    },
+    {
+      "q": "Comment convertir des MPG en L/100 km ?",
+      "a": "Divisez 235,21 par les MPG US, ou 282,48 par les MPG UK. Par exemple, 30 MPG US valent environ 7,84 L/100 km."
+    },
+    {
+      "q": "L'estimation est-elle exacte ?",
+      "a": "C'est une estimation. La consommation réelle varie selon la vitesse, la circulation, la météo, la charge et le style de conduite."
+    },
+    {
+      "q": "Puis-je l'utiliser pour un aller-retour ?",
+      "a": "Oui. Saisissez la distance totale aller et retour."
+    },
+    {
+      "q": "Mes données sont-elles enregistrées ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

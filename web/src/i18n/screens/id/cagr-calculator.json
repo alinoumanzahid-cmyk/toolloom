@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "Nilai awal harus lebih dari 0.",
+    "error.end": "Nilai akhir tidak boleh negatif.",
+    "error.years": "Jumlah tahun harus lebih dari 0.",
+    "error.all": "Masukkan ketiga angka.",
+    "investment.title": "Investasi Anda",
+    "startValue": "Nilai awal",
+    "endValue": "Nilai akhir",
+    "years": "Jumlah tahun",
+    "growth.title": "Tingkat pertumbuhan",
+    "rate.title": "Tingkat pertumbuhan tahunan majemuk",
+    "totalGrowth": "Total pertumbuhan",
+    "gain": "Keuntungan",
+    "check": "Pengecekan: nilai awal dengan tingkat tersebut",
+    "empty": "Masukkan angka Anda.",
+    "note": "CAGR adalah tingkat tahunan yang stabil yang membawa nilai awal ke nilai akhir. Imbal hasil sebenarnya naik turun. Angka ini tidak memprediksi masa depan."
+  }
+}

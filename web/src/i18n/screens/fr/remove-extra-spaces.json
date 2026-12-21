@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "label": "Supprimer les espaces en trop",
+    "yourText": "Votre texte",
+    "pasteHere": "Collez votre texte ici…",
+    "result": "Résultat",
+    "resultHere": "Le résultat s'affiche ici.",
+    "cleanUp": "Nettoyage",
+    "collapse": "Remplacer les espaces et tabulations répétés par une seule espace",
+    "trimLines": "Supprimer les espaces au début et à la fin de chaque ligne",
+    "fixSpecial": "Corriger les espaces inhabituelles (insécables et de largeur nulle)",
+    "limitBlank": "Réduire plusieurs lignes vides à une seule",
+    "note.one": "{n} caractère supprimé.",
+    "note.other": "{n} caractères supprimés."
+  }
+}

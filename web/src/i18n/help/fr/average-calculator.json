@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Saisissez ou collez vos nombres, séparés par des virgules, des espaces ou des retours à la ligne.",
+    "Lisez tout de suite la moyenne, la médiane, le mode et l'étendue.",
+    "Descendez pour voir l'écart type et la variance, pour une population entière et pour un échantillon."
+  ],
+  "benefits": [
+    "Affiche toutes les statistiques courantes au même endroit.",
+    "Accepte les nombres collés depuis un tableur, un par ligne.",
+    "Donne l'écart type de la population et celui de l'échantillon.",
+    "Gère jusqu'à 10 000 nombres et ne les envoie nulle part."
+  ],
+  "examples": [
+    "Pour 12, 15, 15, 18, 22, 30, la moyenne est 18,666667, la médiane 16,5 et le mode 15.",
+    "Les nombres 1, 2, 3, 4, 5 ont une étendue de 4 et un écart type d'échantillon de 1,581139.",
+    "Pour 1, 1, 2, 2, 3, il y a deux modes, 1 et 2."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre moyenne, médiane et mode ?",
+      "a": "La moyenne est la somme divisée par le nombre de valeurs. La médiane est le nombre du milieu une fois les valeurs triées. Le mode est le nombre qui apparaît le plus souvent."
+    },
+    {
+      "q": "Que se passe-t-il si aucun nombre ne se répète ?",
+      "a": "Il n'y a alors pas de mode, et la calculatrice l'indique. Si plusieurs nombres sont à égalité pour la plus grande fréquence, ils sont tous affichés."
+    },
+    {
+      "q": "Quel écart type dois-je utiliser ?",
+      "a": "Utilisez celui de la population quand vos nombres forment tout le groupe qui vous intéresse. Utilisez celui de l'échantillon quand ils proviennent d'un groupe plus grand. Ce dernier divise par le nombre de valeurs moins un."
+    },
+    {
+      "q": "Comment trouve-t-on la médiane avec un nombre pair de valeurs ?",
+      "a": "C'est la moyenne des deux nombres du milieu une fois la liste triée."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "Fecha, hora y zona",
+    "field.date": "Fecha",
+    "field.time": "Hora",
+    "field.timeZone": "Zona horaria",
+    "yourDevice": "{tz} (tu dispositivo)",
+    "useMine": "Usar mi zona horaria",
+    "useNow": "Usar la hora actual",
+    "error.invalid": "Introduce una fecha y una hora válidas.",
+    "result.title": "El mismo momento en el mundo",
+    "col.city": "Ciudad",
+    "col.time": "Hora",
+    "col.date": "Fecha",
+    "col.offset": "Diferencia",
+    "dayDiff": " ({diff} día)"
+  }
+}

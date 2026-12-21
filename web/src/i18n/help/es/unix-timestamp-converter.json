@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Para leer un timestamp, pégalo en el primer cuadro. La herramienta detecta si son segundos o milisegundos.",
+    "Mira la fecha en UTC (ISO 8601), en tu zona horaria y como tiempo relativo, por ejemplo hace 3 horas.",
+    "Para crear un timestamp, elige una fecha y una hora e indica si son UTC o de tu zona horaria.",
+    "Copia el valor en segundos o milisegundos del resultado."
+  ],
+  "benefits": [
+    "Detecta por sí sola segundos y milisegundos.",
+    "Muestra UTC, hora local y tiempo relativo lado a lado.",
+    "Muestra la hora Unix actual, que se actualiza cada segundo.",
+    "Funciona en tu navegador, así que no se sube nada."
+  ],
+  "examples": [
+    "1700000000 es el 14 de noviembre de 2023, 22:13:20 UTC.",
+    "1700000000000 es el mismo momento, en milisegundos.",
+    "0 es el 1 de enero de 1970, 00:00:00 UTC, el inicio de la hora Unix."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es un timestamp Unix?",
+      "a": "Es el número de segundos transcurridos desde el 1 de enero de 1970 a las 00:00:00 UTC, conocido como la época Unix. Da un solo número para un momento en el tiempo que es el mismo en todas partes."
+    },
+    {
+      "q": "¿Cómo distingo segundos de milisegundos?",
+      "a": "Los timestamps actuales en segundos tienen 10 dígitos y en milisegundos tienen 13. Esta herramienta trata los valores de 100 mil millones o más como milisegundos."
+    },
+    {
+      "q": "¿Tiene zona horaria un timestamp?",
+      "a": "No. Un timestamp siempre es UTC. Las zonas horarias solo importan al mostrarlo como fecha, algo que esta herramienta hace en UTC y en tu propia zona horaria."
+    },
+    {
+      "q": "¿Admite fechas anteriores a 1970?",
+      "a": "Sí. Los timestamps negativos son fechas anteriores a la época. Por ejemplo, -86400 es el 31 de diciembre de 1969."
+    },
+    {
+      "q": "¿Qué es el problema del año 2038?",
+      "a": "Los sistemas que guardan el timestamp en un número de 32 bits con signo se quedan sin margen el 19 de enero de 2038. La mayoría de los sistemas modernos usa 64 bits, que duran miles de millones de años."
+    }
+  ]
+}

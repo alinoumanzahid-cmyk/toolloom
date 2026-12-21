@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "原価",
+    "markupPct": "マークアップ率（%）",
+    "sellingPrice": "販売価格",
+    "marginWant": "希望する利益率（%）",
+    "error.marginUnder": "利益率は100%未満にしてください。",
+    "error.markupAbove": "マークアップ率は-100%より大きくしてください。",
+    "error.priceMore": "販売価格は0より大きくしてください。",
+    "error.costMore": "原価は0より大きくしてください。",
+    "error.both": "2つの数値を入力してください。",
+    "know.title": "わかっている項目",
+    "know.aria": "求めたい項目",
+    "tab.markup": "原価とマークアップ率",
+    "tab.price": "原価と販売価格",
+    "tab.margin": "販売価格と利益率",
+    "result.title": "結果",
+    "profit": "利益",
+    "markupDef": "マークアップ率（原価に対する利益）",
+    "marginDef": "利益率（販売価格に対する利益）",
+    "note": "マークアップ率は利益を原価で割った値、利益率は利益を販売価格で割った値です。そのため利益率は常にマークアップ率より低くなります。"
+  }
+}

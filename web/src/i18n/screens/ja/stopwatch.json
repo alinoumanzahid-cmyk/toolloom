@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "label": "ストップウォッチ",
+    "stop": "停止",
+    "resume": "再開",
+    "start": "スタート",
+    "lap": "ラップ",
+    "lapTime": "ラップタイム",
+    "total": "合計",
+    "fastest": "（最速）",
+    "slowest": "（最遅）"
+  }
+}

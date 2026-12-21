@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Scegli un PDF. Compaiono le miniature delle sue pagine.",
+    "Usa le frecce sotto una pagina per spostarla prima o dopo. Usa la croce per rimuoverla.",
+    "Premi Inverti l'ordine per capovolgere l'intero documento, oppure Ripristina per ricominciare.",
+    "Premi Salva il nuovo PDF."
+  ],
+  "benefits": [
+    "Le anteprime delle pagine rendono facile trovare quella giusta.",
+    "Sposta, rimuovi e inverti tutto in un unico posto.",
+    "Il file originale non viene mai modificato. Ottieni un nuovo PDF.",
+    "Tutto avviene sul tuo dispositivo."
+  ],
+  "examples": [
+    "Sposta l'ultima pagina all'inizio per farne la copertina.",
+    "Inverti un documento scansionato che è stato inserito al contrario.",
+    "Rimuovi una pagina bianca e scambia due pagine in un colpo solo."
+  ],
+  "faq": [
+    {
+      "q": "Posso riordinare le pagine senza caricare il mio PDF?",
+      "a": "Sì. Le pagine vengono mostrate e riordinate nel tuo browser e il nuovo PDF viene creato sul tuo dispositivo."
+    },
+    {
+      "q": "Quante pagine può gestire?",
+      "a": "Le anteprime vengono mostrate per PDF fino a 60 pagine. I file più lunghi funzionano comunque, ma i riquadri mostrano i numeri di pagina invece delle immagini."
+    },
+    {
+      "q": "Posso eliminare pagine anche qui?",
+      "a": "Sì. Premi la croce sotto una pagina. Per rimuovere molte pagine per numero è più veloce lo strumento Estrai pagine dal PDF."
+    },
+    {
+      "q": "La qualità cambia?",
+      "a": "No. Le pagine vengono copiate così come sono, quindi il testo resta nitido e ricercabile."
+    },
+    {
+      "q": "Perché il mio PDF non si apre?",
+      "a": "Potrebbe essere danneggiato o protetto da password. I file protetti da password vanno prima sbloccati."
+    }
+  ]
+}

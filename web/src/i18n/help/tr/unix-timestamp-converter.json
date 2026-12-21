@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Bir zaman damgasını okumak için ilk kutuya yapıştırın. Araç saniye mi milisaniye mi olduğunu algılar.",
+    "Tarihi UTC (ISO 8601) olarak, saat diliminizde ve “3 saat önce” gibi göreli bir zaman olarak görün.",
+    "Zaman damgası oluşturmak için bir tarih ve saat seçin ve bunun UTC mi yoksa kendi saat diliminiz mi olduğunu belirtin.",
+    "Sonuçtan saniye veya milisaniye değerini kopyalayın."
+  ],
+  "benefits": [
+    "Saniye ve milisaniyeyi kendiliğinden algılar.",
+    "UTC, yerel saat ve göreli zamanı yan yana gösterir.",
+    "Her saniye güncellenen geçerli Unix zamanını gösterir.",
+    "Tarayıcınızda çalışır, yani hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "1700000000, 14 Kasım 2023, 22:13:20 UTC’dir.",
+    "1700000000000 aynı andır, milisaniye cinsinden.",
+    "0, 1 Ocak 1970, 00:00:00 UTC’dir; Unix zamanının başlangıcı."
+  ],
+  "faq": [
+    {
+      "q": "Unix zaman damgası nedir?",
+      "a": "1 Ocak 1970 saat 00:00:00 UTC’den (Unix epoch) bu yana geçen saniye sayısıdır. Zamanda bir anı her yerde aynı olan tek bir sayıyla verir."
+    },
+    {
+      "q": "Saniyeyi milisaniyeden nasıl ayırırım?",
+      "a": "Saniye cinsinden güncel zaman damgaları 10, milisaniye cinsinden 13 basamaklıdır. Bu araç 100 milyar ve üzerindeki değerleri milisaniye olarak ele alır."
+    },
+    {
+      "q": "Zaman damgasının saat dilimi var mı?",
+      "a": "Hayır. Zaman damgası her zaman UTC’dir. Saat dilimleri yalnızca onu tarih olarak gösterirken önemlidir; bu araç bunu UTC ve kendi saat diliminiz için yapar."
+    },
+    {
+      "q": "1970’ten önceki tarihleri işleyebilir mi?",
+      "a": "Evet. Negatif zaman damgaları epoch’tan önceki tarihlerdir. Örneğin -86400, 31 Aralık 1969’dur."
+    },
+    {
+      "q": "2038 sorunu nedir?",
+      "a": "Zaman damgasını işaretli 32 bitlik bir sayıda saklayan sistemler 19 Ocak 2038’de sınıra ulaşır. Çoğu modern sistem milyarlarca yıl yetecek 64 bit kullanır."
+    }
+  ]
+}

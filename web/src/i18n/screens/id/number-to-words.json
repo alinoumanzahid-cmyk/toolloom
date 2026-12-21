@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "Pengubah angka ke kata",
+    "style": "Gaya",
+    "tab.number": "Angka",
+    "tab.money": "Uang (untuk cek)",
+    "field.number": "Angka",
+    "field.amount": "Jumlah",
+    "field.currency": "Mata uang",
+    "british": "Gaya Inggris (\"one hundred and twenty\")",
+    "error.typeNumber": "Ketik angka untuk melihatnya dalam kata.",
+    "error.digitsOnly": "Gunakan hanya angka, dengan tanda minus dan titik desimal yang opsional.",
+    "error.limit": "Alat ini mendukung hingga 999 kuadriliun (18 digit).",
+    "error.decimals15": "Gunakan maksimal 15 angka di belakang titik desimal.",
+    "error.typeAmount": "Ketik jumlah untuk melihatnya dalam kata.",
+    "error.amountFormat": "Gunakan angka dengan maksimal dua angka desimal, tanpa tanda minus."
+  }
+}

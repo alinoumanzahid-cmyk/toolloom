@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "تصویر سے Base64 کنورٹر",
+    "aria.outputFormat": "آؤٹ پٹ فارمیٹ",
+    "aria.base64For": "{name} کا Base64",
+    "format.uri": "ڈیٹا URI",
+    "format.raw": "صرف Base64",
+    "format.img": "HTML img ٹیگ",
+    "format.css": "CSS بیک گراؤنڈ",
+    "error.unreadable": "{name}: فائل پڑھی نہیں جا سکی۔",
+    "error.copyBlocked": "آپ کے براؤزر نے کاپی کرنے سے روک دیا۔ متن منتخب کر کے ہاتھ سے کاپی کریں۔",
+    "lengthNote": "{size} کی تصویر {length} کریکٹر کے متن میں بدل جاتی ہے۔",
+    "largeNote": "یہ ایک بڑی تصویر ہے۔ Base64 فائلوں کو تقریباً ایک تہائی بڑا کر دیتا ہے، اس لیے اسے چھوٹے آئیکنز اور لوگو کے لیے رکھنا بہتر ہے۔",
+    "clearAll": "سب صاف کریں"
+  }
+}

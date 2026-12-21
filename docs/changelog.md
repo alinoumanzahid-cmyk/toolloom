@@ -254,3 +254,8 @@
 - Screens and help text now translated in all 14 languages for: Mortgage, Tip, Character Counter, PDF to JPG, Image Cropper, Image Rotator, JSON Formatter, Base64, UUID Generator, Random Number Generator, GPA, Sales Tax, VAT, GST, Calorie, Lorem Ipsum, Color Picker, Online Timer, PDF Rotator, Profit Margin, ROI, Salary, Date Difference. 47 pages in total now have translated screens.
 - The shared tax calculator takes a `kind` prop (vat, salesTax, gst) instead of English labels.
 - AI first drafts, not yet native-reviewed. Terms to check first: mortgage, sales tax, GST, GPA, markup.
+
+## 2026-12-21 - Translated tool screens (batch 3, 32 pages)
+- Screens and help text translated in all 14 languages for: Average, Fraction, Markup, CAGR, Pace, Hash Generator, URL Encoder/Decoder, JSON Validator, Number to Words, Roman Numerals, Time Zone Converter, Stopwatch, Remove Extra Spaces, Remove Duplicate Lines, Find and Replace, Text Sorter, Text Reverser, Countdown, Due Date, Unix Timestamp, Color Converter, Password Strength Checker, PDF to Text, PDF Page Extractor and Deleter, Add Page Numbers, PDF Watermark, Reorder PDF Pages, AVIF to JPG, SVG to PNG, Fuel Cost, Image to Base64. 79 pages in total now have translated screens.
+- The English-help e2e test now uses Dice Roller (still English).
+- AI first drafts, not native-reviewed.

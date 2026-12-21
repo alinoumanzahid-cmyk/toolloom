@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega tu JSON en el cuadro.",
+    "Lee el resultado: válido, o el primer error.",
+    "Corrige el error en la línea y la columna indicadas.",
+    "Pega de nuevo hasta que diga JSON válido."
+  ],
+  "benefits": [
+    "Mensaje claro para el primer error.",
+    "Muestra la línea con una marca bajo el problema.",
+    "Revisión estricta del JSON estándar.",
+    "Privado: tus datos nunca salen de tu navegador."
+  ],
+  "examples": [
+    "Encuentra la coma que falta en un archivo de configuración largo.",
+    "Comprueba que la respuesta de una API sea válida antes de usarla."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué comprueba?",
+      "a": "Que el texto siga el estándar JSON: claves y cadenas entre comillas dobles, sin comas finales, sin comentarios y con números válidos."
+    },
+    {
+      "q": "¿Por qué solo muestra un error?",
+      "a": "Después del primer error, el resto no se puede leer con fiabilidad. Corrígelo y aparecerá el siguiente, si lo hay."
+    },
+    {
+      "q": "¿Se permiten comillas simples?",
+      "a": "No. JSON exige comillas dobles."
+    },
+    {
+      "q": "¿Puede revisar archivos muy grandes?",
+      "a": "Sí, dentro de lo que tu navegador pueda manejar. No se envía nada por internet."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

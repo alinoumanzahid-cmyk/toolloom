@@ -1,0 +1,12 @@
+{
+  "strings": {
+    "aria": "Farbumrechner",
+    "typeLabel": "Farbe in einem beliebigen Format eingeben",
+    "pickLabel": "Oder eine auswählen",
+    "placeholder": "#1E90FF, rgb(30, 144, 255) oder hsl(210, 100%, 56%)",
+    "pickerAria": "Farbauswahl",
+    "empty": "Geben Sie eine Farbe ein, um sie umzurechnen.",
+    "error": "Diese Farbe wurde nicht erkannt. Versuchen Sie einen Hex-Code wie #1E90FF, rgb(30, 144, 255) oder hsl(210, 100%, 56%).",
+    "cmykNote": "CMYK ist hier nur eine einfache, bildschirmbasierte Schätzung. Drucker verwenden Farbprofile, daher können gedruckte Farben abweichen."
+  }
+}

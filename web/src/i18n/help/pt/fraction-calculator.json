@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Digite o primeiro número, por exemplo 1 1/2, 3/4 ou 0.75.",
+  "Escolha mais, menos, vezes ou dividir.",
+  "Digite o segundo número.",
+  "Veja a resposta como fração simplificada, número misto e decimal."
+ ],
+ "benefits": [
+  "Entende frações, números mistos, números inteiros e decimais.",
+  "Sempre simplifica a resposta.",
+  "Mostra também o número misto e o decimal.",
+  "Explica com clareza quando algo não pode ser feito, como dividir por zero."
+ ],
+ "examples": [
+  "1/2 + 1/3 = 5/6.",
+  "1 1/2 + 2 1/4 = 15/4, que é o número misto 3 3/4 ou 3,75.",
+  "1/2 ÷ 1/4 = 2."
+ ],
+ "faq": [
+  {
+   "q": "Como somo frações com denominadores diferentes?",
+   "a": "Reescreva-as com um denominador comum, some os numeradores e simplifique. A calculadora faz isso por você."
+  },
+  {
+   "q": "Como digito um número misto?",
+   "a": "Escreva o número inteiro, um espaço e a fração: 2 1/4. Um número misto negativo começa com o sinal de menos: -2 1/4."
+  },
+  {
+   "q": "Como divido por uma fração?",
+   "a": "Inverta a segunda fração e multiplique. Assim, 1/2 ÷ 1/4 vira 1/2 × 4/1, que é 2."
+  },
+  {
+   "q": "E se os números ficarem muito grandes?",
+   "a": "A calculadora trabalha com números inteiros de até cerca de nove quatrilhões e avisa quando um resultado é grande demais."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "The distance must be above zero.",
+    "error.economy": "The fuel economy must be above zero.",
+    "error.price": "The fuel price cannot be negative.",
+    "tripDetails": "Trip details",
+    "distance": "Distance",
+    "distanceUnit": "Distance unit",
+    "unit.km": "Kilometres",
+    "unit.mi": "Miles",
+    "economy": "Fuel economy",
+    "economyUnit": "Economy unit",
+    "eff.l100": "Litres per 100 km",
+    "eff.kml": "Kilometres per litre",
+    "eff.mpgus": "Miles per US gallon",
+    "eff.mpguk": "Miles per UK gallon",
+    "price": "Fuel price",
+    "priceUnit": "Price unit",
+    "priceUnit.l": "Per litre",
+    "priceUnit.usgal": "Per US gallon",
+    "priceUnit.ukgal": "Per UK gallon",
+    "tripCost": "Trip cost",
+    "fuelNeeded": "Fuel needed",
+    "litres": "{n} litres",
+    "totalCost": "Total cost",
+    "costPerKm": "Cost per kilometre",
+    "costPerMile": "Cost per mile",
+    "enterAll": "Enter the distance, fuel economy and fuel price.",
+    "note": "An estimate. Real fuel use varies with speed, traffic and load."
+  }
+}

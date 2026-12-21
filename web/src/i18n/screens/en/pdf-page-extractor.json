@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaLabel.delete": "PDF page deleter",
+    "ariaLabel.extract": "PDF page extractor",
+    "pageCount.one": "{n} page",
+    "pageCount.other": "{n} pages",
+    "modeLegend": "What to do with the pages you type",
+    "modeKeep": "Keep only these pages",
+    "modeDelete": "Delete these pages",
+    "pagesToDelete": "Pages to delete",
+    "pages": "Pages",
+    "pagesHint": "for example 1, 3-5, 8",
+    "plan.one": "The new PDF will have {n} page: {list}",
+    "plan.other": "The new PDF will have {n} pages: {list}",
+    "plan.typeDelete": "Type the pages to delete.",
+    "plan.type": "Type the pages.",
+    "creating": "Creating…",
+    "create": "Create PDF",
+    "chooseAnother": "Choose another PDF",
+    "created.one": "Created a {n} page PDF.",
+    "created.other": "Created a {n} page PDF.",
+    "error.create": "The PDF could not be created."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Listenizi, her satırda bir öğe olacak şekilde yapıştırın.",
+    "Nasıl sıralanacağını ve sıranın artan mı azalan mı olacağını seçin.",
+    "Gerekirse Boş satırları sil veya Büyük/küçük harfe duyarlı’yı işaretleyin.",
+    "Sonucu okuyun ve Kopyala’ya basın."
+  ],
+  "benefits": [
+    "A’dan Z’ye veya Z’den A’ya sıralar.",
+    "Doğal sıralama item2’yi item10’dan önce koyar.",
+    "Sayıları değerine, satırları uzunluğuna göre sıralar.",
+    "Satırları rastgele karıştırabilir."
+  ],
+  "examples": [
+    "muz, Elma, kiraz sıralandığında Elma, kiraz, muz olur.",
+    "Doğal sıralama item1, item2, item10’u doğru sıralar; düz A’dan Z’ye sıralama ise item10’u öne alır."
+  ],
+  "faq": [
+    {
+      "q": "Doğal sıralama nedir?",
+      "a": "Metnin içindeki sayılar sayı olarak karşılaştırılır; yani item2, item10’dan önce gelir. Düz alfabetik sıralama harf harf karşılaştırır ve item10’u öne koyar."
+    },
+    {
+      "q": "Sayı sıralaması nasıl çalışır?",
+      "a": "Sayı olan satırlar, ondalıklar ve negatifler dahil, değerine göre sıralanır. Virgüller yoksayılır; yani 1,000, 1000 sayılır. Sayı olmayan satırlar özgün sırasıyla sona gider."
+    },
+    {
+      "q": "Sıralama büyük/küçük harfe duyarlı mı?",
+      "a": "Varsayılan olarak değil; Elma ve muz birlikte sıralanır. Büyük harfleri öne almak için Büyük/küçük harfe duyarlı’yı işaretleyin."
+    },
+    {
+      "q": "Karıştırma ne kadar rastgele?",
+      "a": "Tarayıcınızın güvenli rastgele sayılarını kullanır; böylece her sıralama eşit olasılıktadır."
+    },
+    {
+      "q": "Metnim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda gerçekleşir."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Elige Número, o Dinero para el monto de un cheque.",
+    "Escribe el número o el monto. Las comas no molestan.",
+    "Para dinero, elige la moneda. Marca el estilo británico si quieres la palabra and, como en one hundred and twenty.",
+    "Pulsa Copiar para usar las palabras."
+  ],
+  "benefits": [
+    "Admite números de hasta 999 mil billones.",
+    "Modo cheque con dólares, libras o euros y los centavos o peniques.",
+    "Redacción estadounidense y británica.",
+    "Gratis y privado."
+  ],
+  "examples": [
+    "1234 es one thousand two hundred thirty-four y, en estilo británico, one thousand two hundred and thirty-four.",
+    "1234.56 como monto de cheque estadounidense es one thousand two hundred thirty-four dollars and fifty-six cents.",
+    "3.14 es three point one four."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo escribo un monto en un cheque?",
+      "a": "Escribe el monto en letras en la línea larga y en cifras en el recuadro. Usa aquí el modo Dinero para obtener las palabras, por ejemplo one hundred dollars and fifty cents."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre el estilo estadounidense y el británico?",
+      "a": "El inglés británico añade and después de las centenas, como en one hundred and five. El estadounidense normalmente lo omite, como en one hundred five."
+    },
+    {
+      "q": "¿Cómo se leen los decimales?",
+      "a": "En el modo Número, cada dígito después del punto se lee por separado, así que 3.14 es three point one four."
+    },
+    {
+      "q": "¿Qué tan grande puede ser el número?",
+      "a": "Hasta 18 dígitos, es decir, 999 mil billones."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "Girdiniz",
+    "result": "Sonuç",
+    "resultPlaceholder": "Sonuç burada görünür.",
+    "common.copy": "Kopyala",
+    "common.copied": "Kopyalandı",
+    "common.clear": "Temizle",
+    "url.label": "URL kodlayıcı ve çözücü",
+    "url.placeholderEncode": "Kodlanacak metni veya URL’yi yazın ya da yapıştırın…",
+    "url.placeholderDecode": "Çözülecek kodlanmış URL’yi veya metni yapıştırın…",
+    "url.mode": "Mod",
+    "url.encode": "Kodla",
+    "url.decode": "Çöz",
+    "url.scopeComponent": "Tüm değer (/ ? & = ve # karakterlerini de kodlar)",
+    "url.scopeFull": "Tam URL (/ ? & = ve # karakterlerini olduğu gibi bırakır)",
+    "options": "Seçenekler",
+    "url.plus": "+ işaretini boşluk say (form verisi)"
+  }
+}

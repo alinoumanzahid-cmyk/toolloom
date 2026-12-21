@@ -80,6 +80,7 @@ export function OnlineTimer() {
 }
 
 export function Stopwatch() {
+  const { s } = useScreen();
   const [running, setRunning] = useState(false);
   const [elapsed, setElapsed] = useState(0);
   const [splits, setSplits] = useState<number[]>([]);
@@ -99,20 +100,20 @@ export function Stopwatch() {
   const best = laps.length > 1 ? Math.min(...laps) : -1, worst = laps.length > 1 ? Math.max(...laps) : -1;
 
   return (
-    <section className="tool-box" aria-label="Stopwatch">
+    <section className="tool-box" aria-label={s('label')}>
       <p className="big-result" data-testid="sw-display" role="timer" aria-live="off">{formatStopwatch(elapsed)}</p>
       <div className="actions">
-        {running ? <button type="button" className="btn btn-primary" onClick={stop}>Stop</button> : <button type="button" className="btn btn-primary" onClick={start}>{elapsed ? 'Resume' : 'Start'}</button>}
-        <button type="button" className="btn" onClick={lap} disabled={!running}>Lap</button>
-        <button type="button" className="btn" onClick={reset} disabled={!elapsed && !running}>Reset</button>
+        {running ? <button type="button" className="btn btn-primary" onClick={stop}>{s('stop')}</button> : <button type="button" className="btn btn-primary" onClick={start}>{elapsed ? s('resume') : s('start')}</button>}
+        <button type="button" className="btn" onClick={lap} disabled={!running}>{s('lap')}</button>
+        <button type="button" className="btn" onClick={reset} disabled={!elapsed && !running}>{s('common.reset')}</button>
       </div>
       {laps.length > 0 && (
         <div className="table-wrap">
           <table>
-            <thead><tr><th>Lap</th><th>Lap time</th><th>Total</th></tr></thead>
+            <thead><tr><th>{s('lap')}</th><th>{s('lapTime')}</th><th>{s('total')}</th></tr></thead>
             <tbody data-testid="sw-laps">
               {laps.map((t, i) => ({ t, i })).reverse().map(({ t, i }) => (
-                <tr key={i}><td>{i + 1}</td><td>{formatStopwatch(t)}{t === best && ' (fastest)'}{t === worst && ' (slowest)'}</td><td>{formatStopwatch(splits[i])}</td></tr>
+                <tr key={i}><td>{i + 1}</td><td>{formatStopwatch(t)}{t === best && ` ${s('fastest')}`}{t === worst && ` ${s('slowest')}`}</td><td>{formatStopwatch(splits[i])}</td></tr>
               ))}
             </tbody>
           </table>

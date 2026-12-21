@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel teks Anda.",
+    "Ketik teks yang dicari dan penggantinya.",
+    "Pilih Peka huruf besar/kecil, Hanya kata utuh, atau Ekspresi reguler jika diperlukan.",
+    "Periksa jumlah penggantian, lalu tekan Salin."
+  ],
+  "benefits": [
+    "Menampilkan berapa kecocokan yang diganti.",
+    "Opsi peka huruf besar/kecil dan kata utuh.",
+    "Ekspresi reguler dengan grup gaya $1 untuk pengguna tingkat lanjut.",
+    "Privat: teks Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Ganti colour dengan color di seluruh artikel.",
+    "Ubah tanggal seperti 2024-05-06 menjadi 06/05/2024 dengan ekspresi reguler."
+  ],
+  "faq": [
+    {
+      "q": "Apa fungsi Hanya kata utuh?",
+      "a": "Opsi ini hanya mencocokkan kata yang utuh, jadi mencari cat tidak akan mengubah concat."
+    },
+    {
+      "q": "Bisakah saya memakai ekspresi reguler?",
+      "a": "Bisa, centang Ekspresi reguler. Pada bagian pengganti Anda bisa memakai $1, $2 untuk grup, $& untuk seluruh kecocokan, dan $$ untuk tanda dolar. Jika opsi mati, teks Anda dicocokkan persis dan $ hanyalah tanda dolar."
+    },
+    {
+      "q": "Bagaimana kalau ekspresi reguler saya salah?",
+      "a": "Anda akan melihat pesan dan teks Anda dibiarkan apa adanya."
+    },
+    {
+      "q": "Bisakah mengganti pemisah baris?",
+      "a": "Bisa dengan ekspresi reguler: cari \\n dan ganti dengan spasi, misalnya."
+    },
+    {
+      "q": "Apakah teks saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

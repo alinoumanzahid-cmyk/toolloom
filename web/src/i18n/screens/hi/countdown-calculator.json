@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "आपका इवेंट",
+    "eventName": "इवेंट का नाम",
+    "optional": "वैकल्पिक",
+    "dateTime": "तारीख़ और समय",
+    "error.invalid": "कृपया सही तारीख़ और समय डालें।",
+    "timeLeft": "बचा समय",
+    "heading.untilNamed": "{name} में बचा समय",
+    "heading.untilDefault": "आपके इवेंट में बचा समय",
+    "heading.sinceNamed": "{name} को बीता समय",
+    "heading.sinceDefault": "आपके इवेंट को बीता समय",
+    "unit.days": "दिन",
+    "unit.hours": "घंटे",
+    "unit.minutes": "मिनट",
+    "unit.seconds": "सेकंड",
+    "note.timeZone": "आपके डिवाइस के लोकल टाइम ज़ोन में।",
+    "empty": "उलटी गिनती शुरू करने के लिए तारीख़ और समय चुनें।"
+  }
+}

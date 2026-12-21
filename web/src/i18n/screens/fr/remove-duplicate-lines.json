@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "Supprimer les lignes en double",
+    "yourText": "Votre texte",
+    "pasteHere": "Collez votre texte ici…",
+    "result": "Résultat",
+    "resultHere": "Le résultat s'affiche ici.",
+    "options": "Options",
+    "ignoreCase": "Ignorer les majuscules",
+    "trim": "Ignorer les espaces au début et à la fin des lignes",
+    "removeEmpty": "Supprimer les lignes vides",
+    "note.one": "{n} ligne supprimée, {kept} restantes.",
+    "note.other": "{n} lignes supprimées, {kept} restantes."
+  }
+}

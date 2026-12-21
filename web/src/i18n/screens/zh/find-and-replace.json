@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "label": "查找和替换",
+    "yourText": "你的文本",
+    "pasteHere": "在这里粘贴文本…",
+    "result": "结果",
+    "resultHere": "结果会显示在这里。",
+    "find": "查找",
+    "replaceWith": "替换为",
+    "options": "选项",
+    "matchCase": "区分大小写",
+    "wholeWord": "仅匹配整个单词",
+    "regex": "正则表达式",
+    "note.other": "已替换 {n} 处。",
+    "error.tooLong": "文本太长，请控制在 200 万个字符以内。",
+    "error.badRegex": "这不是有效的正则表达式。"
+  }
+}

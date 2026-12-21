@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih Encode atau Decode.",
+    "Tempel teks atau URL Anda.",
+    "Untuk Encode, pilih Seluruh nilai (bagian dari URL) atau URL lengkap (menjaga / ? & = tetap utuh).",
+    "Tekan Salin."
+  ],
+  "benefits": [
+    "Meng-encode satu nilai atau URL lengkap.",
+    "Decode dengan opsi + berarti spasi.",
+    "Huruf beraksen dan emoji di-encode sebagai UTF-8.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Encode kata pencarian yang berisi spasi dan simbol sebelum menambahkannya ke tautan.",
+    "Decode tautan pelacakan yang panjang untuk melihat isinya."
+  ],
+  "faq": [
+    {
+      "q": "Opsi encode mana yang harus saya pakai?",
+      "a": "Pakai Seluruh nilai untuk satu bagian, seperti kata pencarian atau nilai parameter. Opsi ini juga meng-encode / ? & =. Pakai URL lengkap untuk alamat utuh, karena karakter itu punya arti dan harus tetap ada."
+    },
+    {
+      "q": "Apa arti + sebagai spasi?",
+      "a": "Formulir web menulis spasi sebagai +. Centang opsi ini saat men-decode data formulir. Biarkan mati untuk URL biasa, karena di sana + adalah tanda plus."
+    },
+    {
+      "q": "Mengapa decode gagal?",
+      "a": "Tanda % harus diikuti dua digit heksadesimal, dan kodenya harus membentuk karakter yang nyata. Teks seperti 100% bukan encoding URL yang valid."
+    },
+    {
+      "q": "Apakah huruf seperti é di-encode?",
+      "a": "Ya, sebagai byte UTF-8, jadi é menjadi %C3%A9."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

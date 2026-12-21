@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez votre liste, un élément par ligne.",
+    "Choisissez le mode de tri et si l'ordre est croissant ou décroissant.",
+    "Cochez Supprimer les lignes vides ou Respecter la casse si besoin.",
+    "Lisez le résultat et appuyez sur Copier."
+  ],
+  "benefits": [
+    "Trie de A à Z ou de Z à A.",
+    "L'ordre naturel place item2 avant item10.",
+    "Trie les nombres par valeur et les lignes par longueur.",
+    "Peut mélanger les lignes au hasard."
+  ],
+  "examples": [
+    "Trier banane, Abricot, cerise donne Abricot, banane, cerise.",
+    "L'ordre naturel trie correctement item1, item2, item10, là où l'ordre alphabétique simple place item10 en premier."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que l'ordre naturel ?",
+      "a": "Les nombres à l'intérieur du texte sont comparés comme des nombres : item2 vient donc avant item10. L'ordre alphabétique simple compare lettre par lettre et place item10 en premier."
+    },
+    {
+      "q": "Comment fonctionne le tri des nombres ?",
+      "a": "Les lignes qui sont des nombres sont triées par valeur, y compris les décimaux et les négatifs. Les virgules sont ignorées : 1,000 compte donc pour 1000. Les lignes qui ne sont pas des nombres vont à la fin dans leur ordre d'origine."
+    },
+    {
+      "q": "Le tri tient-il compte de la casse ?",
+      "a": "Pas par défaut : Pomme et banane se trient donc ensemble. Cochez Respecter la casse pour placer les majuscules en premier."
+    },
+    {
+      "q": "Comment le mélange est-il aléatoire ?",
+      "a": "Il utilise les nombres aléatoires sécurisés de votre navigateur : chaque ordre est donc équiprobable."
+    },
+    {
+      "q": "Mon texte est-il envoyé ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

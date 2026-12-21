@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "选择“数字”，或选择“金额”来处理支票金额。",
+    "输入数字或金额，带逗号也可以。",
+    "如果是金额，请选择货币。如果想要像 one hundred and twenty 那样带 and，请勾选英式写法。",
+    "点击“复制”即可使用这些单词。"
+  ],
+  "benefits": [
+    "支持最大 999 千万亿的数字。",
+    "支票模式支持美元、英镑或欧元，并包含分或便士。",
+    "支持美式和英式写法。",
+    "免费且私密。"
+  ],
+  "examples": [
+    "1234 写作 one thousand two hundred thirty-four，英式写法是 one thousand two hundred and thirty-four。",
+    "1234.56 作为美式支票金额写作 one thousand two hundred thirty-four dollars and fifty-six cents。",
+    "3.14 写作 three point one four。"
+  ],
+  "faq": [
+    {
+      "q": "支票上的金额怎么写？",
+      "a": "在长横线上用文字写出金额，在方框里用数字写出金额。请在这里使用“金额”模式获取文字，例如 one hundred dollars and fifty cents。"
+    },
+    {
+      "q": "美式和英式写法有什么区别？",
+      "a": "英式英语在百位后面加 and，例如 one hundred and five。美式英语通常省略，例如 one hundred five。"
+    },
+    {
+      "q": "小数是怎么读的？",
+      "a": "在“数字”模式中，小数点后的每一位数字单独读出，所以 3.14 读作 three point one four。"
+    },
+    {
+      "q": "最大可以用多大的数字？",
+      "a": "最多 18 位数字，也就是 999 千万亿。"
+    }
+  ]
+}

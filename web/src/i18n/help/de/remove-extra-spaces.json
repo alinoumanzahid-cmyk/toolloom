@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihren Text ein.",
+    "Wählen Sie die gewünschte Bereinigung: mehrfache Leerzeichen, Leerzeichen am Zeilenende, ungewöhnliche Leerzeichen, Leerzeilen.",
+    "Lesen Sie den bereinigten Text und die Anzahl der entfernten Zeichen ab.",
+    "Drücken Sie Kopieren."
+  ],
+  "benefits": [
+    "Macht aus mehreren Leerzeichen und Tabs ein einziges Leerzeichen.",
+    "Korrigiert geschützte und unsichtbare Leerzeichen, die normal aussehen, es aber nicht sind.",
+    "Kann mehrere Leerzeilen auf eine reduzieren.",
+    "Privat: Ihr Text verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "„Hello    world“ wird zu „Hello world“.",
+    "Von einer Webseite kopierter Text mit versteckten geschützten Leerzeichen wird zu normalem Text."
+  ],
+  "faq": [
+    {
+      "q": "Was sind ungewöhnliche Leerzeichen?",
+      "a": "Zeichen wie das geschützte Leerzeichen sehen aus wie ein Leerzeichen, sind aber etwas anderes. Sie kommen oft in von Webseiten und Textverarbeitungen kopiertem Text vor und können Suchen stören. Dieses Tool wandelt sie in normale Leerzeichen um und entfernt unsichtbare Zeichen."
+    },
+    {
+      "q": "Werden Zeilenumbrüche entfernt?",
+      "a": "Nein. Die Zeilen bleiben, wie sie sind. Geändert werden nur Leerzeichen, Tabs und, wenn Sie es aktivieren, Folgen von Leerzeilen. Um Zeilen zu verbinden, nutzen Sie den Textformatierer."
+    },
+    {
+      "q": "Ändert es Leerzeichen innerhalb von Wörtern?",
+      "a": "Nein. Ein einzelnes Leerzeichen zwischen Wörtern wird nie entfernt."
+    },
+    {
+      "q": "Werden Tabs mitgezählt?",
+      "a": "Ja. Zwei oder mehr Leerzeichen oder Tabs hintereinander werden zu einem Leerzeichen."
+    },
+    {
+      "q": "Wird mein Text hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

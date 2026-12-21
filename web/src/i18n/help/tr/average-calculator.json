@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Sayılarınızı virgül, boşluk veya yeni satırla ayırarak yazın ya da yapıştırın.",
+    "Ortalama, medyan, mod ve aralığı hemen okuyun.",
+    "Anakütle ve örneklem için gösterilen standart sapma ve varyans değerlerini görmek için aşağı kaydırın."
+  ],
+  "benefits": [
+    "Yaygın tüm istatistikleri tek yerde gösterir.",
+    "Bir elektronik tablodan satır satır yapıştırılan sayıları kabul eder.",
+    "Hem anakütle hem de örneklem standart sapmasını verir.",
+    "10.000 sayıya kadar işler ve sayıları hiçbir yere göndermez."
+  ],
+  "examples": [
+    "12, 15, 15, 18, 22, 30 için ortalama 18,666667, medyan 16,5 ve mod 15’tir.",
+    "1, 2, 3, 4, 5 sayılarının aralığı 4, örneklem standart sapması 1,581139’dur.",
+    "1, 1, 2, 2, 3 için iki mod vardır: 1 ve 2."
+  ],
+  "faq": [
+    {
+      "q": "Ortalama, medyan ve mod arasındaki fark nedir?",
+      "a": "Ortalama, toplamın sayı adedine bölünmesidir. Medyan, sayılar sıralandığında ortadaki sayıdır. Mod ise en sık geçen sayıdır."
+    },
+    {
+      "q": "Hiçbir sayı tekrar etmezse ne olur?",
+      "a": "O zaman mod yoktur ve hesaplayıcı bunu söyler. İki veya daha fazla sayı en sık geçen olarak berabere kalırsa hepsi gösterilir."
+    },
+    {
+      "q": "Hangi standart sapmayı kullanmalıyım?",
+      "a": "Sayılarınız ilgilendiğiniz grubun tamamıysa anakütle değerini kullanın. Daha büyük bir gruptan alınmış bir örneklemse örneklem değerini kullanın. Örneklem değeri, adetten bir eksiğe bölünerek bulunur."
+    },
+    {
+      "q": "Çift sayıda değer olduğunda medyan nasıl bulunur?",
+      "a": "Liste sıralandıktan sonra ortadaki iki sayının ortalamasıdır."
+    }
+  ]
+}

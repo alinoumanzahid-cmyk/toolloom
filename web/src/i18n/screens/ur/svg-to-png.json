@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "SVG سے PNG کنورٹر",
+    "chooseFile": "SVG فائل منتخب کریں",
+    "pasteCode": "یا SVG کوڈ پیسٹ کریں",
+    "format": "فارمیٹ",
+    "size": "سائز",
+    "background": "پس منظر",
+    "bg.transparent": "شفاف",
+    "bg.white": "سفید",
+    "bg.black": "سیاہ",
+    "sizeInfo": "تصویر {width} × {height} پکسل کی ہوگی (SVG {svgWidth} × {svgHeight} کی ہے)۔",
+    "error.tooLarge": "یہ سائز بہت بڑا ہے۔ چھوٹا سائز منتخب کریں۔",
+    "error.fileTooBig": "{name}: 5 MB سے بڑی ہے۔",
+    "error.drawFailed": "یہ SVG بنائی نہیں جا سکی۔ جانچ لیں کہ کوڈ مکمل اور درست ہے۔",
+    "error.notSvg": "یہ SVG کوڈ نہیں لگتا۔ اسے <svg سے شروع ہونا چاہیے۔",
+    "preview": "پیش منظر",
+    "previewAlt": "آپ کی SVG",
+    "converting": "تبدیل ہو رہی ہے…",
+    "downloadFormat": "{format} ڈاؤن لوڈ کریں",
+    "privacy": "SVG آپ کے آلے پر بنتی ہے اور کبھی اپ لوڈ نہیں ہوتی۔ SVG کے اندر موجود اسکرپٹس نہیں چلتیں۔ ({size})"
+  }
+}

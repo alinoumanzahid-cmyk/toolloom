@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Metninizi yapıştırın veya yazın.",
+    "Neyin ters çevrileceğini seçin: karakterler, sözcükler, her sözcüğün harfleri veya satırlar.",
+    "Yazdıkça sonucu okuyun.",
+    "Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Dört ters çevirme yolu: karakterler, sözcükler, sözcük içindeki harfler ve satırlar.",
+    "Aksanlı harfleri, emojileri ve bayrakları bütün olarak korur.",
+    "Yazdıkça güncellenir.",
+    "Gizli: metniniz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "'Hello World' karakterlere göre ters çevrilince 'dlroW olleH' olur.",
+    "'Hello World' sözcüklere göre ters çevrilince 'World Hello' olur."
+  ],
+  "faq": [
+    {
+      "q": "Modlar arasındaki fark nedir?",
+      "a": "Karakterler tüm metni ters çevirir. Sözcükler, sözcüklerin sırasını ters çevirir. Her sözcükteki harfler sözcükleri yerinde bırakıp her birini ters çevirir. Satırlar ise satırların sırasını ters çevirir."
+    },
+    {
+      "q": "Emojiler ve aksanlar bozulur mu?",
+      "a": "Hayır. Aksanlı harfler, emojiler ve bayraklar dahil her görünür karakter tek parça olarak taşınır."
+    },
+    {
+      "q": "Sözcükleri ters çevirmek satır sonlarımı korur mu?",
+      "a": "Evet. Her satır kendi içinde ters çevrilir ve sözcükler arasındaki fazla boşluklar tek boşluğa düzeltilir."
+    },
+    {
+      "q": "Uzunluk sınırı var mı?",
+      "a": "Sabit bir sınır yok, ama çok uzun metinler eski telefonlarda yavaş olabilir."
+    },
+    {
+      "q": "Metnim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda gerçekleşir."
+    }
+  ]
+}

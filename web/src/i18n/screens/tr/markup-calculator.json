@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "Maliyet",
+    "markupPct": "Kâr payı (%)",
+    "sellingPrice": "Satış fiyatı",
+    "marginWant": "İstediğiniz kâr marjı (%)",
+    "error.marginUnder": "Kâr marjı %100’den küçük olmalıdır.",
+    "error.markupAbove": "Kâr payı -%100’den büyük olmalıdır.",
+    "error.priceMore": "Satış fiyatı 0’dan büyük olmalıdır.",
+    "error.costMore": "Maliyet 0’dan büyük olmalıdır.",
+    "error.both": "İki sayıyı da girin.",
+    "know.title": "Neleri biliyorsunuz?",
+    "know.aria": "Neyin hesaplanacağı",
+    "tab.markup": "Maliyet ve kâr payı",
+    "tab.price": "Maliyet ve fiyat",
+    "tab.margin": "Fiyat ve kâr marjı",
+    "result.title": "Sonuç",
+    "profit": "Kâr",
+    "markupDef": "Kâr payı (maliyet üzerinden kâr)",
+    "marginDef": "Kâr marjı (fiyat üzerinden kâr)",
+    "note": "Kâr payı, kârın maliyete bölünmesiyle bulunur. Kâr marjı ise kârın satış fiyatına bölünmesiyle bulunur, bu yüzden her zaman daha düşüktür."
+  }
+}

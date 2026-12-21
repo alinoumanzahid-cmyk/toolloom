@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "label": "Text sorter",
+    "yourText": "Your text",
+    "pasteHere": "Paste your text here…",
+    "result": "Result",
+    "resultHere": "The result appears here.",
+    "sortBy": "Sort by",
+    "sort.alpha": "Alphabetical",
+    "sort.natural": "Natural (item2 before item10)",
+    "sort.number": "Number",
+    "sort.length": "Line length",
+    "sort.random": "Random shuffle",
+    "shuffle": "Shuffle again",
+    "options": "Options",
+    "descending": "Descending (Z to A, largest first)",
+    "matchCase": "Match case",
+    "removeEmpty": "Remove empty lines"
+  }
+}

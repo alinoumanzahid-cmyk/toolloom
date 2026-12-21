@@ -21,77 +21,77 @@ function Check({ label, checked, onChange }: { label: string; checked: boolean; 
 
 /** Input box, options slot, output box, Copy and Clear: the layout shared by the one-text tools. */
 function Shell({ label, text, setText, out, options, note, outId }: { label: string; text: string; setText: (v: string) => void; out: string; options: React.ReactNode; note?: React.ReactNode; outId: string }) {
+  const { s } = useScreen();
   const id = useId();
   const { copied, copy } = useCopy(out);
   return (
     <section className="tool-box" aria-label={label}>
-      <label htmlFor={`${id}-in`} className="visually-hidden">Your text</label>
-      <textarea id={`${id}-in`} className="wc-text" rows={8} placeholder="Paste your text here…" value={text} onChange={(e) => setText(e.target.value)} />
+      <label htmlFor={`${id}-in`} className="visually-hidden">{s('yourText')}</label>
+      <textarea id={`${id}-in`} className="wc-text" rows={8} placeholder={s('pasteHere')} value={text} onChange={(e) => setText(e.target.value)} />
       {options}
       {note && <p role="status" aria-live="polite" data-testid="tt-note">{note}</p>}
-      <label htmlFor={`${id}-out`} className="visually-hidden">Result</label>
-      <textarea id={`${id}-out`} className="wc-text" rows={8} readOnly placeholder="The result appears here." value={out} data-testid={outId} />
+      <label htmlFor={`${id}-out`} className="visually-hidden">{s('result')}</label>
+      <textarea id={`${id}-out`} className="wc-text" rows={8} readOnly placeholder={s('resultHere')} value={out} data-testid={outId} />
       <div className="actions">
-        <button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? 'Copied' : 'Copy'}</button>
-        <button type="button" className="btn" onClick={() => setText('')} disabled={!text}>Clear</button>
+        <button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? s('common.copied') : s('common.copy')}</button>
+        <button type="button" className="btn" onClick={() => setText('')} disabled={!text}>{s('common.clear')}</button>
       </div>
     </section>
   );
 }
 
 export function RemoveDuplicateLines() {
+  const { s, p } = useScreen();
   const [text, setText] = useState('');
   const [ignoreCase, setIgnoreCase] = useState(false);
   const [trim, setTrim] = useState(false);
   const [removeEmpty, setRemoveEmpty] = useState(false);
   const r = removeDuplicateLines(text, { caseSensitive: !ignoreCase, trim, removeEmpty });
   return (
-    <Shell label="Remove duplicate lines" text={text} setText={setText} out={text ? r.text : ''} outId="tt-out"
-      note={text ? `${r.removed} ${r.removed === 1 ? 'line' : 'lines'} removed, ${r.kept} left.` : undefined}
-      options={<fieldset className="checks"><legend>Options</legend>
-        <Check label="Ignore capital letters" checked={ignoreCase} onChange={setIgnoreCase} />
-        <Check label="Ignore spaces at the start and end of lines" checked={trim} onChange={setTrim} />
-        <Check label="Remove empty lines" checked={removeEmpty} onChange={setRemoveEmpty} />
+    <Shell label={s('label')} text={text} setText={setText} out={text ? r.text : ''} outId="tt-out"
+      note={text ? p('note', r.removed, { kept: r.kept }) : undefined}
+      options={<fieldset className="checks"><legend>{s('options')}</legend>
+        <Check label={s('ignoreCase')} checked={ignoreCase} onChange={setIgnoreCase} />
+        <Check label={s('trim')} checked={trim} onChange={setTrim} />
+        <Check label={s('removeEmpty')} checked={removeEmpty} onChange={setRemoveEmpty} />
       </fieldset>} />
   );
 }
 
 export function RemoveExtraSpaces() {
+  const { s, p } = useScreen();
   const [text, setText] = useState('');
   const [o, setO] = useState({ collapse: true, trimLines: true, fixSpecialSpaces: true, limitBlankLines: false });
   const r = removeExtraSpaces(text, o);
   return (
-    <Shell label="Remove extra spaces" text={text} setText={setText} out={text ? r.text : ''} outId="tt-out"
-      note={text ? `${r.removedChars} ${r.removedChars === 1 ? 'character' : 'characters'} removed.` : undefined}
-      options={<fieldset className="checks"><legend>Clean-up</legend>
-        <Check label="Replace repeated spaces and tabs with one space" checked={o.collapse} onChange={(v) => setO({ ...o, collapse: v })} />
-        <Check label="Remove spaces at the start and end of each line" checked={o.trimLines} onChange={(v) => setO({ ...o, trimLines: v })} />
-        <Check label="Fix odd spaces (no-break and zero-width)" checked={o.fixSpecialSpaces} onChange={(v) => setO({ ...o, fixSpecialSpaces: v })} />
-        <Check label="Reduce several blank lines to one" checked={o.limitBlankLines} onChange={(v) => setO({ ...o, limitBlankLines: v })} />
+    <Shell label={s('label')} text={text} setText={setText} out={text ? r.text : ''} outId="tt-out"
+      note={text ? p('note', r.removedChars) : undefined}
+      options={<fieldset className="checks"><legend>{s('cleanUp')}</legend>
+        <Check label={s('collapse')} checked={o.collapse} onChange={(v) => setO({ ...o, collapse: v })} />
+        <Check label={s('trimLines')} checked={o.trimLines} onChange={(v) => setO({ ...o, trimLines: v })} />
+        <Check label={s('fixSpecial')} checked={o.fixSpecialSpaces} onChange={(v) => setO({ ...o, fixSpecialSpaces: v })} />
+        <Check label={s('limitBlank')} checked={o.limitBlankLines} onChange={(v) => setO({ ...o, limitBlankLines: v })} />
       </fieldset>} />
   );
 }
 
-const REVERSE_MODES: { v: ReverseMode; label: string }[] = [
-  { v: 'characters', label: 'Reverse characters' }, { v: 'words', label: 'Reverse word order' },
-  { v: 'letters', label: 'Reverse letters in each word' }, { v: 'lines', label: 'Reverse line order' },
-];
+const REVERSE_MODES: ReverseMode[] = ['characters', 'words', 'letters', 'lines'];
 export function TextReverser() {
+  const { s } = useScreen();
   const [text, setText] = useState('');
   const [mode, setMode] = useState<ReverseMode>('characters');
   return (
-    <Shell label="Text reverser" text={text} setText={setText} out={reverseText(text, mode)} outId="tt-out"
-      options={<fieldset className="checks"><legend>What to reverse</legend>
-        {REVERSE_MODES.map((m) => <label key={m.v} className="check"><input type="radio" name="rev-mode" checked={mode === m.v} onChange={() => setMode(m.v)} /> {m.label}</label>)}
+    <Shell label={s('label')} text={text} setText={setText} out={reverseText(text, mode)} outId="tt-out"
+      options={<fieldset className="checks"><legend>{s('whatToReverse')}</legend>
+        {/* s('mode.characters') s('mode.words') s('mode.letters') s('mode.lines') */}
+        {REVERSE_MODES.map((m) => <label key={m} className="check"><input type="radio" name="rev-mode" checked={mode === m} onChange={() => setMode(m)} /> {s(`mode.${m}`)}</label>)}
       </fieldset>} />
   );
 }
 
-const SORTS: { v: SortBy; label: string }[] = [
-  { v: 'alpha', label: 'Alphabetical' }, { v: 'natural', label: 'Natural (item2 before item10)' }, { v: 'number', label: 'Number' },
-  { v: 'length', label: 'Line length' }, { v: 'random', label: 'Random shuffle' },
-];
+const SORTS: SortBy[] = ['alpha', 'natural', 'number', 'length', 'random'];
 export function TextSorter() {
+  const { s } = useScreen();
   const [text, setText] = useState('');
   const [by, setBy] = useState<SortBy>('alpha');
   const [descending, setDescending] = useState(false);
@@ -102,24 +102,29 @@ export function TextSorter() {
   const out = text ? sortLines(text, { by, descending, caseSensitive, removeEmpty }) : '';
   void shuffle;
   return (
-    <Shell label="Text sorter" text={text} setText={setText} out={out} outId="tt-out"
+    <Shell label={s('label')} text={text} setText={setText} out={out} outId="tt-out"
       options={<>
+        {/* s('sort.alpha') s('sort.natural') s('sort.number') s('sort.length') s('sort.random') */}
         <div className="controls">
-          <label className="field"><span>Sort by</span>
-            <select value={by} onChange={(e) => setBy(e.target.value as SortBy)}>{SORTS.map((s) => <option key={s.v} value={s.v}>{s.label}</option>)}</select>
+          <label className="field"><span>{s('sortBy')}</span>
+            <select value={by} onChange={(e) => setBy(e.target.value as SortBy)}>{SORTS.map((k) => <option key={k} value={k}>{s(`sort.${k}`)}</option>)}</select>
           </label>
-          {by === 'random' && <button type="button" className="btn" onClick={() => setShuffle((n) => n + 1)}>Shuffle again</button>}
+          {by === 'random' && <button type="button" className="btn" onClick={() => setShuffle((n) => n + 1)}>{s('shuffle')}</button>}
         </div>
-        <fieldset className="checks"><legend>Options</legend>
-          <Check label="Descending (Z to A, largest first)" checked={descending} onChange={setDescending} />
-          <Check label="Match case" checked={caseSensitive} onChange={setCaseSensitive} />
-          <Check label="Remove empty lines" checked={removeEmpty} onChange={setRemoveEmpty} />
+        <fieldset className="checks"><legend>{s('options')}</legend>
+          <Check label={s('descending')} checked={descending} onChange={setDescending} />
+          <Check label={s('matchCase')} checked={caseSensitive} onChange={setCaseSensitive} />
+          <Check label={s('removeEmpty')} checked={removeEmpty} onChange={setRemoveEmpty} />
         </fieldset>
       </>} />
   );
 }
 
+// English texts the lib returns, mapped to translated strings.
+const TOO_LONG = 'The text is too long. Use 2 million characters or fewer.';
+const BAD_REGEX = 'This is not a valid regular expression.';
 export function FindAndReplace() {
+  const { s, p } = useScreen();
   const [text, setText] = useState('');
   const [find, setFind] = useState('');
   const [rep, setRep] = useState('');
@@ -129,17 +134,17 @@ export function FindAndReplace() {
   const r = findAndReplace(text, find, rep, { matchCase, wholeWord, regex });
   const out = r.ok ? (find ? r.text : '') : '';
   return (
-    <Shell label="Find and replace" text={text} setText={setText} out={out} outId="tt-out"
-      note={!r.ok ? <span className="error">{r.error}</span> : find && text ? `${r.count} ${r.count === 1 ? 'replacement' : 'replacements'} made.` : undefined}
+    <Shell label={s('label')} text={text} setText={setText} out={out} outId="tt-out"
+      note={!r.ok ? <span className="error">{r.error === TOO_LONG ? s('error.tooLong') : r.error === BAD_REGEX ? s('error.badRegex') : r.error}</span> : find && text ? p('note', r.count) : undefined}
       options={<>
         <div className="controls">
-          <label className="field"><span>Find</span><input type="text" value={find} onChange={(e) => setFind(e.target.value)} spellCheck={false} /></label>
-          <label className="field"><span>Replace with</span><input type="text" value={rep} onChange={(e) => setRep(e.target.value)} spellCheck={false} /></label>
+          <label className="field"><span>{s('find')}</span><input type="text" value={find} onChange={(e) => setFind(e.target.value)} spellCheck={false} /></label>
+          <label className="field"><span>{s('replaceWith')}</span><input type="text" value={rep} onChange={(e) => setRep(e.target.value)} spellCheck={false} /></label>
         </div>
-        <fieldset className="checks"><legend>Options</legend>
-          <Check label="Match case" checked={matchCase} onChange={setMatchCase} />
-          <Check label="Whole words only" checked={wholeWord} onChange={setWholeWord} />
-          <Check label="Regular expression" checked={regex} onChange={setRegex} />
+        <fieldset className="checks"><legend>{s('options')}</legend>
+          <Check label={s('matchCase')} checked={matchCase} onChange={setMatchCase} />
+          <Check label={s('wholeWord')} checked={wholeWord} onChange={setWholeWord} />
+          <Check label={s('regex')} checked={regex} onChange={setRegex} />
         </fieldset>
       </>} />
   );

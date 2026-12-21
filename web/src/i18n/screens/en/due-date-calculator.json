@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "yourDates": "Your dates",
+    "lmp": "First day of your last period",
+    "cycle": "Average cycle length (days)",
+    "cycleHint": "Most cycles are 28 days. If yours is longer or shorter, enter it for a better estimate.",
+    "result": "Result",
+    "estimatedDue": "Estimated due date",
+    "youAreNow": "You are now",
+    "weeksDays.one": "{weeks} weeks {n} day",
+    "weeksDays.other": "{weeks} weeks {n} days",
+    "trimester": "Trimester",
+    "trimester.1": "The first trimester",
+    "trimester.2": "The second trimester",
+    "trimester.3": "The third trimester",
+    "daysToGo": "Days to go",
+    "daysPast": "Days past the due date",
+    "conception": "Estimated conception",
+    "note": "Only about 5% of babies arrive on the due date. A normal birth can happen from 37 to 42 weeks. This is an estimate, not medical advice. Your midwife or doctor will confirm your date, often with a scan.",
+    "prompt": "Pick the first day of your last period to see your due date.",
+    "error.enterLmp": "Enter the first day of your last period.",
+    "error.cycle": "The cycle length must be a whole number from 20 to 45 days.",
+    "error.future": "The date of your last period cannot be in the future.",
+    "error.old": "That date is more than 300 days ago. Check the year."
+  }
+}

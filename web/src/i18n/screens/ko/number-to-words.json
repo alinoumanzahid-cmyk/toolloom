@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "숫자를 글자로 변환",
+    "style": "표기 방식",
+    "tab.number": "숫자",
+    "tab.money": "금액 (수표용)",
+    "field.number": "숫자",
+    "field.amount": "금액",
+    "field.currency": "통화",
+    "british": "영국식 (\"one hundred and twenty\")",
+    "error.typeNumber": "숫자를 입력하면 글자로 표시됩니다.",
+    "error.digitsOnly": "숫자만 사용하세요. 마이너스 기호와 소수점은 사용할 수 있습니다.",
+    "error.limit": "이 도구는 999 quadrillion(18자리)까지 지원합니다.",
+    "error.decimals15": "소수점 아래는 최대 15자리까지 입력할 수 있습니다.",
+    "error.typeAmount": "금액을 입력하면 글자로 표시됩니다.",
+    "error.amountFormat": "숫자와 소수점 이하 최대 두 자리만 사용하세요. 마이너스 기호는 사용할 수 없습니다."
+  }
+}

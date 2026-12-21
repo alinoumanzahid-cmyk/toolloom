@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "Costo",
+    "markupPct": "Recargo sobre el costo (%)",
+    "sellingPrice": "Precio de venta",
+    "marginWant": "Margen que quieres (%)",
+    "error.marginUnder": "El margen debe ser menor que 100%.",
+    "error.markupAbove": "El recargo debe ser mayor que -100%.",
+    "error.priceMore": "El precio de venta debe ser mayor que 0.",
+    "error.costMore": "El costo debe ser mayor que 0.",
+    "error.both": "Introduce los dos números.",
+    "know.title": "¿Qué datos tienes?",
+    "know.aria": "Qué calcular",
+    "tab.markup": "Costo y recargo",
+    "tab.price": "Costo y precio",
+    "tab.margin": "Precio y margen",
+    "result.title": "Resultado",
+    "profit": "Ganancia",
+    "markupDef": "Recargo (ganancia sobre el costo)",
+    "marginDef": "Margen (ganancia sobre el precio)",
+    "note": "El recargo es la ganancia dividida entre el costo. El margen es la ganancia dividida entre el precio de venta, por eso siempre es menor."
+  }
+}

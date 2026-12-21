@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "label": "Überflüssige Leerzeichen entfernen",
+    "yourText": "Ihr Text",
+    "pasteHere": "Text hier einfügen…",
+    "result": "Ergebnis",
+    "resultHere": "Das Ergebnis erscheint hier.",
+    "cleanUp": "Bereinigung",
+    "collapse": "Mehrfache Leerzeichen und Tabs durch ein Leerzeichen ersetzen",
+    "trimLines": "Leerzeichen am Anfang und Ende jeder Zeile entfernen",
+    "fixSpecial": "Ungewöhnliche Leerzeichen korrigieren (geschützte und unsichtbare)",
+    "limitBlank": "Mehrere Leerzeilen auf eine reduzieren",
+    "note.one": "{n} Zeichen entfernt.",
+    "note.other": "{n} Zeichen entfernt."
+  }
+}

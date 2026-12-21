@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel.delete": "Penghapus halaman PDF",
+    "ariaLabel.extract": "Pengambil halaman PDF",
+    "pageCount.other": "{n} halaman",
+    "modeLegend": "Yang dilakukan pada halaman yang Anda ketik",
+    "modeKeep": "Simpan hanya halaman ini",
+    "modeDelete": "Hapus halaman ini",
+    "pagesToDelete": "Halaman yang dihapus",
+    "pages": "Halaman",
+    "pagesHint": "misalnya 1, 3-5, 8",
+    "plan.other": "PDF baru akan memiliki {n} halaman: {list}",
+    "plan.typeDelete": "Ketik halaman yang akan dihapus.",
+    "plan.type": "Ketik halamannya.",
+    "creating": "Membuat…",
+    "create": "Buat PDF",
+    "chooseAnother": "Pilih PDF lain",
+    "created.other": "PDF {n} halaman berhasil dibuat.",
+    "error.create": "PDF tidak dapat dibuat."
+  }
+}

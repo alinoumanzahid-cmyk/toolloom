@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "AVIF 转换器",
+    "error.wrongType": "{name}：此工具只支持 AVIF 图片。",
+    "error.empty": "{name}：文件是空的。",
+    "error.tooLarge": "{name}：超过 50 MB。",
+    "drop.title": "将 AVIF 图片拖放到这里",
+    "drop.hint": "AVIF，每张最大 50 MB。你的浏览器需要能打开 AVIF（所有最新的浏览器都可以）。",
+    "drop.button": "选择 AVIF 图片",
+    "convertToLabel": "转换为",
+    "convertTo": "转换为 {format}",
+    "quality": "质量",
+    "qualityAria": "JPG 质量",
+    "downloadAllZip": "全部下载（ZIP）",
+    "clearAll": "全部清除"
+  }
+}

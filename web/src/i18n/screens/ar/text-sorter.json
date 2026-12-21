@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourText": "نصك",
+    "pasteHere": "الصق نصك هنا…",
+    "result": "النتيجة",
+    "resultHere": "تظهر النتيجة هنا.",
+    "label": "مرتّب النصوص",
+    "sortBy": "الترتيب حسب",
+    "sort.alpha": "أبجديًا",
+    "sort.natural": "طبيعي (item2 قبل item10)",
+    "sort.number": "الرقم",
+    "sort.length": "طول السطر",
+    "sort.random": "خلط عشوائي",
+    "shuffle": "اخلط مرة أخرى",
+    "options": "خيارات",
+    "descending": "تنازليًا (من Z إلى A، الأكبر أولًا)",
+    "matchCase": "مطابقة حالة الأحرف",
+    "removeEmpty": "حذف الأسطر الفارغة"
+  }
+}

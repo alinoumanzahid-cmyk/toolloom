@@ -1,0 +1,41 @@
+{
+ "howTo": [
+  "Escolha um PDF ou arraste-o para a caixa.",
+  "Escolha o estilo do número, por exemplo 1, Página 1 ou Página 1 de 10, e onde ele fica na página.",
+  "Defina o tamanho do texto, o primeiro número e a página em que começar. Use 2 para deixar a capa sem número.",
+  "Toque em Adicionar números e baixar."
+ ],
+ "benefits": [
+  "Seis posições: embaixo ou no alto, à esquerda, no centro ou à direita.",
+  "Pule a capa e comece em qualquer número.",
+  "Mantém as páginas, o texto e os links originais intactos.",
+  "Funciona no seu dispositivo, então documentos privados continuam privados."
+ ],
+ "examples": [
+  "Numere um relatório de 12 páginas como \"Página 1 de 12\" embaixo, no centro.",
+  "Deixe a capa sem número e comece a numeração em 1 na página 2.",
+  "Coloque números simples no canto superior direito de um material impresso."
+ ],
+ "faq": [
+  {
+   "q": "Posso pular a primeira página?",
+   "a": "Sim. Defina Começar na página como 2. A página 1 fica sem número, e a numeração começa no primeiro número que você escolher."
+  },
+  {
+   "q": "A numeração pode começar em um número diferente de 1?",
+   "a": "Sim. Defina Primeiro número como qualquer número inteiro, por exemplo 5 se o PDF continua outro documento."
+  },
+  {
+   "q": "Ela altera o resto do meu PDF?",
+   "a": "Não. Os números são adicionados por cima de cada página. O texto, as imagens e os links originais ficam como estavam."
+  },
+  {
+   "q": "Posso numerar só algumas páginas?",
+   "a": "Você pode escolher onde a numeração começa. Para parar antes, divida o PDF primeiro com o Divisor de PDF."
+  },
+  {
+   "q": "Funciona em PDFs protegidos por senha?",
+   "a": "Não. Remova a senha primeiro e depois adicione os números."
+  }
+ ]
+}

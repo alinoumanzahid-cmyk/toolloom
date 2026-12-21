@@ -1,0 +1,36 @@
+{
+ "howTo": [
+  "Escolha o que você sabe: custo e markup, custo e preço, ou preço e a margem desejada.",
+  "Digite os dois números.",
+  "Veja o preço de venda, o custo, o lucro, o markup e a margem."
+ ],
+ "benefits": [
+  "Mostra markup e margem lado a lado para você nunca confundi-los.",
+  "Funciona nos dois sentidos.",
+  "Útil para precificar na loja, revender e orçar serviços.",
+  "Grátis e privada, em qualquer moeda."
+ ],
+ "examples": [
+  "Um custo de 50 com markup de 40% dá um preço de venda de 70, um lucro de 20 e uma margem de 28,57%.",
+  "Comprar a 80 e vender a 100 é um markup de 25% e uma margem de 20%.",
+  "Para manter uma margem de 30% em um preço de 100, o produto pode custar no máximo 70."
+ ],
+ "faq": [
+  {
+   "q": "Qual é a diferença entre markup e margem?",
+   "a": "O markup é o lucro como porcentagem do custo. A margem é o lucro como porcentagem do preço de venda. A mesma venda tem margem menor que o markup, então um markup de 25% é só uma margem de 20%."
+  },
+  {
+   "q": "Como calculo o preço de venda a partir do markup?",
+   "a": "Multiplique o custo por um mais o markup. Para um custo de 50 e markup de 40%, 50 × 1,4 = 70."
+  },
+  {
+   "q": "Qual devo usar para definir preços?",
+   "a": "Muitas lojas usam o markup porque ele parte do custo que já conhecem. A margem é o que sobra de cada venda, então mede melhor quanto do faturamento você realmente guarda."
+  },
+  {
+   "q": "Isso inclui impostos, taxas ou frete?",
+   "a": "Não. Some esses custos ao valor do custo se quiser que entrem no lucro."
+  }
+ ]
+}

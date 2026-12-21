@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega tu lista, un elemento por línea.",
+    "Elige cómo ordenar y si el orden es ascendente o descendente.",
+    "Marca Quitar líneas vacías o Distinguir mayúsculas si hace falta.",
+    "Lee el resultado y pulsa Copiar."
+  ],
+  "benefits": [
+    "Ordena de la A a la Z o de la Z a la A.",
+    "El orden natural pone item2 antes de item10.",
+    "Ordena números por valor y líneas por longitud.",
+    "Puede mezclar las líneas al azar."
+  ],
+  "examples": [
+    "Ordenar banana, Apple, cherry da Apple, banana, cherry.",
+    "El orden natural ordena bien item1, item2, item10, mientras que el orden alfabético simple pone item10 primero."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el orden natural?",
+      "a": "Los números dentro del texto se comparan como números, así que item2 va antes de item10. El orden alfabético simple compara letra por letra y pone item10 primero."
+    },
+    {
+      "q": "¿Cómo funciona el orden por número?",
+      "a": "Las líneas que son números se ordenan por valor, incluidos decimales y negativos. Se ignoran las comas, así que 1,000 cuenta como 1000. Las líneas que no son números van al final en su orden original."
+    },
+    {
+      "q": "¿Distingue el orden entre mayúsculas y minúsculas?",
+      "a": "No por defecto, así que Apple y banana se ordenan juntas. Marca Distinguir mayúsculas para poner primero las mayúsculas."
+    },
+    {
+      "q": "¿Qué tan aleatoria es la mezcla?",
+      "a": "Usa los números aleatorios seguros de tu navegador, así que todos los órdenes son igual de probables."
+    },
+    {
+      "q": "¿Se sube mi texto?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

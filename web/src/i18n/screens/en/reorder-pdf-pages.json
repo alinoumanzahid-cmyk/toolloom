@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Reorder PDF pages",
+    "count": "{n} of {count} pages kept",
+    "reverse": "Reverse the order",
+    "pageAlt": "Page {p}",
+    "pageLabel": "Page {p}",
+    "moveEarlier": "Move page {p} earlier",
+    "moveLater": "Move page {p} later",
+    "removePage": "Remove page {p}",
+    "saving": "Saving…",
+    "save": "Save the new PDF",
+    "chooseAnother": "Choose another PDF",
+    "error.saveFailed": "The PDF could not be saved.",
+    "result.one": "Saved a PDF with {n} page.",
+    "result.other": "Saved a PDF with {n} pages."
+  }
+}

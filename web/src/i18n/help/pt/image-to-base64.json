@@ -1,0 +1,39 @@
+{
+ "howTo": [
+  "Adicione uma ou mais imagens.",
+  "Escolha o formato de saída: data URI, somente Base64, tag img do HTML ou fundo em CSS.",
+  "Toque em Copiar e cole no seu código."
+ ],
+ "benefits": [
+  "Quatro formatos prontos para colar, inclusive HTML e CSS.",
+  "Mostra quantos caracteres o resultado terá.",
+  "Avisa quando uma imagem é grande demais para ser incorporada com bom senso.",
+  "Privado: sua imagem nunca sai do seu dispositivo."
+ ],
+ "examples": [
+  "Um pequeno logo.png vira uma sequência data:image/png;base64,... que você pode colar em um modelo de e-mail.",
+  "Incorpore um ícone pequeno direto no CSS com a opção de fundo em CSS."
+ ],
+ "faq": [
+  {
+   "q": "O que é Base64?",
+   "a": "Uma forma de escrever dados binários, como uma imagem, usando apenas letras comuns, números e alguns símbolos, para que possam ficar dentro de textos como HTML, CSS ou JSON."
+  },
+  {
+   "q": "O que é um data URI?",
+   "a": "Um endereço da web que contém o próprio arquivo. Começa com data:image/png;base64, seguido do texto Base64, e funciona como o src de uma imagem."
+  },
+  {
+   "q": "Por que o texto é maior que o arquivo?",
+   "a": "O Base64 deixa os dados cerca de 33% maiores. É melhor para imagens pequenas, como ícones. Imagens grandes ficam melhores como arquivos normais."
+  },
+  {
+   "q": "Quais tipos de imagem funcionam?",
+   "a": "JPG, PNG e WebP, de até 50 MB cada."
+  },
+  {
+   "q": "Minha imagem é enviada?",
+   "a": "Não. Ela é convertida no seu navegador e nunca é enviada a um servidor."
+  }
+ ]
+}

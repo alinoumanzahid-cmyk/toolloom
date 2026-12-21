@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "Date, time and zone",
+    "field.date": "Date",
+    "field.time": "Time",
+    "field.timeZone": "Time zone",
+    "yourDevice": "{tz} (your device)",
+    "useMine": "Use my time zone",
+    "useNow": "Use the current time",
+    "error.invalid": "Enter a valid date and time.",
+    "result.title": "The same moment around the world",
+    "col.city": "City",
+    "col.time": "Time",
+    "col.date": "Date",
+    "col.offset": "Offset",
+    "dayDiff": " ({diff} day)"
+  }
+}

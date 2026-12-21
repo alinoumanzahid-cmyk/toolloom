@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "Cost",
+    "markupPct": "Markup (%)",
+    "sellingPrice": "Selling price",
+    "marginWant": "Margin you want (%)",
+    "error.marginUnder": "The margin must be under 100%.",
+    "error.markupAbove": "The markup must be above -100%.",
+    "error.priceMore": "The selling price must be more than 0.",
+    "error.costMore": "The cost must be more than 0.",
+    "error.both": "Enter both numbers.",
+    "know.title": "What do you know?",
+    "know.aria": "What to work out",
+    "tab.markup": "Cost and markup",
+    "tab.price": "Cost and price",
+    "tab.margin": "Price and margin",
+    "result.title": "Result",
+    "profit": "Profit",
+    "markupDef": "Markup (profit on cost)",
+    "marginDef": "Margin (profit on price)",
+    "note": "Markup is profit divided by cost. Margin is profit divided by the selling price, so it is always lower."
+  }
+}

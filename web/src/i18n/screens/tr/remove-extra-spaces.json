@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "label": "Fazla boşlukları sil",
+    "yourText": "Metniniz",
+    "pasteHere": "Metninizi buraya yapıştırın…",
+    "result": "Sonuç",
+    "resultHere": "Sonuç burada görünür.",
+    "cleanUp": "Temizlik",
+    "collapse": "Tekrarlanan boşlukları ve sekmeleri tek boşlukla değiştir",
+    "trimLines": "Her satırın başındaki ve sonundaki boşlukları sil",
+    "fixSpecial": "Garip boşlukları düzelt (bölünmeyen ve sıfır genişlikli)",
+    "limitBlank": "Birden fazla boş satırı tek satıra indir",
+    "note.one": "{n} karakter silindi.",
+    "note.other": "{n} karakter silindi."
+  }
+}

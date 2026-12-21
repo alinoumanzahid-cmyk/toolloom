@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre PDF hinzu.",
+    "Geben Sie den Text des Wasserzeichens ein, zum Beispiel ENTWURF.",
+    "Passen Sie Größe, Sichtbarkeit, Richtung und Farbe an.",
+    "Drücken Sie Wasserzeichen hinzufügen und herunterladen."
+  ],
+  "benefits": [
+    "Kennzeichnen Sie Dokumente vor dem Teilen als Entwurf, vertraulich oder Kopie.",
+    "Steuern Sie Größe, Farbe, Richtung und die Durchsichtigkeit des Textes.",
+    "Fügen Sie es zu jeder Seite hinzu oder nur zu den Seiten, die Sie eingeben.",
+    "Privat: Ihre PDF verlässt Ihr Gerät nie."
+  ],
+  "examples": [
+    "Fügen Sie VERTRAULICH in Grau mit 30 % Sichtbarkeit diagonal über jede Seite eines Vertrags hinzu.",
+    "Kennzeichnen Sie nur Seite 1 eines Berichts mit ENTWURF in Rot."
+  ],
+  "faq": [
+    {
+      "q": "Kann das Wasserzeichen entfernt werden?",
+      "a": "Ein auf die Seite gezeichnetes Wasserzeichen kann von jemandem mit einer PDF-Bearbeitungssoftware verborgen oder entfernt werden, es ist also eine Kennzeichnung und keine Sicherheitsfunktion."
+    },
+    {
+      "q": "Welche Zeichen kann ich verwenden?",
+      "a": "Buchstaben, Zahlen und Satzzeichen westeuropäischer Sprachen. Andere Schriften, etwa Arabisch oder Chinesisch, werden noch nicht unterstützt, und das Tool sagt Ihnen, wenn ein Zeichen nicht gezeichnet werden kann."
+    },
+    {
+      "q": "Kann ich ein Bild oder Logo hinzufügen?",
+      "a": "Noch nicht. Diese Version fügt nur Text hinzu."
+    },
+    {
+      "q": "Funktioniert es bei gedrehten Seiten oder im Querformat?",
+      "a": "Ja. Der Text wird auf jeder Seite zentriert und so gedreht, dass er zur Darstellung der Seite passt."
+    },
+    {
+      "q": "Wird meine PDF hochgeladen?",
+      "a": "Nein. Sie wird in Ihrem Browser geändert und nie an einen Server gesendet."
+    },
+    {
+      "q": "Was ist mit passwortgeschützten PDFs?",
+      "a": "Sie können hier nicht geändert werden. Entfernen Sie zuerst das Passwort."
+    }
+  ]
+}

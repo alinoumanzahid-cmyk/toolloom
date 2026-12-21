@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "AVIF कनवर्टर",
+    "error.wrongType": "{name}: यह टूल AVIF इमेज लेता है।",
+    "error.empty": "{name}: फ़ाइल खाली है।",
+    "error.tooLarge": "{name}: 50 MB से बड़ी है।",
+    "drop.title": "AVIF इमेज यहाँ खींचकर छोड़ें",
+    "drop.hint": "AVIF, हर फ़ाइल 50 MB तक। आपके ब्राउज़र को AVIF खोलना आना चाहिए (सभी मौजूदा ब्राउज़र खोल लेते हैं)।",
+    "drop.button": "AVIF इमेज चुनें",
+    "convertToLabel": "इसमें बदलें",
+    "convertTo": "{format} में बदलें",
+    "quality": "क्वालिटी",
+    "qualityAria": "JPG क्वालिटी",
+    "downloadAllZip": "सब डाउनलोड करें (ZIP)",
+    "clearAll": "सब साफ़ करें"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "numbers.title": "Your numbers",
+    "numbers.label": "Numbers, separated by commas, spaces or new lines",
+    "results.title": "Results",
+    "mean": "Mean (average)",
+    "median": "Median",
+    "mode": "Mode",
+    "range": "Range",
+    "countSum": "Count and sum",
+    "sdPop": "Standard deviation (population)",
+    "sdSample": "Standard deviation (sample)",
+    "variance": "Variance (population / sample)",
+    "mode.none": "None (no number repeats)",
+    "sd.needTwo": "Needs at least 2 numbers",
+    "range.fromTo": "{min} to {max}",
+    "countSum.value": "{count} numbers, sum {sum}",
+    "results.empty": "Enter some numbers to see the results.",
+    "error.empty": "Type or paste some numbers."
+  }
+}

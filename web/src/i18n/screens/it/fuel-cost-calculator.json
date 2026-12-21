@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "La distanza deve essere maggiore di zero.",
+    "error.economy": "Il consumo deve essere maggiore di zero.",
+    "error.price": "Il prezzo del carburante non può essere negativo.",
+    "tripDetails": "Dettagli del viaggio",
+    "distance": "Distanza",
+    "distanceUnit": "Unità di distanza",
+    "unit.km": "Chilometri",
+    "unit.mi": "Miglia",
+    "economy": "Consumo",
+    "economyUnit": "Unità di consumo",
+    "eff.l100": "Litri ogni 100 km",
+    "eff.kml": "Chilometri al litro",
+    "eff.mpgus": "Miglia per gallone USA",
+    "eff.mpguk": "Miglia per gallone UK",
+    "price": "Prezzo del carburante",
+    "priceUnit": "Unità di prezzo",
+    "priceUnit.l": "Al litro",
+    "priceUnit.usgal": "Al gallone USA",
+    "priceUnit.ukgal": "Al gallone UK",
+    "tripCost": "Costo del viaggio",
+    "fuelNeeded": "Carburante necessario",
+    "litres": "{n} litri",
+    "totalCost": "Costo totale",
+    "costPerKm": "Costo al chilometro",
+    "costPerMile": "Costo al miglio",
+    "enterAll": "Inserisci distanza, consumo e prezzo del carburante.",
+    "note": "Una stima. Il consumo reale varia con velocità, traffico e carico."
+  }
+}

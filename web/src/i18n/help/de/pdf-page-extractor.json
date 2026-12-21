@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre PDF-Datei hinzu. Die Seitenzahl wird angezeigt.",
+    "Wählen Sie, ob die eingegebenen Seiten behalten oder gelöscht werden sollen.",
+    "Geben Sie die Seiten ein, zum Beispiel 1, 3-5, 8. Die Seitenzählung beginnt bei 1.",
+    "Drücken Sie PDF erstellen und laden Sie sie herunter."
+  ],
+  "benefits": [
+    "Extrahieren Sie Seiten in eine neue PDF, in der eingegebenen Reihenfolge, oder löschen Sie Seiten und behalten Sie den Rest.",
+    "Einfache Seitenlisten wie 1, 3-5, 8, die dem entsprechen, was Sie in Ihrem PDF-Betrachter sehen.",
+    "Der Text bleibt scharf, weil die Seiten unverändert kopiert werden.",
+    "Privat: Ihr Dokument verlässt Ihr Gerät nie."
+  ],
+  "examples": [
+    "Die Eingabe 2, 4-5 behält die Seiten 2, 4 und 5 als PDF mit 3 Seiten.",
+    "Die Eingabe 1 mit Diese Seiten löschen entfernt das Deckblatt und behält den Rest."
+  ],
+  "faq": [
+    {
+      "q": "Werden meine PDFs hochgeladen?",
+      "a": "Nein. Die Seiten werden in Ihrem Browser extrahiert, Ihre Datei bleibt also auf Ihrem Gerät."
+    },
+    {
+      "q": "Wie schreibe ich die Seitenliste?",
+      "a": "Trennen Sie Seiten durch Kommas und verwenden Sie einen Bindestrich für einen Bereich, zum Beispiel 1, 3-5, 8. Die Seitenzählung beginnt bei 1. Die Seiten werden in der Reihenfolge verwendet, in der Sie sie eingeben."
+    },
+    {
+      "q": "Kann ich mit diesem Tool Seiten neu anordnen?",
+      "a": "Ja. Im Modus Behalten erzeugt 3, 1, 2 eine PDF mit Seite 3 zuerst, dann Seite 1, dann Seite 2."
+    },
+    {
+      "q": "Kann ich alle Seiten löschen?",
+      "a": "Nein. Eine PDF braucht mindestens eine Seite, Sie sehen also eine Meldung, wenn die Liste alle Seiten entfernt."
+    },
+    {
+      "q": "Was ist mit passwortgeschützten PDFs?",
+      "a": "Sie können hier nicht geändert werden. Entfernen Sie zuerst das Passwort in der App, mit der Sie sie geschützt haben."
+    },
+    {
+      "q": "Bleiben Lesezeichen, Formularfelder und Links erhalten?",
+      "a": "Seiteninhalt, Text und Bilder bleiben erhalten. Lesezeichen, Formularfelder und Links zu anderen Seiten werden möglicherweise nicht übernommen."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "strings": {
+  "roman.aria": "Conversor de números romanos",
+  "roman.field": "Número ou numeral romano",
+  "roman.toRoman": "Em números romanos",
+  "roman.toNumber": "Como número",
+  "roman.error.empty": "Digite um número de 1 a 3999 ou um numeral romano como XIV.",
+  "roman.error.range": "Aqui os números romanos vão de 1 a 3999.",
+  "roman.error.invalid": "Este não é um numeral romano válido. Use I, V, X, L, C, D e M na forma padrão, como XIV."
+ }
+}

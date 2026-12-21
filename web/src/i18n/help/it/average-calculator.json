@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Scrivi o incolla i tuoi numeri, separati da virgole, spazi o a capo.",
+    "Leggi subito media, mediana, moda e intervallo.",
+    "Scorri verso il basso per vedere deviazione standard e varianza, calcolate sia per una popolazione sia per un campione."
+  ],
+  "benefits": [
+    "Mostra in un unico posto tutte le statistiche più comuni.",
+    "Accetta numeri incollati da un foglio di calcolo, uno per riga.",
+    "Fornisce sia la deviazione standard della popolazione sia quella del campione.",
+    "Gestisce fino a 10.000 numeri e non li invia da nessuna parte."
+  ],
+  "examples": [
+    "Per 12, 15, 15, 18, 22, 30 la media è 18.666667, la mediana è 16.5 e la moda è 15.",
+    "I numeri 1, 2, 3, 4, 5 hanno un intervallo di 4 e una deviazione standard campionaria di 1.581139.",
+    "Per 1, 1, 2, 2, 3 ci sono due mode, 1 e 2."
+  ],
+  "faq": [
+    {
+      "q": "Qual è la differenza tra media, mediana e moda?",
+      "a": "La media è la somma divisa per la quantità di numeri. La mediana è il numero centrale una volta ordinati. La moda è il numero che compare più spesso."
+    },
+    {
+      "q": "E se nessun numero si ripete?",
+      "a": "Allora non c'è nessuna moda e la calcolatrice te lo dice. Se due o più numeri compaiono lo stesso numero massimo di volte, vengono mostrati tutti."
+    },
+    {
+      "q": "Quale deviazione standard devo usare?",
+      "a": "Usa quella della popolazione quando i tuoi numeri sono l'intero gruppo che ti interessa. Usa quella del campione quando sono un campione preso da un gruppo più grande. Quella del campione divide per la quantità meno uno."
+    },
+    {
+      "q": "Come si trova la mediana con una quantità pari di valori?",
+      "a": "È la media dei due numeri centrali una volta ordinato l'elenco."
+    }
+  ]
+}

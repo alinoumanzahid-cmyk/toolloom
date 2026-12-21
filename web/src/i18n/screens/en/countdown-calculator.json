@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "Your event",
+    "eventName": "Event name",
+    "optional": "optional",
+    "dateTime": "Date and time",
+    "error.invalid": "Please enter a valid date and time.",
+    "timeLeft": "Time left",
+    "heading.untilNamed": "Time until {name}",
+    "heading.untilDefault": "Time until your event",
+    "heading.sinceNamed": "Time since {name}",
+    "heading.sinceDefault": "Time since your event",
+    "unit.days": "Days",
+    "unit.hours": "Hours",
+    "unit.minutes": "Minutes",
+    "unit.seconds": "Seconds",
+    "note.timeZone": "In your device's local time zone.",
+    "empty": "Choose a date and time to start the countdown."
+  }
+}

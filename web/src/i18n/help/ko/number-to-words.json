@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "숫자를 선택하거나, 수표 금액이라면 금액을 선택하세요.",
+    "숫자나 금액을 입력하세요. 쉼표를 넣어도 됩니다.",
+    "금액이라면 통화를 선택하세요. one hundred and twenty처럼 and를 넣으려면 영국식을 체크하세요.",
+    "복사를 눌러 글자로 바꾼 결과를 사용하세요."
+  ],
+  "benefits": [
+    "최대 999 quadrillion까지의 숫자를 처리합니다.",
+    "수표 모드에서는 달러, 파운드, 유로와 센트 또는 펜스를 지원합니다.",
+    "미국식과 영국식 표기를 지원합니다.",
+    "무료이며 개인정보를 보호합니다."
+  ],
+  "examples": [
+    "1234는 one thousand two hundred thirty-four이고, 영국식으로는 one thousand two hundred and thirty-four입니다.",
+    "1234.56을 미국 수표 금액으로 바꾸면 one thousand two hundred thirty-four dollars and fifty-six cents입니다.",
+    "3.14는 three point one four입니다."
+  ],
+  "faq": [
+    {
+      "q": "수표에 금액은 어떻게 쓰나요?",
+      "a": "긴 줄에는 금액을 글자로, 칸에는 숫자로 씁니다. 여기서 금액 모드를 사용하면 one hundred dollars and fifty cents 같은 글자 표기를 얻을 수 있습니다."
+    },
+    {
+      "q": "미국식과 영국식은 무엇이 다른가요?",
+      "a": "영국 영어는 one hundred and five처럼 백 단위 뒤에 and를 넣습니다. 미국 영어는 보통 one hundred five처럼 생략합니다."
+    },
+    {
+      "q": "소수는 어떻게 읽나요?",
+      "a": "숫자 모드에서는 소수점 뒤의 숫자를 하나씩 읽으므로 3.14는 three point one four가 됩니다."
+    },
+    {
+      "q": "얼마나 큰 숫자까지 쓸 수 있나요?",
+      "a": "18자리, 즉 999 quadrillion까지입니다."
+    }
+  ]
+}

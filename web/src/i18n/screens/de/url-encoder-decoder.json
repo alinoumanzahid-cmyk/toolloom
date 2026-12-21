@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "Ihre Eingabe",
+    "result": "Ergebnis",
+    "resultPlaceholder": "Das Ergebnis erscheint hier.",
+    "common.copy": "Kopieren",
+    "common.copied": "Kopiert",
+    "common.clear": "Leeren",
+    "url.label": "URL-Kodierer und -Dekodierer",
+    "url.placeholderEncode": "Text oder URL zum Kodieren eingeben oder einfügen…",
+    "url.placeholderDecode": "Kodierte URL oder kodierten Text zum Dekodieren einfügen…",
+    "url.mode": "Modus",
+    "url.encode": "Kodieren",
+    "url.decode": "Dekodieren",
+    "url.scopeComponent": "Ganzer Wert (kodiert auch / ? & = und #)",
+    "url.scopeFull": "Vollständige URL (lässt / ? & = und # unverändert)",
+    "options": "Optionen",
+    "url.plus": "+ als Leerzeichen behandeln (Formulardaten)"
+  }
+}

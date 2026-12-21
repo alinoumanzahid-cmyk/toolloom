@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez Nombre, ou Argent pour un montant de chèque.",
+    "Saisissez le nombre ou le montant. Les virgules sont acceptées.",
+    "Pour l'argent, choisissez la devise. Cochez le style britannique si vous voulez le mot and, comme dans one hundred and twenty.",
+    "Appuyez sur Copier pour utiliser le texte."
+  ],
+  "benefits": [
+    "Gère les nombres jusqu'à 999 quadrillions.",
+    "Mode chèque avec dollars, livres ou euros et les centimes ou pence.",
+    "Formulation américaine et britannique.",
+    "Gratuit et privé."
+  ],
+  "examples": [
+    "1234 s'écrit one thousand two hundred thirty-four, et en style britannique one thousand two hundred and thirty-four.",
+    "1234,56 comme montant de chèque américain s'écrit one thousand two hundred thirty-four dollars and fifty-six cents.",
+    "3,14 s'écrit three point one four."
+  ],
+  "faq": [
+    {
+      "q": "Comment écrire un montant sur un chèque ?",
+      "a": "Écrivez le montant en lettres sur la ligne longue et en chiffres dans la case. Utilisez ici le mode Argent pour obtenir le texte, par exemple one hundred dollars and fifty cents."
+    },
+    {
+      "q": "Quelle est la différence entre le style américain et le style britannique ?",
+      "a": "L'anglais britannique ajoute and après les centaines, comme dans one hundred and five. L'anglais américain l'omet généralement, comme dans one hundred five."
+    },
+    {
+      "q": "Comment les décimales sont-elles lues ?",
+      "a": "En mode Nombre, chaque chiffre après la virgule est lu séparément : 3,14 devient three point one four."
+    },
+    {
+      "q": "Quelle taille de nombre puis-je utiliser ?",
+      "a": "Jusqu'à 18 chiffres, soit 999 quadrillions."
+    }
+  ]
+}

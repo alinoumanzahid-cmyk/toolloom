@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "Date, heure et fuseau",
+    "field.date": "Date",
+    "field.time": "Heure",
+    "field.timeZone": "Fuseau horaire",
+    "yourDevice": "{tz} (votre appareil)",
+    "useMine": "Utiliser mon fuseau horaire",
+    "useNow": "Utiliser l'heure actuelle",
+    "error.invalid": "Saisissez une date et une heure valides.",
+    "result.title": "Le même instant dans le monde",
+    "col.city": "Ville",
+    "col.time": "Heure",
+    "col.date": "Date",
+    "col.offset": "Décalage",
+    "dayDiff": " ({diff} jour)"
+  }
+}

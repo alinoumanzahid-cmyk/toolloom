@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Adicione seu arquivo PDF. O número de páginas é mostrado.",
+  "Escolha se quer manter as páginas digitadas ou excluí-las.",
+  "Digite as páginas, por exemplo 1, 3-5, 8. A numeração começa em 1.",
+  "Toque em Criar PDF e baixe-o."
+ ],
+ "benefits": [
+  "Extraia páginas para um novo PDF, na ordem em que você as digitar, ou exclua páginas e mantenha o resto.",
+  "Listas de páginas simples, como 1, 3-5, 8, que correspondem ao que você vê no seu leitor de PDF.",
+  "Mantém o texto nítido, porque as páginas são copiadas como estão.",
+  "Privado: seu documento nunca sai do seu dispositivo."
+ ],
+ "examples": [
+  "Digitar 2, 4-5 mantém as páginas 2, 4 e 5 em um PDF de 3 páginas.",
+  "Digitar 1 com Excluir estas páginas remove a capa e mantém o resto."
+ ],
+ "faq": [
+  {
+   "q": "Meus PDFs são enviados?",
+   "a": "Não. As páginas são extraídas no seu navegador, então seu arquivo fica no seu dispositivo."
+  },
+  {
+   "q": "Como escrevo a lista de páginas?",
+   "a": "Separe as páginas com vírgulas e use um traço para um intervalo, por exemplo 1, 3-5, 8. A numeração começa em 1. As páginas são usadas na ordem em que você as digita."
+  },
+  {
+   "q": "Posso reordenar páginas com esta ferramenta?",
+   "a": "Sim. No modo Manter, 3, 1, 2 cria um PDF com a página 3 primeiro, depois a 1 e depois a 2."
+  },
+  {
+   "q": "Posso excluir todas as páginas?",
+   "a": "Não. Um PDF precisa de pelo menos uma página, então você verá uma mensagem se a lista remover todas."
+  },
+  {
+   "q": "E PDFs protegidos por senha?",
+   "a": "Não podem ser alterados aqui. Antes, remova a senha no aplicativo que você usou para protegê-los."
+  },
+  {
+   "q": "Marcadores, campos de formulário e links serão mantidos?",
+   "a": "O conteúdo das páginas, o texto e as imagens são mantidos. Marcadores, campos de formulário e links para outras páginas podem não ser levados."
+  }
+ ]
+}

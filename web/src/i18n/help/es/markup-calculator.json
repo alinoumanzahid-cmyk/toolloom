@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Elige qué datos tienes: costo y recargo, costo y precio, o precio y el margen que quieres.",
+    "Introduce los dos números.",
+    "Lee el precio de venta, el costo, la ganancia, el recargo y el margen."
+  ],
+  "benefits": [
+    "Muestra recargo y margen lado a lado para que nunca se confundan.",
+    "Funciona de ida y de vuelta.",
+    "Útil para fijar precios en una tienda, reventa y cotización de trabajos.",
+    "Gratis y privado, en cualquier moneda."
+  ],
+  "examples": [
+    "Un costo de 50 con un recargo del 40% da un precio de venta de 70, una ganancia de 20 y un margen del 28.57%.",
+    "Comprar a 80 y vender a 100 es un recargo del 25% y un margen del 20%.",
+    "Para mantener un margen del 30% con un precio de 100, el producto puede costar como máximo 70."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre recargo y margen?",
+      "a": "El recargo es la ganancia como porcentaje del costo. El margen es la ganancia como porcentaje del precio de venta. La misma venta tiene un margen menor que el recargo, por eso un recargo del 25% es solo un margen del 20%."
+    },
+    {
+      "q": "¿Cómo calculo un precio de venta a partir del recargo?",
+      "a": "Multiplica el costo por uno más el recargo. Para un costo de 50 y un recargo del 40%, 50 × 1.4 = 70."
+    },
+    {
+      "q": "¿Cuál debo usar para fijar precios?",
+      "a": "Muchas tiendas usan el recargo porque parte del costo que conocen. El margen es lo que queda de cada venta, así que mide mejor qué parte de tus ingresos conservas."
+    },
+    {
+      "q": "¿Incluye impuestos, comisiones o envío?",
+      "a": "No. Suma esos costos al costo si quieres que cuenten en la ganancia."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Reordenar páginas de PDF",
+    "count": "{n} de {count} páginas conservadas",
+    "reverse": "Invertir el orden",
+    "pageAlt": "Página {p}",
+    "pageLabel": "Página {p}",
+    "moveEarlier": "Mover la página {p} antes",
+    "moveLater": "Mover la página {p} después",
+    "removePage": "Quitar la página {p}",
+    "saving": "Guardando…",
+    "save": "Guardar el nuevo PDF",
+    "chooseAnother": "Elegir otro PDF",
+    "error.saveFailed": "No se pudo guardar el PDF.",
+    "result.one": "Se guardó un PDF con {n} página.",
+    "result.other": "Se guardó un PDF con {n} páginas."
+  }
+}

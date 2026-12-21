@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaLabel.delete": "PDF صفحات ہٹانے کا ٹول",
+    "ariaLabel.extract": "PDF صفحات نکالنے کا ٹول",
+    "pageCount.one": "{n} صفحہ",
+    "pageCount.other": "{n} صفحات",
+    "modeLegend": "آپ جو صفحات لکھیں ان کا کیا کرنا ہے",
+    "modeKeep": "صرف یہی صفحات رکھیں",
+    "modeDelete": "یہ صفحات ہٹائیں",
+    "pagesToDelete": "ہٹانے والے صفحات",
+    "pages": "صفحات",
+    "pagesHint": "مثلاً 1, 3-5, 8",
+    "plan.one": "نئی PDF میں {n} صفحہ ہوگا: {list}",
+    "plan.other": "نئی PDF میں {n} صفحات ہوں گے: {list}",
+    "plan.typeDelete": "ہٹانے والے صفحات لکھیں۔",
+    "plan.type": "صفحات لکھیں۔",
+    "creating": "بنائی جا رہی ہے…",
+    "create": "PDF بنائیں",
+    "chooseAnother": "دوسری PDF منتخب کریں",
+    "created.one": "{n} صفحے کی PDF بن گئی۔",
+    "created.other": "{n} صفحات کی PDF بن گئی۔",
+    "error.create": "PDF بنائی نہیں جا سکی۔"
+  }
+}

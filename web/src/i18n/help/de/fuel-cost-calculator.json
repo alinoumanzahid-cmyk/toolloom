@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie die Strecke ein und wählen Sie Meilen oder Kilometer.",
+    "Geben Sie Ihren Kraftstoffverbrauch ein und wählen Sie die Einheit: L/100 km, km pro Liter, US-MPG oder UK-MPG.",
+    "Geben Sie den Kraftstoffpreis ein und wählen Sie pro Liter, pro US-Gallone oder pro britischer Gallone.",
+    "Lesen Sie den benötigten Kraftstoff, die Gesamtkosten und die Kosten pro Meile oder Kilometer ab."
+  ],
+  "benefits": [
+    "Verarbeitet jede gängige Verbrauchseinheit, auch US- und UK-MPG, die nicht dasselbe sind.",
+    "Mischen Sie Einheiten frei, zum Beispiel gefahrene Kilometer mit einem Preis pro Gallone.",
+    "Zeigt die Kosten pro Meile oder Kilometer, praktisch zum Vergleichen von Autos oder zum Teilen der Kosten.",
+    "Privat und sofort: Nichts verlässt Ihren Browser."
+  ],
+  "examples": [
+    "300 km bei 7,5 L/100 km brauchen 22,5 Liter, das kostet bei 1,50 pro Liter 33,75.",
+    "Eine britische Gallone ist größer als eine US-Gallone, daher sind 40 UK-MPG etwa 33,3 US-MPG."
+  ],
+  "faq": [
+    {
+      "q": "Wie berechne ich die Kraftstoffkosten für eine Fahrt?",
+      "a": "Berechnen Sie aus Strecke und Kraftstoffverbrauch den verbrauchten Kraftstoff und multiplizieren Sie ihn mit dem Preis. Bei 7,5 L/100 km verbrauchen 300 km 300 x 7,5 / 100 = 22,5 Liter."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen US- und UK-MPG?",
+      "a": "Eine britische (imperiale) Gallone ist etwa 20 % größer als eine US-Gallone, daher zeigt dasselbe Auto einen höheren UK-MPG-Wert. Wählen Sie die Einheit, die Ihr Auto anzeigt."
+    },
+    {
+      "q": "Wie rechne ich MPG in L/100 km um?",
+      "a": "Teilen Sie 235,21 durch die US-MPG oder 282,48 durch die UK-MPG. Zum Beispiel sind 30 US-MPG etwa 7,84 L/100 km."
+    },
+    {
+      "q": "Ist die Schätzung exakt?",
+      "a": "Sie ist eine Schätzung. Der tatsächliche Verbrauch ändert sich mit Geschwindigkeit, Verkehr, Wetter, Beladung und Fahrstil."
+    },
+    {
+      "q": "Kann ich es für eine Hin- und Rückfahrt nutzen?",
+      "a": "Ja. Geben Sie die Gesamtstrecke für beide Richtungen ein."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

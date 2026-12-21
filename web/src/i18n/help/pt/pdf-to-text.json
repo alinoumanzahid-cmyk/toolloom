@@ -1,0 +1,41 @@
+{
+ "howTo": [
+  "Escolha um PDF ou arraste-o para a caixa.",
+  "Aguarde enquanto cada página é lida. O texto aparece abaixo.",
+  "Marque a opção se quiser um título de Página antes de cada página.",
+  "Toque em Copiar texto ou em Baixar .txt."
+ ],
+ "benefits": [
+  "Funciona no seu dispositivo, então documentos confidenciais continuam privados.",
+  "Copia tudo com um toque ou salva um arquivo .txt.",
+  "Títulos de página opcionais facilitam acompanhar documentos longos.",
+  "Avisa com clareza quando um PDF é um documento escaneado sem texto de verdade."
+ ],
+ "examples": [
+  "Copie as palavras de um relatório para colar em um e-mail ou documento.",
+  "Salve um artigo como arquivo .txt para ler ou pesquisar.",
+  "Confira rapidamente se um PDF tem texto de verdade ou só imagens de páginas."
+ ],
+ "faq": [
+  {
+   "q": "Por que não encontrou texto?",
+   "a": "O PDF provavelmente é um documento escaneado ou uma foto, então as palavras são imagens. Esta ferramenta lê só texto de verdade. Para documentos escaneados é preciso reconhecimento óptico de caracteres (OCR)."
+  },
+  {
+   "q": "Ela mantém o layout?",
+   "a": "Mantém a ordem de leitura e as quebras de linha, mas não colunas, tabelas nem formatação. O resultado é texto simples."
+  },
+  {
+   "q": "Ela lê texto dentro de imagens?",
+   "a": "Não. Só é extraído o texto que está guardado no PDF como texto."
+  },
+  {
+   "q": "Meu documento é enviado?",
+   "a": "Não. O PDF é lido dentro do seu navegador e nunca sai do seu dispositivo."
+  },
+  {
+   "q": "Por que algumas palavras ficam estranhas?",
+   "a": "Alguns PDFs guardam o texto de forma incomum, o que pode gerar espaços faltando ou caracteres estranhos. Tente copiar pelo próprio leitor de PDF para comparar."
+  }
+ ]
+}

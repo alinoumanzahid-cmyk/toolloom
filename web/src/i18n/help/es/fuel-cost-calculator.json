@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Introduce la distancia y elige millas o kilómetros.",
+    "Introduce el rendimiento de tu combustible y elige su unidad: L/100 km, km por litro, MPG de EE. UU. o MPG del Reino Unido.",
+    "Introduce el precio del combustible y elige por litro, por galón estadounidense o por galón británico.",
+    "Lee el combustible necesario, el costo total y el costo por milla o kilómetro."
+  ],
+  "benefits": [
+    "Maneja todas las unidades habituales de rendimiento, incluidos los MPG de EE. UU. y del Reino Unido, que no son iguales.",
+    "Mezcla unidades libremente, por ejemplo kilómetros recorridos con un precio por galón.",
+    "Muestra el costo por milla o kilómetro, útil para comparar autos o repartir gastos.",
+    "Privado e instantáneo: nada sale de tu navegador."
+  ],
+  "examples": [
+    "300 km a 7.5 L/100 km necesitan 22.5 litros, que cuestan 33.75 a 1.50 el litro.",
+    "Un galón británico es más grande que un galón estadounidense, así que 40 MPG británicos son unos 33.3 MPG estadounidenses."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo calculo el costo de combustible de un viaje?",
+      "a": "Calcula el combustible usado a partir de la distancia y el rendimiento, y multiplica por el precio. A 7.5 L/100 km, 300 km usan 300 x 7.5 / 100 = 22.5 litros."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre los MPG de EE. UU. y los del Reino Unido?",
+      "a": "Un galón británico (imperial) es un 20% más grande que un galón estadounidense, así que el mismo auto muestra una cifra de MPG más alta en el Reino Unido. Elige la unidad que indique tu auto."
+    },
+    {
+      "q": "¿Cómo convierto MPG a L/100 km?",
+      "a": "Divide 235.21 entre los MPG de EE. UU., o 282.48 entre los MPG del Reino Unido. Por ejemplo, 30 MPG de EE. UU. son unos 7.84 L/100 km."
+    },
+    {
+      "q": "¿La estimación es exacta?",
+      "a": "Es una estimación. El consumo real cambia con la velocidad, el tráfico, el clima, la carga y el estilo de conducción."
+    },
+    {
+      "q": "¿Puedo usarla para un viaje de ida y vuelta?",
+      "a": "Sí. Introduce la distancia total de los dos trayectos."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

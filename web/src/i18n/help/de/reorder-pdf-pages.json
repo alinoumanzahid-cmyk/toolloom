@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Wählen Sie eine PDF aus. Kleine Bilder ihrer Seiten erscheinen.",
+    "Verschieben Sie eine Seite mit den Pfeilen unter ihr nach vorn oder hinten. Mit dem Kreuz entfernen Sie sie.",
+    "Drücken Sie Reihenfolge umkehren, um das ganze Dokument umzudrehen, oder Zurücksetzen, um von vorn zu beginnen.",
+    "Drücken Sie Neue PDF speichern."
+  ],
+  "benefits": [
+    "Seitenvorschauen machen es leicht, die richtige Seite zu finden.",
+    "Verschieben, Entfernen und Umkehren an einem Ort.",
+    "Die Originaldatei wird nie verändert. Sie erhalten eine neue PDF.",
+    "Alles geschieht auf Ihrem Gerät."
+  ],
+  "examples": [
+    "Verschieben Sie die letzte Seite nach vorn, um sie zum Deckblatt zu machen.",
+    "Kehren Sie ein gescanntes Dokument um, das verkehrt herum eingezogen wurde.",
+    "Entfernen Sie eine leere Seite und tauschen Sie zwei Seiten in einem Zug."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich Seiten neu anordnen, ohne meine PDF hochzuladen?",
+      "a": "Ja. Die Seiten werden in Ihrem Browser angezeigt und neu angeordnet, und die neue PDF wird auf Ihrem Gerät erstellt."
+    },
+    {
+      "q": "Wie viele Seiten kann es verarbeiten?",
+      "a": "Vorschauen werden für PDFs mit bis zu 60 Seiten angezeigt. Längere Dateien funktionieren weiterhin, aber die Kacheln zeigen dann Seitenzahlen statt Bilder."
+    },
+    {
+      "q": "Kann ich hier auch Seiten löschen?",
+      "a": "Ja. Drücken Sie das Kreuz unter einer Seite. Zum Entfernen vieler Seiten nach Nummer ist das Tool PDF-Seiten extrahieren schneller."
+    },
+    {
+      "q": "Ändert sich die Qualität?",
+      "a": "Nein. Die Seiten werden unverändert kopiert, der Text bleibt also scharf und durchsuchbar."
+    },
+    {
+      "q": "Warum lässt sich meine PDF nicht öffnen?",
+      "a": "Sie ist möglicherweise beschädigt oder passwortgeschützt. Passwortgeschützte Dateien müssen zuerst entsperrt werden."
+    }
+  ]
+}

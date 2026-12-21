@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "numbers.title": "Ihre Zahlen",
+    "numbers.label": "Zahlen, getrennt durch Kommas, Leerzeichen oder Zeilenumbrüche",
+    "results.title": "Ergebnisse",
+    "mean": "Mittelwert (Durchschnitt)",
+    "median": "Median",
+    "mode": "Modus",
+    "range": "Spannweite",
+    "countSum": "Anzahl und Summe",
+    "sdPop": "Standardabweichung (Grundgesamtheit)",
+    "sdSample": "Standardabweichung (Stichprobe)",
+    "variance": "Varianz (Grundgesamtheit / Stichprobe)",
+    "mode.none": "Keiner (keine Zahl wiederholt sich)",
+    "sd.needTwo": "Mindestens 2 Zahlen nötig",
+    "range.fromTo": "{min} bis {max}",
+    "countSum.value": "{count} Zahlen, Summe {sum}",
+    "results.empty": "Geben Sie Zahlen ein, um die Ergebnisse zu sehen.",
+    "error.empty": "Geben Sie Zahlen ein oder fügen Sie sie ein."
+  }
+}

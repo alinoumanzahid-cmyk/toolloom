@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "PDF to text",
+    "progress": "Reading page {page} of {total}…",
+    "error.unreadable": "The PDF could not be read.",
+    "error.copyBlocked": "Copying was blocked. Select the text and copy it yourself.",
+    "pages.one": "{n} page",
+    "pages.other": "{n} pages",
+    "empty": "No text was found. This PDF is probably a scan or a photo of a document, so its words are pictures. This tool cannot read pictures of text.",
+    "headings": "Add a “Page n” heading before each page",
+    "extractedText": "Extracted text",
+    "copyText": "Copy text",
+    "downloadTxt": "Download .txt",
+    "chooseAnother": "Choose another PDF"
+  }
+}

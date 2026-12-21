@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 페이지 순서 변경",
+    "count": "{count}쪽 중 {n}쪽 유지",
+    "reverse": "순서 뒤집기",
+    "pageAlt": "{p}쪽",
+    "pageLabel": "{p}쪽",
+    "moveEarlier": "{p}쪽을 앞으로 이동",
+    "moveLater": "{p}쪽을 뒤로 이동",
+    "removePage": "{p}쪽 삭제",
+    "saving": "저장하는 중…",
+    "save": "새 PDF 저장",
+    "chooseAnother": "다른 PDF 선택",
+    "error.saveFailed": "PDF를 저장할 수 없습니다.",
+    "result.other": "{n}쪽짜리 PDF를 저장했습니다."
+  }
+}

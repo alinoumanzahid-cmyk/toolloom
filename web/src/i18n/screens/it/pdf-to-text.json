@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "Da PDF a testo",
+    "progress": "Lettura della pagina {page} di {total}…",
+    "error.unreadable": "Impossibile leggere il PDF.",
+    "error.copyBlocked": "La copia è stata bloccata. Seleziona il testo e copialo tu.",
+    "pages.one": "{n} pagina",
+    "pages.other": "{n} pagine",
+    "empty": "Non è stato trovato nessun testo. Probabilmente questo PDF è una scansione o la foto di un documento, quindi le parole sono immagini. Questo strumento non può leggere le immagini di testo.",
+    "headings": "Aggiungi un titolo “Pagina n” prima di ogni pagina",
+    "extractedText": "Testo estratto",
+    "copyText": "Copia il testo",
+    "downloadTxt": "Scarica .txt",
+    "chooseAnother": "Scegli un altro PDF"
+  }
+}

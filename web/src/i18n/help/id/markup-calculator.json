@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Pilih yang Anda ketahui: modal dan markup, modal dan harga, atau harga dan margin yang diinginkan.",
+    "Masukkan kedua angka.",
+    "Lihat harga jual, modal, laba, markup, dan margin."
+  ],
+  "benefits": [
+    "Menampilkan markup dan margin berdampingan agar tidak tertukar.",
+    "Bisa menghitung maju dan mundur.",
+    "Berguna untuk menentukan harga toko, jual kembali, dan penawaran pekerjaan.",
+    "Gratis dan privat, dalam mata uang apa pun."
+  ],
+  "examples": [
+    "Modal 50 dengan markup 40% menghasilkan harga jual 70, laba 20, dan margin 28.57%.",
+    "Membeli seharga 80 dan menjual seharga 100 berarti markup 25% dan margin 20%.",
+    "Untuk mempertahankan margin 30% pada harga 100, modal produk paling tinggi 70."
+  ],
+  "faq": [
+    {
+      "q": "Apa beda markup dan margin?",
+      "a": "Markup adalah laba sebagai persentase dari modal. Margin adalah laba sebagai persentase dari harga jual. Untuk penjualan yang sama, margin lebih rendah daripada markup, jadi markup 25% hanya margin 20%."
+    },
+    {
+      "q": "Bagaimana menghitung harga jual dari markup?",
+      "a": "Kalikan modal dengan satu ditambah markup. Untuk modal 50 dan markup 40%, 50 × 1.4 = 70."
+    },
+    {
+      "q": "Mana yang sebaiknya dipakai untuk menentukan harga?",
+      "a": "Banyak toko memakai markup karena dimulai dari modal yang mereka ketahui. Margin adalah sisa dari setiap penjualan, jadi ukuran yang lebih baik untuk melihat berapa bagian pendapatan yang Anda simpan."
+    },
+    {
+      "q": "Apakah ini sudah termasuk pajak, biaya, atau ongkos kirim?",
+      "a": "Tidak. Tambahkan biaya-biaya itu ke angka modal jika ingin dihitung dalam laba."
+    }
+  ]
+}

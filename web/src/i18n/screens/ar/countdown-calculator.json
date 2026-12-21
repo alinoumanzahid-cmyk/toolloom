@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "مناسبتك",
+    "eventName": "اسم المناسبة",
+    "optional": "اختياري",
+    "dateTime": "التاريخ والوقت",
+    "error.invalid": "أدخل تاريخًا ووقتًا صالحين.",
+    "timeLeft": "الوقت المتبقي",
+    "heading.untilNamed": "الوقت المتبقي على {name}",
+    "heading.untilDefault": "الوقت المتبقي على مناسبتك",
+    "heading.sinceNamed": "الوقت المنقضي منذ {name}",
+    "heading.sinceDefault": "الوقت المنقضي منذ مناسبتك",
+    "unit.days": "أيام",
+    "unit.hours": "ساعات",
+    "unit.minutes": "دقائق",
+    "unit.seconds": "ثوانٍ",
+    "note.timeZone": "بحسب المنطقة الزمنية المحلية لجهازك.",
+    "empty": "اختر تاريخًا ووقتًا لبدء العدّ التنازلي."
+  }
+}

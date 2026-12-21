@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "Il tuo evento",
+    "eventName": "Nome dell'evento",
+    "optional": "facoltativo",
+    "dateTime": "Data e ora",
+    "error.invalid": "Inserisci una data e un'ora valide.",
+    "timeLeft": "Tempo rimasto",
+    "heading.untilNamed": "Tempo mancante a {name}",
+    "heading.untilDefault": "Tempo mancante al tuo evento",
+    "heading.sinceNamed": "Tempo trascorso da {name}",
+    "heading.sinceDefault": "Tempo trascorso dal tuo evento",
+    "unit.days": "Giorni",
+    "unit.hours": "Ore",
+    "unit.minutes": "Minuti",
+    "unit.seconds": "Secondi",
+    "note.timeZone": "Nel fuso orario locale del tuo dispositivo.",
+    "empty": "Scegli una data e un'ora per avviare il conto alla rovescia."
+  }
+}

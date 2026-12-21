@@ -1,0 +1,23 @@
+{
+ "strings": {
+  "cost": "Custo",
+  "markupPct": "Markup (%)",
+  "sellingPrice": "Preço de venda",
+  "marginWant": "Margem desejada (%)",
+  "error.marginUnder": "A margem deve ser menor que 100%.",
+  "error.markupAbove": "O markup deve ser maior que -100%.",
+  "error.priceMore": "O preço de venda deve ser maior que 0.",
+  "error.costMore": "O custo deve ser maior que 0.",
+  "error.both": "Digite os dois números.",
+  "know.title": "O que você já sabe?",
+  "know.aria": "O que calcular",
+  "tab.markup": "Custo e markup",
+  "tab.price": "Custo e preço",
+  "tab.margin": "Preço e margem",
+  "result.title": "Resultado",
+  "profit": "Lucro",
+  "markupDef": "Markup (lucro sobre o custo)",
+  "marginDef": "Margem (lucro sobre o preço)",
+  "note": "Markup é o lucro dividido pelo custo. Margem é o lucro dividido pelo preço de venda, por isso é sempre menor."
+ }
+}

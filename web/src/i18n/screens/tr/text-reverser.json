@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Metin ters çevirici",
+    "yourText": "Metniniz",
+    "pasteHere": "Metninizi buraya yapıştırın…",
+    "result": "Sonuç",
+    "resultHere": "Sonuç burada görünür.",
+    "whatToReverse": "Neyi ters çevireceksiniz",
+    "mode.characters": "Karakterleri ters çevir",
+    "mode.words": "Sözcük sırasını ters çevir",
+    "mode.letters": "Her sözcüğün harflerini ters çevir",
+    "mode.lines": "Satır sırasını ters çevir"
+  }
+}

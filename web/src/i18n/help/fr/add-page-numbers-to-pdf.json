@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Choisissez un PDF ou glissez-le sur la zone.",
+    "Choisissez le style de numéro, par exemple 1, Page 1 ou Page 1 sur 10, et son emplacement sur la page.",
+    "Réglez la taille du texte, le premier numéro et la page de départ. Saisissez 2 pour laisser la page de couverture sans numéro.",
+    "Appuyez sur Ajouter les numéros et télécharger."
+  ],
+  "benefits": [
+    "Six positions : en bas ou en haut, à gauche, au centre ou à droite.",
+    "Passez une page de couverture et commencez à n'importe quel numéro.",
+    "Laisse intacts les pages, le texte et les liens d'origine.",
+    "Fonctionne sur votre appareil : les documents privés restent privés."
+  ],
+  "examples": [
+    "Numérotez un rapport de 12 pages « Page 1 sur 12 » en bas au centre.",
+    "Laissez la page de couverture sans numéro et commencez la numérotation à 1 sur la page 2.",
+    "Placez des numéros simples dans le coin supérieur droit d'un document imprimé."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je passer la première page ?",
+      "a": "Oui. Réglez Commencer à la page sur 2. La page 1 reste sans numéro, et la numérotation commence au premier numéro que vous choisissez."
+    },
+    {
+      "q": "La numérotation peut-elle commencer à un autre nombre que 1 ?",
+      "a": "Oui. Réglez Premier numéro sur n'importe quel nombre entier, par exemple 5 si le PDF prolonge un autre document."
+    },
+    {
+      "q": "Modifiera-t-il le reste de mon PDF ?",
+      "a": "Non. Les numéros sont ajoutés par-dessus chaque page. Le texte, les images et les liens d'origine restent tels quels."
+    },
+    {
+      "q": "Puis-je mettre des numéros sur certaines pages seulement ?",
+      "a": "Vous pouvez choisir où la numérotation commence. Pour l'arrêter plus tôt, découpez d'abord le PDF avec le PDF Splitter."
+    },
+    {
+      "q": "Fonctionne-t-il sur les PDF protégés par mot de passe ?",
+      "a": "Non. Retirez d'abord le mot de passe, puis ajoutez les numéros."
+    }
+  ]
+}

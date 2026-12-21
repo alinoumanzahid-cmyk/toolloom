@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Cole sua lista, um item por linha.",
+  "Escolha se as letras maiúsculas e os espaços no fim das linhas devem contar.",
+  "Marque Remover linhas vazias se também quiser eliminar as linhas em branco.",
+  "Veja o resultado e toque em Copiar."
+ ],
+ "benefits": [
+  "Mantém a primeira cópia de cada linha, na ordem original.",
+  "Pode ignorar maiúsculas e espaços na comparação.",
+  "Mostra quantas linhas foram removidas e quantas restaram.",
+  "Privado: seu texto nunca sai do navegador."
+ ],
+ "examples": [
+  "Uma lista de e-mails com repetições vira uma lista com cada endereço uma vez só.",
+  "Maçã, maçã e MAÇÃ contam como uma linha quando Ignorar maiúsculas e minúsculas está ligado."
+ ],
+ "faq": [
+  {
+   "q": "Qual cópia de uma duplicata é mantida?",
+   "a": "A primeira. As cópias seguintes são removidas e as linhas que sobram mantêm a ordem original."
+  },
+  {
+   "q": "Ela trata Maçã e maçã como iguais?",
+   "a": "Só se Ignorar maiúsculas e minúsculas estiver ligado. Ele vem desligado, então as duas ficam como linhas diferentes."
+  },
+  {
+   "q": "Ela ordena minhas linhas?",
+   "a": "Não. A ordem não muda. Para ordenar também, use o Ordenador de texto."
+  },
+  {
+   "q": "E os espaços no fim de uma linha?",
+   "a": "Com Ignorar espaços no início e no fim ligado, 'x' e 'x ' contam como a mesma linha. A linha mantida fica exatamente como você digitou."
+  },
+  {
+   "q": "Meu texto é enviado?",
+   "a": "Não. Tudo acontece no seu navegador."
+  }
+ ]
+}

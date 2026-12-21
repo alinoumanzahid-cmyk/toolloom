@@ -1,0 +1,11 @@
+{
+  "strings": {
+    "roman.aria": "Umrechner für römische Zahlen",
+    "roman.field": "Zahl oder römische Zahl",
+    "roman.toRoman": "In römischen Zahlen",
+    "roman.toNumber": "Als Zahl",
+    "roman.error.empty": "Geben Sie eine Zahl von 1 bis 3999 oder eine römische Zahl wie XIV ein.",
+    "roman.error.range": "Römische Zahlen gehen hier von 1 bis 3999.",
+    "roman.error.invalid": "Das ist keine gültige römische Zahl. Verwenden Sie I, V, X, L, C, D und M in der Standardform, zum Beispiel XIV."
+  }
+}

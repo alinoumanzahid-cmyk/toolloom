@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "label": "Chronomètre",
+    "stop": "Arrêter",
+    "resume": "Reprendre",
+    "start": "Démarrer",
+    "lap": "Tour",
+    "lapTime": "Temps du tour",
+    "total": "Total",
+    "fastest": "(le plus rapide)",
+    "slowest": "(le plus lent)"
+  }
+}

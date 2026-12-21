@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "Générateur de hash",
+    "ariaMode": "Ce qu'il faut hacher",
+    "tabText": "Texte",
+    "tabFile": "Fichier",
+    "textLabel": "Texte à hacher",
+    "fileLabel": "Choisir un fichier",
+    "error.read": "Ce fichier n'a pas pu être lu.",
+    "error.tooBig": "{name} : plus de 500 MB.",
+    "compareLabel": "Comparer avec un hash que l'on vous a donné",
+    "comparePlaceholder": "Collez un hash pour le vérifier",
+    "matchYes": "Il correspond au hash {name}.",
+    "matchNo": "Il ne correspond à aucun des hashs ci-dessus.",
+    "privacy": "Le calcul du hash se fait dans votre navigateur. Rien de ce que vous saisissez ou choisissez n'est envoyé."
+  }
+}

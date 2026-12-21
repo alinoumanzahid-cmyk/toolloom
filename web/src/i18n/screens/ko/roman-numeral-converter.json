@@ -1,0 +1,11 @@
+{
+  "strings": {
+    "roman.aria": "로마 숫자 변환기",
+    "roman.field": "숫자 또는 로마 숫자",
+    "roman.toRoman": "로마 숫자로",
+    "roman.toNumber": "숫자로",
+    "roman.error.empty": "1에서 3999 사이의 숫자나 XIV 같은 로마 숫자를 입력하세요.",
+    "roman.error.range": "여기서 로마 숫자는 1에서 3999까지입니다.",
+    "roman.error.invalid": "올바른 로마 숫자가 아닙니다. I, V, X, L, C, D, M을 XIV처럼 표준 형식으로 사용하세요."
+  }
+}

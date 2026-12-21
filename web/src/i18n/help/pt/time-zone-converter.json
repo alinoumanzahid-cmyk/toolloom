@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Escolha a data e a hora que você quer converter.",
+  "Escolha o fuso horário dela ou toque no botão para usar o seu.",
+  "Veja na tabela a hora local em cidades do mundo todo.",
+  "Confira a coluna de data: ela mostra quando o dia é o seguinte ou o anterior."
+ ],
+ "benefits": [
+  "Cobre as principais cidades de todos os continentes, de Los Angeles a Auckland.",
+  "Trata corretamente o horário de verão na data escolhida, inclusive as mudanças em semanas diferentes nos EUA, na Europa e na Austrália.",
+  "Mostra a diferença de cada cidade em relação ao UTC e avisa quando a data muda.",
+  "Privado e instantâneo: usa os dados de fuso horário do próprio navegador e nada é enviado."
+ ],
+ "examples": [
+  "9:00 em Nova York em 15 de dezembro de 2026 são 19:00 em Karachi.",
+  "Em julho, Nova York está 5 horas atrás de Londres, mas no começo de março pode ser só 4, porque os EUA e o Reino Unido mudam o relógio em datas diferentes."
+ ],
+ "faq": [
+  {
+   "q": "Como o horário de verão afeta o resultado?",
+   "a": "A calculadora usa as regras em vigor na data escolhida, então uma data de verão e uma de inverno para a mesma cidade podem dar resultados diferentes."
+  },
+  {
+   "q": "E os horários que não existem ou acontecem duas vezes?",
+   "a": "Quando os relógios avançam, uma hora é pulada, e quando voltam, uma hora se repete. Nesses horários a calculadora escolhe o momento válido mais próximo, então confira duas vezes os horários importantes perto de mudanças de relógio."
+  },
+  {
+   "q": "O que significa UTC?",
+   "a": "UTC é o Tempo Universal Coordenado, a referência global a partir da qual os fusos horários são medidos. UTC+5 significa cinco horas à frente do UTC."
+  },
+  {
+   "q": "Posso usar o meu fuso horário?",
+   "a": "Sim. Toque no botão para usar o fuso configurado no seu dispositivo."
+  },
+  {
+   "q": "Quais cidades estão incluídas?",
+   "a": "Uma seleção de grandes cidades que cobre a maior parte dos fusos horários do mundo. Se a sua não estiver na lista, escolha uma cidade do mesmo fuso."
+  },
+  {
+   "q": "Meus dados ficam guardados?",
+   "a": "Não. Tudo é calculado no seu navegador."
+  }
+ ]
+}

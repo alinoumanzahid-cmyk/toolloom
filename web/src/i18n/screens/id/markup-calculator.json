@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "Biaya modal",
+    "markupPct": "Markup (%)",
+    "sellingPrice": "Harga jual",
+    "marginWant": "Margin yang diinginkan (%)",
+    "error.marginUnder": "Margin harus di bawah 100%.",
+    "error.markupAbove": "Markup harus di atas -100%.",
+    "error.priceMore": "Harga jual harus lebih dari 0.",
+    "error.costMore": "Biaya modal harus lebih dari 0.",
+    "error.both": "Masukkan kedua angka.",
+    "know.title": "Apa yang Anda ketahui?",
+    "know.aria": "Yang ingin dihitung",
+    "tab.markup": "Modal dan markup",
+    "tab.price": "Modal dan harga",
+    "tab.margin": "Harga dan margin",
+    "result.title": "Hasil",
+    "profit": "Laba",
+    "markupDef": "Markup (laba dari modal)",
+    "marginDef": "Margin (laba dari harga jual)",
+    "note": "Markup adalah laba dibagi biaya modal. Margin adalah laba dibagi harga jual, sehingga angkanya selalu lebih rendah."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "Başlangıç değeri 0’dan büyük olmalıdır.",
+    "error.end": "Bitiş değeri negatif olamaz.",
+    "error.years": "Yıl sayısı 0’dan büyük olmalıdır.",
+    "error.all": "Üç sayıyı da girin.",
+    "investment.title": "Yatırımınız",
+    "startValue": "Başlangıç değeri",
+    "endValue": "Bitiş değeri",
+    "years": "Yıl sayısı",
+    "growth.title": "Büyüme oranı",
+    "rate.title": "Bileşik yıllık büyüme oranı",
+    "totalGrowth": "Toplam büyüme",
+    "gain": "Kazanç",
+    "check": "Kontrol: başlangıç değerinin bu oranla büyümesi",
+    "empty": "Sayılarınızı girin.",
+    "note": "CAGR, başlangıç değerinden bitiş değerine ulaşmanızı sağlayacak sabit yıllık orandır. Gerçek getiriler inip çıkar. Geleceği tahmin etmez."
+  }
+}

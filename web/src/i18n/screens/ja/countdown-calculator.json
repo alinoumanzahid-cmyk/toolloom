@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "イベント",
+    "eventName": "イベント名",
+    "optional": "任意",
+    "dateTime": "日付と時刻",
+    "error.invalid": "有効な日付と時刻を入力してください。",
+    "timeLeft": "残り時間",
+    "heading.untilNamed": "{name}まであと",
+    "heading.untilDefault": "イベントまであと",
+    "heading.sinceNamed": "{name}から",
+    "heading.sinceDefault": "イベントから",
+    "unit.days": "日",
+    "unit.hours": "時間",
+    "unit.minutes": "分",
+    "unit.seconds": "秒",
+    "note.timeZone": "お使いのデバイスのタイムゾーンの時刻です。",
+    "empty": "日付と時刻を選ぶとカウントダウンが始まります。"
+  }
+}

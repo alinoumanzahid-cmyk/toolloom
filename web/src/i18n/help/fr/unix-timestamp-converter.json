@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Pour lire un timestamp, collez-le dans la première zone. L'outil détecte les secondes ou les millisecondes.",
+    "Voyez la date en UTC (ISO 8601), dans votre fuseau horaire et sous forme relative, par exemple il y a 3 heures.",
+    "Pour créer un timestamp, choisissez une date et une heure et indiquez s'il s'agit d'UTC ou de votre fuseau horaire.",
+    "Copiez la valeur en secondes ou en millisecondes depuis le résultat."
+  ],
+  "benefits": [
+    "Détecte seul les secondes et les millisecondes.",
+    "Affiche l'UTC, l'heure locale et l'heure relative côte à côte.",
+    "Affiche l'heure Unix actuelle, mise à jour chaque seconde.",
+    "Fonctionne dans votre navigateur : rien n'est envoyé."
+  ],
+  "examples": [
+    "1700000000 correspond au 14 novembre 2023, 22:13:20 UTC.",
+    "1700000000000 est le même instant, en millisecondes.",
+    "0 correspond au 1er janvier 1970, 00:00:00 UTC, le début de l'heure Unix."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un timestamp Unix ?",
+      "a": "C'est le nombre de secondes écoulées depuis le 1er janvier 1970 à 00:00:00 UTC, appelé l'époque Unix. Il donne un seul nombre pour un instant, identique partout dans le monde."
+    },
+    {
+      "q": "Comment distinguer les secondes des millisecondes ?",
+      "a": "Les timestamps actuels en secondes ont 10 chiffres et en millisecondes 13. Cet outil considère les valeurs de 100 milliards ou plus comme des millisecondes."
+    },
+    {
+      "q": "Un timestamp a-t-il un fuseau horaire ?",
+      "a": "Non. Un timestamp est toujours en UTC. Les fuseaux horaires n'importent que lorsqu'on l'affiche sous forme de date, ce que cet outil fait pour l'UTC et pour votre propre fuseau horaire."
+    },
+    {
+      "q": "Gère-t-il les dates antérieures à 1970 ?",
+      "a": "Oui. Les timestamps négatifs sont des dates antérieures à l'époque. Par exemple, -86400 correspond au 31 décembre 1969."
+    },
+    {
+      "q": "Qu'est-ce que le bug de l'an 2038 ?",
+      "a": "Les systèmes qui stockent le timestamp dans un nombre signé de 32 bits arrivent au bout le 19 janvier 2038. La plupart des systèmes modernes utilisent 64 bits, ce qui dure des milliards d'années."
+    }
+  ]
+}

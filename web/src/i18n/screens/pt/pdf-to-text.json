@@ -1,0 +1,16 @@
+{
+ "strings": {
+  "ariaLabel": "PDF para texto",
+  "progress": "Lendo a página {page} de {total}…",
+  "error.unreadable": "Não foi possível ler o PDF.",
+  "error.copyBlocked": "A cópia foi bloqueada. Selecione o texto e copie você mesmo.",
+  "pages.one": "{n} página",
+  "pages.other": "{n} páginas",
+  "empty": "Nenhum texto foi encontrado. Este PDF provavelmente é um documento escaneado ou uma foto, então as palavras são imagens. Esta ferramenta não lê imagens de texto.",
+  "headings": "Adicionar um título “Página n” antes de cada página",
+  "extractedText": "Texto extraído",
+  "copyText": "Copiar texto",
+  "downloadTxt": "Baixar .txt",
+  "chooseAnother": "Escolher outro PDF"
+ }
+}

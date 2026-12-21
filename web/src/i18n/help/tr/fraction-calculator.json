@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "İlk sayıyı yazın, örneğin 1 1/2, 3/4 veya 0,75.",
+    "Toplama, çıkarma, çarpma veya bölmeyi seçin.",
+    "İkinci sayıyı yazın.",
+    "Sonucu sadeleştirilmiş kesir, tam sayılı kesir ve ondalık olarak okuyun."
+  ],
+  "benefits": [
+    "Kesirleri, tam sayılı kesirleri, tam sayıları ve ondalık sayıları anlar.",
+    "Sonucu her zaman sadeleştirir.",
+    "Tam sayılı kesri ve ondalık değeri de gösterir.",
+    "Sıfıra bölme gibi yapılamayan işlemleri açıkça belirtir."
+  ],
+  "examples": [
+    "1/2 + 1/3 = 5/6.",
+    "1 1/2 + 2 1/4 = 15/4; bu da 3 3/4 tam sayılı kesridir veya 3,75’tir.",
+    "1/2 ÷ 1/4 = 2."
+  ],
+  "faq": [
+    {
+      "q": "Paydaları farklı kesirleri nasıl toplarım?",
+      "a": "Kesirleri ortak bir paydaya getirin, payları toplayın, sonra sadeleştirin. Hesaplayıcı bunu sizin yerinize yapar."
+    },
+    {
+      "q": "Tam sayılı kesri nasıl yazarım?",
+      "a": "Tam sayıyı, bir boşluğu, sonra kesri yazın: 2 1/4. Negatif bir tam sayılı kesir eksi işaretiyle başlar: -2 1/4."
+    },
+    {
+      "q": "Bir kesre nasıl bölerim?",
+      "a": "İkinci kesri ters çevirip çarpın. Yani 1/2 ÷ 1/4, 1/2 × 4/1 olur ve sonuç 2’dir."
+    },
+    {
+      "q": "Sayılar çok büyürse ne olur?",
+      "a": "Hesaplayıcı yaklaşık dokuz katrilyona kadar tam sayılarla çalışır ve sonuç çok büyükse sizi uyarır."
+    }
+  ]
+}

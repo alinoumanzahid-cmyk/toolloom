@@ -1,0 +1,18 @@
+{
+ "strings": {
+  "numberToWords.aria": "Conversor de número em palavras",
+  "style": "Estilo",
+  "tab.number": "Número",
+  "tab.money": "Dinheiro (para cheques)",
+  "field.number": "Número",
+  "field.amount": "Valor",
+  "field.currency": "Moeda",
+  "british": "Estilo britânico (\"one hundred and twenty\")",
+  "error.typeNumber": "Digite um número para ver por extenso.",
+  "error.digitsOnly": "Use apenas dígitos, com sinal de menos e ponto decimal opcionais.",
+  "error.limit": "Esta ferramenta vai até 999 quatrilhões (18 dígitos).",
+  "error.decimals15": "Use no máximo 15 casas depois do ponto decimal.",
+  "error.typeAmount": "Digite um valor para ver por extenso.",
+  "error.amountFormat": "Use dígitos com no máximo duas casas decimais e sem sinal de menos."
+ }
+}

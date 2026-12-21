@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.enter": "数または分数を入力してください。",
+    "error.zeroBottom": "分母を0にすることはできません。",
+    "error.digits": "小数点以下は9桁までにしてください。",
+    "error.divZero": "0で割ることはできません。",
+    "error.tooLarge": "数が大きすぎて、この電卓では計算できません。",
+    "error.first": "1つ目の数：{error}",
+    "error.second": "2つ目の数：{error}",
+    "fractions.title": "分数の入力",
+    "answer.title": "答え",
+    "first": "1つ目の数",
+    "operation": "演算",
+    "second": "2つ目の数",
+    "hint": "3/4のような分数、1 1/2のような帯分数、整数、0.75のような小数を入力できます。",
+    "fraction": "分数",
+    "mixed": "帯分数",
+    "decimal": "小数"
+  }
+}

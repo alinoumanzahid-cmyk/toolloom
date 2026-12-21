@@ -1,0 +1,17 @@
+{
+ "strings": {
+  "ariaTool": "Gerador de hash",
+  "ariaMode": "O que gerar o hash",
+  "tabText": "Texto",
+  "tabFile": "Arquivo",
+  "textLabel": "Texto para gerar o hash",
+  "fileLabel": "Escolha um arquivo",
+  "error.read": "Não foi possível ler este arquivo.",
+  "error.tooBig": "{name}: maior que 500 MB.",
+  "compareLabel": "Comparar com um hash que você recebeu",
+  "comparePlaceholder": "Cole um hash para conferir",
+  "matchYes": "Corresponde ao hash {name}.",
+  "matchNo": "Não corresponde a nenhum dos hashes acima.",
+  "privacy": "O hash é gerado no seu navegador. Nada do que você digita ou escolhe é enviado."
+ }
+}

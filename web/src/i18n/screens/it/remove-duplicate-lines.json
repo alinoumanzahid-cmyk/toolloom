@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "Rimuovi righe duplicate",
+    "yourText": "Il tuo testo",
+    "pasteHere": "Incolla qui il tuo testo…",
+    "result": "Risultato",
+    "resultHere": "Il risultato appare qui.",
+    "options": "Opzioni",
+    "ignoreCase": "Ignora maiuscole e minuscole",
+    "trim": "Ignora gli spazi all'inizio e alla fine delle righe",
+    "removeEmpty": "Rimuovi le righe vuote",
+    "note.one": "{n} riga rimossa, ne restano {kept}.",
+    "note.other": "{n} righe rimosse, ne restano {kept}."
+  }
+}

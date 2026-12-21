@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Text umkehren",
+    "yourText": "Ihr Text",
+    "pasteHere": "Text hier einfügen…",
+    "result": "Ergebnis",
+    "resultHere": "Das Ergebnis erscheint hier.",
+    "whatToReverse": "Was umgekehrt werden soll",
+    "mode.characters": "Zeichen umkehren",
+    "mode.words": "Wortreihenfolge umkehren",
+    "mode.letters": "Buchstaben in jedem Wort umkehren",
+    "mode.lines": "Zeilenreihenfolge umkehren"
+  }
+}

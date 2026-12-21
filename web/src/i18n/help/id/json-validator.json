@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel JSON Anda ke dalam kotak.",
+    "Lihat hasilnya: valid, atau kesalahan pertama.",
+    "Perbaiki kesalahan pada baris dan kolom yang ditunjukkan.",
+    "Tempel lagi sampai tertulis JSON valid."
+  ],
+  "benefits": [
+    "Pesan yang jelas untuk kesalahan pertama.",
+    "Menampilkan baris dengan penanda di bawah bagian yang bermasalah.",
+    "Pemeriksaan JSON standar yang ketat.",
+    "Privat: data Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Temukan koma yang hilang di file konfigurasi yang panjang.",
+    "Periksa respons API valid sebelum dipakai."
+  ],
+  "faq": [
+    {
+      "q": "Apa yang diperiksa?",
+      "a": "Bahwa teks mengikuti standar JSON: kunci dan string dengan tanda kutip ganda, tanpa koma di akhir, tanpa komentar, dan angka yang valid."
+    },
+    {
+      "q": "Mengapa hanya satu kesalahan yang ditampilkan?",
+      "a": "Setelah kesalahan pertama, sisanya tidak bisa dibaca dengan andal. Perbaiki, dan kesalahan berikutnya, jika ada, akan muncul."
+    },
+    {
+      "q": "Apakah tanda kutip tunggal diperbolehkan?",
+      "a": "Tidak. JSON mewajibkan tanda kutip ganda."
+    },
+    {
+      "q": "Bisakah memeriksa file yang sangat besar?",
+      "a": "Bisa, selama masih sanggup ditangani browser Anda. Tidak ada yang dikirim lewat internet."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wählen Sie Kilometer oder Meilen und geben Sie die Distanz ein, oder drücken Sie eine Schnelltaste wie 10K.",
+    "Geben Sie Ihre Zeit in Stunden, Minuten und Sekunden ein.",
+    "Lesen Sie Ihre Pace pro Kilometer und pro Meile sowie Ihre Geschwindigkeit ab.",
+    "Sehen Sie sich die geschätzten Zeiten für andere Wettkampfdistanzen an."
+  ],
+  "benefits": [
+    "Zeigt die Pace in Minuten pro km und pro Meile zusammen.",
+    "Gibt die Geschwindigkeit in km/h und mph an.",
+    "Schätzt Zeiten für 5K, 10K, Halbmarathon und Marathon.",
+    "Kostenlos, privat und ohne Konto."
+  ],
+  "examples": [
+    "10 km in 50 Minuten zu laufen ist eine Pace von 5:00 pro km, 8:03 pro Meile und eine Geschwindigkeit von 12 km/h.",
+    "Ein 5K in 25 Minuten ergibt bei passendem Training eine Prognose von etwa 3:59:47 für einen Marathon.",
+    "Ein Halbmarathon in 1 Stunde 45 Minuten entspricht etwa 4:59 pro km."
+  ],
+  "faq": [
+    {
+      "q": "Was ist die Pace?",
+      "a": "Die Pace ist die Zeit, die Sie für eine Distanzeinheit brauchen, meist in Minuten und Sekunden pro Kilometer oder pro Meile angegeben. Eine kleinere Zahl bedeutet schneller."
+    },
+    {
+      "q": "Wie werden die Wettkampfprognosen berechnet?",
+      "a": "Sie nutzen die Riegel-Formel, nach der Ihre Pace mit wachsender Distanz etwas langsamer wird. Es sind Schätzungen. Sie setzen voraus, dass Sie für die längere Distanz trainiert sind, und echte Ergebnisse hängen von Training, Strecke und Wetter ab."
+    },
+    {
+      "q": "Wie rechne ich min/km in min/Meile um?",
+      "a": "Multiplizieren Sie die Pace pro Kilometer mit 1,609. Eine Pace von 5:00 pro km sind 8:03 pro Meile."
+    },
+    {
+      "q": "Kann ich es für Gehen oder Radfahren nutzen?",
+      "a": "Ja. Pace und Geschwindigkeit funktionieren für jede gleichmäßige Bewegung. Die Wettkampfprognosen sind für das Laufen gedacht."
+    }
+  ]
+}

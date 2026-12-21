@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Masukkan nilai awal investasi.",
+    "Masukkan nilai akhir dan jumlah tahun di antaranya.",
+    "Lihat tingkat pertumbuhan tahunan majemuk dan total pertumbuhannya."
+  ],
+  "benefits": [
+    "Mengubah total keuntungan menjadi tingkat tahunan yang bisa dibandingkan.",
+    "Menampilkan total pertumbuhan dan pengecekan bahwa tingkat tersebut menghasilkan nilai akhir Anda.",
+    "Menerima tahun pecahan seperti 2.5.",
+    "Gratis, tanpa ada yang dikirim ke mana pun."
+  ],
+  "examples": [
+    "10.000 tumbuh menjadi 15.000 dalam 3 tahun berarti CAGR 14.47%.",
+    "1.000 menjadi dua kali lipat, 2.000, dalam 5 tahun berarti CAGR 14.87%.",
+    "10.000 tumbuh menjadi 18.000 dalam 5 tahun sekitar 12.47% per tahun."
+  ],
+  "faq": [
+    {
+      "q": "Apa arti CAGR?",
+      "a": "CAGR adalah singkatan dari compound annual growth rate, yaitu tingkat pertumbuhan tahunan majemuk. Ini adalah tingkat per tahun yang stabil yang membawa suatu nilai dari awal ke akhir, dengan pertumbuhan yang bertambah di atas pertumbuhan setiap tahun."
+    },
+    {
+      "q": "Apa rumusnya?",
+      "a": "CAGR = (nilai akhir ÷ nilai awal) pangkat satu per jumlah tahun, dikurangi satu."
+    },
+    {
+      "q": "Apakah CAGR sama dengan rata-rata imbal hasil?",
+      "a": "Tidak. Rata-rata imbal hasil tahunan mengabaikan efek majemuk dan bisa terlihat lebih tinggi. CAGR adalah yang benar-benar Anda peroleh per tahun, setelah diratakan."
+    },
+    {
+      "q": "Apakah ini memprediksi imbal hasil di masa depan?",
+      "a": "Tidak. Investasi sungguhan naik turun dari tahun ke tahun. CAGR hanya menggambarkan jalur di masa lalu antara dua titik."
+    }
+  ]
+}

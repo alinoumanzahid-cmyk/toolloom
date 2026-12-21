@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "label": "検索と置換",
+    "yourText": "テキスト",
+    "pasteHere": "ここにテキストを貼り付け…",
+    "result": "結果",
+    "resultHere": "ここに結果が表示されます。",
+    "find": "検索する文字列",
+    "replaceWith": "置換後の文字列",
+    "options": "オプション",
+    "matchCase": "大文字と小文字を区別する",
+    "wholeWord": "単語単位で検索",
+    "regex": "正規表現",
+    "note.other": "{n}件を置換しました。",
+    "error.tooLong": "テキストが長すぎます。200万文字以内にしてください。",
+    "error.badRegex": "正規表現が正しくありません。"
+  }
+}

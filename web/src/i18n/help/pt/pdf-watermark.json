@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Adicione seu PDF.",
+  "Digite o texto da marca d'água, por exemplo RASCUNHO.",
+  "Ajuste o tamanho, a visibilidade, a direção e a cor.",
+  "Toque em Adicionar marca d'água e baixar."
+ ],
+ "benefits": [
+  "Marque documentos como rascunho, confidencial ou cópia antes de compartilhar.",
+  "Controle o tamanho, a cor, a direção e o quanto o texto é transparente.",
+  "Adicione em todas as páginas ou só nas que você digitar.",
+  "Privado: seu PDF nunca sai do seu dispositivo."
+ ],
+ "examples": [
+  "Adicione CONFIDENCIAL em cinza com 30% de visibilidade, na diagonal, em todas as páginas de um contrato.",
+  "Marque só a página 1 de um relatório com RASCUNHO em vermelho."
+ ],
+ "faq": [
+  {
+   "q": "A marca d'água pode ser removida?",
+   "a": "Uma marca d'água desenhada na página pode ser escondida ou removida por quem tem um programa de edição de PDF, então ela é uma etiqueta e não um recurso de segurança."
+  },
+  {
+   "q": "Quais caracteres posso usar?",
+   "a": "Letras, números e pontuação de idiomas da Europa Ocidental. Outros alfabetos, como árabe ou chinês, ainda não são aceitos, e a ferramenta avisa se um caractere não puder ser desenhado."
+  },
+  {
+   "q": "Posso adicionar uma imagem ou logotipo?",
+   "a": "Ainda não. Esta versão adiciona apenas texto."
+  },
+  {
+   "q": "Funciona em páginas giradas ou na horizontal?",
+   "a": "Sim. O texto é centralizado em cada página e girado para acompanhar a forma como a página é exibida."
+  },
+  {
+   "q": "Meu PDF é enviado?",
+   "a": "Não. Ele é alterado no seu navegador e nunca é enviado a um servidor."
+  },
+  {
+   "q": "E PDFs protegidos por senha?",
+   "a": "Não podem ser alterados aqui. Remova a senha antes."
+  }
+ ]
+}

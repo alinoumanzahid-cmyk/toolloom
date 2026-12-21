@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "label": "Stoppuhr",
+    "stop": "Stopp",
+    "resume": "Fortsetzen",
+    "start": "Start",
+    "lap": "Runde",
+    "lapTime": "Rundenzeit",
+    "total": "Gesamt",
+    "fastest": "(schnellste)",
+    "slowest": "(langsamste)"
+  }
+}

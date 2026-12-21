@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "PDF in Text",
+    "progress": "Seite {page} von {total} wird gelesen…",
+    "error.unreadable": "Die PDF konnte nicht gelesen werden.",
+    "error.copyBlocked": "Das Kopieren wurde blockiert. Markieren Sie den Text und kopieren Sie ihn selbst.",
+    "pages.one": "{n} Seite",
+    "pages.other": "{n} Seiten",
+    "empty": "Es wurde kein Text gefunden. Diese PDF ist wahrscheinlich ein Scan oder ein Foto eines Dokuments, deshalb sind die Wörter Bilder. Dieses Tool kann Bilder von Text nicht lesen.",
+    "headings": "Vor jeder Seite eine Überschrift „Seite n“ einfügen",
+    "extractedText": "Extrahierter Text",
+    "copyText": "Text kopieren",
+    "downloadTxt": ".txt herunterladen",
+    "chooseAnother": "Andere PDF auswählen"
+  }
+}

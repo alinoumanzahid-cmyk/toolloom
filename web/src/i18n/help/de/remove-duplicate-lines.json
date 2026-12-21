@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre Liste ein, ein Eintrag pro Zeile.",
+    "Wählen Sie, ob Groß- und Kleinschreibung und Leerzeichen an den Zeilenenden zählen sollen.",
+    "Aktivieren Sie Leere Zeilen entfernen, wenn auch Leerzeilen verschwinden sollen.",
+    "Lesen Sie das Ergebnis ab und drücken Sie Kopieren."
+  ],
+  "benefits": [
+    "Behält die erste Kopie jeder Zeile in der ursprünglichen Reihenfolge.",
+    "Kann beim Vergleichen Groß- und Kleinschreibung und Leerzeichen ignorieren.",
+    "Zeigt, wie viele Zeilen entfernt wurden und wie viele übrig sind.",
+    "Privat: Ihr Text verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "Eine Liste von E-Mail-Adressen mit Wiederholungen wird zu einer Liste, in der jede Adresse nur einmal steht.",
+    "Apple, apple und APPLE zählen als eine Zeile, wenn Groß- und Kleinschreibung ignorieren aktiv ist."
+  ],
+  "faq": [
+    {
+      "q": "Welche Kopie eines Duplikats bleibt erhalten?",
+      "a": "Die erste. Spätere Kopien werden entfernt, und die verbleibenden Zeilen behalten ihre ursprüngliche Reihenfolge."
+    },
+    {
+      "q": "Werden Apple und apple als gleich behandelt?",
+      "a": "Nur wenn Groß- und Kleinschreibung ignorieren aktiv ist. Standardmäßig ist es aus, die beiden bleiben also als verschiedene Zeilen erhalten."
+    },
+    {
+      "q": "Sortiert es meine Zeilen?",
+      "a": "Nein. Die Reihenfolge ändert sich nicht. Um zusätzlich zu sortieren, nutzen Sie das Tool Text sortieren."
+    },
+    {
+      "q": "Was ist mit Leerzeichen am Zeilenende?",
+      "a": "Ist Leerzeichen am Anfang und Ende ignorieren aktiv, zählen „x“ und „x “ als dieselbe Zeile. Die behaltene Zeile bleibt genau so, wie Sie sie eingegeben haben."
+    },
+    {
+      "q": "Wird mein Text hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Saisissez la valeur de départ de l'investissement.",
+    "Saisissez la valeur finale et le nombre d'années qui les séparent.",
+    "Lisez le taux de croissance annuel moyen et la croissance totale."
+  ],
+  "benefits": [
+    "Transforme un gain total en un taux annuel que vous pouvez comparer.",
+    "Affiche la croissance totale et une vérification que le taux redonne bien votre valeur finale.",
+    "Accepte les années partielles comme 2,5.",
+    "Gratuit, sans rien envoyer nulle part."
+  ],
+  "examples": [
+    "10 000 qui passent à 15 000 en 3 ans donnent un TCAC de 14,47 %.",
+    "1 000 qui doublent pour atteindre 2 000 en 5 ans donnent un TCAC de 14,87 %.",
+    "10 000 qui passent à 18 000 en 5 ans correspondent à environ 12,47 % par an."
+  ],
+  "faq": [
+    {
+      "q": "Que signifie TCAC ?",
+      "a": "C'est le taux de croissance annuel composé, ou taux de croissance annuel moyen (en anglais CAGR). C'est le taux constant par an qui mènerait une valeur de son point de départ à son point d'arrivée, la croissance s'ajoutant à la croissance chaque année."
+    },
+    {
+      "q": "Quelle est la formule ?",
+      "a": "TCAC = (valeur finale ÷ valeur de départ) puissance un sur le nombre d'années, moins un."
+    },
+    {
+      "q": "Le TCAC est-il la même chose que le rendement moyen ?",
+      "a": "Non. Une moyenne des rendements annuels ignore les intérêts composés et peut sembler plus élevée. Le TCAC est ce que vous avez réellement gagné par an, lissé."
+    },
+    {
+      "q": "Prédit-il les rendements futurs ?",
+      "a": "Non. Les vrais investissements montent et descendent d'une année à l'autre. Le TCAC décrit seulement le chemin parcouru entre deux points dans le passé."
+    }
+  ]
+}

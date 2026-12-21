@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "成本",
+    "markupPct": "加价率（%）",
+    "sellingPrice": "售价",
+    "marginWant": "想要的利润率（%）",
+    "error.marginUnder": "利润率必须低于 100%。",
+    "error.markupAbove": "加价率必须大于 -100%。",
+    "error.priceMore": "售价必须大于 0。",
+    "error.costMore": "成本必须大于 0。",
+    "error.both": "请输入两个数字。",
+    "know.title": "你知道哪些数据？",
+    "know.aria": "要计算的内容",
+    "tab.markup": "成本和加价率",
+    "tab.price": "成本和售价",
+    "tab.margin": "售价和利润率",
+    "result.title": "结果",
+    "profit": "利润",
+    "markupDef": "加价率（利润占成本的比例）",
+    "marginDef": "利润率（利润占售价的比例）",
+    "note": "加价率是利润除以成本。利润率是利润除以售价，所以数值总是更低。"
+  }
+}

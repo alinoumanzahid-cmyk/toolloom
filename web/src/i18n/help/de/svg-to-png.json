@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wählen Sie eine SVG-Datei aus oder fügen Sie den SVG-Code ein.",
+    "Wählen Sie PNG, JPG oder WebP, den Größenfaktor und den Hintergrund.",
+    "Prüfen Sie die Vorschau und die Ausgabegröße.",
+    "Drücken Sie Herunterladen."
+  ],
+  "benefits": [
+    "Scharfe Ergebnisse bei 1x bis 4x der Originalgröße der SVG.",
+    "Behält einen transparenten Hintergrund bei PNG und WebP.",
+    "Vorschau vor dem Herunterladen.",
+    "Skripte in einer SVG werden nie ausgeführt, und nichts wird hochgeladen."
+  ],
+  "examples": [
+    "Eine SVG mit 200 × 100 bei 2x wird zu einem PNG mit 400 × 200.",
+    "Wählen Sie einen weißen Hintergrund, wenn Sie ein Logo als JPG speichern.",
+    "Fügen Sie aus einem Design-Tool kopierten Code ein und laden Sie ihn als PNG für eine Website herunter, die kein SVG akzeptiert."
+  ],
+  "faq": [
+    {
+      "q": "Warum SVG in PNG umwandeln?",
+      "a": "Manche Websites, E-Mail-Programme und Apps akzeptieren kein SVG. PNG funktioniert fast überall."
+    },
+    {
+      "q": "Wie bekomme ich ein größeres Bild?",
+      "a": "SVG besteht aus Formen und lässt sich in jeder Größe zeichnen, ohne unscharf zu werden. Wählen Sie 2x, 3x oder 4x, um mehr Pixel zu erhalten."
+    },
+    {
+      "q": "Ist der Hintergrund transparent?",
+      "a": "Bei PNG und WebP standardmäßig ja. JPG kann nicht transparent sein, daher wird Weiß verwendet, sofern Sie nicht Schwarz wählen."
+    },
+    {
+      "q": "Warum sieht meine SVG anders aus oder schlägt fehl?",
+      "a": "SVGs, die auf Ihrem Gerät installierte Schriften nutzen oder Bilder von anderen Websites laden, werden möglicherweise nicht gleich gezeichnet. Wandeln Sie Text in Ihrem Design-Tool in Pfade um und betten Sie Bilder in die SVG ein."
+    }
+  ]
+}

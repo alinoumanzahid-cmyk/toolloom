@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez votre liste, un élément par ligne.",
+    "Choisissez si les majuscules et les espaces en fin de ligne doivent compter.",
+    "Cochez Supprimer les lignes vides si vous voulez aussi retirer les lignes vides.",
+    "Lisez le résultat et appuyez sur Copier."
+  ],
+  "benefits": [
+    "Garde la première copie de chaque ligne, dans l'ordre d'origine.",
+    "Peut ignorer les majuscules et les espaces lors de la comparaison.",
+    "Affiche combien de lignes ont été supprimées et combien il en reste.",
+    "Privé : votre texte ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "Une liste d'adresses e-mail avec des répétitions devient une liste où chaque adresse n'apparaît qu'une fois.",
+    "Pomme, pomme et POMME comptent pour une seule ligne quand Ignorer les majuscules est activé."
+  ],
+  "faq": [
+    {
+      "q": "Quelle copie d'un doublon est conservée ?",
+      "a": "La première. Les copies suivantes sont supprimées et les lignes restantes gardent leur ordre d'origine."
+    },
+    {
+      "q": "Considère-t-il Pomme et pomme comme identiques ?",
+      "a": "Seulement si Ignorer les majuscules est activé. Il est désactivé par défaut : les deux sont donc gardées comme des lignes différentes."
+    },
+    {
+      "q": "Trie-t-il mes lignes ?",
+      "a": "Non. L'ordre n'est pas modifié. Pour trier aussi, utilisez le Text Sorter."
+    },
+    {
+      "q": "Et les espaces à la fin d'une ligne ?",
+      "a": "Avec Ignorer les espaces au début et à la fin activé, « x » et « x  » comptent pour la même ligne. La ligne conservée reste exactement comme vous l'avez saisie."
+    },
+    {
+      "q": "Mon texte est-il envoyé ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

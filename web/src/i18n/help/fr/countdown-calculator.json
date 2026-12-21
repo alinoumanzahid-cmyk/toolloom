@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez si vous le souhaitez un nom pour l'événement, comme un voyage ou une échéance.",
+    "Choisissez la date et l'heure vers lesquelles vous comptez.",
+    "Regardez les jours, les heures, les minutes et les secondes défiler en direct.",
+    "Une fois le moment passé, les mêmes chiffres indiquent depuis combien de temps il a eu lieu."
+  ],
+  "benefits": [
+    "En direct à la seconde près : vous pouvez laisser la page ouverte et la voir avancer.",
+    "Convient aux vacances, aux anniversaires, aux examens, aux lancements et aux échéances, et permet aussi de compter depuis des dates passées.",
+    "Utilise l'horloge et le fuseau horaire de votre appareil : la date et l'heure sont donc celles de chez vous.",
+    "Privé et instantané : rien de ce que vous saisissez ne quitte votre navigateur."
+  ],
+  "examples": [
+    "Le 15 décembre, il reste exactement 10 jours avant le 25 décembre à la même heure.",
+    "Un compte à rebours vers une date passée indique depuis combien de temps elle est passée, par exemple 3 jours, 2 heures."
+  ],
+  "faq": [
+    {
+      "q": "Quel fuseau horaire le compte à rebours utilise-t-il ?",
+      "a": "Le fuseau horaire local de votre appareil. La date et l'heure que vous choisissez sont lues comme votre heure locale, et le compte à rebours suit l'horloge de votre appareil."
+    },
+    {
+      "q": "Compte-t-il à rebours quand la page est fermée ?",
+      "a": "Le compte à rebours est calculé à partir de l'horloge chaque seconde pendant que la page est ouverte. À votre retour, il affiche tout de suite le bon temps restant, mais vous devez choisir à nouveau la date, car rien n'est enregistré."
+    },
+    {
+      "q": "Que se passe-t-il quand l'heure est atteinte ?",
+      "a": "Les chiffres s'arrêtent à zéro, puis se mettent à compter depuis combien de temps le moment est passé."
+    },
+    {
+      "q": "Pourquoi le nombre de jours restants peut-il différer d'un jour d'une autre calculatrice ?",
+      "a": "Celle-ci compte des périodes complètes de 24 heures à partir de l'instant présent. Les calculatrices qui comptent des jours calendaires peuvent inclure aujourd'hui."
+    },
+    {
+      "q": "Puis-je compter jusqu'à une date dans plusieurs années ?",
+      "a": "Oui. N'importe quelle date et heure convient. Le nombre de jours devient simplement plus grand."
+    },
+    {
+      "q": "Mes données sont-elles enregistrées ?",
+      "a": "Non. Rien n'est enregistré ni envoyé."
+    }
+  ]
+}

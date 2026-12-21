@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Listenizi, her satırda bir öğe olacak şekilde yapıştırın.",
+    "Büyük harflerin ve satır sonlarındaki boşlukların sayılıp sayılmayacağını seçin.",
+    "Boş satırların da gitmesini istiyorsanız Boş satırları sil’i işaretleyin.",
+    "Sonucu okuyun ve Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Her satırın ilk kopyasını özgün sırayla tutar.",
+    "Karşılaştırırken büyük harfleri ve boşlukları yoksayabilir.",
+    "Kaç satırın silindiğini ve kaçının kaldığını gösterir.",
+    "Gizli: metniniz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "Tekrarlayan e-posta adreslerinden oluşan bir liste, her adresin bir kez geçtiği bir listeye dönüşür.",
+    "Büyük/küçük harf farkını yoksay açıkken Elma, elma ve ELMA tek satır sayılır."
+  ],
+  "faq": [
+    {
+      "q": "Yinelenenlerden hangi kopya tutulur?",
+      "a": "İlki. Sonraki kopyalar silinir ve kalan satırlar özgün sırasını korur."
+    },
+    {
+      "q": "Elma ile elma aynı sayılır mı?",
+      "a": "Yalnızca Büyük/küçük harf farkını yoksay açıksa. Varsayılan olarak kapalıdır; bu yüzden ikisi farklı satır olarak tutulur."
+    },
+    {
+      "q": "Satırlarımı sıralar mı?",
+      "a": "Hayır. Sıra değişmez. Sıralamak için de Metin Sıralayıcı’yı kullanın."
+    },
+    {
+      "q": "Satır sonundaki boşluklar ne olur?",
+      "a": "Satır başı ve sonundaki boşlukları yoksay açıkken 'x' ve 'x ' aynı satır sayılır. Tutulan satır, yazdığınız haliyle bırakılır."
+    },
+    {
+      "q": "Metnim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda gerçekleşir."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "تاریخ، وقت اور ٹائم زون",
+    "field.date": "تاریخ",
+    "field.time": "وقت",
+    "field.timeZone": "ٹائم زون",
+    "yourDevice": "{tz} (آپ کا آلہ)",
+    "useMine": "میرا ٹائم زون استعمال کریں",
+    "useNow": "موجودہ وقت استعمال کریں",
+    "error.invalid": "درست تاریخ اور وقت درج کریں۔",
+    "result.title": "دنیا بھر میں وہی لمحہ",
+    "col.city": "شہر",
+    "col.time": "وقت",
+    "col.date": "تاریخ",
+    "col.offset": "فرق",
+    "dayDiff": " ({diff} دن)"
+  }
+}

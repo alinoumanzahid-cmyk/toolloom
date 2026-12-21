@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "불필요한 공백 제거",
+    "yourText": "입력 텍스트",
+    "pasteHere": "텍스트를 여기에 붙여넣으세요…",
+    "result": "결과",
+    "resultHere": "결과가 여기에 표시됩니다.",
+    "cleanUp": "정리 옵션",
+    "collapse": "반복된 공백과 탭을 공백 하나로 바꾸기",
+    "trimLines": "각 줄의 앞뒤 공백 제거",
+    "fixSpecial": "특수 공백 바꾸기 (줄바꿈 없는 공백, 폭 없는 공백)",
+    "limitBlank": "여러 빈 줄을 하나로 줄이기",
+    "note.other": "문자 {n}개를 제거했습니다."
+  }
+}

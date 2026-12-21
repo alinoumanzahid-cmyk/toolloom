@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Inserisci il valore iniziale dell'investimento.",
+    "Inserisci il valore finale e il numero di anni trascorsi.",
+    "Leggi il tasso di crescita annuo composto e la crescita totale."
+  ],
+  "benefits": [
+    "Trasforma un guadagno complessivo in un tasso annuo confrontabile.",
+    "Mostra la crescita totale e una verifica che il tasso riproduca il tuo valore finale.",
+    "Accetta anni non interi, come 2.5.",
+    "Gratuito, senza inviare nulla da nessuna parte."
+  ],
+  "examples": [
+    "10.000 che crescono fino a 15.000 in 3 anni sono un CAGR del 14.47%.",
+    "1.000 che raddoppiano a 2.000 in 5 anni sono un CAGR del 14.87%.",
+    "10.000 che crescono fino a 18.000 in 5 anni sono circa il 12.47% all'anno."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa significa CAGR?",
+      "a": "Sta per tasso di crescita annuo composto (compound annual growth rate). È il tasso annuo costante che porterebbe un valore da quello iniziale a quello finale, con la crescita che si somma alla crescita ogni anno."
+    },
+    {
+      "q": "Qual è la formula?",
+      "a": "CAGR = (valore finale ÷ valore iniziale) elevato a uno diviso il numero di anni, meno uno."
+    },
+    {
+      "q": "Il CAGR è uguale al rendimento medio?",
+      "a": "No. La media dei rendimenti annui ignora la capitalizzazione e può sembrare più alta. Il CAGR è quanto hai davvero guadagnato all'anno, in modo uniforme."
+    },
+    {
+      "q": "Prevede i rendimenti futuri?",
+      "a": "No. Gli investimenti reali salgono e scendono di anno in anno. Il CAGR descrive solo il percorso passato tra due punti."
+    }
+  ]
+}

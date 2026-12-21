@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Bir PDF seçin. Sayfalarının küçük resimleri görünür.",
+    "Bir sayfayı öne veya arkaya almak için altındaki oklara basın. Kaldırmak için çarpıyı kullanın.",
+    "Tüm belgeyi ters çevirmek için Sırayı tersine çevir’e, baştan başlamak için Sıfırla’ya basın.",
+    "Yeni PDF’i kaydet’e basın."
+  ],
+  "benefits": [
+    "Sayfa önizlemeleri doğru sayfayı bulmayı kolaylaştırır.",
+    "Taşıma, kaldırma ve ters çevirme tek yerde.",
+    "Özgün dosya asla değiştirilmez. Yeni bir PDF alırsınız.",
+    "Her şey cihazınızda gerçekleşir."
+  ],
+  "examples": [
+    "Son sayfayı kapak yapmak için öne taşıyın.",
+    "Ters beslenmiş taranmış bir belgeyi ters çevirin.",
+    "Tek seferde boş bir sayfayı kaldırın ve iki sayfanın yerini değiştirin."
+  ],
+  "faq": [
+    {
+      "q": "PDF’imi yüklemeden sayfaları yeniden sıralayabilir miyim?",
+      "a": "Evet. Sayfalar tarayıcınızda gösterilir ve yeniden düzenlenir, yeni PDF de cihazınızda oluşturulur."
+    },
+    {
+      "q": "Kaç sayfayı işleyebilir?",
+      "a": "Önizlemeler 60 sayfaya kadar olan PDF’ler için gösterilir. Daha uzun dosyalar yine çalışır, ancak kutucuklarda resim yerine sayfa numaraları görünür."
+    },
+    {
+      "q": "Burada sayfaları silebilir miyim?",
+      "a": "Evet. Bir sayfanın altındaki çarpıya basın. Çok sayıda sayfayı numarayla kaldırmak için PDF Sayfa Çıkarıcı daha hızlıdır."
+    },
+    {
+      "q": "Kalite değişir mi?",
+      "a": "Hayır. Sayfalar olduğu gibi kopyalanır, bu yüzden metin net ve aranabilir kalır."
+    },
+    {
+      "q": "PDF’im neden açılmıyor?",
+      "a": "Hasarlı veya parola korumalı olabilir. Parola korumalı dosyaların önce kilidi açılmalıdır."
+    }
+  ]
+}

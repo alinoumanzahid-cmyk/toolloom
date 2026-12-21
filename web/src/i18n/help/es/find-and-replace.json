@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega tu texto.",
+    "Escribe el texto que buscas y el reemplazo.",
+    "Elige Distinguir mayúsculas, Solo palabras completas o Expresión regular si los necesitas.",
+    "Revisa el número de reemplazos y pulsa Copiar."
+  ],
+  "benefits": [
+    "Muestra cuántas coincidencias se reemplazaron.",
+    "Opciones para distinguir mayúsculas y para palabras completas.",
+    "Expresiones regulares con grupos tipo $1 para usuarios avanzados.",
+    "Privado: tu texto nunca sale de tu navegador."
+  ],
+  "examples": [
+    "Reemplaza colour por color en todo un artículo.",
+    "Convierte fechas como 2024-05-06 en 06/05/2024 con una expresión regular."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué hace Solo palabras completas?",
+      "a": "Solo coincide con palabras enteras, así que buscar gato no cambia gatopardo."
+    },
+    {
+      "q": "¿Puedo usar expresiones regulares?",
+      "a": "Sí, marca Expresión regular. En el reemplazo puedes usar $1, $2 para los grupos, $& para toda la coincidencia y $$ para un signo de dólar. Con la opción desactivada, tu texto se busca tal cual y un $ es solo un signo de dólar."
+    },
+    {
+      "q": "¿Qué pasa si mi expresión regular es incorrecta?",
+      "a": "Verás un mensaje y tu texto no se toca."
+    },
+    {
+      "q": "¿Puede reemplazar saltos de línea?",
+      "a": "Sí, con expresiones regulares: busca \\n y reemplázalo por un espacio, por ejemplo."
+    },
+    {
+      "q": "¿Se sube mi texto?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

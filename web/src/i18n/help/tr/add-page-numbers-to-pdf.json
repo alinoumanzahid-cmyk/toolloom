@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Bir PDF seçin veya kutuya sürükleyin.",
+    "1, Sayfa 1 veya Sayfa 1 / 10 gibi numara stilini ve sayfadaki yerini seçin.",
+    "Metin boyutunu, ilk numarayı ve başlangıç sayfasını ayarlayın. Kapak sayfasını boş bırakmak için 2 kullanın.",
+    "Numaraları ekle’ye basın ve indirin."
+  ],
+  "benefits": [
+    "Altı konum: alt veya üst; sol, orta veya sağ.",
+    "Bir kapak sayfasını atlayın ve istediğiniz numaradan başlayın.",
+    "Özgün sayfalar, metin ve bağlantılar olduğu gibi kalır.",
+    "Cihazınızda çalışır, bu yüzden özel belgeler gizli kalır."
+  ],
+  "examples": [
+    "12 sayfalık bir raporu alt ortada “Sayfa 1 / 12” biçiminde numaralandırın.",
+    "Kapak sayfasını boş bırakın ve 2. sayfada 1 numarasından başlayın.",
+    "Basılı bir dağıtım belgesinin sağ üst köşesine düz numaralar koyun."
+  ],
+  "faq": [
+    {
+      "q": "İlk sayfayı atlayabilir miyim?",
+      "a": "Evet. Başlangıç sayfası’nı 2 yapın. 1. sayfa numarasız kalır ve numaralandırma seçtiğiniz ilk numarayla başlar."
+    },
+    {
+      "q": "Numaralandırma 1’den farklı bir sayıyla başlayabilir mi?",
+      "a": "Evet. İlk numara’yı herhangi bir tam sayıya ayarlayın; örneğin PDF başka bir belgenin devamıysa 5."
+    },
+    {
+      "q": "PDF’imin geri kalanını değiştirir mi?",
+      "a": "Hayır. Numaralar her sayfanın üstüne eklenir. Özgün metin, görseller ve bağlantılar olduğu gibi kalır."
+    },
+    {
+      "q": "Numaraları yalnızca bazı sayfalara koyabilir miyim?",
+      "a": "Numaralandırmanın nerede başlayacağını seçebilirsiniz. Erken durdurmak için önce PDF’i PDF Bölücü ile bölün."
+    },
+    {
+      "q": "Parola korumalı PDF’lerde çalışır mı?",
+      "a": "Hayır. Önce parolayı kaldırın, sonra numaraları ekleyin."
+    }
+  ]
+}

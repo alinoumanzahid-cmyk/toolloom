@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "label": "Bul ve değiştir",
+    "yourText": "Metniniz",
+    "pasteHere": "Metninizi buraya yapıştırın…",
+    "result": "Sonuç",
+    "resultHere": "Sonuç burada görünür.",
+    "find": "Bul",
+    "replaceWith": "Şununla değiştir",
+    "options": "Seçenekler",
+    "matchCase": "Büyük/küçük harfe duyarlı",
+    "wholeWord": "Yalnızca tam sözcükler",
+    "regex": "Düzenli ifade",
+    "note.one": "{n} değişiklik yapıldı.",
+    "note.other": "{n} değişiklik yapıldı.",
+    "error.tooLong": "Metin çok uzun. En fazla 2 milyon karakter kullanın.",
+    "error.badRegex": "Bu geçerli bir düzenli ifade değil."
+  }
+}

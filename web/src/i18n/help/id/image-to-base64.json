@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Tambahkan satu gambar atau lebih.",
+    "Pilih format keluaran: data URI, hanya Base64, tag img HTML, atau latar belakang CSS.",
+    "Tekan Salin lalu tempel ke kode Anda."
+  ],
+  "benefits": [
+    "Empat format siap tempel, termasuk HTML dan CSS.",
+    "Menampilkan berapa karakter panjang hasilnya.",
+    "Memperingatkan Anda jika gambar terlalu besar untuk disematkan.",
+    "Privat: gambar Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "Logo.png kecil menjadi string data:image/png;base64,... yang bisa Anda tempel ke templat email.",
+    "Sematkan ikon kecil langsung di CSS dengan opsi latar belakang CSS."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu Base64?",
+      "a": "Cara menulis data biner, seperti gambar, hanya dengan huruf biasa, angka, dan beberapa simbol sehingga bisa berada di dalam teks seperti HTML, CSS, atau JSON."
+    },
+    {
+      "q": "Apa itu data URI?",
+      "a": "Alamat web yang berisi file itu sendiri. Alamat ini diawali data:image/png;base64, diikuti teks Base64, dan berfungsi sebagai src gambar."
+    },
+    {
+      "q": "Mengapa teksnya lebih panjang daripada filenya?",
+      "a": "Base64 membuat data sekitar 33% lebih besar. Cocok untuk gambar kecil seperti ikon. Gambar besar lebih baik sebagai file biasa."
+    },
+    {
+      "q": "Jenis gambar apa yang bisa dipakai?",
+      "a": "JPG, PNG, dan WebP, hingga 50 MB per file."
+    },
+    {
+      "q": "Apakah gambar saya diunggah?",
+      "a": "Tidak. Gambar diubah di browser Anda dan tidak pernah dikirim ke server."
+    }
+  ]
+}

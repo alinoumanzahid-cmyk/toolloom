@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "Tarih, saat ve saat dilimi",
+    "field.date": "Tarih",
+    "field.time": "Saat",
+    "field.timeZone": "Saat dilimi",
+    "yourDevice": "{tz} (cihazınız)",
+    "useMine": "Saat dilimimi kullan",
+    "useNow": "Şu anki saati kullan",
+    "error.invalid": "Geçerli bir tarih ve saat girin.",
+    "result.title": "Dünyanın dört bir yanında aynı an",
+    "col.city": "Şehir",
+    "col.time": "Saat",
+    "col.date": "Tarih",
+    "col.offset": "Fark",
+    "dayDiff": " ({diff} gün)"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "입력",
+    "result": "결과",
+    "resultPlaceholder": "결과가 여기에 표시됩니다.",
+    "common.copy": "복사",
+    "common.copied": "복사됨",
+    "common.clear": "지우기",
+    "url.label": "URL 인코더 / 디코더",
+    "url.placeholderEncode": "인코딩할 텍스트나 URL을 입력하거나 붙여넣으세요…",
+    "url.placeholderDecode": "디코딩할 인코딩된 URL이나 텍스트를 붙여넣으세요…",
+    "url.mode": "모드",
+    "url.encode": "인코딩",
+    "url.decode": "디코딩",
+    "url.scopeComponent": "값 전체 (/ ? & = # 도 인코딩)",
+    "url.scopeFull": "전체 URL (/ ? & = # 는 그대로 유지)",
+    "options": "옵션",
+    "url.plus": "+를 공백으로 처리 (폼 데이터)"
+  }
+}

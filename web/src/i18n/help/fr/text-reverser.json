@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez ou saisissez votre texte.",
+    "Choisissez ce qu'il faut inverser : les caractères, les mots, les lettres de chaque mot ou les lignes.",
+    "Lisez le résultat pendant que vous saisissez.",
+    "Appuyez sur Copier."
+  ],
+  "benefits": [
+    "Quatre façons d'inverser : caractères, mots, lettres des mots et lignes.",
+    "Garde les accents, les emojis et les drapeaux d'un seul bloc.",
+    "Se met à jour pendant que vous saisissez.",
+    "Privé : votre texte ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "« Hello World » inversé par caractères donne « dlroW olleH ».",
+    "« Hello World » inversé par mots donne « World Hello »."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre les modes ?",
+      "a": "Caractères inverse tout le texte. Mots inverse l'ordre des mots. Lettres de chaque mot laisse les mots à leur place mais inverse chacun d'eux. Lignes inverse l'ordre des lignes."
+    },
+    {
+      "q": "Les emojis et les accents risquent-ils d'être abîmés ?",
+      "a": "Non. Chaque caractère visible, y compris les lettres accentuées, les emojis et les drapeaux, est déplacé d'un seul bloc."
+    },
+    {
+      "q": "L'inversion des mots conserve-t-elle mes retours à la ligne ?",
+      "a": "Oui. Chaque ligne est inversée séparément, et les espaces multiples entre les mots sont ramenées à une seule espace."
+    },
+    {
+      "q": "Y a-t-il une limite de longueur ?",
+      "a": "Aucune limite fixe, mais un texte très long peut être lent sur les téléphones plus anciens."
+    },
+    {
+      "q": "Mon texte est-il envoyé ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

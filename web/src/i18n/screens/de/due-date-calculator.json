@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "yourDates": "Ihre Daten",
+    "lmp": "Erster Tag Ihrer letzten Periode",
+    "cycle": "Durchschnittliche Zykluslänge (Tage)",
+    "cycleHint": "Die meisten Zyklen dauern 28 Tage. Ist Ihrer länger oder kürzer, geben Sie ihn für eine genauere Schätzung ein.",
+    "result": "Ergebnis",
+    "estimatedDue": "Voraussichtlicher Geburtstermin",
+    "youAreNow": "Aktueller Stand",
+    "weeksDays.one": "{weeks} Wochen {n} Tag",
+    "weeksDays.other": "{weeks} Wochen {n} Tage",
+    "trimester": "Trimester",
+    "trimester.1": "Das erste Trimester",
+    "trimester.2": "Das zweite Trimester",
+    "trimester.3": "Das dritte Trimester",
+    "daysToGo": "Noch Tage",
+    "daysPast": "Tage über dem Termin",
+    "conception": "Voraussichtliche Empfängnis",
+    "note": "Nur etwa 5 % der Babys kommen am errechneten Termin zur Welt. Eine normale Geburt kann zwischen der 37. und 42. Woche stattfinden. Dies ist eine Schätzung und keine medizinische Beratung. Ihre Hebamme oder Ihr Arzt bestätigt Ihren Termin, oft mit einem Ultraschall.",
+    "prompt": "Wählen Sie den ersten Tag Ihrer letzten Periode, um Ihren Geburtstermin zu sehen.",
+    "error.enterLmp": "Geben Sie den ersten Tag Ihrer letzten Periode ein.",
+    "error.cycle": "Die Zykluslänge muss eine ganze Zahl von 20 bis 45 Tagen sein.",
+    "error.future": "Das Datum Ihrer letzten Periode darf nicht in der Zukunft liegen.",
+    "error.old": "Dieses Datum liegt mehr als 300 Tage zurück. Prüfen Sie das Jahr."
+  }
+}

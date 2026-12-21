@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "إعادة ترتيب صفحات PDF",
+    "count": "تم الاحتفاظ بـ {n} من {count} صفحة",
+    "reverse": "عكس الترتيب",
+    "pageAlt": "الصفحة {p}",
+    "pageLabel": "الصفحة {p}",
+    "moveEarlier": "نقل الصفحة {p} إلى الأمام",
+    "moveLater": "نقل الصفحة {p} إلى الخلف",
+    "removePage": "إزالة الصفحة {p}",
+    "saving": "جارٍ الحفظ…",
+    "save": "حفظ ملف PDF الجديد",
+    "chooseAnother": "اختيار ملف PDF آخر",
+    "error.saveFailed": "تعذر حفظ ملف PDF.",
+    "result.zero": "تم حفظ ملف PDF من {n} صفحة.",
+    "result.one": "تم حفظ ملف PDF من {n} صفحة.",
+    "result.two": "تم حفظ ملف PDF من {n} صفحة.",
+    "result.few": "تم حفظ ملف PDF من {n} صفحات.",
+    "result.many": "تم حفظ ملف PDF من {n} صفحة.",
+    "result.other": "تم حفظ ملف PDF من {n} صفحة."
+  }
+}

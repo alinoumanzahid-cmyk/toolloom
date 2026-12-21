@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "PDF’inizi ekleyin.",
+    "Silinecek sayfaları yazın, örneğin 1, 3-5.",
+    "Kalacak sayfaların özetini kontrol edin.",
+    "Kısalmış dosyayı indirmek için PDF oluştur’a basın."
+  ],
+  "benefits": [
+    "Boş sayfaları, kapak sayfalarını veya özel bilgi içeren sayfaları kaldırın.",
+    "İndirmeden önce hangi sayfaların kalacağını tam olarak gösterir.",
+    "Tüm sayfaları silmenizi engeller.",
+    "Gizli: PDF’iniz cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "10 sayfalık bir raporun 1. sayfasını silerek kapağı kaldırın ve 2’den 10’a kadar olan sayfaları tutun.",
+    "2, 5-7 yazarak dört sayfayı kaldırın ve gerisini sırayla tutun."
+  ],
+  "faq": [
+    {
+      "q": "Silinen sayfaları geri alabilir miyim?",
+      "a": "Özgün dosyanız asla değiştirilmez, yani hâlâ elinizde. Yeni PDF ayrı bir indirmedir."
+    },
+    {
+      "q": "Aralık yazabilir miyim?",
+      "a": "Evet. 1, 3-5, 9 gibi virgül ve tire kullanın."
+    },
+    {
+      "q": "Silinen sayfaların metni gerçekten gitti mi?",
+      "a": "Evet. Yeni PDF’e yalnızca kalan sayfalar kopyalanır."
+    },
+    {
+      "q": "Bağlantıları ve yer imlerini korur mu?",
+      "a": "Kalan sayfaların içeriği ve görünür bağlantıları korunur. Yer imleri (ana hat) kopyalanmaz."
+    },
+    {
+      "q": "PDF’im yükleniyor mu?",
+      "a": "Hayır. Tarayıcınızda değiştirilir ve bir sunucuya gönderilmez."
+    },
+    {
+      "q": "Parola korumalı PDF’ler ne olur?",
+      "a": "Burada değiştirilemezler. Önce parolayı kaldırın."
+    }
+  ]
+}

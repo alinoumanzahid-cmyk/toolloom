@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Se vuoi, scrivi un nome per l'evento, come un viaggio o una scadenza.",
+    "Scegli la data e l'ora a cui stai contando alla rovescia.",
+    "Guarda giorni, ore, minuti e secondi scorrere in tempo reale.",
+    "Dopo che il momento è passato, gli stessi numeri mostrano da quanto tempo è trascorso."
+  ],
+  "benefits": [
+    "Aggiornato al secondo, così puoi lasciare la pagina aperta e guardarlo scorrere.",
+    "Va bene per vacanze, compleanni, esami, lanci e scadenze, e anche per contare il tempo trascorso da date passate.",
+    "Usa l'orologio e il fuso orario del tuo dispositivo, quindi data e ora sono quelle locali.",
+    "Privato e istantaneo: nulla di ciò che scrivi lascia il browser."
+  ],
+  "examples": [
+    "Il 15 dicembre mancano esattamente 10 giorni al 25 dicembre alla stessa ora.",
+    "Un conto alla rovescia verso una data passata mostra da quanto tempo è trascorsa, per esempio 3 giorni e 2 ore."
+  ],
+  "faq": [
+    {
+      "q": "Quale fuso orario usa il conto alla rovescia?",
+      "a": "Il fuso orario locale del tuo dispositivo. La data e l'ora che scegli vengono lette come ora locale e il conto segue l'orologio del dispositivo."
+    },
+    {
+      "q": "Continua a contare quando la pagina è chiusa?",
+      "a": "Il conto viene calcolato ogni secondo dall'orologio mentre la pagina è aperta. Quando torni, mostra subito il tempo rimasto corretto, ma devi scegliere di nuovo la data, perché nulla viene salvato."
+    },
+    {
+      "q": "Che cosa succede quando si raggiunge il momento?",
+      "a": "I numeri si fermano a zero e poi iniziano a contare da quanto tempo è passato quel momento."
+    },
+    {
+      "q": "Perché i giorni rimasti possono differire di uno rispetto a un altro calcolatore?",
+      "a": "Questo conta periodi completi di 24 ore a partire dal momento attuale. I calcolatori che contano i giorni di calendario possono includere oggi."
+    },
+    {
+      "q": "Posso contare alla rovescia verso una data lontana anni?",
+      "a": "Sì. Va bene qualsiasi data e ora. Il numero dei giorni diventa solo più grande."
+    },
+    {
+      "q": "I miei dati vengono salvati?",
+      "a": "No. Nulla viene salvato né inviato da nessuna parte."
+    }
+  ]
+}

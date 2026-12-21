@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "التاريخ والوقت والمنطقة الزمنية",
+    "field.date": "التاريخ",
+    "field.time": "الوقت",
+    "field.timeZone": "المنطقة الزمنية",
+    "yourDevice": "{tz} (جهازك)",
+    "useMine": "استخدام منطقتي الزمنية",
+    "useNow": "استخدام الوقت الحالي",
+    "error.invalid": "أدخل تاريخًا ووقتًا صالحين.",
+    "result.title": "اللحظة نفسها حول العالم",
+    "col.city": "المدينة",
+    "col.time": "الوقت",
+    "col.date": "التاريخ",
+    "col.offset": "فرق التوقيت",
+    "dayDiff": " ({diff} يوم)"
+  }
+}

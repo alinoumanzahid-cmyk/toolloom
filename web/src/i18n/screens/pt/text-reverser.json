@@ -1,0 +1,14 @@
+{
+ "strings": {
+  "label": "Inversor de texto",
+  "yourText": "Seu texto",
+  "pasteHere": "Cole seu texto aqui…",
+  "result": "Resultado",
+  "resultHere": "O resultado aparece aqui.",
+  "whatToReverse": "O que inverter",
+  "mode.characters": "Inverter os caracteres",
+  "mode.words": "Inverter a ordem das palavras",
+  "mode.letters": "Inverter as letras de cada palavra",
+  "mode.lines": "Inverter a ordem das linhas"
+ }
+}

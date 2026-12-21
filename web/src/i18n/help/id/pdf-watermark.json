@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan PDF Anda.",
+    "Ketik teks watermark, misalnya DRAFT.",
+    "Atur ukuran, keterlihatan, arah, dan warna.",
+    "Tekan Tambah watermark dan unduh."
+  ],
+  "benefits": [
+    "Tandai dokumen sebagai draf, rahasia, atau salinan sebelum dibagikan.",
+    "Atur ukuran, warna, arah, dan seberapa transparan teksnya.",
+    "Tambahkan ke setiap halaman, atau hanya halaman yang Anda ketik.",
+    "Privat: PDF Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "Tambahkan CONFIDENTIAL berwarna abu-abu dengan keterlihatan 30%, secara diagonal di setiap halaman kontrak.",
+    "Tandai hanya halaman 1 laporan dengan DRAFT berwarna merah."
+  ],
+  "faq": [
+    {
+      "q": "Bisakah watermark dihapus?",
+      "a": "Watermark yang digambar di halaman bisa disembunyikan atau dihapus oleh orang yang memiliki perangkat lunak penyunting PDF, jadi watermark ini adalah label, bukan fitur keamanan."
+    },
+    {
+      "q": "Karakter apa yang bisa saya pakai?",
+      "a": "Huruf, angka, dan tanda baca dari bahasa-bahasa Eropa Barat. Aksara lain, seperti Arab atau Tionghoa, belum didukung, dan alat ini memberi tahu Anda jika ada karakter yang tidak bisa digambar."
+    },
+    {
+      "q": "Bisakah saya menambahkan gambar atau logo?",
+      "a": "Belum. Versi ini hanya menambahkan teks."
+    },
+    {
+      "q": "Apakah berfungsi pada halaman yang diputar atau lanskap?",
+      "a": "Ya. Teks diletakkan di tengah setiap halaman dan diputar mengikuti cara halaman ditampilkan."
+    },
+    {
+      "q": "Apakah PDF saya diunggah?",
+      "a": "Tidak. PDF diubah di browser Anda dan tidak pernah dikirim ke server."
+    },
+    {
+      "q": "Bagaimana dengan PDF yang dilindungi kata sandi?",
+      "a": "PDF tersebut tidak bisa diubah di sini. Hapus dulu kata sandinya."
+    }
+  ]
+}

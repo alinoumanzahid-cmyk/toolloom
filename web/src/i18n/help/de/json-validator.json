@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihr JSON in das Feld ein.",
+    "Lesen Sie das Ergebnis: gültig oder der erste Fehler.",
+    "Beheben Sie den Fehler in der angezeigten Zeile und Spalte.",
+    "Fügen Sie es erneut ein, bis „Gültiges JSON.“ erscheint."
+  ],
+  "benefits": [
+    "Klare Meldung zum ersten Fehler.",
+    "Zeigt die Zeile mit einer Markierung unter dem Problem.",
+    "Strenge Prüfung nach dem JSON-Standard.",
+    "Privat: Ihre Daten verlassen Ihren Browser nie."
+  ],
+  "examples": [
+    "Finden Sie das fehlende Komma in einer langen Konfigurationsdatei.",
+    "Prüfen Sie, ob eine API-Antwort gültig ist, bevor Sie sie verwenden."
+  ],
+  "faq": [
+    {
+      "q": "Was wird geprüft?",
+      "a": "Ob der Text dem JSON-Standard folgt: Schlüssel und Zeichenketten in doppelten Anführungszeichen, keine Kommas am Ende, keine Kommentare und gültige Zahlen."
+    },
+    {
+      "q": "Warum wird nur ein Fehler angezeigt?",
+      "a": "Nach dem ersten Fehler lässt sich der Rest nicht mehr zuverlässig lesen. Beheben Sie ihn, dann erscheint der nächste, falls es einen gibt."
+    },
+    {
+      "q": "Sind einfache Anführungszeichen erlaubt?",
+      "a": "Nein. JSON verlangt doppelte Anführungszeichen."
+    },
+    {
+      "q": "Kann es sehr große Dateien prüfen?",
+      "a": "Ja, im Rahmen dessen, was Ihr Browser verarbeiten kann. Nichts wird über das Internet gesendet."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

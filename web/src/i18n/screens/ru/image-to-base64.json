@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "Конвертер изображения в Base64",
+    "aria.outputFormat": "Формат вывода",
+    "aria.base64For": "Base64 для {name}",
+    "format.uri": "Data URI",
+    "format.raw": "Только Base64",
+    "format.img": "HTML-тег img",
+    "format.css": "CSS-фон",
+    "error.unreadable": "{name}: не удалось прочитать файл.",
+    "error.copyBlocked": "Браузер заблокировал копирование. Выделите текст и скопируйте вручную.",
+    "lengthNote": "Изображение ({size}) превращается в текст из {length} символов.",
+    "largeNote": "Это большое изображение. Base64 увеличивает файлы примерно на треть, поэтому лучше использовать его для небольших значков и логотипов.",
+    "clearAll": "Очистить всё"
+  }
+}

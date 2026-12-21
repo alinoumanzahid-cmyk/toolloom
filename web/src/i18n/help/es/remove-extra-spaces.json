@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega tu texto.",
+    "Marca la limpieza que quieras: espacios repetidos, espacios al final de las líneas, espacios raros, líneas en blanco.",
+    "Lee el texto limpio y la cantidad de caracteres quitados.",
+    "Pulsa Copiar."
+  ],
+  "benefits": [
+    "Convierte series de espacios y tabulaciones en un solo espacio.",
+    "Corrige los espacios de no separación y de ancho cero que parecen normales pero no lo son.",
+    "Puede reducir varias líneas en blanco a una.",
+    "Privado: tu texto nunca sale de tu navegador."
+  ],
+  "examples": [
+    "'Hola    mundo' se convierte en 'Hola mundo'.",
+    "El texto copiado de una página web con espacios de no separación ocultos pasa a ser texto normal."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué son los espacios raros?",
+      "a": "Caracteres como el espacio de no separación se parecen a un espacio, pero son distintos. Son comunes en texto copiado de páginas web y procesadores de texto, y pueden estropear las búsquedas. Esta herramienta los convierte en espacios normales y quita los caracteres de ancho cero."
+    },
+    {
+      "q": "¿Quita los saltos de línea?",
+      "a": "No. Las líneas quedan como están. Solo cambia espacios, tabulaciones y, si lo marcas, series de líneas en blanco. Para unir líneas, usa el Formateador de texto."
+    },
+    {
+      "q": "¿Cambia los espacios dentro de las palabras?",
+      "a": "No. Un único espacio entre palabras nunca se quita."
+    },
+    {
+      "q": "¿Se cuentan las tabulaciones?",
+      "a": "Sí. Dos o más espacios o tabulaciones seguidos se convierten en un solo espacio."
+    },
+    {
+      "q": "¿Se sube mi texto?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

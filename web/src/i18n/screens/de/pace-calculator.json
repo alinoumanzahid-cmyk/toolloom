@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "error.distance": "Geben Sie eine Distanz größer als 0 ein.",
+    "error.time": "Geben Sie eine Zeit größer als 0 ein.",
+    "error.max": "Geben Sie eine Distanz von höchstens 1.000 ein.",
+    "race.5k": "5K",
+    "race.10k": "10K",
+    "race.half": "Halbmarathon",
+    "race.marathon": "Marathon",
+    "run.title": "Ihr Lauf",
+    "unit.aria": "Einheit der Distanz",
+    "unit.km": "Kilometer",
+    "unit.mi": "Meilen",
+    "distance": "Distanz ({unit})",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "quick.aria": "Schnellauswahl der Distanz",
+    "pace.title": "Pace und Geschwindigkeit",
+    "perKm": "pro km",
+    "perMile": "Pace pro Meile",
+    "speed": "Geschwindigkeit",
+    "speed.value": "{kmh} km/h ({mph} mph)",
+    "estimates": "Geschätzte Zeiten für andere Distanzen",
+    "note": "Die Prognosen nutzen die Riegel-Formel, nach der Ihre Pace mit wachsender Distanz etwas langsamer wird. Es sind Schätzungen, die voraussetzen, dass Sie für die längere Distanz trainieren."
+  }
+}

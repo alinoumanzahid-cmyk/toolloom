@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih kilometer atau mil lalu masukkan jaraknya, atau tekan tombol lomba cepat seperti 10K.",
+    "Masukkan waktu Anda dalam jam, menit, dan detik.",
+    "Lihat pace Anda per kilometer dan per mil, serta kecepatan Anda.",
+    "Lihat perkiraan waktu untuk jarak lomba lainnya."
+  ],
+  "benefits": [
+    "Menampilkan pace dalam menit per km dan per mil sekaligus.",
+    "Memberikan kecepatan dalam km/jam dan mph.",
+    "Memperkirakan waktu untuk 5K, 10K, half marathon, dan maraton.",
+    "Gratis, privat, dan tidak perlu akun."
+  ],
+  "examples": [
+    "Lari 10 km dalam 50 menit berarti pace 5:00 per km, 8:03 per mil, dan kecepatan 12 km/jam.",
+    "5K dalam 25 menit memprediksi sekitar 3:59:47 untuk maraton, dengan latihan yang tepat.",
+    "Half marathon dalam 1 jam 45 menit sekitar 4:59 per km."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu pace?",
+      "a": "Pace adalah waktu yang Anda butuhkan untuk menempuh satu satuan jarak, biasanya ditulis dalam menit dan detik per kilometer atau per mil. Angka yang lebih rendah berarti lebih cepat."
+    },
+    {
+      "q": "Bagaimana prediksi lombanya dihitung?",
+      "a": "Prediksi memakai rumus Riegel, yang sedikit memperlambat pace Anda seiring bertambahnya jarak. Ini hanya perkiraan. Prediksi mengasumsikan Anda terlatih untuk jarak yang lebih jauh, dan hasil sebenarnya bergantung pada latihan, rute, dan cuaca."
+    },
+    {
+      "q": "Bagaimana mengubah menit/km menjadi menit/mil?",
+      "a": "Kalikan pace per kilometer dengan 1.609. Pace 5:00 per km sama dengan 8:03 per mil."
+    },
+    {
+      "q": "Bisakah dipakai untuk jalan kaki atau bersepeda?",
+      "a": "Bisa. Pace dan kecepatan berlaku untuk gerakan stabil apa pun. Prediksi lomba ditujukan untuk lari."
+    }
+  ]
+}

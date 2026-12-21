@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel atau ketik teks Anda.",
+    "Pilih yang akan dibalik: karakter, kata, huruf di setiap kata, atau baris.",
+    "Lihat hasilnya saat Anda mengetik.",
+    "Tekan Salin."
+  ],
+  "benefits": [
+    "Empat cara membalik: karakter, kata, huruf di dalam kata, dan baris.",
+    "Menjaga huruf beraksen, emoji, dan bendera tetap utuh.",
+    "Diperbarui saat Anda mengetik.",
+    "Privat: teks Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "'Hello World' dibalik per karakter menjadi 'dlroW olleH'.",
+    "'Hello World' dibalik per kata menjadi 'World Hello'."
+  ],
+  "faq": [
+    {
+      "q": "Apa beda setiap mode?",
+      "a": "Karakter membalik seluruh teks. Kata membalik urutan kata. Huruf di setiap kata membiarkan kata di tempatnya tetapi membalik tiap kata. Baris membalik urutan baris."
+    },
+    {
+      "q": "Apakah emoji dan huruf beraksen akan rusak?",
+      "a": "Tidak. Setiap karakter yang terlihat, termasuk huruf beraksen, emoji, dan bendera, dipindahkan sebagai satu kesatuan."
+    },
+    {
+      "q": "Apakah membalik kata mempertahankan pemisah baris saya?",
+      "a": "Ya. Setiap baris dibalik sendiri-sendiri, dan spasi berlebih di antara kata dirapikan menjadi satu spasi."
+    },
+    {
+      "q": "Apakah ada batas panjang?",
+      "a": "Tidak ada batas tetap, tetapi teks yang sangat panjang bisa lambat di ponsel lama."
+    },
+    {
+      "q": "Apakah teks saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

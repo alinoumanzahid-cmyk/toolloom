@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Escribe o pega tus números, separados por comas, espacios o saltos de línea.",
+    "Lee al instante la media, la mediana, la moda y el rango.",
+    "Baja para ver la desviación estándar y la varianza, tanto poblacionales como muestrales."
+  ],
+  "benefits": [
+    "Muestra todas las estadísticas habituales en un solo lugar.",
+    "Acepta números pegados desde una hoja de cálculo, uno por línea.",
+    "Da la desviación estándar poblacional y la muestral.",
+    "Admite hasta 10,000 números y nunca los envía a ninguna parte."
+  ],
+  "examples": [
+    "Para 12, 15, 15, 18, 22, 30 la media es 18.666667, la mediana es 16.5 y la moda es 15.",
+    "Los números 1, 2, 3, 4, 5 tienen un rango de 4 y una desviación estándar muestral de 1.581139.",
+    "Para 1, 1, 2, 2, 3 hay dos modas, 1 y 2."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre media, mediana y moda?",
+      "a": "La media es la suma dividida entre la cantidad de números. La mediana es el número del medio una vez ordenados. La moda es el número que aparece más veces."
+    },
+    {
+      "q": "¿Qué pasa si ningún número se repite?",
+      "a": "Entonces no hay moda, y la calculadora lo indica. Si dos o más números empatan como los más frecuentes, se muestran todos."
+    },
+    {
+      "q": "¿Qué desviación estándar debo usar?",
+      "a": "Usa la poblacional cuando tus números son todo el grupo que te interesa. Usa la muestral cuando son una muestra tomada de un grupo más grande. La muestral divide entre uno menos que la cantidad de datos."
+    },
+    {
+      "q": "¿Cómo se calcula la mediana con una cantidad par de valores?",
+      "a": "Es la media de los dos números del medio una vez ordenada la lista."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Pilih PDF atau seret ke dalam kotak.",
+    "Pilih gaya nomor, misalnya 1, Halaman 1, atau Halaman 1 dari 10, dan posisinya di halaman.",
+    "Atur ukuran teks, nomor pertama, dan halaman awal. Pakai 2 untuk membiarkan halaman sampul tanpa nomor.",
+    "Tekan Tambah nomor dan unduh."
+  ],
+  "benefits": [
+    "Enam posisi: bawah atau atas, kiri, tengah, atau kanan.",
+    "Lewati halaman sampul dan mulai dari nomor mana pun.",
+    "Halaman asli, teks, dan tautan tidak diubah.",
+    "Berjalan di perangkat Anda, jadi dokumen privat tetap privat."
+  ],
+  "examples": [
+    "Beri nomor laporan 12 halaman \"Halaman 1 dari 12\" di bagian bawah tengah.",
+    "Biarkan halaman sampul kosong dan mulai penomoran dengan 1 di halaman 2.",
+    "Taruh nomor biasa di pojok kanan atas selebaran yang dicetak."
+  ],
+  "faq": [
+    {
+      "q": "Bisakah saya melewati halaman pertama?",
+      "a": "Bisa. Atur Mulai di halaman ke 2. Halaman 1 tetap tanpa nomor, dan penomoran dimulai dari nomor pertama yang Anda pilih."
+    },
+    {
+      "q": "Bisakah penomoran dimulai dari angka selain 1?",
+      "a": "Bisa. Atur Nomor pertama ke bilangan bulat mana pun, misalnya 5 jika PDF melanjutkan dokumen lain."
+    },
+    {
+      "q": "Apakah bagian PDF lainnya berubah?",
+      "a": "Tidak. Nomor ditambahkan di atas setiap halaman. Teks, gambar, dan tautan asli tetap seperti semula."
+    },
+    {
+      "q": "Bisakah saya memberi nomor hanya pada beberapa halaman?",
+      "a": "Anda bisa memilih dari mana penomoran dimulai. Untuk berhenti lebih awal, pisahkan PDF lebih dulu dengan Pemisah PDF."
+    },
+    {
+      "q": "Apakah berfungsi pada PDF yang dilindungi kata sandi?",
+      "a": "Tidak. Hapus dulu kata sandinya, lalu tambahkan nomor."
+    }
+  ]
+}

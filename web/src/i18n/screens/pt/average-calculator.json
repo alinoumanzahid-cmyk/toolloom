@@ -1,0 +1,21 @@
+{
+ "strings": {
+  "numbers.title": "Seus números",
+  "numbers.label": "Números, separados por vírgulas, espaços ou quebras de linha",
+  "results.title": "Resultados",
+  "mean": "Média",
+  "median": "Mediana",
+  "mode": "Moda",
+  "range": "Amplitude",
+  "countSum": "Quantidade e soma",
+  "sdPop": "Desvio padrão (populacional)",
+  "sdSample": "Desvio padrão (amostral)",
+  "variance": "Variância (populacional / amostral)",
+  "mode.none": "Nenhuma (nenhum número se repete)",
+  "sd.needTwo": "Precisa de pelo menos 2 números",
+  "range.fromTo": "{min} a {max}",
+  "countSum.value": "{count} números, soma {sum}",
+  "results.empty": "Digite alguns números para ver os resultados.",
+  "error.empty": "Digite ou cole alguns números."
+ }
+}

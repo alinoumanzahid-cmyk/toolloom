@@ -8,10 +8,12 @@ import { isUnchanged, moveItem, removeItem, reverseOrder } from '@/lib/pdf/order
 import { openWithPdfJs } from '@/lib/pdf/pdfjs';
 import { thumbnail } from '@/lib/pdf/preview';
 import { PdfDropzone } from './pdf/PdfDropzone';
+import { useScreen } from '@/i18n/Screen';
 
 const THUMB_LIMIT = 60;
 
 export function PdfReorder() {
+  const { s, p } = useScreen();
   const [file, setFile] = useState<File | null>(null);
   const [count, setCount] = useState(0);
   const [order, setOrder] = useState<number[]>([]);
@@ -39,14 +41,14 @@ export function PdfReorder() {
         const pdf = await openWithPdfJs(bytes, f.name);
         void pdfRef.current?.loadingTask.destroy();
         pdfRef.current = pdf;
-        for (let p = 1; p <= n && alive.current; p++) {
-          const url = await thumbnail(pdf, p);
+        for (let pg = 1; pg <= n && alive.current; pg++) {
+          const url = await thumbnail(pdf, pg);
           if (!alive.current || pdfRef.current !== pdf) return;
-          setThumbs((t) => ({ ...t, [p]: url }));
+          setThumbs((t) => ({ ...t, [pg]: url }));
         }
       }
     } catch (e) {
-      setMessage(e instanceof Error ? e.message : 'The PDF could not be read.');
+      setMessage(e instanceof Error ? e.message : s('common.pdf.unreadable'));
     } finally { setLoading(false); }
   };
 
@@ -57,42 +59,42 @@ export function PdfReorder() {
       const src = await loadPdf(await readFileBytes(file), file.name);
       const bytes = await copyPagesToNew(src, order);
       download(new Blob([bytes as BlobPart], { type: 'application/pdf' }), `${baseName(file.name)}-reordered.pdf`);
-      setResult(`Saved a PDF with ${order.length} ${order.length === 1 ? 'page' : 'pages'}.`);
+      setResult(p('result', order.length));
     } catch (e) {
-      setMessage(e instanceof Error ? e.message : 'The PDF could not be saved.');
+      setMessage(e instanceof Error ? e.message : s('error.saveFailed'));
     } finally { setBusy(false); }
   };
 
   const reset = () => { setFile(null); setCount(0); setOrder([]); setThumbs({}); setMessage(''); setResult(''); void pdfRef.current?.loadingTask.destroy(); pdfRef.current = null; };
 
   return (
-    <section className="tool-box" aria-label="Reorder PDF pages">
+    <section className="tool-box" aria-label={s('ariaLabel')}>
       {!file && <PdfDropzone onFiles={onFiles} loading={loading} multiple={false} />}
       {message && <p className="error" role="alert">{message}</p>}
       {file && (
         <>
-          <p className="muted"><strong>{file.name}</strong> · <span data-testid="ro-count">{order.length} of {count} pages kept</span></p>
+          <p className="muted"><strong>{file.name}</strong> · <span data-testid="ro-count">{s('count', { n: order.length, count })}</span></p>
           <div className="actions">
-            <button type="button" className="btn" onClick={() => setOrder(reverseOrder(order))}>Reverse the order</button>
-            <button type="button" className="btn" onClick={() => setOrder(Array.from({ length: count }, (_, i) => i + 1))} disabled={isUnchanged(order, count)}>Reset</button>
+            <button type="button" className="btn" onClick={() => setOrder(reverseOrder(order))}>{s('reverse')}</button>
+            <button type="button" className="btn" onClick={() => setOrder(Array.from({ length: count }, (_, i) => i + 1))} disabled={isUnchanged(order, count)}>{s('common.reset')}</button>
           </div>
           <ol className="page-grid" data-testid="ro-list">
-            {order.map((p, i) => (
-              <li key={`${p}`} className="page-tile" data-page={p}>
+            {order.map((pn, i) => (
+              <li key={`${pn}`} className="page-tile" data-page={pn}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                {thumbs[p] ? <img src={thumbs[p]} alt={`Page ${p}`} /> : <div className="page-blank" aria-hidden="true">{p}</div>}
-                <strong>Page {p}</strong>
+                {thumbs[pn] ? <img src={thumbs[pn]} alt={s('pageAlt', { p: pn })} /> : <div className="page-blank" aria-hidden="true">{pn}</div>}
+                <strong>{s('pageLabel', { p: pn })}</strong>
                 <div className="page-tile-actions">
-                  <button type="button" className="btn btn-quiet" onClick={() => setOrder(moveItem(order, i, i - 1))} disabled={i === 0} aria-label={`Move page ${p} earlier`}>←</button>
-                  <button type="button" className="btn btn-quiet" onClick={() => setOrder(moveItem(order, i, i + 1))} disabled={i === order.length - 1} aria-label={`Move page ${p} later`}>→</button>
-                  <button type="button" className="btn btn-quiet" onClick={() => setOrder(removeItem(order, i))} disabled={order.length === 1} aria-label={`Remove page ${p}`}>✕</button>
+                  <button type="button" className="btn btn-quiet" onClick={() => setOrder(moveItem(order, i, i - 1))} disabled={i === 0} aria-label={s('moveEarlier', { p: pn })}>←</button>
+                  <button type="button" className="btn btn-quiet" onClick={() => setOrder(moveItem(order, i, i + 1))} disabled={i === order.length - 1} aria-label={s('moveLater', { p: pn })}>→</button>
+                  <button type="button" className="btn btn-quiet" onClick={() => setOrder(removeItem(order, i))} disabled={order.length === 1} aria-label={s('removePage', { p: pn })}>✕</button>
                 </div>
               </li>
             ))}
           </ol>
           <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={run} disabled={busy || order.length === 0}>{busy ? 'Saving…' : 'Save the new PDF'}</button>
-            <button type="button" className="btn" onClick={reset}>Choose another PDF</button>
+            <button type="button" className="btn btn-primary" onClick={run} disabled={busy || order.length === 0}>{busy ? s('saving') : s('save')}</button>
+            <button type="button" className="btn" onClick={reset}>{s('chooseAnother')}</button>
           </div>
           {result && <p role="status" data-testid="ro-result">{result}</p>}
         </>

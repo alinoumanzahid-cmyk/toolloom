@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.enter": "Geben Sie eine Zahl oder einen Bruch ein.",
+    "error.zeroBottom": "Ein Bruch darf im Nenner keine 0 haben.",
+    "error.digits": "Verwenden Sie höchstens 9 Nachkommastellen.",
+    "error.divZero": "Durch null kann man nicht teilen.",
+    "error.tooLarge": "Die Zahlen sind für diesen Rechner zu groß.",
+    "error.first": "Erste Zahl: {error}",
+    "error.second": "Zweite Zahl: {error}",
+    "fractions.title": "Ihre Brüche",
+    "answer.title": "Ergebnis",
+    "first": "Erste Zahl",
+    "operation": "Rechenart",
+    "second": "Zweite Zahl",
+    "hint": "Schreiben Sie 3/4, eine gemischte Zahl wie 1 1/2, eine ganze Zahl oder eine Dezimalzahl wie 0.75.",
+    "fraction": "Bruch",
+    "mixed": "Gemischte Zahl",
+    "decimal": "Dezimalzahl"
+  }
+}

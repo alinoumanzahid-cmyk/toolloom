@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "Conversor de SVG a PNG",
+    "chooseFile": "Elige un archivo SVG",
+    "pasteCode": "O pega el código SVG",
+    "format": "Formato",
+    "size": "Tamaño",
+    "background": "Fondo",
+    "bg.transparent": "Transparente",
+    "bg.white": "Blanco",
+    "bg.black": "Negro",
+    "sizeInfo": "La imagen será de {width} × {height} píxeles (el SVG es de {svgWidth} × {svgHeight}).",
+    "error.tooLarge": "Ese tamaño es demasiado grande. Elige uno más pequeño.",
+    "error.fileTooBig": "{name}: supera los 5 MB.",
+    "error.drawFailed": "No se pudo dibujar este SVG. Comprueba que el código esté completo y sea válido.",
+    "error.notSvg": "Esto no parece código SVG. Debería empezar con <svg.",
+    "preview": "Vista previa",
+    "previewAlt": "Tu SVG",
+    "converting": "Convirtiendo…",
+    "downloadFormat": "Descargar {format}",
+    "privacy": "El SVG se dibuja en tu dispositivo y nunca se sube. Los scripts dentro de un SVG no se ejecutan. ({size})"
+  }
+}

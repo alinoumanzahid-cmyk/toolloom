@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "起始值必须大于 0。",
+    "error.end": "终值不能为负数。",
+    "error.years": "年数必须大于 0。",
+    "error.all": "请输入全部三个数字。",
+    "investment.title": "你的投资",
+    "startValue": "起始值",
+    "endValue": "终值",
+    "years": "年数",
+    "growth.title": "增长率",
+    "rate.title": "复合年增长率",
+    "totalGrowth": "总增长",
+    "gain": "收益",
+    "check": "验算：按该增长率计算起始值",
+    "empty": "请输入你的数字。",
+    "note": "CAGR 是从起始值增长到终值所需的稳定年增长率。实际收益会有起伏，它也不能预测未来。"
+  }
+}

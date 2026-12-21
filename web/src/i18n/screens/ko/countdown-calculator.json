@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "이벤트 정보",
+    "eventName": "이벤트 이름",
+    "optional": "선택",
+    "dateTime": "날짜와 시간",
+    "error.invalid": "올바른 날짜와 시간을 입력하세요.",
+    "timeLeft": "남은 시간",
+    "heading.untilNamed": "{name}까지 남은 시간",
+    "heading.untilDefault": "이벤트까지 남은 시간",
+    "heading.sinceNamed": "{name} 이후 지난 시간",
+    "heading.sinceDefault": "이벤트 이후 지난 시간",
+    "unit.days": "일",
+    "unit.hours": "시간",
+    "unit.minutes": "분",
+    "unit.seconds": "초",
+    "note.timeZone": "기기의 현지 시간대 기준입니다.",
+    "empty": "날짜와 시간을 선택하면 카운트다운이 시작됩니다."
+  }
+}

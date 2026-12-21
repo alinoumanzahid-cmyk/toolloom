@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Cole seu texto.",
+  "Digite o texto a localizar e o substituto.",
+  "Escolha Diferenciar maiúsculas de minúsculas, Somente palavras inteiras ou Expressão regular se precisar.",
+  "Confira o número de substituições e toque em Copiar."
+ ],
+ "benefits": [
+  "Mostra quantas ocorrências foram substituídas.",
+  "Opções para diferenciar maiúsculas e minúsculas e para palavras inteiras.",
+  "Expressões regulares com grupos no estilo $1 para usuários avançados.",
+  "Privado: seu texto nunca sai do navegador."
+ ],
+ "examples": [
+  "Troque colour por color em um artigo inteiro.",
+  "Transforme datas como 2024-05-06 em 06/05/2024 com uma expressão regular."
+ ],
+ "faq": [
+  {
+   "q": "O que faz Somente palavras inteiras?",
+   "a": "Ele só encontra palavras completas, então procurar gato não altera gatorade."
+  },
+  {
+   "q": "Posso usar expressões regulares?",
+   "a": "Sim, marque Expressão regular. No texto substituto você pode usar $1, $2 para grupos, $& para a ocorrência inteira e $$ para um cifrão. Com a opção desligada, seu texto é procurado exatamente como digitado e um $ é só um cifrão."
+  },
+  {
+   "q": "E se a minha expressão regular estiver errada?",
+   "a": "Você vê uma mensagem e o seu texto não é alterado."
+  },
+  {
+   "q": "Ela substitui quebras de linha?",
+   "a": "Sim, com expressões regulares: procure \\n e substitua por um espaço, por exemplo."
+  },
+  {
+   "q": "Meu texto é enviado?",
+   "a": "Não. Tudo acontece no seu navegador."
+  }
+ ]
+}

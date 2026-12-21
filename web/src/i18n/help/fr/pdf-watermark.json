@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez votre PDF.",
+    "Saisissez le texte du filigrane, par exemple BROUILLON.",
+    "Réglez la taille, la visibilité, l'orientation et la couleur.",
+    "Appuyez sur Ajouter le filigrane et télécharger."
+  ],
+  "benefits": [
+    "Marquez des documents comme brouillon, confidentiels ou copie avant de les partager.",
+    "Contrôlez la taille, la couleur, l'orientation et la transparence du texte.",
+    "Ajoutez-le à toutes les pages, ou seulement à celles que vous saisissez.",
+    "Privé : votre PDF ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Ajoutez CONFIDENTIEL en gris à 30 % de visibilité, en diagonale sur chaque page d'un contrat.",
+    "Marquez uniquement la page 1 d'un rapport avec BROUILLON en rouge."
+  ],
+  "faq": [
+    {
+      "q": "Le filigrane peut-il être retiré ?",
+      "a": "Un filigrane dessiné sur la page peut être masqué ou retiré par quelqu'un qui dispose d'un logiciel d'édition de PDF : c'est donc une étiquette, pas une fonction de sécurité."
+    },
+    {
+      "q": "Quels caractères puis-je utiliser ?",
+      "a": "Les lettres, les chiffres et la ponctuation des langues d'Europe occidentale. Les autres alphabets, comme l'arabe ou le chinois, ne sont pas encore pris en charge, et l'outil vous prévient si un caractère ne peut pas être dessiné."
+    },
+    {
+      "q": "Puis-je ajouter une image ou un logo ?",
+      "a": "Pas encore. Cette version n'ajoute que du texte."
+    },
+    {
+      "q": "Fonctionnera-t-il sur les pages pivotées ou en paysage ?",
+      "a": "Oui. Le texte est centré sur chaque page et orienté selon la façon dont la page est affichée."
+    },
+    {
+      "q": "Mon PDF est-il envoyé ?",
+      "a": "Non. Il est modifié dans votre navigateur et n'est jamais envoyé à un serveur."
+    },
+    {
+      "q": "Et les PDF protégés par mot de passe ?",
+      "a": "Ils ne peuvent pas être modifiés ici. Retirez d'abord le mot de passe."
+    }
+  ]
+}

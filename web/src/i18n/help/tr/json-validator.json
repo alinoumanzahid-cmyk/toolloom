@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "JSON’unuzu kutuya yapıştırın.",
+    "Sonucu okuyun: geçerli veya ilk hata.",
+    "Gösterilen satır ve sütundaki hatayı düzeltin.",
+    "“Geçerli JSON” yazana kadar yeniden yapıştırın."
+  ],
+  "benefits": [
+    "İlk hata için net bir mesaj verir.",
+    "Sorunun altında bir işaretle ilgili satırı gösterir.",
+    "Katı, standart JSON denetimi yapar.",
+    "Gizli: verileriniz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "Uzun bir yapılandırma dosyasında eksik virgülü bulun.",
+    "Bir API yanıtını kullanmadan önce geçerli olup olmadığını kontrol edin."
+  ],
+  "faq": [
+    {
+      "q": "Neleri kontrol eder?",
+      "a": "Metnin JSON standardına uyup uymadığını: çift tırnaklı anahtarlar ve metinler, sondaki virgül olmaması, yorum olmaması ve geçerli sayılar."
+    },
+    {
+      "q": "Neden yalnızca tek bir hata gösteriyor?",
+      "a": "İlk hatadan sonra gerisi güvenilir biçimde okunamaz. Onu düzeltin; varsa bir sonraki görünür."
+    },
+    {
+      "q": "Tek tırnağa izin var mı?",
+      "a": "Hayır. JSON çift tırnak gerektirir."
+    },
+    {
+      "q": "Çok büyük dosyaları kontrol edebilir mi?",
+      "a": "Evet, tarayıcınızın kaldırabildiği ölçüde. İnternet üzerinden hiçbir şey gönderilmez."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda gerçekleşir."
+    }
+  ]
+}

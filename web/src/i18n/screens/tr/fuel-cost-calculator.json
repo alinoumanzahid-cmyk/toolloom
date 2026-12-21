@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "Mesafe sıfırdan büyük olmalıdır.",
+    "error.economy": "Yakıt tüketimi sıfırdan büyük olmalıdır.",
+    "error.price": "Yakıt fiyatı negatif olamaz.",
+    "tripDetails": "Yolculuk bilgileri",
+    "distance": "Mesafe",
+    "distanceUnit": "Mesafe birimi",
+    "unit.km": "Kilometre",
+    "unit.mi": "Mil",
+    "economy": "Yakıt tüketimi",
+    "economyUnit": "Tüketim birimi",
+    "eff.l100": "100 km’de litre",
+    "eff.kml": "Litre başına kilometre",
+    "eff.mpgus": "ABD galonu başına mil",
+    "eff.mpguk": "İngiliz galonu başına mil",
+    "price": "Yakıt fiyatı",
+    "priceUnit": "Fiyat birimi",
+    "priceUnit.l": "Litre başına",
+    "priceUnit.usgal": "ABD galonu başına",
+    "priceUnit.ukgal": "İngiliz galonu başına",
+    "tripCost": "Yolculuk maliyeti",
+    "fuelNeeded": "Gereken yakıt",
+    "litres": "{n} litre",
+    "totalCost": "Toplam maliyet",
+    "costPerKm": "Kilometre başına maliyet",
+    "costPerMile": "Mil başına maliyet",
+    "enterAll": "Mesafeyi, yakıt tüketimini ve yakıt fiyatını girin.",
+    "note": "Bir tahmindir. Gerçek yakıt kullanımı hıza, trafiğe ve yüke göre değişir."
+  }
+}

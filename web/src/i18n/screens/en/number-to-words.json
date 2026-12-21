@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "Number to words converter",
+    "style": "Style",
+    "tab.number": "Number",
+    "tab.money": "Money (for cheques)",
+    "field.number": "Number",
+    "field.amount": "Amount",
+    "field.currency": "Currency",
+    "british": "British style (\"one hundred and twenty\")",
+    "error.typeNumber": "Type a number to see it in words.",
+    "error.digitsOnly": "Use digits only, with an optional minus sign and decimal point.",
+    "error.limit": "This tool goes up to 999 quadrillion (18 digits).",
+    "error.decimals15": "Use at most 15 digits after the decimal point.",
+    "error.typeAmount": "Type an amount to see it in words.",
+    "error.amountFormat": "Use digits with at most two decimal places, and no minus sign."
+  }
+}

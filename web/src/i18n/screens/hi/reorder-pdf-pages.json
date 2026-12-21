@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "PDF पेजों का क्रम बदलें",
+    "count": "{count} में से {n} पेज रखे गए",
+    "reverse": "क्रम उलट दें",
+    "pageAlt": "पेज {p}",
+    "pageLabel": "पेज {p}",
+    "moveEarlier": "पेज {p} को पहले लाएँ",
+    "moveLater": "पेज {p} को बाद में ले जाएँ",
+    "removePage": "पेज {p} हटाएँ",
+    "saving": "सेव हो रही है…",
+    "save": "नई PDF सेव करें",
+    "chooseAnother": "दूसरी PDF चुनें",
+    "error.saveFailed": "PDF सेव नहीं हो सकी।",
+    "result.one": "{n} पेज की PDF सेव हो गई।",
+    "result.other": "{n} पेज की PDF सेव हो गई।"
+  }
+}

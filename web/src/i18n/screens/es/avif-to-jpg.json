@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "Conversor de AVIF",
+    "error.wrongType": "{name}: esta herramienta admite imágenes AVIF.",
+    "error.empty": "{name}: el archivo está vacío.",
+    "error.tooLarge": "{name}: supera los 50 MB.",
+    "drop.title": "Arrastra y suelta las imágenes AVIF aquí",
+    "drop.hint": "AVIF, hasta 50 MB cada una. Tu navegador debe poder abrir AVIF (todos los actuales pueden).",
+    "drop.button": "Elegir imágenes AVIF",
+    "convertToLabel": "Convertir a",
+    "convertTo": "Convertir a {format}",
+    "quality": "Calidad",
+    "qualityAria": "Calidad del JPG",
+    "downloadAllZip": "Descargar todo (ZIP)",
+    "clearAll": "Borrar todo"
+  }
+}

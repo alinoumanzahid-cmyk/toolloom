@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scegli chilometri o miglia e inserisci la distanza, oppure premi un pulsante rapido come 10K.",
+    "Inserisci il tuo tempo in ore, minuti e secondi.",
+    "Leggi il passo al chilometro e al miglio, e la velocità.",
+    "Guarda i tempi stimati per le altre distanze di gara."
+  ],
+  "benefits": [
+    "Mostra insieme il passo in minuti per km e per miglio.",
+    "Fornisce la velocità in km/h e mph.",
+    "Stima i tempi per 5K, 10K, mezza maratona e maratona.",
+    "Gratuito, privato e senza bisogno di un account."
+  ],
+  "examples": [
+    "Correre 10 km in 50 minuti significa un passo di 5:00 al km, 8:03 al miglio e una velocità di 12 km/h.",
+    "Una 5K in 25 minuti fa prevedere circa 3:59:47 in maratona, con l'allenamento giusto.",
+    "Una mezza maratona in 1 ora e 45 minuti è circa 4:59 al km."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è il passo?",
+      "a": "Il passo è il tempo che impieghi per percorrere un'unità di distanza, di solito scritto in minuti e secondi per chilometro o per miglio. Un numero più basso è più veloce."
+    },
+    {
+      "q": "Come si calcolano le previsioni di gara?",
+      "a": "Usano la formula di Riegel, che rallenta un po' il passo all'aumentare della distanza. Sono stime: presuppongono che tu sia allenato per la distanza più lunga e i risultati reali dipendono da allenamento, percorso e meteo."
+    },
+    {
+      "q": "Come si converte min/km in min/miglio?",
+      "a": "Moltiplica il passo al chilometro per 1.609. Un passo di 5:00 al km è 8:03 al miglio."
+    },
+    {
+      "q": "Posso usarlo per camminare o pedalare?",
+      "a": "Sì. Passo e velocità valgono per qualsiasi movimento costante. Le previsioni di gara sono pensate per la corsa."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Digite a distância e escolha milhas ou quilômetros.",
+  "Digite o consumo do seu veículo e escolha a unidade: L/100 km, km por litro, MPG americano ou MPG britânico.",
+  "Digite o preço do combustível e escolha por litro, por galão americano ou por galão britânico.",
+  "Veja o combustível necessário, o custo total e o custo por milha ou quilômetro."
+ ],
+ "benefits": [
+  "Aceita todas as unidades comuns de consumo, inclusive MPG americano e britânico, que não são iguais.",
+  "Misture unidades à vontade, por exemplo quilômetros rodados com preço por galão.",
+  "Mostra o custo por milha ou quilômetro, útil para comparar carros ou dividir custos.",
+  "Privada e instantânea: nada sai do seu navegador."
+ ],
+ "examples": [
+  "300 km a 7,5 L/100 km precisam de 22,5 litros, que custam 33,75 a 1,50 o litro.",
+  "Um galão britânico é maior que um americano, então 40 MPG britânico são cerca de 33,3 MPG americano."
+ ],
+ "faq": [
+  {
+   "q": "Como calculo o custo de combustível de uma viagem?",
+   "a": "Calcule o combustível usado a partir da distância e do consumo e multiplique pelo preço. A 7,5 L/100 km, 300 km usam 300 × 7,5 / 100 = 22,5 litros."
+  },
+  {
+   "q": "Qual é a diferença entre MPG americano e britânico?",
+   "a": "Um galão britânico (imperial) é cerca de 20% maior que um galão americano, então o mesmo carro mostra um MPG britânico maior. Escolha a unidade que o seu carro informa."
+  },
+  {
+   "q": "Como converto MPG em L/100 km?",
+   "a": "Divida 235,21 pelo MPG americano, ou 282,48 pelo MPG britânico. Por exemplo, 30 MPG americano são cerca de 7,84 L/100 km."
+  },
+  {
+   "q": "A estimativa é exata?",
+   "a": "É uma estimativa. O consumo real muda com a velocidade, o trânsito, o clima, a carga e o estilo de direção."
+  },
+  {
+   "q": "Posso usar para uma viagem de ida e volta?",
+   "a": "Sim. Digite a distância total dos dois trechos."
+  },
+  {
+   "q": "Meus dados ficam guardados?",
+   "a": "Não. Tudo é calculado no seu navegador."
+  }
+ ]
+}

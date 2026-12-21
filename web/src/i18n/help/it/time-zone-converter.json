@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Scegli la data e l'ora che vuoi convertire.",
+    "Scegli il fuso orario in cui si trova, oppure premi il pulsante per usare il tuo.",
+    "Leggi la tabella per vedere l'ora locale nelle città di tutto il mondo.",
+    "Controlla la colonna del giorno: indica quando la data è quella successiva o precedente."
+  ],
+  "benefits": [
+    "Copre le principali città di ogni continente, da Los Angeles ad Auckland.",
+    "Gestisce correttamente l'ora legale per la data scelta, comprese le variazioni in settimane diverse negli Stati Uniti, in Europa e in Australia.",
+    "Mostra la differenza di ogni città rispetto a UTC e segnala quando cambia la data.",
+    "Privato e istantaneo: usa i dati dei fusi orari integrati nel browser e non carica nulla."
+  ],
+  "examples": [
+    "Le 9:00 a New York del 15 dicembre 2026 sono le 19:00 a Karachi.",
+    "A luglio New York è 5 ore indietro rispetto a Londra, ma all'inizio di marzo può esserlo solo di 4, perché Stati Uniti e Regno Unito cambiano l'ora in date diverse."
+  ],
+  "faq": [
+    {
+      "q": "Come influisce l'ora legale sul risultato?",
+      "a": "La calcolatrice usa le regole in vigore alla data che scegli, quindi una data estiva e una invernale per la stessa città possono dare risultati diversi."
+    },
+    {
+      "q": "E gli orari che non esistono o che si ripetono?",
+      "a": "Quando le lancette vanno avanti, un'ora viene saltata, e quando tornano indietro, un'ora si ripete. Per questi orari la calcolatrice sceglie il momento valido più vicino, quindi ricontrolla gli orari importanti vicini ai cambi dell'ora."
+    },
+    {
+      "q": "Che cosa significa UTC?",
+      "a": "UTC è il tempo coordinato universale, il riferimento globale da cui si misurano i fusi orari. UTC+5 significa cinque ore avanti rispetto a UTC."
+    },
+    {
+      "q": "Posso usare il mio fuso orario?",
+      "a": "Sì. Premi il pulsante per usare il fuso orario impostato sul tuo dispositivo."
+    },
+    {
+      "q": "Quali città sono incluse?",
+      "a": "Una selezione di grandi città che copre la maggior parte dei fusi orari del mondo. Se la tua non c'è, scegli una città nello stesso fuso orario."
+    },
+    {
+      "q": "I miei dati vengono salvati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "数字转文字",
+    "style": "样式",
+    "tab.number": "数字",
+    "tab.money": "金额（用于支票）",
+    "field.number": "数字",
+    "field.amount": "金额",
+    "field.currency": "货币",
+    "british": "英式写法（\"one hundred and twenty\"）",
+    "error.typeNumber": "输入数字即可查看对应的英文单词。",
+    "error.digitsOnly": "只能使用数字，可带负号和小数点。",
+    "error.limit": "此工具最大支持 999 千万亿（18 位数字）。",
+    "error.decimals15": "小数点后最多 15 位数字。",
+    "error.typeAmount": "输入金额即可查看对应的英文单词。",
+    "error.amountFormat": "请使用数字，小数最多两位，且不能有负号。"
+  }
+}

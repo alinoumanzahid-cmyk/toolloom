@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wählen Sie den ersten Tag Ihrer letzten Periode.",
+    "Geben Sie Ihre durchschnittliche Zykluslänge ein. Lassen Sie 28, wenn Sie unsicher sind.",
+    "Lesen Sie Ihren voraussichtlichen Geburtstermin, die Schwangerschaftswochen und -tage sowie die verbleibenden Tage ab.",
+    "Lassen Sie Ihren Termin von Ihrer Hebamme oder Ihrem Arzt bestätigen, die ihn nach einem Ultraschall anpassen können."
+  ],
+  "benefits": [
+    "Passt den Termin an Zyklen an, die länger oder kürzer als 28 Tage sind.",
+    "Zeigt Wochen und Tage, Trimester und verbleibende Tage.",
+    "Schätzt auch den Empfängnistermin.",
+    "Ihre Daten werden nie gespeichert oder irgendwohin gesendet."
+  ],
+  "examples": [
+    "Eine letzte Periode ab dem 1. Januar 2026 mit einem 28-Tage-Zyklus ergibt einen Geburtstermin am 8. Oktober 2026.",
+    "Dasselbe Startdatum mit einem 32-Tage-Zyklus ergibt den 12. Oktober 2026, vier Tage später.",
+    "Sechs Wochen nach diesem Startdatum sind Sie in der Woche 6 Tag 0 der Schwangerschaft, im ersten Trimester."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird der Geburtstermin berechnet?",
+      "a": "Es gilt die Naegele-Regel: 280 Tage (40 Wochen) nach dem ersten Tag Ihrer letzten Periode, früher oder später verschoben, wenn Ihr Zyklus kürzer oder länger als 28 Tage ist."
+    },
+    {
+      "q": "Wie genau ist er?",
+      "a": "Er ist eine Schätzung. Nur etwa 5 % der Babys kommen am Termin zur Welt, und eine normale Geburt kann zwischen der 37. und 42. Woche stattfinden. Ein Ultraschall zur Terminbestimmung kann einen genaueren Termin liefern."
+    },
+    {
+      "q": "Was, wenn ich das Datum meiner letzten Periode nicht kenne?",
+      "a": "Fragen Sie Ihre Hebamme oder Ihren Arzt. Sie können die Schwangerschaft stattdessen per Ultraschall datieren."
+    },
+    {
+      "q": "Wann beginnt jedes Trimester?",
+      "a": "Dieses Tool zählt das erste Trimester bis zum Ende der Woche 13, das zweite von Woche 14 bis Woche 27 und das dritte ab Woche 28."
+    }
+  ]
+}

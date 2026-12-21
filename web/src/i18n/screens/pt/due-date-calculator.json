@@ -1,0 +1,26 @@
+{
+ "strings": {
+  "yourDates": "Suas datas",
+  "lmp": "Primeiro dia da sua última menstruação",
+  "cycle": "Duração média do ciclo (dias)",
+  "cycleHint": "A maioria dos ciclos tem 28 dias. Se o seu for mais longo ou mais curto, digite-o para uma estimativa melhor.",
+  "result": "Resultado",
+  "estimatedDue": "Data provável do parto",
+  "youAreNow": "Você está com",
+  "weeksDays.one": "{weeks} semanas e {n} dia",
+  "weeksDays.other": "{weeks} semanas e {n} dias",
+  "trimester": "Trimestre",
+  "trimester.1": "O primeiro trimestre",
+  "trimester.2": "O segundo trimestre",
+  "trimester.3": "O terceiro trimestre",
+  "daysToGo": "Dias restantes",
+  "daysPast": "Dias após a data provável",
+  "conception": "Concepção estimada",
+  "note": "Apenas cerca de 5% dos bebês nascem na data prevista. Um parto normal pode acontecer entre 37 e 42 semanas. Isto é uma estimativa, não um conselho médico. Seu obstetra ou médico vai confirmar a data, muitas vezes com um ultrassom.",
+  "prompt": "Escolha o primeiro dia da sua última menstruação para ver a data provável do parto.",
+  "error.enterLmp": "Digite o primeiro dia da sua última menstruação.",
+  "error.cycle": "A duração do ciclo deve ser um número inteiro de 20 a 45 dias.",
+  "error.future": "A data da sua última menstruação não pode estar no futuro.",
+  "error.old": "Essa data foi há mais de 300 dias. Confira o ano."
+ }
+}

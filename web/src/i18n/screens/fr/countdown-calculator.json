@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "Votre événement",
+    "eventName": "Nom de l'événement",
+    "optional": "facultatif",
+    "dateTime": "Date et heure",
+    "error.invalid": "Saisissez une date et une heure valides.",
+    "timeLeft": "Temps restant",
+    "heading.untilNamed": "Temps avant {name}",
+    "heading.untilDefault": "Temps avant votre événement",
+    "heading.sinceNamed": "Temps depuis {name}",
+    "heading.sinceDefault": "Temps depuis votre événement",
+    "unit.days": "Jours",
+    "unit.hours": "Heures",
+    "unit.minutes": "Minutes",
+    "unit.seconds": "Secondes",
+    "note.timeZone": "Dans le fuseau horaire de votre appareil.",
+    "empty": "Choisissez une date et une heure pour lancer le compte à rebours."
+  }
+}

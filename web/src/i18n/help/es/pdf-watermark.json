@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade tu PDF.",
+    "Escribe el texto de la marca de agua, por ejemplo BORRADOR.",
+    "Ajusta el tamaño, la visibilidad, la dirección y el color.",
+    "Pulsa Añadir marca de agua y descargar."
+  ],
+  "benefits": [
+    "Marca los documentos como borrador, confidencial o copia antes de compartirlos.",
+    "Controla el tamaño, el color, la dirección y lo transparente que es el texto.",
+    "Añádela a todas las páginas o solo a las que escribas.",
+    "Privado: tu PDF nunca sale de tu dispositivo."
+  ],
+  "examples": [
+    "Añade CONFIDENCIAL en gris con un 30% de visibilidad, en diagonal sobre todas las páginas de un contrato.",
+    "Marca solo la página 1 de un informe con BORRADOR en rojo."
+  ],
+  "faq": [
+    {
+      "q": "¿Se puede quitar la marca de agua?",
+      "a": "Una marca de agua dibujada en la página puede ocultarse o quitarse con un programa de edición de PDF, así que es una etiqueta, no una función de seguridad."
+    },
+    {
+      "q": "¿Qué caracteres puedo usar?",
+      "a": "Letras, números y signos de puntuación de los idiomas de Europa occidental. Otros alfabetos, como el árabe o el chino, todavía no se admiten, y la herramienta te avisa si un carácter no se puede dibujar."
+    },
+    {
+      "q": "¿Puedo añadir una imagen o un logotipo?",
+      "a": "Todavía no. Esta versión solo añade texto."
+    },
+    {
+      "q": "¿Funciona en páginas giradas o horizontales?",
+      "a": "Sí. El texto se centra en cada página y se gira para coincidir con la forma en que se muestra la página."
+    },
+    {
+      "q": "¿Se sube mi PDF?",
+      "a": "No. Se modifica en tu navegador y nunca se envía a un servidor."
+    },
+    {
+      "q": "¿Y los PDF protegidos con contraseña?",
+      "a": "No se pueden modificar aquí. Quita primero la contraseña."
+    }
+  ]
+}

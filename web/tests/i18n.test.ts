@@ -93,7 +93,7 @@ describe('translated tool screens', () => {
   const root = new URL('../src/i18n/', import.meta.url).pathname;
   const en = readFileSync(`${root}screens.ts`, 'utf8');
   const slugs = [...en.matchAll(/^\s+'([a-z0-9-]+)':/gm)].map((m) => m[1]);
-  it('lists the 47 pages with translated screens', () => expect(slugs).toHaveLength(47));
+  it('lists the 79 pages with translated screens', () => expect(slugs).toHaveLength(79));
   for (const code of LOCALE_CODES.filter((c) => c !== 'en')) {
     it(`${code}: every screen file and help text exists and keeps its placeholders`, () => {
       const files = ['common', ...new Set(slugs.map((s) => /screens\/en/.test(s) ? s : s))];

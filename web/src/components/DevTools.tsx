@@ -2,7 +2,7 @@
 
 import { useId, useState } from 'react';
 import { useScreen } from '@/i18n/Screen';
-import { describeJson, errorContext, formatJson, parseJson, type JsonFormatOptions } from '@/lib/dev/json';
+import { errorContext, formatJson, parseJson, type JsonFormatOptions, type JsonNode } from '@/lib/dev/json';
 import { decodeBase64, decodeUrl, encodeBase64, encodeUrl, type UrlScope } from '@/lib/dev/text-codec';
 import { formatHtml } from '@/lib/dev/html';
 import { minifyCss } from '@/lib/dev/css';
@@ -104,17 +104,26 @@ export function JsonFormatter() {
 }
 
 export function JsonValidator() {
+  const { s, p } = useScreen();
+  const jsonError = useJsonError();
   const [text, setText] = useState('');
   const r = text.trim() === '' ? null : parseJson(text);
+  const describe = (n: JsonNode): string => {
+    if (n.t === 'obj') return p('jv.object', n.pairs.length);
+    if (n.t === 'arr') return p('jv.array', n.items.length);
+    if (n.raw.startsWith('"')) return s('jv.string');
+    if (n.raw === 'true' || n.raw === 'false') return s('jv.boolean');
+    return n.raw === 'null' ? s('jv.null') : s('jv.number');
+  };
   return (
-    <section className="tool-box" aria-label="JSON validator">
-      <label htmlFor="jv-in" className="visually-hidden">Your JSON</label>
-      <textarea id="jv-in" className="wc-text code" rows={12} placeholder="Paste JSON here to check it…" value={text} onChange={(e) => setText(e.target.value)} spellCheck={false} />
+    <section className="tool-box" aria-label={s('jv.aria')}>
+      <label htmlFor="jv-in" className="visually-hidden">{s('jv.label')}</label>
+      <textarea id="jv-in" className="wc-text code" rows={12} placeholder={s('jv.placeholder')} value={text} onChange={(e) => setText(e.target.value)} spellCheck={false} />
       <div role="status" aria-live="polite" data-testid="jv-result">
-        {r?.ok && <p className="ok"><strong>Valid JSON.</strong> The top level is {describeJson(r.node)}.</p>}
-        {r && !r.ok && <p className="error"><strong>Not valid.</strong> Line {r.error.line}, column {r.error.column}: {r.error.message}.<br /><code className="pre-line">{errorContext(text, r.error)}</code></p>}
+        {r?.ok && <p className="ok"><strong>{s('jv.valid')}</strong> {s('jv.topLevel', { what: describe(r.node) })}</p>}
+        {r && !r.ok && <p className="error"><strong>{s('jv.invalid')}</strong> {s('jv.errorAt', { line: r.error.line, column: r.error.column, message: jsonError(r.error.message) })}<br /><code className="pre-line">{errorContext(text, r.error)}</code></p>}
       </div>
-      <div className="actions"><button type="button" className="btn" onClick={() => setText('')} disabled={!text}>Clear</button></div>
+      <div className="actions"><button type="button" className="btn" onClick={() => setText('')} disabled={!text}>{s('common.clear')}</button></div>
     </section>
   );
 }
@@ -154,25 +163,27 @@ export function Base64Tool() {
 }
 
 export function UrlTool() {
+  const { s } = useScreen();
+  const boxText = useBoxText();
   const [text, setText] = useState('');
   const [mode, setMode] = useState<'encode' | 'decode'>('encode');
   const [scope, setScope] = useState<UrlScope>('component');
   const [plus, setPlus] = useState(false);
   const r = text ? (mode === 'encode' ? encodeUrl(text, scope) : decodeUrl(text, plus)) : null;
   return (
-    <Box label="URL encoder and decoder" text={text} setText={setText} out={r && r.ok ? r.text : ''} placeholder={mode === 'encode' ? 'Type or paste text or a URL to encode…' : 'Paste an encoded URL or text to decode…'}
+    <Box label={s('url.label')} t={boxText} text={text} setText={setText} out={r && r.ok ? r.text : ''} placeholder={mode === 'encode' ? s('url.placeholderEncode') : s('url.placeholderDecode')}
       note={r && !r.ok ? <p className="error">{r.error}</p> : undefined}
       options={<>
-        <fieldset className="checks"><legend>Mode</legend>
-          <label className="check"><input type="radio" name="url-mode" checked={mode === 'encode'} onChange={() => setMode('encode')} /> Encode</label>
-          <label className="check"><input type="radio" name="url-mode" checked={mode === 'decode'} onChange={() => setMode('decode')} /> Decode</label>
+        <fieldset className="checks"><legend>{s('url.mode')}</legend>
+          <label className="check"><input type="radio" name="url-mode" checked={mode === 'encode'} onChange={() => setMode('encode')} /> {s('url.encode')}</label>
+          <label className="check"><input type="radio" name="url-mode" checked={mode === 'decode'} onChange={() => setMode('decode')} /> {s('url.decode')}</label>
         </fieldset>
         {mode === 'encode' ? (
-          <fieldset className="checks"><legend>Encode</legend>
-            <label className="check"><input type="radio" name="url-scope" checked={scope === 'component'} onChange={() => setScope('component')} /> Whole value (also encodes / ? &amp; = and #)</label>
-            <label className="check"><input type="radio" name="url-scope" checked={scope === 'full'} onChange={() => setScope('full')} /> Full URL (keeps / ? &amp; = and # as they are)</label>
+          <fieldset className="checks"><legend>{s('url.encode')}</legend>
+            <label className="check"><input type="radio" name="url-scope" checked={scope === 'component'} onChange={() => setScope('component')} /> {s('url.scopeComponent')}</label>
+            <label className="check"><input type="radio" name="url-scope" checked={scope === 'full'} onChange={() => setScope('full')} /> {s('url.scopeFull')}</label>
           </fieldset>
-        ) : <fieldset className="checks"><legend>Options</legend><Check label="Treat + as a space (form data)" checked={plus} onChange={setPlus} /></fieldset>}
+        ) : <fieldset className="checks"><legend>{s('options')}</legend><Check label={s('url.plus')} checked={plus} onChange={setPlus} /></fieldset>}
       </>} />
   );
 }

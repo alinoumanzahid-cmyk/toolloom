@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "toolLabel": "Alat watermark PDF",
+    "color.grey": "Abu-abu",
+    "color.red": "Merah",
+    "color.blue": "Biru",
+    "color.black": "Hitam",
+    "angle.diagonal": "Diagonal",
+    "angle.straight": "Lurus mendatar",
+    "angle.diagonalReverse": "Diagonal, arah sebaliknya",
+    "error.empty": "Ketik teks watermark.",
+    "error.tooLong": "Watermark maksimal 60 karakter.",
+    "error.badChar": "Karakter \"{c}\" tidak dapat digambar. Gunakan huruf, angka, dan tanda baca dari bahasa-bahasa Eropa Barat.",
+    "error.failed": "Watermark tidak dapat ditambahkan.",
+    "pageCount.other": "{n} halaman",
+    "result.other": "Watermark ditambahkan ke {n} halaman.",
+    "plan.all.other": "Watermark akan ditambahkan ke semua {n} halaman.",
+    "plan.some.other": "Watermark akan ditambahkan ke {n} halaman.",
+    "text": "Teks watermark",
+    "size": "Ukuran teks: {value}",
+    "sizeValue": "{n} pt",
+    "sizeAria": "Ukuran teks",
+    "opacity": "Keterlihatan: {value}",
+    "opacityAria": "Keterlihatan",
+    "direction": "Arah",
+    "colour": "Warna",
+    "pages": "Halaman",
+    "pagesHint": "kosongkan untuk semua",
+    "add": "Tambah watermark dan unduh",
+    "adding": "Menambahkan…",
+    "another": "Pilih PDF lain"
+  }
+}

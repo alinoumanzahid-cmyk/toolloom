@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi il tuo PDF.",
+    "Scrivi il testo della filigrana, per esempio BOZZA.",
+    "Regola dimensione, visibilità, direzione e colore.",
+    "Premi Aggiungi la filigrana e scarica."
+  ],
+  "benefits": [
+    "Segna i documenti come bozza, riservato o copia prima di condividerli.",
+    "Controlli dimensione, colore, direzione e quanto è trasparente il testo.",
+    "Aggiungila a ogni pagina o solo alle pagine che scrivi.",
+    "Privato: il tuo PDF non lascia mai il dispositivo."
+  ],
+  "examples": [
+    "Aggiungi RISERVATO in grigio al 30% di visibilità, in diagonale su ogni pagina di un contratto.",
+    "Segna solo la pagina 1 di una relazione con BOZZA in rosso."
+  ],
+  "faq": [
+    {
+      "q": "La filigrana si può rimuovere?",
+      "a": "Una filigrana disegnata sulla pagina può essere nascosta o rimossa da chi ha un programma di modifica dei PDF, quindi è un'etichetta, non una protezione."
+    },
+    {
+      "q": "Quali caratteri posso usare?",
+      "a": "Lettere, numeri e punteggiatura delle lingue dell'Europa occidentale. Altri alfabeti, come l'arabo o il cinese, non sono ancora supportati e lo strumento ti avvisa se un carattere non può essere disegnato."
+    },
+    {
+      "q": "Posso aggiungere un'immagine o un logo?",
+      "a": "Non ancora. Questa versione aggiunge solo testo."
+    },
+    {
+      "q": "Funziona su pagine ruotate o orizzontali?",
+      "a": "Sì. Il testo viene centrato su ogni pagina e ruotato in base a come la pagina viene mostrata."
+    },
+    {
+      "q": "Il mio PDF viene caricato?",
+      "a": "No. Viene modificato nel tuo browser e non viene mai inviato a un server."
+    },
+    {
+      "q": "E i PDF protetti da password?",
+      "a": "Qui non si possono modificare. Prima rimuovi la password."
+    }
+  ]
+}

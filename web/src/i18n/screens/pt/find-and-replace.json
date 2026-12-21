@@ -1,0 +1,19 @@
+{
+ "strings": {
+  "label": "Localizar e substituir",
+  "yourText": "Seu texto",
+  "pasteHere": "Cole seu texto aqui…",
+  "result": "Resultado",
+  "resultHere": "O resultado aparece aqui.",
+  "find": "Localizar",
+  "replaceWith": "Substituir por",
+  "options": "Opções",
+  "matchCase": "Diferenciar maiúsculas de minúsculas",
+  "wholeWord": "Somente palavras inteiras",
+  "regex": "Expressão regular",
+  "note.one": "{n} substituição feita.",
+  "note.other": "{n} substituições feitas.",
+  "error.tooLong": "O texto é longo demais. Use no máximo 2 milhões de caracteres.",
+  "error.badRegex": "Esta não é uma expressão regular válida."
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Ketik atau tempel angka Anda, dipisahkan koma, spasi, atau baris baru.",
+    "Lihat langsung mean, median, modus, dan rentangnya.",
+    "Gulir ke bawah untuk simpangan baku dan varians, yang ditampilkan untuk populasi dan untuk sampel."
+  ],
+  "benefits": [
+    "Menampilkan semua statistik umum di satu tempat.",
+    "Menerima angka yang ditempel dari spreadsheet, satu angka per baris.",
+    "Memberikan simpangan baku populasi dan sampel.",
+    "Mampu menangani hingga 10.000 angka dan tidak pernah mengirimkannya ke mana pun."
+  ],
+  "examples": [
+    "Untuk 12, 15, 15, 18, 22, 30, mean-nya 18.666667, median-nya 16.5, dan modusnya 15.",
+    "Angka 1, 2, 3, 4, 5 memiliki rentang 4 dan simpangan baku sampel 1.581139.",
+    "Untuk 1, 1, 2, 2, 3 ada dua modus, yaitu 1 dan 2."
+  ],
+  "faq": [
+    {
+      "q": "Apa beda mean, median, dan modus?",
+      "a": "Mean adalah jumlah semua angka dibagi banyaknya angka. Median adalah angka di tengah setelah diurutkan. Modus adalah angka yang paling sering muncul."
+    },
+    {
+      "q": "Bagaimana kalau tidak ada angka yang berulang?",
+      "a": "Berarti tidak ada modus, dan kalkulator akan menyatakannya. Jika dua angka atau lebih sama-sama paling sering muncul, semuanya ditampilkan."
+    },
+    {
+      "q": "Simpangan baku mana yang harus saya pakai?",
+      "a": "Pakai angka populasi jika data Anda adalah seluruh kelompok yang Anda perhatikan. Pakai angka sampel jika data Anda adalah sampel dari kelompok yang lebih besar. Angka sampel membagi dengan jumlah data dikurangi satu."
+    },
+    {
+      "q": "Bagaimana median dicari untuk jumlah data genap?",
+      "a": "Median adalah rata-rata dari dua angka di tengah setelah daftar diurutkan."
+    }
+  ]
+}

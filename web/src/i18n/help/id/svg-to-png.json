@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih file SVG, atau tempel kode SVG.",
+    "Pilih PNG, JPG, atau WebP, pengali ukuran, dan latar belakang.",
+    "Periksa pratinjau dan ukuran hasil.",
+    "Tekan Unduh."
+  ],
+  "benefits": [
+    "Hasil tajam pada 1x sampai 4x ukuran asli SVG.",
+    "Mempertahankan latar belakang transparan pada PNG dan WebP.",
+    "Pratinjau sebelum mengunduh.",
+    "Skrip di dalam SVG tidak pernah dijalankan, dan tidak ada yang diunggah."
+  ],
+  "examples": [
+    "SVG 200 × 100 pada 2x menjadi PNG 400 × 200.",
+    "Pilih latar belakang putih saat menyimpan logo sebagai JPG.",
+    "Tempel kode yang disalin dari alat desain dan unduh sebagai PNG untuk situs web yang tidak menerima SVG."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa mengubah SVG ke PNG?",
+      "a": "Beberapa situs, program email, dan aplikasi tidak menerima SVG. PNG berfungsi hampir di mana-mana."
+    },
+    {
+      "q": "Bagaimana cara mendapatkan gambar yang lebih besar?",
+      "a": "SVG tersusun dari bentuk, jadi bisa digambar pada ukuran berapa pun tanpa menjadi buram. Pilih 2x, 3x, atau 4x untuk mendapatkan lebih banyak piksel."
+    },
+    {
+      "q": "Apakah latar belakangnya akan transparan?",
+      "a": "Untuk PNG dan WebP, ya secara bawaan. JPG tidak bisa transparan, jadi memakai putih kecuali Anda memilih hitam."
+    },
+    {
+      "q": "Mengapa SVG saya terlihat berbeda atau gagal?",
+      "a": "SVG yang memakai font yang Anda pasang sendiri, atau memuat gambar dari situs web lain, mungkin tidak tergambar sama. Ubah teks menjadi outline di alat desain Anda, dan sematkan gambar di dalam SVG."
+    }
+  ]
+}

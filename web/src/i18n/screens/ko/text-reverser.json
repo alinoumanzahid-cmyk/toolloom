@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "텍스트 뒤집기",
+    "yourText": "입력 텍스트",
+    "pasteHere": "텍스트를 여기에 붙여넣으세요…",
+    "result": "결과",
+    "resultHere": "결과가 여기에 표시됩니다.",
+    "whatToReverse": "뒤집을 대상",
+    "mode.characters": "문자 뒤집기",
+    "mode.words": "단어 순서 뒤집기",
+    "mode.letters": "각 단어의 글자 뒤집기",
+    "mode.lines": "줄 순서 뒤집기"
+  }
+}

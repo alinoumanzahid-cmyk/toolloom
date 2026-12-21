@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "Изменение порядка страниц PDF",
+    "count": "Оставлено страниц: {n} из {count}",
+    "reverse": "Обратный порядок",
+    "pageAlt": "Страница {p}",
+    "pageLabel": "Страница {p}",
+    "moveEarlier": "Переместить страницу {p} раньше",
+    "moveLater": "Переместить страницу {p} позже",
+    "removePage": "Удалить страницу {p}",
+    "saving": "Сохранение…",
+    "save": "Сохранить новый PDF",
+    "chooseAnother": "Выбрать другой PDF",
+    "error.saveFailed": "Не удалось сохранить PDF.",
+    "result.one": "Сохранён PDF из {n} страницы.",
+    "result.few": "Сохранён PDF из {n} страниц.",
+    "result.many": "Сохранён PDF из {n} страниц.",
+    "result.other": "Сохранён PDF из {n} страницы."
+  }
+}

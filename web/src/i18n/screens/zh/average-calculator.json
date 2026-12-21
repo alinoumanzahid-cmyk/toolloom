@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "numbers.title": "你的数字",
+    "numbers.label": "数字，可用逗号、空格或换行分隔",
+    "results.title": "结果",
+    "mean": "平均数",
+    "median": "中位数",
+    "mode": "众数",
+    "range": "极差",
+    "countSum": "个数与总和",
+    "sdPop": "标准差（总体）",
+    "sdSample": "标准差（样本）",
+    "variance": "方差（总体 / 样本）",
+    "mode.none": "无（没有重复的数字）",
+    "sd.needTwo": "至少需要 2 个数字",
+    "range.fromTo": "{min} 到 {max}",
+    "countSum.value": "{count} 个数字，总和 {sum}",
+    "results.empty": "输入一些数字即可查看结果。",
+    "error.empty": "请输入或粘贴一些数字。"
+  }
+}

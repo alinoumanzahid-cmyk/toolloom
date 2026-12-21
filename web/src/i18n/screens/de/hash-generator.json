@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "Hash-Generator",
+    "ariaMode": "Was gehasht werden soll",
+    "tabText": "Text",
+    "tabFile": "Datei",
+    "textLabel": "Text zum Hashen",
+    "fileLabel": "Datei auswählen",
+    "error.read": "Diese Datei konnte nicht gelesen werden.",
+    "error.tooBig": "{name}: größer als 500 MB.",
+    "compareLabel": "Mit einem erhaltenen Hash vergleichen",
+    "comparePlaceholder": "Hash zum Prüfen einfügen",
+    "matchYes": "Er stimmt mit dem {name}-Hash überein.",
+    "matchNo": "Er stimmt mit keinem der obigen Hashes überein.",
+    "privacy": "Das Hashen geschieht in Ihrem Browser. Nichts, was Sie eingeben oder auswählen, wird hochgeladen."
+  }
+}

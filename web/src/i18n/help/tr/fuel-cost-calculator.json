@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Mesafeyi girin ve mil veya kilometreyi seçin.",
+    "Yakıt tüketiminizi girin ve birimini seçin: 100 km’de litre, litre başına km, ABD MPG veya İngiliz MPG.",
+    "Yakıt fiyatını girin ve litre başına, ABD galonu başına veya İngiliz galonu başına seçin.",
+    "Gereken yakıtı, toplam maliyeti ve mil ya da kilometre başına maliyeti okuyun."
+  ],
+  "benefits": [
+    "Birbirinden farklı olan ABD ve İngiliz MPG dahil, yaygın tüm yakıt tüketimi birimlerini işler.",
+    "Birimleri özgürce karıştırın; örneğin kilometre cinsinden mesafe ve galon başına fiyat.",
+    "Araçları karşılaştırmak veya masrafı paylaşmak için kullanışlı olan mil veya kilometre başına maliyeti gösterir.",
+    "Gizli ve anlık: hiçbir şey tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "100 km’de 7,5 L ile 300 km için 22,5 litre gerekir; litresi 1,50 ise maliyeti 33,75 olur.",
+    "Bir İngiliz galonu ABD galonundan büyüktür, bu yüzden 40 İngiliz MPG yaklaşık 33,3 ABD MPG’dir."
+  ],
+  "faq": [
+    {
+      "q": "Bir yolculuğun yakıt maliyetini nasıl hesaplarım?",
+      "a": "Mesafeden ve yakıt tüketiminden kullanılan yakıtı bulun, sonra fiyatla çarpın. 100 km’de 7,5 L ile 300 km, 300 x 7,5 / 100 = 22,5 litre yakar."
+    },
+    {
+      "q": "ABD ve İngiliz MPG arasındaki fark nedir?",
+      "a": "Bir İngiliz (imparatorluk) galonu ABD galonundan yaklaşık %20 büyüktür, bu yüzden aynı araç daha yüksek bir İngiliz MPG değeri gösterir. Aracınızın bildirdiği birimi seçin."
+    },
+    {
+      "q": "MPG değerini 100 km’de litreye nasıl çeviririm?",
+      "a": "235,21’i ABD MPG’ye veya 282,48’i İngiliz MPG’ye bölün. Örneğin 30 ABD MPG yaklaşık 7,84 L/100 km’dir."
+    },
+    {
+      "q": "Tahmin kesin mi?",
+      "a": "Bir tahmindir. Gerçek yakıt kullanımı hıza, trafiğe, havaya, yüke ve sürüş tarzına göre değişir."
+    },
+    {
+      "q": "Gidiş dönüş için kullanabilir miyim?",
+      "a": "Evet. Her iki yönün toplam mesafesini girin."
+    },
+    {
+      "q": "Verilerim saklanıyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

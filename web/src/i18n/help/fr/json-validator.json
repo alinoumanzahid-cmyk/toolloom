@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez votre JSON dans la zone.",
+    "Lisez le résultat : valide, ou la première erreur.",
+    "Corrigez l'erreur à la ligne et à la colonne indiquées.",
+    "Collez à nouveau jusqu'à ce qu'il affiche JSON valide."
+  ],
+  "benefits": [
+    "Message clair pour la première erreur.",
+    "Affiche la ligne avec un repère sous le problème.",
+    "Vérification stricte, selon le standard JSON.",
+    "Privé : vos données ne quittent jamais votre navigateur."
+  ],
+  "examples": [
+    "Trouvez la virgule manquante dans un long fichier de configuration.",
+    "Vérifiez qu'une réponse d'API est valide avant de l'utiliser."
+  ],
+  "faq": [
+    {
+      "q": "Que vérifie-t-il ?",
+      "a": "Que le texte respecte le standard JSON : clés et chaînes entre guillemets doubles, pas de virgule finale, pas de commentaires, et des nombres valides."
+    },
+    {
+      "q": "Pourquoi n'affiche-t-il qu'une seule erreur ?",
+      "a": "Après la première erreur, le reste ne peut plus être lu de façon fiable. Corrigez-la et la suivante, s'il y en a une, apparaîtra."
+    },
+    {
+      "q": "Les apostrophes sont-elles autorisées ?",
+      "a": "Non. Le JSON exige des guillemets doubles."
+    },
+    {
+      "q": "Peut-il vérifier de très gros fichiers ?",
+      "a": "Oui, dans les limites de ce que votre navigateur peut gérer. Rien n'est envoyé sur Internet."
+    },
+    {
+      "q": "Mes données sont-elles envoyées ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

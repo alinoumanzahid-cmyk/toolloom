@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Elige el primer día de tu última regla.",
+    "Introduce la duración media de tu ciclo. Déjala en 28 si no estás segura.",
+    "Lee tu fecha probable de parto, cuántas semanas y días de embarazo llevas y los días que faltan.",
+    "Confirma la fecha con tu matrona o tu médico, que puede ajustarla después de una ecografía."
+  ],
+  "benefits": [
+    "Ajusta la fecha para ciclos más largos o más cortos que 28 días.",
+    "Muestra semanas y días, trimestre y días restantes.",
+    "También estima la fecha de concepción.",
+    "Tus fechas nunca se guardan ni se envían a ninguna parte."
+  ],
+  "examples": [
+    "Una última regla que empezó el 1 de enero de 2026 con un ciclo de 28 días da una fecha de parto del 8 de octubre de 2026.",
+    "La misma fecha de inicio con un ciclo de 32 días da el 12 de octubre de 2026, cuatro días después.",
+    "Seis semanas después de esa fecha de inicio estás de 6 semanas y 0 días, en el primer trimestre."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula la fecha de parto?",
+      "a": "Usa la regla de Naegele: 280 días (40 semanas) después del primer día de tu última regla, adelantada o retrasada si tu ciclo es más corto o más largo que 28 días."
+    },
+    {
+      "q": "¿Qué tan precisa es?",
+      "a": "Es una estimación. Solo cerca del 5% de los bebés nace en la fecha prevista, y un parto normal puede ocurrir entre las 37 y las 42 semanas. Una ecografía de datación puede dar una fecha más precisa."
+    },
+    {
+      "q": "¿Y si no sé la fecha de mi última regla?",
+      "a": "Pregunta a tu matrona o a tu médico. Pueden datar el embarazo con una ecografía."
+    },
+    {
+      "q": "¿Cuándo empieza cada trimestre?",
+      "a": "Esta herramienta cuenta el primer trimestre hasta el final de la semana 13, el segundo de la semana 14 a la 27 y el tercero desde la semana 28 en adelante."
+    }
+  ]
+}

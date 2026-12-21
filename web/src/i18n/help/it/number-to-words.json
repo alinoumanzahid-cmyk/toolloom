@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scegli Numero, oppure Denaro per l'importo di un assegno.",
+    "Scrivi il numero o l'importo. Le virgole vanno bene.",
+    "Per il denaro, scegli la valuta. Attiva lo stile britannico se vuoi la parola and, come in one hundred and twenty.",
+    "Premi Copia per usare le parole."
+  ],
+  "benefits": [
+    "Gestisce numeri fino a 999 biliardi.",
+    "Modalità assegno con dollari, sterline o euro e i centesimi o penny.",
+    "Formulazione americana e britannica.",
+    "Gratuito e privato."
+  ],
+  "examples": [
+    "1234 è one thousand two hundred thirty-four, e in stile britannico one thousand two hundred and thirty-four.",
+    "1234.56 come importo di un assegno in dollari è one thousand two hundred thirty-four dollars and fifty-six cents.",
+    "3.14 è three point one four."
+  ],
+  "faq": [
+    {
+      "q": "Come scrivo un importo su un assegno?",
+      "a": "Scrivi l'importo in lettere sulla riga lunga e in cifre nella casella. Usa qui la modalità Denaro per ottenere le parole, per esempio one hundred dollars and fifty cents."
+    },
+    {
+      "q": "Qual è la differenza tra stile americano e britannico?",
+      "a": "L'inglese britannico aggiunge and dopo le centinaia, come in one hundred and five. L'inglese americano di solito lo omette, come in one hundred five."
+    },
+    {
+      "q": "Come vengono letti i decimali?",
+      "a": "In modalità Numero ogni cifra dopo la virgola viene letta da sola, quindi 3.14 è three point one four."
+    },
+    {
+      "q": "Quanto può essere grande il numero?",
+      "a": "Fino a 18 cifre, cioè 999 biliardi."
+    }
+  ]
+}

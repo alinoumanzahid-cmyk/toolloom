@@ -1,0 +1,41 @@
+{
+ "howTo": [
+  "Escolha um PDF. Aparecem miniaturas das páginas.",
+  "Use as setas embaixo de uma página para movê-la para antes ou para depois. Use o X para removê-la.",
+  "Toque em Inverter a ordem para virar o documento inteiro, ou em Redefinir para recomeçar.",
+  "Toque em Salvar o novo PDF."
+ ],
+ "benefits": [
+  "As miniaturas das páginas facilitam achar a página certa.",
+  "Mova, remova e inverta em um só lugar.",
+  "O arquivo original nunca é alterado. Você recebe um novo PDF.",
+  "Tudo acontece no seu dispositivo."
+ ],
+ "examples": [
+  "Mova a última página para o início para fazer dela uma capa.",
+  "Inverta um documento escaneado que foi colocado ao contrário.",
+  "Remova uma página em branco e troque duas páginas de uma vez."
+ ],
+ "faq": [
+  {
+   "q": "Posso reordenar páginas sem enviar meu PDF?",
+   "a": "Sim. As páginas são mostradas e reorganizadas no seu navegador, e o novo PDF é feito no seu dispositivo."
+  },
+  {
+   "q": "Quantas páginas ela aguenta?",
+   "a": "As miniaturas são mostradas para PDFs de até 60 páginas. Arquivos maiores continuam funcionando, mas os blocos mostram o número da página em vez de imagens."
+  },
+  {
+   "q": "Posso excluir páginas aqui também?",
+   "a": "Sim. Toque no X embaixo de uma página. Para remover muitas páginas pelo número, o Extrator de páginas de PDF é mais rápido."
+  },
+  {
+   "q": "A qualidade muda?",
+   "a": "Não. As páginas são copiadas como estão, então o texto continua nítido e pesquisável."
+  },
+  {
+   "q": "Por que meu PDF não abre?",
+   "a": "Ele pode estar danificado ou protegido por senha. Arquivos protegidos por senha precisam ser desbloqueados antes."
+  }
+ ]
+}

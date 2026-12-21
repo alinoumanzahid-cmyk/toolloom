@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez votre texte.",
+    "Saisissez le texte à rechercher et son remplacement.",
+    "Choisissez Respecter la casse, Mots entiers ou Expression régulière si besoin.",
+    "Vérifiez le nombre de remplacements, puis appuyez sur Copier."
+  ],
+  "benefits": [
+    "Affiche combien de correspondances ont été remplacées.",
+    "Options pour respecter la casse et ne cibler que les mots entiers.",
+    "Expressions régulières avec des groupes de type $1 pour les utilisateurs avancés.",
+    "Privé : votre texte ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "Remplacez colour par color dans tout un article.",
+    "Transformez des dates comme 2024-05-06 en 06/05/2024 avec une expression régulière."
+  ],
+  "faq": [
+    {
+      "q": "Que fait Mots entiers ?",
+      "a": "Il ne trouve que les mots complets : chercher chat ne modifie donc pas chatte ni achat."
+    },
+    {
+      "q": "Puis-je utiliser des expressions régulières ?",
+      "a": "Oui, cochez Expression régulière. Dans le remplacement, vous pouvez utiliser $1, $2 pour les groupes, $& pour toute la correspondance et $$ pour un signe dollar. Quand l'option est désactivée, votre texte est recherché tel quel et $ n'est qu'un signe dollar."
+    },
+    {
+      "q": "Que se passe-t-il si mon expression régulière est incorrecte ?",
+      "a": "Vous voyez un message et votre texte reste intact."
+    },
+    {
+      "q": "Peut-il remplacer des retours à la ligne ?",
+      "a": "Oui avec les expressions régulières : recherchez \\n et remplacez par une espace, par exemple."
+    },
+    {
+      "q": "Mon texte est-il envoyé ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

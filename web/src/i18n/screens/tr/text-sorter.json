@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "label": "Metin sıralayıcı",
+    "yourText": "Metniniz",
+    "pasteHere": "Metninizi buraya yapıştırın…",
+    "result": "Sonuç",
+    "resultHere": "Sonuç burada görünür.",
+    "sortBy": "Sıralama ölçütü",
+    "sort.alpha": "Alfabetik",
+    "sort.natural": "Doğal (item2, item10’dan önce)",
+    "sort.number": "Sayı",
+    "sort.length": "Satır uzunluğu",
+    "sort.random": "Rastgele karıştır",
+    "shuffle": "Yeniden karıştır",
+    "options": "Seçenekler",
+    "descending": "Azalan (Z’den A’ya, en büyük önce)",
+    "matchCase": "Büyük/küçük harfe duyarlı",
+    "removeEmpty": "Boş satırları sil"
+  }
+}

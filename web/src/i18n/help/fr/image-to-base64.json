@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Ajoutez une ou plusieurs images.",
+    "Choisissez le format de sortie : URI de données, Base64 uniquement, balise HTML img ou arrière-plan CSS.",
+    "Appuyez sur Copier et collez le résultat dans votre code."
+  ],
+  "benefits": [
+    "Quatre formats prêts à coller, dont HTML et CSS.",
+    "Affiche le nombre de caractères du résultat.",
+    "Vous avertit quand une image est trop grande pour être intégrée raisonnablement.",
+    "Privé : votre image ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Un petit logo.png devient une chaîne data:image/png;base64,... que vous pouvez coller dans un modèle d'e-mail.",
+    "Intégrez une toute petite icône directement dans le CSS avec l'option d'arrière-plan CSS."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que le Base64 ?",
+      "a": "Une façon d'écrire des données binaires, comme une image, avec seulement des lettres ordinaires, des chiffres et quelques symboles, afin de les placer dans du texte comme du HTML, du CSS ou du JSON."
+    },
+    {
+      "q": "Qu'est-ce qu'une URI de données ?",
+      "a": "Une adresse web qui contient le fichier lui-même. Elle commence par data:image/png;base64, suivi du texte Base64, et sert de src pour une image."
+    },
+    {
+      "q": "Pourquoi le texte est-il plus long que le fichier ?",
+      "a": "Le Base64 alourdit les données d'environ 33 %. Il convient surtout aux petites images comme les icônes. Les grandes images sont mieux sous forme de fichiers normaux."
+    },
+    {
+      "q": "Quels types d'images fonctionnent ?",
+      "a": "JPG, PNG et WebP, jusqu'à 50 MB chacune."
+    },
+    {
+      "q": "Mon image est-elle envoyée ?",
+      "a": "Non. Elle est convertie dans votre navigateur et n'est jamais envoyée à un serveur."
+    }
+  ]
+}

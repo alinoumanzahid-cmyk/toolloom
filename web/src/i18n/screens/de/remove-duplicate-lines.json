@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "Doppelte Zeilen entfernen",
+    "yourText": "Ihr Text",
+    "pasteHere": "Text hier einfügen…",
+    "result": "Ergebnis",
+    "resultHere": "Das Ergebnis erscheint hier.",
+    "options": "Optionen",
+    "ignoreCase": "Groß- und Kleinschreibung ignorieren",
+    "trim": "Leerzeichen am Anfang und Ende der Zeilen ignorieren",
+    "removeEmpty": "Leere Zeilen entfernen",
+    "note.one": "{n} Zeile entfernt, {kept} übrig.",
+    "note.other": "{n} Zeilen entfernt, {kept} übrig."
+  }
+}

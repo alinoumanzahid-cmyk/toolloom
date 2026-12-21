@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "PDF sayfalarını yeniden sırala",
+    "count": "{count} sayfadan {n} tanesi tutuldu",
+    "reverse": "Sırayı tersine çevir",
+    "pageAlt": "Sayfa {p}",
+    "pageLabel": "Sayfa {p}",
+    "moveEarlier": "{p}. sayfayı öne al",
+    "moveLater": "{p}. sayfayı arkaya al",
+    "removePage": "{p}. sayfayı kaldır",
+    "saving": "Kaydediliyor…",
+    "save": "Yeni PDF’i kaydet",
+    "chooseAnother": "Başka bir PDF seç",
+    "error.saveFailed": "PDF kaydedilemedi.",
+    "result.one": "{n} sayfalık bir PDF kaydedildi.",
+    "result.other": "{n} sayfalık bir PDF kaydedildi."
+  }
+}

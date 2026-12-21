@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 텍스트 변환",
+    "progress": "{total}쪽 중 {page}쪽을 읽는 중…",
+    "error.unreadable": "PDF를 읽을 수 없습니다.",
+    "error.copyBlocked": "복사가 차단되었습니다. 텍스트를 선택해서 직접 복사하세요.",
+    "pages.other": "{n}쪽",
+    "empty": "텍스트를 찾지 못했습니다. 스캔본이나 문서 사진 PDF라서 글자가 그림으로 되어 있는 것 같습니다. 이 도구는 그림 속 글자를 읽을 수 없습니다.",
+    "headings": "각 페이지 앞에 “Page n” 제목 추가",
+    "extractedText": "추출된 텍스트",
+    "copyText": "텍스트 복사",
+    "downloadTxt": ".txt 다운로드",
+    "chooseAnother": "다른 PDF 선택"
+  }
+}

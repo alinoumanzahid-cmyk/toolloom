@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "거리는 0보다 커야 합니다.",
+    "error.economy": "연비는 0보다 커야 합니다.",
+    "error.price": "연료 가격은 음수일 수 없습니다.",
+    "tripDetails": "주행 정보",
+    "distance": "거리",
+    "distanceUnit": "거리 단위",
+    "unit.km": "킬로미터",
+    "unit.mi": "마일",
+    "economy": "연비",
+    "economyUnit": "연비 단위",
+    "eff.l100": "100 km당 리터",
+    "eff.kml": "리터당 킬로미터",
+    "eff.mpgus": "미국 갤런당 마일",
+    "eff.mpguk": "영국 갤런당 마일",
+    "price": "연료 가격",
+    "priceUnit": "가격 단위",
+    "priceUnit.l": "리터당",
+    "priceUnit.usgal": "미국 갤런당",
+    "priceUnit.ukgal": "영국 갤런당",
+    "tripCost": "주행 비용",
+    "fuelNeeded": "필요한 연료",
+    "litres": "{n}리터",
+    "totalCost": "총 비용",
+    "costPerKm": "킬로미터당 비용",
+    "costPerMile": "마일당 비용",
+    "enterAll": "거리, 연비, 연료 가격을 입력하세요.",
+    "note": "추정치입니다. 실제 연료 사용량은 속도, 교통 상황, 짐의 무게에 따라 달라집니다."
+  }
+}

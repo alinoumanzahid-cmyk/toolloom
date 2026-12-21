@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "1 ile 3999 arasında bir sayı veya XIV gibi bir Roma rakamı yazın.",
+    "Çevrilen değer hemen altta görünür.",
+    "Kullanmak için Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Mod seçmeden iki yöne de çevirir.",
+    "Bir Roma rakamının standart biçimde yazılıp yazılmadığını kontrol eder.",
+    "Örnek olarak içinde bulunduğumuz yılla başlar.",
+    "Ücretsiz ve gizli."
+  ],
+  "examples": [
+    "2026, MMXXVI’dır.",
+    "MCMXCIV, 1994’tür.",
+    "49, XLIX’tir; yani 40 (XL) artı 9 (IX)."
+  ],
+  "faq": [
+    {
+      "q": "Roma rakamları nasıl çalışır?",
+      "a": "I, 1; V, 5; X, 10; L, 50; C, 100; D, 500 ve M, 1000’dir. Büyük bir simgenin önündeki küçük simge çıkarılır; yani IV, 4 ve IX, 9’dur."
+    },
+    {
+      "q": "4000 neden desteklenmiyor?",
+      "a": "Standart sistemde M’nin üzerinde tek bir simge yoktur, bu yüzden sayılar 1’den 3999’a kadardır."
+    },
+    {
+      "q": "IIII veya VX neden reddediliyor?",
+      "a": "Standart biçim 4’ü IV olarak yazar ve V asla çıkarılamaz. Sonuç belirsiz olmasın diye yalnızca standart biçim kabul edilir. Bazı saat kadranları IIII kullanır."
+    },
+    {
+      "q": "Sıfır için bir Roma rakamı var mı?",
+      "a": "Hayır. Romalıların sıfır için bir simgesi yoktu."
+    }
+  ]
+}

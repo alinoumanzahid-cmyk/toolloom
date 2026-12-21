@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Bir şey yazmak veya yapıştırmak için Metin’i, cihazınızdan dosya seçmek için Dosya’yı seçin.",
+    "Dört hash’i okuyun. Siz yazdıkça güncellenir.",
+    "Bir indirmeyi kontrol etmek için yayıncının verdiği sağlama toplamını (checksum) karşılaştırma kutusuna yapıştırın.",
+    "Kullanmak için herhangi bir hash’in yanındaki Kopyala’ya basın."
+  ],
+  "benefits": [
+    "500 MB’a kadar dosyaların hash’ini yüklemeden alır.",
+    "Dört algoritmayı aynı anda gösterir.",
+    "Bir sağlama toplamıyla karşılaştırır ve hangi algoritmanın eşleştiğini söyler.",
+    "Tarayıcınızın yerleşik şifreleme özelliğini kullanır, ek bir şey yüklenmez."
+  ],
+  "examples": [
+    "abc metninin SHA-256 hash’i ba7816bf ile başlar ve 64 karakter uzunluğundadır.",
+    "İndirdiğiniz bir kurulum dosyasının hash’ini alıp üreticinin sayfasındaki SHA-256 ile karşılaştırarak değiştirilmediğini doğrulayın.",
+    "Boş metin, e3b0c442 ile başlayan bir SHA-256 hash’i verir."
+  ],
+  "faq": [
+    {
+      "q": "Hash nedir?",
+      "a": "Hash, bir verinin sabit uzunluklu parmak izidir. Aynı girdi her zaman aynı hash’i verir ve tek karakterlik bir değişiklik bile tamamen farklı bir hash üretir."
+    },
+    {
+      "q": "MD5 neden yok?",
+      "a": "MD5 güvenlik amaçlı kullanım için kırılmıştır ve tarayıcıların yerleşik şifrelemesinde bulunmaz. Bugün olağan tercih SHA-256’dır."
+    },
+    {
+      "q": "Bir hash tekrar orijinal metne çevrilebilir mi?",
+      "a": "Hayır. Hash tek yönlüdür. Kısa veya yaygın girdiler çok sayıda seçenek denenerek tahmin edilebilir; bu yüzden parolaları saklamak için düz bir hash kullanmayın."
+    },
+    {
+      "q": "İndirilen bir dosyayı nasıl kontrol ederim?",
+      "a": "Dosyanın hash’ini burada alın, sonra sonucu yayıncının sayfasındaki sağlama toplamıyla karşılaştırın. Eşleşiyorsa dosya yayımladıkları dosyadır."
+    }
+  ]
+}

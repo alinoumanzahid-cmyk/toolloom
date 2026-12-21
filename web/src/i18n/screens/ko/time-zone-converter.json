@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "날짜, 시간, 시간대",
+    "field.date": "날짜",
+    "field.time": "시간",
+    "field.timeZone": "시간대",
+    "yourDevice": "{tz} (내 기기)",
+    "useMine": "내 시간대 사용",
+    "useNow": "현재 시간 사용",
+    "error.invalid": "올바른 날짜와 시간을 입력하세요.",
+    "result.title": "전 세계의 같은 시각",
+    "col.city": "도시",
+    "col.time": "시간",
+    "col.date": "날짜",
+    "col.offset": "시차",
+    "dayDiff": " ({diff}일)"
+  }
+}

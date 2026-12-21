@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "label": "Suchen und Ersetzen",
+    "yourText": "Ihr Text",
+    "pasteHere": "Text hier einfügen…",
+    "result": "Ergebnis",
+    "resultHere": "Das Ergebnis erscheint hier.",
+    "find": "Suchen",
+    "replaceWith": "Ersetzen durch",
+    "options": "Optionen",
+    "matchCase": "Groß-/Kleinschreibung beachten",
+    "wholeWord": "Nur ganze Wörter",
+    "regex": "Regulärer Ausdruck",
+    "note.one": "{n} Ersetzung vorgenommen.",
+    "note.other": "{n} Ersetzungen vorgenommen.",
+    "error.tooLong": "Der Text ist zu lang. Verwenden Sie höchstens 2 Millionen Zeichen.",
+    "error.badRegex": "Das ist kein gültiger regulärer Ausdruck."
+  }
+}

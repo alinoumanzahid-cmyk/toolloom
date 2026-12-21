@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "数字を英単語に変換",
+    "style": "表記スタイル",
+    "tab.number": "数字",
+    "tab.money": "金額（小切手用）",
+    "field.number": "数字",
+    "field.amount": "金額",
+    "field.currency": "通貨",
+    "british": "イギリス式（\"one hundred and twenty\"）",
+    "error.typeNumber": "数字を入力すると英単語で表示されます。",
+    "error.digitsOnly": "数字のみを使用してください（先頭のマイナス記号と小数点は使えます）。",
+    "error.limit": "このツールで扱えるのは999 quadrillion（18桁）までです。",
+    "error.decimals15": "小数点以下は15桁までにしてください。",
+    "error.typeAmount": "金額を入力すると英単語で表示されます。",
+    "error.amountFormat": "数字で、小数点以下は2桁までにしてください。マイナス記号は使えません。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "画像からBase64への変換",
+    "aria.outputFormat": "出力形式",
+    "aria.base64For": "{name}のBase64",
+    "format.uri": "データURI",
+    "format.raw": "Base64のみ",
+    "format.img": "HTMLのimgタグ",
+    "format.css": "CSSの背景",
+    "error.unreadable": "{name}：ファイルを読み込めませんでした。",
+    "error.copyBlocked": "ブラウザーによってコピーがブロックされました。テキストを選択して、手動でコピーしてください。",
+    "lengthNote": "{size}の画像が{length}文字のテキストになります。",
+    "largeNote": "サイズの大きい画像です。Base64にするとファイルサイズが約3分の1増えるため、小さなアイコンやロゴ向きです。",
+    "clearAll": "すべてクリア"
+  }
+}

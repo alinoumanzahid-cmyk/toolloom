@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "numbers.title": "Vos nombres",
+    "numbers.label": "Nombres, séparés par des virgules, des espaces ou des retours à la ligne",
+    "results.title": "Résultats",
+    "mean": "Moyenne",
+    "median": "Médiane",
+    "mode": "Mode",
+    "range": "Étendue",
+    "countSum": "Effectif et somme",
+    "sdPop": "Écart type (population)",
+    "sdSample": "Écart type (échantillon)",
+    "variance": "Variance (population / échantillon)",
+    "mode.none": "Aucun (aucun nombre ne se répète)",
+    "sd.needTwo": "Il faut au moins 2 nombres",
+    "range.fromTo": "de {min} à {max}",
+    "countSum.value": "{count} nombres, somme {sum}",
+    "results.empty": "Saisissez des nombres pour voir les résultats.",
+    "error.empty": "Saisissez ou collez des nombres."
+  }
+}

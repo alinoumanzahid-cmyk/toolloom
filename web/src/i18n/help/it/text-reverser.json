@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla o scrivi il tuo testo.",
+    "Scegli che cosa invertire: caratteri, parole, lettere di ogni parola o righe.",
+    "Leggi il risultato mentre scrivi.",
+    "Premi Copia."
+  ],
+  "benefits": [
+    "Quattro modi di invertire: caratteri, parole, lettere nelle parole e righe.",
+    "Mantiene intatti accenti, emoji e bandiere.",
+    "Si aggiorna mentre scrivi.",
+    "Privato: il tuo testo non lascia mai il browser."
+  ],
+  "examples": [
+    "'Hello World' invertito per caratteri è 'dlroW olleH'.",
+    "'Hello World' invertito per parole è 'World Hello'."
+  ],
+  "faq": [
+    {
+      "q": "Qual è la differenza tra le modalità?",
+      "a": "Caratteri inverte l'intero testo. Parole inverte l'ordine delle parole. Lettere di ogni parola lascia le parole al loro posto ma inverte ciascuna. Righe inverte l'ordine delle righe."
+    },
+    {
+      "q": "Emoji e accenti si rompono?",
+      "a": "No. Ogni carattere visibile, comprese lettere accentate, emoji e bandiere, viene spostato come un unico pezzo."
+    },
+    {
+      "q": "Invertire le parole mantiene i miei a capo?",
+      "a": "Sì. Ogni riga viene invertita da sola e gli spazi in più tra le parole diventano spazi singoli."
+    },
+    {
+      "q": "C'è un limite di lunghezza?",
+      "a": "Nessun limite fisso, ma un testo molto lungo può essere lento sui telefoni meno recenti."
+    },
+    {
+      "q": "Il mio testo viene caricato?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

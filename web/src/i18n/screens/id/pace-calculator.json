@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "error.distance": "Masukkan jarak lebih dari 0.",
+    "error.time": "Masukkan waktu lebih dari 0.",
+    "error.max": "Masukkan jarak maksimal 1.000.",
+    "race.5k": "5K",
+    "race.10k": "10K",
+    "race.half": "Half marathon",
+    "race.marathon": "Maraton",
+    "run.title": "Lari Anda",
+    "unit.aria": "Satuan jarak",
+    "unit.km": "Kilometer",
+    "unit.mi": "Mil",
+    "distance": "Jarak ({unit})",
+    "hours": "Jam",
+    "minutes": "Menit",
+    "seconds": "Detik",
+    "quick.aria": "Jarak cepat",
+    "pace.title": "Pace dan kecepatan",
+    "perKm": "per km",
+    "perMile": "Pace per mil",
+    "speed": "Kecepatan",
+    "speed.value": "{kmh} km/jam ({mph} mph)",
+    "estimates": "Perkiraan waktu untuk jarak lain",
+    "note": "Prediksi memakai rumus Riegel, yang sedikit memperlambat pace Anda seiring bertambahnya jarak. Ini hanya perkiraan dan mengasumsikan Anda berlatih untuk jarak yang lebih jauh."
+  }
+}

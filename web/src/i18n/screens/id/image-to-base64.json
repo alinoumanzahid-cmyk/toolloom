@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "Pengubah gambar ke Base64",
+    "aria.outputFormat": "Format keluaran",
+    "aria.base64For": "Base64 untuk {name}",
+    "format.uri": "Data URI",
+    "format.raw": "Hanya Base64",
+    "format.img": "Tag img HTML",
+    "format.css": "Latar belakang CSS",
+    "error.unreadable": "{name}: file tidak dapat dibaca.",
+    "error.copyBlocked": "Browser Anda memblokir penyalinan. Pilih teksnya lalu salin secara manual.",
+    "lengthNote": "Gambar {size} menjadi teks sepanjang {length} karakter.",
+    "largeNote": "Ini gambar yang besar. Base64 membuat file sekitar sepertiga lebih besar, jadi sebaiknya hanya dipakai untuk ikon dan logo kecil.",
+    "clearAll": "Bersihkan semua"
+  }
+}

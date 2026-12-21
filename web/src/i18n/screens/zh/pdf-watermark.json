@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "toolLabel": "PDF 水印工具",
+    "color.grey": "灰色",
+    "color.red": "红色",
+    "color.blue": "蓝色",
+    "color.black": "黑色",
+    "angle.diagonal": "斜向",
+    "angle.straight": "水平",
+    "angle.diagonalReverse": "斜向（反方向）",
+    "error.empty": "请输入水印文字。",
+    "error.tooLong": "水印不能超过 60 个字符。",
+    "error.badChar": "无法绘制字符“{c}”。请使用西欧语言的字母、数字和标点。",
+    "error.failed": "无法添加水印。",
+    "pageCount.other": "{n} 页",
+    "result.other": "已为 {n} 页添加水印。",
+    "plan.all.other": "将为全部 {n} 页添加水印。",
+    "plan.some.other": "将为 {n} 页添加水印。",
+    "text": "水印文字",
+    "size": "文字大小：{value}",
+    "sizeValue": "{n} pt",
+    "sizeAria": "文字大小",
+    "opacity": "可见度：{value}",
+    "opacityAria": "可见度",
+    "direction": "方向",
+    "colour": "颜色",
+    "pages": "页面",
+    "pagesHint": "留空表示全部",
+    "add": "添加水印并下载",
+    "adding": "正在添加…",
+    "another": "选择其他 PDF"
+  }
+}

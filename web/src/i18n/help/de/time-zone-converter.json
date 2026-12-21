@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Wählen Sie Datum und Uhrzeit, die Sie umrechnen möchten.",
+    "Wählen Sie die Zeitzone, in der sie gelten, oder drücken Sie die Taste, um Ihre eigene zu verwenden.",
+    "Lesen Sie in der Tabelle die Ortszeit in Städten rund um die Welt ab.",
+    "Achten Sie auf die Tagesspalte: Sie zeigt, wenn das Datum der nächste oder der vorherige Tag ist."
+  ],
+  "benefits": [
+    "Deckt große Städte auf jedem Kontinent ab, von Los Angeles bis Auckland.",
+    "Berücksichtigt die Sommerzeit für das gewählte Datum korrekt, einschließlich der Umstellungen in unterschiedlichen Wochen in den USA, Europa und Australien.",
+    "Zeigt die Abweichung jeder Stadt von UTC und markiert, wenn sich das Datum ändert.",
+    "Privat und sofort: Es nutzt die eingebauten Zeitzonendaten Ihres Browsers, und nichts wird hochgeladen."
+  ],
+  "examples": [
+    "9:00 Uhr in New York am 15. Dezember 2026 sind 19:00 Uhr in Karatschi.",
+    "Im Juli liegt New York 5 Stunden hinter London, Anfang März können es nur 4 sein, weil die USA und das Vereinigte Königreich ihre Uhren zu unterschiedlichen Terminen umstellen."
+  ],
+  "faq": [
+    {
+      "q": "Wie wirkt sich die Sommerzeit auf das Ergebnis aus?",
+      "a": "Der Rechner nutzt die am gewählten Datum geltenden Regeln, ein Sommer- und ein Wintertermin derselben Stadt können also unterschiedliche Ergebnisse liefern."
+    },
+    {
+      "q": "Was ist mit Zeiten, die es nicht gibt oder die doppelt vorkommen?",
+      "a": "Beim Vorstellen der Uhr fällt eine Stunde aus, beim Zurückstellen wiederholt sie sich. Für diese Zeiten wählt der Rechner den nächsten gültigen Moment, prüfen Sie wichtige Zeiten rund um Zeitumstellungen daher doppelt."
+    },
+    {
+      "q": "Was bedeutet UTC?",
+      "a": "UTC ist die koordinierte Weltzeit, der weltweite Bezugspunkt, von dem aus Zeitzonen gemessen werden. UTC+5 bedeutet fünf Stunden vor UTC."
+    },
+    {
+      "q": "Kann ich meine eigene Zeitzone verwenden?",
+      "a": "Ja. Drücken Sie die Taste, um die Zeitzone zu verwenden, auf die Ihr Gerät eingestellt ist."
+    },
+    {
+      "q": "Welche Städte sind enthalten?",
+      "a": "Eine Auswahl großer Städte, die die meisten Zeitzonen der Welt abdeckt. Steht Ihre nicht darin, wählen Sie eine Stadt in derselben Zeitzone."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "SVG से PNG कनवर्टर",
+    "chooseFile": "SVG फ़ाइल चुनें",
+    "pasteCode": "या SVG कोड पेस्ट करें",
+    "format": "फ़ॉर्मैट",
+    "size": "साइज़",
+    "background": "बैकग्राउंड",
+    "bg.transparent": "पारदर्शी",
+    "bg.white": "सफ़ेद",
+    "bg.black": "काला",
+    "sizeInfo": "तस्वीर {width} × {height} पिक्सेल की होगी (SVG {svgWidth} × {svgHeight} का है)।",
+    "error.tooLarge": "यह साइज़ बहुत बड़ा है। छोटा साइज़ चुनें।",
+    "error.fileTooBig": "{name}: 5 MB से बड़ी है।",
+    "error.drawFailed": "यह SVG बनाया नहीं जा सका। जाँचें कि कोड पूरा और सही है।",
+    "error.notSvg": "यह SVG कोड जैसा नहीं लगता। यह <svg से शुरू होना चाहिए।",
+    "preview": "प्रीव्यू",
+    "previewAlt": "आपका SVG",
+    "converting": "बदला जा रहा है…",
+    "downloadFormat": "{format} डाउनलोड करें",
+    "privacy": "SVG आपके डिवाइस पर ही बनता है और कभी अपलोड नहीं होता। SVG के अंदर की स्क्रिप्ट नहीं चलतीं। ({size})"
+  }
+}

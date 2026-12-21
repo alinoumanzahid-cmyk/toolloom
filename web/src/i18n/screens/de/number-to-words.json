@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "Zahl in Worten",
+    "style": "Stil",
+    "tab.number": "Zahl",
+    "tab.money": "Geld (für Schecks)",
+    "field.number": "Zahl",
+    "field.amount": "Betrag",
+    "field.currency": "Währung",
+    "british": "Britischer Stil („one hundred and twenty“)",
+    "error.typeNumber": "Geben Sie eine Zahl ein, um sie in Worten zu sehen.",
+    "error.digitsOnly": "Verwenden Sie nur Ziffern, optional mit Minuszeichen und Dezimalpunkt.",
+    "error.limit": "Dieses Tool geht bis 999 Billiarden (18 Ziffern).",
+    "error.decimals15": "Verwenden Sie höchstens 15 Nachkommastellen.",
+    "error.typeAmount": "Geben Sie einen Betrag ein, um ihn in Worten zu sehen.",
+    "error.amountFormat": "Verwenden Sie Ziffern mit höchstens zwei Nachkommastellen und ohne Minuszeichen."
+  }
+}

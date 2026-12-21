@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Choisissez la date et l'heure à convertir.",
+    "Choisissez le fuseau horaire correspondant, ou appuyez sur le bouton pour utiliser le vôtre.",
+    "Lisez le tableau pour voir l'heure locale dans des villes du monde entier.",
+    "Vérifiez la colonne du jour : elle indique quand la date est celle du lendemain ou de la veille."
+  ],
+  "benefits": [
+    "Couvre les grandes villes de tous les continents, de Los Angeles à Auckland.",
+    "Gère correctement l'heure d'été pour la date choisie, y compris les changements à des semaines différentes aux États-Unis, en Europe et en Australie.",
+    "Affiche le décalage de chaque ville par rapport à UTC et signale quand la date change.",
+    "Privé et instantané : il utilise les données de fuseaux horaires intégrées à votre navigateur, et rien n'est envoyé."
+  ],
+  "examples": [
+    "9:00 à New York le 15 décembre 2026, il est 19:00 à Karachi.",
+    "En juillet, New York a 5 heures de retard sur Londres, mais début mars, ce retard peut n'être que de 4 heures, car les États-Unis et le Royaume-Uni changent d'heure à des dates différentes."
+  ],
+  "faq": [
+    {
+      "q": "Comment l'heure d'été influence-t-elle le résultat ?",
+      "a": "La calculatrice utilise les règles en vigueur à la date choisie : une date d'été et une date d'hiver pour la même ville peuvent donc donner des résultats différents."
+    },
+    {
+      "q": "Et pour les heures qui n'existent pas ou qui se produisent deux fois ?",
+      "a": "Quand les horloges avancent, une heure est sautée, et quand elles reculent, une heure se répète. Pour ces moments, la calculatrice choisit l'instant valide le plus proche : vérifiez donc bien les heures proches d'un changement d'heure."
+    },
+    {
+      "q": "Que signifie UTC ?",
+      "a": "UTC est le temps universel coordonné, la référence mondiale à partir de laquelle les fuseaux horaires sont mesurés. UTC+5 signifie cinq heures d'avance sur UTC."
+    },
+    {
+      "q": "Puis-je utiliser mon propre fuseau horaire ?",
+      "a": "Oui. Appuyez sur le bouton pour utiliser le fuseau horaire réglé sur votre appareil."
+    },
+    {
+      "q": "Quelles villes sont incluses ?",
+      "a": "Une sélection de grandes villes couvrant la plupart des fuseaux horaires du monde. Si la vôtre n'y est pas, choisissez une ville du même fuseau horaire."
+    },
+    {
+      "q": "Mes données sont-elles enregistrées ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

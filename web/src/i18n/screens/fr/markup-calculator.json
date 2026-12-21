@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "Coût",
+    "markupPct": "Taux de marque (%)",
+    "sellingPrice": "Prix de vente",
+    "marginWant": "Marge souhaitée (%)",
+    "error.marginUnder": "La marge doit être inférieure à 100 %.",
+    "error.markupAbove": "Le taux de marque doit être supérieur à -100 %.",
+    "error.priceMore": "Le prix de vente doit être supérieur à 0.",
+    "error.costMore": "Le coût doit être supérieur à 0.",
+    "error.both": "Saisissez les deux nombres.",
+    "know.title": "Que savez-vous ?",
+    "know.aria": "Ce qu'il faut calculer",
+    "tab.markup": "Coût et majoration",
+    "tab.price": "Coût et prix",
+    "tab.margin": "Prix et marge",
+    "result.title": "Résultat",
+    "profit": "Bénéfice",
+    "markupDef": "Majoration (bénéfice sur le coût)",
+    "marginDef": "Marge (bénéfice sur le prix)",
+    "note": "La majoration est le bénéfice divisé par le coût. La marge est le bénéfice divisé par le prix de vente, elle est donc toujours plus faible."
+  }
+}

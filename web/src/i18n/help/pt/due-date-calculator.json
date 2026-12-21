@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Escolha o primeiro dia da sua última menstruação.",
+  "Digite a duração média do seu ciclo. Deixe em 28 se não tiver certeza.",
+  "Veja a data provável do parto, de quantas semanas e dias você está e quantos dias faltam.",
+  "Confirme a data com seu obstetra ou médico, que pode ajustá-la depois de um ultrassom."
+ ],
+ "benefits": [
+  "Ajusta a data para ciclos mais longos ou mais curtos que 28 dias.",
+  "Mostra semanas e dias, trimestre e dias restantes.",
+  "Estima também a data da concepção.",
+  "Suas datas nunca são guardadas nem enviadas."
+ ],
+ "examples": [
+  "Uma última menstruação começando em 1º de janeiro de 2026 com ciclo de 28 dias dá a data provável de 8 de outubro de 2026.",
+  "A mesma data de início com um ciclo de 32 dias dá 12 de outubro de 2026, quatro dias depois.",
+  "Seis semanas depois da data de início você está com 6 semanas e 0 dias, no primeiro trimestre."
+ ],
+ "faq": [
+  {
+   "q": "Como a data provável do parto é calculada?",
+   "a": "Pela regra de Naegele: 280 dias (40 semanas) depois do primeiro dia da última menstruação, adiantada ou atrasada se o seu ciclo for menor ou maior que 28 dias."
+  },
+  {
+   "q": "Qual é a precisão?",
+   "a": "É uma estimativa. Apenas cerca de 5% dos bebês nascem na data prevista, e um parto normal pode acontecer entre 37 e 42 semanas. Um ultrassom de datação pode dar uma data mais precisa."
+  },
+  {
+   "q": "E se eu não souber a data da última menstruação?",
+   "a": "Pergunte ao seu obstetra ou médico. Eles podem datar a gravidez por ultrassom."
+  },
+  {
+   "q": "Quando começa cada trimestre?",
+   "a": "Esta ferramenta conta o primeiro trimestre até o fim da semana 13, o segundo da semana 14 à semana 27 e o terceiro da semana 28 em diante."
+  }
+ ]
+}

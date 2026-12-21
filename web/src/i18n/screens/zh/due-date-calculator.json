@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "yourDates": "你的日期",
+    "lmp": "末次月经的第一天",
+    "cycle": "平均周期长度（天）",
+    "cycleHint": "大多数周期为 28 天。如果你的周期更长或更短，请填写实际天数，估算会更准确。",
+    "result": "结果",
+    "estimatedDue": "预产期",
+    "youAreNow": "你现在是",
+    "weeksDays.other": "{weeks} 周 {n} 天",
+    "trimester": "孕期阶段",
+    "trimester.1": "孕早期",
+    "trimester.2": "孕中期",
+    "trimester.3": "孕晚期",
+    "daysToGo": "距预产期还有（天）",
+    "daysPast": "超过预产期（天）",
+    "conception": "估计受孕日",
+    "note": "只有约 5% 的宝宝会在预产期当天出生。37 到 42 周之间正常分娩都有可能。这只是估算，不是医疗建议。你的助产士或医生会确认预产期，通常会通过超声检查。",
+    "prompt": "选择末次月经的第一天，即可查看预产期。",
+    "error.enterLmp": "请输入末次月经的第一天。",
+    "error.cycle": "周期长度必须是 20 到 45 之间的整数天数。",
+    "error.future": "末次月经的日期不能是未来的日期。",
+    "error.old": "该日期已超过 300 天前，请检查年份。"
+  }
+}

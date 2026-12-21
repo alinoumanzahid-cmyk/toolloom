@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Scrivi un colore come #1E90FF, rgb(30, 144, 255) o hsl(210, 100%, 56%), oppure usa il selettore di colore.",
+    "Leggi i valori HEX, RGB, HSL e CMYK.",
+    "Premi Copia accanto a quello che ti serve."
+  ],
+  "benefits": [
+    "Capisce HEX (3 o 6 cifre), rgb() e hsl() come input.",
+    "Mostra i quattro formati affiancati.",
+    "Campione dal vivo per vedere il colore.",
+    "Gratuito e privato, senza inviare nulla da nessuna parte."
+  ],
+  "examples": [
+    "#1E90FF è rgb(30, 144, 255), hsl(210, 100%, 56%) e cmyk(88%, 44%, 0%, 0%).",
+    "Il codice breve #ABC significa #AABBCC.",
+    "hsl(120, 100%, 25%) è un verde scuro, #008000."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa sono HEX, RGB, HSL e CMYK?",
+      "a": "HEX e RGB descrivono un colore con le quantità di rosso, verde e blu e si usano sugli schermi. HSL descrive tinta, saturazione e luminosità, più facili da regolare a mano. CMYK usa gli inchiostri ciano, magenta, giallo e nero per la stampa."
+    },
+    {
+      "q": "Il CMYK corrisponde a ciò che stampa la mia stampante?",
+      "a": "Non esattamente. Il CMYK qui è una semplice stima basata sullo schermo. Le stampanti usano profili colore, quindi chiedi i valori esatti al tuo stampatore."
+    },
+    {
+      "q": "Posso scrivere il nome di un colore come blue?",
+      "a": "Non ancora. Usa un codice HEX, un valore rgb() o hsl(), oppure il selettore di colore."
+    },
+    {
+      "q": "Perché i valori sono arrotondati?",
+      "a": "HSL e CMYK sono mostrati come numeri interi, come si scrivono di solito, quindi riconvertendo si può avere una differenza di un livello."
+    }
+  ]
+}

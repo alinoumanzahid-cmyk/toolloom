@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez le premier jour de vos dernières règles.",
+    "Saisissez la durée moyenne de votre cycle. Laissez 28 si vous hésitez.",
+    "Lisez votre date prévue d'accouchement, le nombre de semaines et de jours de grossesse, et les jours restants.",
+    "Faites confirmer votre date par votre sage-femme ou votre médecin, qui pourra l'ajuster après une échographie."
+  ],
+  "benefits": [
+    "Ajuste la date pour les cycles plus longs ou plus courts que 28 jours.",
+    "Affiche les semaines et les jours, le trimestre et les jours restants.",
+    "Estime aussi la date de conception.",
+    "Vos dates ne sont jamais enregistrées ni envoyées."
+  ],
+  "examples": [
+    "Des dernières règles commençant le 1er janvier 2026 avec un cycle de 28 jours donnent une date prévue du 8 octobre 2026.",
+    "La même date de début avec un cycle de 32 jours donne le 12 octobre 2026, quatre jours plus tard.",
+    "Six semaines après cette date de début, vous en êtes à 6 semaines 0 jour de grossesse, au premier trimestre."
+  ],
+  "faq": [
+    {
+      "q": "Comment la date prévue est-elle calculée ?",
+      "a": "Elle utilise la règle de Naegele : 280 jours (40 semaines) après le premier jour de vos dernières règles, avancés ou reculés si votre cycle est plus court ou plus long que 28 jours."
+    },
+    {
+      "q": "Quelle est sa précision ?",
+      "a": "C'est une estimation. Seulement environ 5 % des bébés naissent à la date prévue, et un accouchement normal peut avoir lieu entre 37 et 42 semaines. Une échographie de datation peut donner une date plus précise."
+    },
+    {
+      "q": "Et si je ne connais pas la date de mes dernières règles ?",
+      "a": "Demandez à votre sage-femme ou à votre médecin. Ils peuvent dater la grossesse avec une échographie à la place."
+    },
+    {
+      "q": "Quand commence chaque trimestre ?",
+      "a": "Cet outil compte le premier trimestre jusqu'à la fin de la semaine 13, le deuxième de la semaine 14 à la semaine 27, et le troisième à partir de la semaine 28."
+    }
+  ]
+}

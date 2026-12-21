@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie optional einen Namen für das Ereignis ein, etwa eine Reise oder eine Frist.",
+    "Wählen Sie Datum und Uhrzeit, auf die Sie herunterzählen.",
+    "Sehen Sie live zu, wie Tage, Stunden, Minuten und Sekunden herunterzählen.",
+    "Nachdem der Zeitpunkt verstrichen ist, zeigen dieselben Zahlen, wie lange er her ist."
+  ],
+  "benefits": [
+    "Live auf die Sekunde genau, Sie können die Seite offen lassen und zusehen.",
+    "Funktioniert für Urlaub, Geburtstage, Prüfungen, Starttermine und Fristen sowie zum Hochzählen ab vergangenen Daten.",
+    "Nutzt Uhr und Zeitzone Ihres Geräts, Datum und Uhrzeit sind also Ihre lokalen.",
+    "Privat und sofort: Nichts, was Sie eingeben, verlässt Ihren Browser."
+  ],
+  "examples": [
+    "Am 15. Dezember sind es genau 10 Tage bis zum 25. Dezember zur selben Uhrzeit.",
+    "Ein Countdown zu einem Datum in der Vergangenheit zeigt, wie lange es her ist, zum Beispiel 3 Tage, 2 Stunden."
+  ],
+  "faq": [
+    {
+      "q": "Welche Zeitzone nutzt der Countdown?",
+      "a": "Die lokale Zeitzone Ihres Geräts. Datum und Uhrzeit, die Sie wählen, werden als Ihre Ortszeit gelesen, und der Countdown folgt der Uhr Ihres Geräts."
+    },
+    {
+      "q": "Zählt er herunter, während die Seite geschlossen ist?",
+      "a": "Der Countdown wird bei geöffneter Seite jede Sekunde anhand der Uhr berechnet. Wenn Sie zurückkommen, zeigt er sofort die richtige Restzeit, aber Sie müssen das Datum erneut wählen, weil nichts gespeichert wird."
+    },
+    {
+      "q": "Was passiert, wenn der Zeitpunkt erreicht ist?",
+      "a": "Die Zahlen bleiben bei null stehen und beginnen dann zu zählen, wie lange der Moment her ist."
+    },
+    {
+      "q": "Warum können die verbleibenden Tage um eins von einem anderen Rechner abweichen?",
+      "a": "Dieser zählt volle 24-Stunden-Zeiträume ab dem aktuellen Moment. Rechner, die Kalendertage zählen, beziehen eventuell den heutigen Tag mit ein."
+    },
+    {
+      "q": "Kann ich auf ein Datum in vielen Jahren herunterzählen?",
+      "a": "Ja. Jedes Datum mit Uhrzeit funktioniert. Die Zahl der Tage wird nur größer."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Nichts wird gespeichert oder irgendwohin gesendet."
+    }
+  ]
+}

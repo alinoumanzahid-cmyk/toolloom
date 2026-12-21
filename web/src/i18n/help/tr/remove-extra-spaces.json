@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Metninizi yapıştırın.",
+    "İstediğiniz temizliği işaretleyin: tekrarlanan boşluklar, satır sonlarındaki boşluklar, garip boşluklar, boş satırlar.",
+    "Temizlenmiş metni ve silinen karakter sayısını okuyun.",
+    "Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Art arda gelen boşlukları ve sekmeleri tek boşluğa çevirir.",
+    "Normal görünen ama öyle olmayan bölünmeyen ve sıfır genişlikli boşlukları düzeltir.",
+    "Birkaç boş satırı tek satıra indirebilir.",
+    "Gizli: metniniz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "'Merhaba    dünya', 'Merhaba dünya' olur.",
+    "Gizli bölünmeyen boşluklar içeren, bir web sayfasından kopyalanmış metin düz metne dönüşür."
+  ],
+  "faq": [
+    {
+      "q": "Garip boşluklar nedir?",
+      "a": "Bölünmeyen boşluk gibi karakterler boşluğa benzer ama farklıdır. Web sayfalarından ve kelime işlemcilerden kopyalanan metinlerde yaygındır ve aramaları bozabilir. Bu araç onları normal boşluğa çevirir ve sıfır genişlikli karakterleri siler."
+    },
+    {
+      "q": "Satır sonlarını silecek mi?",
+      "a": "Hayır. Satırlar olduğu gibi kalır. Yalnızca boşlukları, sekmeleri ve işaretlerseniz art arda gelen boş satırları değiştirir. Satırları birleştirmek için Metin Biçimlendirici’yi kullanın."
+    },
+    {
+      "q": "Sözcüklerin içindeki boşlukları değiştirir mi?",
+      "a": "Hayır. Sözcükler arasındaki tek boşluk asla silinmez."
+    },
+    {
+      "q": "Sekmeler sayılıyor mu?",
+      "a": "Evet. Art arda iki veya daha fazla boşluk ya da sekme tek boşluk olur."
+    },
+    {
+      "q": "Metnim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda gerçekleşir."
+    }
+  ]
+}

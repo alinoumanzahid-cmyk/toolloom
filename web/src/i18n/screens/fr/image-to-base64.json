@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "Convertisseur d'image en Base64",
+    "aria.outputFormat": "Format de sortie",
+    "aria.base64For": "Base64 de {name}",
+    "format.uri": "URI de données",
+    "format.raw": "Base64 uniquement",
+    "format.img": "Balise HTML img",
+    "format.css": "Arrière-plan CSS",
+    "error.unreadable": "{name} : le fichier n'a pas pu être lu.",
+    "error.copyBlocked": "Votre navigateur a bloqué la copie. Sélectionnez le texte et copiez-le à la main.",
+    "lengthNote": "Une image de {size} devient {length} caractères de texte.",
+    "largeNote": "C'est une grande image. Le Base64 alourdit les fichiers d'environ un tiers, il vaut donc mieux le réserver aux petites icônes et aux logos.",
+    "clearAll": "Tout effacer"
+  }
+}

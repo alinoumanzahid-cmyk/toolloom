@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "yourDates": "Tus fechas",
+    "lmp": "Primer día de tu última regla",
+    "cycle": "Duración media del ciclo (días)",
+    "cycleHint": "La mayoría de los ciclos duran 28 días. Si el tuyo es más largo o más corto, introdúcelo para una estimación mejor.",
+    "result": "Resultado",
+    "estimatedDue": "Fecha probable de parto",
+    "youAreNow": "Ahora estás de",
+    "weeksDays.one": "{weeks} semanas y {n} día",
+    "weeksDays.other": "{weeks} semanas y {n} días",
+    "trimester": "Trimestre",
+    "trimester.1": "El primer trimestre",
+    "trimester.2": "El segundo trimestre",
+    "trimester.3": "El tercer trimestre",
+    "daysToGo": "Días que faltan",
+    "daysPast": "Días después de la fecha de parto",
+    "conception": "Concepción estimada",
+    "note": "Solo cerca del 5% de los bebés nace en la fecha prevista. Un parto normal puede ocurrir entre las 37 y las 42 semanas. Es una estimación, no un consejo médico. Tu matrona o tu médico confirmará la fecha, a menudo con una ecografía.",
+    "prompt": "Elige el primer día de tu última regla para ver tu fecha de parto.",
+    "error.enterLmp": "Introduce el primer día de tu última regla.",
+    "error.cycle": "La duración del ciclo debe ser un número entero de 20 a 45 días.",
+    "error.future": "La fecha de tu última regla no puede ser futura.",
+    "error.old": "Esa fecha fue hace más de 300 días. Revisa el año."
+  }
+}

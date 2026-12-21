@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "Conversor de números a letras",
+    "style": "Estilo",
+    "tab.number": "Número",
+    "tab.money": "Dinero (para cheques)",
+    "field.number": "Número",
+    "field.amount": "Monto",
+    "field.currency": "Moneda",
+    "british": "Estilo británico (\"one hundred and twenty\")",
+    "error.typeNumber": "Escribe un número para verlo en letras.",
+    "error.digitsOnly": "Usa solo dígitos, con un signo menos y un punto decimal opcionales.",
+    "error.limit": "Esta herramienta llega hasta 999 mil billones (18 dígitos).",
+    "error.decimals15": "Usa como máximo 15 decimales.",
+    "error.typeAmount": "Escribe un monto para verlo en letras.",
+    "error.amountFormat": "Usa dígitos con un máximo de dos decimales y sin signo menos."
+  }
+}

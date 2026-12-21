@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "Görselden Base64’e çevirici",
+    "aria.outputFormat": "Çıktı biçimi",
+    "aria.base64For": "{name} için Base64",
+    "format.uri": "Data URI",
+    "format.raw": "Yalnızca Base64",
+    "format.img": "HTML img etiketi",
+    "format.css": "CSS arka planı",
+    "error.unreadable": "{name}: dosya okunamadı.",
+    "error.copyBlocked": "Tarayıcınız kopyalamayı engelledi. Metni seçip elle kopyalayın.",
+    "lengthNote": "{size} boyutundaki görsel {length} karakterlik metne dönüşür.",
+    "largeNote": "Bu büyük bir görsel. Base64 dosyaları yaklaşık üçte bir oranında büyütür, bu yüzden küçük simgeler ve logolar için kullanmak en iyisidir.",
+    "clearAll": "Tümünü temizle"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "error.distance": "请输入大于 0 的距离。",
+    "error.time": "请输入大于 0 的时间。",
+    "error.max": "距离不能超过 1,000。",
+    "race.5k": "5K",
+    "race.10k": "10K",
+    "race.half": "半程马拉松",
+    "race.marathon": "马拉松",
+    "run.title": "你的跑步",
+    "unit.aria": "距离单位",
+    "unit.km": "公里",
+    "unit.mi": "英里",
+    "distance": "距离（{unit}）",
+    "hours": "小时",
+    "minutes": "分钟",
+    "seconds": "秒",
+    "quick.aria": "常用距离",
+    "pace.title": "配速和速度",
+    "perKm": "每公里",
+    "perMile": "每英里配速",
+    "speed": "速度",
+    "speed.value": "{kmh} km/h（{mph} mph）",
+    "estimates": "其他距离的预计用时",
+    "note": "预测使用 Riegel 公式，距离越长，配速会略微变慢。结果仅为估算，并假设你已为更长的距离做好训练。"
+  }
+}

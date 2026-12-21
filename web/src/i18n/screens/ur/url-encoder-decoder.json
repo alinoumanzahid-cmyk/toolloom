@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "آپ کا ان پٹ",
+    "result": "نتیجہ",
+    "resultPlaceholder": "نتیجہ یہاں نظر آئے گا۔",
+    "common.copy": "کاپی",
+    "common.copied": "کاپی ہو گیا",
+    "common.clear": "صاف کریں",
+    "url.label": "URL انکوڈر اور ڈی کوڈر",
+    "url.placeholderEncode": "انکوڈ کرنے کے لیے متن یا URL لکھیں یا پیسٹ کریں…",
+    "url.placeholderDecode": "ڈی کوڈ کرنے کے لیے انکوڈ شدہ URL یا متن پیسٹ کریں…",
+    "url.mode": "طریقہ",
+    "url.encode": "انکوڈ",
+    "url.decode": "ڈی کوڈ",
+    "url.scopeComponent": "پوری قدر (/ ? & = اور # بھی انکوڈ ہوں گے)",
+    "url.scopeFull": "مکمل URL (/ ? & = اور # جیسے ہیں ویسے رہیں گے)",
+    "options": "اختیارات",
+    "url.plus": "+ کو خالی جگہ سمجھیں (فارم ڈیٹا)"
+  }
+}

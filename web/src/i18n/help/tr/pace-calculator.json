@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Kilometre veya mili seçip mesafeyi girin ya da 10K gibi hızlı bir yarış düğmesine basın.",
+    "Sürenizi saat, dakika ve saniye olarak girin.",
+    "Kilometre ve mil başına temponuzu ve hızınızı okuyun.",
+    "Diğer yarış mesafeleri için tahmini süreleri görün."
+  ],
+  "benefits": [
+    "Tempoyu km başına ve mil başına dakika olarak birlikte gösterir.",
+    "Hızı km/sa ve mph olarak verir.",
+    "5K, 10K, yarı maraton ve maraton için süre tahmin eder.",
+    "Ücretsiz, gizli ve hesap gerektirmez."
+  ],
+  "examples": [
+    "10 km’yi 50 dakikada koşmak km başına 5:00, mil başına 8:03 tempo ve 12 km/sa hızdır.",
+    "25 dakikalık bir 5K, doğru antrenmanla maraton için yaklaşık 3:59:47 tahmin eder.",
+    "1 saat 45 dakikalık bir yarı maraton km başına yaklaşık 4:59’dur."
+  ],
+  "faq": [
+    {
+      "q": "Tempo nedir?",
+      "a": "Tempo, bir mesafe birimini ne kadar sürede kat ettiğinizdir; genellikle kilometre veya mil başına dakika ve saniye olarak yazılır. Sayı küçüldükçe hızlısınız demektir."
+    },
+    {
+      "q": "Yarış tahminleri nasıl hesaplanıyor?",
+      "a": "Mesafe uzadıkça temponuzu biraz yavaşlatan Riegel formülü kullanılır. Bunlar tahmindir. Daha uzun mesafe için antrenman yaptığınızı varsayar; gerçek sonuçlar antrenmana, parkura ve havaya bağlıdır."
+    },
+    {
+      "q": "dk/km değerini dk/mil değerine nasıl çeviririm?",
+      "a": "Kilometre başına tempoyu 1,609 ile çarpın. Km başına 5:00 tempo, mil başına 8:03’tür."
+    },
+    {
+      "q": "Yürüyüş veya bisiklet için kullanabilir miyim?",
+      "a": "Evet. Tempo ve hız, düzenli her hareket için çalışır. Yarış tahminleri koşu için tasarlanmıştır."
+    }
+  ]
+}

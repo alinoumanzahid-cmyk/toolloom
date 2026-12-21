@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Choisissez un PDF ou glissez-le sur la zone.",
+    "Patientez pendant la lecture de chaque page. Le texte s'affiche en dessous.",
+    "Cochez la case si vous voulez un titre Page avant chaque page.",
+    "Appuyez sur Copier le texte, ou Télécharger le .txt."
+  ],
+  "benefits": [
+    "Fonctionne sur votre appareil : les documents confidentiels restent privés.",
+    "Copie tout en un clic ou enregistre un fichier .txt.",
+    "Les titres de page facultatifs facilitent la lecture des longs documents.",
+    "Vous indique clairement quand un PDF est un scan sans vrai texte."
+  ],
+  "examples": [
+    "Copiez les mots d'un rapport pour les coller dans un e-mail ou un document.",
+    "Enregistrez un article en fichier .txt pour le lire ou y faire des recherches.",
+    "Vérifiez rapidement si un PDF contient du vrai texte ou seulement des images de pages."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi n'a-t-il trouvé aucun texte ?",
+      "a": "Le PDF est probablement un scan ou une photo : ses mots sont donc des images. Cet outil ne lit que le vrai texte. La reconnaissance optique de caractères (OCR) est nécessaire pour les scans."
+    },
+    {
+      "q": "Conservera-t-il la mise en page ?",
+      "a": "Il garde l'ordre de lecture et les retours à la ligne, mais pas les colonnes, les tableaux ni la mise en forme. Le résultat est du texte brut."
+    },
+    {
+      "q": "Lit-il le texte à l'intérieur des images ?",
+      "a": "Non. Seul le texte enregistré comme texte dans le PDF est extrait."
+    },
+    {
+      "q": "Mon document est-il envoyé ?",
+      "a": "Non. Le PDF est lu dans votre navigateur et ne quitte jamais votre appareil."
+    },
+    {
+      "q": "Pourquoi certains mots semblent-ils bizarres ?",
+      "a": "Certains PDF stockent le texte de façon inhabituelle, ce qui peut donner des espaces manquantes ou des caractères étranges. Essayez de copier depuis le lecteur de PDF lui-même pour vérifier."
+    }
+  ]
+}

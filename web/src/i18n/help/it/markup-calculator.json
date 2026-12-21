@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Scegli che cosa sai: costo e ricarico, costo e prezzo, oppure prezzo e margine desiderato.",
+    "Inserisci i due numeri.",
+    "Leggi prezzo di vendita, costo, guadagno, ricarico e margine."
+  ],
+  "benefits": [
+    "Mostra ricarico e margine affiancati, così non li confondi mai.",
+    "Funziona in avanti e all'indietro.",
+    "Utile per fissare i prezzi in un negozio, per la rivendita e per i preventivi.",
+    "Gratuito e privato, in qualsiasi valuta."
+  ],
+  "examples": [
+    "Un costo di 50 con un ricarico del 40% dà un prezzo di vendita di 70, un guadagno di 20 e un margine del 28.57%.",
+    "Comprare a 80 e vendere a 100 significa un ricarico del 25% e un margine del 20%.",
+    "Per mantenere un margine del 30% su un prezzo di 100, il prodotto può costare al massimo 70."
+  ],
+  "faq": [
+    {
+      "q": "Qual è la differenza tra ricarico e margine?",
+      "a": "Il ricarico è il guadagno in percentuale del costo. Il margine è il guadagno in percentuale del prezzo di vendita. Con la stessa vendita il margine è più basso del ricarico: un ricarico del 25% corrisponde a un margine del 20%."
+    },
+    {
+      "q": "Come calcolo il prezzo di vendita partendo dal ricarico?",
+      "a": "Moltiplica il costo per uno più il ricarico. Per un costo di 50 e un ricarico del 40%, 50 × 1.4 = 70."
+    },
+    {
+      "q": "Quale devo usare per fissare i prezzi?",
+      "a": "Molti negozi usano il ricarico perché parte dal costo che conoscono. Il margine è ciò che resta di ogni vendita, quindi misura meglio quanta parte dell'incasso tieni."
+    },
+    {
+      "q": "Include tasse, commissioni o spedizione?",
+      "a": "No. Aggiungi questi costi al costo se vuoi che contino nel guadagno."
+    }
+  ]
+}

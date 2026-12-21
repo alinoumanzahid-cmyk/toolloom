@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez un fichier SVG, ou collez le code SVG.",
+    "Choisissez PNG, JPG ou WebP, le multiplicateur de taille et l'arrière-plan.",
+    "Vérifiez l'aperçu et la taille de sortie.",
+    "Appuyez sur Télécharger."
+  ],
+  "benefits": [
+    "Résultats nets de 1x à 4x la taille d'origine du SVG.",
+    "Conserve un arrière-plan transparent en PNG et en WebP.",
+    "Aperçu avant de télécharger.",
+    "Les scripts contenus dans un SVG ne s'exécutent jamais, et rien n'est envoyé."
+  ],
+  "examples": [
+    "Un SVG de 200 × 100 en 2x devient un PNG de 400 × 200.",
+    "Choisissez un arrière-plan blanc pour enregistrer un logo en JPG.",
+    "Collez du code copié depuis un outil de design et téléchargez-le en PNG pour un site qui n'accepte pas le SVG."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi convertir un SVG en PNG ?",
+      "a": "Certains sites, logiciels de messagerie et applications n'acceptent pas le SVG. Le PNG fonctionne presque partout."
+    },
+    {
+      "q": "Comment obtenir une image plus grande ?",
+      "a": "Le SVG est fait de formes : il peut être dessiné à n'importe quelle taille sans devenir flou. Choisissez 2x, 3x ou 4x pour obtenir plus de pixels."
+    },
+    {
+      "q": "L'arrière-plan sera-t-il transparent ?",
+      "a": "Pour le PNG et le WebP, oui par défaut. Le JPG ne peut pas être transparent : il utilise donc du blanc, sauf si vous choisissez du noir."
+    },
+    {
+      "q": "Pourquoi mon SVG paraît-il différent ou échoue-t-il ?",
+      "a": "Les SVG qui utilisent des polices installées sur votre ordinateur, ou qui chargent des images depuis d'autres sites, peuvent ne pas s'afficher pareil. Convertissez le texte en contours dans votre outil de design, et intégrez les images dans le SVG."
+    }
+  ]
+}

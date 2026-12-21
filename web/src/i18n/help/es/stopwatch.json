@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pulsa Iniciar para empezar a medir.",
+    "Pulsa Vuelta para registrar una vuelta sin detener el reloj.",
+    "Pulsa Detener para pausar y Reanudar para continuar desde el mismo tiempo.",
+    "Pulsa Restablecer para borrar el tiempo y las vueltas."
+  ],
+  "benefits": [
+    "Muestra las centésimas de segundo.",
+    "Tabla de vueltas con el tiempo de cada vuelta y el total acumulado.",
+    "Marca tus vueltas más rápida y más lenta.",
+    "Gratis, sin cuenta y sin nada que instalar."
+  ],
+  "examples": [
+    "Después de 1 minuto y 23.45 segundos muestra 01:23.45.",
+    "Vueltas a los 20 s, 45 s y 80 s dan tiempos de vuelta de 20, 25 y 35 segundos.",
+    "Pasada una hora muestra también las horas, por ejemplo 1:02:03.40."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tan preciso es?",
+      "a": "Usa el reloj de alta resolución del navegador y muestra centésimas de segundo. La pantalla se refresca un poco más despacio, pero el tiempo que se registra al pulsar un botón es exacto."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre una vuelta y el total?",
+      "a": "El tiempo de vuelta es lo que tardó esa vuelta. El total es el tiempo desde que empezaste."
+    },
+    {
+      "q": "¿Sigue corriendo en otra pestaña?",
+      "a": "Sí. Mide el tiempo real transcurrido, así que la lectura es correcta cuando vuelves a la pestaña."
+    },
+    {
+      "q": "¿Se guardan mis vueltas?",
+      "a": "No. Se quedan en la página hasta que la restablezcas o la cierres."
+    }
+  ]
+}

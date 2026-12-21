@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "Tanggal, waktu, dan zona",
+    "field.date": "Tanggal",
+    "field.time": "Waktu",
+    "field.timeZone": "Zona waktu",
+    "yourDevice": "{tz} (perangkat Anda)",
+    "useMine": "Pakai zona waktu saya",
+    "useNow": "Pakai waktu saat ini",
+    "error.invalid": "Masukkan tanggal dan waktu yang valid.",
+    "result.title": "Saat yang sama di seluruh dunia",
+    "col.city": "Kota",
+    "col.time": "Waktu",
+    "col.date": "Tanggal",
+    "col.offset": "Selisih",
+    "dayDiff": " ({diff} hari)"
+  }
+}

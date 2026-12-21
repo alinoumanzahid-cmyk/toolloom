@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "label": "Rimuovi spazi in più",
+    "yourText": "Il tuo testo",
+    "pasteHere": "Incolla qui il tuo testo…",
+    "result": "Risultato",
+    "resultHere": "Il risultato appare qui.",
+    "cleanUp": "Pulizia",
+    "collapse": "Sostituisci spazi e tabulazioni ripetuti con un solo spazio",
+    "trimLines": "Rimuovi gli spazi all'inizio e alla fine di ogni riga",
+    "fixSpecial": "Correggi gli spazi strani (non separabili e a larghezza zero)",
+    "limitBlank": "Riduci più righe vuote a una sola",
+    "note.one": "{n} carattere rimosso.",
+    "note.other": "{n} caratteri rimossi."
+  }
+}

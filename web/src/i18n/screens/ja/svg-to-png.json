@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "SVGからPNGへの変換",
+    "chooseFile": "SVGファイルを選択",
+    "pasteCode": "またはSVGコードを貼り付け",
+    "format": "形式",
+    "size": "サイズ",
+    "background": "背景",
+    "bg.transparent": "透明",
+    "bg.white": "白",
+    "bg.black": "黒",
+    "sizeInfo": "画像のサイズは{width} × {height}ピクセルになります（SVGは{svgWidth} × {svgHeight}）。",
+    "error.tooLarge": "サイズが大きすぎます。小さいサイズを選んでください。",
+    "error.fileTooBig": "{name}：5 MBを超えています。",
+    "error.drawFailed": "このSVGを描画できませんでした。コードが完全で正しいか確認してください。",
+    "error.notSvg": "SVGコードではないようです。<svgで始まっている必要があります。",
+    "preview": "プレビュー",
+    "previewAlt": "あなたのSVG",
+    "converting": "変換中…",
+    "downloadFormat": "{format}をダウンロード",
+    "privacy": "SVGはお使いのデバイス上で描画され、アップロードされません。SVG内のスクリプトは実行されません。（{size}）"
+  }
+}

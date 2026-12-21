@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "Sayıyı yazıya çevirici",
+    "style": "Stil",
+    "tab.number": "Sayı",
+    "tab.money": "Para (çek için)",
+    "field.number": "Sayı",
+    "field.amount": "Tutar",
+    "field.currency": "Para birimi",
+    "british": "İngiliz stili (\"one hundred and twenty\")",
+    "error.typeNumber": "Yazıyla görmek için bir sayı yazın.",
+    "error.digitsOnly": "Yalnızca rakam kullanın; isteğe bağlı eksi işareti ve ondalık ayırıcı olabilir.",
+    "error.limit": "Bu araç 999 katrilyona (18 basamak) kadar çalışır.",
+    "error.decimals15": "Ondalık ayırıcıdan sonra en fazla 15 basamak kullanın.",
+    "error.typeAmount": "Yazıyla görmek için bir tutar yazın.",
+    "error.amountFormat": "En fazla iki ondalık basamaklı rakamlar kullanın, eksi işareti olmasın."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Choisissez un PDF. De petites images de ses pages apparaissent.",
+    "Utilisez les flèches sous une page pour l'avancer ou la reculer. Utilisez la croix pour la supprimer.",
+    "Appuyez sur Inverser l'ordre pour retourner tout le document, ou sur Réinitialiser pour recommencer.",
+    "Appuyez sur Enregistrer le nouveau PDF."
+  ],
+  "benefits": [
+    "Les aperçus de pages facilitent la recherche de la bonne page.",
+    "Déplacez, supprimez et inversez au même endroit.",
+    "Le fichier d'origine n'est jamais modifié. Vous obtenez un nouveau PDF.",
+    "Tout se passe sur votre appareil."
+  ],
+  "examples": [
+    "Placez la dernière page au début pour en faire une couverture.",
+    "Inversez un document numérisé qui a été passé à l'envers.",
+    "Retirez une page blanche et échangez deux pages en une seule fois."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je réorganiser les pages sans envoyer mon PDF ?",
+      "a": "Oui. Les pages sont affichées et réorganisées dans votre navigateur, et le nouveau PDF est créé sur votre appareil."
+    },
+    {
+      "q": "Combien de pages peut-il gérer ?",
+      "a": "Les aperçus sont affichés pour les PDF jusqu'à 60 pages. Les fichiers plus longs fonctionnent quand même, mais les vignettes affichent des numéros de page au lieu d'images."
+    },
+    {
+      "q": "Puis-je aussi supprimer des pages ici ?",
+      "a": "Oui. Appuyez sur la croix sous une page. Pour retirer beaucoup de pages par numéro, le PDF Page Extractor est plus rapide."
+    },
+    {
+      "q": "La qualité changera-t-elle ?",
+      "a": "Non. Les pages sont copiées telles quelles : le texte reste net et sélectionnable."
+    },
+    {
+      "q": "Pourquoi mon PDF ne s'ouvre-t-il pas ?",
+      "a": "Il est peut-être endommagé ou protégé par mot de passe. Les fichiers protégés par mot de passe doivent d'abord être déverrouillés."
+    }
+  ]
+}

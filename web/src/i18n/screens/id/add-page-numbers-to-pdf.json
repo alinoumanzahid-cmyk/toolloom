@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "ariaLabel": "Tambah nomor halaman ke PDF",
+    "error.size": "Ukuran teks harus antara 6 dan 48.",
+    "error.first": "Nomor pertama harus bilangan bulat dari 0 sampai 99999.",
+    "error.startPage": "Mulai penomoran di halaman 1 sampai {pages}.",
+    "error.failed": "Nomor halaman tidak dapat ditambahkan.",
+    "pages.other": "{n} halaman",
+    "result.other": "{n} halaman diberi nomor.",
+    "sample.other": "{n} halaman akan diberi nomor. Yang pertama akan tertulis “{first}”.",
+    "sampleLast.other": "{n} halaman akan diberi nomor. Yang pertama akan tertulis “{first}”, halaman terakhir “{last}”.",
+    "numberStyle": "Gaya nomor",
+    "format.n": "1, 2, 3",
+    "format.page-n": "Halaman 1, Halaman 2",
+    "format.n-of-total": "1 dari 10, 2 dari 10",
+    "format.page-n-of-total": "Halaman 1 dari 10",
+    "position": "Posisi",
+    "position.bottom-center": "Bawah tengah",
+    "position.bottom-right": "Bawah kanan",
+    "position.bottom-left": "Bawah kiri",
+    "position.top-center": "Atas tengah",
+    "position.top-right": "Atas kanan",
+    "position.top-left": "Atas kiri",
+    "textSize": "Ukuran teks",
+    "firstNumber": "Nomor pertama",
+    "firstNumberHint": "biasanya 1",
+    "startOnPage": "Mulai di halaman",
+    "startOnPageHint": "lewati sampul dengan 2",
+    "working": "Memproses…",
+    "addAndDownload": "Tambah nomor dan unduh",
+    "chooseAnother": "Pilih PDF lain"
+  }
+}

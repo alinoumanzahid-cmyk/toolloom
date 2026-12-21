@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Scegli un PDF o trascinalo nella casella.",
+    "Attendi mentre ogni pagina viene letta. Il testo appare sotto.",
+    "Spunta la casella se vuoi un titolo Pagina prima di ogni pagina.",
+    "Premi Copia il testo oppure Scarica .txt."
+  ],
+  "benefits": [
+    "Funziona sul tuo dispositivo, quindi i documenti riservati restano privati.",
+    "Copia tutto con un clic o salva un file .txt.",
+    "I titoli di pagina facoltativi rendono più facili da seguire i documenti lunghi.",
+    "Ti dice chiaramente quando un PDF è una scansione senza testo vero."
+  ],
+  "examples": [
+    "Copia le parole di una relazione per incollarle in un'email o in un documento.",
+    "Salva un articolo come file .txt per leggerlo o cercarci dentro.",
+    "Controlla rapidamente se un PDF contiene testo vero o solo immagini di pagine."
+  ],
+  "faq": [
+    {
+      "q": "Perché non ha trovato testo?",
+      "a": "Probabilmente il PDF è una scansione o una foto, quindi le parole sono immagini. Questo strumento legge solo testo vero. Per le scansioni serve il riconoscimento ottico dei caratteri (OCR)."
+    },
+    {
+      "q": "Mantiene l'impaginazione?",
+      "a": "Mantiene l'ordine di lettura e gli a capo, ma non colonne, tabelle o formattazione. Il risultato è testo semplice."
+    },
+    {
+      "q": "Legge il testo dentro le immagini?",
+      "a": "No. Viene estratto solo il testo memorizzato nel PDF come testo."
+    },
+    {
+      "q": "Il mio documento viene caricato?",
+      "a": "No. Il PDF viene letto nel tuo browser e non lascia mai il tuo dispositivo."
+    },
+    {
+      "q": "Perché alcune parole sembrano strane?",
+      "a": "Alcuni PDF memorizzano il testo in modo insolito, e questo può dare spazi mancanti o caratteri strani. Come prova, prova a copiare dal lettore PDF stesso."
+    }
+  ]
+}

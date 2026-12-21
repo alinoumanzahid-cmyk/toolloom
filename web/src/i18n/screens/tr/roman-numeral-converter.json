@@ -1,0 +1,11 @@
+{
+  "strings": {
+    "roman.aria": "Roma rakamı çevirici",
+    "roman.field": "Sayı veya Roma rakamı",
+    "roman.toRoman": "Roma rakamıyla",
+    "roman.toNumber": "Sayı olarak",
+    "roman.error.empty": "1 ile 3999 arasında bir sayı veya XIV gibi bir Roma rakamı yazın.",
+    "roman.error.range": "Burada Roma rakamları 1 ile 3999 arasındadır.",
+    "roman.error.invalid": "Bu geçerli bir Roma rakamı değil. I, V, X, L, C, D ve M harflerini XIV gibi standart biçimde kullanın."
+  }
+}

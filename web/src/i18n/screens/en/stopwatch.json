@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "label": "Stopwatch",
+    "stop": "Stop",
+    "resume": "Resume",
+    "start": "Start",
+    "lap": "Lap",
+    "lapTime": "Lap time",
+    "total": "Total",
+    "fastest": "(fastest)",
+    "slowest": "(slowest)"
+  }
+}

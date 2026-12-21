@@ -1,0 +1,11 @@
+{
+  "strings": {
+    "roman.aria": "ローマ数字変換",
+    "roman.field": "数字またはローマ数字",
+    "roman.toRoman": "ローマ数字",
+    "roman.toNumber": "数字",
+    "roman.error.empty": "1～3999の数字、またはXIVのようなローマ数字を入力してください。",
+    "roman.error.range": "ここで扱えるローマ数字は1～3999です。",
+    "roman.error.invalid": "正しいローマ数字ではありません。I、V、X、L、C、D、Mを使い、XIVのような標準の形で入力してください。"
+  }
+}

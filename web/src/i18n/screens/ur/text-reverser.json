@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "ٹیکسٹ ریورسر",
+    "yourText": "آپ کا متن",
+    "pasteHere": "اپنا متن یہاں پیسٹ کریں…",
+    "result": "نتیجہ",
+    "resultHere": "نتیجہ یہاں نظر آئے گا۔",
+    "whatToReverse": "کیا الٹنا ہے",
+    "mode.characters": "کریکٹرز الٹیں",
+    "mode.words": "الفاظ کی ترتیب الٹیں",
+    "mode.letters": "ہر لفظ کے حروف الٹیں",
+    "mode.lines": "لائنوں کی ترتیب الٹیں"
+  }
+}

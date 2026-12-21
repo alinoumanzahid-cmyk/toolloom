@@ -1,0 +1,20 @@
+{
+ "strings": {
+  "yourInput": "Sua entrada",
+  "result": "Resultado",
+  "resultPlaceholder": "O resultado aparece aqui.",
+  "common.copy": "Copiar",
+  "common.copied": "Copiado",
+  "common.clear": "Limpar",
+  "url.label": "Codificador e decodificador de URL",
+  "url.placeholderEncode": "Digite ou cole um texto ou URL para codificar…",
+  "url.placeholderDecode": "Cole uma URL ou texto codificado para decodificar…",
+  "url.mode": "Modo",
+  "url.encode": "Codificar",
+  "url.decode": "Decodificar",
+  "url.scopeComponent": "Valor inteiro (também codifica / ? & = e #)",
+  "url.scopeFull": "URL completa (mantém / ? & = e # como estão)",
+  "options": "Opções",
+  "url.plus": "Tratar + como espaço (dados de formulário)"
+ }
+}

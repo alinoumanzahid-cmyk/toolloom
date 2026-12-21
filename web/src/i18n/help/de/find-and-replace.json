@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihren Text ein.",
+    "Geben Sie den gesuchten Text und den Ersatz ein.",
+    "Wählen Sie bei Bedarf Groß-/Kleinschreibung beachten, Nur ganze Wörter oder Regulärer Ausdruck.",
+    "Prüfen Sie die Anzahl der Ersetzungen und drücken Sie dann Kopieren."
+  ],
+  "benefits": [
+    "Zeigt, wie viele Treffer ersetzt wurden.",
+    "Optionen für Groß-/Kleinschreibung und ganze Wörter.",
+    "Reguläre Ausdrücke mit Gruppen im Stil von $1 für Fortgeschrittene.",
+    "Privat: Ihr Text verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "Ersetzen Sie colour durch color in einem ganzen Artikel.",
+    "Wandeln Sie Daten wie 2024-05-06 mit einem regulären Ausdruck in 06/05/2024 um."
+  ],
+  "faq": [
+    {
+      "q": "Was bewirkt Nur ganze Wörter?",
+      "a": "Es findet nur vollständige Wörter, die Suche nach cat ändert also concat nicht."
+    },
+    {
+      "q": "Kann ich reguläre Ausdrücke verwenden?",
+      "a": "Ja, aktivieren Sie Regulärer Ausdruck. Im Ersatztext können Sie $1, $2 für Gruppen, $& für den ganzen Treffer und $$ für ein Dollarzeichen verwenden. Ist die Option aus, wird Ihr Text genau abgeglichen, und ein $ ist einfach ein Dollarzeichen."
+    },
+    {
+      "q": "Was, wenn mein regulärer Ausdruck falsch ist?",
+      "a": "Sie sehen eine Meldung, und Ihr Text bleibt unverändert."
+    },
+    {
+      "q": "Kann es Zeilenumbrüche ersetzen?",
+      "a": "Ja, mit regulären Ausdrücken: Suchen Sie zum Beispiel \\n und ersetzen Sie es durch ein Leerzeichen."
+    },
+    {
+      "q": "Wird mein Text hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

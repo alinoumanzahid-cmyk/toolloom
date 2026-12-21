@@ -1,0 +1,12 @@
+{
+  "strings": {
+    "aria": "Renk çevirici",
+    "typeLabel": "Bir rengi istediğiniz biçimde yazın",
+    "pickLabel": "Veya bir tane seçin",
+    "placeholder": "#1E90FF, rgb(30, 144, 255) veya hsl(210, 100%, 56%)",
+    "pickerAria": "Renk seçici",
+    "empty": "Çevirmek için bir renk yazın.",
+    "error": "Bu renk anlaşılamadı. #1E90FF gibi bir HEX kodu, rgb(30, 144, 255) veya hsl(210, 100%, 56%) deneyin.",
+    "cmykNote": "Buradaki CMYK, ekrana dayalı basit bir tahmindir. Yazıcılar renk profilleri kullanır, bu yüzden basılı renkler farklı olabilir."
+  }
+}

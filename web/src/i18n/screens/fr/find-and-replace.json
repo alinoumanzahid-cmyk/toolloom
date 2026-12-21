@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "label": "Rechercher et remplacer",
+    "yourText": "Votre texte",
+    "pasteHere": "Collez votre texte ici…",
+    "result": "Résultat",
+    "resultHere": "Le résultat s'affiche ici.",
+    "find": "Rechercher",
+    "replaceWith": "Remplacer par",
+    "options": "Options",
+    "matchCase": "Respecter la casse",
+    "wholeWord": "Mots entiers uniquement",
+    "regex": "Expression régulière",
+    "note.one": "{n} remplacement effectué.",
+    "note.other": "{n} remplacements effectués.",
+    "error.tooLong": "Le texte est trop long. Utilisez 2 millions de caractères maximum.",
+    "error.badRegex": "Ce n'est pas une expression régulière valide."
+  }
+}

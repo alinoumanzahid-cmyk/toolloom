@@ -1,0 +1,11 @@
+{
+  "strings": {
+    "roman.aria": "Pengubah angka Romawi",
+    "roman.field": "Angka atau angka Romawi",
+    "roman.toRoman": "Dalam angka Romawi",
+    "roman.toNumber": "Sebagai angka",
+    "roman.error.empty": "Ketik angka dari 1 sampai 3999, atau angka Romawi seperti XIV.",
+    "roman.error.range": "Angka Romawi di sini berkisar dari 1 sampai 3999.",
+    "roman.error.invalid": "Itu bukan angka Romawi yang valid. Gunakan I, V, X, L, C, D, dan M dalam bentuk baku, seperti XIV."
+  }
+}

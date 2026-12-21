@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "이미지를 Base64로 변환",
+    "aria.outputFormat": "출력 형식",
+    "aria.base64For": "{name}의 Base64",
+    "format.uri": "Data URI",
+    "format.raw": "Base64만",
+    "format.img": "HTML img 태그",
+    "format.css": "CSS 배경",
+    "error.unreadable": "{name}: 파일을 읽을 수 없습니다.",
+    "error.copyBlocked": "브라우저에서 복사가 차단되었습니다. 텍스트를 선택해서 직접 복사하세요.",
+    "lengthNote": "{size} 이미지가 {length}자의 텍스트가 됩니다.",
+    "largeNote": "큰 이미지입니다. Base64는 파일 크기를 약 3분의 1 늘리므로 작은 아이콘이나 로고에 쓰는 것이 좋습니다.",
+    "clearAll": "모두 지우기"
+  }
+}

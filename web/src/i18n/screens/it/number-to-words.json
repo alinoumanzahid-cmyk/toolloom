@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "numberToWords.aria": "Convertitore da numero a lettere",
+    "style": "Stile",
+    "tab.number": "Numero",
+    "tab.money": "Denaro (per assegni)",
+    "field.number": "Numero",
+    "field.amount": "Importo",
+    "field.currency": "Valuta",
+    "british": "Stile britannico (\"one hundred and twenty\")",
+    "error.typeNumber": "Scrivi un numero per vederlo in lettere.",
+    "error.digitsOnly": "Usa solo cifre, con un segno meno e un punto decimale facoltativi.",
+    "error.limit": "Questo strumento arriva fino a 999 biliardi (18 cifre).",
+    "error.decimals15": "Usa al massimo 15 cifre dopo la virgola.",
+    "error.typeAmount": "Scrivi un importo per vederlo in lettere.",
+    "error.amountFormat": "Usa cifre con al massimo due decimali e senza segno meno."
+  }
+}

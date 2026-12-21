@@ -1,0 +1,20 @@
+{
+ "strings": {
+  "label": "Ordenador de texto",
+  "yourText": "Seu texto",
+  "pasteHere": "Cole seu texto aqui…",
+  "result": "Resultado",
+  "resultHere": "O resultado aparece aqui.",
+  "sortBy": "Ordenar por",
+  "sort.alpha": "Alfabética",
+  "sort.natural": "Natural (item2 antes de item10)",
+  "sort.number": "Número",
+  "sort.length": "Tamanho da linha",
+  "sort.random": "Embaralhar",
+  "shuffle": "Embaralhar de novo",
+  "options": "Opções",
+  "descending": "Decrescente (Z a A, maior primeiro)",
+  "matchCase": "Diferenciar maiúsculas de minúsculas",
+  "removeEmpty": "Remover linhas vazias"
+ }
+}

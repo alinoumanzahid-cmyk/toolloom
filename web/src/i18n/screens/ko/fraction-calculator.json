@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.enter": "숫자 또는 분수를 입력하세요.",
+    "error.zeroBottom": "분모는 0이 될 수 없습니다.",
+    "error.digits": "소수점 아래는 최대 9자리까지 입력할 수 있습니다.",
+    "error.divZero": "0으로 나눌 수 없습니다.",
+    "error.tooLarge": "숫자가 너무 커서 이 계산기로 계산할 수 없습니다.",
+    "error.first": "첫 번째 수: {error}",
+    "error.second": "두 번째 수: {error}",
+    "fractions.title": "분수 입력",
+    "answer.title": "답",
+    "first": "첫 번째 수",
+    "operation": "연산",
+    "second": "두 번째 수",
+    "hint": "3/4, 1 1/2 같은 대분수, 정수 또는 0.75 같은 소수를 입력하세요.",
+    "fraction": "분수",
+    "mixed": "대분수",
+    "decimal": "소수"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "Etkinliğiniz",
+    "eventName": "Etkinlik adı",
+    "optional": "isteğe bağlı",
+    "dateTime": "Tarih ve saat",
+    "error.invalid": "Lütfen geçerli bir tarih ve saat girin.",
+    "timeLeft": "Kalan süre",
+    "heading.untilNamed": "{name} etkinliğine kalan süre",
+    "heading.untilDefault": "Etkinliğinize kalan süre",
+    "heading.sinceNamed": "{name} etkinliğinden geçen süre",
+    "heading.sinceDefault": "Etkinliğinizden geçen süre",
+    "unit.days": "Gün",
+    "unit.hours": "Saat",
+    "unit.minutes": "Dakika",
+    "unit.seconds": "Saniye",
+    "note.timeZone": "Cihazınızın yerel saat diliminde.",
+    "empty": "Geri sayımı başlatmak için bir tarih ve saat seçin."
+  }
+}

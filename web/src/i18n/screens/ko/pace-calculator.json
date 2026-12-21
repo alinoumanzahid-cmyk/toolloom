@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "error.distance": "0보다 큰 거리를 입력하세요.",
+    "error.time": "0보다 큰 시간을 입력하세요.",
+    "error.max": "거리는 1,000 이하로 입력하세요.",
+    "race.5k": "5K",
+    "race.10k": "10K",
+    "race.half": "하프 마라톤",
+    "race.marathon": "마라톤",
+    "run.title": "러닝 기록",
+    "unit.aria": "거리 단위",
+    "unit.km": "킬로미터",
+    "unit.mi": "마일",
+    "distance": "거리 ({unit})",
+    "hours": "시간",
+    "minutes": "분",
+    "seconds": "초",
+    "quick.aria": "자주 쓰는 거리",
+    "pace.title": "페이스와 속도",
+    "perKm": "km당",
+    "perMile": "마일당 페이스",
+    "speed": "속도",
+    "speed.value": "{kmh} km/h ({mph} mph)",
+    "estimates": "다른 거리의 예상 기록",
+    "note": "예상 기록은 리겔 공식을 사용하며, 거리가 길어질수록 페이스가 조금 느려지는 것으로 계산합니다. 어디까지나 추정치이며, 더 긴 거리에 맞춰 훈련했다고 가정합니다."
+  }
+}

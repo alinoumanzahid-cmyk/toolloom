@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "PDFからテキストへ",
+    "progress": "{total}ページ中{page}ページ目を読み込み中…",
+    "error.unreadable": "PDFを読み込めませんでした。",
+    "error.copyBlocked": "コピーがブロックされました。テキストを選択して、手動でコピーしてください。",
+    "pages.other": "{n}ページ",
+    "empty": "テキストが見つかりませんでした。このPDFはスキャンや書類の写真で、文字が画像になっている可能性があります。このツールは画像の文字を読み取れません。",
+    "headings": "各ページの前に「ページ n」の見出しを追加する",
+    "extractedText": "抽出したテキスト",
+    "copyText": "テキストをコピー",
+    "downloadTxt": ".txtをダウンロード",
+    "chooseAnother": "別のPDFを選択"
+  }
+}

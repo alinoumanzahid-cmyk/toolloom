@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Neyi bildiğinizi seçin: maliyet ve kâr payı, maliyet ve fiyat ya da fiyat ve istediğiniz kâr marjı.",
+    "İki sayıyı girin.",
+    "Satış fiyatını, maliyeti, kârı, kâr payını ve kâr marjını okuyun."
+  ],
+  "benefits": [
+    "Kâr payı ile kâr marjını yan yana gösterir, böylece karıştırılmaz.",
+    "İleriye ve geriye doğru çalışır.",
+    "Mağaza fiyatlandırması, yeniden satış ve iş teklifleri için kullanışlıdır.",
+    "Ücretsiz ve gizli, her para biriminde çalışır."
+  ],
+  "examples": [
+    "50 maliyet ve %40 kâr payı, 70 satış fiyatı, 20 kâr ve %28,57 kâr marjı verir.",
+    "80’e alıp 100’e satmak %25 kâr payı ve %20 kâr marjıdır.",
+    "100 fiyatta %30 kâr marjını korumak için ürünün maliyeti en fazla 70 olabilir."
+  ],
+  "faq": [
+    {
+      "q": "Kâr payı ile kâr marjı arasındaki fark nedir?",
+      "a": "Kâr payı, kârın maliyete oranıdır. Kâr marjı ise kârın satış fiyatına oranıdır. Aynı satışta kâr marjı kâr payından düşüktür; yani %25 kâr payı yalnızca %20 kâr marjıdır."
+    },
+    {
+      "q": "Kâr payından satış fiyatını nasıl hesaplarım?",
+      "a": "Maliyeti bir artı kâr payı ile çarpın. 50 maliyet ve %40 kâr payı için 50 × 1,4 = 70."
+    },
+    {
+      "q": "Fiyat belirlerken hangisini kullanmalıyım?",
+      "a": "Birçok mağaza bildikleri maliyetten yola çıktığı için kâr payını kullanır. Kâr marjı her satıştan geriye kalandır; bu yüzden gelirinizin ne kadarını koruduğunuzu daha iyi gösterir."
+    },
+    {
+      "q": "Vergi, ücret veya kargo dahil mi?",
+      "a": "Hayır. Kârda hesaba katılmasını istiyorsanız bu giderleri maliyet rakamına ekleyin."
+    }
+  ]
+}

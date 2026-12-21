@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "テキストの反転",
+    "yourText": "テキスト",
+    "pasteHere": "ここにテキストを貼り付け…",
+    "result": "結果",
+    "resultHere": "ここに結果が表示されます。",
+    "whatToReverse": "反転する対象",
+    "mode.characters": "文字を反転",
+    "mode.words": "単語の順序を反転",
+    "mode.letters": "各単語の文字を反転",
+    "mode.lines": "行の順序を反転"
+  }
+}

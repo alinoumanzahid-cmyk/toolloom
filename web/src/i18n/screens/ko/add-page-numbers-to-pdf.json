@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "ariaLabel": "PDF에 페이지 번호 추가",
+    "error.size": "글자 크기는 6에서 48 사이여야 합니다.",
+    "error.first": "첫 번호는 0에서 99999 사이의 정수여야 합니다.",
+    "error.startPage": "번호 매기기를 시작할 페이지는 1에서 {pages} 사이여야 합니다.",
+    "error.failed": "페이지 번호를 추가할 수 없습니다.",
+    "pages.other": "{n}쪽",
+    "result.other": "{n}쪽에 번호를 매겼습니다.",
+    "sample.other": "{n}쪽에 번호가 매겨집니다. 첫 번호는 “{first}”입니다.",
+    "sampleLast.other": "{n}쪽에 번호가 매겨집니다. 첫 번호는 “{first}”, 마지막 페이지는 “{last}”입니다.",
+    "numberStyle": "번호 스타일",
+    "format.n": "1, 2, 3",
+    "format.page-n": "Page 1, Page 2",
+    "format.n-of-total": "1 of 10, 2 of 10",
+    "format.page-n-of-total": "Page 1 of 10",
+    "position": "위치",
+    "position.bottom-center": "하단 가운데",
+    "position.bottom-right": "하단 오른쪽",
+    "position.bottom-left": "하단 왼쪽",
+    "position.top-center": "상단 가운데",
+    "position.top-right": "상단 오른쪽",
+    "position.top-left": "상단 왼쪽",
+    "textSize": "글자 크기",
+    "firstNumber": "첫 번호",
+    "firstNumberHint": "보통 1",
+    "startOnPage": "시작 페이지",
+    "startOnPageHint": "표지를 건너뛰려면 2",
+    "working": "처리 중…",
+    "addAndDownload": "번호 추가 후 다운로드",
+    "chooseAnother": "다른 PDF 선택"
+  }
+}

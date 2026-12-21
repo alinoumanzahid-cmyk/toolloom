@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "label": "文本排序",
+    "yourText": "你的文本",
+    "pasteHere": "在这里粘贴文本…",
+    "result": "结果",
+    "resultHere": "结果会显示在这里。",
+    "sortBy": "排序方式",
+    "sort.alpha": "字母顺序",
+    "sort.natural": "自然排序（item2 排在 item10 前面）",
+    "sort.number": "数字",
+    "sort.length": "行长度",
+    "sort.random": "随机打乱",
+    "shuffle": "再次打乱",
+    "options": "选项",
+    "descending": "降序（Z 到 A，从大到小）",
+    "matchCase": "区分大小写",
+    "removeEmpty": "删除空行"
+  }
+}

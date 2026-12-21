@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "ariaLabel": "为 PDF 添加页码",
+    "error.size": "文字大小必须在 6 到 48 之间。",
+    "error.first": "起始数字必须是 0 到 99999 之间的整数。",
+    "error.startPage": "请从第 1 到第 {pages} 页中选择开始编号的页面。",
+    "error.failed": "无法添加页码。",
+    "pages.other": "{n} 页",
+    "result.other": "已为 {n} 页添加页码。",
+    "sample.other": "将为 {n} 页添加页码，第一页显示“{first}”。",
+    "sampleLast.other": "将为 {n} 页添加页码，第一页显示“{first}”，最后一页显示“{last}”。",
+    "numberStyle": "页码样式",
+    "format.n": "1、2、3",
+    "format.page-n": "第 1 页、第 2 页",
+    "format.n-of-total": "1/10、2/10",
+    "format.page-n-of-total": "第 1 页，共 10 页",
+    "position": "位置",
+    "position.bottom-center": "底部居中",
+    "position.bottom-right": "右下角",
+    "position.bottom-left": "左下角",
+    "position.top-center": "顶部居中",
+    "position.top-right": "右上角",
+    "position.top-left": "左上角",
+    "textSize": "文字大小",
+    "firstNumber": "起始数字",
+    "firstNumberHint": "通常为 1",
+    "startOnPage": "从第几页开始",
+    "startOnPageHint": "填 2 可跳过封面",
+    "working": "处理中…",
+    "addAndDownload": "添加页码并下载",
+    "chooseAnother": "选择其他 PDF"
+  }
+}

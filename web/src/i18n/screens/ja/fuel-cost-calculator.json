@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "距離は0より大きくしてください。",
+    "error.economy": "燃費は0より大きくしてください。",
+    "error.price": "燃料価格はマイナスにできません。",
+    "tripDetails": "移動の詳細",
+    "distance": "距離",
+    "distanceUnit": "距離の単位",
+    "unit.km": "キロメートル",
+    "unit.mi": "マイル",
+    "economy": "燃費",
+    "economyUnit": "燃費の単位",
+    "eff.l100": "100kmあたりのリットル数",
+    "eff.kml": "1リットルあたりのキロメートル数",
+    "eff.mpgus": "米ガロンあたりのマイル数",
+    "eff.mpguk": "英ガロンあたりのマイル数",
+    "price": "燃料価格",
+    "priceUnit": "価格の単位",
+    "priceUnit.l": "1リットルあたり",
+    "priceUnit.usgal": "米ガロンあたり",
+    "priceUnit.ukgal": "英ガロンあたり",
+    "tripCost": "移動のコスト",
+    "fuelNeeded": "必要な燃料",
+    "litres": "{n}リットル",
+    "totalCost": "合計金額",
+    "costPerKm": "1キロメートルあたりのコスト",
+    "costPerMile": "1マイルあたりのコスト",
+    "enterAll": "距離、燃費、燃料価格を入力してください。",
+    "note": "あくまで目安です。実際の燃料消費量は、速度、交通状況、積載量によって変わります。"
+  }
+}

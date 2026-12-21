@@ -1,0 +1,11 @@
+{
+  "strings": {
+    "roman.aria": "रोमन अंक कनवर्टर",
+    "roman.field": "संख्या या रोमन अंक",
+    "roman.toRoman": "रोमन अंकों में",
+    "roman.toNumber": "संख्या में",
+    "roman.error.empty": "1 से 3999 तक की संख्या या XIV जैसा रोमन अंक लिखें।",
+    "roman.error.range": "यहाँ रोमन अंक 1 से 3999 तक चलते हैं।",
+    "roman.error.invalid": "यह सही रोमन अंक नहीं है। मानक रूप में I, V, X, L, C, D और M इस्तेमाल करें, जैसे XIV।"
+  }
+}

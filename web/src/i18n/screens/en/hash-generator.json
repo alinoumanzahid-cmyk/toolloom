@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "Hash generator",
+    "ariaMode": "What to hash",
+    "tabText": "Text",
+    "tabFile": "File",
+    "textLabel": "Text to hash",
+    "fileLabel": "Choose a file",
+    "error.read": "This file could not be read.",
+    "error.tooBig": "{name}: larger than 500 MB.",
+    "compareLabel": "Compare with a hash you were given",
+    "comparePlaceholder": "Paste a hash to check it",
+    "matchYes": "It matches the {name} hash.",
+    "matchNo": "It does not match any of the hashes above.",
+    "privacy": "Hashing happens in your browser. Nothing you type or choose is uploaded."
+  }
+}

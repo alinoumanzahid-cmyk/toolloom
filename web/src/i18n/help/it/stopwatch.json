@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Premi Avvia per iniziare a cronometrare.",
+    "Premi Giro per registrare un giro senza fermare il tempo.",
+    "Premi Ferma per mettere in pausa, poi Riprendi per continuare dallo stesso tempo.",
+    "Premi Ripristina per azzerare il tempo e i giri."
+  ],
+  "benefits": [
+    "Mostra i centesimi di secondo.",
+    "Tabella dei giri con il tempo di ogni giro e il totale progressivo.",
+    "Segna i giri più veloci e più lenti.",
+    "Gratuito, senza account e senza nulla da installare."
+  ],
+  "examples": [
+    "Dopo 1 minuto e 23.45 secondi mostra 01:23.45.",
+    "Giri a 20 s, 45 s e 80 s danno tempi dei giri di 20, 25 e 35 secondi.",
+    "Oltre un'ora mostra anche le ore, per esempio 1:02:03.40."
+  ],
+  "faq": [
+    {
+      "q": "Quanto è preciso?",
+      "a": "Usa l'orologio ad alta risoluzione del browser e mostra i centesimi di secondo. L'aggiornamento dello schermo è un po' più lento, ma il tempo registrato quando premi un pulsante è esatto."
+    },
+    {
+      "q": "Qual è la differenza tra giro e totale?",
+      "a": "Il tempo del giro è quanto è durato quel giro. Il totale è il tempo trascorso da quando hai iniziato."
+    },
+    {
+      "q": "Continua a funzionare in un'altra scheda?",
+      "a": "Sì. Misura il tempo reale trascorso, quindi la lettura è corretta quando torni alla scheda."
+    },
+    {
+      "q": "I miei giri vengono salvati?",
+      "a": "No. Restano nella pagina finché non la ripristini o la chiudi."
+    }
+  ]
+}

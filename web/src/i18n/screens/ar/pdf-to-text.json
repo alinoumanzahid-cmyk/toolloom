@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "من PDF إلى نص",
+    "progress": "جارٍ قراءة الصفحة {page} من {total}…",
+    "error.unreadable": "تعذرت قراءة ملف PDF.",
+    "error.copyBlocked": "تم منع النسخ. حدّد النص وانسخه بنفسك.",
+    "pages.zero": "{n} صفحة",
+    "pages.one": "{n} صفحة",
+    "pages.two": "{n} صفحة",
+    "pages.few": "{n} صفحات",
+    "pages.many": "{n} صفحة",
+    "pages.other": "{n} صفحة",
+    "empty": "لم يُعثر على نص. غالبًا هذا الملف ممسوح ضوئيًا أو صورة لمستند، أي أن كلماته صور. لا تستطيع هذه الأداة قراءة صور النصوص.",
+    "headings": "إضافة عنوان “صفحة n” قبل كل صفحة",
+    "extractedText": "النص المستخرج",
+    "copyText": "نسخ النص",
+    "downloadTxt": "تنزيل .txt",
+    "chooseAnother": "اختيار ملف PDF آخر"
+  }
+}

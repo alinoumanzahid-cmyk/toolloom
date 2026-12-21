@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan file PDF Anda. Jumlah halaman ditampilkan.",
+    "Pilih apakah akan menyimpan atau menghapus halaman yang Anda ketik.",
+    "Ketik halamannya, misalnya 1, 3-5, 8. Nomor halaman dimulai dari 1.",
+    "Tekan Buat PDF lalu unduh."
+  ],
+  "benefits": [
+    "Ambil halaman ke PDF baru, dengan urutan yang Anda ketik, atau hapus halaman dan simpan sisanya.",
+    "Daftar halaman sederhana seperti 1, 3-5, 8 yang sesuai dengan yang Anda lihat di pembaca PDF.",
+    "Menjaga teks tetap tajam, karena halaman disalin apa adanya.",
+    "Privat: dokumen Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "Mengetik 2, 4-5 menyimpan halaman 2, 4, dan 5 sebagai PDF 3 halaman.",
+    "Mengetik 1 dengan Hapus halaman ini menghapus halaman sampul dan menyimpan sisanya."
+  ],
+  "faq": [
+    {
+      "q": "Apakah PDF saya diunggah?",
+      "a": "Tidak. Halaman diekstrak di browser Anda, jadi file Anda tetap di perangkat Anda."
+    },
+    {
+      "q": "Bagaimana cara menulis daftar halaman?",
+      "a": "Pisahkan halaman dengan koma dan pakai tanda hubung untuk rentang, misalnya 1, 3-5, 8. Nomor halaman dimulai dari 1. Halaman dipakai sesuai urutan yang Anda ketik."
+    },
+    {
+      "q": "Bisakah saya mengurutkan ulang halaman dengan alat ini?",
+      "a": "Bisa. Pada mode Simpan, 3, 1, 2 membuat PDF dengan halaman 3 lebih dulu, lalu halaman 1, lalu halaman 2."
+    },
+    {
+      "q": "Bisakah saya menghapus semua halaman?",
+      "a": "Tidak. PDF membutuhkan minimal satu halaman, jadi Anda akan melihat pesan jika daftar tersebut menghapus semua halaman."
+    },
+    {
+      "q": "Bagaimana dengan PDF yang dilindungi kata sandi?",
+      "a": "PDF tersebut tidak bisa diubah di sini. Hapus dulu kata sandinya di aplikasi yang Anda pakai untuk melindunginya."
+    },
+    {
+      "q": "Apakah bookmark, kolom formulir, dan tautan dipertahankan?",
+      "a": "Isi halaman, teks, dan gambar dipertahankan. Bookmark, kolom formulir, dan tautan ke halaman lain mungkin tidak ikut terbawa."
+    }
+  ]
+}

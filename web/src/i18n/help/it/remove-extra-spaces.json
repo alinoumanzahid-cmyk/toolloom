@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il tuo testo.",
+    "Spunta la pulizia che vuoi: spazi ripetuti, spazi a fine riga, spazi strani, righe vuote.",
+    "Leggi il testo pulito e il numero di caratteri rimossi.",
+    "Premi Copia."
+  ],
+  "benefits": [
+    "Trasforma serie di spazi e tabulazioni in un solo spazio.",
+    "Corregge gli spazi non separabili e a larghezza zero, che sembrano normali ma non lo sono.",
+    "Può ridurre più righe vuote a una sola.",
+    "Privato: il tuo testo non lascia mai il browser."
+  ],
+  "examples": [
+    "'Hello    world' diventa 'Hello world'.",
+    "Il testo copiato da una pagina web con spazi non separabili nascosti diventa testo normale."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa sono gli spazi strani?",
+      "a": "Caratteri come lo spazio non separabile sembrano uno spazio ma sono diversi. Sono comuni nel testo copiato da pagine web e programmi di scrittura e possono rovinare le ricerche. Questo strumento li trasforma in spazi normali e rimuove i caratteri a larghezza zero."
+    },
+    {
+      "q": "Rimuove gli a capo?",
+      "a": "No. Le righe restano come sono. Cambia solo spazi, tabulazioni e, se lo spunti, le serie di righe vuote. Per unire le righe usa il Formattatore di testo."
+    },
+    {
+      "q": "Cambia gli spazi dentro le parole?",
+      "a": "No. Un singolo spazio tra le parole non viene mai rimosso."
+    },
+    {
+      "q": "Le tabulazioni vengono contate?",
+      "a": "Sì. Due o più spazi o tabulazioni di fila diventano un solo spazio."
+    },
+    {
+      "q": "Il mio testo viene caricato?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

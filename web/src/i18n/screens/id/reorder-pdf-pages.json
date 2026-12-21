@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "Atur ulang halaman PDF",
+    "count": "{n} dari {count} halaman dipertahankan",
+    "reverse": "Balik urutan",
+    "pageAlt": "Halaman {p}",
+    "pageLabel": "Halaman {p}",
+    "moveEarlier": "Pindahkan halaman {p} lebih awal",
+    "moveLater": "Pindahkan halaman {p} lebih akhir",
+    "removePage": "Hapus halaman {p}",
+    "saving": "Menyimpan…",
+    "save": "Simpan PDF baru",
+    "chooseAnother": "Pilih PDF lain",
+    "error.saveFailed": "PDF tidak dapat disimpan.",
+    "result.other": "PDF dengan {n} halaman berhasil disimpan."
+  }
+}

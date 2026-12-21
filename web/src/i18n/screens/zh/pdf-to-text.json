@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 转文本",
+    "progress": "正在读取第 {page} 页，共 {total} 页…",
+    "error.unreadable": "无法读取该 PDF。",
+    "error.copyBlocked": "复制被阻止了。请选中文本后自行复制。",
+    "pages.other": "{n} 页",
+    "empty": "没有找到文本。这个 PDF 可能是扫描件或文档照片，其中的文字是图片，此工具无法识别图片中的文字。",
+    "headings": "在每页前添加“第 n 页”标题",
+    "extractedText": "提取的文本",
+    "copyText": "复制文本",
+    "downloadTxt": "下载 .txt",
+    "chooseAnother": "选择其他 PDF"
+  }
+}

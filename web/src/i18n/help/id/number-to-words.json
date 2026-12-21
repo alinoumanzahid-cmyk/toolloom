@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih Angka, atau Uang untuk jumlah pada cek.",
+    "Ketik angka atau jumlahnya. Tanda koma tidak masalah.",
+    "Untuk uang, pilih mata uangnya. Centang gaya Inggris jika Anda ingin kata and, seperti pada one hundred and twenty.",
+    "Tekan Salin untuk memakai katanya."
+  ],
+  "benefits": [
+    "Mendukung angka hingga 999 kuadriliun.",
+    "Mode cek dengan dolar, pound, atau euro beserta sen atau pence.",
+    "Penulisan gaya AS dan Inggris.",
+    "Gratis dan privat."
+  ],
+  "examples": [
+    "1234 menjadi one thousand two hundred thirty-four, dan dalam gaya Inggris one thousand two hundred and thirty-four.",
+    "1234.56 sebagai jumlah cek AS menjadi one thousand two hundred thirty-four dollars and fifty-six cents.",
+    "3.14 menjadi three point one four."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara menulis jumlah pada cek?",
+      "a": "Tulis jumlahnya dalam kata di baris panjang dan dalam angka di dalam kotak. Pakai mode Uang di sini untuk mendapatkan katanya, misalnya one hundred dollars and fifty cents."
+    },
+    {
+      "q": "Apa beda gaya AS dan Inggris?",
+      "a": "Bahasa Inggris Britania menambahkan and setelah ratusan, seperti one hundred and five. Bahasa Inggris AS biasanya menghilangkannya, seperti one hundred five."
+    },
+    {
+      "q": "Bagaimana desimal dibaca?",
+      "a": "Pada mode Angka, setiap digit setelah titik dibaca sendiri-sendiri, jadi 3.14 menjadi three point one four."
+    },
+    {
+      "q": "Seberapa besar angka yang bisa dipakai?",
+      "a": "Hingga 18 digit, yaitu 999 kuadriliun."
+    }
+  ]
+}

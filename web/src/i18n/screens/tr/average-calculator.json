@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "numbers.title": "Sayılarınız",
+    "numbers.label": "Sayılar, virgül, boşluk veya yeni satırla ayrılmış",
+    "results.title": "Sonuçlar",
+    "mean": "Ortalama",
+    "median": "Medyan",
+    "mode": "Mod",
+    "range": "Aralık (açıklık)",
+    "countSum": "Adet ve toplam",
+    "sdPop": "Standart sapma (anakütle)",
+    "sdSample": "Standart sapma (örneklem)",
+    "variance": "Varyans (anakütle / örneklem)",
+    "mode.none": "Yok (hiçbir sayı tekrar etmiyor)",
+    "sd.needTwo": "En az 2 sayı gerekir",
+    "range.fromTo": "{min} ile {max} arası",
+    "countSum.value": "{count} sayı, toplam {sum}",
+    "results.empty": "Sonuçları görmek için birkaç sayı girin.",
+    "error.empty": "Birkaç sayı yazın veya yapıştırın."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "文本反转",
+    "yourText": "你的文本",
+    "pasteHere": "在这里粘贴文本…",
+    "result": "结果",
+    "resultHere": "结果会显示在这里。",
+    "whatToReverse": "反转内容",
+    "mode.characters": "反转字符",
+    "mode.words": "反转单词顺序",
+    "mode.letters": "反转每个单词中的字母",
+    "mode.lines": "反转行的顺序"
+  }
+}

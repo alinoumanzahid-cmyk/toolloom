@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Cole ou digite seu texto.",
+  "Escolha o que inverter: caracteres, palavras, letras de cada palavra ou linhas.",
+  "Veja o resultado enquanto digita.",
+  "Toque em Copiar."
+ ],
+ "benefits": [
+  "Quatro formas de inverter: caracteres, palavras, letras das palavras e linhas.",
+  "Mantém acentos, emojis e bandeiras inteiros.",
+  "Atualiza enquanto você digita.",
+  "Privado: seu texto nunca sai do navegador."
+ ],
+ "examples": [
+  "'Olá Mundo' invertido por caracteres é 'odnuM álO'.",
+  "'Olá Mundo' invertido por palavras é 'Mundo Olá'."
+ ],
+ "faq": [
+  {
+   "q": "Qual é a diferença entre os modos?",
+   "a": "Caracteres inverte o texto todo. Palavras inverte a ordem das palavras. Letras de cada palavra mantém as palavras no lugar mas inverte cada uma. Linhas inverte a ordem das linhas."
+  },
+  {
+   "q": "Emojis e acentos quebram?",
+   "a": "Não. Cada caractere visível, inclusive letras acentuadas, emojis e bandeiras, é movido como uma peça só."
+  },
+  {
+   "q": "Ao inverter as palavras as quebras de linha são mantidas?",
+   "a": "Sim. Cada linha é invertida separadamente, e os espaços extras entre palavras são reduzidos a espaços simples."
+  },
+  {
+   "q": "Existe limite de tamanho?",
+   "a": "Não há limite fixo, mas textos muito longos podem ficar lentos em celulares mais antigos."
+  },
+  {
+   "q": "Meu texto é enviado?",
+   "a": "Não. Tudo acontece no seu navegador."
+  }
+ ]
+}

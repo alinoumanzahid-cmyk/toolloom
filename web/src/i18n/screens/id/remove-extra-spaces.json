@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "Hapus spasi berlebih",
+    "yourText": "Teks Anda",
+    "pasteHere": "Tempel teks Anda di sini…",
+    "result": "Hasil",
+    "resultHere": "Hasil muncul di sini.",
+    "cleanUp": "Pembersihan",
+    "collapse": "Ganti spasi dan tab berulang dengan satu spasi",
+    "trimLines": "Hapus spasi di awal dan akhir setiap baris",
+    "fixSpecial": "Perbaiki spasi aneh (no-break dan zero-width)",
+    "limitBlank": "Jadikan beberapa baris kosong menjadi satu",
+    "note.other": "{n} karakter dihapus."
+  }
+}

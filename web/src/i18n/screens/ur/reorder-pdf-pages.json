@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "PDF صفحات کی ترتیب بدلیں",
+    "count": "{count} میں سے {n} صفحات رکھے گئے",
+    "reverse": "ترتیب الٹ دیں",
+    "pageAlt": "صفحہ {p}",
+    "pageLabel": "صفحہ {p}",
+    "moveEarlier": "صفحہ {p} کو آگے لائیں",
+    "moveLater": "صفحہ {p} کو پیچھے لے جائیں",
+    "removePage": "صفحہ {p} ہٹائیں",
+    "saving": "محفوظ ہو رہی ہے…",
+    "save": "نئی PDF محفوظ کریں",
+    "chooseAnother": "دوسری PDF منتخب کریں",
+    "error.saveFailed": "PDF محفوظ نہیں ہو سکی۔",
+    "result.one": "{n} صفحے والی PDF محفوظ ہو گئی۔",
+    "result.other": "{n} صفحات والی PDF محفوظ ہو گئی۔"
+  }
+}

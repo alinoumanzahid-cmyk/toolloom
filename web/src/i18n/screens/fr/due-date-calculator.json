@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "yourDates": "Vos dates",
+    "lmp": "Premier jour de vos dernières règles",
+    "cycle": "Durée moyenne du cycle (jours)",
+    "cycleHint": "La plupart des cycles durent 28 jours. Si le vôtre est plus long ou plus court, saisissez-le pour une meilleure estimation.",
+    "result": "Résultat",
+    "estimatedDue": "Date prévue d'accouchement",
+    "youAreNow": "Vous en êtes à",
+    "weeksDays.one": "{weeks} semaines {n} jour",
+    "weeksDays.other": "{weeks} semaines {n} jours",
+    "trimester": "Trimestre",
+    "trimester.1": "Le premier trimestre",
+    "trimester.2": "Le deuxième trimestre",
+    "trimester.3": "Le troisième trimestre",
+    "daysToGo": "Jours restants",
+    "daysPast": "Jours après la date prévue",
+    "conception": "Conception estimée",
+    "note": "Seulement environ 5 % des bébés naissent à la date prévue. Un accouchement normal peut avoir lieu entre 37 et 42 semaines. Ceci est une estimation, pas un avis médical. Votre sage-femme ou votre médecin confirmera votre date, souvent avec une échographie.",
+    "prompt": "Choisissez le premier jour de vos dernières règles pour voir votre date prévue.",
+    "error.enterLmp": "Saisissez le premier jour de vos dernières règles.",
+    "error.cycle": "La durée du cycle doit être un nombre entier de 20 à 45 jours.",
+    "error.future": "La date de vos dernières règles ne peut pas être dans le futur.",
+    "error.old": "Cette date remonte à plus de 300 jours. Vérifiez l'année."
+  }
+}

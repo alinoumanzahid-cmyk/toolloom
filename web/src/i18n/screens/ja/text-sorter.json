@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "label": "テキストの並べ替え",
+    "yourText": "テキスト",
+    "pasteHere": "ここにテキストを貼り付け…",
+    "result": "結果",
+    "resultHere": "ここに結果が表示されます。",
+    "sortBy": "並べ替えの基準",
+    "sort.alpha": "アルファベット順",
+    "sort.natural": "自然順（item2をitem10より前に）",
+    "sort.number": "数値",
+    "sort.length": "行の長さ",
+    "sort.random": "ランダムにシャッフル",
+    "shuffle": "もう一度シャッフル",
+    "options": "オプション",
+    "descending": "降順（Z～A、大きい順）",
+    "matchCase": "大文字と小文字を区別する",
+    "removeEmpty": "空行を削除する"
+  }
+}

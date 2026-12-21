@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "PDF dosyanızı ekleyin. Sayfa sayısı gösterilir.",
+    "Yazdığınız sayfaları tutmak mı yoksa silmek mi istediğinizi seçin.",
+    "Sayfaları yazın, örneğin 1, 3-5, 8. Sayfa numaraları 1’den başlar.",
+    "PDF oluştur’a basın ve indirin."
+  ],
+  "benefits": [
+    "Sayfaları yazdığınız sırayla yeni bir PDF’e çıkarın veya sayfaları silip gerisini tutun.",
+    "PDF görüntüleyicinizde gördüğünüzle eşleşen 1, 3-5, 8 gibi basit sayfa listeleri.",
+    "Sayfalar olduğu gibi kopyalandığı için metin net kalır.",
+    "Gizli: belgeniz cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "2, 4-5 yazmak 2., 4. ve 5. sayfaları 3 sayfalık bir PDF olarak tutar.",
+    "Seçilen sayfaları sil modunda 1 yazmak kapak sayfasını kaldırır ve gerisini tutar."
+  ],
+  "faq": [
+    {
+      "q": "PDF’lerim yükleniyor mu?",
+      "a": "Hayır. Sayfalar tarayıcınızda çıkarılır, dolayısıyla dosyanız cihazınızda kalır."
+    },
+    {
+      "q": "Sayfa listesini nasıl yazarım?",
+      "a": "Sayfaları virgülle ayırın ve aralık için tire kullanın, örneğin 1, 3-5, 8. Sayfa numaraları 1’den başlar. Sayfalar yazdığınız sırayla kullanılır."
+    },
+    {
+      "q": "Bu araçla sayfaları yeniden sıralayabilir miyim?",
+      "a": "Evet. Tut modunda 3, 1, 2 yazmak önce 3., sonra 1., sonra 2. sayfanın olduğu bir PDF oluşturur."
+    },
+    {
+      "q": "Tüm sayfaları silebilir miyim?",
+      "a": "Hayır. Bir PDF’in en az bir sayfası olmalıdır; liste tüm sayfaları kaldırıyorsa bir mesaj görürsünüz."
+    },
+    {
+      "q": "Parola korumalı PDF’ler ne olur?",
+      "a": "Burada değiştirilemezler. Önce korumak için kullandığınız uygulamada parolayı kaldırın."
+    },
+    {
+      "q": "Yer imleri, form alanları ve bağlantılar korunur mu?",
+      "a": "Sayfa içeriği, metin ve görseller korunur. Yer imleri, form alanları ve diğer sayfalara bağlantılar aktarılmayabilir."
+    }
+  ]
+}

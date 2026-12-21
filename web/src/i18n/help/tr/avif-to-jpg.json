@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "AVIF görsellerinizi sayfaya sürükleyin veya AVIF görselleri seç’e basın.",
+    "JPG veya PNG’yi seçin. JPG için kaliteyi ayarlayabilirsiniz.",
+    "Her görsel cihazınızda çevrilirken bir an bekleyin.",
+    "Tek bir dosyayı veya hepsini ZIP olarak indirin."
+  ],
+  "benefits": [
+    "Cihazınızda çalışır, bu yüzden fotoğraflarınız gizli kalır.",
+    "Birçok görseli aynı anda çevirir.",
+    "Küçük dosyalar için JPG’yi, net grafikler için PNG’yi seçin.",
+    "Ücretsiz; kayıt yok, filigran yok."
+  ],
+  "examples": [
+    "90 KB’lık bir AVIF fotoğraf, her düzenleyicide veya uygulamada açılan bir JPG olur.",
+    "AVIF olarak kaydedilmiş bir ekran görüntüsü veya logo için PNG’yi seçin.",
+    "On AVIF görseli aynı anda çevirin ve tek bir ZIP olarak indirin."
+  ],
+  "faq": [
+    {
+      "q": "AVIF neden JPG’ye çevrilir?",
+      "a": "AVIF küçük dosyalar üretir, ancak bazı eski uygulamalar, yazıcılar ve web siteleri onu açamaz. JPG ve PNG neredeyse her yerde çalışır."
+    },
+    {
+      "q": "Kalite düşer mi?",
+      "a": "JPG kayıplı bir biçimdir, bu yüzden çok az ayrıntı kaybolur. %90 kalitede fark genellikle görülmez. PNG her pikseli korur ama daha büyük dosyalar üretir."
+    },
+    {
+      "q": "Tarayıcım neden görseli okuyamadığını söylüyor?",
+      "a": "Tarayıcınızın AVIF’i desteklemesi gerekir. Chrome, Edge, Firefox ve Safari’nin tüm güncel sürümleri destekler. Eski bir tarayıcıyı güncelleyip yeniden deneyin."
+    },
+    {
+      "q": "Dosya boyutu sınırı var mı?",
+      "a": "Her dosya en fazla 50 MB olabilir."
+    }
+  ]
+}

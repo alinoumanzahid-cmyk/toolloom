@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Geben Sie Ihre Zahlen ein oder fügen Sie sie ein, getrennt durch Kommas, Leerzeichen oder Zeilenumbrüche.",
+    "Lesen Sie sofort Mittelwert, Median, Modus und Spannweite ab.",
+    "Scrollen Sie nach unten für Standardabweichung und Varianz, jeweils für eine Grundgesamtheit und für eine Stichprobe."
+  ],
+  "benefits": [
+    "Zeigt alle gängigen Kennzahlen an einem Ort.",
+    "Nimmt aus einer Tabelle eingefügte Zahlen an, eine pro Zeile.",
+    "Liefert Standardabweichung für Grundgesamtheit und Stichprobe.",
+    "Verarbeitet bis zu 10.000 Zahlen und sendet sie nirgendwohin."
+  ],
+  "examples": [
+    "Für 12, 15, 15, 18, 22, 30 ist der Mittelwert 18,666667, der Median 16,5 und der Modus 15.",
+    "Die Zahlen 1, 2, 3, 4, 5 haben eine Spannweite von 4 und eine Stichproben-Standardabweichung von 1,581139.",
+    "Für 1, 1, 2, 2, 3 gibt es zwei Modi, 1 und 2."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Mittelwert, Median und Modus?",
+      "a": "Der Mittelwert ist die Summe geteilt durch die Anzahl der Zahlen. Der Median ist die mittlere Zahl, wenn sie sortiert sind. Der Modus ist die Zahl, die am häufigsten vorkommt."
+    },
+    {
+      "q": "Was, wenn sich keine Zahl wiederholt?",
+      "a": "Dann gibt es keinen Modus, und der Rechner sagt das. Kommen zwei oder mehr Zahlen gleich oft am häufigsten vor, werden alle angezeigt."
+    },
+    {
+      "q": "Welche Standardabweichung sollte ich verwenden?",
+      "a": "Nutzen Sie den Wert für die Grundgesamtheit, wenn Ihre Zahlen die ganze Gruppe sind, die Sie interessiert. Nutzen Sie den Stichprobenwert, wenn sie eine Stichprobe aus einer größeren Gruppe sind. Beim Stichprobenwert wird durch die Anzahl minus eins geteilt."
+    },
+    {
+      "q": "Wie wird der Median bei einer geraden Anzahl von Werten bestimmt?",
+      "a": "Er ist der Mittelwert der beiden mittleren Zahlen, sobald die Liste sortiert ist."
+    }
+  ]
+}

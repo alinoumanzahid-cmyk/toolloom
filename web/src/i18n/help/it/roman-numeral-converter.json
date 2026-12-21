@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Scrivi un numero da 1 a 3999 oppure un numero romano come XIV.",
+    "Il valore convertito appare subito sotto.",
+    "Premi Copia per usarlo."
+  ],
+  "benefits": [
+    "Converte nei due sensi senza dover scegliere una modalità.",
+    "Controlla che il numero romano sia scritto nella forma standard.",
+    "Parte con l'anno corrente come esempio.",
+    "Gratuito e privato."
+  ],
+  "examples": [
+    "2026 è MMXXVI.",
+    "MCMXCIV è 1994.",
+    "49 è XLIX, cioè 40 (XL) più 9 (IX)."
+  ],
+  "faq": [
+    {
+      "q": "Come funzionano i numeri romani?",
+      "a": "I vale 1, V vale 5, X vale 10, L vale 50, C vale 100, D vale 500 e M vale 1000. Un simbolo più piccolo davanti a uno più grande si sottrae, quindi IV è 4 e IX è 9."
+    },
+    {
+      "q": "Perché 4000 non è ammesso?",
+      "a": "Il sistema standard non ha un simbolo singolo oltre la M, quindi i numeri vanno da 1 a 3999."
+    },
+    {
+      "q": "Perché IIII o VX vengono rifiutati?",
+      "a": "La forma standard scrive 4 come IV, e V non può mai essere sottratto. Si accetta solo la forma standard perché il risultato sia univoco. Alcuni quadranti di orologio usano davvero IIII."
+    },
+    {
+      "q": "Esiste un numero romano per lo zero?",
+      "a": "No. I Romani non avevano un simbolo per lo zero."
+    }
+  ]
+}

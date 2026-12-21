@@ -1,0 +1,12 @@
+{
+ "strings": {
+  "aria": "Conversor de cores",
+  "typeLabel": "Digite uma cor em qualquer formato",
+  "pickLabel": "Ou escolha uma",
+  "placeholder": "#1E90FF, rgb(30, 144, 255) ou hsl(210, 100%, 56%)",
+  "pickerAria": "Seletor de cores",
+  "empty": "Digite uma cor para convertê-la.",
+  "error": "Não entendi essa cor. Tente um código HEX como #1E90FF, rgb(30, 144, 255) ou hsl(210, 100%, 56%).",
+  "cmykNote": "O CMYK aqui é uma estimativa simples baseada na tela. As impressoras usam perfis de cor, então as cores impressas podem ser diferentes."
+ }
+}

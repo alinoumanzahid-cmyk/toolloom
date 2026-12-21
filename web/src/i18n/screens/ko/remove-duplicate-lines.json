@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "중복 줄 제거",
+    "yourText": "입력 텍스트",
+    "pasteHere": "텍스트를 여기에 붙여넣으세요…",
+    "result": "결과",
+    "resultHere": "결과가 여기에 표시됩니다.",
+    "options": "옵션",
+    "ignoreCase": "대소문자 구분 안 함",
+    "trim": "줄 앞뒤 공백 무시",
+    "removeEmpty": "빈 줄 제거",
+    "note.other": "{n}줄을 제거하여 {kept}줄이 남았습니다."
+  }
+}

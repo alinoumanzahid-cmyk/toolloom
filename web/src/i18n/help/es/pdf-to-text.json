@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Elige un PDF o arrástralo al cuadro.",
+    "Espera mientras se lee cada página. El texto aparece debajo.",
+    "Marca la casilla si quieres un encabezado de Página antes de cada página.",
+    "Pulsa Copiar texto o Descargar .txt."
+  ],
+  "benefits": [
+    "Funciona en tu dispositivo, así que los documentos confidenciales siguen siendo privados.",
+    "Copia todo con un clic o guarda un archivo .txt.",
+    "Los encabezados de página opcionales facilitan seguir los documentos largos.",
+    "Te dice con claridad cuándo un PDF es un escaneo sin texto real."
+  ],
+  "examples": [
+    "Copia las palabras de un informe para pegarlas en un correo o en un documento.",
+    "Guarda un artículo como archivo .txt para leerlo o buscar en él.",
+    "Comprueba rápidamente si un PDF contiene texto real o solo imágenes de páginas."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué no encontró texto?",
+      "a": "Lo más probable es que el PDF sea un escaneo o una foto, así que sus palabras son imágenes. Esta herramienta solo lee texto real. Para los escaneos hace falta reconocimiento óptico de caracteres (OCR)."
+    },
+    {
+      "q": "¿Conservará el diseño?",
+      "a": "Conserva el orden de lectura y los saltos de línea, pero no las columnas, las tablas ni el formato. El resultado es texto sin formato."
+    },
+    {
+      "q": "¿Lee el texto dentro de imágenes?",
+      "a": "No. Solo se extrae el texto que está guardado en el PDF como texto."
+    },
+    {
+      "q": "¿Se sube mi documento?",
+      "a": "No. El PDF se lee dentro de tu navegador y nunca sale de tu dispositivo."
+    },
+    {
+      "q": "¿Por qué algunas palabras se ven raras?",
+      "a": "Algunos PDF guardan el texto de forma poco habitual, lo que puede producir espacios que faltan o caracteres extraños. Prueba a copiar desde el propio lector de PDF para comparar."
+    }
+  ]
+}

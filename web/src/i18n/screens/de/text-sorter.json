@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "label": "Text sortieren",
+    "yourText": "Ihr Text",
+    "pasteHere": "Text hier einfügen…",
+    "result": "Ergebnis",
+    "resultHere": "Das Ergebnis erscheint hier.",
+    "sortBy": "Sortieren nach",
+    "sort.alpha": "Alphabetisch",
+    "sort.natural": "Natürlich (item2 vor item10)",
+    "sort.number": "Zahl",
+    "sort.length": "Zeilenlänge",
+    "sort.random": "Zufällig mischen",
+    "shuffle": "Erneut mischen",
+    "options": "Optionen",
+    "descending": "Absteigend (Z bis A, größte zuerst)",
+    "matchCase": "Groß-/Kleinschreibung beachten",
+    "removeEmpty": "Leere Zeilen entfernen"
+  }
+}

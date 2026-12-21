@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Per leggere un timestamp, incollalo nella prima casella. Lo strumento riconosce secondi o millisecondi.",
+    "Guarda la data in UTC (ISO 8601), nel tuo fuso orario e come tempo relativo, per esempio 3 ore fa.",
+    "Per creare un timestamp, scegli data e ora e indica se sono in UTC o nel tuo fuso orario.",
+    "Copia il valore in secondi o millisecondi dal risultato."
+  ],
+  "benefits": [
+    "Riconosce da solo secondi e millisecondi.",
+    "Mostra UTC, ora locale e tempo relativo affiancati.",
+    "Mostra l'ora Unix attuale, aggiornata ogni secondo.",
+    "Funziona nel tuo browser, quindi nulla viene caricato."
+  ],
+  "examples": [
+    "1700000000 è il 14 novembre 2023, 22:13:20 UTC.",
+    "1700000000000 è lo stesso momento, in millisecondi.",
+    "0 è il 1 gennaio 1970, 00:00:00 UTC, l'inizio dell'ora Unix."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è un timestamp Unix?",
+      "a": "È il numero di secondi trascorsi dal 1 gennaio 1970 alle 00:00:00 UTC, detto epoca Unix. Dà un unico numero per un momento nel tempo, uguale in ogni luogo."
+    },
+    {
+      "q": "Come distinguo secondi e millisecondi?",
+      "a": "I timestamp attuali in secondi hanno 10 cifre e quelli in millisecondi 13. Questo strumento tratta i valori da 100 miliardi in su come millisecondi."
+    },
+    {
+      "q": "Un timestamp ha un fuso orario?",
+      "a": "No. Un timestamp è sempre in UTC. I fusi orari contano solo quando lo mostri come data, cosa che questo strumento fa per UTC e per il tuo fuso orario."
+    },
+    {
+      "q": "Gestisce le date precedenti al 1970?",
+      "a": "Sì. I timestamp negativi sono date precedenti all'epoca. Per esempio, -86400 è il 31 dicembre 1969."
+    },
+    {
+      "q": "Che cos'è il problema dell'anno 2038?",
+      "a": "I sistemi che conservano il timestamp in un numero a 32 bit con segno si esauriscono il 19 gennaio 2038. La maggior parte dei sistemi moderni usa 64 bit, che bastano per miliardi di anni."
+    }
+  ]
+}

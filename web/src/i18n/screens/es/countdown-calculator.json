@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "Tu evento",
+    "eventName": "Nombre del evento",
+    "optional": "opcional",
+    "dateTime": "Fecha y hora",
+    "error.invalid": "Introduce una fecha y una hora válidas.",
+    "timeLeft": "Tiempo restante",
+    "heading.untilNamed": "Tiempo hasta {name}",
+    "heading.untilDefault": "Tiempo hasta tu evento",
+    "heading.sinceNamed": "Tiempo desde {name}",
+    "heading.sinceDefault": "Tiempo desde tu evento",
+    "unit.days": "Días",
+    "unit.hours": "Horas",
+    "unit.minutes": "Minutos",
+    "unit.seconds": "Segundos",
+    "note.timeZone": "En la zona horaria local de tu dispositivo.",
+    "empty": "Elige una fecha y una hora para iniciar la cuenta regresiva."
+  }
+}

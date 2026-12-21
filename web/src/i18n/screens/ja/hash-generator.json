@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "ハッシュ生成",
+    "ariaMode": "ハッシュ化する対象",
+    "tabText": "テキスト",
+    "tabFile": "ファイル",
+    "textLabel": "ハッシュ化するテキスト",
+    "fileLabel": "ファイルを選択",
+    "error.read": "このファイルを読み込めませんでした。",
+    "error.tooBig": "{name}：500 MBを超えています。",
+    "compareLabel": "受け取ったハッシュと比較",
+    "comparePlaceholder": "確認したいハッシュを貼り付け",
+    "matchYes": "{name}のハッシュと一致しました。",
+    "matchNo": "上のどのハッシュとも一致しません。",
+    "privacy": "ハッシュ化はブラウザー内で行われます。入力した内容や選択したファイルはアップロードされません。"
+  }
+}

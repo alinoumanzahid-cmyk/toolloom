@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.enter": "Saisissez un nombre ou une fraction.",
+    "error.zeroBottom": "Le dénominateur d'une fraction ne peut pas être 0.",
+    "error.digits": "Utilisez au maximum 9 chiffres après la virgule.",
+    "error.divZero": "On ne peut pas diviser par zéro.",
+    "error.tooLarge": "Les nombres sont trop grands pour cette calculatrice.",
+    "error.first": "Premier nombre : {error}",
+    "error.second": "Deuxième nombre : {error}",
+    "fractions.title": "Vos fractions",
+    "answer.title": "Résultat",
+    "first": "Premier nombre",
+    "operation": "Opération",
+    "second": "Deuxième nombre",
+    "hint": "Écrivez 3/4, un nombre mixte comme 1 1/2, un nombre entier ou un décimal comme 0,75.",
+    "fraction": "Fraction",
+    "mixed": "Nombre mixte",
+    "decimal": "Décimal"
+  }
+}

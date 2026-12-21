@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pilih tanggal dan waktu yang ingin diubah.",
+    "Pilih zona waktunya, atau tekan tombol untuk memakai zona waktu Anda sendiri.",
+    "Lihat tabel untuk mengetahui waktu setempat di kota-kota di seluruh dunia.",
+    "Periksa kolom hari: kolom ini menunjukkan kapan tanggalnya adalah hari berikutnya atau sebelumnya."
+  ],
+  "benefits": [
+    "Mencakup kota-kota besar di setiap benua, dari Los Angeles sampai Auckland.",
+    "Menangani waktu musim panas (daylight saving time) dengan benar untuk tanggal yang Anda pilih, termasuk perubahan di minggu yang berbeda di AS, Eropa, dan Australia.",
+    "Menampilkan selisih tiap kota dari UTC dan menandai saat tanggal berganti.",
+    "Privat dan instan: memakai data zona waktu bawaan browser Anda, dan tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Pukul 9:00 di New York pada 15 Desember 2026 adalah pukul 19:00 di Karachi.",
+    "Pada bulan Juli, New York 5 jam di belakang London, tetapi pada awal Maret bisa hanya 4 jam, karena AS dan Inggris mengubah jam pada tanggal yang berbeda."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana waktu musim panas memengaruhi hasilnya?",
+      "a": "Kalkulator memakai aturan yang berlaku pada tanggal yang Anda pilih, jadi tanggal musim panas dan musim dingin untuk kota yang sama bisa memberi hasil berbeda."
+    },
+    {
+      "q": "Bagaimana dengan waktu yang tidak ada atau terjadi dua kali?",
+      "a": "Saat jam dimajukan, satu jam terlewat, dan saat jam dimundurkan, satu jam terulang. Untuk waktu seperti itu kalkulator memilih saat valid yang terdekat, jadi periksa kembali waktu penting di sekitar pergantian jam."
+    },
+    {
+      "q": "Apa arti UTC?",
+      "a": "UTC adalah Coordinated Universal Time, acuan global yang dipakai untuk mengukur zona waktu. UTC+5 berarti lima jam lebih cepat dari UTC."
+    },
+    {
+      "q": "Bisakah saya memakai zona waktu saya sendiri?",
+      "a": "Bisa. Tekan tombolnya untuk memakai zona waktu yang diatur di perangkat Anda."
+    },
+    {
+      "q": "Kota apa saja yang disertakan?",
+      "a": "Pilihan kota-kota besar yang mencakup sebagian besar zona waktu dunia. Jika kota Anda tidak ada, pilih kota di zona waktu yang sama."
+    },
+    {
+      "q": "Apakah data saya disimpan?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

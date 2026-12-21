@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Sayı’yı veya çek tutarı için Para’yı seçin.",
+    "Sayıyı veya tutarı yazın. Virgüller sorun değil.",
+    "Para için para birimini seçin. one hundred and twenty gibi “and” sözcüğünü istiyorsanız İngiliz stilini işaretleyin.",
+    "Yazıyı kullanmak için Kopyala’ya basın."
+  ],
+  "benefits": [
+    "999 katrilyona kadar sayıları işler.",
+    "Dolar, sterlin veya avro ile cent ya da peni içeren çek modu vardır.",
+    "ABD ve İngiliz yazımı sunar.",
+    "Ücretsiz ve gizli."
+  ],
+  "examples": [
+    "1234, “one thousand two hundred thirty-four” olur; İngiliz stilinde “one thousand two hundred and thirty-four”.",
+    "1234.56 bir ABD çek tutarı olarak “one thousand two hundred thirty-four dollars and fifty-six cents” olur.",
+    "3.14, “three point one four” olur."
+  ],
+  "faq": [
+    {
+      "q": "Çeke tutarı nasıl yazarım?",
+      "a": "Tutarı uzun satıra yazıyla, kutuya rakamla yazın. Yazıyı almak için burada Para modunu kullanın; örneğin “one hundred dollars and fifty cents”. Not: araç çıktıyı İngilizce üretir."
+    },
+    {
+      "q": "ABD ve İngiliz stili arasındaki fark nedir?",
+      "a": "İngiliz İngilizcesi yüzlerden sonra “and” ekler: one hundred and five. ABD İngilizcesi genellikle bunu atar: one hundred five."
+    },
+    {
+      "q": "Ondalıklar nasıl okunur?",
+      "a": "Sayı modunda noktadan sonraki her rakam ayrı okunur; yani 3.14, “three point one four” olur."
+    },
+    {
+      "q": "Ne kadar büyük bir sayı kullanabilirim?",
+      "a": "18 basamağa kadar; bu, 999 katrilyondur."
+    }
+  ]
+}

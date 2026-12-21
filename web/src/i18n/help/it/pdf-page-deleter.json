@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi il tuo PDF.",
+    "Scrivi le pagine da eliminare, per esempio 1, 3-5.",
+    "Controlla il riepilogo delle pagine che resteranno.",
+    "Premi Crea PDF per scaricare il file più corto."
+  ],
+  "benefits": [
+    "Rimuovi pagine bianche, copertine o pagine con dati privati.",
+    "Mostra esattamente quali pagine resteranno prima di scaricare.",
+    "Ti impedisce di eliminare tutte le pagine.",
+    "Privato: il tuo PDF non lascia mai il dispositivo."
+  ],
+  "examples": [
+    "Elimina la pagina 1 di una relazione di 10 pagine per togliere la copertina e tenere le pagine da 2 a 10.",
+    "Scrivi 2, 5-7 per rimuovere quattro pagine e tenere il resto in ordine."
+  ],
+  "faq": [
+    {
+      "q": "Posso riavere le pagine eliminate?",
+      "a": "Il tuo file originale non viene mai modificato, quindi ce l'hai ancora. Il nuovo PDF è un download separato."
+    },
+    {
+      "q": "Posso scrivere degli intervalli?",
+      "a": "Sì. Usa virgole e trattini, come 1, 3-5, 9."
+    },
+    {
+      "q": "Il testo delle pagine eliminate sparisce davvero?",
+      "a": "Sì. Nel nuovo PDF vengono copiate solo le pagine che restano."
+    },
+    {
+      "q": "Mantiene link e segnalibri?",
+      "a": "Il contenuto delle pagine e i link visibili nelle pagine rimaste vengono mantenuti. I segnalibri (l'indice) non vengono copiati."
+    },
+    {
+      "q": "Il mio PDF viene caricato?",
+      "a": "No. Viene modificato nel tuo browser e non viene mai inviato a un server."
+    },
+    {
+      "q": "E i PDF protetti da password?",
+      "a": "Qui non si possono modificare. Prima rimuovi la password."
+    }
+  ]
+}

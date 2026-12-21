@@ -1,0 +1,39 @@
+{
+  "howTo": [
+    "Bir veya daha fazla görsel ekleyin.",
+    "Çıktı biçimini seçin: Data URI, yalnızca Base64, HTML img etiketi veya CSS arka planı.",
+    "Kopyala’ya basın ve kodunuza yapıştırın."
+  ],
+  "benefits": [
+    "HTML ve CSS dahil, yapıştırmaya hazır dört biçim.",
+    "Sonucun kaç karakter olacağını gösterir.",
+    "Bir görsel gömmek için çok büyükse sizi uyarır.",
+    "Gizli: görseliniz cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "Küçük bir logo.png, bir e-posta şablonuna yapıştırabileceğiniz bir data:image/png;base64,... metni olur.",
+    "CSS arka planı seçeneğiyle küçük bir simgeyi doğrudan CSS’e gömün."
+  ],
+  "faq": [
+    {
+      "q": "Base64 nedir?",
+      "a": "Bir görsel gibi ikili verileri, HTML, CSS veya JSON gibi metinlerin içinde durabilsin diye yalnızca sıradan harfler, rakamlar ve birkaç sembolle yazmanın bir yoludur."
+    },
+    {
+      "q": "Data URI nedir?",
+      "a": "Dosyanın kendisini taşıyan bir web adresidir. data:image/png;base64, ile başlar, ardından Base64 metni gelir ve bir görselin src değeri olarak çalışır."
+    },
+    {
+      "q": "Metin neden dosyadan uzun?",
+      "a": "Base64 veriyi yaklaşık %33 büyütür. Simgeler gibi küçük görseller için en iyisidir. Büyük görseller normal dosya olarak daha iyidir."
+    },
+    {
+      "q": "Hangi görsel türleri çalışır?",
+      "a": "JPG, PNG ve WebP; her biri en fazla 50 MB."
+    },
+    {
+      "q": "Görselim yükleniyor mu?",
+      "a": "Hayır. Tarayıcınızda çevrilir ve bir sunucuya gönderilmez."
+    }
+  ]
+}

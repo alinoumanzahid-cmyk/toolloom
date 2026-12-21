@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "The starting value must be more than 0.",
+    "error.end": "The ending value cannot be negative.",
+    "error.years": "The number of years must be more than 0.",
+    "error.all": "Enter all three numbers.",
+    "investment.title": "Your investment",
+    "startValue": "Starting value",
+    "endValue": "Ending value",
+    "years": "Number of years",
+    "growth.title": "Growth rate",
+    "rate.title": "Compound annual growth rate",
+    "totalGrowth": "Total growth",
+    "gain": "Gain",
+    "check": "Check: start grown at that rate",
+    "empty": "Enter your numbers.",
+    "note": "CAGR is the steady yearly rate that would take you from the start to the end value. Real returns go up and down. It does not predict the future."
+  }
+}

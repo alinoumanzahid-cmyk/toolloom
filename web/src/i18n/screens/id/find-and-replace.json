@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "label": "Cari dan ganti",
+    "yourText": "Teks Anda",
+    "pasteHere": "Tempel teks Anda di sini…",
+    "result": "Hasil",
+    "resultHere": "Hasil muncul di sini.",
+    "find": "Cari",
+    "replaceWith": "Ganti dengan",
+    "options": "Opsi",
+    "matchCase": "Peka huruf besar/kecil",
+    "wholeWord": "Hanya kata utuh",
+    "regex": "Ekspresi reguler (regex)",
+    "note.other": "{n} penggantian dilakukan.",
+    "error.tooLong": "Teks terlalu panjang. Gunakan maksimal 2 juta karakter.",
+    "error.badRegex": "Ini bukan ekspresi reguler yang valid."
+  }
+}

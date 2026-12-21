@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "Generator hash",
+    "ariaMode": "Yang akan di-hash",
+    "tabText": "Teks",
+    "tabFile": "File",
+    "textLabel": "Teks yang akan di-hash",
+    "fileLabel": "Pilih file",
+    "error.read": "File ini tidak dapat dibaca.",
+    "error.tooBig": "{name}: lebih besar dari 500 MB.",
+    "compareLabel": "Bandingkan dengan hash yang Anda terima",
+    "comparePlaceholder": "Tempel hash untuk dicek",
+    "matchYes": "Cocok dengan hash {name}.",
+    "matchNo": "Tidak cocok dengan hash mana pun di atas.",
+    "privacy": "Proses hash berjalan di browser Anda. Teks atau file yang Anda pilih tidak diunggah."
+  }
+}

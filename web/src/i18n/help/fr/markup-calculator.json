@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Choisissez ce que vous savez : coût et majoration, coût et prix, ou prix et marge souhaitée.",
+    "Saisissez les deux nombres.",
+    "Lisez le prix de vente, le coût, le bénéfice, la majoration et la marge."
+  ],
+  "benefits": [
+    "Affiche majoration et marge côte à côte pour ne jamais les confondre.",
+    "Fonctionne dans les deux sens.",
+    "Utile pour fixer les prix d'une boutique, revendre ou établir un devis.",
+    "Gratuit et privé, dans n'importe quelle devise."
+  ],
+  "examples": [
+    "Un coût de 50 avec une majoration de 40 % donne un prix de vente de 70, un bénéfice de 20 et une marge de 28,57 %.",
+    "Acheter à 80 et vendre à 100 correspond à une majoration de 25 % et une marge de 20 %.",
+    "Pour garder une marge de 30 % sur un prix de 100, le produit peut coûter au maximum 70."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre majoration et marge ?",
+      "a": "La majoration est le bénéfice en pourcentage du coût. La marge est le bénéfice en pourcentage du prix de vente. Pour une même vente, la marge est plus faible que la majoration : une majoration de 25 % ne représente qu'une marge de 20 %."
+    },
+    {
+      "q": "Comment calculer un prix de vente à partir de la majoration ?",
+      "a": "Multipliez le coût par un plus la majoration. Pour un coût de 50 et une majoration de 40 %, 50 × 1,4 = 70."
+    },
+    {
+      "q": "Lequel utiliser pour fixer les prix ?",
+      "a": "Beaucoup de commerces parlent en majoration, car elle part du coût qu'ils connaissent. La marge est ce qui reste de chaque vente : c'est donc la meilleure mesure de la part de vos recettes que vous gardez."
+    },
+    {
+      "q": "Les taxes, les frais ou la livraison sont-ils inclus ?",
+      "a": "Non. Ajoutez ces coûts au chiffre du coût si vous voulez qu'ils soient pris en compte dans le bénéfice."
+    }
+  ]
+}

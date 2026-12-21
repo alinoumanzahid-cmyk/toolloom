@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "İsterseniz etkinliğe bir ad yazın; örneğin bir gezi veya son teslim tarihi.",
+    "Geri saydığınız tarihi ve saati seçin.",
+    "Gün, saat, dakika ve saniyenin canlı olarak geri saymasını izleyin.",
+    "An geçtikten sonra aynı rakamlar bunun ne kadar önce olduğunu gösterir."
+  ],
+  "benefits": [
+    "Saniyesine kadar canlıdır; sayfayı açık bırakıp akışını izleyebilirsiniz.",
+    "Tatiller, doğum günleri, sınavlar, lansmanlar ve son teslim tarihleri için çalışır; geçmiş tarihlerden ileri doğru da sayar.",
+    "Cihazınızın saatini ve saat dilimini kullanır; yani tarih ve saat sizin yerel saatinizdir.",
+    "Gizli ve anlık: yazdığınız hiçbir şey tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "15 Aralık’ta, aynı saatte 25 Aralık’a tam 10 gün vardır.",
+    "Geçmişteki bir tarihe geri sayım, bunun ne kadar önce olduğunu gösterir; örneğin 3 gün, 2 saat."
+  ],
+  "faq": [
+    {
+      "q": "Geri sayım hangi saat dilimini kullanır?",
+      "a": "Cihazınızın yerel saat dilimini. Seçtiğiniz tarih ve saat yerel saatiniz olarak okunur ve geri sayım cihazınızın saatini izler."
+    },
+    {
+      "q": "Sayfa kapalıyken de geri sayar mı?",
+      "a": "Sayfa açıkken geri sayım her saniye saatten hesaplanır. Geri döndüğünüzde kalan doğru süreyi hemen gösterir, ancak hiçbir şey kaydedilmediği için tarihi yeniden seçmeniz gerekir."
+    },
+    {
+      "q": "Süre dolunca ne olur?",
+      "a": "Sayılar sıfırda durur, ardından o anın ne kadar önce olduğunu saymaya başlar."
+    },
+    {
+      "q": "Kalan gün sayısı başka bir hesaplayıcıdan neden bir gün farklı olabilir?",
+      "a": "Bu araç, şu andan itibaren tam 24 saatlik dönemleri sayar. Takvim günlerini sayan hesaplayıcılar bugünü de dahil edebilir."
+    },
+    {
+      "q": "Yıllar sonraki bir tarihe geri sayabilir miyim?",
+      "a": "Evet. Her tarih ve saat çalışır. Gün sayısı sadece büyür."
+    },
+    {
+      "q": "Verilerim saklanıyor mu?",
+      "a": "Hayır. Hiçbir şey kaydedilmez veya bir yere gönderilmez."
+    }
+  ]
+}

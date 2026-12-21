@@ -1,0 +1,11 @@
+{
+  "strings": {
+    "roman.aria": "罗马数字转换器",
+    "roman.field": "数字或罗马数字",
+    "roman.toRoman": "罗马数字",
+    "roman.toNumber": "阿拉伯数字",
+    "roman.error.empty": "请输入 1 到 3999 的数字，或类似 XIV 的罗马数字。",
+    "roman.error.range": "这里的罗马数字范围是 1 到 3999。",
+    "roman.error.invalid": "这不是有效的罗马数字。请按标准写法使用 I、V、X、L、C、D 和 M，例如 XIV。"
+  }
+}

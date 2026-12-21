@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Hapus baris duplikat",
+    "yourText": "Teks Anda",
+    "pasteHere": "Tempel teks Anda di sini…",
+    "result": "Hasil",
+    "resultHere": "Hasil muncul di sini.",
+    "options": "Opsi",
+    "ignoreCase": "Abaikan huruf besar dan kecil",
+    "trim": "Abaikan spasi di awal dan akhir baris",
+    "removeEmpty": "Hapus baris kosong",
+    "note.other": "{n} baris dihapus, tersisa {kept}."
+  }
+}

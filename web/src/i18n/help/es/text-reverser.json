@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega o escribe tu texto.",
+    "Elige qué invertir: caracteres, palabras, letras de cada palabra o líneas.",
+    "Lee el resultado mientras escribes.",
+    "Pulsa Copiar."
+  ],
+  "benefits": [
+    "Cuatro formas de invertir: caracteres, palabras, letras de las palabras y líneas.",
+    "Mantiene acentos, emoji y banderas en una sola pieza.",
+    "Se actualiza mientras escribes.",
+    "Privado: tu texto nunca sale de tu navegador."
+  ],
+  "examples": [
+    "'Hola Mundo' invertido por caracteres es 'odnuM aloH'.",
+    "'Hola Mundo' invertido por palabras es 'Mundo Hola'."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre los modos?",
+      "a": "Caracteres invierte todo el texto. Palabras invierte el orden de las palabras. Letras de cada palabra deja las palabras en su sitio pero invierte cada una. Líneas invierte el orden de las líneas."
+    },
+    {
+      "q": "¿Se estropearán los emoji y los acentos?",
+      "a": "No. Cada carácter visible, incluidas las letras con acento, los emoji y las banderas, se mueve como una sola pieza."
+    },
+    {
+      "q": "¿Al invertir palabras se conservan mis saltos de línea?",
+      "a": "Sí. Cada línea se invierte por separado, y los espacios extra entre palabras se reducen a un solo espacio."
+    },
+    {
+      "q": "¿Hay un límite de longitud?",
+      "a": "No hay un límite fijo, pero un texto muy largo puede ir lento en teléfonos antiguos."
+    },
+    {
+      "q": "¿Se sube mi texto?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

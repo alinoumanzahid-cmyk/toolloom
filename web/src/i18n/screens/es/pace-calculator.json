@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "error.distance": "Introduce una distancia mayor que 0.",
+    "error.time": "Introduce un tiempo mayor que 0.",
+    "error.max": "Introduce una distancia de 1,000 o menos.",
+    "race.5k": "5K",
+    "race.10k": "10K",
+    "race.half": "Media maratón",
+    "race.marathon": "Maratón",
+    "run.title": "Tu carrera",
+    "unit.aria": "Unidad de distancia",
+    "unit.km": "Kilómetros",
+    "unit.mi": "Millas",
+    "distance": "Distancia ({unit})",
+    "hours": "Horas",
+    "minutes": "Minutos",
+    "seconds": "Segundos",
+    "quick.aria": "Distancias rápidas",
+    "pace.title": "Ritmo y velocidad",
+    "perKm": "por km",
+    "perMile": "Ritmo por milla",
+    "speed": "Velocidad",
+    "speed.value": "{kmh} km/h ({mph} mph)",
+    "estimates": "Tiempos estimados en otras distancias",
+    "note": "Las predicciones usan la fórmula de Riegel, que reduce un poco tu ritmo a medida que aumenta la distancia. Son estimaciones y suponen que te entrenas para la distancia más larga."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Son adet döneminizin ilk gününü seçin.",
+    "Ortalama döngü uzunluğunuzu girin. Emin değilseniz 28’de bırakın.",
+    "Tahmini doğum tarihinizi, kaç haftalık ve günlük hamile olduğunuzu ve kalan günleri okuyun.",
+    "Tarihinizi ebeniz veya doktorunuzla doğrulayın; ultrasondan sonra düzeltebilirler."
+  ],
+  "benefits": [
+    "Tarihi 28 günden uzun veya kısa döngülere göre ayarlar.",
+    "Hafta ve gün, trimester ve kalan günleri gösterir.",
+    "Tahmini gebe kalma tarihini de hesaplar.",
+    "Tarihleriniz asla saklanmaz veya bir yere gönderilmez."
+  ],
+  "examples": [
+    "1 Ocak 2026’da başlayan son adet dönemi ve 28 günlük döngü, 8 Ekim 2026 doğum tarihini verir.",
+    "Aynı başlangıç tarihi ve 32 günlük döngü, dört gün sonrasını, 12 Ekim 2026’yı verir.",
+    "Bu başlangıç tarihinden altı hafta sonra 6 haftalık 0 günlük hamilesiniz ve ilk trimesterdesiniz."
+  ],
+  "faq": [
+    {
+      "q": "Doğum tarihi nasıl hesaplanır?",
+      "a": "Naegele kuralı kullanılır: son adet döneminizin ilk gününden 280 gün (40 hafta) sonrası; döngünüz 28 günden kısa veya uzunsa daha erkene ya da daha geçe kaydırılır."
+    },
+    {
+      "q": "Ne kadar doğru?",
+      "a": "Bu bir tahmindir. Bebeklerin yalnızca yaklaşık %5’i tahmini doğum tarihinde doğar ve normal bir doğum 37 ile 42. haftalar arasında gerçekleşebilir. Bir ultrason daha kesin bir tarih verebilir."
+    },
+    {
+      "q": "Son adet tarihimi bilmiyorsam ne yapmalıyım?",
+      "a": "Ebenize veya doktorunuza sorun. Bunun yerine hamileliğin tarihini ultrasonla belirleyebilirler."
+    },
+    {
+      "q": "Her trimester ne zaman başlar?",
+      "a": "Bu araç birinci trimesteri 13. haftanın sonuna kadar, ikinciyi 14. haftadan 27. haftaya kadar, üçüncüyü ise 28. haftadan itibaren sayar."
+    }
+  ]
+}

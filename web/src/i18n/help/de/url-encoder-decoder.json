@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie Kodieren oder Dekodieren.",
+    "Fügen Sie Ihren Text oder Ihre URL ein.",
+    "Wählen Sie beim Kodieren Ganzer Wert (ein Teil einer URL) oder Vollständige URL (lässt / ? & = unverändert).",
+    "Drücken Sie Kopieren."
+  ],
+  "benefits": [
+    "Kodieren Sie einen Wert oder eine vollständige URL.",
+    "Dekodieren Sie mit einer Option, bei der + ein Leerzeichen bedeutet.",
+    "Umlaute, Akzente und Emojis werden als UTF-8 kodiert.",
+    "Privat: Nichts wird hochgeladen."
+  ],
+  "examples": [
+    "Kodieren Sie einen Suchbegriff mit Leerzeichen und Sonderzeichen, bevor Sie ihn an einen Link anhängen.",
+    "Dekodieren Sie einen langen Tracking-Link, um zu sehen, was er enthält."
+  ],
+  "faq": [
+    {
+      "q": "Welche Kodierungsoption sollte ich verwenden?",
+      "a": "Nutzen Sie Ganzer Wert für ein einzelnes Stück, etwa einen Suchbegriff oder einen Parameterwert. Dabei werden auch / ? & = kodiert. Nutzen Sie Vollständige URL für eine komplette Adresse, in der diese Zeichen eine Bedeutung haben und erhalten bleiben müssen."
+    },
+    {
+      "q": "Was bedeutet + als Leerzeichen?",
+      "a": "Webformulare schreiben Leerzeichen als +. Aktivieren Sie die Option beim Dekodieren von Formulardaten. Lassen Sie sie bei gewöhnlichen URLs aus, wo + ein Pluszeichen ist."
+    },
+    {
+      "q": "Warum schlägt das Dekodieren fehl?",
+      "a": "Auf ein % müssen zwei Hex-Ziffern folgen, und die Codes müssen echte Zeichen ergeben. Ein Text wie 100% ist keine gültige URL-Kodierung."
+    },
+    {
+      "q": "Werden Buchstaben wie é kodiert?",
+      "a": "Ja, als UTF-8-Bytes, aus é wird also %C3%A9."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "label": "ٹیکسٹ سارٹر",
+    "yourText": "آپ کا متن",
+    "pasteHere": "اپنا متن یہاں پیسٹ کریں…",
+    "result": "نتیجہ",
+    "resultHere": "نتیجہ یہاں نظر آئے گا۔",
+    "sortBy": "ترتیب کا طریقہ",
+    "sort.alpha": "حروفِ تہجی کے مطابق",
+    "sort.natural": "قدرتی (item2، item10 سے پہلے)",
+    "sort.number": "عدد",
+    "sort.length": "لائن کی لمبائی",
+    "sort.random": "بے ترتیب ملائیں",
+    "shuffle": "دوبارہ ملائیں",
+    "options": "اختیارات",
+    "descending": "الٹی ترتیب (Z سے A، سب سے بڑا پہلے)",
+    "matchCase": "بڑے اور چھوٹے حروف کا فرق رکھیں",
+    "removeEmpty": "خالی لائنیں ہٹائیں"
+  }
+}

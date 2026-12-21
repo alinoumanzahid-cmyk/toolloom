@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "label": "스톱워치",
+    "stop": "정지",
+    "resume": "계속",
+    "start": "시작",
+    "lap": "랩",
+    "lapTime": "랩 타임",
+    "total": "합계",
+    "fastest": "(가장 빠름)",
+    "slowest": "(가장 느림)"
+  }
+}

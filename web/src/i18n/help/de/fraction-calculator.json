@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Geben Sie die erste Zahl ein, zum Beispiel 1 1/2, 3/4 oder 0.75.",
+    "Wählen Sie Plus, Minus, Mal oder Geteilt.",
+    "Geben Sie die zweite Zahl ein.",
+    "Lesen Sie das Ergebnis als gekürzten Bruch, als gemischte Zahl und als Dezimalzahl ab."
+  ],
+  "benefits": [
+    "Versteht Brüche, gemischte Zahlen, ganze Zahlen und Dezimalzahlen.",
+    "Kürzt das Ergebnis immer.",
+    "Zeigt auch die gemischte Zahl und die Dezimalzahl.",
+    "Erklärt klar, wenn etwas nicht geht, etwa die Division durch null."
+  ],
+  "examples": [
+    "1/2 + 1/3 = 5/6.",
+    "1 1/2 + 2 1/4 = 15/4, das ist die gemischte Zahl 3 3/4 oder 3,75.",
+    "1/2 ÷ 1/4 = 2."
+  ],
+  "faq": [
+    {
+      "q": "Wie addiere ich Brüche mit verschiedenen Nennern?",
+      "a": "Schreiben Sie sie auf einen gemeinsamen Nenner um, addieren Sie die Zähler und kürzen Sie dann. Der Rechner übernimmt das für Sie."
+    },
+    {
+      "q": "Wie gebe ich eine gemischte Zahl ein?",
+      "a": "Schreiben Sie die ganze Zahl, ein Leerzeichen und dann den Bruch: 2 1/4. Eine negative gemischte Zahl beginnt mit einem Minuszeichen: -2 1/4."
+    },
+    {
+      "q": "Wie teile ich durch einen Bruch?",
+      "a": "Drehen Sie den zweiten Bruch um und multiplizieren Sie. Also ist 1/2 ÷ 1/4 gleich 1/2 × 4/1, das ist 2."
+    },
+    {
+      "q": "Was, wenn die Zahlen sehr groß werden?",
+      "a": "Der Rechner arbeitet mit ganzen Zahlen bis etwa neun Billiarden und sagt Ihnen, wenn ein Ergebnis zu groß ist."
+    }
+  ]
+}

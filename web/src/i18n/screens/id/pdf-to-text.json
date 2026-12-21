@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "ariaLabel": "PDF ke teks",
+    "progress": "Membaca halaman {page} dari {total}…",
+    "error.unreadable": "PDF tidak dapat dibaca.",
+    "error.copyBlocked": "Penyalinan diblokir. Pilih teksnya lalu salin sendiri.",
+    "pages.other": "{n} halaman",
+    "empty": "Tidak ada teks yang ditemukan. PDF ini kemungkinan hasil pindai atau foto dokumen, jadi katanya berupa gambar. Alat ini tidak bisa membaca gambar teks.",
+    "headings": "Tambahkan judul “Halaman n” sebelum setiap halaman",
+    "extractedText": "Teks hasil ekstraksi",
+    "copyText": "Salin teks",
+    "downloadTxt": "Unduh .txt",
+    "chooseAnother": "Pilih PDF lain"
+  }
+}

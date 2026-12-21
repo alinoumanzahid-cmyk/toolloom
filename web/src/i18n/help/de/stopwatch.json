@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Drücken Sie Start, um die Zeitmessung zu beginnen.",
+    "Drücken Sie Runde, um eine Runde festzuhalten, ohne die Uhr anzuhalten.",
+    "Drücken Sie Stopp zum Pausieren und dann Fortsetzen, um bei derselben Zeit weiterzumachen.",
+    "Drücken Sie Zurücksetzen, um Zeit und Runden zu löschen."
+  ],
+  "benefits": [
+    "Zeigt Hundertstelsekunden.",
+    "Rundentabelle mit jeder Rundenzeit und der laufenden Gesamtzeit.",
+    "Markiert Ihre schnellste und langsamste Runde.",
+    "Kostenlos, ohne Konto und ohne etwas zu installieren."
+  ],
+  "examples": [
+    "Nach 1 Minute 23,45 Sekunden zeigt sie 01:23.45.",
+    "Runden bei 20 s, 45 s und 80 s ergeben Rundenzeiten von 20, 25 und 35 Sekunden.",
+    "Nach einer Stunde zeigt sie auch die Stunden, zum Beispiel 1:02:03.40."
+  ],
+  "faq": [
+    {
+      "q": "Wie genau ist sie?",
+      "a": "Sie nutzt die hochauflösende Uhr des Browsers und zeigt Hundertstelsekunden. Die Anzeige wird etwas langsamer aktualisiert, aber die Zeit, die beim Drücken einer Taste festgehalten wird, ist exakt."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Runde und Gesamt?",
+      "a": "Die Rundenzeit ist die Dauer dieser Runde. Die Gesamtzeit ist die Zeit seit dem Start."
+    },
+    {
+      "q": "Läuft sie in einem anderen Tab weiter?",
+      "a": "Ja. Sie misst die echte verstrichene Zeit, die Anzeige stimmt also, wenn Sie zum Tab zurückkehren."
+    },
+    {
+      "q": "Werden meine Runden gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite, bis Sie zurücksetzen oder sie schließen."
+    }
+  ]
+}

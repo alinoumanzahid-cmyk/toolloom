@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Bir SVG dosyası seçin veya SVG kodunu yapıştırın.",
+    "PNG, JPG veya WebP’yi, boyut çarpanını ve arka planı seçin.",
+    "Önizlemeyi ve çıktı boyutunu kontrol edin.",
+    "İndir’e basın."
+  ],
+  "benefits": [
+    "SVG’nin kendi boyutunun 1 ila 4 katında net sonuçlar.",
+    "PNG ve WebP’de saydam arka planı korur.",
+    "İndirmeden önce önizleme.",
+    "SVG içindeki betikler asla çalışmaz ve hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "2x ile 200 × 100’lük bir SVG, 400 × 200’lük bir PNG olur.",
+    "Bir logoyu JPG olarak kaydederken beyaz arka planı seçin.",
+    "Bir tasarım aracından kopyalanan kodu yapıştırın ve SVG kabul etmeyen bir web sitesi için PNG olarak indirin."
+  ],
+  "faq": [
+    {
+      "q": "SVG neden PNG’ye çevrilir?",
+      "a": "Bazı siteler, e-posta programları ve uygulamalar SVG kabul etmez. PNG neredeyse her yerde çalışır."
+    },
+    {
+      "q": "Nasıl daha büyük bir resim elde ederim?",
+      "a": "SVG şekillerden oluşur, bu yüzden bulanıklaşmadan her boyutta çizilebilir. Daha fazla piksel için 2x, 3x veya 4x seçin."
+    },
+    {
+      "q": "Arka plan saydam olacak mı?",
+      "a": "PNG ve WebP için varsayılan olarak evet. JPG saydam olamaz, bu yüzden siyahı seçmezseniz beyaz kullanır."
+    },
+    {
+      "q": "SVG’m neden farklı görünüyor veya başarısız oluyor?",
+      "a": "Sizde yüklü yazı tiplerini kullanan veya başka web sitelerinden görsel yükleyen SVG’ler aynı çizilmeyebilir. Tasarım aracınızda metni dış çizgilere çevirin ve görselleri SVG’nin içine gömün."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Appuyez sur Démarrer pour lancer le chronométrage.",
+    "Appuyez sur Tour pour enregistrer un tour sans arrêter le chronomètre.",
+    "Appuyez sur Arrêter pour faire une pause, puis sur Reprendre pour continuer à partir du même temps.",
+    "Appuyez sur Réinitialiser pour effacer le temps et les tours."
+  ],
+  "benefits": [
+    "Affiche les centièmes de seconde.",
+    "Tableau des tours avec le temps de chaque tour et le total cumulé.",
+    "Repère vos tours les plus rapides et les plus lents.",
+    "Gratuit, sans compte et rien à installer."
+  ],
+  "examples": [
+    "Après 1 minute 23,45 secondes, il affiche 01:23.45.",
+    "Des tours à 20 s, 45 s et 80 s donnent des temps de tour de 20, 25 et 35 secondes.",
+    "Au-delà d'une heure, il affiche aussi les heures, par exemple 1:02:03.40."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est sa précision ?",
+      "a": "Il utilise l'horloge haute résolution du navigateur et affiche les centièmes de seconde. L'actualisation de l'affichage est un peu plus lente, mais le temps enregistré quand vous appuyez sur un bouton est exact."
+    },
+    {
+      "q": "Quelle est la différence entre un tour et un total ?",
+      "a": "Le temps d'un tour est la durée de ce tour. Le total est le temps écoulé depuis le démarrage."
+    },
+    {
+      "q": "Continue-t-il de tourner dans un autre onglet ?",
+      "a": "Oui. Il mesure le temps réellement écoulé : l'affichage est donc correct quand vous revenez sur l'onglet."
+    },
+    {
+      "q": "Mes tours sont-ils enregistrés ?",
+      "a": "Non. Ils restent sur la page jusqu'à ce que vous réinitialisiez ou fermiez la page."
+    }
+  ]
+}

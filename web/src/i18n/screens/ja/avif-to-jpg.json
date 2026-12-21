@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "AVIF変換",
+    "error.wrongType": "{name}：このツールで使えるのはAVIF画像です。",
+    "error.empty": "{name}：ファイルが空です。",
+    "error.tooLarge": "{name}：50 MBを超えています。",
+    "drop.title": "ここにAVIF画像をドラッグ＆ドロップ",
+    "drop.hint": "AVIF（1枚あたり最大50 MB）。ブラウザーがAVIFを開ける必要があります（最新のブラウザーはすべて対応しています）。",
+    "drop.button": "AVIF画像を選択",
+    "convertToLabel": "変換後の形式",
+    "convertTo": "{format}に変換",
+    "quality": "品質",
+    "qualityAria": "JPGの品質",
+    "downloadAllZip": "すべてダウンロード（ZIP）",
+    "clearAll": "すべてクリア"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "Конвертер AVIF",
+    "error.wrongType": "{name}: этот инструмент работает с изображениями AVIF.",
+    "error.empty": "{name}: файл пустой.",
+    "error.tooLarge": "{name}: больше 50 MB.",
+    "drop.title": "Перетащите изображения AVIF сюда",
+    "drop.hint": "AVIF, до 50 MB каждое. Ваш браузер должен уметь открывать AVIF (все современные умеют).",
+    "drop.button": "Выбрать изображения AVIF",
+    "convertToLabel": "Конвертировать в",
+    "convertTo": "Конвертировать в {format}",
+    "quality": "Качество",
+    "qualityAria": "Качество JPG",
+    "downloadAllZip": "Скачать всё (ZIP)",
+    "clearAll": "Очистить всё"
+  }
+}

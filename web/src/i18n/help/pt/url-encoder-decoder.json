@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Escolha Codificar ou Decodificar.",
+  "Cole seu texto ou URL.",
+  "Para codificar, escolha Valor inteiro (uma parte de uma URL) ou URL completa (mantém / ? & = intactos).",
+  "Toque em Copiar."
+ ],
+ "benefits": [
+  "Codifique um valor ou uma URL completa.",
+  "Decodifique com uma opção para + significar espaço.",
+  "Acentos e emojis são codificados em UTF-8.",
+  "Privado: nada é enviado."
+ ],
+ "examples": [
+  "Codifique um termo de busca com espaços e símbolos antes de colocá-lo em um link.",
+  "Decodifique um link de rastreamento longo para ver o que ele contém."
+ ],
+ "faq": [
+  {
+   "q": "Qual opção de codificação devo usar?",
+   "a": "Use Valor inteiro para um pedaço só, como um termo de busca ou o valor de um parâmetro. Ele também codifica / ? & =. Use URL completa para um endereço inteiro, em que esses caracteres têm significado e precisam ficar."
+  },
+  {
+   "q": "O que significa + como espaço?",
+   "a": "Formulários da web escrevem espaços como +. Marque essa opção ao decodificar dados de formulário. Deixe desmarcada em URLs comuns, em que + é um sinal de mais."
+  },
+  {
+   "q": "Por que a decodificação falha?",
+   "a": "Um % precisa ser seguido de dois dígitos hexadecimais, e os códigos precisam formar caracteres reais. Um texto como 100% não é uma codificação de URL válida."
+  },
+  {
+   "q": "Letras como é são codificadas?",
+   "a": "Sim, como bytes UTF-8, então é vira %C3%A9."
+  },
+  {
+   "q": "Meus dados são enviados?",
+   "a": "Não. Tudo acontece no seu navegador."
+  }
+ ]
+}

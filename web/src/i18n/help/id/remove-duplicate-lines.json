@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel daftar Anda, satu item per baris.",
+    "Pilih apakah huruf besar dan spasi di ujung baris diperhitungkan.",
+    "Centang Hapus baris kosong jika Anda juga ingin baris kosong dihapus.",
+    "Lihat hasilnya lalu tekan Salin."
+  ],
+  "benefits": [
+    "Menyimpan salinan pertama setiap baris, dengan urutan asli.",
+    "Bisa mengabaikan huruf besar dan spasi saat membandingkan.",
+    "Menampilkan berapa baris yang dihapus dan berapa yang tersisa.",
+    "Privat: teks Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Daftar alamat email dengan pengulangan menjadi daftar dengan setiap alamat hanya sekali.",
+    "Apple, apple, dan APPLE dihitung sebagai satu baris saat Abaikan huruf besar dan kecil aktif."
+  ],
+  "faq": [
+    {
+      "q": "Salinan mana yang disimpan dari duplikat?",
+      "a": "Yang pertama. Salinan berikutnya dihapus dan baris yang tersisa tetap dalam urutan aslinya."
+    },
+    {
+      "q": "Apakah Apple dan apple dianggap sama?",
+      "a": "Hanya jika Abaikan huruf besar dan kecil aktif. Secara bawaan opsi ini mati, jadi keduanya disimpan sebagai baris yang berbeda."
+    },
+    {
+      "q": "Apakah baris saya diurutkan?",
+      "a": "Tidak. Urutan tidak diubah. Untuk sekaligus mengurutkan, pakai Pengurut Teks."
+    },
+    {
+      "q": "Bagaimana dengan spasi di akhir baris?",
+      "a": "Dengan Abaikan spasi di awal dan akhir baris aktif, 'x' dan 'x ' dianggap baris yang sama. Baris yang disimpan dibiarkan persis seperti yang Anda ketik."
+    },
+    {
+      "q": "Apakah teks saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

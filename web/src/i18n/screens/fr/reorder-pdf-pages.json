@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Réorganiser les pages d'un PDF",
+    "count": "{n} pages conservées sur {count}",
+    "reverse": "Inverser l'ordre",
+    "pageAlt": "Page {p}",
+    "pageLabel": "Page {p}",
+    "moveEarlier": "Avancer la page {p}",
+    "moveLater": "Reculer la page {p}",
+    "removePage": "Supprimer la page {p}",
+    "saving": "Enregistrement…",
+    "save": "Enregistrer le nouveau PDF",
+    "chooseAnother": "Choisir un autre PDF",
+    "error.saveFailed": "Le PDF n'a pas pu être enregistré.",
+    "result.one": "PDF de {n} page enregistré.",
+    "result.other": "PDF de {n} pages enregistré."
+  }
+}

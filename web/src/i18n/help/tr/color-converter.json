@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "#1E90FF, rgb(30, 144, 255) veya hsl(210, 100%, 56%) gibi bir renk yazın ya da renk seçiciyi kullanın.",
+    "HEX, RGB, HSL ve CMYK değerlerini okuyun.",
+    "İhtiyacınız olanın yanındaki Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Girdi olarak HEX (3 veya 6 basamaklı), rgb() ve hsl() biçimlerini anlar.",
+    "Dört biçimi yan yana gösterir.",
+    "Rengi görebilmeniz için canlı bir renk örneği sunar.",
+    "Ücretsiz ve gizli, hiçbir şey bir yere gönderilmez."
+  ],
+  "examples": [
+    "#1E90FF, rgb(30, 144, 255), hsl(210, 100%, 56%) ve cmyk(88%, 44%, 0%, 0%) demektir.",
+    "Kısa kod #ABC, #AABBCC anlamına gelir.",
+    "hsl(120, 100%, 25%) koyu bir yeşildir, #008000."
+  ],
+  "faq": [
+    {
+      "q": "HEX, RGB, HSL ve CMYK nedir?",
+      "a": "HEX ve RGB bir rengi kırmızı, yeşil ve mavi miktarlarıyla anlatır ve ekranlarda kullanılır. HSL ton, doygunluk ve açıklığı anlatır; elle ayarlaması daha kolaydır. CMYK ise baskı için camgöbeği, eflatun, sarı ve siyah mürekkep kullanır."
+    },
+    {
+      "q": "CMYK yazıcımın bastığıyla eşleşir mi?",
+      "a": "Tam olarak değil. Buradaki CMYK, ekrana dayalı basit bir tahmindir. Yazıcılar renk profilleri kullanır; kesin değerler için matbaanıza sorun."
+    },
+    {
+      "q": "blue gibi bir renk adı yazabilir miyim?",
+      "a": "Henüz değil. HEX kodu, rgb() veya hsl() değeri ya da renk seçiciyi kullanın."
+    },
+    {
+      "q": "Değerler neden yuvarlanıyor?",
+      "a": "HSL ve CMYK genellikle yazıldığı gibi tam sayı olarak gösterilir; bu yüzden geri çevirince bir basamak fark olabilir."
+    }
+  ]
+}

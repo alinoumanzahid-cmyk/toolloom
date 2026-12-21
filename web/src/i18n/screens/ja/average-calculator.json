@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "numbers.title": "数値の入力",
+    "numbers.label": "数値（カンマ、スペース、改行で区切ります）",
+    "results.title": "結果",
+    "mean": "平均値",
+    "median": "中央値",
+    "mode": "最頻値",
+    "range": "範囲",
+    "countSum": "個数と合計",
+    "sdPop": "標準偏差（母集団）",
+    "sdSample": "標準偏差（標本）",
+    "variance": "分散（母集団／標本）",
+    "mode.none": "なし（重複する数値がありません）",
+    "sd.needTwo": "2つ以上の数値が必要です",
+    "range.fromTo": "{min}～{max}",
+    "countSum.value": "{count}個、合計 {sum}",
+    "results.empty": "数値を入力すると結果が表示されます。",
+    "error.empty": "数値を入力するか貼り付けてください。"
+  }
+}

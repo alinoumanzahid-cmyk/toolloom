@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez Encoder ou Décoder.",
+    "Collez votre texte ou votre URL.",
+    "Pour encoder, choisissez Valeur entière (une partie d'URL) ou URL complète (garde / ? & = intacts).",
+    "Appuyez sur Copier."
+  ],
+  "benefits": [
+    "Encodez une valeur ou une URL complète.",
+    "Décodez avec une option pour que + signifie une espace.",
+    "Les accents et les emojis sont encodés en UTF-8.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Encodez un terme de recherche contenant des espaces et des symboles avant de l'ajouter à un lien.",
+    "Décodez un long lien de suivi pour voir ce qu'il contient."
+  ],
+  "faq": [
+    {
+      "q": "Quelle option d'encodage choisir ?",
+      "a": "Utilisez Valeur entière pour un seul élément, comme un terme de recherche ou la valeur d'un paramètre. Elle encode aussi / ? & =. Utilisez URL complète pour une adresse entière, où ces caractères ont un sens et doivent rester."
+    },
+    {
+      "q": "Que signifie « + comme espace » ?",
+      "a": "Les formulaires web écrivent les espaces sous forme de +. Cochez l'option pour décoder des données de formulaire. Laissez-la décochée pour les URL ordinaires, où + est un signe plus."
+    },
+    {
+      "q": "Pourquoi le décodage échoue-t-il ?",
+      "a": "Un % doit être suivi de deux chiffres hexadécimaux, et les codes doivent former de vrais caractères. Un texte comme 100% n'est pas un encodage d'URL valide."
+    },
+    {
+      "q": "Les lettres comme é sont-elles encodées ?",
+      "a": "Oui, sous forme d'octets UTF-8 : é devient %C3%A9."
+    },
+    {
+      "q": "Mes données sont-elles envoyées ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

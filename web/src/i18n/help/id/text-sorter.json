@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel daftar Anda, satu item per baris.",
+    "Pilih cara mengurutkan dan apakah urutannya menaik atau menurun.",
+    "Centang Hapus baris kosong atau Peka huruf besar/kecil jika perlu.",
+    "Lihat hasilnya lalu tekan Salin."
+  ],
+  "benefits": [
+    "Mengurutkan A ke Z atau Z ke A.",
+    "Urutan alami menempatkan item2 sebelum item10.",
+    "Mengurutkan angka menurut nilai dan baris menurut panjang.",
+    "Bisa mengacak baris secara acak."
+  ],
+  "examples": [
+    "Mengurutkan banana, Apple, cherry menghasilkan Apple, banana, cherry.",
+    "Urutan alami mengurutkan item1, item2, item10 dengan benar, sedangkan A ke Z biasa menempatkan item10 lebih dulu."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu urutan alami?",
+      "a": "Angka di dalam teks dibandingkan sebagai angka, jadi item2 muncul sebelum item10. Urutan abjad biasa membandingkan huruf demi huruf dan menempatkan item10 lebih dulu."
+    },
+    {
+      "q": "Bagaimana pengurutan angka bekerja?",
+      "a": "Baris yang berupa angka diurutkan menurut nilai, termasuk desimal dan negatif. Tanda koma diabaikan, jadi 1,000 dihitung sebagai 1000. Baris yang bukan angka dipindahkan ke akhir dengan urutan aslinya."
+    },
+    {
+      "q": "Apakah pengurutan peka huruf besar dan kecil?",
+      "a": "Secara bawaan tidak, jadi Apple dan banana diurutkan bersama. Centang Peka huruf besar/kecil untuk menempatkan huruf besar lebih dulu."
+    },
+    {
+      "q": "Seberapa acak pengacakannya?",
+      "a": "Pengacakan memakai angka acak yang aman dari browser Anda, jadi setiap urutan punya peluang yang sama."
+    },
+    {
+      "q": "Apakah teks saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

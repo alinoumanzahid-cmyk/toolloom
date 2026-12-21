@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Metninizi yapıştırın.",
+    "Bulunacak metni ve yerine geçecek metni yazın.",
+    "Gerekirse Büyük/küçük harfe duyarlı, Yalnızca tam sözcükler veya Düzenli ifade’yi seçin.",
+    "Değişiklik sayısını kontrol edin, sonra Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Kaç eşleşmenin değiştirildiğini gösterir.",
+    "Büyük/küçük harf ve tam sözcük seçenekleri vardır.",
+    "İleri düzey kullanıcılar için $1 tarzı gruplarla düzenli ifadeler sunar.",
+    "Gizli: metniniz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "Bir makalenin tamamında colour yerine color yazın.",
+    "2024-05-06 gibi tarihleri düzenli ifadeyle 06/05/2024 biçimine çevirin."
+  ],
+  "faq": [
+    {
+      "q": "Yalnızca tam sözcükler ne yapar?",
+      "a": "Yalnızca tam sözcükleri eşleştirir; yani cat aramak concat’i değiştirmez."
+    },
+    {
+      "q": "Düzenli ifade kullanabilir miyim?",
+      "a": "Evet, Düzenli ifade’yi işaretleyin. Yerine geçecek metinde gruplar için $1, $2, tüm eşleşme için $& ve dolar işareti için $$ kullanabilirsiniz. Seçenek kapalıyken metniniz aynen eşleştirilir ve $ yalnızca bir dolar işaretidir."
+    },
+    {
+      "q": "Düzenli ifadem hatalıysa ne olur?",
+      "a": "Bir mesaj görürsünüz ve metniniz olduğu gibi kalır."
+    },
+    {
+      "q": "Satır sonlarını değiştirebilir mi?",
+      "a": "Evet, düzenli ifadelerle: örneğin \\n’i bulun ve bir boşlukla değiştirin."
+    },
+    {
+      "q": "Metnim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda gerçekleşir."
+    }
+  ]
+}

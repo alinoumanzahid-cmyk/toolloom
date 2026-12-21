@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "Ihr Ereignis",
+    "eventName": "Name des Ereignisses",
+    "optional": "optional",
+    "dateTime": "Datum und Uhrzeit",
+    "error.invalid": "Bitte geben Sie ein gültiges Datum und eine gültige Uhrzeit ein.",
+    "timeLeft": "Verbleibende Zeit",
+    "heading.untilNamed": "Zeit bis {name}",
+    "heading.untilDefault": "Zeit bis zu Ihrem Ereignis",
+    "heading.sinceNamed": "Zeit seit {name}",
+    "heading.sinceDefault": "Zeit seit Ihrem Ereignis",
+    "unit.days": "Tage",
+    "unit.hours": "Stunden",
+    "unit.minutes": "Minuten",
+    "unit.seconds": "Sekunden",
+    "note.timeZone": "In der lokalen Zeitzone Ihres Geräts.",
+    "empty": "Wählen Sie Datum und Uhrzeit, um den Countdown zu starten."
+  }
+}

@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Cole seu JSON na caixa.",
+  "Veja o resultado: válido ou o primeiro erro.",
+  "Corrija o erro na linha e coluna indicadas.",
+  "Cole de novo até aparecer JSON válido."
+ ],
+ "benefits": [
+  "Mensagem clara para o primeiro erro.",
+  "Mostra a linha com uma marca embaixo do problema.",
+  "Verificação rigorosa, no padrão JSON.",
+  "Privado: seus dados nunca saem do navegador."
+ ],
+ "examples": [
+  "Encontre a vírgula que falta em um arquivo de configuração longo.",
+  "Confira se a resposta de uma API é válida antes de usá-la."
+ ],
+ "faq": [
+  {
+   "q": "O que ele verifica?",
+   "a": "Se o texto segue o padrão JSON: chaves e textos entre aspas duplas, sem vírgulas sobrando no final, sem comentários e com números válidos."
+  },
+  {
+   "q": "Por que mostra só um erro?",
+   "a": "Depois do primeiro erro, o resto não pode ser lido com segurança. Corrija-o e o próximo, se houver, aparece."
+  },
+  {
+   "q": "Aspas simples são permitidas?",
+   "a": "Não. O JSON exige aspas duplas."
+  },
+  {
+   "q": "Ele verifica arquivos muito grandes?",
+   "a": "Sim, dentro do que o seu navegador aguenta. Nada é enviado pela internet."
+  },
+  {
+   "q": "Meus dados são enviados?",
+   "a": "Não. Tudo acontece no seu navegador."
+  }
+ ]
+}

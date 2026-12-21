@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "तारीख़, समय और टाइम ज़ोन",
+    "field.date": "तारीख़",
+    "field.time": "समय",
+    "field.timeZone": "टाइम ज़ोन",
+    "yourDevice": "{tz} (आपका डिवाइस)",
+    "useMine": "मेरा टाइम ज़ोन इस्तेमाल करें",
+    "useNow": "अभी का समय इस्तेमाल करें",
+    "error.invalid": "सही तारीख़ और समय डालें।",
+    "result.title": "दुनिया भर में वही पल",
+    "col.city": "शहर",
+    "col.time": "समय",
+    "col.date": "तारीख़",
+    "col.offset": "अंतर",
+    "dayDiff": " ({diff} दिन)"
+  }
+}

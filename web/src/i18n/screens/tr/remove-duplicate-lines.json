@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "Yinelenen satırları sil",
+    "yourText": "Metniniz",
+    "pasteHere": "Metninizi buraya yapıştırın…",
+    "result": "Sonuç",
+    "resultHere": "Sonuç burada görünür.",
+    "options": "Seçenekler",
+    "ignoreCase": "Büyük/küçük harf farkını yoksay",
+    "trim": "Satır başı ve sonundaki boşlukları yoksay",
+    "removeEmpty": "Boş satırları sil",
+    "note.one": "{n} satır silindi, {kept} satır kaldı.",
+    "note.other": "{n} satır silindi, {kept} satır kaldı."
+  }
+}

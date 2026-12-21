@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "PDFページの並べ替え",
+    "count": "{count}ページ中{n}ページを残しています",
+    "reverse": "順序を逆にする",
+    "pageAlt": "{p}ページ目",
+    "pageLabel": "{p}ページ目",
+    "moveEarlier": "{p}ページ目を前に移動",
+    "moveLater": "{p}ページ目を後ろに移動",
+    "removePage": "{p}ページ目を削除",
+    "saving": "保存中…",
+    "save": "新しいPDFを保存",
+    "chooseAnother": "別のPDFを選択",
+    "error.saveFailed": "PDFを保存できませんでした。",
+    "result.other": "{n}ページのPDFを保存しました。"
+  }
+}

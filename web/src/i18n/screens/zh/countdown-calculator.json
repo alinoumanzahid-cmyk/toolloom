@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "你的事件",
+    "eventName": "事件名称",
+    "optional": "可选",
+    "dateTime": "日期和时间",
+    "error.invalid": "请输入有效的日期和时间。",
+    "timeLeft": "剩余时间",
+    "heading.untilNamed": "距离 {name} 还有",
+    "heading.untilDefault": "距离你的事件还有",
+    "heading.sinceNamed": "{name} 已过去",
+    "heading.sinceDefault": "你的事件已过去",
+    "unit.days": "天",
+    "unit.hours": "小时",
+    "unit.minutes": "分钟",
+    "unit.seconds": "秒",
+    "note.timeZone": "按你设备的本地时区计算。",
+    "empty": "选择日期和时间即可开始倒计时。"
+  }
+}

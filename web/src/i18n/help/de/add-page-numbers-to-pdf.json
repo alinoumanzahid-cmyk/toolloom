@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Wählen Sie eine PDF aus oder ziehen Sie sie auf das Feld.",
+    "Wählen Sie den Nummerierungsstil, zum Beispiel 1, Seite 1 oder Seite 1 von 10, und die Position auf der Seite.",
+    "Legen Sie Textgröße, erste Zahl und Startseite fest. Mit 2 bleibt das Deckblatt ohne Nummer.",
+    "Drücken Sie Zahlen hinzufügen und herunterladen."
+  ],
+  "benefits": [
+    "Sechs Positionen: unten oder oben, links, mittig oder rechts.",
+    "Überspringen Sie ein Deckblatt und beginnen Sie mit einer beliebigen Zahl.",
+    "Lässt die ursprünglichen Seiten, Texte und Links unangetastet.",
+    "Arbeitet auf Ihrem Gerät, private Dokumente bleiben also privat."
+  ],
+  "examples": [
+    "Nummerieren Sie einen Bericht mit 12 Seiten als „Seite 1 von 12“ unten mittig.",
+    "Lassen Sie das Deckblatt leer und beginnen Sie auf Seite 2 mit der Nummer 1.",
+    "Setzen Sie einfache Zahlen in die obere rechte Ecke eines gedruckten Handouts."
+  ],
+  "faq": [
+    {
+      "q": "Kann ich die erste Seite überspringen?",
+      "a": "Ja. Stellen Sie Beginnen auf Seite auf 2. Seite 1 bleibt ohne Nummer, und die Nummerierung beginnt mit der ersten Zahl, die Sie wählen."
+    },
+    {
+      "q": "Kann die Nummerierung bei einer anderen Zahl als 1 beginnen?",
+      "a": "Ja. Stellen Sie Erste Zahl auf eine beliebige ganze Zahl, zum Beispiel 5, wenn die PDF ein anderes Dokument fortsetzt."
+    },
+    {
+      "q": "Verändert es den Rest meiner PDF?",
+      "a": "Nein. Die Zahlen werden oben auf jede Seite gesetzt. Der ursprüngliche Text, die Bilder und die Links bleiben, wie sie waren."
+    },
+    {
+      "q": "Kann ich nur einige Seiten nummerieren?",
+      "a": "Sie können wählen, wo die Nummerierung beginnt. Um früher aufzuhören, teilen Sie die PDF zuerst mit dem PDF-Splitter."
+    },
+    {
+      "q": "Funktioniert es bei passwortgeschützten PDFs?",
+      "a": "Nein. Entfernen Sie zuerst das Passwort und fügen Sie dann die Zahlen hinzu."
+    }
+  ]
+}

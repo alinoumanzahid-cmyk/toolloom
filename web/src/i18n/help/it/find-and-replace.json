@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il tuo testo.",
+    "Scrivi il testo da trovare e quello con cui sostituirlo.",
+    "Scegli Distingui maiuscole e minuscole, Solo parole intere o Espressione regolare se ti servono.",
+    "Controlla il numero di sostituzioni, poi premi Copia."
+  ],
+  "benefits": [
+    "Mostra quante corrispondenze sono state sostituite.",
+    "Opzioni per maiuscole e minuscole e per parole intere.",
+    "Espressioni regolari con gruppi in stile $1 per gli utenti esperti.",
+    "Privato: il tuo testo non lascia mai il browser."
+  ],
+  "examples": [
+    "Sostituisci colour con color in un intero articolo.",
+    "Trasforma date come 2024-05-06 in 06/05/2024 con un'espressione regolare."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa fa Solo parole intere?",
+      "a": "Trova solo parole complete, quindi cercando cat non modifica concat."
+    },
+    {
+      "q": "Posso usare le espressioni regolari?",
+      "a": "Sì, spunta Espressione regolare. Nella sostituzione puoi usare $1, $2 per i gruppi, $& per l'intera corrispondenza e $$ per il simbolo del dollaro. Con l'opzione disattivata il testo viene cercato esattamente e $ è solo un simbolo del dollaro."
+    },
+    {
+      "q": "E se la mia espressione regolare è sbagliata?",
+      "a": "Vedi un messaggio e il tuo testo resta intatto."
+    },
+    {
+      "q": "Può sostituire gli a capo?",
+      "a": "Sì, con le espressioni regolari: per esempio cerca \\n e sostituisci con uno spazio."
+    },
+    {
+      "q": "Il mio testo viene caricato?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Jika mau, ketik nama acara, seperti perjalanan atau tenggat.",
+    "Pilih tanggal dan waktu yang Anda tuju.",
+    "Saksikan hari, jam, menit, dan detik berkurang secara langsung.",
+    "Setelah saat itu lewat, angka yang sama menunjukkan sudah berapa lama waktu berlalu."
+  ],
+  "benefits": [
+    "Langsung sampai hitungan detik, jadi Anda bisa membiarkan halaman terbuka dan melihatnya berjalan.",
+    "Cocok untuk hari libur, ulang tahun, ujian, peluncuran, dan tenggat, serta untuk menghitung maju dari tanggal yang sudah lewat.",
+    "Memakai jam dan zona waktu perangkat Anda, jadi tanggal dan waktunya adalah waktu setempat Anda.",
+    "Privat dan instan: tidak ada yang Anda ketik keluar dari browser."
+  ],
+  "examples": [
+    "Pada 15 Desember, tepat ada 10 hari menuju 25 Desember pada jam yang sama.",
+    "Hitung mundur ke tanggal yang sudah lewat menunjukkan sudah berapa lama, misalnya 3 hari, 2 jam."
+  ],
+  "faq": [
+    {
+      "q": "Zona waktu mana yang dipakai hitung mundur?",
+      "a": "Zona waktu lokal perangkat Anda. Tanggal dan waktu yang Anda pilih dibaca sebagai waktu setempat, dan hitung mundur mengikuti jam perangkat Anda."
+    },
+    {
+      "q": "Apakah hitung mundur berjalan saat halaman ditutup?",
+      "a": "Hitung mundur dihitung dari jam setiap detik selama halaman terbuka. Saat Anda kembali, sisa waktu yang benar langsung tampil, tetapi Anda perlu memilih tanggalnya lagi, karena tidak ada yang disimpan."
+    },
+    {
+      "q": "Apa yang terjadi saat waktunya tercapai?",
+      "a": "Angka berhenti di nol lalu mulai menghitung sudah berapa lama saat itu berlalu."
+    },
+    {
+      "q": "Mengapa sisa hari bisa berbeda satu dari kalkulator lain?",
+      "a": "Kalkulator ini menghitung periode 24 jam penuh dari saat ini. Kalkulator yang menghitung hari kalender mungkin menyertakan hari ini."
+    },
+    {
+      "q": "Bisakah menghitung mundur ke tanggal bertahun-tahun lagi?",
+      "a": "Bisa. Tanggal dan waktu apa pun berfungsi. Angka harinya hanya menjadi lebih besar."
+    },
+    {
+      "q": "Apakah data saya disimpan?",
+      "a": "Tidak. Tidak ada yang disimpan atau dikirim ke mana pun."
+    }
+  ]
+}

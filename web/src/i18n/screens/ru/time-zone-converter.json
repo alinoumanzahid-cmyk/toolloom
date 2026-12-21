@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "Дата, время и часовой пояс",
+    "field.date": "Дата",
+    "field.time": "Время",
+    "field.timeZone": "Часовой пояс",
+    "yourDevice": "{tz} (ваше устройство)",
+    "useMine": "Мой часовой пояс",
+    "useNow": "Текущее время",
+    "error.invalid": "Введите корректные дату и время.",
+    "result.title": "Один и тот же момент в разных странах",
+    "col.city": "Город",
+    "col.time": "Время",
+    "col.date": "Дата",
+    "col.offset": "Смещение",
+    "dayDiff": " ({diff} дн.)"
+  }
+}

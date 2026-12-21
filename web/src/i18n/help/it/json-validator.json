@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il tuo JSON nella casella.",
+    "Leggi il risultato: valido, oppure il primo errore.",
+    "Correggi l'errore alla riga e alla colonna indicate.",
+    "Incolla di nuovo finché non compare JSON valido."
+  ],
+  "benefits": [
+    "Messaggio chiaro per il primo errore.",
+    "Mostra la riga con un segno sotto il punto del problema.",
+    "Controllo rigoroso secondo lo standard JSON.",
+    "Privato: i tuoi dati non lasciano mai il browser."
+  ],
+  "examples": [
+    "Trova la virgola mancante in un lungo file di configurazione.",
+    "Controlla che la risposta di un'API sia valida prima di usarla."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa controlla?",
+      "a": "Che il testo rispetti lo standard JSON: chiavi e stringhe tra virgolette doppie, nessuna virgola finale, nessun commento e numeri validi."
+    },
+    {
+      "q": "Perché mostra un solo errore?",
+      "a": "Dopo il primo errore il resto non si può leggere in modo affidabile. Correggilo e, se ce n'è un altro, comparirà."
+    },
+    {
+      "q": "Le virgolette singole sono ammesse?",
+      "a": "No. Il JSON richiede le virgolette doppie."
+    },
+    {
+      "q": "Può controllare file molto grandi?",
+      "a": "Sì, entro i limiti del tuo browser. Nulla viene inviato via internet."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

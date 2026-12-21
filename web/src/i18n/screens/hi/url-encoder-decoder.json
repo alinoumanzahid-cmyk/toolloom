@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "आपका इनपुट",
+    "result": "नतीजा",
+    "resultPlaceholder": "नतीजा यहाँ दिखेगा।",
+    "common.copy": "कॉपी करें",
+    "common.copied": "कॉपी हो गया",
+    "common.clear": "साफ़ करें",
+    "url.label": "URL एनकोडर और डिकोडर",
+    "url.placeholderEncode": "एनकोड करने के लिए टेक्स्ट या URL लिखें या पेस्ट करें…",
+    "url.placeholderDecode": "डिकोड करने के लिए एनकोड किया हुआ URL या टेक्स्ट पेस्ट करें…",
+    "url.mode": "मोड",
+    "url.encode": "एनकोड करें",
+    "url.decode": "डिकोड करें",
+    "url.scopeComponent": "पूरा मान (/ ? & = और # भी एनकोड होते हैं)",
+    "url.scopeFull": "पूरा URL (/ ? & = और # जैसे के तैसे रहते हैं)",
+    "options": "विकल्प",
+    "url.plus": "+ को स्पेस मानें (फ़ॉर्म डेटा)"
+  }
+}

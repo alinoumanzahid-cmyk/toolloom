@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "Quitar líneas duplicadas",
+    "yourText": "Tu texto",
+    "pasteHere": "Pega aquí tu texto…",
+    "result": "Resultado",
+    "resultHere": "El resultado aparece aquí.",
+    "options": "Opciones",
+    "ignoreCase": "Ignorar mayúsculas",
+    "trim": "Ignorar los espacios al inicio y al final de las líneas",
+    "removeEmpty": "Quitar líneas vacías",
+    "note.one": "Se quitó {n} línea, quedan {kept}.",
+    "note.other": "Se quitaron {n} líneas, quedan {kept}."
+  }
+}

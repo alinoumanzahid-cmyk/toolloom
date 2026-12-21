@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Scegli un PDF o trascinalo nella casella.",
+    "Scegli lo stile del numero, per esempio 1, Pagina 1 o Pagina 1 di 10, e dove metterlo nella pagina.",
+    "Imposta la dimensione del testo, il primo numero e la pagina da cui iniziare. Usa 2 per lasciare senza numero la copertina.",
+    "Premi Aggiungi i numeri e scarica."
+  ],
+  "benefits": [
+    "Sei posizioni: in basso o in alto, a sinistra, al centro o a destra.",
+    "Salta una copertina e inizia da qualsiasi numero.",
+    "Lascia intatti le pagine originali, il testo e i link.",
+    "Funziona sul tuo dispositivo, quindi i documenti privati restano privati."
+  ],
+  "examples": [
+    "Numera una relazione di 12 pagine come “Pagina 1 di 12” in basso al centro.",
+    "Lascia senza numero la copertina e inizia a numerare da 1 dalla pagina 2.",
+    "Metti numeri semplici nell'angolo in alto a destra di una dispensa stampata."
+  ],
+  "faq": [
+    {
+      "q": "Posso saltare la prima pagina?",
+      "a": "Sì. Imposta Inizia dalla pagina su 2. La pagina 1 resta senza numero e la numerazione parte dal primo numero che scegli."
+    },
+    {
+      "q": "La numerazione può partire da un numero diverso da 1?",
+      "a": "Sì. Imposta Primo numero su qualsiasi numero intero, per esempio 5 se il PDF continua un altro documento."
+    },
+    {
+      "q": "Cambia il resto del mio PDF?",
+      "a": "No. I numeri vengono aggiunti sopra ogni pagina. Testo, immagini e link originali restano com'erano."
+    },
+    {
+      "q": "Posso mettere i numeri solo su alcune pagine?",
+      "a": "Puoi scegliere da dove parte la numerazione. Per fermarla prima, dividi prima il PDF con lo strumento di divisione PDF."
+    },
+    {
+      "q": "Funziona sui PDF protetti da password?",
+      "a": "No. Prima rimuovi la password, poi aggiungi i numeri."
+    }
+  ]
+}

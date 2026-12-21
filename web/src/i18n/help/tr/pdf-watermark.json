@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "PDF’inizi ekleyin.",
+    "Filigran metnini yazın, örneğin TASLAK.",
+    "Boyutu, görünürlüğü, yönü ve rengi ayarlayın.",
+    "Filigran ekle’ye basın ve indirin."
+  ],
+  "benefits": [
+    "Paylaşmadan önce belgeleri taslak, gizli veya kopya olarak işaretleyin.",
+    "Boyutu, rengi, yönü ve metnin ne kadar saydam olacağını denetleyin.",
+    "Her sayfaya veya yalnızca yazdığınız sayfalara ekleyin.",
+    "Gizli: PDF’iniz cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "Bir sözleşmenin her sayfasına çapraz olarak %30 görünürlükte gri GİZLİ ekleyin.",
+    "Bir raporun yalnızca 1. sayfasını kırmızı TASLAK ile işaretleyin."
+  ],
+  "faq": [
+    {
+      "q": "Filigran kaldırılabilir mi?",
+      "a": "Sayfaya çizilen bir filigran, PDF düzenleme yazılımı olan biri tarafından gizlenebilir veya kaldırılabilir; bu yüzden bir etikettir, güvenlik özelliği değildir."
+    },
+    {
+      "q": "Hangi karakterleri kullanabilirim?",
+      "a": "Batı Avrupa dillerinin harfleri, rakamları ve noktalama işaretleri. Arapça veya Çince gibi diğer alfabeler henüz desteklenmez ve bir karakter çizilemiyorsa araç size söyler."
+    },
+    {
+      "q": "Görsel veya logo ekleyebilir miyim?",
+      "a": "Henüz değil. Bu sürüm yalnızca metin ekler."
+    },
+    {
+      "q": "Döndürülmüş veya yatay sayfalarda çalışır mı?",
+      "a": "Evet. Metin her sayfada ortalanır ve sayfanın görüntülenme yönüne uyacak şekilde döndürülür."
+    },
+    {
+      "q": "PDF’im yükleniyor mu?",
+      "a": "Hayır. Tarayıcınızda değiştirilir ve bir sunucuya gönderilmez."
+    },
+    {
+      "q": "Parola korumalı PDF’ler ne olur?",
+      "a": "Burada değiştirilemezler. Önce parolayı kaldırın."
+    }
+  ]
+}

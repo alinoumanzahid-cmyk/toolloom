@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "AVIF کنورٹر",
+    "error.wrongType": "{name}: یہ ٹول AVIF تصاویر لیتا ہے۔",
+    "error.empty": "{name}: فائل خالی ہے۔",
+    "error.tooLarge": "{name}: 50 MB سے بڑی ہے۔",
+    "drop.title": "AVIF تصاویر یہاں کھینچ کر چھوڑیں",
+    "drop.hint": "AVIF، ہر ایک 50 MB تک۔ آپ کے براؤزر کو AVIF کھولنا آنا چاہیے (تمام موجودہ براؤزر کھول لیتے ہیں)۔",
+    "drop.button": "AVIF تصاویر منتخب کریں",
+    "convertToLabel": "اس میں تبدیل کریں",
+    "convertTo": "{format} میں تبدیل کریں",
+    "quality": "معیار",
+    "qualityAria": "JPG کا معیار",
+    "downloadAllZip": "سب ڈاؤن لوڈ کریں (ZIP)",
+    "clearAll": "سب صاف کریں"
+  }
+}

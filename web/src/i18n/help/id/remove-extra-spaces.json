@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel teks Anda.",
+    "Centang pembersihan yang Anda inginkan: spasi berulang, spasi di ujung baris, spasi aneh, baris kosong.",
+    "Lihat teks yang sudah bersih dan jumlah karakter yang dihapus.",
+    "Tekan Salin."
+  ],
+  "benefits": [
+    "Mengubah deretan spasi dan tab menjadi satu spasi.",
+    "Memperbaiki spasi no-break dan zero-width yang tampak normal padahal bukan.",
+    "Bisa menjadikan beberapa baris kosong menjadi satu.",
+    "Privat: teks Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "'Hello    world' menjadi 'Hello world'.",
+    "Teks yang disalin dari halaman web dengan spasi no-break tersembunyi menjadi teks biasa."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu spasi aneh?",
+      "a": "Karakter seperti spasi no-break tampak seperti spasi tetapi berbeda. Karakter ini umum ada di teks yang disalin dari halaman web dan pengolah kata, dan bisa mengganggu pencarian. Alat ini mengubahnya menjadi spasi biasa, dan menghapus karakter zero-width."
+    },
+    {
+      "q": "Apakah pemisah baris akan dihapus?",
+      "a": "Tidak. Baris tetap seperti semula. Alat ini hanya mengubah spasi, tab, dan, jika Anda mencentangnya, deretan baris kosong. Untuk menggabungkan baris, pakai Pemformat Teks."
+    },
+    {
+      "q": "Apakah spasi di dalam kata ikut berubah?",
+      "a": "Tidak. Satu spasi di antara kata tidak pernah dihapus."
+    },
+    {
+      "q": "Apakah tab dihitung?",
+      "a": "Ya. Dua atau lebih spasi atau tab berturut-turut menjadi satu spasi."
+    },
+    {
+      "q": "Apakah teks saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

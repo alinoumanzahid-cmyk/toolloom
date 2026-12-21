@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaLabel.delete": "PDF sayfa silici",
+    "ariaLabel.extract": "PDF sayfa çıkarıcı",
+    "pageCount.one": "{n} sayfa",
+    "pageCount.other": "{n} sayfa",
+    "modeLegend": "Yazdığınız sayfalarla ne yapılacak",
+    "modeKeep": "Yalnızca bu sayfaları tut",
+    "modeDelete": "Bu sayfaları sil",
+    "pagesToDelete": "Silinecek sayfalar",
+    "pages": "Sayfalar",
+    "pagesHint": "örneğin 1, 3-5, 8",
+    "plan.one": "Yeni PDF {n} sayfa olacak: {list}",
+    "plan.other": "Yeni PDF {n} sayfa olacak: {list}",
+    "plan.typeDelete": "Silinecek sayfaları yazın.",
+    "plan.type": "Sayfaları yazın.",
+    "creating": "Oluşturuluyor…",
+    "create": "PDF oluştur",
+    "chooseAnother": "Başka bir PDF seç",
+    "created.one": "{n} sayfalık bir PDF oluşturuldu.",
+    "created.other": "{n} sayfalık bir PDF oluşturuldu.",
+    "error.create": "PDF oluşturulamadı."
+  }
+}

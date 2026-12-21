@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez votre PDF.",
+    "Saisissez les pages à supprimer, par exemple 1, 3-5.",
+    "Vérifiez le récapitulatif des pages qui resteront.",
+    "Appuyez sur Créer le PDF pour télécharger le fichier raccourci."
+  ],
+  "benefits": [
+    "Retirez les pages blanches, les pages de garde ou les pages contenant des informations privées.",
+    "Montre exactement quelles pages resteront avant le téléchargement.",
+    "Vous empêche de supprimer toutes les pages.",
+    "Privé : votre PDF ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Supprimez la page 1 d'un rapport de 10 pages pour retirer la couverture et garder les pages 2 à 10.",
+    "Saisissez 2, 5-7 pour retirer quatre pages et garder le reste dans l'ordre."
+  ],
+  "faq": [
+    {
+      "q": "Puis-je récupérer les pages supprimées ?",
+      "a": "Votre fichier d'origine n'est jamais modifié : vous l'avez donc toujours. Le nouveau PDF est un téléchargement séparé."
+    },
+    {
+      "q": "Puis-je saisir des plages ?",
+      "a": "Oui. Utilisez des virgules et des tirets, comme 1, 3-5, 9."
+    },
+    {
+      "q": "Le texte des pages supprimées a-t-il vraiment disparu ?",
+      "a": "Oui. Seules les pages restantes sont copiées dans le nouveau PDF."
+    },
+    {
+      "q": "Conserve-t-il les liens et les signets ?",
+      "a": "Le contenu des pages et les liens visibles sur les pages restantes sont conservés. Les signets (le plan) ne sont pas copiés."
+    },
+    {
+      "q": "Mon PDF est-il envoyé ?",
+      "a": "Non. Il est modifié dans votre navigateur et n'est jamais envoyé à un serveur."
+    },
+    {
+      "q": "Et les PDF protégés par mot de passe ?",
+      "a": "Ils ne peuvent pas être modifiés ici. Retirez d'abord le mot de passe."
+    }
+  ]
+}

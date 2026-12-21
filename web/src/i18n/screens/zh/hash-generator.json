@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "哈希生成器",
+    "ariaMode": "要计算哈希的内容",
+    "tabText": "文本",
+    "tabFile": "文件",
+    "textLabel": "要计算哈希的文本",
+    "fileLabel": "选择文件",
+    "error.read": "无法读取此文件。",
+    "error.tooBig": "{name}：超过 500 MB。",
+    "compareLabel": "与你收到的哈希值比对",
+    "comparePlaceholder": "粘贴哈希值进行校验",
+    "matchYes": "与 {name} 哈希值一致。",
+    "matchNo": "与上面的所有哈希值都不一致。",
+    "privacy": "哈希计算在你的浏览器中完成，你输入或选择的内容不会被上传。"
+  }
+}

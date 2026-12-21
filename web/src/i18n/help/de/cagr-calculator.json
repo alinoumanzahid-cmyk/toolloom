@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Geben Sie den Anfangswert der Geldanlage ein.",
+    "Geben Sie den Endwert und die Anzahl der Jahre dazwischen ein.",
+    "Lesen Sie die durchschnittliche jährliche Wachstumsrate und das Gesamtwachstum ab."
+  ],
+  "benefits": [
+    "Macht aus einem Gesamtgewinn eine vergleichbare Jahresrate.",
+    "Zeigt das Gesamtwachstum und eine Kontrolle, dass die Rate Ihren Endwert ergibt.",
+    "Akzeptiert Teiljahre wie 2,5.",
+    "Kostenlos, ohne dass etwas irgendwohin gesendet wird."
+  ],
+  "examples": [
+    "10.000, die in 3 Jahren auf 15.000 wachsen, ergeben eine CAGR von 14,47 %.",
+    "1.000, die sich in 5 Jahren auf 2.000 verdoppeln, ergeben eine CAGR von 14,87 %.",
+    "10.000, die in 5 Jahren auf 18.000 wachsen, sind etwa 12,47 % pro Jahr."
+  ],
+  "faq": [
+    {
+      "q": "Was bedeutet CAGR?",
+      "a": "Die Abkürzung steht für Compound Annual Growth Rate, also die durchschnittliche jährliche Wachstumsrate. Das ist die gleichmäßige Rate pro Jahr, die einen Wert vom Anfang zum Ende bringen würde, wobei jedes Jahr Wachstum auf Wachstum kommt."
+    },
+    {
+      "q": "Wie lautet die Formel?",
+      "a": "CAGR = (Endwert ÷ Anfangswert) hoch (1 geteilt durch die Anzahl der Jahre), minus eins."
+    },
+    {
+      "q": "Ist die CAGR dasselbe wie die durchschnittliche Rendite?",
+      "a": "Nein. Ein Durchschnitt der Jahresrenditen ignoriert den Zinseszins und kann höher aussehen. Die CAGR ist das, was Sie tatsächlich pro Jahr verdient haben, geglättet."
+    },
+    {
+      "q": "Sagt sie künftige Renditen voraus?",
+      "a": "Nein. Echte Geldanlagen steigen und fallen von Jahr zu Jahr. Die CAGR beschreibt nur den vergangenen Weg zwischen zwei Punkten."
+    }
+  ]
+}

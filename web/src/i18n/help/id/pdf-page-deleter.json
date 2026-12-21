@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan PDF Anda.",
+    "Ketik halaman yang akan dihapus, misalnya 1, 3-5.",
+    "Periksa ringkasan halaman yang akan tersisa.",
+    "Tekan Buat PDF untuk mengunduh file yang lebih pendek."
+  ],
+  "benefits": [
+    "Hapus halaman kosong, lembar sampul, atau halaman dengan data pribadi.",
+    "Menampilkan dengan tepat halaman mana yang akan tersisa sebelum Anda mengunduh.",
+    "Mencegah Anda menghapus semua halaman.",
+    "Privat: PDF Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "Hapus halaman 1 dari laporan 10 halaman untuk menghilangkan sampul dan menyimpan halaman 2 sampai 10.",
+    "Ketik 2, 5-7 untuk menghapus empat halaman dan menyimpan sisanya sesuai urutan."
+  ],
+  "faq": [
+    {
+      "q": "Bisakah saya mengembalikan halaman yang dihapus?",
+      "a": "File asli Anda tidak pernah diubah, jadi Anda masih memilikinya. PDF baru adalah unduhan terpisah."
+    },
+    {
+      "q": "Bisakah saya mengetik rentang?",
+      "a": "Bisa. Pakai koma dan tanda hubung, seperti 1, 3-5, 9."
+    },
+    {
+      "q": "Apakah teks di halaman yang dihapus benar-benar hilang?",
+      "a": "Ya. Hanya halaman yang tersisa yang disalin ke PDF baru."
+    },
+    {
+      "q": "Apakah tautan dan bookmark dipertahankan?",
+      "a": "Isi halaman dan tautan yang terlihat pada halaman yang tersisa dipertahankan. Bookmark (outline) tidak disalin."
+    },
+    {
+      "q": "Apakah PDF saya diunggah?",
+      "a": "Tidak. PDF diubah di browser Anda dan tidak pernah dikirim ke server."
+    },
+    {
+      "q": "Bagaimana dengan PDF yang dilindungi kata sandi?",
+      "a": "PDF tersebut tidak bisa diubah di sini. Hapus dulu kata sandinya."
+    }
+  ]
+}

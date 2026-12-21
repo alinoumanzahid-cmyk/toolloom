@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "label": "秒表",
+    "stop": "停止",
+    "resume": "继续",
+    "start": "开始",
+    "lap": "计次",
+    "lapTime": "单圈用时",
+    "total": "总计",
+    "fastest": "（最快）",
+    "slowest": "（最慢）"
+  }
+}

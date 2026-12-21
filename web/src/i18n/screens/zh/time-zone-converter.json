@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "card.title": "日期、时间和时区",
+    "field.date": "日期",
+    "field.time": "时间",
+    "field.timeZone": "时区",
+    "yourDevice": "{tz}（你的设备）",
+    "useMine": "使用我的时区",
+    "useNow": "使用当前时间",
+    "error.invalid": "请输入有效的日期和时间。",
+    "result.title": "世界各地的同一时刻",
+    "col.city": "城市",
+    "col.time": "时间",
+    "col.date": "日期",
+    "col.offset": "时差",
+    "dayDiff": "（{diff} 天）"
+  }
+}

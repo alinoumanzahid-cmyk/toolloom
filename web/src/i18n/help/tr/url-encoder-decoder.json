@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Kodla veya Çöz’ü seçin.",
+    "Metninizi veya URL’nizi yapıştırın.",
+    "Kodlama için Tüm değer (URL’nin bir parçası) veya Tam URL (/ ? & = karakterlerini korur) seçeneğini belirleyin.",
+    "Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Bir değeri veya tam bir URL’yi kodlar.",
+    "Çözerken + işaretini boşluk sayma seçeneği vardır.",
+    "Aksanlı harfler ve emojiler UTF-8 olarak kodlanır.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "Bir bağlantıya eklemeden önce boşluk ve sembol içeren bir arama terimini kodlayın.",
+    "İçeriğini görmek için uzun bir izleme bağlantısını çözün."
+  ],
+  "faq": [
+    {
+      "q": "Hangi kodlama seçeneğini kullanmalıyım?",
+      "a": "Arama terimi veya parametre değeri gibi tek bir parça için Tüm değer’i kullanın; / ? & = karakterlerini de kodlar. Bu karakterlerin anlamı olduğu ve korunması gereken tam bir adres için Tam URL’yi kullanın."
+    },
+    {
+      "q": "+ işaretini boşluk say ne demek?",
+      "a": "Web formları boşlukları + olarak yazar. Form verisini çözerken işaretleyin. + işaretinin artı anlamına geldiği normal URL’lerde kapalı bırakın."
+    },
+    {
+      "q": "Çözme neden başarısız olur?",
+      "a": "Bir % işaretinin ardından iki onaltılık basamak gelmelidir ve kodlar gerçek karakterler oluşturmalıdır. 100% gibi bir metin geçerli URL kodlaması değildir."
+    },
+    {
+      "q": "é gibi harfler kodlanır mı?",
+      "a": "Evet, UTF-8 baytları olarak; yani é, %C3%A9 olur."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda gerçekleşir."
+    }
+  ]
+}

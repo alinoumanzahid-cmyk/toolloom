@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Seret gambar AVIF Anda ke halaman ini, atau tekan Pilih gambar AVIF.",
+    "Pilih JPG atau PNG. Untuk JPG Anda bisa mengatur kualitasnya.",
+    "Tunggu sebentar selagi setiap gambar diubah di perangkat Anda.",
+    "Unduh satu file, atau semuanya sebagai ZIP."
+  ],
+  "benefits": [
+    "Berjalan di perangkat Anda, jadi foto Anda tetap privat.",
+    "Mengubah banyak gambar sekaligus.",
+    "Pilih JPG untuk file kecil atau PNG untuk grafik yang tajam.",
+    "Gratis, tanpa daftar dan tanpa watermark."
+  ],
+  "examples": [
+    "Foto AVIF 90 KB menjadi JPG yang bisa dibuka di editor atau aplikasi mana pun.",
+    "Pilih PNG untuk tangkapan layar atau logo yang disimpan sebagai AVIF.",
+    "Ubah sepuluh gambar AVIF sekaligus dan unduh dalam satu ZIP."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa mengubah AVIF ke JPG?",
+      "a": "AVIF menghasilkan file kecil, tetapi beberapa aplikasi lama, printer, dan situs web tidak bisa membukanya. JPG dan PNG berfungsi hampir di mana-mana."
+    },
+    {
+      "q": "Apakah kualitasnya menurun?",
+      "a": "JPG adalah format lossy, jadi sedikit sekali detail yang hilang. Pada kualitas 90% perbedaannya biasanya tidak terlihat. PNG mempertahankan setiap piksel tetapi menghasilkan file yang lebih besar."
+    },
+    {
+      "q": "Mengapa browser saya bilang tidak bisa membaca gambarnya?",
+      "a": "Browser Anda harus mendukung AVIF. Semua versi terbaru Chrome, Edge, Firefox, dan Safari mendukungnya. Perbarui browser lama lalu coba lagi."
+    },
+    {
+      "q": "Apakah ada batas ukuran file?",
+      "a": "Setiap file bisa berukuran hingga 50 MB."
+    }
+  ]
+}

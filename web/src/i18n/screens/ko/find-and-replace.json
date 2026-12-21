@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "label": "찾아 바꾸기",
+    "yourText": "입력 텍스트",
+    "pasteHere": "텍스트를 여기에 붙여넣으세요…",
+    "result": "결과",
+    "resultHere": "결과가 여기에 표시됩니다.",
+    "find": "찾을 내용",
+    "replaceWith": "바꿀 내용",
+    "options": "옵션",
+    "matchCase": "대소문자 구분",
+    "wholeWord": "단어 단위로 찾기",
+    "regex": "정규식",
+    "note.other": "{n}개를 바꿨습니다.",
+    "error.tooLong": "텍스트가 너무 깁니다. 200만 자 이하로 입력하세요.",
+    "error.badRegex": "올바른 정규식이 아닙니다."
+  }
+}

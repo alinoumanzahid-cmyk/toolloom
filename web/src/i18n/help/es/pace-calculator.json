@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Elige kilómetros o millas e introduce la distancia, o pulsa un botón rápido como 10K.",
+    "Introduce tu tiempo en horas, minutos y segundos.",
+    "Lee tu ritmo por kilómetro y por milla, y tu velocidad.",
+    "Mira los tiempos estimados para otras distancias de carrera."
+  ],
+  "benefits": [
+    "Muestra el ritmo en minutos por km y por milla a la vez.",
+    "Da la velocidad en km/h y mph.",
+    "Estima tiempos para 5K, 10K, media maratón y maratón.",
+    "Gratis, privado y sin necesidad de cuenta."
+  ],
+  "examples": [
+    "Correr 10 km en 50 minutos es un ritmo de 5:00 por km, 8:03 por milla y una velocidad de 12 km/h.",
+    "Un 5K en 25 minutos predice cerca de 3:59:47 en un maratón, con el entrenamiento adecuado.",
+    "Una media maratón en 1 hora 45 minutos son unos 4:59 por km."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el ritmo?",
+      "a": "El ritmo es lo que tardas en recorrer una unidad de distancia, normalmente escrito en minutos y segundos por kilómetro o por milla. Un número menor es más rápido."
+    },
+    {
+      "q": "¿Cómo se calculan las predicciones de carrera?",
+      "a": "Usan la fórmula de Riegel, que hace que tu ritmo baje un poco a medida que aumenta la distancia. Son estimaciones. Suponen que te has entrenado para la distancia más larga, y los resultados reales dependen del entrenamiento, el recorrido y el clima."
+    },
+    {
+      "q": "¿Cómo convierto min/km a min/milla?",
+      "a": "Multiplica el ritmo por kilómetro por 1.609. Un ritmo de 5:00 por km son 8:03 por milla."
+    },
+    {
+      "q": "¿Puedo usarla para caminar o andar en bicicleta?",
+      "a": "Sí. El ritmo y la velocidad sirven para cualquier movimiento constante. Las predicciones de carrera están pensadas para correr."
+    }
+  ]
+}

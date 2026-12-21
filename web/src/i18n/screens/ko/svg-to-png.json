@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "SVG를 PNG로 변환",
+    "chooseFile": "SVG 파일 선택",
+    "pasteCode": "또는 SVG 코드 붙여넣기",
+    "format": "형식",
+    "size": "크기",
+    "background": "배경",
+    "bg.transparent": "투명",
+    "bg.white": "흰색",
+    "bg.black": "검은색",
+    "sizeInfo": "이미지는 {width} × {height} 픽셀이 됩니다 (SVG 크기는 {svgWidth} × {svgHeight}).",
+    "error.tooLarge": "크기가 너무 큽니다. 더 작은 크기를 선택하세요.",
+    "error.fileTooBig": "{name}: 5 MB보다 큽니다.",
+    "error.drawFailed": "이 SVG를 그릴 수 없습니다. 코드가 완전하고 올바른지 확인하세요.",
+    "error.notSvg": "SVG 코드가 아닌 것 같습니다. <svg로 시작해야 합니다.",
+    "preview": "미리보기",
+    "previewAlt": "내 SVG",
+    "converting": "변환 중…",
+    "downloadFormat": "{format} 다운로드",
+    "privacy": "SVG는 내 기기에서 그려지며 업로드되지 않습니다. SVG 안의 스크립트는 실행되지 않습니다. ({size})"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "Ваше событие",
+    "eventName": "Название события",
+    "optional": "необязательно",
+    "dateTime": "Дата и время",
+    "error.invalid": "Введите корректные дату и время.",
+    "timeLeft": "Осталось времени",
+    "heading.untilNamed": "До события «{name}»",
+    "heading.untilDefault": "До вашего события",
+    "heading.sinceNamed": "С момента события «{name}»",
+    "heading.sinceDefault": "С момента вашего события",
+    "unit.days": "Дни",
+    "unit.hours": "Часы",
+    "unit.minutes": "Минуты",
+    "unit.seconds": "Секунды",
+    "note.timeZone": "По местному времени вашего устройства.",
+    "empty": "Выберите дату и время, чтобы запустить отсчёт."
+  }
+}

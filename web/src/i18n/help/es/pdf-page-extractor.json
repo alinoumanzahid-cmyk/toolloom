@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade tu archivo PDF. Se muestra el número de páginas.",
+    "Elige si quieres conservar las páginas que escribas o eliminarlas.",
+    "Escribe las páginas, por ejemplo 1, 3-5, 8. La numeración empieza en 1.",
+    "Pulsa Crear PDF y descárgalo."
+  ],
+  "benefits": [
+    "Extrae páginas a un PDF nuevo, en el orden en que las escribas, o elimina páginas y conserva el resto.",
+    "Listas de páginas sencillas como 1, 3-5, 8 que coinciden con lo que ves en tu lector de PDF.",
+    "Mantiene el texto nítido, porque las páginas se copian tal cual.",
+    "Privado: tu documento nunca sale de tu dispositivo."
+  ],
+  "examples": [
+    "Escribir 2, 4-5 conserva las páginas 2, 4 y 5 como un PDF de 3 páginas.",
+    "Escribir 1 con Eliminar estas páginas quita la portada y conserva el resto."
+  ],
+  "faq": [
+    {
+      "q": "¿Se suben mis PDF?",
+      "a": "No. Las páginas se extraen en tu navegador, así que tu archivo se queda en tu dispositivo."
+    },
+    {
+      "q": "¿Cómo escribo la lista de páginas?",
+      "a": "Separa las páginas con comas y usa un guion para un rango, por ejemplo 1, 3-5, 8. La numeración empieza en 1. Las páginas se usan en el orden en que las escribas."
+    },
+    {
+      "q": "¿Puedo reordenar páginas con esta herramienta?",
+      "a": "Sí. En el modo Conservar, 3, 1, 2 crea un PDF con la página 3 primero, luego la 1 y luego la 2."
+    },
+    {
+      "q": "¿Puedo eliminar todas las páginas?",
+      "a": "No. Un PDF necesita al menos una página, así que verás un mensaje si la lista quita todas."
+    },
+    {
+      "q": "¿Y los PDF protegidos con contraseña?",
+      "a": "No se pueden modificar aquí. Antes quita la contraseña en la aplicación con la que los protegiste."
+    },
+    {
+      "q": "¿Se conservan los marcadores, los campos de formulario y los enlaces?",
+      "a": "Se conservan el contenido de las páginas, el texto y las imágenes. Los marcadores, los campos de formulario y los enlaces a otras páginas pueden no pasar al nuevo archivo."
+    }
+  ]
+}

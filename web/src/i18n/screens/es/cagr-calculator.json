@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "El valor inicial debe ser mayor que 0.",
+    "error.end": "El valor final no puede ser negativo.",
+    "error.years": "El número de años debe ser mayor que 0.",
+    "error.all": "Introduce los tres números.",
+    "investment.title": "Tu inversión",
+    "startValue": "Valor inicial",
+    "endValue": "Valor final",
+    "years": "Número de años",
+    "growth.title": "Tasa de crecimiento",
+    "rate.title": "Tasa de crecimiento anual compuesta",
+    "totalGrowth": "Crecimiento total",
+    "gain": "Ganancia",
+    "check": "Comprobación: el valor inicial crecido a esa tasa",
+    "empty": "Introduce tus números.",
+    "note": "La TCAC (CAGR) es la tasa anual constante que te llevaría del valor inicial al final. Los rendimientos reales suben y bajan. No predice el futuro."
+  }
+}

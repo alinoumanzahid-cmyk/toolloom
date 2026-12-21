@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "eventTitle": "Acara Anda",
+    "eventName": "Nama acara",
+    "optional": "opsional",
+    "dateTime": "Tanggal dan waktu",
+    "error.invalid": "Masukkan tanggal dan waktu yang valid.",
+    "timeLeft": "Sisa waktu",
+    "heading.untilNamed": "Waktu menuju {name}",
+    "heading.untilDefault": "Waktu menuju acara Anda",
+    "heading.sinceNamed": "Waktu sejak {name}",
+    "heading.sinceDefault": "Waktu sejak acara Anda",
+    "unit.days": "Hari",
+    "unit.hours": "Jam",
+    "unit.minutes": "Menit",
+    "unit.seconds": "Detik",
+    "note.timeZone": "Dalam zona waktu lokal perangkat Anda.",
+    "empty": "Pilih tanggal dan waktu untuk memulai hitung mundur."
+  }
+}

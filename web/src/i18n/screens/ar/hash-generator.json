@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "مولّد الهاش",
+    "ariaMode": "ما المراد تجزئته",
+    "tabText": "نص",
+    "tabFile": "ملف",
+    "textLabel": "النص المراد تجزئته",
+    "fileLabel": "اختر ملفًا",
+    "error.read": "تعذرت قراءة هذا الملف.",
+    "error.tooBig": "{name}: أكبر من 500 MB.",
+    "compareLabel": "قارن مع هاش أُعطي لك",
+    "comparePlaceholder": "الصق هاش للتحقق منه",
+    "matchYes": "يطابق هاش {name}.",
+    "matchNo": "لا يطابق أيًّا من قيم الهاش أعلاه.",
+    "privacy": "تتم التجزئة في متصفحك. لا يُرفع أي شيء تكتبه أو تختاره."
+  }
+}

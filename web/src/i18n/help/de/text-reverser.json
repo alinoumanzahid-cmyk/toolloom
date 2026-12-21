@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihren Text ein oder geben Sie ihn ein.",
+    "Wählen Sie, was umgekehrt werden soll: Zeichen, Wörter, Buchstaben in jedem Wort oder Zeilen.",
+    "Lesen Sie das Ergebnis schon während der Eingabe ab.",
+    "Drücken Sie Kopieren."
+  ],
+  "benefits": [
+    "Vier Arten des Umkehrens: Zeichen, Wörter, Buchstaben in Wörtern und Zeilen.",
+    "Lässt Akzente, Emojis und Flaggen als Ganzes bestehen.",
+    "Aktualisiert sich während der Eingabe.",
+    "Privat: Ihr Text verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "„Hello World“ nach Zeichen umgekehrt ist „dlroW olleH“.",
+    "„Hello World“ nach Wörtern umgekehrt ist „World Hello“."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen den Modi?",
+      "a": "Zeichen kehrt den ganzen Text um. Wörter kehrt die Reihenfolge der Wörter um. Buchstaben in jedem Wort lässt die Wörter an ihrem Platz, kehrt aber jedes einzelne um. Zeilen kehrt die Reihenfolge der Zeilen um."
+    },
+    {
+      "q": "Gehen Emojis und Akzente kaputt?",
+      "a": "Nein. Jedes sichtbare Zeichen, auch Buchstaben mit Akzent, Emojis und Flaggen, wird als Ganzes verschoben."
+    },
+    {
+      "q": "Bleiben beim Umkehren der Wörter meine Zeilenumbrüche erhalten?",
+      "a": "Ja. Jede Zeile wird für sich umgekehrt, und zusätzliche Leerzeichen zwischen Wörtern werden zu einfachen Leerzeichen bereinigt."
+    },
+    {
+      "q": "Gibt es eine Längenbegrenzung?",
+      "a": "Keine feste, aber sehr langer Text kann auf älteren Smartphones langsam sein."
+    },
+    {
+      "q": "Wird mein Text hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

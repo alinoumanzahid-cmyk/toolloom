@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "محوّل الصور إلى Base64",
+    "aria.outputFormat": "صيغة الإخراج",
+    "aria.base64For": "Base64 للملف {name}",
+    "format.uri": "Data URI",
+    "format.raw": "Base64 فقط",
+    "format.img": "وسم HTML img",
+    "format.css": "خلفية CSS",
+    "error.unreadable": "{name}: تعذرت قراءة الملف.",
+    "error.copyBlocked": "منع متصفحك النسخ. حدّد النص وانسخه يدويًا.",
+    "lengthNote": "تتحول صورة بحجم {size} إلى نص من {length} محرفًا.",
+    "largeNote": "هذه صورة كبيرة. يزيد Base64 حجم الملفات بنحو الثلث، لذا يفضّل استخدامه للأيقونات والشعارات الصغيرة.",
+    "clearAll": "مسح الكل"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "시작 값은 0보다 커야 합니다.",
+    "error.end": "종료 값은 음수일 수 없습니다.",
+    "error.years": "기간(년)은 0보다 커야 합니다.",
+    "error.all": "세 값을 모두 입력하세요.",
+    "investment.title": "투자 정보",
+    "startValue": "시작 값",
+    "endValue": "종료 값",
+    "years": "기간 (년)",
+    "growth.title": "성장률",
+    "rate.title": "연평균 성장률 (CAGR)",
+    "totalGrowth": "총 성장률",
+    "gain": "수익",
+    "check": "확인: 시작 값에 이 성장률을 적용한 값",
+    "empty": "값을 입력하세요.",
+    "note": "CAGR은 시작 값에서 종료 값까지 매년 일정하게 성장했다고 가정한 연간 성장률입니다. 실제 수익은 오르내리며, 미래를 예측하는 값은 아닙니다."
+  }
+}

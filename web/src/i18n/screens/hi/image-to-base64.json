@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "इमेज से Base64 कनवर्टर",
+    "aria.outputFormat": "आउटपुट फ़ॉर्मैट",
+    "aria.base64For": "{name} का Base64",
+    "format.uri": "Data URI",
+    "format.raw": "सिर्फ़ Base64",
+    "format.img": "HTML img टैग",
+    "format.css": "CSS बैकग्राउंड",
+    "error.unreadable": "{name}: फ़ाइल पढ़ी नहीं जा सकी।",
+    "error.copyBlocked": "आपके ब्राउज़र ने कॉपी रोक दी। टेक्स्ट चुनकर हाथ से कॉपी करें।",
+    "lengthNote": "{size} की इमेज {length} अक्षरों के टेक्स्ट में बदलती है।",
+    "largeNote": "यह बड़ी इमेज है। Base64 से फ़ाइल करीब एक तिहाई बड़ी हो जाती है, इसलिए इसे छोटे आइकन और लोगो के लिए ही रखें।",
+    "clearAll": "सब साफ़ करें"
+  }
+}

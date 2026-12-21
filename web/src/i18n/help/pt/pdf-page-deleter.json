@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Adicione seu PDF.",
+  "Digite as páginas a excluir, por exemplo 1, 3-5.",
+  "Confira o resumo das páginas que vão restar.",
+  "Toque em Criar PDF para baixar o arquivo mais curto."
+ ],
+ "benefits": [
+  "Remova páginas em branco, capas ou páginas com dados privados.",
+  "Mostra exatamente quais páginas vão restar antes de você baixar.",
+  "Impede que você exclua todas as páginas.",
+  "Privado: seu PDF nunca sai do seu dispositivo."
+ ],
+ "examples": [
+  "Exclua a página 1 de um relatório de 10 páginas para remover a capa e manter as páginas 2 a 10.",
+  "Digite 2, 5-7 para remover quatro páginas e manter o resto em ordem."
+ ],
+ "faq": [
+  {
+   "q": "Posso recuperar as páginas excluídas?",
+   "a": "Seu arquivo original nunca é alterado, então você continua com ele. O novo PDF é um download separado."
+  },
+  {
+   "q": "Posso digitar intervalos?",
+   "a": "Sim. Use vírgulas e traços, como 1, 3-5, 9."
+  },
+  {
+   "q": "O texto das páginas excluídas some mesmo?",
+   "a": "Sim. Somente as páginas que restam são copiadas para o novo PDF."
+  },
+  {
+   "q": "Ela mantém links e marcadores?",
+   "a": "O conteúdo das páginas restantes e os links visíveis são mantidos. Os marcadores (o sumário) não são copiados."
+  },
+  {
+   "q": "Meu PDF é enviado?",
+   "a": "Não. Ele é alterado no seu navegador e nunca é enviado a um servidor."
+  },
+  {
+   "q": "E PDFs protegidos por senha?",
+   "a": "Não podem ser alterados aqui. Remova a senha antes."
+  }
+ ]
+}

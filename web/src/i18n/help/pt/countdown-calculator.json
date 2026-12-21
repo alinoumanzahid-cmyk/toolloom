@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Se quiser, digite um nome para o evento, como uma viagem ou um prazo.",
+  "Escolha a data e a hora até a qual você está contando.",
+  "Acompanhe os dias, horas, minutos e segundos diminuindo ao vivo.",
+  "Depois que o momento passa, os mesmos números mostram há quanto tempo ele aconteceu."
+ ],
+ "benefits": [
+  "Ao vivo, até o segundo, então você pode deixar a página aberta e ver o tempo passar.",
+  "Serve para feriados, aniversários, provas, lançamentos e prazos, e também para contar o tempo desde datas passadas.",
+  "Usa o relógio e o fuso horário do seu dispositivo, então a data e a hora são as locais.",
+  "Privado e instantâneo: nada do que você digita sai do navegador."
+ ],
+ "examples": [
+  "Em 15 de dezembro, faltam exatamente 10 dias para 25 de dezembro no mesmo horário.",
+  "Uma contagem até uma data no passado mostra há quanto tempo foi, por exemplo 3 dias e 2 horas."
+ ],
+ "faq": [
+  {
+   "q": "Qual fuso horário a contagem usa?",
+   "a": "O fuso horário local do seu dispositivo. A data e a hora escolhidas são lidas como horário local, e a contagem segue o relógio do dispositivo."
+  },
+  {
+   "q": "Ela continua contando com a página fechada?",
+   "a": "A contagem é calculada a partir do relógio a cada segundo enquanto a página está aberta. Quando você volta, ela mostra o tempo restante correto na hora, mas é preciso escolher a data de novo, porque nada é salvo."
+  },
+  {
+   "q": "O que acontece quando o horário chega?",
+   "a": "Os números param no zero e depois começam a contar há quanto tempo o momento passou."
+  },
+  {
+   "q": "Por que os dias restantes podem diferir em um dia de outra calculadora?",
+   "a": "Esta conta períodos completos de 24 horas a partir do momento atual. Calculadoras que contam dias do calendário podem incluir o dia de hoje."
+  },
+  {
+   "q": "Posso contar até uma data daqui a anos?",
+   "a": "Sim. Qualquer data e hora funciona. O número de dias só fica maior."
+  },
+  {
+   "q": "Meus dados ficam guardados?",
+   "a": "Não. Nada é salvo nem enviado para lugar nenhum."
+  }
+ ]
+}

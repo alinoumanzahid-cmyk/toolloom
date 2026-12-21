@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "error.distance": "Enter a distance greater than 0.",
+    "error.time": "Enter a time greater than 0.",
+    "error.max": "Enter a distance of 1,000 or less.",
+    "race.5k": "5K",
+    "race.10k": "10K",
+    "race.half": "Half marathon",
+    "race.marathon": "Marathon",
+    "run.title": "Your run",
+    "unit.aria": "Distance unit",
+    "unit.km": "Kilometres",
+    "unit.mi": "Miles",
+    "distance": "Distance ({unit})",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "quick.aria": "Quick distances",
+    "pace.title": "Pace and speed",
+    "perKm": "per km",
+    "perMile": "Pace per mile",
+    "speed": "Speed",
+    "speed.value": "{kmh} km/h ({mph} mph)",
+    "estimates": "Estimated times at other distances",
+    "note": "Predictions use Riegel's formula, which slows your pace a little as the distance grows. They are estimates and assume you train for the longer distance."
+  }
+}

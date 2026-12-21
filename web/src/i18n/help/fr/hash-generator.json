@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez Texte pour saisir ou coller quelque chose, ou Fichier pour choisir un fichier sur votre appareil.",
+    "Lisez les quatre hashs. Ils se mettent à jour pendant que vous saisissez.",
+    "Pour vérifier un téléchargement, collez dans la zone de comparaison la somme de contrôle donnée par l'éditeur.",
+    "Appuyez sur Copier à côté d'un hash pour l'utiliser."
+  ],
+  "benefits": [
+    "Calcule le hash de fichiers jusqu'à 500 MB sans les envoyer.",
+    "Affiche quatre algorithmes à la fois.",
+    "Compare avec une somme de contrôle et indique quel algorithme correspond.",
+    "Utilise la cryptographie intégrée à votre navigateur, rien de plus à charger."
+  ],
+  "examples": [
+    "Le hash SHA-256 du texte abc commence par ba7816bf et fait 64 caractères.",
+    "Calculez le hash d'un installateur téléchargé et comparez-le au SHA-256 de la page de l'éditeur pour vérifier qu'il n'a pas été modifié.",
+    "Un texte vide donne un hash SHA-256 qui commence par e3b0c442."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un hash ?",
+      "a": "Un hash est une empreinte de longueur fixe calculée à partir de données. La même entrée donne toujours le même hash, et le moindre changement d'un caractère en donne un complètement différent."
+    },
+    {
+      "q": "Pourquoi MD5 n'est-il pas inclus ?",
+      "a": "MD5 n'est plus fiable pour la sécurité et n'est pas disponible dans la cryptographie intégrée aux navigateurs. SHA-256 est aujourd'hui le choix habituel."
+    },
+    {
+      "q": "Peut-on retrouver le texte d'origine à partir d'un hash ?",
+      "a": "Non. Un hash va dans un seul sens. Les entrées courtes ou courantes peuvent être devinées en essayant de nombreuses possibilités : n'utilisez donc pas un simple hash pour stocker des mots de passe."
+    },
+    {
+      "q": "Comment vérifier un fichier téléchargé ?",
+      "a": "Calculez le hash du fichier ici, puis comparez le résultat avec la somme de contrôle de la page de l'éditeur. S'ils correspondent, le fichier est bien celui qu'il a publié."
+    }
+  ]
+}

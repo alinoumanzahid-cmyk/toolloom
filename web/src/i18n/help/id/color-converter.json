@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Ketik warna seperti #1E90FF, rgb(30, 144, 255) atau hsl(210, 100%, 56%), atau pakai pemilih warna.",
+    "Lihat nilai HEX, RGB, HSL, dan CMYK.",
+    "Tekan Salin di samping nilai yang Anda butuhkan."
+  ],
+  "benefits": [
+    "Memahami HEX (3 atau 6 digit), rgb(), dan hsl() sebagai masukan.",
+    "Menampilkan keempat format berdampingan.",
+    "Contoh warna langsung agar Anda bisa melihat warnanya.",
+    "Gratis dan privat, tidak ada yang dikirim ke mana pun."
+  ],
+  "examples": [
+    "#1E90FF adalah rgb(30, 144, 255), hsl(210, 100%, 56%) dan cmyk(88%, 44%, 0%, 0%).",
+    "Kode pendek #ABC berarti #AABBCC.",
+    "hsl(120, 100%, 25%) adalah hijau tua, #008000."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu HEX, RGB, HSL, dan CMYK?",
+      "a": "HEX dan RGB menggambarkan warna lewat jumlah merah, hijau, dan birunya dan dipakai di layar. HSL menggambarkan hue, saturasi, dan kecerahan, yang lebih mudah disesuaikan secara manual. CMYK memakai tinta cyan, magenta, kuning, dan hitam untuk mencetak."
+    },
+    {
+      "q": "Apakah CMYK akan sama dengan hasil cetak printer saya?",
+      "a": "Tidak persis. CMYK di sini hanyalah perkiraan sederhana berbasis layar. Printer memakai profil warna, jadi tanyakan nilai yang tepat kepada percetakan Anda."
+    },
+    {
+      "q": "Bisakah saya mengetik nama warna seperti blue?",
+      "a": "Belum bisa. Pakai kode HEX, nilai rgb() atau hsl(), atau pemilih warna."
+    },
+    {
+      "q": "Mengapa nilainya dibulatkan?",
+      "a": "HSL dan CMYK ditampilkan sebagai bilangan bulat, seperti cara penulisannya yang biasa, sehingga saat dikonversi balik hasilnya bisa berbeda satu langkah."
+    }
+  ]
+}

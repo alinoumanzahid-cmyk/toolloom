@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "label": "Trova e sostituisci",
+    "yourText": "Il tuo testo",
+    "pasteHere": "Incolla qui il tuo testo…",
+    "result": "Risultato",
+    "resultHere": "Il risultato appare qui.",
+    "find": "Trova",
+    "replaceWith": "Sostituisci con",
+    "options": "Opzioni",
+    "matchCase": "Distingui maiuscole e minuscole",
+    "wholeWord": "Solo parole intere",
+    "regex": "Espressione regolare",
+    "note.one": "{n} sostituzione effettuata.",
+    "note.other": "{n} sostituzioni effettuate.",
+    "error.tooLong": "Il testo è troppo lungo. Usa al massimo 2 milioni di caratteri.",
+    "error.badRegex": "Questa non è un'espressione regolare valida."
+  }
+}

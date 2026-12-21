@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "入力",
+    "result": "結果",
+    "resultPlaceholder": "ここに結果が表示されます。",
+    "common.copy": "コピー",
+    "common.copied": "コピーしました",
+    "common.clear": "クリア",
+    "url.label": "URLエンコード／デコード",
+    "url.placeholderEncode": "エンコードするテキストまたはURLを入力または貼り付け…",
+    "url.placeholderDecode": "デコードするエンコード済みのURLまたはテキストを貼り付け…",
+    "url.mode": "モード",
+    "url.encode": "エンコード",
+    "url.decode": "デコード",
+    "url.scopeComponent": "値全体（/ ? & = # もエンコード）",
+    "url.scopeFull": "URL全体（/ ? & = # はそのまま）",
+    "options": "オプション",
+    "url.plus": "+ を空白として扱う（フォームデータ）"
+  }
+}

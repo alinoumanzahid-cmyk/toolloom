@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "yourDates": "Le tue date",
+    "lmp": "Primo giorno dell'ultima mestruazione",
+    "cycle": "Durata media del ciclo (giorni)",
+    "cycleHint": "La maggior parte dei cicli dura 28 giorni. Se il tuo è più lungo o più corto, inseriscilo per una stima migliore.",
+    "result": "Risultato",
+    "estimatedDue": "Data presunta del parto",
+    "youAreNow": "Ora sei a",
+    "weeksDays.one": "{weeks} settimane {n} giorno",
+    "weeksDays.other": "{weeks} settimane {n} giorni",
+    "trimester": "Trimestre",
+    "trimester.1": "Il primo trimestre",
+    "trimester.2": "Il secondo trimestre",
+    "trimester.3": "Il terzo trimestre",
+    "daysToGo": "Giorni mancanti",
+    "daysPast": "Giorni oltre la data presunta",
+    "conception": "Concepimento stimato",
+    "note": "Solo circa il 5% dei bambini nasce nella data presunta. Un parto normale può avvenire tra la 37ª e la 42ª settimana. Questa è una stima, non un parere medico. La tua ostetrica o il tuo medico confermerà la data, spesso con un'ecografia.",
+    "prompt": "Scegli il primo giorno dell'ultima mestruazione per vedere la data presunta del parto.",
+    "error.enterLmp": "Inserisci il primo giorno dell'ultima mestruazione.",
+    "error.cycle": "La durata del ciclo deve essere un numero intero da 20 a 45 giorni.",
+    "error.future": "La data dell'ultima mestruazione non può essere nel futuro.",
+    "error.old": "Quella data risale a più di 300 giorni fa. Controlla l'anno."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel.delete": "PDF 페이지 삭제",
+    "ariaLabel.extract": "PDF 페이지 추출",
+    "pageCount.other": "{n}쪽",
+    "modeLegend": "입력한 페이지로 할 작업",
+    "modeKeep": "이 페이지만 남기기",
+    "modeDelete": "이 페이지 삭제",
+    "pagesToDelete": "삭제할 페이지",
+    "pages": "페이지",
+    "pagesHint": "예: 1, 3-5, 8",
+    "plan.other": "새 PDF는 {n}쪽입니다: {list}",
+    "plan.typeDelete": "삭제할 페이지를 입력하세요.",
+    "plan.type": "페이지를 입력하세요.",
+    "creating": "만드는 중…",
+    "create": "PDF 만들기",
+    "chooseAnother": "다른 PDF 선택",
+    "created.other": "{n}쪽짜리 PDF를 만들었습니다.",
+    "error.create": "PDF를 만들 수 없습니다."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "Costo",
+    "markupPct": "Ricarico (%)",
+    "sellingPrice": "Prezzo di vendita",
+    "marginWant": "Margine desiderato (%)",
+    "error.marginUnder": "Il margine deve essere inferiore al 100%.",
+    "error.markupAbove": "Il ricarico deve essere superiore a -100%.",
+    "error.priceMore": "Il prezzo di vendita deve essere maggiore di 0.",
+    "error.costMore": "Il costo deve essere maggiore di 0.",
+    "error.both": "Inserisci entrambi i numeri.",
+    "know.title": "Che cosa sai?",
+    "know.aria": "Che cosa calcolare",
+    "tab.markup": "Costo e ricarico",
+    "tab.price": "Costo e prezzo",
+    "tab.margin": "Prezzo e margine",
+    "result.title": "Risultato",
+    "profit": "Guadagno",
+    "markupDef": "Ricarico (guadagno sul costo)",
+    "marginDef": "Margine (guadagno sul prezzo)",
+    "note": "Il ricarico è il guadagno diviso per il costo. Il margine è il guadagno diviso per il prezzo di vendita, quindi è sempre più basso."
+  }
+}

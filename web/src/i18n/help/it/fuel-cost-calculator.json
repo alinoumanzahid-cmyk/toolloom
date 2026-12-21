@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Inserisci la distanza e scegli miglia o chilometri.",
+    "Inserisci il consumo e scegli la sua unità: L/100 km, km al litro, MPG USA o MPG UK.",
+    "Inserisci il prezzo del carburante e scegli al litro, al gallone USA o al gallone UK.",
+    "Leggi il carburante necessario, il costo totale e il costo al miglio o al chilometro."
+  ],
+  "benefits": [
+    "Gestisce tutte le unità di consumo più comuni, compresi gli MPG USA e UK, che non sono uguali.",
+    "Mescola liberamente le unità, per esempio chilometri percorsi con un prezzo al gallone.",
+    "Mostra il costo al miglio o al chilometro, utile per confrontare auto o dividere le spese.",
+    "Privato e istantaneo: nulla lascia il tuo browser."
+  ],
+  "examples": [
+    "300 km a 7.5 L/100 km richiedono 22.5 litri, che costano 33.75 a 1.50 al litro.",
+    "Un gallone UK è più grande di un gallone USA, quindi 40 MPG UK sono circa 33.3 MPG USA."
+  ],
+  "faq": [
+    {
+      "q": "Come calcolo il costo del carburante per un viaggio?",
+      "a": "Calcola il carburante usato dalla distanza e dal consumo, poi moltiplica per il prezzo. A 7.5 L/100 km, 300 km usano 300 x 7.5 / 100 = 22.5 litri."
+    },
+    {
+      "q": "Qual è la differenza tra MPG USA e UK?",
+      "a": "Un gallone UK (imperiale) è circa il 20% più grande di un gallone USA, quindi la stessa auto mostra un valore di MPG UK più alto. Scegli l'unità che indica la tua auto."
+    },
+    {
+      "q": "Come converto gli MPG in L/100 km?",
+      "a": "Dividi 235.21 per gli MPG USA, oppure 282.48 per gli MPG UK. Per esempio, 30 MPG USA sono circa 7.84 L/100 km."
+    },
+    {
+      "q": "La stima è esatta?",
+      "a": "È una stima. Il consumo reale cambia con velocità, traffico, meteo, carico e stile di guida."
+    },
+    {
+      "q": "Posso usarlo per un viaggio di andata e ritorno?",
+      "a": "Sì. Inserisci la distanza totale di andata e ritorno."
+    },
+    {
+      "q": "I miei dati vengono salvati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

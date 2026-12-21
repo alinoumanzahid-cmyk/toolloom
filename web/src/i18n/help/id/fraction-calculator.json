@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Ketik angka pertama, misalnya 1 1/2, 3/4, atau 0.75.",
+    "Pilih tambah, kurang, kali, atau bagi.",
+    "Ketik angka kedua.",
+    "Lihat jawabannya sebagai pecahan yang sudah disederhanakan, pecahan campuran, dan desimal."
+  ],
+  "benefits": [
+    "Memahami pecahan, pecahan campuran, bilangan bulat, dan desimal.",
+    "Selalu menyederhanakan jawaban.",
+    "Menampilkan juga pecahan campuran dan desimalnya.",
+    "Menjelaskan dengan jelas jika sesuatu tidak bisa dihitung, seperti pembagian dengan nol."
+  ],
+  "examples": [
+    "1/2 + 1/3 = 5/6.",
+    "1 1/2 + 2 1/4 = 15/4, yaitu pecahan campuran 3 3/4 atau 3.75.",
+    "1/2 ÷ 1/4 = 2."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara menjumlahkan pecahan yang penyebutnya berbeda?",
+      "a": "Ubah keduanya ke penyebut yang sama, jumlahkan pembilangnya, lalu sederhanakan. Kalkulator ini melakukannya untuk Anda."
+    },
+    {
+      "q": "Bagaimana cara mengetik pecahan campuran?",
+      "a": "Tulis bilangan bulat, spasi, lalu pecahannya: 2 1/4. Pecahan campuran negatif diawali tanda minus: -2 1/4."
+    },
+    {
+      "q": "Bagaimana cara membagi dengan pecahan?",
+      "a": "Balik pecahan kedua lalu kalikan. Jadi 1/2 ÷ 1/4 sama dengan 1/2 × 4/1, yaitu 2."
+    },
+    {
+      "q": "Bagaimana kalau angkanya sangat besar?",
+      "a": "Kalkulator bekerja dengan bilangan bulat hingga sekitar sembilan kuadriliun dan memberi tahu Anda jika hasilnya terlalu besar."
+    }
+  ]
+}

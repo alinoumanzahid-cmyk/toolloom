@@ -1,0 +1,36 @@
+{
+ "howTo": [
+  "Digite ou cole seus números, separados por vírgulas, espaços ou quebras de linha.",
+  "Veja na hora a média, a mediana, a moda e a amplitude.",
+  "Role a página para ver o desvio padrão e a variância, para uma população inteira e para uma amostra."
+ ],
+ "benefits": [
+  "Mostra todas as estatísticas comuns em um só lugar.",
+  "Aceita números colados de uma planilha, um por linha.",
+  "Calcula o desvio padrão populacional e o amostral.",
+  "Aceita até 10.000 números e não envia nada para lugar nenhum."
+ ],
+ "examples": [
+  "Para 12, 15, 15, 18, 22, 30 a média é 18,666667, a mediana é 16,5 e a moda é 15.",
+  "Os números 1, 2, 3, 4, 5 têm amplitude 4 e desvio padrão amostral de 1,581139.",
+  "Para 1, 1, 2, 2, 3 há duas modas, 1 e 2."
+ ],
+ "faq": [
+  {
+   "q": "Qual é a diferença entre média, mediana e moda?",
+   "a": "A média é a soma dividida pela quantidade de números. A mediana é o número do meio depois de colocá-los em ordem. A moda é o número que aparece com mais frequência."
+  },
+  {
+   "q": "E se nenhum número se repetir?",
+   "a": "Então não há moda, e a calculadora avisa. Se dois ou mais números empatarem como os mais frequentes, todos são mostrados."
+  },
+  {
+   "q": "Qual desvio padrão devo usar?",
+   "a": "Use o populacional quando seus números forem o grupo inteiro que lhe interessa. Use o amostral quando forem uma amostra retirada de um grupo maior. O amostral divide por um a menos que a quantidade."
+  },
+  {
+   "q": "Como se encontra a mediana quando há uma quantidade par de valores?",
+   "a": "É a média dos dois números do meio depois de ordenar a lista."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "SVG 转 PNG 转换器",
+    "chooseFile": "选择 SVG 文件",
+    "pasteCode": "或粘贴 SVG 代码",
+    "format": "格式",
+    "size": "尺寸",
+    "background": "背景",
+    "bg.transparent": "透明",
+    "bg.white": "白色",
+    "bg.black": "黑色",
+    "sizeInfo": "图片将是 {width} × {height} 像素（SVG 为 {svgWidth} × {svgHeight}）。",
+    "error.tooLarge": "尺寸太大，请选择更小的尺寸。",
+    "error.fileTooBig": "{name}：超过 5 MB。",
+    "error.drawFailed": "无法绘制此 SVG。请检查代码是否完整且有效。",
+    "error.notSvg": "这看起来不像 SVG 代码。它应以 <svg 开头。",
+    "preview": "预览",
+    "previewAlt": "你的 SVG",
+    "converting": "正在转换…",
+    "downloadFormat": "下载 {format}",
+    "privacy": "SVG 在你的设备上绘制，不会被上传。SVG 中的脚本不会运行。（{size}）"
+  }
+}

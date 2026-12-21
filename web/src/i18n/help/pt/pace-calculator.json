@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Escolha quilômetros ou milhas e digite a distância, ou toque em um botão rápido de prova, como 10K.",
+  "Digite seu tempo em horas, minutos e segundos.",
+  "Veja seu ritmo por quilômetro e por milha, e sua velocidade.",
+  "Confira os tempos estimados para outras distâncias de prova."
+ ],
+ "benefits": [
+  "Mostra o ritmo em minutos por km e por milha ao mesmo tempo.",
+  "Informa a velocidade em km/h e mph.",
+  "Estima tempos para 5K, 10K, meia maratona e maratona.",
+  "Grátis, privada e sem precisar de conta."
+ ],
+ "examples": [
+  "Correr 10 km em 50 minutos é um ritmo de 5:00 por km, 8:03 por milha e uma velocidade de 12 km/h.",
+  "Um 5K em 25 minutos prevê cerca de 3:59:47 em uma maratona, com o treino certo.",
+  "Uma meia maratona em 1 hora e 45 minutos dá cerca de 4:59 por km."
+ ],
+ "faq": [
+  {
+   "q": "O que é ritmo?",
+   "a": "Ritmo é o tempo que você leva para percorrer uma unidade de distância, normalmente escrito em minutos e segundos por quilômetro ou por milha. Quanto menor o número, mais rápido."
+  },
+  {
+   "q": "Como as previsões de prova são calculadas?",
+   "a": "Usam a fórmula de Riegel, que reduz um pouco o seu ritmo conforme a distância aumenta. São estimativas. Supõem que você esteja treinado para a distância maior, e os resultados reais dependem do treino, do percurso e do clima."
+  },
+  {
+   "q": "Como converto min/km em min/milha?",
+   "a": "Multiplique o ritmo por quilômetro por 1,609. Um ritmo de 5:00 por km é 8:03 por milha."
+  },
+  {
+   "q": "Posso usar para caminhada ou ciclismo?",
+   "a": "Sim. O ritmo e a velocidade servem para qualquer movimento constante. As previsões de prova são feitas para corrida."
+  }
+ ]
+}

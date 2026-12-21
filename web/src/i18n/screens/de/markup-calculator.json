@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "cost": "Kosten",
+    "markupPct": "Aufschlag (%)",
+    "sellingPrice": "Verkaufspreis",
+    "marginWant": "Gewünschte Marge (%)",
+    "error.marginUnder": "Die Marge muss unter 100 % liegen.",
+    "error.markupAbove": "Der Aufschlag muss über -100 % liegen.",
+    "error.priceMore": "Der Verkaufspreis muss größer als 0 sein.",
+    "error.costMore": "Die Kosten müssen größer als 0 sein.",
+    "error.both": "Geben Sie beide Zahlen ein.",
+    "know.title": "Was wissen Sie?",
+    "know.aria": "Was berechnet werden soll",
+    "tab.markup": "Kosten und Aufschlag",
+    "tab.price": "Kosten und Preis",
+    "tab.margin": "Preis und Marge",
+    "result.title": "Ergebnis",
+    "profit": "Gewinn",
+    "markupDef": "Aufschlag (Gewinn auf die Kosten)",
+    "marginDef": "Marge (Gewinn auf den Preis)",
+    "note": "Der Aufschlag ist der Gewinn geteilt durch die Kosten. Die Marge ist der Gewinn geteilt durch den Verkaufspreis und deshalb immer niedriger."
+  }
+}

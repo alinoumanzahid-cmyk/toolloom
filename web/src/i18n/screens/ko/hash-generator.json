@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "해시 생성기",
+    "ariaMode": "해시할 대상",
+    "tabText": "텍스트",
+    "tabFile": "파일",
+    "textLabel": "해시할 텍스트",
+    "fileLabel": "파일 선택",
+    "error.read": "이 파일을 읽을 수 없습니다.",
+    "error.tooBig": "{name}: 500 MB보다 큽니다.",
+    "compareLabel": "받은 해시와 비교",
+    "comparePlaceholder": "확인할 해시를 붙여넣으세요",
+    "matchYes": "{name} 해시와 일치합니다.",
+    "matchNo": "위의 어떤 해시와도 일치하지 않습니다.",
+    "privacy": "해시는 브라우저에서 계산됩니다. 입력하거나 선택한 내용은 업로드되지 않습니다."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi il tuo file PDF. Viene mostrato il numero di pagine.",
+    "Scegli se tenere o eliminare le pagine che scrivi.",
+    "Scrivi le pagine, per esempio 1, 3-5, 8. I numeri di pagina partono da 1.",
+    "Premi Crea PDF e scaricalo."
+  ],
+  "benefits": [
+    "Estrai pagine in un nuovo PDF, nell'ordine in cui le scrivi, oppure elimina pagine e tieni il resto.",
+    "Semplici elenchi di pagine come 1, 3-5, 8 che corrispondono a ciò che vedi nel tuo lettore PDF.",
+    "Mantiene il testo nitido, perché le pagine vengono copiate così come sono.",
+    "Privato: il tuo documento non lascia mai il dispositivo."
+  ],
+  "examples": [
+    "Scrivendo 2, 4-5 si tengono le pagine 2, 4 e 5 in un PDF di 3 pagine.",
+    "Scrivendo 1 con Elimina queste pagine si rimuove la copertina e si tiene il resto."
+  ],
+  "faq": [
+    {
+      "q": "I miei PDF vengono caricati?",
+      "a": "No. Le pagine vengono estratte nel tuo browser, quindi il file resta sul tuo dispositivo."
+    },
+    {
+      "q": "Come scrivo l'elenco delle pagine?",
+      "a": "Separa le pagine con virgole e usa un trattino per un intervallo, per esempio 1, 3-5, 8. I numeri di pagina partono da 1. Le pagine vengono usate nell'ordine in cui le scrivi."
+    },
+    {
+      "q": "Posso riordinare le pagine con questo strumento?",
+      "a": "Sì. In modalità Tieni, 3, 1, 2 crea un PDF con la pagina 3 per prima, poi la 1, poi la 2."
+    },
+    {
+      "q": "Posso eliminare tutte le pagine?",
+      "a": "No. Un PDF ha bisogno di almeno una pagina, quindi vedrai un messaggio se l'elenco rimuove tutte le pagine."
+    },
+    {
+      "q": "E i PDF protetti da password?",
+      "a": "Qui non si possono modificare. Prima rimuovi la password nell'app che hai usato per proteggerli."
+    },
+    {
+      "q": "Segnalibri, campi dei moduli e link vengono mantenuti?",
+      "a": "Contenuto delle pagine, testo e immagini vengono mantenuti. Segnalibri, campi dei moduli e link ad altre pagine potrebbero non essere conservati."
+    }
+  ]
+}

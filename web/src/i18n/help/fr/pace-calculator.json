@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez les kilomètres ou les miles et saisissez la distance, ou appuyez sur un bouton de course rapide comme 10 km.",
+    "Saisissez votre temps en heures, minutes et secondes.",
+    "Lisez votre allure par kilomètre et par mile, ainsi que votre vitesse.",
+    "Consultez les temps estimés pour d'autres distances de course."
+  ],
+  "benefits": [
+    "Affiche l'allure en minutes par km et par mile en même temps.",
+    "Donne la vitesse en km/h et en mph.",
+    "Estime les temps pour 5 km, 10 km, semi-marathon et marathon.",
+    "Gratuit, privé, et sans compte."
+  ],
+  "examples": [
+    "Courir 10 km en 50 minutes correspond à une allure de 5:00 par km, 8:03 par mile et une vitesse de 12 km/h.",
+    "Un 5 km en 25 minutes laisse prévoir environ 3:59:47 sur un marathon, avec un bon entraînement.",
+    "Un semi-marathon en 1 heure 45 minutes correspond à environ 4:59 par km."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que l'allure ?",
+      "a": "L'allure est le temps qu'il vous faut pour parcourir une unité de distance, généralement écrite en minutes et secondes par kilomètre ou par mile. Un nombre plus petit signifie plus rapide."
+    },
+    {
+      "q": "Comment les prévisions de course sont-elles calculées ?",
+      "a": "Elles utilisent la formule de Riegel, qui ralentit un peu votre allure quand la distance augmente. Ce sont des estimations. Elles supposent que vous êtes entraîné pour la distance plus longue, et les résultats réels dépendent de l'entraînement, du parcours et de la météo."
+    },
+    {
+      "q": "Comment convertir des min/km en min/mile ?",
+      "a": "Multipliez l'allure par kilomètre par 1,609. Une allure de 5:00 par km donne 8:03 par mile."
+    },
+    {
+      "q": "Puis-je l'utiliser pour la marche ou le vélo ?",
+      "a": "Oui. L'allure et la vitesse fonctionnent pour tout déplacement régulier. Les prévisions de course sont prévues pour la course à pied."
+    }
+  ]
+}

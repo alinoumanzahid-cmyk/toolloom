@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Yatırımın başlangıç değerini girin.",
+    "Bitiş değerini ve aradaki yıl sayısını girin.",
+    "Bileşik yıllık büyüme oranını ve toplam büyümeyi okuyun."
+  ],
+  "benefits": [
+    "Toplam kazancı karşılaştırabileceğiniz yıllık bir orana çevirir.",
+    "Toplam büyümeyi ve oranın bitiş değerinizi verdiğini gösteren bir kontrol sunar.",
+    "2,5 gibi yıl kesirlerini kabul eder.",
+    "Ücretsizdir, hiçbir şey hiçbir yere gönderilmez."
+  ],
+  "examples": [
+    "10.000’in 3 yılda 15.000’e çıkması %14,47 CAGR’dir.",
+    "1.000’in 5 yılda 2.000’e ikiye katlanması %14,87 CAGR’dir.",
+    "10.000’in 5 yılda 18.000’e çıkması yılda yaklaşık %12,47’dir."
+  ],
+  "faq": [
+    {
+      "q": "CAGR ne demek?",
+      "a": "Bileşik yıllık büyüme oranı demektir (compound annual growth rate). Bir değeri başladığı yerden bittiği yere, her yıl büyümenin üstüne büyüme eklenerek ulaştıracak sabit yıllık orandır."
+    },
+    {
+      "q": "Formülü nedir?",
+      "a": "CAGR = (bitiş değeri ÷ başlangıç değeri) üssü (1 ÷ yıl sayısı), eksi bir."
+    },
+    {
+      "q": "CAGR ortalama getiriyle aynı mı?",
+      "a": "Hayır. Yıllık getirilerin ortalaması bileşik etkiyi yok sayar ve daha yüksek görünebilir. CAGR ise yılda gerçekten kazandığınızdır, düzleştirilmiş olarak."
+    },
+    {
+      "q": "Gelecekteki getirileri tahmin eder mi?",
+      "a": "Hayır. Gerçek yatırımlar yıldan yıla inip çıkar. CAGR yalnızca iki nokta arasındaki geçmiş yolu anlatır."
+    }
+  ]
+}

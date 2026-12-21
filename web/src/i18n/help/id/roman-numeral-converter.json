@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Ketik angka dari 1 sampai 3999, atau angka Romawi seperti XIV.",
+    "Nilai hasil konversi langsung muncul di bawah.",
+    "Tekan Salin untuk memakainya."
+  ],
+  "benefits": [
+    "Mengubah dua arah tanpa perlu memilih mode.",
+    "Memeriksa bahwa angka Romawi ditulis dalam bentuk baku.",
+    "Dimulai dengan tahun ini sebagai contoh.",
+    "Gratis dan privat."
+  ],
+  "examples": [
+    "2026 adalah MMXXVI.",
+    "MCMXCIV adalah 1994.",
+    "49 adalah XLIX, yaitu 40 (XL) ditambah 9 (IX)."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara kerja angka Romawi?",
+      "a": "I adalah 1, V adalah 5, X adalah 10, L adalah 50, C adalah 100, D adalah 500, dan M adalah 1000. Simbol yang lebih kecil sebelum simbol yang lebih besar dikurangkan, jadi IV adalah 4 dan IX adalah 9."
+    },
+    {
+      "q": "Mengapa 4000 tidak diperbolehkan?",
+      "a": "Sistem baku tidak memiliki satu simbol pun di atas M, jadi angkanya berkisar dari 1 sampai 3999."
+    },
+    {
+      "q": "Mengapa IIII atau VX ditolak?",
+      "a": "Bentuk baku menulis 4 sebagai IV, dan V tidak pernah bisa dikurangkan. Hanya bentuk baku yang diterima agar hasilnya tidak ambigu. Beberapa jam memang memakai IIII."
+    },
+    {
+      "q": "Apakah ada angka Romawi untuk nol?",
+      "a": "Tidak. Bangsa Romawi tidak memiliki simbol untuk nol."
+    }
+  ]
+}

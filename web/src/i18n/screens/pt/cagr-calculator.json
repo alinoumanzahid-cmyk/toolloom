@@ -1,0 +1,19 @@
+{
+ "strings": {
+  "error.start": "O valor inicial deve ser maior que 0.",
+  "error.end": "O valor final não pode ser negativo.",
+  "error.years": "O número de anos deve ser maior que 0.",
+  "error.all": "Digite os três números.",
+  "investment.title": "Seu investimento",
+  "startValue": "Valor inicial",
+  "endValue": "Valor final",
+  "years": "Número de anos",
+  "growth.title": "Taxa de crescimento",
+  "rate.title": "Taxa de crescimento anual composta",
+  "totalGrowth": "Crescimento total",
+  "gain": "Ganho",
+  "check": "Conferência: valor inicial crescendo a essa taxa",
+  "empty": "Digite seus números.",
+  "note": "O CAGR é a taxa anual constante que levaria você do valor inicial ao valor final. Os retornos reais sobem e descem. Ele não prevê o futuro."
+ }
+}

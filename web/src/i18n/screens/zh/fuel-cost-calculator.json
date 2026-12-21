@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "距离必须大于零。",
+    "error.economy": "油耗必须大于零。",
+    "error.price": "油价不能为负数。",
+    "tripDetails": "行程信息",
+    "distance": "距离",
+    "distanceUnit": "距离单位",
+    "unit.km": "公里",
+    "unit.mi": "英里",
+    "economy": "油耗",
+    "economyUnit": "油耗单位",
+    "eff.l100": "每百公里升数",
+    "eff.kml": "每升公里数",
+    "eff.mpgus": "每美制加仑英里数",
+    "eff.mpguk": "每英制加仑英里数",
+    "price": "油价",
+    "priceUnit": "价格单位",
+    "priceUnit.l": "每升",
+    "priceUnit.usgal": "每美制加仑",
+    "priceUnit.ukgal": "每英制加仑",
+    "tripCost": "行程费用",
+    "fuelNeeded": "所需燃油",
+    "litres": "{n} 升",
+    "totalCost": "总费用",
+    "costPerKm": "每公里费用",
+    "costPerMile": "每英里费用",
+    "enterAll": "请输入距离、油耗和油价。",
+    "note": "仅为估算。实际油耗会因车速、路况和载重而不同。"
+  }
+}

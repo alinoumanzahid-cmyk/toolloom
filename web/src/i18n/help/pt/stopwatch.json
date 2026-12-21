@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Toque em Iniciar para começar a cronometrar.",
+  "Toque em Volta para registrar uma volta sem parar o relógio.",
+  "Toque em Parar para pausar e em Continuar para seguir do mesmo tempo.",
+  "Toque em Redefinir para limpar o tempo e as voltas."
+ ],
+ "benefits": [
+  "Mostra centésimos de segundo.",
+  "Tabela de voltas com o tempo de cada volta e o total acumulado.",
+  "Marca suas voltas mais rápida e mais lenta.",
+  "Grátis, sem conta e sem nada para instalar."
+ ],
+ "examples": [
+  "Depois de 1 minuto e 23,45 segundos ele mostra 01:23.45.",
+  "Voltas aos 20 s, 45 s e 80 s dão tempos de volta de 20, 25 e 35 segundos.",
+  "Passada uma hora ele mostra também as horas, por exemplo 1:02:03.40."
+ ],
+ "faq": [
+  {
+   "q": "Qual é a precisão?",
+   "a": "Ele usa o relógio de alta resolução do navegador e mostra centésimos de segundo. A tela atualiza um pouco mais devagar que isso, mas o tempo registrado quando você toca em um botão é exato."
+  },
+  {
+   "q": "Qual é a diferença entre volta e total?",
+   "a": "O tempo da volta é quanto aquela volta durou. O total é o tempo desde que você começou."
+  },
+  {
+   "q": "Ele continua correndo em outra aba?",
+   "a": "Sim. Ele mede o tempo real decorrido, então a leitura está correta quando você volta à aba."
+  },
+  {
+   "q": "Minhas voltas são salvas?",
+   "a": "Não. Elas ficam na página até você redefinir ou fechá-la."
+  }
+ ]
+}

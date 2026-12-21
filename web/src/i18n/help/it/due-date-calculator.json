@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scegli il primo giorno dell'ultima mestruazione.",
+    "Inserisci la durata media del tuo ciclo. Lascia 28 se non sei sicura.",
+    "Leggi la data presunta del parto, a quante settimane e giorni sei e quanti giorni mancano.",
+    "Conferma la data con la tua ostetrica o il tuo medico, che potrebbe correggerla dopo un'ecografia."
+  ],
+  "benefits": [
+    "Adatta la data per cicli più lunghi o più corti di 28 giorni.",
+    "Mostra settimane e giorni, trimestre e giorni rimanenti.",
+    "Stima anche la data del concepimento.",
+    "Le tue date non vengono mai salvate né inviate da nessuna parte."
+  ],
+  "examples": [
+    "Un'ultima mestruazione iniziata il 1 gennaio 2026 con un ciclo di 28 giorni dà una data presunta dell'8 ottobre 2026.",
+    "La stessa data di inizio con un ciclo di 32 giorni dà il 12 ottobre 2026, quattro giorni dopo.",
+    "Sei settimane dopo quella data di inizio sei a 6 settimane 0 giorni, nel primo trimestre."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola la data presunta del parto?",
+      "a": "Si usa la regola di Naegele: 280 giorni (40 settimane) dopo il primo giorno dell'ultima mestruazione, anticipati o posticipati se il ciclo è più corto o più lungo di 28 giorni."
+    },
+    {
+      "q": "Quanto è precisa?",
+      "a": "È una stima. Solo circa il 5% dei bambini nasce nella data presunta e un parto normale può avvenire tra la 37ª e la 42ª settimana. Un'ecografia di datazione può dare una data più precisa."
+    },
+    {
+      "q": "E se non so la data dell'ultima mestruazione?",
+      "a": "Chiedi alla tua ostetrica o al tuo medico. Possono datare la gravidanza con un'ecografia."
+    },
+    {
+      "q": "Quando inizia ogni trimestre?",
+      "a": "Questo strumento conta il primo trimestre fino alla fine della settimana 13, il secondo dalla settimana 14 alla 27 e il terzo dalla settimana 28 in poi."
+    }
+  ]
+}

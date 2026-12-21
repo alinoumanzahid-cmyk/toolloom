@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scegli Testo per scrivere o incollare qualcosa, oppure File per sceglierne uno dal tuo dispositivo.",
+    "Leggi i quattro hash. Si aggiornano mentre scrivi.",
+    "Per verificare un download, incolla nella casella di confronto il checksum fornito da chi lo pubblica.",
+    "Premi Copia accanto a un hash per usarlo."
+  ],
+  "benefits": [
+    "Calcola l'hash di file fino a 500 MB senza caricarli.",
+    "Mostra quattro algoritmi contemporaneamente.",
+    "Confronta con un checksum e ti dice quale algoritmo corrisponde.",
+    "Usa la crittografia integrata nel browser, quindi non c'è nulla di extra da caricare."
+  ],
+  "examples": [
+    "L'hash SHA-256 del testo abc inizia con ba7816bf ed è lungo 64 caratteri.",
+    "Calcola l'hash di un programma di installazione scaricato e confrontalo con lo SHA-256 sulla pagina del produttore per verificare che non sia stato modificato.",
+    "Un testo vuoto dà un hash SHA-256 che inizia con e3b0c442."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è un hash?",
+      "a": "Un hash è un'impronta di lunghezza fissa di alcuni dati. Lo stesso input dà sempre lo stesso hash, e anche la modifica di un solo carattere ne produce uno completamente diverso."
+    },
+    {
+      "q": "Perché MD5 non è incluso?",
+      "a": "MD5 non è più sicuro e non è disponibile nella crittografia integrata dei browser. Oggi la scelta abituale è SHA-256."
+    },
+    {
+      "q": "Un hash si può riportare al testo originale?",
+      "a": "No. Un hash è a senso unico. Input brevi o comuni possono essere indovinati provando molte combinazioni, quindi non usare un hash semplice per conservare le password."
+    },
+    {
+      "q": "Come verifico un file scaricato?",
+      "a": "Calcola qui l'hash del file e confronta il risultato con il checksum sulla pagina di chi lo pubblica. Se coincidono, il file è quello che hanno pubblicato."
+    }
+  ]
+}

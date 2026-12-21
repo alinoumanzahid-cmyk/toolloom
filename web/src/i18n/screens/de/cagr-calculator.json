@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "Der Anfangswert muss größer als 0 sein.",
+    "error.end": "Der Endwert darf nicht negativ sein.",
+    "error.years": "Die Anzahl der Jahre muss größer als 0 sein.",
+    "error.all": "Geben Sie alle drei Zahlen ein.",
+    "investment.title": "Ihre Geldanlage",
+    "startValue": "Anfangswert",
+    "endValue": "Endwert",
+    "years": "Anzahl der Jahre",
+    "growth.title": "Wachstumsrate",
+    "rate.title": "Durchschnittliche jährliche Wachstumsrate (CAGR)",
+    "totalGrowth": "Gesamtwachstum",
+    "gain": "Gewinn",
+    "check": "Kontrolle: Anfangswert mit dieser Rate gewachsen",
+    "empty": "Geben Sie Ihre Zahlen ein.",
+    "note": "Die CAGR ist die gleichmäßige jährliche Rate, die Sie vom Anfangs- zum Endwert bringt. Echte Renditen schwanken. Sie sagt nichts über die Zukunft voraus."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "label": "Trieur de texte",
+    "yourText": "Votre texte",
+    "pasteHere": "Collez votre texte ici…",
+    "result": "Résultat",
+    "resultHere": "Le résultat s'affiche ici.",
+    "sortBy": "Trier par",
+    "sort.alpha": "Alphabétique",
+    "sort.natural": "Naturel (item2 avant item10)",
+    "sort.number": "Nombre",
+    "sort.length": "Longueur de la ligne",
+    "sort.random": "Mélange aléatoire",
+    "shuffle": "Mélanger à nouveau",
+    "options": "Options",
+    "descending": "Décroissant (Z à A, du plus grand au plus petit)",
+    "matchCase": "Respecter la casse",
+    "removeEmpty": "Supprimer les lignes vides"
+  }
+}

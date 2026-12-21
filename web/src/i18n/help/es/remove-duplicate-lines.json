@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega tu lista, un elemento por línea.",
+    "Elige si las mayúsculas y los espacios al final de las líneas deben contar.",
+    "Marca Quitar líneas vacías si también quieres eliminar las líneas en blanco.",
+    "Lee el resultado y pulsa Copiar."
+  ],
+  "benefits": [
+    "Conserva la primera copia de cada línea, en el orden original.",
+    "Puede ignorar las mayúsculas y los espacios al comparar.",
+    "Muestra cuántas líneas se quitaron y cuántas quedan.",
+    "Privado: tu texto nunca sale de tu navegador."
+  ],
+  "examples": [
+    "Una lista de correos electrónicos con repetidos se convierte en una lista con cada dirección una sola vez.",
+    "Manzana, manzana y MANZANA cuentan como una sola línea cuando está activada la opción Ignorar mayúsculas."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué copia de un duplicado se conserva?",
+      "a": "La primera. Las copias posteriores se quitan y las líneas que quedan mantienen su orden original."
+    },
+    {
+      "q": "¿Trata Manzana y manzana como iguales?",
+      "a": "Solo si Ignorar mayúsculas está activado. Viene desactivado, así que las dos se conservan como líneas distintas."
+    },
+    {
+      "q": "¿Ordena mis líneas?",
+      "a": "No. El orden no cambia. Para ordenar también, usa el Ordenador de texto."
+    },
+    {
+      "q": "¿Qué pasa con los espacios al final de una línea?",
+      "a": "Con Ignorar los espacios al inicio y al final activado, 'x' y 'x ' cuentan como la misma línea. La línea que se conserva queda exactamente como la escribiste."
+    },
+    {
+      "q": "¿Se sube mi texto?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

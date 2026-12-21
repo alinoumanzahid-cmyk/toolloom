@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih hari pertama haid terakhir Anda.",
+    "Masukkan rata-rata panjang siklus Anda. Biarkan 28 jika Anda tidak yakin.",
+    "Lihat hari perkiraan lahir, usia kehamilan Anda dalam minggu dan hari, serta sisa harinya.",
+    "Konfirmasikan tanggal Anda dengan bidan atau dokter, yang mungkin menyesuaikannya setelah USG."
+  ],
+  "benefits": [
+    "Menyesuaikan tanggal untuk siklus yang lebih panjang atau lebih pendek dari 28 hari.",
+    "Menampilkan minggu dan hari, trimester, dan sisa hari.",
+    "Memperkirakan juga tanggal pembuahan.",
+    "Tanggal Anda tidak pernah disimpan atau dikirim ke mana pun."
+  ],
+  "examples": [
+    "Haid terakhir yang dimulai pada 1 Januari 2026 dengan siklus 28 hari menghasilkan hari perkiraan lahir 8 Oktober 2026.",
+    "Tanggal mulai yang sama dengan siklus 32 hari menghasilkan 12 Oktober 2026, empat hari lebih lambat.",
+    "Enam minggu setelah tanggal mulai itu, usia kehamilan Anda 6 minggu 0 hari, di trimester pertama."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana hari perkiraan lahir dihitung?",
+      "a": "Alat ini memakai aturan Naegele: 280 hari (40 minggu) setelah hari pertama haid terakhir Anda, dimajukan atau dimundurkan jika siklus Anda lebih pendek atau lebih panjang dari 28 hari."
+    },
+    {
+      "q": "Seberapa akurat hasilnya?",
+      "a": "Ini hanya perkiraan. Hanya sekitar 5% bayi lahir pada hari perkiraan lahir, dan persalinan normal bisa terjadi antara minggu ke-37 dan ke-42. USG penentuan usia kehamilan bisa memberi tanggal yang lebih tepat."
+    },
+    {
+      "q": "Bagaimana jika saya tidak tahu tanggal haid terakhir?",
+      "a": "Tanyakan kepada bidan atau dokter Anda. Mereka bisa menentukan usia kehamilan dengan USG."
+    },
+    {
+      "q": "Kapan setiap trimester dimulai?",
+      "a": "Alat ini menghitung trimester pertama sampai akhir minggu ke-13, trimester kedua dari minggu ke-14 sampai minggu ke-27, dan trimester ketiga dari minggu ke-28 dan seterusnya."
+    }
+  ]
+}

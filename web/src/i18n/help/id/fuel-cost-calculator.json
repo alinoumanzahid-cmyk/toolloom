@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Masukkan jarak dan pilih mil atau kilometer.",
+    "Masukkan konsumsi bahan bakar Anda dan pilih satuannya: L/100 km, km per liter, MPG AS, atau MPG Inggris.",
+    "Masukkan harga bahan bakar dan pilih per liter, per galon AS, atau per galon Inggris.",
+    "Lihat bahan bakar yang dibutuhkan, total biaya, dan biaya per mil atau kilometer."
+  ],
+  "benefits": [
+    "Mendukung setiap satuan konsumsi bahan bakar yang umum, termasuk MPG AS dan Inggris, yang tidak sama.",
+    "Campur satuan dengan bebas, misalnya jarak tempuh dalam kilometer dengan harga per galon.",
+    "Menampilkan biaya per mil atau kilometer, yang berguna untuk membandingkan mobil atau patungan biaya.",
+    "Privat dan instan: tidak ada yang keluar dari browser Anda."
+  ],
+  "examples": [
+    "300 km dengan 7.5 L/100 km membutuhkan 22.5 liter, yang berbiaya 33.75 dengan harga 1.50 per liter.",
+    "Galon Inggris lebih besar daripada galon AS, jadi 40 MPG Inggris sekitar 33.3 MPG AS."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana menghitung biaya bahan bakar untuk perjalanan?",
+      "a": "Hitung bahan bakar yang terpakai dari jarak dan konsumsi bahan bakar, lalu kalikan dengan harganya. Pada 7.5 L/100 km, 300 km memakai 300 x 7.5 / 100 = 22.5 liter."
+    },
+    {
+      "q": "Apa beda MPG AS dan Inggris?",
+      "a": "Galon Inggris (imperial) sekitar 20% lebih besar daripada galon AS, jadi mobil yang sama menunjukkan angka MPG Inggris yang lebih tinggi. Pilih satuan yang dilaporkan mobil Anda."
+    },
+    {
+      "q": "Bagaimana mengubah MPG ke L/100 km?",
+      "a": "Bagi 235.21 dengan MPG AS, atau 282.48 dengan MPG Inggris. Misalnya, 30 MPG AS sekitar 7.84 L/100 km."
+    },
+    {
+      "q": "Apakah perkiraannya tepat?",
+      "a": "Ini hanya perkiraan. Pemakaian bahan bakar sebenarnya berubah menurut kecepatan, lalu lintas, cuaca, beban, dan gaya mengemudi."
+    },
+    {
+      "q": "Bisakah dipakai untuk perjalanan pulang pergi?",
+      "a": "Bisa. Masukkan total jarak untuk kedua arah."
+    },
+    {
+      "q": "Apakah data saya disimpan?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

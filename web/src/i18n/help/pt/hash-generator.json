@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Escolha Texto para digitar ou colar algo, ou Arquivo para escolher um arquivo do seu dispositivo.",
+  "Veja os quatro hashes. Eles se atualizam enquanto você digita.",
+  "Para conferir um download, cole na caixa de comparação o checksum que o fornecedor informou.",
+  "Toque em Copiar ao lado de qualquer hash para usá-lo."
+ ],
+ "benefits": [
+  "Gera hash de arquivos de até 500 MB sem enviá-los.",
+  "Mostra quatro algoritmos ao mesmo tempo.",
+  "Compara com um checksum e diz qual algoritmo correspondeu.",
+  "Usa a criptografia nativa do seu navegador, então não há nada extra para carregar."
+ ],
+ "examples": [
+  "O hash SHA-256 do texto abc começa com ba7816bf e tem 64 caracteres.",
+  "Gere o hash de um instalador que você baixou e compare com o SHA-256 da página do fabricante para confirmar que ele não foi alterado.",
+  "Um texto vazio gera um hash SHA-256 que começa com e3b0c442."
+ ],
+ "faq": [
+  {
+   "q": "O que é um hash?",
+   "a": "Um hash é uma impressão digital de tamanho fixo de alguns dados. A mesma entrada sempre dá o mesmo hash, e até a mudança de um único caractere gera um hash totalmente diferente."
+  },
+  {
+   "q": "Por que o MD5 não está incluído?",
+   "a": "O MD5 está quebrado para uso em segurança e não está disponível na criptografia nativa dos navegadores. Hoje a escolha usual é o SHA-256."
+  },
+  {
+   "q": "Dá para transformar um hash de volta no texto original?",
+   "a": "Não. O hash é de mão única. Entradas curtas ou comuns podem ser descobertas por tentativa, então não use um hash simples para guardar senhas."
+  },
+  {
+   "q": "Como confiro um arquivo baixado?",
+   "a": "Gere o hash do arquivo aqui e compare o resultado com o checksum da página do fornecedor. Se forem iguais, o arquivo é o que ele publicou."
+  }
+ ]
+}

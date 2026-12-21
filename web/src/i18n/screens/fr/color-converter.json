@@ -1,0 +1,12 @@
+{
+  "strings": {
+    "aria": "Convertisseur de couleurs",
+    "typeLabel": "Saisissez une couleur dans n'importe quel format",
+    "pickLabel": "Ou choisissez-en une",
+    "placeholder": "#1E90FF, rgb(30, 144, 255) ou hsl(210, 100%, 56%)",
+    "pickerAria": "Sélecteur de couleur",
+    "empty": "Saisissez une couleur pour la convertir.",
+    "error": "Cette couleur n'a pas été reconnue. Essayez un code hexadécimal comme #1E90FF, rgb(30, 144, 255) ou hsl(210, 100%, 56%).",
+    "cmykNote": "Le CMJN affiché ici est une simple estimation basée sur l'écran. Les imprimantes utilisent des profils colorimétriques, les couleurs imprimées peuvent donc différer."
+  }
+}

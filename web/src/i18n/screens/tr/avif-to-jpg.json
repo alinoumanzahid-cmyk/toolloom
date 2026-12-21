@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "AVIF çevirici",
+    "error.wrongType": "{name}: bu araç AVIF görselleri kabul eder.",
+    "error.empty": "{name}: dosya boş.",
+    "error.tooLarge": "{name}: 50 MB’tan büyük.",
+    "drop.title": "AVIF görsellerini buraya sürükleyip bırakın",
+    "drop.hint": "AVIF, her biri en fazla 50 MB. Tarayıcınızın AVIF açabilmesi gerekir (güncel tüm tarayıcılar açabilir).",
+    "drop.button": "AVIF görselleri seç",
+    "convertToLabel": "Şuna çevir",
+    "convertTo": "{format} biçimine çevir",
+    "quality": "Kalite",
+    "qualityAria": "JPG kalitesi",
+    "downloadAllZip": "Tümünü indir (ZIP)",
+    "clearAll": "Tümünü temizle"
+  }
+}

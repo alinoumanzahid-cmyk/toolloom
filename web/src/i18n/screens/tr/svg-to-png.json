@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "SVG’den PNG’ye çevirici",
+    "chooseFile": "Bir SVG dosyası seçin",
+    "pasteCode": "Veya SVG kodunu yapıştırın",
+    "format": "Biçim",
+    "size": "Boyut",
+    "background": "Arka plan",
+    "bg.transparent": "Saydam",
+    "bg.white": "Beyaz",
+    "bg.black": "Siyah",
+    "sizeInfo": "Resim {width} × {height} piksel olacak (SVG {svgWidth} × {svgHeight}).",
+    "error.tooLarge": "Bu boyut çok büyük. Daha küçük bir boyut seçin.",
+    "error.fileTooBig": "{name}: 5 MB’tan büyük.",
+    "error.drawFailed": "Bu SVG çizilemedi. Kodun eksiksiz ve geçerli olduğunu kontrol edin.",
+    "error.notSvg": "Bu SVG koduna benzemiyor. <svg ile başlamalıdır.",
+    "preview": "Önizleme",
+    "previewAlt": "SVG’niz",
+    "converting": "Çevriliyor…",
+    "downloadFormat": "{format} olarak indir",
+    "privacy": "SVG cihazınızda çizilir ve hiçbir yere yüklenmez. SVG içindeki betikler çalışmaz. ({size})"
+  }
+}

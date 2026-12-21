@@ -1,0 +1,16 @@
+{
+ "strings": {
+  "label": "Remover espaços extras",
+  "yourText": "Seu texto",
+  "pasteHere": "Cole seu texto aqui…",
+  "result": "Resultado",
+  "resultHere": "O resultado aparece aqui.",
+  "cleanUp": "Limpeza",
+  "collapse": "Trocar espaços e tabulações repetidos por um único espaço",
+  "trimLines": "Remover espaços no início e no fim de cada linha",
+  "fixSpecial": "Corrigir espaços estranhos (não separáveis e de largura zero)",
+  "limitBlank": "Reduzir várias linhas em branco a uma",
+  "note.one": "{n} caractere removido.",
+  "note.other": "{n} caracteres removidos."
+ }
+}

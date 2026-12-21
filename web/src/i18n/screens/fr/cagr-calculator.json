@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "La valeur de départ doit être supérieure à 0.",
+    "error.end": "La valeur finale ne peut pas être négative.",
+    "error.years": "Le nombre d'années doit être supérieur à 0.",
+    "error.all": "Saisissez les trois nombres.",
+    "investment.title": "Votre investissement",
+    "startValue": "Valeur de départ",
+    "endValue": "Valeur finale",
+    "years": "Nombre d'années",
+    "growth.title": "Taux de croissance",
+    "rate.title": "Taux de croissance annuel moyen",
+    "totalGrowth": "Croissance totale",
+    "gain": "Gain",
+    "check": "Vérification : le départ avec ce taux",
+    "empty": "Saisissez vos nombres.",
+    "note": "Le TCAC est le taux annuel constant qui mènerait de la valeur de départ à la valeur finale. Les rendements réels montent et descendent. Il ne prédit pas l'avenir."
+  }
+}

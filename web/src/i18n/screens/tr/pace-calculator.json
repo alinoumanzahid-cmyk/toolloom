@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "error.distance": "0’dan büyük bir mesafe girin.",
+    "error.time": "0’dan büyük bir süre girin.",
+    "error.max": "1.000 veya daha küçük bir mesafe girin.",
+    "race.5k": "5K",
+    "race.10k": "10K",
+    "race.half": "Yarı maraton",
+    "race.marathon": "Maraton",
+    "run.title": "Koşunuz",
+    "unit.aria": "Mesafe birimi",
+    "unit.km": "Kilometre",
+    "unit.mi": "Mil",
+    "distance": "Mesafe ({unit})",
+    "hours": "Saat",
+    "minutes": "Dakika",
+    "seconds": "Saniye",
+    "quick.aria": "Hızlı mesafeler",
+    "pace.title": "Tempo ve hız",
+    "perKm": "km başına",
+    "perMile": "Mil başına tempo",
+    "speed": "Hız",
+    "speed.value": "{kmh} km/sa ({mph} mph)",
+    "estimates": "Diğer mesafeler için tahmini süreler",
+    "note": "Tahminlerde Riegel formülü kullanılır; mesafe uzadıkça temponuz biraz düşer. Bunlar tahmindir ve daha uzun mesafe için antrenman yaptığınızı varsayar."
+  }
+}

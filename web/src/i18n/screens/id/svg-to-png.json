@@ -1,0 +1,23 @@
+{
+  "strings": {
+    "ariaLabel": "Pengubah SVG ke PNG",
+    "chooseFile": "Pilih file SVG",
+    "pasteCode": "Atau tempel kode SVG",
+    "format": "Format",
+    "size": "Ukuran",
+    "background": "Latar belakang",
+    "bg.transparent": "Transparan",
+    "bg.white": "Putih",
+    "bg.black": "Hitam",
+    "sizeInfo": "Gambar akan berukuran {width} × {height} piksel (SVG-nya {svgWidth} × {svgHeight}).",
+    "error.tooLarge": "Ukuran itu terlalu besar. Pilih ukuran yang lebih kecil.",
+    "error.fileTooBig": "{name}: lebih besar dari 5 MB.",
+    "error.drawFailed": "SVG ini tidak dapat digambar. Pastikan kodenya lengkap dan valid.",
+    "error.notSvg": "Ini tidak terlihat seperti kode SVG. Kode harus diawali dengan <svg.",
+    "preview": "Pratinjau",
+    "previewAlt": "SVG Anda",
+    "converting": "Mengubah…",
+    "downloadFormat": "Unduh {format}",
+    "privacy": "SVG digambar di perangkat Anda dan tidak pernah diunggah. Skrip di dalam SVG tidak dijalankan. ({size})"
+  }
+}

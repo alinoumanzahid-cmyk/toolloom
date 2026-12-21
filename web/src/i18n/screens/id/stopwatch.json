@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "label": "Stopwatch",
+    "stop": "Berhenti",
+    "resume": "Lanjutkan",
+    "start": "Mulai",
+    "lap": "Lap",
+    "lapTime": "Waktu lap",
+    "total": "Total",
+    "fastest": "(tercepat)",
+    "slowest": "(terlambat)"
+  }
+}

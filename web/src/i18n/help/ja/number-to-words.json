@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "「数字」を選ぶか、小切手の金額なら「金額」を選びます。",
+    "数字または金額を入力します。カンマ区切りでも構いません。",
+    "金額の場合は通貨を選びます。one hundred and twentyのように and を入れたいときは、イギリス式にチェックを入れます。",
+    "「コピー」を押すと、英単語を使えます。"
+  ],
+  "benefits": [
+    "999 quadrillion（18桁）までの数を扱えます。",
+    "小切手モードでは、ドル、ポンド、ユーロと、セントやペンスに対応します。",
+    "アメリカ式とイギリス式の表記に対応します。",
+    "無料で、プライバシーも安心です。"
+  ],
+  "examples": [
+    "1234は、one thousand two hundred thirty-four。イギリス式ではone thousand two hundred and thirty-fourです。",
+    "1234.56をアメリカの小切手の金額にすると、one thousand two hundred thirty-four dollars and fifty-six centsです。",
+    "3.14は、three point one fourです。"
+  ],
+  "faq": [
+    {
+      "q": "小切手に金額を書くにはどうしますか？",
+      "a": "長い欄に金額を英単語で、枠の中に数字で書きます。ここで「金額」モードを使うと、one hundred dollars and fifty centsのような英単語が得られます。"
+    },
+    {
+      "q": "アメリカ式とイギリス式の違いは何ですか？",
+      "a": "イギリス英語では、one hundred and fiveのように、百の位の後に and を入れます。アメリカ英語では通常、one hundred fiveのように入れません。"
+    },
+    {
+      "q": "小数はどう読みますか？",
+      "a": "「数字」モードでは、小数点の後の数字を1つずつ読みます。3.14は、three point one fourです。"
+    },
+    {
+      "q": "どれくらい大きな数まで使えますか？",
+      "a": "18桁、つまり999 quadrillionまでです。"
+    }
+  ]
+}

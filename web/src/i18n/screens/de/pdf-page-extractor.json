@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaLabel.delete": "PDF-Seiten löschen",
+    "ariaLabel.extract": "PDF-Seiten extrahieren",
+    "pageCount.one": "{n} Seite",
+    "pageCount.other": "{n} Seiten",
+    "modeLegend": "Was mit den eingegebenen Seiten geschehen soll",
+    "modeKeep": "Nur diese Seiten behalten",
+    "modeDelete": "Diese Seiten löschen",
+    "pagesToDelete": "Zu löschende Seiten",
+    "pages": "Seiten",
+    "pagesHint": "zum Beispiel 1, 3-5, 8",
+    "plan.one": "Die neue PDF hat {n} Seite: {list}",
+    "plan.other": "Die neue PDF hat {n} Seiten: {list}",
+    "plan.typeDelete": "Geben Sie die zu löschenden Seiten ein.",
+    "plan.type": "Geben Sie die Seiten ein.",
+    "creating": "Wird erstellt…",
+    "create": "PDF erstellen",
+    "chooseAnother": "Andere PDF auswählen",
+    "created.one": "Eine PDF mit {n} Seite wurde erstellt.",
+    "created.other": "Eine PDF mit {n} Seiten wurde erstellt.",
+    "error.create": "Die PDF konnte nicht erstellt werden."
+  }
+}

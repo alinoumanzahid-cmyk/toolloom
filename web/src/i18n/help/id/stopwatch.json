@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Tekan Mulai untuk mulai menghitung waktu.",
+    "Tekan Lap untuk mencatat satu lap tanpa menghentikan jam.",
+    "Tekan Berhenti untuk menjeda, lalu Lanjutkan untuk meneruskan dari waktu yang sama.",
+    "Tekan Atur ulang untuk menghapus waktu dan lap."
+  ],
+  "benefits": [
+    "Menampilkan per seperseratus detik.",
+    "Tabel lap dengan waktu setiap lap dan total berjalan.",
+    "Menandai lap tercepat dan terlambat Anda.",
+    "Gratis, tanpa akun dan tanpa perlu memasang apa pun."
+  ],
+  "examples": [
+    "Setelah 1 menit 23.45 detik, tampilannya 01:23.45.",
+    "Lap pada 20 detik, 45 detik, dan 80 detik menghasilkan waktu lap 20, 25, dan 35 detik.",
+    "Lewat satu jam, jamnya juga ditampilkan, misalnya 1:02:03.40."
+  ],
+  "faq": [
+    {
+      "q": "Seberapa akurat alat ini?",
+      "a": "Alat ini memakai jam beresolusi tinggi milik browser dan menampilkan per seperseratus detik. Penyegaran tampilan sedikit lebih lambat dari itu, tetapi waktu yang tercatat saat Anda menekan tombol tepat."
+    },
+    {
+      "q": "Apa beda lap dan total?",
+      "a": "Waktu lap adalah lama lap tersebut. Total adalah waktu sejak Anda mulai."
+    },
+    {
+      "q": "Apakah tetap berjalan di tab lain?",
+      "a": "Ya. Alat ini mengukur waktu yang benar-benar berlalu, jadi angkanya tepat saat Anda kembali ke tab ini."
+    },
+    {
+      "q": "Apakah lap saya disimpan?",
+      "a": "Tidak. Lap tetap ada di halaman sampai Anda mengatur ulang atau menutupnya."
+    }
+  ]
+}

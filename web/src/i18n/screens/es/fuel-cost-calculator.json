@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "La distancia debe ser mayor que cero.",
+    "error.economy": "El rendimiento del combustible debe ser mayor que cero.",
+    "error.price": "El precio del combustible no puede ser negativo.",
+    "tripDetails": "Datos del viaje",
+    "distance": "Distancia",
+    "distanceUnit": "Unidad de distancia",
+    "unit.km": "Kilómetros",
+    "unit.mi": "Millas",
+    "economy": "Rendimiento del combustible",
+    "economyUnit": "Unidad de rendimiento",
+    "eff.l100": "Litros por 100 km",
+    "eff.kml": "Kilómetros por litro",
+    "eff.mpgus": "Millas por galón estadounidense",
+    "eff.mpguk": "Millas por galón británico",
+    "price": "Precio del combustible",
+    "priceUnit": "Unidad del precio",
+    "priceUnit.l": "Por litro",
+    "priceUnit.usgal": "Por galón estadounidense",
+    "priceUnit.ukgal": "Por galón británico",
+    "tripCost": "Costo del viaje",
+    "fuelNeeded": "Combustible necesario",
+    "litres": "{n} litros",
+    "totalCost": "Costo total",
+    "costPerKm": "Costo por kilómetro",
+    "costPerMile": "Costo por milla",
+    "enterAll": "Introduce la distancia, el rendimiento y el precio del combustible.",
+    "note": "Es una estimación. El consumo real varía según la velocidad, el tráfico y la carga."
+  }
+}

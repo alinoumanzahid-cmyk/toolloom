@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "PDF’den metne",
+    "progress": "{page}. sayfa okunuyor, toplam {total}…",
+    "error.unreadable": "PDF okunamadı.",
+    "error.copyBlocked": "Kopyalama engellendi. Metni seçip kendiniz kopyalayın.",
+    "pages.one": "{n} sayfa",
+    "pages.other": "{n} sayfa",
+    "empty": "Metin bulunamadı. Bu PDF büyük olasılıkla bir tarama veya belgenin fotoğrafı, yani yazıları resim. Bu araç metin içeren resimleri okuyamaz.",
+    "headings": "Her sayfanın önüne “Sayfa n” başlığı ekle",
+    "extractedText": "Çıkarılan metin",
+    "copyText": "Metni kopyala",
+    "downloadTxt": ".txt olarak indir",
+    "chooseAnother": "Başka bir PDF seç"
+  }
+}

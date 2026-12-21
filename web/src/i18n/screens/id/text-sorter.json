@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "label": "Pengurut teks",
+    "yourText": "Teks Anda",
+    "pasteHere": "Tempel teks Anda di sini…",
+    "result": "Hasil",
+    "resultHere": "Hasil muncul di sini.",
+    "sortBy": "Urutkan menurut",
+    "sort.alpha": "Abjad",
+    "sort.natural": "Alami (item2 sebelum item10)",
+    "sort.number": "Angka",
+    "sort.length": "Panjang baris",
+    "sort.random": "Acak",
+    "shuffle": "Acak lagi",
+    "options": "Opsi",
+    "descending": "Menurun (Z ke A, terbesar dulu)",
+    "matchCase": "Peka huruf besar/kecil",
+    "removeEmpty": "Hapus baris kosong"
+  }
+}

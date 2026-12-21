@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Saisissez une couleur comme #1E90FF, rgb(30, 144, 255) ou hsl(210, 100%, 56%), ou utilisez le sélecteur de couleur.",
+    "Lisez les valeurs HEX, RGB, HSL et CMJN.",
+    "Appuyez sur Copier à côté de celle dont vous avez besoin."
+  ],
+  "benefits": [
+    "Comprend le HEX (3 ou 6 chiffres), rgb() et hsl() en entrée.",
+    "Affiche les quatre formats côte à côte.",
+    "Échantillon en direct pour voir la couleur.",
+    "Gratuit et privé, sans rien envoyer nulle part."
+  ],
+  "examples": [
+    "#1E90FF correspond à rgb(30, 144, 255), hsl(210, 100%, 56%) et cmyk(88%, 44%, 0%, 0%).",
+    "Le code court #ABC signifie #AABBCC.",
+    "hsl(120, 100%, 25%) est un vert foncé, #008000."
+  ],
+  "faq": [
+    {
+      "q": "Que sont HEX, RGB, HSL et CMJN ?",
+      "a": "HEX et RGB décrivent une couleur par ses quantités de rouge, de vert et de bleu, et servent sur les écrans. HSL décrit la teinte, la saturation et la luminosité, ce qui est plus facile à ajuster à la main. CMJN utilise les encres cyan, magenta, jaune et noir pour l'impression."
+    },
+    {
+      "q": "Le CMJN correspondra-t-il à ce que mon imprimante imprime ?",
+      "a": "Pas exactement. Le CMJN affiché ici est une simple estimation basée sur l'écran. Les imprimantes utilisent des profils colorimétriques : demandez donc les valeurs exactes à votre imprimeur."
+    },
+    {
+      "q": "Puis-je saisir un nom de couleur comme bleu ?",
+      "a": "Pas encore. Utilisez un code HEX, une valeur rgb() ou hsl(), ou le sélecteur de couleur."
+    },
+    {
+      "q": "Pourquoi les valeurs sont-elles arrondies ?",
+      "a": "HSL et CMJN sont affichés en nombres entiers, comme on les écrit habituellement : une conversion dans l'autre sens peut donc différer d'un cran."
+    }
+  ]
+}

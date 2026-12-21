@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "error.distance": "Die Strecke muss größer als null sein.",
+    "error.economy": "Der Verbrauch muss größer als null sein.",
+    "error.price": "Der Kraftstoffpreis darf nicht negativ sein.",
+    "tripDetails": "Fahrtdetails",
+    "distance": "Strecke",
+    "distanceUnit": "Einheit der Strecke",
+    "unit.km": "Kilometer",
+    "unit.mi": "Meilen",
+    "economy": "Kraftstoffverbrauch",
+    "economyUnit": "Einheit des Verbrauchs",
+    "eff.l100": "Liter pro 100 km",
+    "eff.kml": "Kilometer pro Liter",
+    "eff.mpgus": "Meilen pro US-Gallone",
+    "eff.mpguk": "Meilen pro britischer Gallone",
+    "price": "Kraftstoffpreis",
+    "priceUnit": "Einheit des Preises",
+    "priceUnit.l": "Pro Liter",
+    "priceUnit.usgal": "Pro US-Gallone",
+    "priceUnit.ukgal": "Pro britischer Gallone",
+    "tripCost": "Fahrtkosten",
+    "fuelNeeded": "Benötigter Kraftstoff",
+    "litres": "{n} Liter",
+    "totalCost": "Gesamtkosten",
+    "costPerKm": "Kosten pro Kilometer",
+    "costPerMile": "Kosten pro Meile",
+    "enterAll": "Geben Sie Strecke, Kraftstoffverbrauch und Kraftstoffpreis ein.",
+    "note": "Eine Schätzung. Der tatsächliche Verbrauch hängt von Geschwindigkeit, Verkehr und Beladung ab."
+  }
+}

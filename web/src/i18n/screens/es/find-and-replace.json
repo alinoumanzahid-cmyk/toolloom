@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "label": "Buscar y reemplazar",
+    "yourText": "Tu texto",
+    "pasteHere": "Pega aquí tu texto…",
+    "result": "Resultado",
+    "resultHere": "El resultado aparece aquí.",
+    "find": "Buscar",
+    "replaceWith": "Reemplazar con",
+    "options": "Opciones",
+    "matchCase": "Distinguir mayúsculas",
+    "wholeWord": "Solo palabras completas",
+    "regex": "Expresión regular",
+    "note.one": "Se hizo {n} reemplazo.",
+    "note.other": "Se hicieron {n} reemplazos.",
+    "error.tooLong": "El texto es demasiado largo. Usa 2 millones de caracteres o menos.",
+    "error.badRegex": "Esta expresión regular no es válida."
+  }
+}

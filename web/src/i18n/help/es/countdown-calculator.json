@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Si quieres, escribe un nombre para el evento, como un viaje o una fecha límite.",
+    "Elige la fecha y la hora hacia la que cuentas.",
+    "Mira cómo bajan en vivo los días, las horas, los minutos y los segundos.",
+    "Cuando pasa ese momento, las mismas cifras muestran cuánto hace de eso."
+  ],
+  "benefits": [
+    "En vivo al segundo, así que puedes dejar la página abierta y verlo avanzar.",
+    "Sirve para vacaciones, cumpleaños, exámenes, lanzamientos y fechas límite, y para contar hacia adelante desde fechas pasadas.",
+    "Usa el reloj y la zona horaria de tu dispositivo, así que la fecha y la hora son las locales.",
+    "Privado e instantáneo: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "El 15 de diciembre faltan exactamente 10 días para el 25 de diciembre a la misma hora.",
+    "Una cuenta regresiva hacia una fecha pasada muestra cuánto hace de eso, por ejemplo 3 días y 2 horas."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué zona horaria usa la cuenta regresiva?",
+      "a": "La zona horaria local de tu dispositivo. La fecha y la hora que eliges se leen como hora local, y la cuenta sigue el reloj de tu dispositivo."
+    },
+    {
+      "q": "¿Cuenta hacia atrás mientras la página está cerrada?",
+      "a": "La cuenta se calcula con el reloj cada segundo mientras la página está abierta. Cuando vuelves, muestra enseguida el tiempo restante correcto, pero tienes que elegir la fecha otra vez, porque no se guarda nada."
+    },
+    {
+      "q": "¿Qué pasa cuando llega la hora?",
+      "a": "Los números se detienen en cero y luego empiezan a contar cuánto hace de ese momento."
+    },
+    {
+      "q": "¿Por qué los días restantes pueden diferir en uno de otra calculadora?",
+      "a": "Esta cuenta periodos completos de 24 horas desde el momento actual. Las calculadoras que cuentan días de calendario pueden incluir el día de hoy."
+    },
+    {
+      "q": "¿Puedo contar hacia una fecha dentro de muchos años?",
+      "a": "Sí. Sirve cualquier fecha y hora. La cifra de días simplemente es mayor."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. No se guarda ni se envía nada."
+    }
+  ]
+}

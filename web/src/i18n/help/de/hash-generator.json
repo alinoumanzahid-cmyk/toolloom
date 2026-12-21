@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wählen Sie Text, um etwas einzugeben oder einzufügen, oder Datei, um eine Datei von Ihrem Gerät auszuwählen.",
+    "Lesen Sie die vier Hashes ab. Sie aktualisieren sich während der Eingabe.",
+    "Um einen Download zu prüfen, fügen Sie die Prüfsumme des Herausgebers in das Vergleichsfeld ein.",
+    "Drücken Sie neben einem Hash auf Kopieren, um ihn zu verwenden."
+  ],
+  "benefits": [
+    "Hasht Dateien bis 500 MB, ohne sie hochzuladen.",
+    "Zeigt vier Algorithmen gleichzeitig.",
+    "Vergleicht mit einer Prüfsumme und zeigt, welcher Algorithmus übereinstimmt.",
+    "Nutzt die eingebaute Kryptografie Ihres Browsers, es muss also nichts zusätzlich geladen werden."
+  ],
+  "examples": [
+    "Der SHA-256-Hash des Textes abc beginnt mit ba7816bf und ist 64 Zeichen lang.",
+    "Hashen Sie ein heruntergeladenes Installationsprogramm und vergleichen Sie es mit dem SHA-256 auf der Seite des Anbieters, um sicherzugehen, dass es nicht verändert wurde.",
+    "Ein leerer Text ergibt einen SHA-256-Hash, der mit e3b0c442 beginnt."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ein Hash?",
+      "a": "Ein Hash ist ein Fingerabdruck fester Länge von Daten. Dieselbe Eingabe ergibt immer denselben Hash, und schon die Änderung eines Zeichens ergibt einen völlig anderen."
+    },
+    {
+      "q": "Warum ist MD5 nicht enthalten?",
+      "a": "MD5 ist für Sicherheitszwecke gebrochen und in der eingebauten Kryptografie der Browser nicht verfügbar. SHA-256 ist heute die übliche Wahl."
+    },
+    {
+      "q": "Kann man einen Hash wieder in den Originaltext zurückverwandeln?",
+      "a": "Nein. Ein Hash ist eine Einbahnstraße. Kurze oder häufige Eingaben lassen sich durch Ausprobieren vieler Möglichkeiten erraten, nutzen Sie daher keinen einfachen Hash zum Speichern von Passwörtern."
+    },
+    {
+      "q": "Wie prüfe ich eine heruntergeladene Datei?",
+      "a": "Hashen Sie die Datei hier und vergleichen Sie das Ergebnis mit der Prüfsumme auf der Seite des Herausgebers. Stimmen sie überein, ist es die Datei, die er veröffentlicht hat."
+    }
+  ]
+}

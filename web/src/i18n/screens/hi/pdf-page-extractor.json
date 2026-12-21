@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaLabel.delete": "PDF पेज हटाने वाला",
+    "ariaLabel.extract": "PDF पेज निकालने वाला",
+    "pageCount.one": "{n} पेज",
+    "pageCount.other": "{n} पेज",
+    "modeLegend": "आपके लिखे पेजों के साथ क्या करना है",
+    "modeKeep": "सिर्फ़ यही पेज रखें",
+    "modeDelete": "ये पेज हटाएँ",
+    "pagesToDelete": "हटाने के पेज",
+    "pages": "पेज",
+    "pagesHint": "जैसे 1, 3-5, 8",
+    "plan.one": "नई PDF में {n} पेज होगा: {list}",
+    "plan.other": "नई PDF में {n} पेज होंगे: {list}",
+    "plan.typeDelete": "हटाने के पेज लिखें।",
+    "plan.type": "पेज लिखें।",
+    "creating": "बन रही है…",
+    "create": "PDF बनाएँ",
+    "chooseAnother": "दूसरी PDF चुनें",
+    "created.one": "{n} पेज की PDF बन गई।",
+    "created.other": "{n} पेज की PDF बन गई।",
+    "error.create": "PDF बनाई नहीं जा सकी।"
+  }
+}

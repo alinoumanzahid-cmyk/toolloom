@@ -1,0 +1,18 @@
+{
+ "strings": {
+  "card.title": "Data, hora e fuso",
+  "field.date": "Data",
+  "field.time": "Hora",
+  "field.timeZone": "Fuso horário",
+  "yourDevice": "{tz} (seu dispositivo)",
+  "useMine": "Usar meu fuso horário",
+  "useNow": "Usar a hora atual",
+  "error.invalid": "Digite uma data e hora válidas.",
+  "result.title": "O mesmo momento ao redor do mundo",
+  "col.city": "Cidade",
+  "col.time": "Hora",
+  "col.date": "Data",
+  "col.offset": "Diferença",
+  "dayDiff": " ({diff} dia)"
+ }
+}

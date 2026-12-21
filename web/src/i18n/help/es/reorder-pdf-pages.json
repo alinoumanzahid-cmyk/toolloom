@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Elige un PDF. Aparecen miniaturas de sus páginas.",
+    "Usa las flechas bajo una página para moverla antes o después. Usa la cruz para quitarla.",
+    "Pulsa Invertir el orden para dar la vuelta a todo el documento, o Restablecer para empezar de nuevo.",
+    "Pulsa Guardar el nuevo PDF."
+  ],
+  "benefits": [
+    "Las vistas previas de las páginas facilitan encontrar la página correcta.",
+    "Mueve, quita e invierte en un solo lugar.",
+    "El archivo original nunca se modifica. Obtienes un PDF nuevo.",
+    "Todo ocurre en tu dispositivo."
+  ],
+  "examples": [
+    "Mueve la última página al principio para que sea la portada.",
+    "Invierte un documento escaneado que entró al revés.",
+    "Quita una página en blanco e intercambia dos páginas de una sola vez."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo reordenar páginas sin subir mi PDF?",
+      "a": "Sí. Las páginas se muestran y se reorganizan en tu navegador, y el PDF nuevo se crea en tu dispositivo."
+    },
+    {
+      "q": "¿Cuántas páginas admite?",
+      "a": "Se muestran vistas previas para PDF de hasta 60 páginas. Los archivos más largos también funcionan, pero los recuadros muestran números de página en lugar de imágenes."
+    },
+    {
+      "q": "¿También puedo eliminar páginas aquí?",
+      "a": "Sí. Pulsa la cruz bajo una página. Para quitar muchas páginas por número, el Extractor de páginas de PDF es más rápido."
+    },
+    {
+      "q": "¿Cambiará la calidad?",
+      "a": "No. Las páginas se copian tal cual, así que el texto sigue nítido y se puede buscar."
+    },
+    {
+      "q": "¿Por qué no se abre mi PDF?",
+      "a": "Puede estar dañado o protegido con contraseña. Los archivos protegidos con contraseña deben desbloquearse primero."
+    }
+  ]
+}

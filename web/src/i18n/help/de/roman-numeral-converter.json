@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Geben Sie eine Zahl von 1 bis 3999 oder eine römische Zahl wie XIV ein.",
+    "Der umgerechnete Wert erscheint sofort darunter.",
+    "Drücken Sie Kopieren, um ihn zu verwenden."
+  ],
+  "benefits": [
+    "Rechnet in beide Richtungen um, ohne dass Sie einen Modus wählen müssen.",
+    "Prüft, ob eine römische Zahl in der Standardform geschrieben ist.",
+    "Beginnt mit dem aktuellen Jahr als Beispiel.",
+    "Kostenlos und privat."
+  ],
+  "examples": [
+    "2026 ist MMXXVI.",
+    "MCMXCIV ist 1994.",
+    "49 ist XLIX, also 40 (XL) plus 9 (IX)."
+  ],
+  "faq": [
+    {
+      "q": "Wie funktionieren römische Zahlen?",
+      "a": "I ist 1, V ist 5, X ist 10, L ist 50, C ist 100, D ist 500 und M ist 1000. Steht ein kleineres Zeichen vor einem größeren, wird es abgezogen, also ist IV gleich 4 und IX gleich 9."
+    },
+    {
+      "q": "Warum ist 4000 nicht erlaubt?",
+      "a": "Das Standardsystem hat kein einzelnes Zeichen über M, daher reichen die Zahlen von 1 bis 3999."
+    },
+    {
+      "q": "Warum werden IIII oder VX abgelehnt?",
+      "a": "Die Standardform schreibt 4 als IV, und V kann nie abgezogen werden. Nur die Standardform wird akzeptiert, damit das Ergebnis eindeutig ist. Einige Zifferblätter verwenden tatsächlich IIII."
+    },
+    {
+      "q": "Gibt es eine römische Zahl für null?",
+      "a": "Nein. Die Römer hatten kein Zeichen für null."
+    }
+  ]
+}

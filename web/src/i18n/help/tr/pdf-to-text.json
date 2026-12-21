@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Bir PDF seçin veya kutuya sürükleyin.",
+    "Her sayfa okunurken bekleyin. Metin aşağıda görünür.",
+    "Her sayfadan önce bir Sayfa başlığı istiyorsanız kutuyu işaretleyin.",
+    "Metni kopyala’ya veya .txt olarak indir’e basın."
+  ],
+  "benefits": [
+    "Cihazınızda çalışır, bu yüzden gizli belgeler gizli kalır.",
+    "Her şeyi tek tıkla kopyalar veya bir .txt dosyası olarak kaydeder.",
+    "İsteğe bağlı sayfa başlıkları uzun belgelerin takibini kolaylaştırır.",
+    "Bir PDF’in gerçek metin içermeyen bir tarama olduğunu açıkça söyler."
+  ],
+  "examples": [
+    "Bir raporun sözcüklerini bir e-postaya veya belgeye yapıştırmak için kopyalayın.",
+    "Bir makaleyi okumak veya aramak için .txt dosyası olarak kaydedin.",
+    "Bir PDF’in gerçek metin mi yoksa yalnızca sayfa resimleri mi içerdiğini hızlıca kontrol edin."
+  ],
+  "faq": [
+    {
+      "q": "Neden hiç metin bulamadı?",
+      "a": "PDF büyük olasılıkla bir tarama veya fotoğraf; yani yazılar resim. Bu araç yalnızca gerçek metni okur. Taramalar için optik karakter tanıma (OCR) gerekir."
+    },
+    {
+      "q": "Düzeni korur mu?",
+      "a": "Okuma sırasını ve satır sonlarını korur, ancak sütunları, tabloları veya biçimlendirmeyi korumaz. Sonuç düz metindir."
+    },
+    {
+      "q": "Resimlerin içindeki metni okur mu?",
+      "a": "Hayır. Yalnızca PDF’te metin olarak saklanan metin çıkarılır."
+    },
+    {
+      "q": "Belgem yükleniyor mu?",
+      "a": "Hayır. PDF tarayıcınızın içinde okunur ve cihazınızdan çıkmaz."
+    },
+    {
+      "q": "Bazı sözcükler neden garip görünüyor?",
+      "a": "Bazı PDF’ler metni alışılmadık bir biçimde saklar; bu da eksik boşluklara veya tuhaf karakterlere yol açabilir. Kontrol olarak PDF okuyucunun kendisinden kopyalamayı deneyin."
+    }
+  ]
+}

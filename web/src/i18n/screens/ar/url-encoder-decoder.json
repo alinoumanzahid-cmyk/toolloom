@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "yourInput": "المُدخل",
+    "result": "النتيجة",
+    "resultPlaceholder": "تظهر النتيجة هنا.",
+    "common.copy": "نسخ",
+    "common.copied": "تم النسخ",
+    "common.clear": "مسح",
+    "url.label": "ترميز الروابط وفك ترميزها",
+    "url.placeholderEncode": "اكتب نصًا أو رابطًا أو الصقه لترميزه…",
+    "url.placeholderDecode": "الصق رابطًا أو نصًا مرمّزًا لفك ترميزه…",
+    "url.mode": "الوضع",
+    "url.encode": "ترميز",
+    "url.decode": "فك الترميز",
+    "url.scopeComponent": "القيمة كاملة (ترمّز أيضًا / ? & = و #)",
+    "url.scopeFull": "رابط كامل (تبقى / ? & = و # كما هي)",
+    "options": "خيارات",
+    "url.plus": "اعتبار + مسافة (بيانات النماذج)"
+  }
+}

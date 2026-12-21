@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il tuo elenco, un elemento per riga.",
+    "Scegli come ordinare e se l'ordine è crescente o decrescente.",
+    "Spunta Rimuovi le righe vuote o Distingui maiuscole e minuscole se serve.",
+    "Leggi il risultato e premi Copia."
+  ],
+  "benefits": [
+    "Ordina dalla A alla Z o dalla Z alla A.",
+    "L'ordine naturale mette item2 prima di item10.",
+    "Ordina i numeri per valore e le righe per lunghezza.",
+    "Può mescolare le righe a caso."
+  ],
+  "examples": [
+    "Ordinando banana, Apple, cherry si ottiene Apple, banana, cherry.",
+    "L'ordine naturale ordina correttamente item1, item2, item10, mentre il semplice ordine da A a Z mette item10 per primo."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è l'ordine naturale?",
+      "a": "I numeri dentro il testo vengono confrontati come numeri, quindi item2 viene prima di item10. L'ordine alfabetico semplice confronta lettera per lettera e mette item10 per primo."
+    },
+    {
+      "q": "Come funziona l'ordinamento dei numeri?",
+      "a": "Le righe che sono numeri vengono ordinate per valore, compresi decimali e negativi. Le virgole sono ignorate, quindi 1,000 vale 1000. Le righe che non sono numeri vanno in fondo nel loro ordine originale."
+    },
+    {
+      "q": "L'ordinamento distingue maiuscole e minuscole?",
+      "a": "Non di default, quindi Apple e banana si ordinano insieme. Spunta Distingui maiuscole e minuscole per mettere prima le maiuscole."
+    },
+    {
+      "q": "Quanto è casuale il mescolamento?",
+      "a": "Usa i numeri casuali sicuri del tuo browser, quindi ogni ordine è ugualmente probabile."
+    },
+    {
+      "q": "Il mio testo viene caricato?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

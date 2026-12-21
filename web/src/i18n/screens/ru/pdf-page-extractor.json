@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "ariaLabel.delete": "Удаление страниц из PDF",
+    "ariaLabel.extract": "Извлечение страниц из PDF",
+    "modeLegend": "Что сделать с указанными страницами",
+    "modeKeep": "Оставить только эти страницы",
+    "modeDelete": "Удалить эти страницы",
+    "pagesToDelete": "Страницы для удаления",
+    "pages": "Страницы",
+    "pagesHint": "например 1, 3-5, 8",
+    "plan.typeDelete": "Введите страницы для удаления.",
+    "plan.type": "Введите страницы.",
+    "creating": "Создание…",
+    "create": "Создать PDF",
+    "chooseAnother": "Выбрать другой PDF",
+    "error.create": "Не удалось создать PDF.",
+    "pageCount.one": "{n} страница",
+    "pageCount.few": "{n} страницы",
+    "pageCount.many": "{n} страниц",
+    "pageCount.other": "{n} страницы",
+    "plan.one": "В новом PDF будет {n} страница: {list}",
+    "plan.few": "В новом PDF будет {n} страницы: {list}",
+    "plan.many": "В новом PDF будет {n} страниц: {list}",
+    "plan.other": "В новом PDF будет {n} страницы: {list}",
+    "created.one": "Создан PDF из {n} страницы.",
+    "created.few": "Создан PDF из {n} страниц.",
+    "created.many": "Создан PDF из {n} страниц.",
+    "created.other": "Создан PDF из {n} страницы."
+  }
+}

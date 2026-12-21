@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "删除多余空格",
+    "yourText": "你的文本",
+    "pasteHere": "在这里粘贴文本…",
+    "result": "结果",
+    "resultHere": "结果会显示在这里。",
+    "cleanUp": "清理选项",
+    "collapse": "将重复的空格和制表符替换为一个空格",
+    "trimLines": "删除每行开头和结尾的空格",
+    "fixSpecial": "修复异常空格（不换行空格和零宽字符）",
+    "limitBlank": "将多个空行合并为一个",
+    "note.other": "已删除 {n} 个字符。"
+  }
+}

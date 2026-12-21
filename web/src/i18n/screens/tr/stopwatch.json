@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "label": "Kronometre",
+    "stop": "Durdur",
+    "resume": "Devam et",
+    "start": "Başlat",
+    "lap": "Tur",
+    "lapTime": "Tur süresi",
+    "total": "Toplam",
+    "fastest": "(en hızlı)",
+    "slowest": "(en yavaş)"
+  }
+}

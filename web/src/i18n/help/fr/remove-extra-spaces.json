@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez votre texte.",
+    "Cochez le nettoyage voulu : espaces répétées, espaces en fin de ligne, espaces inhabituelles, lignes vides.",
+    "Lisez le texte nettoyé et le nombre de caractères supprimés.",
+    "Appuyez sur Copier."
+  ],
+  "benefits": [
+    "Transforme les suites d'espaces et de tabulations en une seule espace.",
+    "Corrige les espaces insécables et de largeur nulle qui paraissent normales mais ne le sont pas.",
+    "Peut réduire plusieurs lignes vides à une seule.",
+    "Privé : votre texte ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "« Bonjour    le monde » devient « Bonjour le monde ».",
+    "Un texte copié depuis une page web avec des espaces insécables cachées devient du texte brut."
+  ],
+  "faq": [
+    {
+      "q": "Que sont les espaces inhabituelles ?",
+      "a": "Des caractères comme l'espace insécable ressemblent à une espace mais sont différents. Ils sont fréquents dans les textes copiés depuis des pages web et des traitements de texte, et peuvent perturber les recherches. Cet outil les transforme en espaces normales et supprime les caractères de largeur nulle."
+    },
+    {
+      "q": "Supprime-t-il les retours à la ligne ?",
+      "a": "Non. Les lignes restent telles quelles. Il ne modifie que les espaces, les tabulations et, si vous le cochez, les suites de lignes vides. Pour joindre des lignes, utilisez le Text Formatter."
+    },
+    {
+      "q": "Modifie-t-il les espaces à l'intérieur des mots ?",
+      "a": "Non. Une espace simple entre deux mots n'est jamais supprimée."
+    },
+    {
+      "q": "Les tabulations sont-elles comptées ?",
+      "a": "Oui. Deux espaces ou tabulations ou plus à la suite deviennent une seule espace."
+    },
+    {
+      "q": "Mon texte est-il envoyé ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

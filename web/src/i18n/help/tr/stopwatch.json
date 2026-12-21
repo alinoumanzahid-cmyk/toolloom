@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Zamanlamayı başlatmak için Başlat’a basın.",
+    "Saati durdurmadan bir tur kaydetmek için Tur’a basın.",
+    "Duraklatmak için Durdur’a, aynı süreden devam etmek için Devam et’e basın.",
+    "Süreyi ve turları silmek için Sıfırla’ya basın."
+  ],
+  "benefits": [
+    "Saniyenin yüzde birini gösterir.",
+    "Her tur süresini ve toplamı gösteren tur tablosu vardır.",
+    "En hızlı ve en yavaş turlarınızı işaretler.",
+    "Ücretsiz; hesap veya kurulum gerekmez."
+  ],
+  "examples": [
+    "1 dakika 23,45 saniye sonra 01:23.45 gösterir.",
+    "20 sn, 45 sn ve 80 sn’deki turlar 20, 25 ve 35 saniyelik tur süreleri verir.",
+    "Bir saati geçince saatleri de gösterir, örneğin 1:02:03.40."
+  ],
+  "faq": [
+    {
+      "q": "Ne kadar doğru?",
+      "a": "Tarayıcının yüksek çözünürlüklü saatini kullanır ve saniyenin yüzde birini gösterir. Ekran yenilemeleri bundan biraz yavaştır, ama bir düğmeye bastığınızda kaydedilen süre tamdır."
+    },
+    {
+      "q": "Tur ile toplam arasındaki fark nedir?",
+      "a": "Tur süresi, o turun ne kadar sürdüğüdür. Toplam ise başlattığınızdan beri geçen süredir."
+    },
+    {
+      "q": "Başka bir sekmedeyken çalışmaya devam eder mi?",
+      "a": "Evet. Gerçek geçen süreyi ölçer; bu yüzden sekmeye döndüğünüzde değer doğrudur."
+    },
+    {
+      "q": "Turlarım kaydediliyor mu?",
+      "a": "Hayır. Siz sıfırlayana veya sayfayı kapatana kadar sayfada kalır."
+    }
+  ]
+}

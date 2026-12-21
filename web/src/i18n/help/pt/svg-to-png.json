@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Escolha um arquivo SVG ou cole o código SVG.",
+  "Escolha PNG, JPG ou WebP, o multiplicador de tamanho e o fundo.",
+  "Confira a pré-visualização e o tamanho de saída.",
+  "Toque em Baixar."
+ ],
+ "benefits": [
+  "Resultados nítidos de 1x a 4x o tamanho do próprio SVG.",
+  "Mantém o fundo transparente em PNG e WebP.",
+  "Pré-visualização antes de baixar.",
+  "Scripts dentro de um SVG nunca são executados e nada é enviado."
+ ],
+ "examples": [
+  "Um SVG de 200 × 100 em 2x vira um PNG de 400 × 200.",
+  "Escolha um fundo branco ao salvar um logotipo como JPG.",
+  "Cole o código copiado de uma ferramenta de design e baixe-o como PNG para um site que não aceita SVG."
+ ],
+ "faq": [
+  {
+   "q": "Por que converter SVG em PNG?",
+   "a": "Alguns sites, programas de e-mail e aplicativos não aceitam SVG. O PNG funciona em quase todo lugar."
+  },
+  {
+   "q": "Como consigo uma imagem maior?",
+   "a": "O SVG é feito de formas, então pode ser desenhado em qualquer tamanho sem ficar borrado. Escolha 2x, 3x ou 4x para ter mais pixels."
+  },
+  {
+   "q": "O fundo será transparente?",
+   "a": "Em PNG e WebP, sim, por padrão. O JPG não pode ser transparente, então usa branco, a menos que você escolha preto."
+  },
+  {
+   "q": "Por que meu SVG fica diferente ou falha?",
+   "a": "SVGs que usam fontes instaladas no seu computador, ou que carregam imagens de outros sites, podem não ser desenhados igual. Converta o texto em contornos na sua ferramenta de design e incorpore as imagens dentro do SVG."
+  }
+ ]
+}

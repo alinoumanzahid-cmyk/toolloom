@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "重新排列 PDF 页面",
+    "count": "已保留 {n} 页，共 {count} 页",
+    "reverse": "倒序排列",
+    "pageAlt": "第 {p} 页",
+    "pageLabel": "第 {p} 页",
+    "moveEarlier": "将第 {p} 页前移",
+    "moveLater": "将第 {p} 页后移",
+    "removePage": "移除第 {p} 页",
+    "saving": "正在保存…",
+    "save": "保存新的 PDF",
+    "chooseAnother": "选择其他 PDF",
+    "error.saveFailed": "无法保存 PDF。",
+    "result.other": "已保存 {n} 页的 PDF。"
+  }
+}

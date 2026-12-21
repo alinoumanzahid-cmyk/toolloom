@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaLabel": "Pengubah AVIF",
+    "error.wrongType": "{name}: alat ini menerima gambar AVIF.",
+    "error.empty": "{name}: file kosong.",
+    "error.tooLarge": "{name}: lebih besar dari 50 MB.",
+    "drop.title": "Seret dan lepas gambar AVIF di sini",
+    "drop.hint": "AVIF, maksimal 50 MB per file. Browser Anda harus bisa membuka AVIF (semua browser terbaru bisa).",
+    "drop.button": "Pilih gambar AVIF",
+    "convertToLabel": "Ubah ke",
+    "convertTo": "Ubah ke {format}",
+    "quality": "Kualitas",
+    "qualityAria": "Kualitas JPG",
+    "downloadAllZip": "Unduh semua (ZIP)",
+    "clearAll": "Bersihkan semua"
+  }
+}

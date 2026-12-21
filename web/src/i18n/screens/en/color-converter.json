@@ -1,0 +1,12 @@
+{
+  "strings": {
+    "aria": "Colour converter",
+    "typeLabel": "Type a colour in any format",
+    "pickLabel": "Or pick one",
+    "placeholder": "#1E90FF, rgb(30, 144, 255) or hsl(210, 100%, 56%)",
+    "pickerAria": "Colour picker",
+    "empty": "Type a colour to convert it.",
+    "error": "That colour was not understood. Try a hex code such as #1E90FF, rgb(30, 144, 255) or hsl(210, 100%, 56%).",
+    "cmykNote": "CMYK here is a simple screen-based estimate. Printers use colour profiles, so printed colours can differ."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "aria.converter": "图片转 Base64 转换器",
+    "aria.outputFormat": "输出格式",
+    "aria.base64For": "{name} 的 Base64",
+    "format.uri": "Data URI",
+    "format.raw": "仅 Base64",
+    "format.img": "HTML img 标签",
+    "format.css": "CSS 背景",
+    "error.unreadable": "{name}：无法读取该文件。",
+    "error.copyBlocked": "你的浏览器阻止了复制。请选中文本后手动复制。",
+    "lengthNote": "{size} 的图片会变成 {length} 个字符的文本。",
+    "largeNote": "这是一张较大的图片。Base64 会让文件大小增加约三分之一，所以更适合用于小图标和徽标。",
+    "clearAll": "全部清除"
+  }
+}

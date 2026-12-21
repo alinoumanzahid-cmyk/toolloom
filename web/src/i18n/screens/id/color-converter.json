@@ -1,0 +1,12 @@
+{
+  "strings": {
+    "aria": "Pengubah warna",
+    "typeLabel": "Ketik warna dalam format apa pun",
+    "pickLabel": "Atau pilih satu",
+    "placeholder": "#1E90FF, rgb(30, 144, 255) atau hsl(210, 100%, 56%)",
+    "pickerAria": "Pemilih warna",
+    "empty": "Ketik warna untuk mengubahnya.",
+    "error": "Warna itu tidak dikenali. Coba kode hex seperti #1E90FF, rgb(30, 144, 255) atau hsl(210, 100%, 56%).",
+    "cmykNote": "CMYK di sini hanyalah perkiraan sederhana berbasis layar. Printer memakai profil warna, jadi warna cetak bisa berbeda."
+  }
+}

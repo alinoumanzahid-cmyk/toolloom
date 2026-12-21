@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.start": "Il valore iniziale deve essere maggiore di 0.",
+    "error.end": "Il valore finale non può essere negativo.",
+    "error.years": "Il numero di anni deve essere maggiore di 0.",
+    "error.all": "Inserisci tutti e tre i numeri.",
+    "investment.title": "Il tuo investimento",
+    "startValue": "Valore iniziale",
+    "endValue": "Valore finale",
+    "years": "Numero di anni",
+    "growth.title": "Tasso di crescita",
+    "rate.title": "Tasso di crescita annuo composto",
+    "totalGrowth": "Crescita totale",
+    "gain": "Guadagno",
+    "check": "Verifica: valore iniziale con quel tasso",
+    "empty": "Inserisci i tuoi numeri.",
+    "note": "Il CAGR è il tasso annuo costante che porterebbe dal valore iniziale a quello finale. I rendimenti reali salgono e scendono. Non prevede il futuro."
+  }
+}

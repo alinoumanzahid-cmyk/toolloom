@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Escolha Número, ou Dinheiro para o valor de um cheque.",
+  "Digite o número ou o valor. Vírgulas não atrapalham.",
+  "Para dinheiro, escolha a moeda. Marque o estilo britânico se quiser a palavra and, como em one hundred and twenty.",
+  "Toque em Copiar para usar as palavras."
+ ],
+ "benefits": [
+  "Aceita números de até 999 quatrilhões.",
+  "Modo cheque com dólares, libras ou euros e os centavos ou pence.",
+  "Escrita no estilo americano e no britânico.",
+  "Grátis e privada."
+ ],
+ "examples": [
+  "1234 é one thousand two hundred thirty-four e, no estilo britânico, one thousand two hundred and thirty-four.",
+  "1234.56 como valor de cheque americano é one thousand two hundred thirty-four dollars and fifty-six cents.",
+  "3.14 é three point one four."
+ ],
+ "faq": [
+  {
+   "q": "Como escrevo o valor em um cheque?",
+   "a": "Escreva o valor por extenso na linha longa e em algarismos na caixa. Use o modo Dinheiro aqui para obter as palavras, por exemplo one hundred dollars and fifty cents. As palavras são geradas em inglês."
+  },
+  {
+   "q": "Qual é a diferença entre o estilo americano e o britânico?",
+   "a": "O inglês britânico acrescenta and depois das centenas, como em one hundred and five. O inglês americano costuma omitir, como em one hundred five."
+  },
+  {
+   "q": "Como os decimais são lidos?",
+   "a": "No modo Número, cada dígito depois do ponto é lido separadamente, então 3.14 é three point one four."
+  },
+  {
+   "q": "Qual o tamanho máximo do número?",
+   "a": "Até 18 dígitos, que é 999 quatrilhões."
+  }
+ ]
+}

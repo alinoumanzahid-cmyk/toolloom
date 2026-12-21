@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il tuo elenco, un elemento per riga.",
+    "Scegli se contano le maiuscole e gli spazi a inizio e fine riga.",
+    "Spunta Rimuovi le righe vuote se vuoi eliminare anche quelle.",
+    "Leggi il risultato e premi Copia."
+  ],
+  "benefits": [
+    "Tiene la prima copia di ogni riga, nell'ordine originale.",
+    "Può ignorare maiuscole e spazi nel confronto.",
+    "Mostra quante righe sono state rimosse e quante ne restano.",
+    "Privato: il tuo testo non lascia mai il browser."
+  ],
+  "examples": [
+    "Un elenco di indirizzi email con ripetizioni diventa un elenco con ogni indirizzo una sola volta.",
+    "Apple, apple e APPLE contano come una sola riga quando Ignora maiuscole e minuscole è attivo."
+  ],
+  "faq": [
+    {
+      "q": "Quale copia di un duplicato viene tenuta?",
+      "a": "La prima. Le copie successive vengono rimosse e le righe rimaste mantengono l'ordine originale."
+    },
+    {
+      "q": "Considera uguali Apple e apple?",
+      "a": "Solo se Ignora maiuscole e minuscole è attivo. Di default è disattivato, quindi le due righe restano diverse."
+    },
+    {
+      "q": "Ordina le mie righe?",
+      "a": "No. L'ordine non cambia. Per ordinare usa anche Ordina testo."
+    },
+    {
+      "q": "E gli spazi a fine riga?",
+      "a": "Con Ignora gli spazi all'inizio e alla fine attivo, 'x' e 'x ' contano come la stessa riga. La riga mantenuta resta esattamente come l'hai scritta."
+    },
+    {
+      "q": "Il mio testo viene caricato?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

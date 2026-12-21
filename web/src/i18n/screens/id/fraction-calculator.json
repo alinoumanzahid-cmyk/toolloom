@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.enter": "Masukkan angka atau pecahan.",
+    "error.zeroBottom": "Penyebut pecahan tidak boleh 0.",
+    "error.digits": "Gunakan maksimal 9 angka di belakang koma desimal.",
+    "error.divZero": "Tidak bisa membagi dengan nol.",
+    "error.tooLarge": "Angkanya terlalu besar untuk kalkulator ini.",
+    "error.first": "Angka pertama: {error}",
+    "error.second": "Angka kedua: {error}",
+    "fractions.title": "Pecahan Anda",
+    "answer.title": "Jawaban",
+    "first": "Angka pertama",
+    "operation": "Operasi",
+    "second": "Angka kedua",
+    "hint": "Tulis 3/4, pecahan campuran seperti 1 1/2, bilangan bulat, atau desimal seperti 0.75.",
+    "fraction": "Pecahan",
+    "mixed": "Pecahan campuran",
+    "decimal": "Desimal"
+  }
+}

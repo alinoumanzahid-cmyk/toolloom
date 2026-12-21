@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaTool": "Karma (hash) oluşturucu",
+    "ariaMode": "Neyin karması alınacak",
+    "tabText": "Metin",
+    "tabFile": "Dosya",
+    "textLabel": "Karması alınacak metin",
+    "fileLabel": "Bir dosya seçin",
+    "error.read": "Bu dosya okunamadı.",
+    "error.tooBig": "{name}: 500 MB’tan büyük.",
+    "compareLabel": "Size verilen bir hash ile karşılaştırın",
+    "comparePlaceholder": "Kontrol etmek için bir hash yapıştırın",
+    "matchYes": "{name} hash’i ile eşleşiyor.",
+    "matchNo": "Yukarıdaki hash’lerin hiçbiriyle eşleşmiyor.",
+    "privacy": "Hash işlemi tarayıcınızda yapılır. Yazdığınız veya seçtiğiniz hiçbir şey yüklenmez."
+  }
+}

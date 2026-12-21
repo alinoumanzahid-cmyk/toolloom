@@ -1,0 +1,15 @@
+{
+  "strings": {
+    "label": "Remove duplicate lines",
+    "yourText": "Your text",
+    "pasteHere": "Paste your text here…",
+    "result": "Result",
+    "resultHere": "The result appears here.",
+    "options": "Options",
+    "ignoreCase": "Ignore capital letters",
+    "trim": "Ignore spaces at the start and end of lines",
+    "removeEmpty": "Remove empty lines",
+    "note.one": "{n} line removed, {kept} left.",
+    "note.other": "{n} lines removed, {kept} left."
+  }
+}
