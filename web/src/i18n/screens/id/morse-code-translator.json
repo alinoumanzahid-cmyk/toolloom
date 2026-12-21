@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "Penerjemah kode Morse",
+    "morse.direction": "Arah",
+    "morse.textToMorse": "Teks ke Morse",
+    "morse.morseToText": "Morse ke teks",
+    "morse.yourText": "Teks Anda",
+    "morse.yourMorse": "Kode Morse Anda",
+    "morse.separate": "Pisahkan huruf dengan spasi dan kata dengan / atau dua spasi.",
+    "morse.skipped": "Dilewati, karena Morse tidak punya kode untuk: {chars}",
+    "morse.result": "Hasil",
+    "morse.speedBefore": "Kecepatan pemutaran: ",
+    "morse.speedAfter": " kata per menit",
+    "morse.speed": "Kecepatan",
+    "morse.stop": "Berhenti",
+    "morse.play": "Putar suara",
+    "common.clear": "Bersihkan"
+  }
+}

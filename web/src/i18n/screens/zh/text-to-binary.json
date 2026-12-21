@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "文本转二进制转换器",
+    "direction": "方向",
+    "textToCode": "文本转编码",
+    "codeToText": "编码转文本",
+    "base": "进制",
+    "baseBinary": "二进制",
+    "baseHex": "十六进制",
+    "baseDecimal": "十进制",
+    "baseOctal": "八进制",
+    "yourText": "你的文字",
+    "yourCode": "你的编码",
+    "result": "结果",
+    "common.clear": "清除",
+    "error.multiple": "不带空格时，长度必须是 {size} 位的整数倍。",
+    "error.invalid": "“{token}”不是有效的{base}。",
+    "error.tooLarge": "“{token}”超过了一个字节（255）。",
+    "error.notUtf8": "这些字节不是有效的 UTF-8 文本。"
+  }
+}

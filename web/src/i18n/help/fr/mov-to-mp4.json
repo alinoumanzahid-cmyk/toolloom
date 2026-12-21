@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Choisissez ou déposez une vidéo MOV.",
+    "Appuyez sur Convertir en MP4.",
+    "Patientez pendant le traitement. Les grosses vidéos prennent plus de temps.",
+    "Votre fichier MP4 est enregistré dans vos téléchargements."
+  ],
+  "benefits": [
+    "Sans envoi : c'est privé et cela fonctionne avec de gros fichiers.",
+    "Sans filigrane, sans inscription, sans limite du nombre de conversions.",
+    "Copie souvent la vidéo sans la réencoder, donc la qualité est conservée.",
+    "Affiche la progression et permet d'annuler."
+  ],
+  "examples": [
+    "Convertissez un clip MOV pour qu'il se lise sur un appareil qui exige du MP4.",
+    "Préparez une version MP4 d'une vidéo pour un site web ou un e-mail."
+  ],
+  "faq": [
+    {
+      "q": "Ma vidéo est-elle envoyée quelque part ?",
+      "a": "Non. La conversion se fait dans votre navigateur. Rien n'est envoyé à un serveur."
+    },
+    {
+      "q": "La qualité va-t-elle baisser ?",
+      "a": "Si l'image et le son de votre fichier MOV sont déjà dans un format accepté par le MP4, ils sont copiés tels quels, ce qui est rapide et sans perte de qualité. Sinon, votre navigateur les réencode, ce qui prend plus de temps."
+    },
+    {
+      "q": "Pourquoi ma vidéo ne se convertit-elle pas ?",
+      "a": "Les navigateurs ne savent décoder que certains formats vidéo. Les vidéos en H.264 fonctionnent presque toujours. Certains formats plus récents, comme HEVC (H.265), ne fonctionnent pas dans tous les navigateurs."
+    },
+    {
+      "q": "Et si le son est absent ?",
+      "a": "Si votre navigateur ne peut pas convertir le son de ce type de fichier, la vidéo est enregistrée sans son et la page vous le signale. Essayez Chrome ou Edge sur un ordinateur."
+    },
+    {
+      "q": "Quelle taille de fichier est acceptée ?",
+      "a": "Jusqu'à 800 MB. Les grosses vidéos utilisent beaucoup de mémoire : fermez les autres onglets et gardez celui-ci ouvert."
+    },
+    {
+      "q": "Puis-je convertir plusieurs fichiers ?",
+      "a": "Un seul à la fois. Appuyez sur Effacer, puis choisissez le suivant."
+    }
+  ]
+}

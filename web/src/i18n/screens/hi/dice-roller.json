@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "पासा रोलर और सिक्का उछाल",
+    "rollTitle": "पासे फेंकें",
+    "diceLabel": "पासे (जैसे d20, 2d6 या 3d8+2)",
+    "quickAria": "झटपट पासे",
+    "error.notation": "पासे ऐसे लिखें: d20, 2d6 या 3d8+2।",
+    "error.count": "एक बार में 1 से {max} पासे फेंकें।",
+    "error.sides": "पासे के 2 से {max} पहलू होने चाहिए।",
+    "roll": "फेंकें",
+    "flipTitle": "सिक्के उछालें",
+    "coinsLabel": "कितने सिक्के (1 से {max})",
+    "flip": "उछालें",
+    "heads": "चित",
+    "tails": "पट",
+    "coinSummary": "{heads} चित, {tails} पट",
+    "history.coins.one": "{n} सिक्का",
+    "history.coins.other": "{n} सिक्के",
+    "recentTitle": "हाल के नतीजे",
+    "footnote": "हर बार आपके ब्राउज़र की सुरक्षित रैंडम संख्याएँ इस्तेमाल होती हैं, इसलिए हर पहलू के आने की संभावना बराबर है।"
+  }
+}

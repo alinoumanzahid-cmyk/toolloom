@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Pilih PDF atau seret ke kotak.",
+    "Buat tanda tangan Anda: gambar dengan mouse atau jari, atau ketik nama Anda.",
+    "Pilih halaman, atur ukuran, lalu klik pada pratinjau halaman tempat tanda tangan akan diletakkan.",
+    "Tekan Tanda tangani dan unduh."
+  ],
+  "benefits": [
+    "Gambar dengan mouse, trackpad, atau jari di ponsel.",
+    "Lihat tanda tangan di halaman sebelum menyimpan.",
+    "Dokumen dan tanda tangan Anda tidak pernah keluar dari perangkat.",
+    "Tanpa akun, tanpa watermark, dan tanpa batas pemakaian."
+  ],
+  "examples": [
+    "Tanda tangani formulir sewa di halaman terakhir lalu kirim kembali.",
+    "Tambahkan nama yang diketik ke kontrak singkat.",
+    "Letakkan tanda tangan di kanan bawah sebuah surat."
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini tanda tangan yang sah secara hukum?",
+      "a": "Alat ini menambahkan gambar tanda tangan Anda, yang diterima banyak orang dan organisasi untuk dokumen sehari-hari. Ini bukan tanda tangan digital tersertifikasi. Untuk kontrak yang membutuhkan tanda tangan tersertifikasi, tanyakan kepada pihak lain apa yang mereka syaratkan."
+    },
+    {
+      "q": "Apakah dokumen saya diunggah?",
+      "a": "Tidak. PDF dan tanda tangan Anda hanya diproses di browser Anda."
+    },
+    {
+      "q": "Bisakah saya menandatangani lebih dari satu halaman?",
+      "a": "Tanda tangani satu halaman, lalu pilih lagi file yang sudah ditandatangani dan tanda tangani halaman berikutnya."
+    },
+    {
+      "q": "Mengapa saya tidak bisa menandatangani halaman yang diputar?",
+      "a": "Halaman yang diputar akan membuat tanda tangan berada di tempat yang salah. Putar dulu hingga tegak dengan Pemutar PDF."
+    },
+    {
+      "q": "Bisakah saya mengisi kolom teks juga?",
+      "a": "Tidak di alat ini. Alat ini hanya menambahkan gambar tanda tangan."
+    }
+  ]
+}

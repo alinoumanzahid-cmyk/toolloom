@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Choisissez ou déposez une vidéo MP4 (jusqu'à 300 MB).",
+    "Appuyez sur Convertir en AVI. La première fois, environ 30 MB de code de conversion sont téléchargés.",
+    "Patientez pendant la conversion. Les longues vidéos peuvent prendre plusieurs minutes.",
+    "Votre fichier AVI est enregistré dans vos téléchargements."
+  ],
+  "benefits": [
+    "Fonctionne avec les fichiers MP4 que les navigateurs ne savent pas lire ni convertir seuls.",
+    "Sans envoi, sans filigrane, sans inscription.",
+    "AVI classique avec vidéo MPEG-4 et son MP3, pour les anciens lecteurs et logiciels de montage.",
+    "Affiche la progression et permet d'annuler."
+  ],
+  "examples": [
+    "Créez un AVI à partir d'un fichier MP4 pour un ancien lecteur ou un logiciel de montage.",
+    "Convertissez un fichier MP4 en AVI avant de le partager."
+  ],
+  "faq": [
+    {
+      "q": "Ma vidéo est-elle envoyée quelque part ?",
+      "a": "Non. La conversion se fait dans votre navigateur. Rien n'est envoyé à un serveur."
+    },
+    {
+      "q": "Pourquoi est-ce lent ?",
+      "a": "Un convertisseur vidéo complet (FFmpeg) tourne dans votre navigateur, avec un seul cœur de processeur. Quelques minutes de vidéo peuvent demander quelques minutes de conversion, et un téléphone est plus lent qu'un ordinateur. Gardez cet onglet ouvert."
+    },
+    {
+      "q": "Pourquoi 30 MB sont-ils téléchargés ?",
+      "a": "Le programme de conversion pèse environ 30 MB. Il est téléchargé la première fois que vous utilisez l'un de ces convertisseurs, puis votre navigateur le garde : les fois suivantes démarrent vite."
+    },
+    {
+      "q": "La qualité va-t-elle baisser ?",
+      "a": "La vidéo est convertie à nouveau, ce qui entraîne une petite perte de qualité, comme pour toute conversion. Les réglages visent une bonne qualité pour une taille de fichier raisonnable."
+    },
+    {
+      "q": "Quelle taille de fichier est acceptée ?",
+      "a": "Jusqu'à 300 MB. La vidéo et le résultat sont tous deux conservés dans la mémoire de votre navigateur : de très gros fichiers peuvent donc échouer. Fermer les autres onglets aide."
+    },
+    {
+      "q": "Quel logiciel est utilisé ?",
+      "a": "FFmpeg, un logiciel libre et gratuit sous licence GPL. Consultez la page Open source pour les licences et le code source."
+    }
+  ]
+}

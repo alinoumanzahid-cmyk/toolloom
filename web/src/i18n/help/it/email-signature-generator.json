@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci il tuo nome e i dettagli che vuoi mostrare.",
+    "Scegli un colore d'accento e un carattere.",
+    "Controlla l'anteprima.",
+    "Premi Copia firma, poi incollala nelle impostazioni della tua email."
+  ],
+  "benefits": [
+    "Layout pulito che funziona nella maggior parte dei programmi di posta.",
+    "Telefono, email e sito web sono link cliccabili.",
+    "Scegli colore e carattere.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "Una firma semplice con nome, ruolo, telefono e sito web.",
+    "Una firma con solo il nome per la posta personale."
+  ],
+  "faq": [
+    {
+      "q": "Dove la incollo?",
+      "a": "Nelle impostazioni della firma del tuo programma di posta: Gmail (Impostazioni, Visualizza tutte le impostazioni, Firma), Outlook (Impostazioni, Firme) o Apple Mail (Impostazioni, Firme). Incolla la firma copiata nella casella della firma."
+    },
+    {
+      "q": "Perché non c'è il logo o la foto?",
+      "a": "Le immagini nelle firme devono essere ospitate online o allegate, e ogni programma di posta le gestisce in modo diverso. Aggiungi il tuo logo nel programma di posta dopo aver incollato."
+    },
+    {
+      "q": "E se si incolla come testo semplice?",
+      "a": "Usa Copia codice HTML. Alcuni programmi accettano l'HTML nella casella della firma, oppure puoi incollarlo in un campo firma che lo supporta."
+    },
+    {
+      "q": "Sarà uguale ovunque?",
+      "a": "I programmi di posta sono diversi, quindi piccole differenze sono normali. Il layout usa una tabella semplice e stili in linea perché funziona meglio in tutti."
+    },
+    {
+      "q": "Le mie informazioni vengono caricate?",
+      "a": "No. La firma viene creata nel tuo browser."
+    }
+  ]
+}

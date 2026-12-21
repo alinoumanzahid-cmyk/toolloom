@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il testo originale a sinistra e il nuovo testo a destra.",
+    "Scegli se ignorare le maiuscole o gli spazi in più.",
+    "Leggi il risultato: le righe rosse sono state rimosse, quelle verdi sono state aggiunte.",
+    "Controlla i totali sopra il risultato."
+  ],
+  "benefits": [
+    "Mostra righe aggiunte, rimosse e invariate.",
+    "Evidenzia le parole cambiate all'interno di una riga.",
+    "Può ignorare maiuscole e spaziatura.",
+    "Privato: i tuoi testi non lasciano mai il browser."
+  ],
+  "examples": [
+    "Confronta due versioni di un paragrafo di contratto per individuare le modifiche.",
+    "Controlla che cosa è cambiato tra due copie di un file di configurazione."
+  ],
+  "faq": [
+    {
+      "q": "Come fa il confronto?",
+      "a": "Riga per riga, cercando il più grande insieme di righe uguali, in modo da mostrare come modificate meno righe possibile."
+    },
+    {
+      "q": "Che cosa significano i colori?",
+      "a": "Il rosso con il segno meno era nell'originale ma non nel nuovo testo. Il verde con il segno più è nuovo. Le righe grigie sono uguali."
+    },
+    {
+      "q": "C'è un limite di dimensione?",
+      "a": "Ogni testo può avere fino a 3.000 righe."
+    },
+    {
+      "q": "Può ignorare le piccole differenze?",
+      "a": "Sì. Ignora le maiuscole e Ignora gli spazi in più fanno contare come uguali le righe che differiscono solo per quello."
+    },
+    {
+      "q": "Il mio testo viene caricato?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

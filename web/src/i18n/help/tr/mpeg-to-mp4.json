@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Bir MPEG videosu seçin veya bırakın (300 MB’a kadar).",
+    "MP4’e Dönüştür’e basın. İlk seferde yaklaşık 30 MB dönüştürücü kodu indirilir.",
+    "Dönüştürme bitene kadar bekleyin. Uzun videolar birkaç dakika sürebilir.",
+    "MP4 dosyanız indirilenlere kaydedilir."
+  ],
+  "benefits": [
+    "Tarayıcıların kendi başına oynatamadığı veya dönüştüremediği MPEG dosyalarıyla çalışır.",
+    "Yükleme yok, filigran yok, kayıt yok.",
+    "Neredeyse her yerde oynayan H.264 video ve AAC ses.",
+    "İlerlemeyi gösterir ve iptal etmenize izin verir."
+  ],
+  "examples": [
+    "Eski bir MPEG dosyasını telefonda oynayan bir MP4’e çevirin.",
+    "Paylaşmadan önce bir MPEG dosyasını MP4’e dönüştürün."
+  ],
+  "faq": [
+    {
+      "q": "Videom yükleniyor mu?",
+      "a": "Hayır. Dönüştürme tarayıcınızda çalışır. Hiçbir şey sunucuya gönderilmez."
+    },
+    {
+      "q": "Neden yavaş?",
+      "a": "Tarayıcınızın içinde, yalnızca tek işlemci çekirdeği kullanarak tam bir video dönüştürücü (FFmpeg) çalıştırır. Birkaç dakikalık video birkaç dakikada dönüşebilir, telefon da bilgisayardan daha yavaş olur. Bu sekmeyi açık tutun."
+    },
+    {
+      "q": "Neden 30 MB indiriyor?",
+      "a": "Dönüştürücü program yaklaşık 30 MB’tır. Bu dönüştürücülerden birini ilk kullandığınızda indirilir, sonra tarayıcınız saklar ve sonraki kullanımlar hızlı başlar."
+    },
+    {
+      "q": "Kalite düşer mi?",
+      "a": "Video yeniden dönüştürüldüğü için, her dönüştürmede olduğu gibi küçük bir kalite kaybı olur. Ayarlar makul dosya boyutunda iyi kaliteyi hedefler."
+    },
+    {
+      "q": "DVD’lerden veya eski kameralardan gelen MPEG videolar ne olacak?",
+      "a": "Standart .mpg ve .mpeg dosyaları çalışır. Taramalı (interlaced) video otomatik olarak düzeltilir. DVD klasörleri (VIDEO_TS) ve şifreli diskler desteklenmez."
+    },
+    {
+      "q": "Dosya ne kadar büyük olabilir?",
+      "a": "300 MB’a kadar. Video ve sonuç ikisi de tarayıcınızın belleğinde tutulur, bu yüzden çok büyük dosyalar başarısız olabilir. Diğer sekmeleri kapatmak yardımcı olur."
+    },
+    {
+      "q": "Bu hangi yazılımı kullanıyor?",
+      "a": "FFmpeg, GPL lisanslı ücretsiz ve açık kaynaklı bir yazılım. Lisanslar ve kaynak kodu için Açık kaynak sayfasına bakın."
+    }
+  ]
+}

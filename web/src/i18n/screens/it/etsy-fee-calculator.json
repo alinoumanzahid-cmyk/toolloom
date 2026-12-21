@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "I tuoi risultati",
+    "empty": "Compila i campi segnati nel modulo per vedere i risultati.",
+    "na": "n/d",
+    "error.number": "{label}: inserisci un numero.",
+    "error.negative": "{label} non può essere negativo.",
+    "error.max": "{label} non può essere superiore a {max}.",
+    "note": "Le tariffe sono quelle per i venditori USA indicate da Etsy a dicembre 2026. Cambiano da paese a paese e nel tempo, quindi controlla la pagina delle commissioni di Etsy e modifica i campi. Viene conteggiata una commissione di inserzione per vendita.",
+    "group.sale": "La tua vendita",
+    "group.rates": "Tariffe Etsy",
+    "field.price": "Prezzo dell'articolo",
+    "field.shipCharged": "Spedizione che addebiti all'acquirente",
+    "field.shipCost": "Spedizione che paghi tu",
+    "field.itemCost": "Costo dell'articolo (materiali, lavorazione)",
+    "field.listingFee": "Commissione di inserzione",
+    "field.txnPct": "Commissione di transazione (%)",
+    "field.procPct": "Elaborazione dei pagamenti (%)",
+    "field.procFixed": "Commissione fissa di elaborazione dei pagamenti",
+    "field.offsitePct": "Commissione Offsite Ads (%)",
+    "field.offsitePct.hint": "0 se non lo usi; Etsy applica 12 o 15",
+    "field.offsiteCap": "Limite massimo della commissione Offsite Ads per ordine",
+    "row.revenue": "L'acquirente ti paga",
+    "row.listing": "Commissione di inserzione",
+    "row.transaction": "Commissione di transazione",
+    "row.processing": "Elaborazione dei pagamenti",
+    "row.offsite": "Commissione Offsite Ads",
+    "row.fees": "Totale commissioni Etsy",
+    "row.profit": "Il tuo profitto",
+    "row.margin": "Margine di profitto"
+  }
+}

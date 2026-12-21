@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "CSV’nizi ilk kutuya yapıştırın.",
+    "Ayırıcıyı otomatikte bırakın ya da virgül, noktalı virgül, sekme veya dik çizgi seçin.",
+    "İlk satırın sütun adlarını içerip içermediğini ve sayıların gerçek JSON sayısına dönüşüp dönüşmeyeceğini seçin.",
+    "JSON’u kopyalayın veya dosya olarak indirin."
+  ],
+  "benefits": [
+    "Değerlerin içindeki tırnak ve satır sonları için CSV standardını izler.",
+    "Virgül, noktalı virgül, sekme ve dik çizgi ayırıcılarını algılar.",
+    "İsterseniz sayıları, true/false değerlerini ve boş hücreleri JSON değerlerine çevirir.",
+    "Verileriniz asla yüklenmez."
+  ],
+  "examples": [
+    "Bir satırda name,age, sonrakinde Ada,36 yazmak [{\"name\":\"Ada\",\"age\":36}] olur.",
+    "Tırnak içindeki \"New York, NY\" gibi bir değer tek değer olarak kalır.",
+    "İlk satır seçeneği kapalıyken her satır bir diziye dönüşür."
+  ],
+  "faq": [
+    {
+      "q": "Tırnaklar nasıl işlenir?",
+      "a": "Çift tırnak içindeki bir değer virgül ve satır sonu içerebilir; art arda iki tırnak işareti tek bir tırnağı temsil eder. Bu, yaygın CSV standardını izler."
+    },
+    {
+      "q": "Boş hücrelere ne olur?",
+      "a": "Değer dönüştürme açıkken null olurlar. Kapalıyken boş metin olarak kalırlar."
+    },
+    {
+      "q": "Bazı sayılarım neden metin olarak kalıyor?",
+      "a": "007 veya 1e5 gibi değerler bilerek metin olarak tutulur, çünkü sayıya çevirmek onları değiştirirdi. Yalnızca düz sayılar dönüştürülür."
+    },
+    {
+      "q": "İki sütunun adı aynıysa ne olur?",
+      "a": "İkincisine alt çizgi eklenir, böylece hiçbir veri kaybolmaz."
+    }
+  ]
+}

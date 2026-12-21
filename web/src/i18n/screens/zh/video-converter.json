@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "清除",
+    "error.or": "或",
+    "error.wrongType": "请选择 {exts} 文件。",
+    "error.tooLarge": "此文件超过 {max} MB，请换一个较小的文件。",
+    "error.unreadable": "无法读取此文件，你的浏览器可能不支持它的格式或编码。",
+    "error.convert": "无法转换这个视频。",
+    "status.progress": "进度",
+    "status.working": "处理中…",
+    "status.cancel": "取消",
+    "status.done": "完成。{name}（{size}）已保存到你的下载文件夹。",
+    "converter.label": "{kind} 转 {to} 转换器",
+    "converter.convert": "转换为 {to}",
+    "converter.privacy": "你的视频只在你的设备上处理。",
+    "converter.slow": "此转换器速度较慢，首次使用需要下载约 30 MB。它使用 FFmpeg（见开源说明）。",
+    "converter.large": "大视频可能需要较长时间并占用较多内存，请保持此标签页打开。",
+    "video.title": "将 {kind} 视频拖放到这里",
+    "video.reading": "正在读取视频…",
+    "video.hint": "{kind} 文件最大 {limit} MB。不会上传任何内容。",
+    "video.button": "选择 {kind} 视频",
+    "video.label": "选择 {kind} 视频"
+  }
+}

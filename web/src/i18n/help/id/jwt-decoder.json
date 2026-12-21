@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Tempel token ke dalam kotak. Awalan \"Bearer \" dihapus otomatis.",
+    "Baca header (algoritma dan tipe) dan payload (klaim).",
+    "Periksa waktu diterbitkan, tidak berlaku sebelum, dan kedaluwarsa, yang ditampilkan sebagai tanggal yang mudah dibaca.",
+    "Lihat apakah token sudah kedaluwarsa. Ingat bahwa tanda tangan tidak diverifikasi di sini."
+  ],
+  "benefits": [
+    "Menampilkan header, payload, dan tanda tangan dalam blok terpisah yang sudah diformat.",
+    "Mengubah iat, nbf, dan exp menjadi tanggal yang mudah dibaca dan memberi tahu apakah token sudah kedaluwarsa.",
+    "Aman dipakai dengan token asli, karena tidak ada yang keluar dari browser Anda.",
+    "Pesan yang jelas jika token tidak lengkap atau rusak."
+  ],
+  "examples": [
+    "Token dengan {\"alg\":\"HS256\",\"typ\":\"JWT\"} sebagai headernya memakai metode penandatanganan HS256.",
+    "Payload dengan \"exp\":1516242622 kedaluwarsa pada 18 Januari 2018 pukul 02:30:22 UTC.",
+    "Token yang berakhir dengan titik tanpa tanda tangan memakai algoritma \"none\" dan tidak ditandatangani."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu JWT?",
+      "a": "JSON Web Token adalah string ringkas yang terdiri dari tiga bagian, dipisahkan titik: header, payload berisi klaim, dan tanda tangan. Situs web dan API memakainya untuk menunjukkan siapa Anda."
+    },
+    {
+      "q": "Apakah aman menempel token saya di sini?",
+      "a": "Token didekode oleh browser Anda dan tidak dikirim ke server mana pun. Meski begitu, perlakukan token seperti kata sandi dan hindari menempel token produksi yang masih aktif ke alat yang tidak Anda percaya."
+    },
+    {
+      "q": "Apakah ini memverifikasi tanda tangan?",
+      "a": "Tidak. Verifikasi membutuhkan kunci rahasia atau kunci publik. Alat ini hanya membaca isinya, yang bisa dilakukan siapa saja, jadi token yang terdekode bukan bukti siapa pengirimnya."
+    },
+    {
+      "q": "Mengapa JWT bisa dibaca tanpa kunci?",
+      "a": "Header dan payload hanya di-encode, tidak dienkripsi. Jangan pernah menaruh rahasia seperti kata sandi di dalam JWT."
+    },
+    {
+      "q": "Apa arti iat, nbf, dan exp?",
+      "a": "iat adalah waktu token diterbitkan, nbf adalah waktu sebelum token belum berlaku, dan exp adalah waktu token kedaluwarsa. Ketiganya berupa cap waktu Unix dalam detik."
+    }
+  ]
+}

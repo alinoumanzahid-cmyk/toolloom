@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Dice roller and coin flip",
+    "rollTitle": "Roll dice",
+    "diceLabel": "Dice (for example d20, 2d6 or 3d8+2)",
+    "quickAria": "Quick dice",
+    "error.notation": "Write dice like d20, 2d6 or 3d8+2.",
+    "error.count": "Roll between 1 and {max} dice at a time.",
+    "error.sides": "A die needs between 2 and {max} sides.",
+    "roll": "Roll",
+    "flipTitle": "Flip coins",
+    "coinsLabel": "How many coins (1 to {max})",
+    "flip": "Flip",
+    "heads": "Heads",
+    "tails": "Tails",
+    "coinSummary": "{heads} heads, {tails} tails",
+    "history.coins.one": "{n} coin",
+    "history.coins.other": "{n} coins",
+    "recentTitle": "Recent rolls",
+    "footnote": "Every roll uses your browser's secure random numbers, so each side is equally likely."
+  }
+}

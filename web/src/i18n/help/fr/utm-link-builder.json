@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez l'adresse web de votre page.",
+    "Renseignez la source, le support et le nom de la campagne.",
+    "Ajoutez l'ID, le terme ou le contenu facultatifs si vous les utilisez.",
+    "Copiez le lien terminé."
+  ],
+  "benefits": [
+    "Construit le lien pendant que vous saisissez.",
+    "Conserve vos paramètres existants et la #section.",
+    "Options pour les minuscules et pour les espaces.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Balisez le lien d'une newsletter avec la source newsletter, le support email et le nom spring_sale.",
+    "Balisez deux versions d'une publicité avec le contenu de campagne."
+  ],
+  "faq": [
+    {
+      "q": "Que sont les balises UTM ?",
+      "a": "De courtes étiquettes ajoutées à la fin d'un lien, comme utm_source=newsletter. Les outils d'analyse les lisent pour indiquer d'où viennent les visiteurs."
+    },
+    {
+      "q": "Que signifient source, support et campagne ?",
+      "a": "La source est l'endroit où se trouve le lien, comme une newsletter ou Google. Le support est le type, comme e-mail ou réseaux sociaux. La campagne est le nom de la promotion."
+    },
+    {
+      "q": "Pourquoi utiliser des minuscules ?",
+      "a": "Les outils d'analyse traitent généralement Email et email comme des valeurs différentes, ce qui divise vos rapports. Utiliser un seul style évite cela."
+    },
+    {
+      "q": "Modifie-t-il mes paramètres existants ?",
+      "a": "Non. Les paramètres que vous avez déjà restent en place. Les anciennes balises utm_ sont remplacées par les nouvelles."
+    },
+    {
+      "q": "Mon lien est-il envoyé quelque part ?",
+      "a": "Non. Le lien est construit dans votre navigateur."
+    }
+  ]
+}

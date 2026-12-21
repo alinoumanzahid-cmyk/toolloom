@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "Text-zu-Binär-Konverter",
+    "direction": "Richtung",
+    "textToCode": "Text in Code",
+    "codeToText": "Code in Text",
+    "base": "Zahlensystem",
+    "baseBinary": "Binär",
+    "baseHex": "Hex",
+    "baseDecimal": "Dezimal",
+    "baseOctal": "Oktal",
+    "yourText": "Ihr Text",
+    "yourCode": "Ihr Code",
+    "result": "Ergebnis",
+    "common.clear": "Leeren",
+    "error.multiple": "Ohne Leerzeichen muss die Länge ein Vielfaches von {size} Ziffern sein.",
+    "error.invalid": "\"{token}\" ist kein gültiger {base}-Wert.",
+    "error.tooLarge": "\"{token}\" ist größer als ein Byte (255).",
+    "error.notUtf8": "Diese Bytes sind kein gültiger UTF-8-Text."
+  }
+}

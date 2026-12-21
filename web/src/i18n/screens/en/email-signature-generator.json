@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "Email signature generator",
+    "fullName": "Full name",
+    "jobTitle": "Job title",
+    "company": "Company",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "address": "Address",
+    "accentColour": "Accent colour",
+    "font": "Font",
+    "preview": "Preview",
+    "copySignature": "Copy signature",
+    "copyHtml": "Copy HTML code",
+    "pasteHelp": "Paste the copied signature into your email program's signature settings. If it pastes as plain text, use Copy HTML code and look for an HTML option, or paste into a signature field that accepts HTML.",
+    "htmlCode": "HTML code",
+    "error.enterName": "Enter your name.",
+    "error.emailInvalid": "The email address does not look right.",
+    "error.websiteInvalid": "The website must be a web address such as example.com or https://example.com."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "Glücksrad zur Zufallsauswahl",
+    "aria.wheel": "Rad mit {n} Einträgen",
+    "empty": "Fügen Sie mindestens zwei Einträge hinzu, um das Rad zu sehen.",
+    "entries.label": "Einträge",
+    "entries.hint": "einer pro Zeile, bis zu {max}",
+    "spin": "Rad drehen",
+    "spinning": "Dreht sich…",
+    "winner": "Gewinner:",
+    "removeFromList": "Aus der Liste entfernen"
+  }
+}

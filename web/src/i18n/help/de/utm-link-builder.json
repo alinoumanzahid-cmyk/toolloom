@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie die Webadresse Ihrer Seite ein.",
+    "Füllen Sie Kampagnenquelle, Medium und Namen aus.",
+    "Ergänzen Sie optional ID, Begriff oder Inhalt, falls Sie sie verwenden.",
+    "Kopieren Sie den fertigen Link."
+  ],
+  "benefits": [
+    "Baut den Link während der Eingabe auf.",
+    "Behält Ihre vorhandenen Parameter und den #Abschnitt bei.",
+    "Optionen für Kleinschreibung und für Leerzeichen.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Versehen Sie einen Newsletter-Link mit der Quelle newsletter, dem Medium email und dem Namen spring_sale.",
+    "Kennzeichnen Sie zwei Versionen einer Anzeige über den Kampagneninhalt."
+  ],
+  "faq": [
+    {
+      "q": "Was sind UTM-Tags?",
+      "a": "Kurze Kennzeichnungen am Ende eines Links, etwa utm_source=newsletter. Analysetools lesen sie aus, um zu berichten, woher Besucher kamen."
+    },
+    {
+      "q": "Was bedeuten Quelle, Medium und Kampagne?",
+      "a": "Die Quelle ist, wo der Link steht, etwa ein Newsletter oder Google. Das Medium ist die Art, etwa E-Mail oder Social Media. Die Kampagne ist der Name der Aktion."
+    },
+    {
+      "q": "Warum Kleinschreibung verwenden?",
+      "a": "Analysetools behandeln Email und email meist als verschiedene Werte, was Ihre Berichte aufspaltet. Ein einheitlicher Stil vermeidet das."
+    },
+    {
+      "q": "Ändert es meine vorhandenen Parameter?",
+      "a": "Nein. Bereits vorhandene Parameter bleiben bestehen. Alte utm_-Tags werden durch die neuen ersetzt."
+    },
+    {
+      "q": "Wird mein Link irgendwohin gesendet?",
+      "a": "Nein. Der Link wird in Ihrem Browser aufgebaut."
+    }
+  ]
+}

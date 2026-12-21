@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "계산 결과",
+    "empty": "양식에서 표시된 항목을 입력하면 결과가 나옵니다.",
+    "na": "해당 없음",
+    "error.number": "{label}: 숫자를 입력하세요.",
+    "error.negative": "{label}은(는) 음수일 수 없습니다.",
+    "error.max": "{label}은(는) {max}을(를) 넘을 수 없습니다.",
+    "note": "카드 요율은 2026년 12월에 공개된 Shopify 미국 온라인 Basic 요금제 기준(2.9% + 0.30)입니다. 실제 요율은 요금제와 국가에 따라 다르므로 Shopify 설정을 확인하고 항목을 직접 수정하세요. Shopify Payments 외의 결제 서비스도 쓴다면 외부 결제 항목을 사용하세요. 참고용 추정치입니다.",
+    "group.order": "주문 1건",
+    "group.costs": "Shopify 비용",
+    "field.price": "상품 가격",
+    "field.discountPct": "할인 (%)",
+    "field.shipCharged": "내가 받는 배송비",
+    "field.shipCost": "내가 내는 배송비",
+    "field.itemCost": "상품 원가",
+    "field.packaging": "포장비",
+    "field.adCost": "주문당 광고비",
+    "field.payPct": "카드 요율 (%)",
+    "field.payFixed": "주문당 카드 고정 수수료",
+    "field.thirdPartyPct": "외부 결제 수수료 (%)",
+    "field.planMonthly": "월 요금제 가격",
+    "field.ordersPerMonth": "월 주문 수",
+    "row.revenue": "고객 결제 금액",
+    "row.processing": "카드 처리 수수료",
+    "row.thirdParty": "외부 결제 수수료",
+    "row.plan": "주문당 요금제 비용",
+    "row.profit": "주문당 수익",
+    "row.margin": "수익률",
+    "row.monthly": "월 수익"
+  }
+}

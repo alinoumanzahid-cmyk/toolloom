@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "スラッグ生成ツール",
+    "yourText": "タイトルまたはテキスト",
+    "separator": "区切り文字",
+    "dash": "ハイフン（-）",
+    "underscore": "アンダースコア（_）",
+    "longest": "スラッグの最大文字数",
+    "optional": "任意",
+    "lower": "小文字にする",
+    "stopWords": "短い単語を削除（a、the、of、and…）",
+    "yourSlug": "スラッグ"
+  }
+}

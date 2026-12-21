@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci il prezzo dell'articolo, la spedizione che addebiti e quella che paghi.",
+    "Inserisci quanto ti costa realizzare o acquistare l'articolo.",
+    "Controlla le percentuali delle commissioni e modificale in base al tuo account.",
+    "Leggi commissioni totali, profitto e margine."
+  ],
+  "benefits": [
+    "Mostra ogni commissione Etsy separatamente.",
+    "Include Offsite Ads con il limite per ordine.",
+    "Ogni percentuale è modificabile per il tuo paese.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "Un articolo da 25,00 con 4,50 di spedizione pagata e 7,00 di costo: guarda quanto resta dopo le commissioni.",
+    "Confronta il tuo profitto con e senza Offsite Ads."
+  ],
+  "faq": [
+    {
+      "q": "Quali commissioni include?",
+      "a": "La commissione di inserzione, la commissione di transazione su prezzo dell'articolo più spedizione, l'elaborazione del pagamento (una percentuale più un importo fisso) e, se la imposti, la commissione Offsite Ads fino al limite per ordine."
+    },
+    {
+      "q": "Le percentuali sono aggiornate?",
+      "a": "I valori iniziali sono stati controllati sulle pagine del marketplace a dicembre 2026, per i venditori statunitensi. Le commissioni cambiano e variano per paese, categoria e account, quindi verifica le tariffe attuali e modifica i campi. Ogni percentuale si può cambiare."
+    },
+    {
+      "q": "Perché la commissione di inserzione è contata per vendita?",
+      "a": "La commissione di inserzione si paga una volta per inserzione, non per vendita. Questo calcolatore ne conta una per vendita per semplicità; impostala a 0 se vuoi escluderla."
+    },
+    {
+      "q": "Include imposte o commissioni di conversione valuta?",
+      "a": "No. Aggiungile come costi extra se ti riguardano."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

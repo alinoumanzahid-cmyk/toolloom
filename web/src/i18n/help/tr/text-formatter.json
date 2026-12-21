@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Metninizi giriş kutusuna yapıştırın.",
+    "İstediğiniz temizleme adımlarını işaretleyin; örneğin satırları kırpma veya yinelenenleri kaldırma.",
+    "Temizlenen metin sonuç kutusunda anında görünür.",
+    "Kopyalamak için Kopyala’ya, baştan başlamak için Temizle’ye basın."
+  ],
+  "benefits": [
+    "Altı yaygın temizleme tek yerde ve mantıklı bir sırayla birleşir.",
+    "PDF’lerden, e-postalardan ve tablolardan kopyalanan metni düzeltmek ve listeleri temizlemek için harika.",
+    "Yinelenen satırları kaldırır ve listeleri sıralar; sıralarken büyük/küçük harfi yok sayar.",
+    "Gizli ve anında: metniniz tarayıcınızdan hiç çıkmaz."
+  ],
+  "examples": [
+    "Paragraflar arasındaki üç boş satır, Boş satırları kaldır ile ortadan kalkar.",
+    "Tekrarlanan isimler içeren bir liste, Yinelenen satırları kaldır ile her isimden bire iner."
+  ],
+  "faq": [
+    {
+      "q": "Adımlar hangi sırayla uygulanır?",
+      "a": "Satırları kırp, boşlukları birleştir, boş satırları kaldır, yinelenen satırları kaldır, satırları sırala ve son olarak satırları tek paragrafta birleştir. İstediğiniz kombinasyonu işaretleyebilirsiniz."
+    },
+    {
+      "q": "Satırları birleştir ne yapar?",
+      "a": "Tüm satırları tek boşluklarla ayrılmış tek bir paragrafta birleştirir. Her satırın sonunda satır sonu olan, PDF’den kopyalanmış metin için kullanışlıdır."
+    },
+    {
+      "q": "Sıralama büyük/küçük harfe duyarlı mı?",
+      "a": "Hayır. Satırlar büyük/küçük harf yok sayılarak A’dan Z’ye sıralanır; büyük/küçük harf yok sayıldığında eşleşen satırlar özgün sırasını korur."
+    },
+    {
+      "q": "Yinelenenleri kaldırma büyük/küçük harfe duyarlı mı?",
+      "a": "Evet. Yalnızca tamamen aynı olan satırlar kaldırılır. İlki korunur."
+    },
+    {
+      "q": "Kelimelerin kendisini değiştirir mi?",
+      "a": "Hayır. Yalnızca boşlukları, satır sonlarını ve satırların sırasını değiştirir. Büyük harfleri değiştirmek için Büyük/Küçük Harf Dönüştürücü’yü kullanın."
+    },
+    {
+      "q": "Metnim kaydediliyor veya bir yere gönderiliyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda olur."
+    }
+  ]
+}

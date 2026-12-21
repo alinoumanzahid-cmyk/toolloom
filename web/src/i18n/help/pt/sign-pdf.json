@@ -1,0 +1,41 @@
+{
+ "howTo": [
+  "Escolha um PDF ou arraste-o para a caixa.",
+  "Faça sua assinatura: desenhe com o mouse ou o dedo, ou digite seu nome.",
+  "Escolha a página, defina o tamanho e toque na pré-visualização da página onde a assinatura deve ficar.",
+  "Toque em Assinar e baixar."
+ ],
+ "benefits": [
+  "Desenhe com o mouse, o touchpad ou o dedo no celular.",
+  "Veja a assinatura na página antes de salvar.",
+  "Seu documento e sua assinatura nunca saem do seu dispositivo.",
+  "Sem conta, sem marca d'água e sem limite de uso."
+ ],
+ "examples": [
+  "Assine um formulário de aluguel na última página e devolva.",
+  "Adicione um nome digitado a um contrato curto.",
+  "Coloque uma assinatura no canto inferior direito de uma carta."
+ ],
+ "faq": [
+  {
+   "q": "Esta assinatura tem validade legal?",
+   "a": "Ela adiciona uma imagem da sua assinatura, que muitas pessoas e organizações aceitam em documentos do dia a dia. Não é uma assinatura digital certificada. Para contratos que exigem assinatura certificada, pergunte à outra parte o que ela exige."
+  },
+  {
+   "q": "Meu documento é enviado para algum servidor?",
+   "a": "Não. O PDF e a sua assinatura são tratados apenas no seu navegador."
+  },
+  {
+   "q": "Posso assinar mais de uma página?",
+   "a": "Assine uma página, depois escolha o arquivo assinado de novo e assine a próxima."
+  },
+  {
+   "q": "Por que não consigo assinar uma página girada?",
+   "a": "Uma página virada colocaria a assinatura no lugar errado. Gire-a para a posição normal antes com o Girador de PDF."
+  },
+  {
+   "q": "Também posso preencher campos de texto?",
+   "a": "Nesta ferramenta não. Ela só adiciona uma imagem de assinatura."
+  }
+ ]
+}

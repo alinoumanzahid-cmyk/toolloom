@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Belirteci kutuya yapıştırın. Başındaki \"Bearer \" sizin için kaldırılır.",
+    "Başlığı (algoritma ve tür) ve yükü (talepler) okuyun.",
+    "Veriliş, geçerlilik başlangıcı ve sona erme zamanlarını okunur tarihler olarak kontrol edin.",
+    "Belirtecin süresinin dolup dolmadığına bakın. İmzanın burada doğrulanmadığını unutmayın."
+  ],
+  "benefits": [
+    "Başlığı, yükü ve imzayı ayrı, biçimlendirilmiş bloklarda gösterir.",
+    "iat, nbf ve exp’i okunur tarihlere çevirir ve belirtecin süresinin dolup dolmadığını söyler.",
+    "Hiçbir şey tarayıcınızdan çıkmadığı için gerçek belirteçlerle kullanımı güvenlidir.",
+    "Belirteç eksik veya bozuksa net mesajlar verir."
+  ],
+  "examples": [
+    "Başlığı {\"alg\":\"HS256\",\"typ\":\"JWT\"} olan bir belirteç HS256 imzalama yöntemini kullanır.",
+    "\"exp\":1516242622 olan bir yükün süresi 18 Ocak 2018’de 02:30:22 UTC’de dolar.",
+    "Noktayla biten ve imzası olmayan bir belirteç \"none\" algoritmasına sahiptir ve imzalı değildir."
+  ],
+  "faq": [
+    {
+      "q": "JWT nedir?",
+      "a": "JSON Web Token, noktalarla ayrılmış üç parçadan oluşan kısa bir metindir: bir başlık, talepleri içeren bir yük ve bir imza. Web siteleri ve API’ler kim olduğunuzu göstermek için kullanır."
+    },
+    {
+      "q": "Belirtecimi buraya yapıştırmak güvenli mi?",
+      "a": "Belirteç tarayıcınızda çözülür ve hiçbir sunucuya gönderilmez. Yine de belirteçlere parola gibi davranın ve güvenmediğiniz araçlara canlı üretim belirteçlerini yapıştırmaktan kaçının."
+    },
+    {
+      "q": "Bu imzayı doğrular mı?",
+      "a": "Hayır. Doğrulama için gizli anahtar veya açık anahtar gerekir. Bu araç yalnızca içindekini okur, bunu herkes yapabilir; bu yüzden çözülmüş bir belirteç, göndereni kanıtlamaz."
+    },
+    {
+      "q": "Bir JWT’yi anahtarsız neden okuyabiliyorum?",
+      "a": "Başlık ve yük yalnızca kodlanmıştır, şifrelenmemiştir. Parola gibi sırları asla bir JWT’nin içine koymayın."
+    },
+    {
+      "q": "iat, nbf ve exp ne demek?",
+      "a": "iat belirtecin verildiği zamandır, nbf bundan önce geçerli olmadığı zamandır, exp ise süresinin dolduğu zamandır. Üçü de saniye cinsinden Unix zaman damgalarıdır."
+    }
+  ]
+}

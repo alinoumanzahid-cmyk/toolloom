@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "計算結果",
+    "empty": "フォームの必須項目を入力すると、結果が表示されます。",
+    "na": "該当なし",
+    "error.number": "{label}：数値を入力してください。",
+    "error.negative": "{label}はマイナスにできません。",
+    "error.max": "{label}は{max}以下にしてください。",
+    "note": "カードの料率は、2026年12月時点でShopifyが公表していた、米国のオンライン決済・ベーシックプランの料率（2.9%＋0.30）です。料率はプランや国によって異なるため、Shopifyの設定を確認して各項目を編集してください。Shopify Payments以外の決済サービスも使っている場合は、サードパーティの項目を入力してください。",
+    "group.order": "1注文",
+    "group.costs": "Shopifyの費用",
+    "field.price": "商品価格",
+    "field.discountPct": "割引（%）",
+    "field.shipCharged": "請求する送料",
+    "field.shipCost": "あなたが支払う送料",
+    "field.itemCost": "商品の原価",
+    "field.packaging": "梱包費",
+    "field.adCost": "1注文あたりの広告費",
+    "field.payPct": "カード決済の料率（%）",
+    "field.payFixed": "1注文あたりのカード決済の固定手数料",
+    "field.thirdPartyPct": "サードパーティ決済の手数料（%）",
+    "field.planMonthly": "プランの月額料金",
+    "field.ordersPerMonth": "月間注文数",
+    "row.revenue": "お客様の支払額",
+    "row.processing": "カード決済手数料",
+    "row.thirdParty": "サードパーティ手数料",
+    "row.plan": "1注文あたりのプラン費用",
+    "row.profit": "1注文あたりの利益",
+    "row.margin": "利益率",
+    "row.monthly": "月間の利益"
+  }
+}

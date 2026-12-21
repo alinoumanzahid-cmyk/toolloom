@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Incolla il tuo JavaScript nella casella.",
+    "Scegli se accorciare i nomi e spunta Modulo ES se il tuo codice è un modulo (usa import o export).",
+    "Premi Minifica e controlla lo spazio risparmiato.",
+    "Premi Copia e prova il risultato prima di usarlo."
+  ],
+  "benefits": [
+    "Usa Terser, un minificatore open source molto diffuso.",
+    "Mostra i byte e la percentuale risparmiati.",
+    "Errore chiaro con riga e colonna se il codice ha un difetto.",
+    "Privato: il tuo codice non lascia mai il browser."
+  ],
+  "examples": [
+    "Riduci un piccolo script prima di aggiungerlo a una pagina web.",
+    "Controlla di quanto si riduce un frammento con e senza rinomina."
+  ],
+  "faq": [
+    {
+      "q": "Cambierà ciò che fa il mio codice?",
+      "a": "È pensato per non farlo. Rimuove commenti e spazi, accorcia i nomi locali a una funzione e semplifica le espressioni. Prova sempre il codice minificato prima di pubblicarlo."
+    },
+    {
+      "q": "Che cosa fa l'accorciamento dei nomi?",
+      "a": "Variabili e funzioni dentro altre funzioni ricevono nomi come a e b. I nomi al livello principale di uno script vengono mantenuti, perché altri file potrebbero usarli. Disattiva l'opzione per mantenere ogni nome."
+    },
+    {
+      "q": "Che cosa fa l'opzione Modulo ES?",
+      "a": "Spuntala per il codice che usa import o export. Un modulo ha un proprio ambito, quindi Terser può accorciare in sicurezza anche i nomi di livello principale, risparmiando di più. I nomi esportati vengono sempre mantenuti. Non spuntarla per un semplice script da cui dipendono altri script."
+    },
+    {
+      "q": "Mantiene i miei commenti?",
+      "a": "No, tutti i commenti vengono rimossi, compresi quelli sulla licenza. Conserva una copia dell'originale."
+    },
+    {
+      "q": "Il mio codice viene caricato?",
+      "a": "No. Il minificatore viene scaricato nel tuo browser la prima volta che premi Minifica, e il codice viene elaborato lì."
+    },
+    {
+      "q": "C'è un limite di dimensione?",
+      "a": "Fino a 2 milioni di caratteri. I file molto grandi possono richiedere qualche secondo."
+    }
+  ]
+}

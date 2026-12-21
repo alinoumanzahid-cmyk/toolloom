@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Sayfanızın web adresini yapıştırın.",
+    "Kampanya kaynağını, ortamını ve adını doldurun.",
+    "Kullanıyorsanız isteğe bağlı kimliği, terimi veya içeriği ekleyin.",
+    "Hazır bağlantıyı kopyalayın."
+  ],
+  "benefits": [
+    "Bağlantıyı siz yazdıkça oluşturur.",
+    "Mevcut parametrelerinizi ve #bölümü korur.",
+    "Küçük harf ve boşluklar için seçenekler.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "Bir bülten bağlantısını kaynak newsletter, ortam email ve ad spring_sale ile etiketleyin.",
+    "Bir reklamın iki sürümünü kampanya içeriğiyle etiketleyin."
+  ],
+  "faq": [
+    {
+      "q": "UTM etiketleri nedir?",
+      "a": "Bir bağlantının sonuna eklenen utm_source=newsletter gibi kısa etiketlerdir. Analiz araçları bunları, ziyaretçilerin nereden geldiğini raporlamak için okur."
+    },
+    {
+      "q": "Kaynak, ortam ve kampanya ne anlama geliyor?",
+      "a": "Kaynak, bağlantının bulunduğu yerdir; örneğin bir bülten veya Google. Ortam türüdür; örneğin e-posta veya sosyal medya. Kampanya, promosyonun adıdır."
+    },
+    {
+      "q": "Neden küçük harf kullanmalı?",
+      "a": "Analiz araçları genellikle Email ile email’i farklı değerler sayar ve raporlarınızı böler. Tek bir yazım biçimi kullanmak bunu önler."
+    },
+    {
+      "q": "Mevcut parametrelerimi değiştirir mi?",
+      "a": "Hayır. Zaten sahip olduğunuz parametreler yerinde kalır. Eski utm_ etiketleri yenileriyle değiştirilir."
+    },
+    {
+      "q": "Bağlantım bir yere gönderiliyor mu?",
+      "a": "Hayır. Bağlantı tarayıcınızda oluşturulur."
+    }
+  ]
+}

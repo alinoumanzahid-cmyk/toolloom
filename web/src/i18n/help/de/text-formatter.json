@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihren Text in das Eingabefeld ein.",
+    "Haken Sie die gewünschten Bereinigungsschritte an, etwa Zeilen kürzen oder Duplikate entfernen.",
+    "Der bereinigte Text erscheint sofort im Ergebnisfeld.",
+    "Drücken Sie auf Kopieren, um ihn zu kopieren, oder auf Leeren, um neu zu beginnen."
+  ],
+  "benefits": [
+    "Sechs gängige Bereinigungen an einem Ort, die in sinnvoller Reihenfolge kombiniert werden.",
+    "Ideal, um Text aus PDFs, E-Mails und Tabellen aufzuräumen und Listen zu bereinigen.",
+    "Entfernt doppelte Zeilen und sortiert Listen, ohne beim Sortieren auf Groß- und Kleinschreibung zu achten.",
+    "Privat und sofort: Ihr Text verlässt nie Ihren Browser."
+  ],
+  "examples": [
+    "Drei Leerzeilen zwischen Absätzen werden mit Leere Zeilen entfernen zu keiner.",
+    "Eine Liste mit wiederholten Namen wird mit Doppelte Zeilen entfernen auf je einen Eintrag reduziert."
+  ],
+  "faq": [
+    {
+      "q": "In welcher Reihenfolge werden die Schritte angewendet?",
+      "a": "Zeilen kürzen, Leerzeichen zusammenfassen, leere Zeilen entfernen, doppelte Zeilen entfernen, Zeilen sortieren und zuletzt Zeilen zu einem Absatz verbinden. Sie können beliebige Kombinationen anhaken."
+    },
+    {
+      "q": "Was bewirkt Zeilen verbinden?",
+      "a": "Es verbindet alle Zeilen zu einem Absatz, getrennt durch einzelne Leerzeichen. Das ist nützlich für aus einem PDF kopierten Text mit einem Zeilenumbruch am Ende jeder Zeile."
+    },
+    {
+      "q": "Beachtet die Sortierung die Groß- und Kleinschreibung?",
+      "a": "Nein. Die Zeilen werden von A bis Z sortiert, ohne auf Groß- und Kleinschreibung zu achten, und Zeilen, die dabei übereinstimmen, behalten ihre ursprüngliche Reihenfolge."
+    },
+    {
+      "q": "Beachtet das Entfernen von Duplikaten die Groß- und Kleinschreibung?",
+      "a": "Ja. Nur exakt gleiche Zeilen werden entfernt. Die erste bleibt erhalten."
+    },
+    {
+      "q": "Verändert es die Wörter selbst?",
+      "a": "Nein. Es ändert nur Leerzeichen, Zeilenumbrüche und die Reihenfolge der Zeilen. Für Groß- und Kleinbuchstaben nutzen Sie den Groß-/Kleinschreibung-Umwandler."
+    },
+    {
+      "q": "Wird mein Text gespeichert oder irgendwohin gesendet?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

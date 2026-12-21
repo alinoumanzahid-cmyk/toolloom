@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Scegli o trascina un video 3GP.",
+    "Premi Converti in MP4.",
+    "Attendi: i video grandi richiedono più tempo.",
+    "Il file MP4 viene salvato nei tuoi download."
+  ],
+  "benefits": [
+    "Nessun caricamento: è privato e funziona anche con file grandi.",
+    "Nessuna filigrana, nessuna registrazione, nessun limite al numero di conversioni.",
+    "Spesso copia il video senza ricodificarlo, così la qualità resta invariata.",
+    "Mostra l'avanzamento e ti permette di annullare."
+  ],
+  "examples": [
+    "Converti una clip 3GP per riprodurla su un dispositivo che richiede MP4.",
+    "Prepara una versione MP4 di un video per un sito web o per un'email."
+  ],
+  "faq": [
+    {
+      "q": "Il mio video viene caricato?",
+      "a": "No. La conversione avviene nel tuo browser. Non viene inviato nulla a un server."
+    },
+    {
+      "q": "La qualità peggiora?",
+      "a": "Se immagini e audio del file 3GP sono già in una forma consentita dall'MP4, vengono copiati così come sono: è veloce e non perde qualità. Altrimenti il browser li ricodifica, e ci vuole più tempo."
+    },
+    {
+      "q": "Perché il mio video non si converte?",
+      "a": "I browser riescono a decodificare solo alcuni formati video. I video H.264 funzionano quasi sempre. Alcuni formati più recenti, come HEVC (H.265), non funzionano in tutti i browser."
+    },
+    {
+      "q": "Che cos'è un file 3GP?",
+      "a": "3GP è un vecchio formato dei telefoni cellulari più semplici. Il suo audio è spesso AMR. Se il browser non riesce a convertire l'audio, l'MP4 viene salvato senza audio e la pagina te lo segnala."
+    },
+    {
+      "q": "E se manca l'audio?",
+      "a": "Se il browser non riesce a convertire l'audio per questo tipo di file, il video viene salvato senza audio e la pagina te lo segnala. Prova con Chrome o Edge su un computer."
+    },
+    {
+      "q": "Quanto può essere grande il file?",
+      "a": "Fino a 800 MB. I video grandi usano molta memoria, quindi chiudi le altre schede e tieni aperta questa."
+    },
+    {
+      "q": "Posso convertire più file?",
+      "a": "Uno alla volta. Premi Cancella e scegli il successivo."
+    }
+  ]
+}

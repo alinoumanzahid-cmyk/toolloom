@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "مولّد توقيع البريد الإلكتروني",
+    "fullName": "الاسم الكامل",
+    "jobTitle": "المسمى الوظيفي",
+    "company": "الشركة",
+    "phone": "الهاتف",
+    "email": "البريد الإلكتروني",
+    "website": "الموقع الإلكتروني",
+    "address": "العنوان",
+    "accentColour": "لون التمييز",
+    "font": "الخط",
+    "preview": "معاينة",
+    "copySignature": "نسخ التوقيع",
+    "copyHtml": "نسخ كود HTML",
+    "pasteHelp": "الصق التوقيع المنسوخ في إعدادات التوقيع ببرنامج بريدك. إذا لصق كنص عادي، فاستخدم «نسخ كود HTML» وابحث عن خيار HTML، أو الصقه في حقل توقيع يقبل HTML.",
+    "htmlCode": "كود HTML",
+    "error.enterName": "أدخل اسمك.",
+    "error.emailInvalid": "عنوان البريد الإلكتروني لا يبدو صحيحًا.",
+    "error.websiteInvalid": "يجب أن يكون الموقع عنوان ويب مثل example.com أو https://example.com."
+  }
+}

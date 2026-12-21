@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "عارض بيانات PDF الوصفية",
+    "row.title": "العنوان",
+    "row.author": "المؤلف",
+    "row.subject": "الموضوع",
+    "row.keywords": "الكلمات المفتاحية",
+    "row.creator": "أُنشئ باستخدام",
+    "row.producer": "منتج PDF",
+    "row.created": "تاريخ الإنشاء",
+    "row.modified": "آخر تعديل",
+    "row.pages": "الصفحات",
+    "row.version": "إصدار PDF",
+    "row.pageSize": "حجم الصفحة الأولى",
+    "notSet": "غير محدد",
+    "unknown": "غير معروف",
+    "note": "يعرض خصائص المستند القياسية المخزنة في ملف PDF. تُعرض التواريخ بتوقيت UTC.",
+    "chooseAnother": "اختيار ملف PDF آخر"
+  }
+}

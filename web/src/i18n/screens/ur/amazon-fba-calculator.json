@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "آپ کے نتائج",
+    "empty": "نتائج دیکھنے کے لیے فارم میں نشان زد خانے بھریں۔",
+    "na": "دستیاب نہیں",
+    "error.number": "{label}: عدد درج کریں۔",
+    "error.negative": "{label} منفی نہیں ہو سکتا۔",
+    "error.max": "{label} {max} سے زیادہ نہیں ہو سکتا۔",
+    "note": "Amazon کی ریفرل فیس کیٹیگری پر اور FBA فیس پروڈکٹ کے سائز اور وزن پر منحصر ہے، اس لیے دونوں Amazon کے فیس شیڈول یا Seller Central میں دیکھ کر درج کریں۔ 15% صرف ابتدائی قدر ہے۔ یہ صرف اندازہ ہے۔",
+    "group.product": "آپ کی پروڈکٹ",
+    "group.fees": "Amazon کی فیسیں",
+    "field.price": "فروخت کی قیمت",
+    "field.itemCost": "پروڈکٹ کی لاگت (فی یونٹ)",
+    "field.inbound": "Amazon تک شپنگ (فی یونٹ)",
+    "field.storage": "اسٹوریج فیس (فی یونٹ)",
+    "field.adCost": "اشتہارات (فی فروخت شدہ یونٹ)",
+    "field.other": "دیگر اخراجات (فی یونٹ)",
+    "field.referralPct": "ریفرل فیس (%)",
+    "field.fbaFee": "FBA آرڈر پورا کرنے کی فیس (فی یونٹ)",
+    "row.referral": "ریفرل فیس",
+    "row.fees": "Amazon کی فیسیں (ریفرل + FBA)",
+    "row.profit": "فی یونٹ منافع",
+    "row.margin": "منافع کا مارجن",
+    "row.roi": "پروڈکٹ کی لاگت پر ROI",
+    "row.breakEven": "بریک ایون قیمت"
+  }
+}

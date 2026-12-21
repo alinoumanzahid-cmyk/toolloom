@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Pega tu JSON, una lista de objetos, en el primer cuadro.",
+    "Elige el separador que quieras.",
+    "Copia el CSV, o descárgalo como archivo .csv que se abre en Excel."
+  ],
+  "benefits": [
+    "Crea las columnas con todas las claves que encuentra, así no se pierde ningún dato.",
+    "Pone entre comillas los valores que contienen comas, comillas o saltos de línea.",
+    "El archivo descargado se abre bien en Excel, con acentos incluidos.",
+    "Tus datos nunca salen de tu dispositivo."
+  ],
+  "examples": [
+    "[{\"a\":1},{\"a\":2}] se convierte en una fila de encabezado a seguida de 1 y 2.",
+    "Los objetos con claves distintas obtienen una columna por cada clave, y los huecos se dejan vacíos.",
+    "Los objetos y listas anidados se escriben como texto JSON dentro de la celda."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué JSON puedo convertir?",
+      "a": "Una lista de objetos, que es la forma habitual de los datos de una API, o una lista de listas. Un solo objeto se trata como una fila."
+    },
+    {
+      "q": "¿Qué pasa con los datos anidados?",
+      "a": "Las listas y los objetos dentro de un valor se escriben como texto JSON en esa celda, ya que una celda de una hoja de cálculo solo guarda un valor."
+    },
+    {
+      "q": "¿Por qué la descarga empieza con una marca oculta?",
+      "a": "Es una marca de orden de bytes que le indica a Excel que el archivo es UTF-8, para que los acentos y otros idiomas se vean bien."
+    },
+    {
+      "q": "¿Puedo cambiar el separador?",
+      "a": "Sí. Elige coma, punto y coma, tabulador o barra vertical. En algunas regiones se usa el punto y coma para las hojas de cálculo."
+    }
+  ]
+}

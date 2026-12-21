@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "نتائجك",
+    "empty": "املأ الحقول المحددة في النموذج لعرض النتائج.",
+    "na": "غير متاح",
+    "error.number": "{label}: أدخل رقمًا.",
+    "error.negative": "لا يمكن أن يكون {label} سالبًا.",
+    "error.max": "لا يمكن أن يزيد {label} على {max}.",
+    "note": "النسب هي نسب البائعين في الولايات المتحدة التي أعلنتها Etsy في ديسمبر 2026. تختلف حسب البلد وتتغير بمرور الوقت، لذا راجع صفحة رسوم Etsy وعدّل الحقول. تُحتسب رسوم إدراج واحدة لكل عملية بيع.",
+    "group.sale": "عملية البيع",
+    "group.rates": "نسب رسوم Etsy",
+    "field.price": "سعر المنتج",
+    "field.shipCharged": "الشحن الذي تحاسب به المشتري",
+    "field.shipCost": "الشحن الذي تدفعه",
+    "field.itemCost": "تكلفة المنتج (المواد والتصنيع)",
+    "field.listingFee": "رسوم الإدراج",
+    "field.txnPct": "رسوم المعاملة (%)",
+    "field.procPct": "معالجة الدفع (%)",
+    "field.procFixed": "رسوم معالجة الدفع الثابتة",
+    "field.offsitePct": "رسوم Offsite Ads (%)",
+    "field.offsitePct.hint": "0 إن لم تستخدمها؛ تستخدم Etsy النسبة 12 أو 15",
+    "field.offsiteCap": "الحد الأقصى لرسوم Offsite Ads لكل طلب",
+    "row.revenue": "ما يدفعه لك المشتري",
+    "row.listing": "رسوم الإدراج",
+    "row.transaction": "رسوم المعاملة",
+    "row.processing": "معالجة الدفع",
+    "row.offsite": "رسوم Offsite Ads",
+    "row.fees": "إجمالي رسوم Etsy",
+    "row.profit": "ربحك",
+    "row.margin": "هامش الربح"
+  }
+}

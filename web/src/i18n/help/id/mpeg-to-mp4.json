@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Pilih atau seret video MPEG (maksimal 300 MB).",
+    "Tekan Konversi ke MP4. Saat pertama kali, sekitar 30 MB kode konverter akan diunduh.",
+    "Tunggu sampai konversi selesai. Video panjang bisa butuh beberapa menit.",
+    "File MP4 Anda tersimpan di folder unduhan."
+  ],
+  "benefits": [
+    "Bisa untuk file MPEG yang tidak dapat diputar atau dikonversi sendiri oleh browser.",
+    "Tanpa unggah, tanpa watermark, tanpa daftar akun.",
+    "Video H.264 dan suara AAC, yang bisa diputar hampir di mana saja.",
+    "Menampilkan progres dan bisa dibatalkan."
+  ],
+  "examples": [
+    "Ubah file MPEG lama menjadi MP4 yang bisa diputar di ponsel.",
+    "Konversi file MPEG ke MP4 sebelum dibagikan."
+  ],
+  "faq": [
+    {
+      "q": "Apakah video saya diunggah?",
+      "a": "Tidak. Konversi berjalan di browser Anda. Tidak ada yang dikirim ke server."
+    },
+    {
+      "q": "Mengapa prosesnya lambat?",
+      "a": "Konverter video lengkap (FFmpeg) berjalan di dalam browser Anda dan hanya memakai satu inti prosesor. Video berdurasi beberapa menit bisa butuh beberapa menit untuk dikonversi, dan ponsel akan lebih lambat daripada komputer. Biarkan tab ini tetap terbuka."
+    },
+    {
+      "q": "Mengapa harus mengunduh 30 MB?",
+      "a": "Program konverter berukuran sekitar 30 MB. Program ini diunduh saat pertama kali Anda memakai salah satu konverter ini, lalu disimpan browser, sehingga pemakaian berikutnya langsung mulai."
+    },
+    {
+      "q": "Apakah kualitasnya akan turun?",
+      "a": "Video dikonversi ulang, jadi ada sedikit penurunan kualitas, seperti pada konversi apa pun. Pengaturannya dibuat untuk kualitas baik dengan ukuran file yang wajar."
+    },
+    {
+      "q": "Bagaimana dengan video MPEG dari DVD atau kamera lama?",
+      "a": "File .mpg dan .mpeg standar bisa dipakai. Video interlaced dirapikan secara otomatis. Folder DVD (VIDEO_TS) dan cakram terenkripsi tidak didukung."
+    },
+    {
+      "q": "Seberapa besar file yang bisa dipakai?",
+      "a": "Hingga 300 MB. Video dan hasilnya sama-sama disimpan di memori browser, jadi file yang sangat besar bisa gagal. Menutup tab lain membantu."
+    },
+    {
+      "q": "Software apa yang dipakai?",
+      "a": "FFmpeg, software gratis dan open source dengan lisensi GPL. Lihat halaman Open source untuk lisensi dan kode sumbernya."
+    }
+  ]
+}

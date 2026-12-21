@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "आपके नतीजे",
+    "empty": "नतीजे देखने के लिए फ़ॉर्म में चिह्नित खाने भरें।",
+    "na": "लागू नहीं",
+    "error.number": "{label}: कोई संख्या डालें।",
+    "error.negative": "{label} नकारात्मक नहीं हो सकता।",
+    "error.max": "{label} {max} से ज़्यादा नहीं हो सकता।",
+    "note": "ये दरें दिसंबर 2026 में Etsy की सूचीबद्ध US विक्रेता दरें हैं। ये देश के हिसाब से अलग होती हैं और समय के साथ बदलती रहती हैं, इसलिए Etsy का फ़ीस पेज देखें और खाने बदलें। यहाँ हर बिक्री पर एक लिस्टिंग शुल्क गिना गया है।",
+    "group.sale": "आपकी बिक्री",
+    "group.rates": "Etsy शुल्क दरें",
+    "field.price": "आइटम की कीमत",
+    "field.shipCharged": "खरीदार से लिया गया शिपिंग शुल्क",
+    "field.shipCost": "शिपिंग पर आपका खर्च",
+    "field.itemCost": "आइटम की लागत (सामग्री, बनाने का खर्च)",
+    "field.listingFee": "लिस्टिंग शुल्क",
+    "field.txnPct": "ट्रांज़ैक्शन शुल्क (%)",
+    "field.procPct": "पेमेंट प्रोसेसिंग (%)",
+    "field.procFixed": "पेमेंट प्रोसेसिंग का तय शुल्क",
+    "field.offsitePct": "Offsite Ads शुल्क (%)",
+    "field.offsitePct.hint": "इस्तेमाल न हो तो 0; Etsy में 12 या 15 लगता है",
+    "field.offsiteCap": "हर ऑर्डर पर Offsite Ads शुल्क की सीमा",
+    "row.revenue": "खरीदार आपको देता है",
+    "row.listing": "लिस्टिंग शुल्क",
+    "row.transaction": "ट्रांज़ैक्शन शुल्क",
+    "row.processing": "पेमेंट प्रोसेसिंग",
+    "row.offsite": "Offsite Ads शुल्क",
+    "row.fees": "कुल Etsy शुल्क",
+    "row.profit": "आपका मुनाफ़ा",
+    "row.margin": "मुनाफ़ा मार्जिन"
+  }
+}

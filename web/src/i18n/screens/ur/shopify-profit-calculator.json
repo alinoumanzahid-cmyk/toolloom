@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "آپ کے نتائج",
+    "empty": "نتائج دیکھنے کے لیے فارم میں نشان زد خانے بھریں۔",
+    "na": "دستیاب نہیں",
+    "error.number": "{label}: عدد درج کریں۔",
+    "error.negative": "{label} منفی نہیں ہو سکتا۔",
+    "error.max": "{label} {max} سے زیادہ نہیں ہو سکتا۔",
+    "note": "کارڈ کی شرح Basic پلان پر Shopify کی امریکہ کی آن لائن شرح (2.9% + 0.30) ہے جو دسمبر 2026 میں درج تھی۔ آپ کی شرح آپ کے پلان اور ملک پر منحصر ہے، اس لیے اپنی Shopify سیٹنگز دیکھیں اور خانے خود ایڈٹ کریں۔ اگر آپ Shopify Payments کے علاوہ کوئی اور ادائیگی فراہم کنندہ بھی استعمال کرتے ہیں تو تھرڈ پارٹی والا خانہ بھریں۔ یہ صرف اندازہ ہے۔",
+    "group.order": "ایک آرڈر",
+    "group.costs": "Shopify کے اخراجات",
+    "field.price": "پروڈکٹ کی قیمت",
+    "field.discountPct": "رعایت (%)",
+    "field.shipCharged": "شپنگ جو آپ لیتے ہیں",
+    "field.shipCost": "شپنگ جو آپ ادا کرتے ہیں",
+    "field.itemCost": "پروڈکٹ کی لاگت",
+    "field.packaging": "پیکجنگ",
+    "field.adCost": "فی آرڈر اشتہار کا خرچ",
+    "field.payPct": "کارڈ کی شرح (%)",
+    "field.payFixed": "فی آرڈر کارڈ کی مقررہ فیس",
+    "field.thirdPartyPct": "تھرڈ پارٹی گیٹ وے فیس (%)",
+    "field.planMonthly": "ماہانہ پلان کی قیمت",
+    "field.ordersPerMonth": "ماہانہ آرڈرز",
+    "row.revenue": "گاہک ادا کرتا ہے",
+    "row.processing": "کارڈ پروسیسنگ",
+    "row.thirdParty": "تھرڈ پارٹی فیس",
+    "row.plan": "فی آرڈر پلان کی لاگت",
+    "row.profit": "فی آرڈر منافع",
+    "row.margin": "منافع کا مارجن",
+    "row.monthly": "ماہانہ منافع"
+  }
+}

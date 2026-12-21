@@ -1,0 +1,13 @@
+{
+ "strings": {
+  "aria.section": "Roleta de sorteio",
+  "aria.wheel": "Roleta com {n} itens",
+  "empty": "Adicione pelo menos dois itens para ver a roleta.",
+  "entries.label": "Itens",
+  "entries.hint": "um por linha, até {max}",
+  "spin": "Girar a roleta",
+  "spinning": "Girando…",
+  "winner": "Sorteado:",
+  "removeFromList": "Remover da lista"
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "ariaLabel": "PDFに署名",
+    "error.previewFailed": "プレビューに失敗しました。",
+    "error.pageNotShown": "このページを表示できませんでした。",
+    "error.signFailed": "署名を追加できませんでした。",
+    "result.signed": "署名しました。署名済みのPDFをダウンロードに保存しました。",
+    "pages.other": "{n}ページ",
+    "step1": "1. 署名を作る",
+    "typeGroup": "署名の種類",
+    "drawIt": "手書きする",
+    "typeIt": "文字で入力する",
+    "drawAria": "ここに署名を手書きしてください",
+    "yourName": "名前",
+    "yourSignature": "あなたの署名：",
+    "yourSignatureAlt": "あなたの署名",
+    "step2": "2. ページに配置する",
+    "page": "ページ",
+    "pageRange": "1～{pages}",
+    "sizeLabel": "署名のサイズ（ページ幅の{percent}%）",
+    "rotated": "このページは回転しています。先にPDF回転ツールで正しい向きに直してから、戻ってきてください。",
+    "placeAria": "署名を置きたい場所をクリック",
+    "hint.move": "もう一度クリックすると移動できます。",
+    "hint.place": "署名を置きたい場所のページ上をクリックしてください。",
+    "hint.make": "先に署名を作ってください。",
+    "working": "処理中…",
+    "signDownload": "署名してダウンロード",
+    "chooseAnother": "別のPDFを選択",
+    "disclaimer": "PDFにあなたの署名の画像を追加します。認証された電子署名ではありません。"
+  }
+}

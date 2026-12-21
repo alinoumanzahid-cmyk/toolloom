@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "Générateur de slug",
+    "yourText": "Votre titre ou texte",
+    "separator": "Séparateur",
+    "dash": "Tiret (-)",
+    "underscore": "Tiret bas (_)",
+    "longest": "Longueur maximale du slug (caractères)",
+    "optional": "facultatif",
+    "lower": "Mettre en minuscules",
+    "stopWords": "Supprimer les petits mots (le, la, de, et…)",
+    "yourSlug": "Votre slug"
+  }
+}

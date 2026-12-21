@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Confronto di testi",
+    "original": "Testo originale",
+    "new": "Nuovo testo",
+    "options": "Opzioni",
+    "ignoreCase": "Ignora le maiuscole",
+    "ignoreSpace": "Ignora gli spazi in più",
+    "error.tooManyLines": "Ogni testo può avere al massimo {max} righe.",
+    "summary": "{added} aggiunte, {removed} rimosse, {same} invariate.",
+    "summarySame": "{added} aggiunte, {removed} rimosse, {same} invariate. I testi sono uguali.",
+    "differences": "Differenze"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihr CSS in das Feld ein.",
+    "Lesen Sie das minimierte CSS und die gesparte Größe ab.",
+    "Prüfen Sie, ob Ihre Seite noch richtig aussieht.",
+    "Drücken Sie auf Kopieren."
+  ],
+  "benefits": [
+    "Entfernt Kommentare und unnötige Leerzeichen.",
+    "Zeigt die gesparten Bytes und den Prozentwert.",
+    "Lässt Zeichenketten, URLs und die Abstände in calc() unverändert.",
+    "Privat: Ihr Code verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "Verkleinern Sie ein Stylesheet, bevor Sie es auf eine Live-Seite stellen.",
+    "Komprimieren Sie einen kleinen CSS-Block für eine HTML-E-Mail."
+  ],
+  "faq": [
+    {
+      "q": "Ist das sicher?",
+      "a": "Es entfernt nur Kommentare und Leerzeichen, die CSS ignoriert. Es benennt oder verbindet nichts. Wichtige Leerzeichen, etwa in calc(1px + 2px) oder in Selektoren wie a b, bleiben erhalten."
+    },
+    {
+      "q": "Wird das letzte Semikolon entfernt?",
+      "a": "Ja. Das Semikolon vor einer schließenden Klammer ist nicht nötig."
+    },
+    {
+      "q": "Bleiben wichtige Kommentare erhalten?",
+      "a": "Nein. Alle Kommentare werden entfernt, auch Lizenzkommentare. Bewahren Sie eine Kopie des Originals auf."
+    },
+    {
+      "q": "Wie viel spare ich?",
+      "a": "Bei von Hand geschriebenem CSS meist 20 bis 40 Prozent, je nachdem, wie viele Leerzeichen und Kommentare es enthält."
+    },
+    {
+      "q": "Wird mein Code hochgeladen?",
+      "a": "Nein. Alles passiert in Ihrem Browser."
+    }
+  ]
+}

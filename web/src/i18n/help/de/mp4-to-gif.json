@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Wählen Sie ein MP4-Video aus oder ziehen Sie es hierher.",
+    "Legen Sie Startzeit und Länge fest (bis zu 30 Sekunden).",
+    "Wählen Sie Breite und Bilder pro Sekunde. Kleiner bedeutet eine kleinere Datei.",
+    "Drücken Sie auf GIF erstellen. Die Datei wird in Ihren Downloads gespeichert."
+  ],
+  "benefits": [
+    "Wählen Sie genau den Ausschnitt des Videos.",
+    "Steuern Sie die Größe über Breite und Bildrate.",
+    "Kein Wasserzeichen und keine Anmeldung.",
+    "Privat: Ihr Video verlässt nie Ihr Gerät."
+  ],
+  "examples": [
+    "Machen Sie aus den besten 5 Sekunden eines Clips ein GIF für den Chat.",
+    "Erstellen Sie ein kleines, sich wiederholendes GIF einer Produktvorführung für eine Webseite."
+  ],
+  "faq": [
+    {
+      "q": "Wird mein Video hochgeladen?",
+      "a": "Nein. Das GIF wird in Ihrem Browser erstellt. Es wird nichts an einen Server gesendet."
+    },
+    {
+      "q": "Warum ist mein GIF so groß?",
+      "a": "GIFs speichern jedes Bild ohne Videokomprimierung. Nehmen Sie eine kleinere Breite, weniger Bilder pro Sekunde oder einen kürzeren Clip."
+    },
+    {
+      "q": "Hat ein GIF Ton?",
+      "a": "Nein. GIF-Dateien können keinen Ton enthalten."
+    },
+    {
+      "q": "Wie lang darf das GIF sein?",
+      "a": "Bis zu 30 Sekunden. Längere GIFs werden sehr groß."
+    },
+    {
+      "q": "Warum lässt sich mein Video nicht öffnen?",
+      "a": "Ihr Browser kann nur einige Videoformate und Codecs lesen. Videos mit H.264 funktionieren meist. Einige neuere Formate wie HEVC (H.265) funktionieren nicht in jedem Browser."
+    },
+    {
+      "q": "Sind die Farben exakt?",
+      "a": "GIF-Dateien können nur 256 Farben enthalten, daher wirken Fotos etwas körniger als das Video."
+    }
+  ]
+}

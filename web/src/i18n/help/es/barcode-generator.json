@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Elige un tipo de código de barras.",
+    "Escribe o pega tu texto o número.",
+    "Ajusta el ancho y el alto de las barras.",
+    "Descarga el PNG o el SVG."
+  ],
+  "benefits": [
+    "Cuatro tipos comunes de código de barras.",
+    "Dígito de control añadido o comprobado para EAN-13 y UPC-A.",
+    "PNG para documentos, SVG para imprimir a cualquier tamaño.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Crea un código de barras Code 128 para una etiqueta de inventario.",
+    "Convierte un número EAN-13 en una imagen para una maqueta de producto."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tipo debo elegir?",
+      "a": "Code 128 para etiquetas generales con letras y números. EAN-13 y UPC-A para productos de venta al público. Code 39 para códigos simples en mayúsculas, como las etiquetas de activos."
+    },
+    {
+      "q": "¿Puedo usarlos en productos que vendo en tiendas?",
+      "a": "La imagen se escaneará bien, pero las tiendas y los marketplaces esperan números registrados a tu nombre. En la mayoría de los países vienen de GS1, así que compra tus números allí. Esta herramienta solo dibuja el código de barras del número que le des."
+    },
+    {
+      "q": "¿Qué es el dígito de control?",
+      "a": "El último dígito de un EAN-13 o UPC-A, calculado a partir de los demás para detectar errores al teclear. Si das 12 (u 11) dígitos, se añade; si das todos los dígitos, se comprueba."
+    },
+    {
+      "q": "¿Cómo lo imprimo para que se escanee?",
+      "a": "Deja el espacio en blanco a ambos lados, imprime en negro sobre blanco y no lo hagas muy pequeño. Escanea una impresión de prueba antes de imprimir muchos."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. El código de barras se dibuja en tu navegador."
+    }
+  ]
+}

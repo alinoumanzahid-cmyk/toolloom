@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Your results",
+    "empty": "Fill in the fields marked in the form to see your results.",
+    "na": "n/a",
+    "error.number": "{label}: enter a number.",
+    "error.negative": "{label} cannot be negative.",
+    "error.max": "{label} cannot be more than {max}.",
+    "group.order": "One order",
+    "field.price": "Selling price (what the customer pays)",
+    "field.productCost": "Product cost",
+    "field.shipCost": "Shipping and packaging you pay",
+    "field.feePct": "Payment or marketplace fee (%)",
+    "field.feeFixed": "Fixed fee per order",
+    "field.otherCost": "Other costs per order",
+    "field.targetProfitPct": "Profit you want after ads (%)",
+    "field.targetProfitPct.hint": "optional",
+    "error.impossible": "This product makes {amount} per order before ads, so ads can never break even. Raise the price or cut costs.",
+    "error.targetTooHigh": "The profit you want is higher than the margin before ads, so no ad spend can reach it.",
+    "row.profitBeforeAds": "Profit per order before ads",
+    "row.margin": "Margin before ads",
+    "row.breakEvenRoas": "Break-even ROAS",
+    "row.breakEvenCpa": "Break-even cost per order",
+    "row.targetRoas": "ROAS needed for {pct}% profit",
+    "row.targetCpa": "Highest cost per order for that profit"
+  }
+}

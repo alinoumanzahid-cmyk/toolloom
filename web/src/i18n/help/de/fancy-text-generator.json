@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Geben Sie Ihren Text in das Feld ein.",
+    "Sehen Sie sich die Stile darunter an. Sie aktualisieren sich beim Tippen.",
+    "Drücken Sie neben Ihrem Favoriten auf Kopieren und fügen Sie ihn überall ein."
+  ],
+  "benefits": [
+    "19 Stile, darunter Fett, Schreibschrift, Gotisch, Doppelstrich, Blasen und auf dem Kopf.",
+    "Funktioniert an den meisten Stellen, weil es normale Unicode-Zeichen sind.",
+    "Aktualisiert sich beim Tippen.",
+    "Kostenlos und privat."
+  ],
+  "examples": [
+    "Hello wird zu 𝐇𝐞𝐥𝐥𝐨 in Fett und zu ℍ𝕖𝕝𝕝𝕠 in Doppelstrich.",
+    "Im Blasenstil wird abc zu ⓐⓑⓒ.",
+    "Auf dem Kopf liest sich hello als ollǝɥ."
+  ],
+  "faq": [
+    {
+      "q": "Sind das echte Schriftarten?",
+      "a": "Nein. Es sind besondere Buchstaben aus dem Unicode-Standard, die wie andere Schriftarten aussehen. Deshalb lassen sie sich auch in Apps einfügen, in denen man keine Schrift wählen kann."
+    },
+    {
+      "q": "Warum werden manche Zeichen als Kästchen angezeigt?",
+      "a": "Einige Stile nutzen seltene Symbole, und manche Apps oder ältere Geräte haben keine Schrift, die sie darstellt. Probieren Sie in dem Fall einen anderen Stil."
+    },
+    {
+      "q": "Sind sie gut für Barrierefreiheit oder SEO?",
+      "a": "Eher nicht. Screenreader lesen sie womöglich Buchstabe für Buchstabe oder überspringen sie, und Suchmaschinen ordnen sie eventuell nicht normalen Wörtern zu. Nutzen Sie sie zur Dekoration, nicht für wichtigen Text."
+    },
+    {
+      "q": "Warum bleiben Zahlen oder Großbuchstaben in manchen Stilen unverändert?",
+      "a": "Manche Alphabete haben in Unicode keine Ziffern oder keine Großbuchstaben, daher bleiben diese Zeichen, wie sie sind."
+    }
+  ]
+}

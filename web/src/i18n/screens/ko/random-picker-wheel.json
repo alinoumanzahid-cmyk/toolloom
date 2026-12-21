@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "랜덤 룰렛",
+    "aria.wheel": "항목 {n}개가 있는 룰렛",
+    "empty": "룰렛을 보려면 항목을 두 개 이상 추가하세요.",
+    "entries.label": "항목",
+    "entries.hint": "한 줄에 하나씩, 최대 {max}개",
+    "spin": "룰렛 돌리기",
+    "spinning": "돌아가는 중…",
+    "winner": "당첨:",
+    "removeFromList": "목록에서 삭제"
+  }
+}

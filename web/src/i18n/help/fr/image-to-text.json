@@ -1,0 +1,46 @@
+{
+  "howTo": [
+    "Glissez une image sur la page, ou appuyez sur Choisir une image.",
+    "Choisissez la langue du texte de l'image.",
+    "Appuyez sur Extraire le texte et patientez pendant la lecture. La première fois pour chaque langue est un peu plus longue, car son lecteur doit se charger.",
+    "Vérifiez le texte et corrigez les petites erreurs dans la zone, puis appuyez sur Copier ou téléchargez un fichier .txt."
+  ],
+  "benefits": [
+    "Privé : l'image est lue sur votre appareil et jamais envoyée.",
+    "Fonctionne avec des photos de pages, des captures d'écran et des scans.",
+    "Vous permet de modifier le texte avant de le copier ou de le télécharger.",
+    "Gratuit, sans inscription et sans filigrane."
+  ],
+  "examples": [
+    "Photographiez une page imprimée et copiez le texte dans un document.",
+    "Extrayez le texte d'une capture d'écran d'un message d'erreur ou d'une discussion.",
+    "Transformez un ticket de caisse scanné en texte dans lequel vous pouvez chercher.",
+    "Lisez la photo d'un menu en espagnol ou d'un panneau de rue en français, puis copiez-la dans un traducteur."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que l'OCR ?",
+      "a": "OCR signifie reconnaissance optique de caractères (optical character recognition). C'est un logiciel qui lit les lettres d'une image et les transforme en texte que vous pouvez copier et modifier."
+    },
+    {
+      "q": "Mon image est-elle envoyée quelque part ?",
+      "a": "Non. Le lecteur tourne sur votre appareil et ses fichiers sont chargés depuis ce site. Votre image n'est jamais envoyée ailleurs."
+    },
+    {
+      "q": "Quelles langues sont lues ?",
+      "a": "Anglais, espagnol, français, allemand, portugais, italien, russe, turc, arabe, ourdou, hindi, chinois (simplifié), japonais et coréen. Choisissez la langue du texte avant de commencer, car le lecteur donne de meilleurs résultats quand il sait à quoi s'attendre."
+    },
+    {
+      "q": "Comment obtenir le meilleur résultat ?",
+      "a": "Utilisez une image nette, bien éclairée, prise de face, avec du texte sombre sur fond clair. Recadrez tout ce qui n'est pas du texte. L'écriture manuscrite, les pages courbées et le très petit texte sont lus avec moins de précision."
+    },
+    {
+      "q": "Pourquoi la première utilisation est-elle plus longue ?",
+      "a": "Le lecteur et les données de votre langue sont chargés la première fois, environ 7 MB pour l'anglais et de 3 à 8 MB pour les autres. Votre navigateur les garde ensuite, et les fois suivantes démarrent plus vite."
+    },
+    {
+      "q": "Peut-il lire une page en deux langues ?",
+      "a": "Choisissez la langue principale. Les mots de l'autre langue peuvent contenir des erreurs, surtout si elle utilise un autre alphabet."
+    }
+  ]
+}

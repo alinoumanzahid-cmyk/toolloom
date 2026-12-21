@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "متن کے فرق کی جانچ",
+    "original": "اصل متن",
+    "new": "نیا متن",
+    "options": "آپشنز",
+    "ignoreCase": "بڑے چھوٹے حروف کا فرق نظر انداز کریں",
+    "ignoreSpace": "اضافی اسپیس نظر انداز کریں",
+    "error.tooManyLines": "ہر متن میں زیادہ سے زیادہ {max} لائنیں ہو سکتی ہیں۔",
+    "summary": "{added} شامل، {removed} ہٹائی گئیں، {same} بغیر تبدیلی۔",
+    "summarySame": "{added} شامل، {removed} ہٹائی گئیں، {same} بغیر تبدیلی۔ دونوں متن ایک جیسے ہیں۔",
+    "differences": "فرق"
+  }
+}

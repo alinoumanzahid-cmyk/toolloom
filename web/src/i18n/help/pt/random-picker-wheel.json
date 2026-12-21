@@ -1,0 +1,41 @@
+{
+ "howTo": [
+  "Digite ou cole suas opções, uma por linha.",
+  "Toque em Girar a roleta e espere ela parar.",
+  "O vencedor aparece embaixo da roleta.",
+  "Toque em Remover da lista para tirar o vencedor e gire de novo para sortear uma segunda pessoa."
+ ],
+ "benefits": [
+  "O vencedor é escolhido com o gerador aleatório seguro do seu navegador, então todas as opções têm a mesma chance.",
+  "Serve para nomes, prêmios, tarefas, ideias de almoço e qualquer outra coisa.",
+  "Até 100 opções, e funciona no celular.",
+  "Sua lista nunca é guardada nem enviada a lugar nenhum."
+ ],
+ "examples": [
+  "Cole a lista da turma e gire para escolher quem responde a seguir.",
+  "Gire entre pizza, sushi e tacos para decidir o jantar.",
+  "Sorteie o vencedor de um brinde, remova-o e gire de novo para o segundo e o terceiro prêmio."
+ ],
+ "faq": [
+  {
+   "q": "A roleta é mesmo aleatória?",
+   "a": "Sim. O resultado é escolhido primeiro com o gerador aleatório seguro do seu navegador, sem viés, e depois a roleta gira até parar nele."
+  },
+  {
+   "q": "Quantas opções posso adicionar?",
+   "a": "Até 100. O que passar das 100 primeiras linhas é ignorado."
+  },
+  {
+   "q": "Posso dar mais chance a algumas opções?",
+   "a": "Não diretamente, porque todas têm a mesma chance. Para dar mais peso a uma, digite-a mais de uma vez."
+  },
+  {
+   "q": "Posso sortear vários vencedores?",
+   "a": "Sim. Depois de cada giro, toque em Remover da lista e gire de novo."
+  },
+  {
+   "q": "Minha lista é salva?",
+   "a": "Não. Ela só existe nesta página e some quando você a fecha ou atualiza."
+  }
+ ]
+}

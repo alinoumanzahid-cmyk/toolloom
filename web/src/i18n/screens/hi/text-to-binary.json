@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "टेक्स्ट से बाइनरी कन्वर्टर",
+    "direction": "दिशा",
+    "textToCode": "टेक्स्ट से कोड",
+    "codeToText": "कोड से टेक्स्ट",
+    "base": "आधार",
+    "baseBinary": "बाइनरी",
+    "baseHex": "हेक्स",
+    "baseDecimal": "दशमलव",
+    "baseOctal": "ऑक्टल",
+    "yourText": "आपका टेक्स्ट",
+    "yourCode": "आपका कोड",
+    "result": "नतीजा",
+    "common.clear": "साफ़ करें",
+    "error.multiple": "स्पेस के बिना, अंकों की गिनती {size} का गुणज होनी चाहिए।",
+    "error.invalid": "\"{token}\" सही {base} नहीं है।",
+    "error.tooLarge": "\"{token}\" एक बाइट (255) से बड़ा है।",
+    "error.notUtf8": "ये बाइट सही UTF-8 टेक्स्ट नहीं हैं।"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "Barkod oluşturucu",
+    "barcodeType": "Barkod türü",
+    "textOrNumber": "Metin veya sayı",
+    "forExample": "Örneğin {example}",
+    "hint.code128": "Harfler, sayılar ve simgeler. Kargo etiketleri ve stok için uygundur.",
+    "hint.ean13": "12 veya 13 rakam. Dünyanın çoğunda satılan ürünlerde kullanılır.",
+    "hint.upca": "11 veya 12 rakam. ABD ve Kanada’daki ürünlerde kullanılır.",
+    "hint.code39": "Büyük harfler, rakamlar ve - . $ / + % ile boşluk.",
+    "barWidthColon": "Çubuk genişliği:",
+    "barWidth": "Çubuk genişliği",
+    "heightColon": "Yükseklik:",
+    "height": "Yükseklik",
+    "showNumber": "Sayıyı çubukların altında göster",
+    "encoded": "Kodlanan:",
+    "barcodeFor": "{text} için barkod",
+    "downloadPng": "PNG indir",
+    "downloadSvg": "SVG indir",
+    "error.ean13Digits": "EAN-13 için 12 rakam (kontrol rakamı eklenir) veya 13 rakam gerekir.",
+    "error.upcaDigits": "UPC-A için 11 rakam (kontrol rakamı eklenir) veya 12 rakam gerekir.",
+    "error.enterText": "Bir metin girin.",
+    "error.max40": "En fazla 40 karakter kullanın.",
+    "error.max80": "En fazla 80 karakter kullanın.",
+    "error.code128Chars": "Buradaki Code 128 yalnızca harfleri, rakamları ve klavye simgelerini destekler (aksanlı harf veya emoji olmaz).",
+    "error.checkDigit": "Bu sayılar için son rakam {last} değil, {cd} olmalı. Onu silin, sizin için eklenecek.",
+    "error.code39Char": "Code 39 “{bad}” karakterini taşıyamaz. Büyük harf, rakam, boşluk ve - . $ / + % kullanın."
+  }
+}

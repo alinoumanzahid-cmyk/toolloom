@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "المدخلات",
+    "result": "النتيجة",
+    "resultPlaceholder": "تظهر النتيجة هنا.",
+    "common.copy": "نسخ",
+    "common.copied": "تم النسخ",
+    "common.clear": "مسح",
+    "cssMinifier.label": "مصغّر CSS",
+    "cssMinifier.placeholder": "الصق كود CSS هنا…",
+    "saved": "{before} ← {after}. تم توفير {saved} ({percent}%)."
+  }
+}

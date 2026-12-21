@@ -1,0 +1,46 @@
+{
+  "howTo": [
+    "Arrastra una imagen a la página, o pulsa Elegir una imagen.",
+    "Elige el idioma del texto de la imagen.",
+    "Pulsa Extraer texto y espera mientras se lee. La primera vez con cada idioma tarda un poco más porque hay que cargar su lector.",
+    "Revisa el texto y corrige los pequeños errores en el cuadro, luego pulsa Copiar o descarga un archivo .txt."
+  ],
+  "benefits": [
+    "Privado: la imagen se lee en tu dispositivo y nunca se sube.",
+    "Funciona con fotos de páginas, capturas de pantalla y escaneos.",
+    "Te deja editar el texto antes de copiarlo o descargarlo.",
+    "Gratis, sin registro y sin marca de agua."
+  ],
+  "examples": [
+    "Fotografía una página impresa y copia el texto a un documento.",
+    "Saca el texto de una captura de pantalla de un mensaje de error o de un chat.",
+    "Convierte un recibo escaneado en texto en el que puedas buscar.",
+    "Lee la foto de un menú en español o de un letrero de calle en francés y cópialo en un traductor."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es OCR?",
+      "a": "OCR significa reconocimiento óptico de caracteres. Es un software que lee las letras de una imagen y las convierte en texto que puedes copiar y editar."
+    },
+    {
+      "q": "¿Se sube mi imagen?",
+      "a": "No. El lector se ejecuta en tu dispositivo y sus archivos se cargan desde este sitio. Tu imagen nunca se envía a ningún lado."
+    },
+    {
+      "q": "¿Qué idiomas lee?",
+      "a": "Inglés, español, francés, alemán, portugués, italiano, ruso, turco, árabe, urdu, hindi, chino (simplificado), japonés y coreano. Elige el idioma del texto antes de empezar, porque el lector funciona mejor cuando sabe qué esperar."
+    },
+    {
+      "q": "¿Cómo consigo el mejor resultado?",
+      "a": "Usa una imagen nítida, bien iluminada y de frente, con texto oscuro sobre fondo claro. Recorta todo lo que no sea texto. La letra manuscrita, las páginas curvas y el texto muy pequeño se leen con menos precisión."
+    },
+    {
+      "q": "¿Por qué la primera vez tarda más?",
+      "a": "El lector y los datos de tu idioma se cargan la primera vez, unos 7 MB para inglés y de 3 a 8 MB para los demás. Después tu navegador los guarda, así que las siguientes veces arrancan más rápido."
+    },
+    {
+      "q": "¿Puede leer una página con dos idiomas?",
+      "a": "Elige el idioma principal. Las palabras del otro idioma pueden salir con errores, sobre todo si usa un alfabeto distinto."
+    }
+  ]
+}

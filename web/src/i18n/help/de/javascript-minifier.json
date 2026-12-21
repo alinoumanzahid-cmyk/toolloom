@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihr JavaScript in das Feld ein.",
+    "Wählen Sie, ob Namen gekürzt werden sollen, und setzen Sie ein Häkchen bei ES-Modul, wenn Ihr Code ein Modul ist (er nutzt import oder export).",
+    "Drücken Sie auf Minimieren und prüfen Sie die gesparte Größe.",
+    "Drücken Sie auf Kopieren und testen Sie das Ergebnis, bevor Sie es einsetzen."
+  ],
+  "benefits": [
+    "Nutzt Terser, einen weit verbreiteten Open-Source-Minifier.",
+    "Zeigt die gesparten Bytes und den Prozentwert.",
+    "Klare Fehlermeldung mit Zeile und Spalte, wenn der Code einen Fehler hat.",
+    "Privat: Ihr Code verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "Verkleinern Sie ein kleines Skript, bevor Sie es in eine Webseite einbauen.",
+    "Prüfen Sie, wie viel kleiner ein Snippet mit und ohne Umbenennung wird."
+  ],
+  "faq": [
+    {
+      "q": "Ändert es, was mein Code tut?",
+      "a": "Es ist so gebaut, dass es das nicht tut. Es entfernt Kommentare und Leerzeichen, kürzt Namen, die nur innerhalb einer Funktion gelten, und vereinfacht Ausdrücke. Testen Sie den minimierten Code immer, bevor Sie ihn veröffentlichen."
+    },
+    {
+      "q": "Was bewirkt das Kürzen von Namen?",
+      "a": "Variablen und Funktionen innerhalb anderer Funktionen bekommen Namen wie a und b. Namen auf oberster Ebene eines Skripts bleiben erhalten, weil andere Dateien sie nutzen könnten. Schalten Sie die Option aus, um jeden Namen zu behalten."
+    },
+    {
+      "q": "Was bewirkt die Option ES-Modul?",
+      "a": "Setzen Sie sie für Code, der import oder export nutzt. Ein Modul hat seinen eigenen Gültigkeitsbereich, daher kann Terser auch Namen auf oberster Ebene gefahrlos kürzen, was mehr spart. Exportierte Namen bleiben immer erhalten. Setzen Sie sie nicht für ein einfaches Skript, auf das sich andere Skripte verlassen."
+    },
+    {
+      "q": "Bleiben meine Kommentare erhalten?",
+      "a": "Nein, alle Kommentare werden entfernt, auch Lizenzkommentare. Bewahren Sie eine Kopie des Originals auf."
+    },
+    {
+      "q": "Wird mein Code hochgeladen?",
+      "a": "Nein. Der Minifier wird beim ersten Drücken auf Minimieren in Ihren Browser geladen, und Ihr Code wird dort verarbeitet."
+    },
+    {
+      "q": "Gibt es eine Größenbegrenzung?",
+      "a": "Bis zu 2 Millionen Zeichen. Sehr große Dateien können einige Sekunden brauchen."
+    }
+  ]
+}

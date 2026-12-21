@@ -1,19 +1,23 @@
 'use client';
 
 import { useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 
 type Made = { short: string; target: string };
 
-async function post(path: string, body: unknown): Promise<{ ok: boolean; [k: string]: unknown }> {
+async function post(path: string, body: unknown): Promise<{ ok: boolean; network?: boolean; [k: string]: unknown }> {
   try {
     const res = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     return await res.json();
   } catch {
-    return { ok: false, error: 'Could not reach the service. Check your connection and try again.' };
+    return { ok: false, network: true };
   }
 }
 
+const REASONS = ['spam', 'phishing', 'malware', 'illegal', 'other'] as const;
+
 export function UrlShortener() {
+  const { s } = useScreen();
   const [url, setUrl] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -31,7 +35,7 @@ export function UrlShortener() {
     const r = await post('/api/shorten', { url });
     setBusy(false);
     if (r.ok) setMade({ short: String(r.short), target: String(r.target) });
-    else setError(String(r.error ?? 'Something went wrong.'));
+    else setError(r.network ? s('error.network') : String(r.error ?? s('error.generic')));
   };
   const copy = async () => {
     if (!made) return;
@@ -41,38 +45,39 @@ export function UrlShortener() {
     e.preventDefault();
     setReportMsg(''); setReportOk(false);
     const r = await post('/api/report-link', { link, reason });
-    if (r.ok) { setReportOk(true); setReportMsg(r.disabled ? 'Thank you. This link has been switched off.' : 'Thank you. Your report was received.'); }
-    else setReportMsg(String(r.error ?? 'Something went wrong.'));
+    if (r.ok) { setReportOk(true); setReportMsg(r.disabled ? s('report.disabled') : s('report.received')); }
+    else setReportMsg(r.network ? s('error.network') : String(r.error ?? s('error.generic')));
   };
 
   return (
-    <section className="tool-box" aria-label="URL shortener">
+    <section className="tool-box" aria-label={s('ariaLabel')}>
       <form onSubmit={shorten}>
-        <label className="field"><span>Link to shorten</span>
-          <input type="text" inputMode="url" value={url} onChange={(e) => setUrl(e.target.value)} placeholder="https://example.com/a/very/long/page" spellCheck={false} autoComplete="off" /></label>
-        <div className="actions"><button type="submit" className="btn btn-primary" disabled={busy}>{busy ? 'Shortening…' : 'Shorten link'}</button></div>
+        <label className="field"><span>{s('linkLabel')}</span>
+          <input type="text" inputMode="url" value={url} onChange={(e) => setUrl(e.target.value)} placeholder={s('linkPlaceholder')} spellCheck={false} autoComplete="off" /></label>
+        <div className="actions"><button type="submit" className="btn btn-primary" disabled={busy}>{busy ? s('shortening') : s('shorten')}</button></div>
       </form>
-      <p className="muted"><small>Unlike our other tools, this one stores your link on our server so the short link can work. Do not shorten links that contain private information. Read the privacy policy for details.</small></p>
+      <p className="muted"><small>{s('privacyNote')}</small></p>
       {error && <p className="error" role="status">{error}</p>}
       {made && (
         <div role="status" aria-live="polite">
-          <p>Your short link:</p>
+          <p>{s('yourShortLink')}</p>
           <p className="big-result" data-testid="short-link"><a href={made.short}>{made.short}</a></p>
-          <p className="muted nowrap-ok"><small>Goes to {made.target}</small></p>
-          <div className="actions"><button type="button" className="btn btn-primary" onClick={copy}>{copied ? 'Copied' : 'Copy short link'}</button></div>
+          <p className="muted nowrap-ok"><small>{s('goesTo', { target: made.target })}</small></p>
+          <div className="actions"><button type="button" className="btn btn-primary" onClick={copy}>{copied ? s('common.copied') : s('copyShort')}</button></div>
         </div>
       )}
 
-      <h2>Report a link</h2>
-      <p className="muted">Found a short link used for spam, scams, malware or anything illegal? Report it here. A link reported by three different people is switched off.</p>
+      <h2>{s('reportTitle')}</h2>
+      <p className="muted">{s('reportIntro')}</p>
       <form onSubmit={report}>
-        <label className="field"><span>Short link to report</span>
-          <input type="text" value={link} onChange={(e) => setLink(e.target.value)} placeholder="https://…/s/abc2345" spellCheck={false} autoComplete="off" /></label>
-        <label className="field"><span>Reason</span>
+        <label className="field"><span>{s('reportLinkLabel')}</span>
+          <input type="text" value={link} onChange={(e) => setLink(e.target.value)} placeholder={s('reportLinkPlaceholder')} spellCheck={false} autoComplete="off" /></label>
+        <label className="field"><span>{s('reasonLabel')}</span>
           <select value={reason} onChange={(e) => setReason(e.target.value)}>
-            <option value="spam">Spam</option><option value="phishing">Scam or phishing</option><option value="malware">Malware</option><option value="illegal">Illegal content</option><option value="other">Something else</option>
+            {/* s('reason.spam') s('reason.phishing') s('reason.malware') s('reason.illegal') s('reason.else') */}
+            {REASONS.map((id) => <option key={id} value={id}>{s(`reason.${id === 'other' ? 'else' : id}`)}</option>)}
           </select></label>
-        <div className="actions"><button type="submit" className="btn">Send report</button></div>
+        <div className="actions"><button type="submit" className="btn">{s('sendReport')}</button></div>
       </form>
       {reportMsg && <p className={reportOk ? 'ok' : 'error'} role="status" data-testid="report-msg">{reportMsg}</p>}
     </section>

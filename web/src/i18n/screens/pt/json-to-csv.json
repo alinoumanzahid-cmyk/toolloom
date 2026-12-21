@@ -1,0 +1,17 @@
+{
+ "strings": {
+  "ariaJsonToCsv": "Conversor de JSON para CSV",
+  "yourJson": "Seu JSON",
+  "csv": "CSV",
+  "separator": "Separador",
+  "delim.comma": "Vírgula",
+  "delim.semicolon": "Ponto e vírgula",
+  "delim.tab": "Tab",
+  "delim.pipe": "Barra vertical",
+  "rowsConverted.one": "{n} linha convertida.",
+  "rowsConverted.other": "{n} linhas convertidas.",
+  "downloadCsv": "Baixar .csv",
+  "resultPlaceholder": "O resultado aparece aqui.",
+  "pastePlaceholder": "Cole aqui…"
+ }
+}

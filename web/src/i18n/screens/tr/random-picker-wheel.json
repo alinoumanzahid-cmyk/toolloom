@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "Rastgele seçim çarkı",
+    "aria.wheel": "{n} girişli çark",
+    "empty": "Çarkı görmek için en az iki giriş ekleyin.",
+    "entries.label": "Girişler",
+    "entries.hint": "her satıra bir tane, en fazla {max}",
+    "spin": "Çarkı çevir",
+    "spinning": "Dönüyor…",
+    "winner": "Kazanan:",
+    "removeFromList": "Listeden kaldır"
+  }
+}

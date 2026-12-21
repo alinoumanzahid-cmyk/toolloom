@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "convertTitle": "تحويل أحجام التخزين",
+    "size": "الحجم",
+    "fromUnit": "من الوحدة",
+    "toUnit": "إلى الوحدة",
+    "enterSize": "أدخل حجمًا يساوي صفرًا أو أكثر.",
+    "fitTitle": "كم ملفًا يتسع",
+    "capacity": "سعة القرص أو البطاقة",
+    "capacityUnit": "وحدة السعة",
+    "fileSize": "حجم الملف الواحد",
+    "fileSizeUnit": "وحدة حجم الملف",
+    "error.negative": "لا يمكن أن تكون السعة سالبة.",
+    "error.fileZero": "يجب أن يكون حجم الملف أكبر من صفر.",
+    "enterBoth": "أدخل السعة وحجم الملف.",
+    "fileFits": "ملف يتسع",
+    "filesFit": "ملف يتسع",
+    "unit.B": "بايت (B)",
+    "unit.KB": "كيلوبايت (KB، 1,000 B)",
+    "unit.MB": "ميغابايت (MB)",
+    "unit.GB": "غيغابايت (GB)",
+    "unit.TB": "تيرابايت (TB)",
+    "unit.PB": "بيتابايت (PB)",
+    "unit.KiB": "كيبيبايت (KiB، 1,024 B)",
+    "unit.MiB": "ميبيبايت (MiB)",
+    "unit.GiB": "غيبيبايت (GiB)",
+    "unit.TiB": "تيبيبايت (TiB)",
+    "unit.PiB": "بيبيبايت (PiB)"
+  }
+}

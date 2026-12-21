@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "広告費は0より大きくしてください。",
+    "error.revenue": "売上はマイナスにできません。",
+    "error.margin": "利益率は0より大きく、100以下にしてください。",
+    "yourAds": "広告",
+    "adSpend": "広告費",
+    "revenue": "広告経由の売上",
+    "margin": "広告費を引く前の利益率（%）",
+    "optional": "任意",
+    "yourResults": "計算結果",
+    "roas": "ROAS",
+    "return": "リターン",
+    "acos": "ACOS",
+    "breakEven": "損益分岐ROAS",
+    "profit": "広告費を引いた後の利益",
+    "empty": "広告費と売上を入力してください。"
+  }
+}

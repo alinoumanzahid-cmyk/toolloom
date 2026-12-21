@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "슬러그 생성기",
+    "yourText": "제목 또는 텍스트",
+    "separator": "구분 기호",
+    "dash": "하이픈 (-)",
+    "underscore": "밑줄 (_)",
+    "longest": "슬러그 최대 길이 (글자)",
+    "optional": "선택",
+    "lower": "소문자로 변환",
+    "stopWords": "짧은 단어 제거 (a, the, of, and…)",
+    "yourSlug": "슬러그"
+  }
+}

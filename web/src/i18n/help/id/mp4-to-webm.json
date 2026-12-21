@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pilih atau seret video MP4.",
+    "Tekan Konversi ke WebM.",
+    "Tunggu sampai selesai. Video besar butuh waktu lebih lama.",
+    "File WebM Anda tersimpan di folder unduhan."
+  ],
+  "benefits": [
+    "Tanpa unggah, jadi privat dan bisa untuk file besar.",
+    "Tanpa watermark, tanpa daftar akun, tanpa batas jumlah.",
+    "Sering kali video disalin tanpa dikodekan ulang, sehingga kualitas tetap terjaga.",
+    "Menampilkan progres dan bisa dibatalkan."
+  ],
+  "examples": [
+    "Konversi klip MP4 agar bisa diputar di perangkat yang membutuhkan WebM.",
+    "Siapkan versi WebM dari sebuah video untuk situs web atau email."
+  ],
+  "faq": [
+    {
+      "q": "Apakah video saya diunggah?",
+      "a": "Tidak. Konversi dilakukan di browser Anda. Tidak ada yang dikirim ke server."
+    },
+    {
+      "q": "Apakah kualitasnya akan turun?",
+      "a": "Jika gambar dan suara di file MP4 Anda sudah dalam bentuk yang didukung WebM, keduanya disalin apa adanya. Prosesnya cepat dan tidak mengurangi kualitas. Jika tidak, browser Anda mengodekan ulang, yang butuh waktu lebih lama."
+    },
+    {
+      "q": "Mengapa video saya tidak bisa dikonversi?",
+      "a": "Browser hanya bisa membaca beberapa format video. Video berformat H.264 hampir selalu berhasil. Beberapa format yang lebih baru, seperti HEVC (H.265), tidak berfungsi di semua browser."
+    },
+    {
+      "q": "Bagaimana jika suaranya hilang?",
+      "a": "Jika browser Anda tidak bisa mengonversi suara untuk jenis file ini, video disimpan tanpa suara dan halaman akan memberi tahu Anda. Coba Chrome atau Edge di komputer."
+    },
+    {
+      "q": "Seberapa besar file yang bisa dipakai?",
+      "a": "Hingga 800 MB. Video besar memakai banyak memori, jadi tutup tab lain dan biarkan tab ini tetap terbuka."
+    },
+    {
+      "q": "Bisakah saya mengonversi beberapa file?",
+      "a": "Satu per satu. Tekan Bersihkan lalu pilih file berikutnya."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Zum Umrechnen geben Sie eine Größe ein und wählen die vorhandene und die gewünschte Einheit.",
+    "Zum Planen des Speichers geben Sie die Kapazität des Laufwerks, Smartphones oder der Karte ein.",
+    "Geben Sie die typische Größe einer Datei ein, zum Beispiel 5 MB für ein Foto.",
+    "Lesen Sie ab, wie viele Dateien hineinpassen."
+  ],
+  "benefits": [
+    "Beherrscht dezimale Einheiten (GB, von Laufwerksherstellern verwendet) und binäre Einheiten (GiB, von vielen Betriebssystemen verwendet).",
+    "Erklärt, warum eine 512-GB-Festplatte auf manchen Computern als etwa 477 GiB erscheint.",
+    "Berechnet, wie viele Fotos, Songs oder Videos passen, bevor Sie eine Karte oder ein Laufwerk kaufen.",
+    "Privat und sofort: Nichts verlässt Ihren Browser."
+  ],
+  "examples": [
+    "512 GB sind 476,837 GiB, weshalb ein neues Laufwerk kleiner aussieht als angegeben.",
+    "Eine 64-GB-Karte fasst 12.800 Fotos mit je 5 MB."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen GB und GiB?",
+      "a": "Ein Gigabyte (GB) sind 1.000.000.000 Byte. Ein Gibibyte (GiB) sind 1.073.741.824 Byte. Laufwerkshersteller verwenden GB, während manche Betriebssysteme GiB anzeigen, aber GB darunterschreiben, sodass das Laufwerk kleiner wirkt."
+    },
+    {
+      "q": "Warum zeigt mein neues Laufwerk weniger Speicher als angegeben?",
+      "a": "Der Hersteller zählt 1 GB als 1.000.000.000 Byte, Ihr Computer zählt eventuell in 1.024er-Schritten. 512 GB laut Hersteller erscheinen als etwa 477 GiB. Die Formatierung braucht noch etwas mehr."
+    },
+    {
+      "q": "Wie viele Fotos passen auf eine 64-GB-Karte?",
+      "a": "Das hängt von der Fotogröße ab. Bei je 5 MB fasst eine 64-GB-Karte etwa 12.800 Fotos. Probieren Sie mit dem zweiten Rechner Ihre eigene Dateigröße aus."
+    },
+    {
+      "q": "Sind 1 KB 1.000 oder 1.024 Byte?",
+      "a": "Beides wird verwendet. Streng genommen bedeutet KB 1.000 Byte und KiB 1.024 Byte. Dieser Rechner lässt Sie beides wählen."
+    },
+    {
+      "q": "Berücksichtigt die Dateianzahl den Platz für das System?",
+      "a": "Nein. Es wird die volle eingegebene Kapazität verwendet. Lassen Sie etwas Platz für das System und für die spätere Nutzung frei."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

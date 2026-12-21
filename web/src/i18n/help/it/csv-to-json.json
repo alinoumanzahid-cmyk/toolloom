@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Incolla il tuo CSV nella prima casella.",
+    "Lascia il separatore su automatico, oppure scegli virgola, punto e virgola, tabulazione o barra verticale.",
+    "Scegli se la prima riga contiene i nomi delle colonne e se i numeri devono diventare veri numeri JSON.",
+    "Copia il JSON o scaricalo come file."
+  ],
+  "benefits": [
+    "Segue lo standard CSV per virgolette e a capo dentro i valori.",
+    "Riconosce i separatori virgola, punto e virgola, tabulazione e barra verticale.",
+    "Può trasformare numeri, true/false e celle vuote in valori JSON.",
+    "I tuoi dati non vengono mai caricati."
+  ],
+  "examples": [
+    "name,age su una riga e Ada,36 su quella dopo diventa [{\"name\":\"Ada\",\"age\":36}].",
+    "Un valore come \"New York, NY\" tra virgolette resta un unico valore.",
+    "Con la prima riga disattivata, ogni riga diventa un array."
+  ],
+  "faq": [
+    {
+      "q": "Come vengono gestite le virgolette?",
+      "a": "Un valore tra virgolette doppie può contenere virgole e a capo, e due virgolette di seguito ne rappresentano una. Segue il comune standard CSV."
+    },
+    {
+      "q": "Che fine fanno le celle vuote?",
+      "a": "Con la conversione dei valori attiva diventano null. Con la conversione disattivata restano testo vuoto."
+    },
+    {
+      "q": "Perché alcuni numeri restano testo?",
+      "a": "Valori come 007 o 1e5 restano testo di proposito, perché trasformarli in numeri li cambierebbe. Vengono convertiti solo i numeri semplici."
+    },
+    {
+      "q": "E se due colonne hanno lo stesso nome?",
+      "a": "Alla seconda viene aggiunto un trattino basso, così non si perde nessun dato."
+    }
+  ]
+}

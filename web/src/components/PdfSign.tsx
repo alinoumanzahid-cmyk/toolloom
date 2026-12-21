@@ -7,6 +7,7 @@ import { baseName, loadPdf, readFileBytes } from '@/lib/pdf/edit';
 import { openWithPdfJs } from '@/lib/pdf/pdfjs';
 import { drawPage } from '@/lib/pdf/preview';
 import { addSignature, signaturePlacement, signatureSize } from '@/lib/pdf/sign';
+import { useScreen } from '@/i18n/Screen';
 import { PdfDropzone } from './pdf/PdfDropzone';
 import { usePdfFile } from './pdf/usePdfFile';
 
@@ -31,6 +32,7 @@ function trimmed(src: HTMLCanvasElement): HTMLCanvasElement | null {
 }
 
 export function PdfSign() {
+  const { s, p } = useScreen();
   const { file, doc, pages, message, setMessage, loading, onFiles, reset } = usePdfFile();
   const [mode, setMode] = useState<'draw' | 'type'>('draw');
   const [typed, setTyped] = useState('');
@@ -51,14 +53,16 @@ export function PdfSign() {
     let cancelled = false;
     void pdfRef.current?.loadingTask.destroy(); pdfRef.current = null;
     if (!file) return;
-    readFileBytes(file).then((b) => openWithPdfJs(b, file.name)).then((p) => { if (cancelled) { void p.loadingTask.destroy(); return; } pdfRef.current = p; setPreviewKey((k) => k + 1); }).catch((e) => setMessage(e instanceof Error ? e.message : 'The preview failed.'));
+    readFileBytes(file).then((b) => openWithPdfJs(b, file.name)).then((pdfDoc) => { if (cancelled) { void pdfDoc.loadingTask.destroy(); return; } pdfRef.current = pdfDoc; setPreviewKey((k) => k + 1); }).catch((e) => setMessage(e instanceof Error ? e.message : s('error.previewFailed')));
     return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [file, setMessage]);
 
   useEffect(() => {
     const pdf = pdfRef.current, canvas = previewRef.current;
     if (!pdf || !canvas || page < 1 || page > pdf.numPages) return;
-    drawPage(pdf, page, canvas, PREVIEW_W).catch(() => setMessage('This page could not be shown.'));
+    drawPage(pdf, page, canvas, PREVIEW_W).catch(() => setMessage(s('error.pageNotShown')));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [page, previewKey, setMessage]);
 
   // Typed signature: drawn into a canvas whenever the name changes.
@@ -84,15 +88,15 @@ export function PdfSign() {
     const ctx = e.currentTarget.getContext('2d')!;
     e.currentTarget.setPointerCapture(e.pointerId);
     drawing.current = true;
-    const p = pos(e);
+    const pt = pos(e);
     ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#10205a';
-    ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + 0.1, p.y + 0.1); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(pt.x, pt.y); ctx.lineTo(pt.x + 0.1, pt.y + 0.1); ctx.stroke();
   };
   const move = (e: React.PointerEvent<HTMLCanvasElement>) => {
     if (!drawing.current) return;
     const ctx = e.currentTarget.getContext('2d')!;
-    const p = pos(e);
-    ctx.lineTo(p.x, p.y); ctx.stroke();
+    const pt = pos(e);
+    ctx.lineTo(pt.x, pt.y); ctx.stroke();
   };
   const up = () => {
     if (!drawing.current) return;
@@ -117,66 +121,66 @@ export function PdfSign() {
     setBusy(true); setResult('');
     try {
       const fresh = await loadPdf(await readFileBytes(file), file.name);
-      const s = signatureSize(size.width, sig.w, sig.h, percent);
-      const { x, y } = signaturePlacement(spot.fx * PREVIEW_W, spot.fy * PREVIEW_W * (size.height / size.width), PREVIEW_W, PREVIEW_W * (size.height / size.width), size.width, size.height, s.w, s.h);
+      const dim = signatureSize(size.width, sig.w, sig.h, percent);
+      const { x, y } = signaturePlacement(spot.fx * PREVIEW_W, spot.fy * PREVIEW_W * (size.height / size.width), PREVIEW_W, PREVIEW_W * (size.height / size.width), size.width, size.height, dim.w, dim.h);
       const png = Uint8Array.from(atob(sig.url.split(',')[1]), (ch) => ch.charCodeAt(0)); // not fetch(): the page's security policy blocks fetching data: addresses
-      const bytes = await addSignature(fresh, page - 1, png, x, y, s.w, s.h);
+      const bytes = await addSignature(fresh, page - 1, png, x, y, dim.w, dim.h);
       download(new Blob([bytes as BlobPart], { type: 'application/pdf' }), `${baseName(file.name)}-signed.pdf`);
-      setResult('Signed. The signed PDF was saved to your downloads.');
+      setResult(s('result.signed'));
     } catch (e) {
-      setMessage(e instanceof Error ? e.message : 'The signature could not be added.');
+      setMessage(e instanceof Error ? e.message : s('error.signFailed'));
     } finally { setBusy(false); }
   };
 
   return (
-    <section className="tool-box" aria-label="Sign PDF">
+    <section className="tool-box" aria-label={s('ariaLabel')}>
       {!doc && <PdfDropzone onFiles={onFiles} loading={loading} multiple={false} />}
       {message && <p className="error" role="alert">{message}</p>}
       {doc && file && (
         <>
-          <p className="muted"><strong>{file.name}</strong> · {pages} {pages === 1 ? 'page' : 'pages'}</p>
-          <h2>1. Make your signature</h2>
-          <div className="actions" role="group" aria-label="Signature type">
-            <button type="button" className="btn" aria-pressed={mode === 'draw'} onClick={() => { setMode('draw'); setSig(null); }}>Draw it</button>
-            <button type="button" className="btn" aria-pressed={mode === 'type'} onClick={() => { setMode('type'); typeName(typed); }}>Type it</button>
+          <p className="muted"><strong>{file.name}</strong> · {p('pages', pages)}</p>
+          <h2>{s('step1')}</h2>
+          <div className="actions" role="group" aria-label={s('typeGroup')}>
+            <button type="button" className="btn" aria-pressed={mode === 'draw'} onClick={() => { setMode('draw'); setSig(null); }}>{s('drawIt')}</button>
+            <button type="button" className="btn" aria-pressed={mode === 'type'} onClick={() => { setMode('type'); typeName(typed); }}>{s('typeIt')}</button>
           </div>
           {mode === 'draw' ? (
             <>
-              <canvas ref={drawRef} className="sign-canvas" width={900} height={320} aria-label="Draw your signature here" onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} data-testid="sign-pad" />
-              <div className="actions"><button type="button" className="btn" onClick={clearDraw}>Clear</button></div>
+              <canvas ref={drawRef} className="sign-canvas" width={900} height={320} aria-label={s('drawAria')} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} data-testid="sign-pad" />
+              <div className="actions"><button type="button" className="btn" onClick={clearDraw}>{s('common.clear')}</button></div>
             </>
           ) : (
-            <label className="field"><span>Your name</span><input type="text" value={typed} onChange={(e) => typeName(e.target.value)} maxLength={40} data-testid="sign-typed" /></label>
+            <label className="field"><span>{s('yourName')}</span><input type="text" value={typed} onChange={(e) => typeName(e.target.value)} maxLength={40} data-testid="sign-typed" /></label>
           )}
           {sig && (
-            <p className="muted">Your signature:{' '}
+            <p className="muted">{s('yourSignature')}{' '}
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={sig.url} alt="Your signature" style={{ height: 36, background: '#fff', borderRadius: 4, verticalAlign: 'middle' }} data-testid="sign-ready" />
+              <img src={sig.url} alt={s('yourSignatureAlt')} style={{ height: 36, background: '#fff', borderRadius: 4, verticalAlign: 'middle' }} data-testid="sign-ready" />
             </p>
           )}
 
-          <h2>2. Place it on the page</h2>
-          <label className="field"><span>Page <small className="muted">1 to {pages}</small></span>
+          <h2>{s('step2')}</h2>
+          <label className="field"><span>{s('page')} <small className="muted">{s('pageRange', { pages })}</small></span>
             <input type="number" min={1} max={pages} value={page} onChange={(e) => { setPage(Math.max(1, Math.min(pages, Number(e.target.value) || 1))); setSpot(null); }} />
           </label>
-          <label className="field"><span>Signature size ({percent}% of page width)</span>
+          <label className="field"><span>{s('sizeLabel', { percent })}</span>
             <input type="range" min={10} max={60} value={percent} onChange={(e) => setPercent(Number(e.target.value))} />
           </label>
-          {rotated && <p className="error" role="status">This page is rotated. Turn it upright with the PDF Rotator first, then come back.</p>}
-          <div className="sign-preview" onClick={place} data-testid="sign-preview" role="button" tabIndex={0} aria-label="Click where the signature should go" onKeyDown={(e) => { if (e.key === 'Enter') setSpot({ fx: 0.7, fy: 0.85 }); }}>
+          {rotated && <p className="error" role="status">{s('rotated')}</p>}
+          <div className="sign-preview" onClick={place} data-testid="sign-preview" role="button" tabIndex={0} aria-label={s('placeAria')} onKeyDown={(e) => { if (e.key === 'Enter') setSpot({ fx: 0.7, fy: 0.85 }); }}>
             <canvas ref={previewRef} />
             {sig && spot && size && (
               // eslint-disable-next-line @next/next/no-img-element
               <img className="sign-mark" src={sig.url} alt="" style={{ width: `${percent}%`, left: `${spot.fx * 100}%`, top: `${spot.fy * 100}%`, transform: 'translate(-50%, -50%)' }} data-testid="sign-mark" />
             )}
           </div>
-          <p className="muted"><small>{sig ? (spot ? 'Click again to move it.' : 'Click on the page where the signature should go.') : 'Make your signature first.'}</small></p>
+          <p className="muted"><small>{sig ? (spot ? s('hint.move') : s('hint.place')) : s('hint.make')}</small></p>
           <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={apply} disabled={busy || !sig || !spot || rotated}>{busy ? 'Working…' : 'Sign and download'}</button>
-            <button type="button" className="btn" onClick={() => { reset(); setSig(null); setSpot(null); setResult(''); setPage(1); }}>Choose another PDF</button>
+            <button type="button" className="btn btn-primary" onClick={apply} disabled={busy || !sig || !spot || rotated}>{busy ? s('working') : s('signDownload')}</button>
+            <button type="button" className="btn" onClick={() => { reset(); setSig(null); setSpot(null); setResult(''); setPage(1); }}>{s('chooseAnother')}</button>
           </div>
           {result && <p role="status" data-testid="sign-result">{result}</p>}
-          <p className="muted"><small>This adds a picture of your signature to the PDF. It is not a certified digital signature.</small></p>
+          <p className="muted"><small>{s('disclaimer')}</small></p>
         </>
       )}
     </section>

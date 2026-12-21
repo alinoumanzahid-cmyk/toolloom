@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie Ihre Angaben und die Ihres Kunden ein.",
+    "Tragen Sie Rechnungsnummer, Daten und Währung ein.",
+    "Fügen Sie Ihre Positionen mit Menge und Preis sowie gegebenenfalls Rabatt und Steuer hinzu.",
+    "Drücken Sie auf PDF-Rechnung herunterladen."
+  ],
+  "benefits": [
+    "Summen, Rabatt und Steuer werden für Sie berechnet.",
+    "So viele Positionen, wie Sie brauchen, mit Seitenumbrüchen.",
+    "A4 oder US Letter.",
+    "Privat: Ihre Rechnung verlässt Ihr Gerät nie."
+  ],
+  "examples": [
+    "Stellen Sie einem Kunden drei Leistungen mit 20 % Steuer in Rechnung.",
+    "Erstellen Sie schnell eine Rechnung für einen Auftrag, mit Zahlungsangaben in den Notizen."
+  ],
+  "faq": [
+    {
+      "q": "Ist das Buchhaltungs- oder Rechtsberatung?",
+      "a": "Nein. Es erstellt aus Ihren Eingaben ein übersichtliches Rechnungsdokument. Steuer- und Rechnungsvorschriften unterscheiden sich je nach Land und Unternehmen. Prüfen Sie daher, was bei Ihnen verlangt wird, etwa Steuernummern oder bestimmte Formulierungen."
+    },
+    {
+      "q": "Wo werden meine Angaben gespeichert?",
+      "a": "Nirgends. Das PDF wird in Ihrem Browser erstellt, und es wird nichts an einen Server gesendet oder gespeichert. Bewahren Sie für Ihre Unterlagen eine Kopie des PDFs auf."
+    },
+    {
+      "q": "Warum kann ich manche Zeichen nicht verwenden?",
+      "a": "Das PDF nutzt eine Standardschrift, die westeuropäische Buchstaben, Zahlen und gängige Symbole unterstützt. Andere Schriften, etwa Arabisch oder Chinesisch, werden noch nicht unterstützt."
+    },
+    {
+      "q": "Wie werden die Summen berechnet?",
+      "a": "Jede Position ist Menge mal Preis. Der Rabatt wird von der Zwischensumme abgezogen, dann wird die Steuer auf den Rest addiert. Beträge werden auf zwei Dezimalstellen gerundet."
+    },
+    {
+      "q": "Kann ich eine Rechnung speichern und später bearbeiten?",
+      "a": "Noch nicht. Laden Sie das PDF herunter und behalten Sie Ihre Angaben, oder lassen Sie die Seite während der Arbeit geöffnet."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "Input Anda",
+    "result": "Hasil",
+    "resultPlaceholder": "Hasilnya muncul di sini.",
+    "common.copy": "Salin",
+    "common.copied": "Tersalin",
+    "common.clear": "Bersihkan",
+    "htmlFormatter.label": "Pemformat HTML",
+    "htmlFormatter.placeholder": "Tempel HTML di sini…",
+    "indent": "Indentasi",
+    "indent.2": "2 spasi",
+    "indent.4": "4 spasi",
+    "indent.tab": "Tab"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 서명",
+    "error.previewFailed": "미리보기에 실패했습니다.",
+    "error.pageNotShown": "이 페이지를 표시할 수 없습니다.",
+    "error.signFailed": "서명을 추가할 수 없습니다.",
+    "result.signed": "서명이 완료되었습니다. 서명된 PDF가 다운로드 폴더에 저장되었습니다.",
+    "pages.other": "{n}페이지",
+    "step1": "1. 서명 만들기",
+    "typeGroup": "서명 방식",
+    "drawIt": "그리기",
+    "typeIt": "입력하기",
+    "drawAria": "여기에 서명을 그리세요",
+    "yourName": "이름",
+    "yourSignature": "내 서명:",
+    "yourSignatureAlt": "내 서명",
+    "step2": "2. 페이지에 배치하기",
+    "page": "페이지",
+    "pageRange": "1~{pages}",
+    "sizeLabel": "서명 크기 (페이지 너비의 {percent}%)",
+    "rotated": "이 페이지는 회전되어 있습니다. 먼저 PDF 회전 도구로 바로 세운 뒤 다시 오세요.",
+    "placeAria": "서명을 넣을 위치를 클릭하세요",
+    "hint.move": "다시 클릭하면 위치가 바뀝니다.",
+    "hint.place": "서명을 넣을 페이지 위치를 클릭하세요.",
+    "hint.make": "먼저 서명을 만드세요.",
+    "working": "작업 중…",
+    "signDownload": "서명하고 다운로드",
+    "chooseAnother": "다른 PDF 선택",
+    "disclaimer": "PDF에 서명 이미지를 추가하는 기능입니다. 인증된 디지털 서명이 아닙니다."
+  }
+}

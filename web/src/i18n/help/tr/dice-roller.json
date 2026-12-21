@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "d20, 2d6 veya 3d8+2 gibi zarlar yazın ya da hızlı bir düğmeye basın.",
+    "Her zarı ve toplamı görmek için Zar at’a basın.",
+    "Yazı tura atmak için kaç tane olacağını seçin ve At’a basın.",
+    "Son atışlarınız aşağıda listelenir."
+  ],
+  "benefits": [
+    "Artı ve eksi değiştiricili standart masaüstü oyun gösterimi.",
+    "2 ile 1000 yüzlü, en fazla 100 zar.",
+    "Tarayıcınızın güvenli rastgele sayılarından adil sonuçlar.",
+    "Ücretsiz, kayıt gerekmez."
+  ],
+  "examples": [
+    "2d6, iki altı yüzlü zar atar ve toplar.",
+    "3d8+2, üç sekiz yüzlü zar atar ve 2 ekler.",
+    "10 yazı tura atmak 6 yazı ve 4 tura verebilir."
+  ],
+  "faq": [
+    {
+      "q": "3d8+2 ne demek?",
+      "a": "Sekiz yüzlü üç zar atın, toplayın ve 2 ekleyin. İlk sayı kaç zar olduğunu, d’den sonraki sayı kaç yüzlü olduğunu belirtir; artı veya eksi bir bonus ya da ceza ekler."
+    },
+    {
+      "q": "Gerçekten rastgele mi?",
+      "a": "Evet. Tarayıcınızın yerleşik güvenli rastgele sayı üretecini kullanır ve basit yöntemlerdeki küçük sapmayı önler; böylece her yüzün gelme olasılığı eşittir."
+    },
+    {
+      "q": "d100 atabilir miyim?",
+      "a": "Evet. d100’e basın veya d100 yazın. 2 ile 1000 arasındaki her yüz sayısı çalışır."
+    },
+    {
+      "q": "Atışlarım kaydediliyor mu?",
+      "a": "Son on atış, siz sayfayı kapatana kadar sayfada listelenir. Başka hiçbir yere gönderilmez veya kaydedilmez."
+    }
+  ]
+}

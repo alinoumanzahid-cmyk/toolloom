@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "摩尔斯电码翻译器",
+    "morse.direction": "方向",
+    "morse.textToMorse": "文本转摩尔斯电码",
+    "morse.morseToText": "摩尔斯电码转文本",
+    "morse.yourText": "你的文字",
+    "morse.yourMorse": "你的摩尔斯电码",
+    "morse.separate": "字母之间用空格分隔，单词之间用 / 或两个空格分隔。",
+    "morse.skipped": "已跳过，因为摩尔斯电码中没有这些字符的编码：{chars}",
+    "morse.result": "结果",
+    "morse.speedBefore": "播放速度：",
+    "morse.speedAfter": " 词/分钟",
+    "morse.speed": "速度",
+    "morse.stop": "停止",
+    "morse.play": "播放声音",
+    "common.clear": "清除"
+  }
+}

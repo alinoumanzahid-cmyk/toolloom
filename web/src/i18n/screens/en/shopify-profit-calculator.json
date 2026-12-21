@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Your results",
+    "empty": "Fill in the fields marked in the form to see your results.",
+    "na": "n/a",
+    "error.number": "{label}: enter a number.",
+    "error.negative": "{label} cannot be negative.",
+    "error.max": "{label} cannot be more than {max}.",
+    "note": "The card rate is Shopify's US online rate on the Basic plan (2.9% + 0.30) as listed in December 2026. Your rate depends on your plan and country, so check your Shopify settings and edit the fields. Use the third-party field if you also use a payment provider other than Shopify Payments.",
+    "group.order": "One order",
+    "group.costs": "Shopify costs",
+    "field.price": "Product price",
+    "field.discountPct": "Discount (%)",
+    "field.shipCharged": "Shipping you charge",
+    "field.shipCost": "Shipping you pay",
+    "field.itemCost": "Product cost",
+    "field.packaging": "Packaging",
+    "field.adCost": "Ad cost per order",
+    "field.payPct": "Card rate (%)",
+    "field.payFixed": "Card fixed fee per order",
+    "field.thirdPartyPct": "Third-party gateway fee (%)",
+    "field.planMonthly": "Monthly plan price",
+    "field.ordersPerMonth": "Orders per month",
+    "row.revenue": "Customer pays",
+    "row.processing": "Card processing",
+    "row.thirdParty": "Third-party fee",
+    "row.plan": "Plan cost per order",
+    "row.profit": "Profit per order",
+    "row.margin": "Profit margin",
+    "row.monthly": "Profit per month"
+  }
+}

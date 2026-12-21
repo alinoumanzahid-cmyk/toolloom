@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Choisissez ou déposez une vidéo WMV (jusqu'à 300 MB).",
+    "Appuyez sur Convertir en MP4. La première fois, environ 30 MB de code du convertisseur sont téléchargés.",
+    "Patientez pendant la conversion. Les longues vidéos peuvent prendre plusieurs minutes.",
+    "Votre fichier MP4 est enregistré dans vos téléchargements."
+  ],
+  "benefits": [
+    "Fonctionne avec les fichiers WMV que les navigateurs ne savent pas lire ni convertir seuls.",
+    "Aucun envoi, aucun filigrane, aucune inscription.",
+    "Vidéo H.264 et son AAC, lisibles presque partout.",
+    "Affiche la progression et permet d'annuler."
+  ],
+  "examples": [
+    "Transformez un ancien fichier WMV en MP4 lisible sur un téléphone.",
+    "Convertissez un fichier WMV en MP4 avant de le partager."
+  ],
+  "faq": [
+    {
+      "q": "Ma vidéo est-elle envoyée ?",
+      "a": "Non. La conversion s'exécute dans votre navigateur. Rien n'est envoyé à un serveur."
+    },
+    {
+      "q": "Pourquoi est-ce lent ?",
+      "a": "Un convertisseur vidéo complet (FFmpeg) tourne dans votre navigateur, avec un seul cœur de processeur. Quelques minutes de vidéo peuvent demander quelques minutes de conversion, et un téléphone sera plus lent qu'un ordinateur. Gardez cet onglet ouvert."
+    },
+    {
+      "q": "Pourquoi télécharge-t-il 30 MB ?",
+      "a": "Le programme de conversion pèse environ 30 MB. Il est téléchargé la première fois que vous utilisez l'un de ces convertisseurs, puis votre navigateur le garde en mémoire : les fois suivantes, le démarrage est rapide."
+    },
+    {
+      "q": "La qualité va-t-elle baisser ?",
+      "a": "La vidéo est convertie à nouveau, donc il y a une petite perte de qualité, comme avec toute conversion. Les réglages visent une bonne qualité pour une taille de fichier raisonnable."
+    },
+    {
+      "q": "Quelle taille de fichier est acceptée ?",
+      "a": "Jusqu'à 300 MB. La vidéo et le résultat sont tous deux conservés dans la mémoire de votre navigateur, donc les très gros fichiers peuvent échouer. Fermer les autres onglets aide."
+    },
+    {
+      "q": "Quel logiciel est utilisé ?",
+      "a": "FFmpeg, un logiciel libre et gratuit sous licence GPL. Consultez la page Open source pour les licences et le code source."
+    }
+  ]
+}

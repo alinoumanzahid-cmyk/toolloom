@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Tempel JSON Anda, berupa array objek, ke kotak pertama.",
+    "Pilih pemisah yang Anda inginkan.",
+    "Salin CSV, atau unduh sebagai file .csv yang bisa dibuka di Excel."
+  ],
+  "benefits": [
+    "Membuat kolom dari setiap key yang ditemukan, jadi tidak ada data yang terbuang.",
+    "Memberi tanda kutip pada nilai yang berisi koma, tanda kutip, atau baris baru.",
+    "File yang diunduh terbuka dengan benar di Excel, termasuk tanda aksen.",
+    "Data Anda tidak pernah keluar dari perangkat Anda."
+  ],
+  "examples": [
+    "[{\"a\":1},{\"a\":2}] menjadi baris header a diikuti 1 dan 2.",
+    "Objek dengan key berbeda mendapat satu kolom untuk tiap key, dan celahnya dibiarkan kosong.",
+    "Objek dan daftar bersarang ditulis sebagai teks JSON di dalam sel."
+  ],
+  "faq": [
+    {
+      "q": "JSON apa yang bisa dikonversi?",
+      "a": "Array objek, yang merupakan bentuk umum data API, atau array dari array. Satu objek tunggal dianggap sebagai satu baris."
+    },
+    {
+      "q": "Bagaimana dengan data bersarang?",
+      "a": "Daftar dan objek di dalam sebuah nilai ditulis sebagai teks JSON di sel tersebut, karena satu sel spreadsheet hanya menampung satu nilai."
+    },
+    {
+      "q": "Mengapa unduhan diawali tanda tersembunyi?",
+      "a": "Itu adalah byte order mark yang memberi tahu Excel bahwa file berformat UTF-8, sehingga tanda aksen dan bahasa lain tampil dengan benar."
+    },
+    {
+      "q": "Bisakah pemisah diubah?",
+      "a": "Bisa. Pilih koma, titik koma, tab, atau pipa. Sebagian wilayah memakai titik koma untuk spreadsheet."
+    }
+  ]
+}

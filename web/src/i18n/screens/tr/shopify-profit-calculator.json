@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Sonuçlarınız",
+    "empty": "Sonuçları görmek için formdaki işaretli alanları doldurun.",
+    "na": "yok",
+    "error.number": "{label}: bir sayı girin.",
+    "error.negative": "{label} negatif olamaz.",
+    "error.max": "{label} en fazla {max} olabilir.",
+    "note": "Kart oranı, Shopify’ın Aralık 2026’da yayımladığı Basic plan için ABD çevrimiçi oranıdır (%2,9 + 0,30). Sizin oranınız planınıza ve ülkenize bağlıdır, bu yüzden Shopify ayarlarınıza bakın ve alanları düzenleyin. Shopify Payments dışında bir ödeme sağlayıcısı da kullanıyorsanız üçüncü taraf alanını kullanın.",
+    "group.order": "Bir sipariş",
+    "group.costs": "Shopify maliyetleri",
+    "field.price": "Ürün fiyatı",
+    "field.discountPct": "İndirim (%)",
+    "field.shipCharged": "Aldığınız kargo ücreti",
+    "field.shipCost": "Ödediğiniz kargo ücreti",
+    "field.itemCost": "Ürün maliyeti",
+    "field.packaging": "Ambalaj",
+    "field.adCost": "Sipariş başına reklam maliyeti",
+    "field.payPct": "Kart oranı (%)",
+    "field.payFixed": "Sipariş başına sabit kart ücreti",
+    "field.thirdPartyPct": "Üçüncü taraf ödeme geçidi ücreti (%)",
+    "field.planMonthly": "Aylık plan ücreti",
+    "field.ordersPerMonth": "Aylık sipariş sayısı",
+    "row.revenue": "Müşterinin ödediği",
+    "row.processing": "Kart işleme",
+    "row.thirdParty": "Üçüncü taraf ücreti",
+    "row.plan": "Sipariş başına plan maliyeti",
+    "row.profit": "Sipariş başına kâr",
+    "row.margin": "Kâr marjı",
+    "row.monthly": "Aylık kâr"
+  }
+}

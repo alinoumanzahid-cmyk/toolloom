@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez vos coordonnées et celles de votre client.",
+    "Ajoutez le numéro de facture, les dates et la devise.",
+    "Ajoutez vos lignes avec la quantité et le prix, ainsi que la remise et la taxe éventuelles.",
+    "Appuyez sur Télécharger la facture PDF."
+  ],
+  "benefits": [
+    "Totaux, remise et taxe calculés pour vous.",
+    "Autant de lignes que nécessaire, avec sauts de page.",
+    "Papier A4 ou US Letter.",
+    "Privé : votre facture ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Facturez trois prestations à un client avec 20% de taxe.",
+    "Créez une facture rapide pour un travail, avec les informations de paiement dans les notes."
+  ],
+  "faq": [
+    {
+      "q": "Est-ce un conseil comptable ou juridique ?",
+      "a": "Non. L'outil crée un document de facture clair à partir de ce que vous saisissez. Les règles de taxe et de facturation varient selon le pays et l'entreprise : vérifiez ce que les vôtres exigent, comme les numéros de taxe ou des mentions précises."
+    },
+    {
+      "q": "Où mes informations sont-elles stockées ?",
+      "a": "Nulle part. Le PDF est créé dans votre navigateur et rien n'est envoyé à un serveur ni enregistré. Conservez une copie du PDF pour vos dossiers."
+    },
+    {
+      "q": "Pourquoi ne puis-je pas utiliser certains caractères ?",
+      "a": "Le PDF utilise une police standard qui prend en charge les lettres d'Europe occidentale, les chiffres et les symboles courants. Les autres alphabets, comme l'arabe ou le chinois, ne sont pas encore pris en charge."
+    },
+    {
+      "q": "Comment les totaux sont-ils calculés ?",
+      "a": "Chaque ligne vaut quantité fois prix. La remise est déduite du sous-total, puis la taxe est ajoutée à ce qui reste. Les montants sont arrondis à deux décimales."
+    },
+    {
+      "q": "Puis-je enregistrer une facture pour la modifier plus tard ?",
+      "a": "Pas encore. Téléchargez le PDF et gardez vos informations, ou laissez la page ouverte pendant que vous travaillez."
+    }
+  ]
+}

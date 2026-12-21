@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "广告花费必须大于 0。",
+    "error.revenue": "收入不能为负数。",
+    "error.margin": "利润率必须大于 0 且不超过 100。",
+    "yourAds": "你的广告",
+    "adSpend": "广告花费",
+    "revenue": "广告带来的收入",
+    "margin": "投放广告前的利润率（%）",
+    "optional": "选填",
+    "yourResults": "计算结果",
+    "roas": "ROAS",
+    "return": "回报",
+    "acos": "ACOS",
+    "breakEven": "保本 ROAS",
+    "profit": "扣除广告花费后的利润",
+    "empty": "请输入广告花费和收入。"
+  }
+}

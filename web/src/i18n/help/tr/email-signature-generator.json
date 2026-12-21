@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Adınızı ve göstermek istediğiniz bilgileri girin.",
+    "Bir vurgu rengi ve yazı tipi seçin.",
+    "Önizlemeyi kontrol edin.",
+    "İmzayı kopyala’ya basın, sonra e-posta ayarlarınıza yapıştırın."
+  ],
+  "benefits": [
+    "Çoğu e-posta programında çalışan temiz bir düzen.",
+    "Telefon, e-posta ve web sitesi tıklanabilir bağlantılardır.",
+    "Rengi ve yazı tipini siz seçersiniz.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "Ad, unvan, telefon ve web sitesi içeren basit bir imza.",
+    "Kişisel e-posta için yalnızca adlı bir imza."
+  ],
+  "faq": [
+    {
+      "q": "Nereye yapıştırırım?",
+      "a": "E-posta programınızın imza ayarlarına: Gmail (Ayarlar, Tüm ayarları gör, İmza), Outlook (Ayarlar, İmzalar) veya Apple Mail (Ayarlar, İmzalar). Kopyaladığınız imzayı imza kutusuna yapıştırın."
+    },
+    {
+      "q": "Neden logo veya fotoğraf yok?",
+      "a": "İmzadaki görseller çevrimiçi barındırılmalı veya eklenmelidir ve her e-posta programı bunları farklı ele alır. Logonuzu yapıştırdıktan sonra e-posta programınızda ekleyin."
+    },
+    {
+      "q": "Düz metin olarak yapışırsa ne yapmalı?",
+      "a": "HTML kodunu kopyala’yı kullanın. Bazı programlar imza kutusunda HTML kabul eder veya bunu destekleyen bir imza alanına yapıştırabilirsiniz."
+    },
+    {
+      "q": "Her yerde aynı görünür mü?",
+      "a": "E-posta programları birbirinden farklıdır, bu yüzden küçük farklar normaldir. Düzen, hepsinde en iyi çalıştığı için basit bir tablo ve satır içi stiller kullanır."
+    },
+    {
+      "q": "Bilgilerim yükleniyor mu?",
+      "a": "Hayır. İmza tarayıcınızda oluşturulur."
+    }
+  ]
+}

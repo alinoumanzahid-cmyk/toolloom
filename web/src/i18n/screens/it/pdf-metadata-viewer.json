@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "Visualizzatore di metadati PDF",
+    "row.title": "Titolo",
+    "row.author": "Autore",
+    "row.subject": "Oggetto",
+    "row.keywords": "Parole chiave",
+    "row.creator": "Creato con",
+    "row.producer": "Produttore PDF",
+    "row.created": "Creato",
+    "row.modified": "Ultima modifica",
+    "row.pages": "Pagine",
+    "row.version": "Versione PDF",
+    "row.pageSize": "Dimensioni della prima pagina",
+    "notSet": "Non impostato",
+    "unknown": "Sconosciuto",
+    "note": "Mostra le proprietà standard del documento salvate nel PDF. Le date sono mostrate in UTC.",
+    "chooseAnother": "Scegli un altro PDF"
+  }
+}

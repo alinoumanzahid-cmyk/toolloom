@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Saisissez votre nombre.",
+    "Choisissez la base dans laquelle il est écrit.",
+    "Lisez-le en binaire, octal, décimal et hexadécimal, et dans une autre base si vous le souhaitez.",
+    "Appuyez sur Copier à côté d'un résultat."
+  ],
+  "benefits": [
+    "Gère de très grands nombres entiers, bien au-delà de ce que retient une calculatrice classique.",
+    "Comprend les préfixes 0x, 0b et 0o, les espaces, les tirets bas et le signe moins.",
+    "Toute base de 2 à 36.",
+    "Gratuit et privé."
+  ],
+  "examples": [
+    "Le décimal 255 donne 11111111 en binaire, 377 en octal et ff en hexadécimal.",
+    "L'hexadécimal 0xFF vaut 255 en décimal.",
+    "Zz en base 36 vaut 1295 en décimal."
+  ],
+  "faq": [
+    {
+      "q": "Que sont les bases numériques ?",
+      "a": "La base 10 est le système décimal habituel. La base 2 (binaire) n'utilise que 0 et 1, la base 8 (octal) utilise de 0 à 7, et la base 16 (hexadécimal) utilise de 0 à 9 et de a à f."
+    },
+    {
+      "q": "Peut-il convertir des fractions ?",
+      "a": "Non. Il convertit des nombres entiers, positifs ou négatifs."
+    },
+    {
+      "q": "Quelle taille de nombre puis-je utiliser ?",
+      "a": "De très grands nombres. Il utilise une arithmétique exacte sur les entiers, donc sans arrondi, jusqu'à 2 000 chiffres."
+    },
+    {
+      "q": "Que signifient les lettres ?",
+      "a": "Dans les bases supérieures à 10, les lettres a à z représentent les chiffres de 10 à 35."
+    }
+  ]
+}

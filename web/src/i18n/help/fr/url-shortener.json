@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Collez l'adresse web longue.",
+    "Appuyez sur Raccourcir le lien.",
+    "Copiez le lien court.",
+    "Partagez-le dans un message, un e-mail ou une publication."
+  ],
+  "benefits": [
+    "Les liens courts sont plus faciles à partager et à saisir.",
+    "Aucun compte nécessaire.",
+    "Les liens sont vérifiés, et les abus peuvent être signalés et désactivés.",
+    "Les liens courts n'expirent pas."
+  ],
+  "examples": [
+    "Raccourcissez le lien d'une longue page produit pour un SMS.",
+    "Raccourcissez le lien d'un document pour un flyer imprimé."
+  ],
+  "faq": [
+    {
+      "q": "Est-ce gratuit ?",
+      "a": "Oui. Pas d'inscription et pas de frais."
+    },
+    {
+      "q": "Les liens courts expirent-ils ?",
+      "a": "Non. Un lien court continue de fonctionner, sauf s'il est signalé et désactivé."
+    },
+    {
+      "q": "Puis-je changer la destination d'un lien court ?",
+      "a": "Non. Une fois créé, un lien court mène toujours à la même adresse. Créez-en un nouveau si vous avez besoin d'une autre destination."
+    },
+    {
+      "q": "Quels liens ne sont pas autorisés ?",
+      "a": "Les liens qui ne sont pas en http ou https, les liens avec un nom d'utilisateur ou un mot de passe, les liens vers des adresses IP ou des adresses privées, les liens déjà raccourcis et les liens vers ce site."
+    },
+    {
+      "q": "Suivez-vous qui clique sur mon lien ?",
+      "a": "Non. Nous ne comptons ni n'enregistrons les clics."
+    },
+    {
+      "q": "Comment signaler un mauvais lien ?",
+      "a": "Utilisez le formulaire Signaler un lien sur cette page. Un lien signalé par trois personnes différentes est désactivé."
+    }
+  ]
+}

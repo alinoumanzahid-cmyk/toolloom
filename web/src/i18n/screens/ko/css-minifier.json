@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "입력",
+    "result": "결과",
+    "resultPlaceholder": "결과가 여기에 표시됩니다.",
+    "common.copy": "복사",
+    "common.copied": "복사됨",
+    "common.clear": "지우기",
+    "cssMinifier.label": "CSS 압축기",
+    "cssMinifier.placeholder": "CSS를 여기에 붙여넣으세요…",
+    "saved": "{before} → {after}. {saved} 절약({percent}%)."
+  }
+}

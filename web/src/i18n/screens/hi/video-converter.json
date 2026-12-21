@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "साफ़ करें",
+    "error.or": " या ",
+    "error.wrongType": "कृपया {exts} फ़ाइल चुनें।",
+    "error.tooLarge": "यह फ़ाइल {max} MB से बड़ी है। कोई छोटी फ़ाइल आज़माएँ।",
+    "error.unreadable": "यह फ़ाइल पढ़ी नहीं जा सकी। हो सकता है आपका ब्राउज़र इसका फ़ॉर्मैट या कोडेक सपोर्ट न करता हो।",
+    "error.convert": "वीडियो कन्वर्ट नहीं हो सका।",
+    "status.progress": "प्रगति",
+    "status.working": "काम हो रहा है…",
+    "status.cancel": "रद्द करें",
+    "status.done": "हो गया। {name} ({size}) आपके डाउनलोड में सेव हो गई।",
+    "converter.label": "{kind} से {to} कन्वर्टर",
+    "converter.convert": "{to} में बदलें",
+    "converter.privacy": "आपका वीडियो आपके डिवाइस पर ही रहता है।",
+    "converter.slow": "यह कन्वर्टर धीमा है और पहली बार करीब 30 MB डाउनलोड करता है। इसमें FFmpeg इस्तेमाल होता है (ओपन सोर्स देखें)।",
+    "converter.large": "बड़े वीडियो में समय लग सकता है और काफ़ी मेमोरी लगती है, इसलिए यह टैब खुला रखें।",
+    "video.title": "{kind} वीडियो यहाँ खींचकर छोड़ें",
+    "video.reading": "वीडियो पढ़ा जा रहा है…",
+    "video.hint": "{kind} फ़ाइलें {limit} MB तक। कुछ भी अपलोड नहीं होता।",
+    "video.button": "{kind} वीडियो चुनें",
+    "video.label": "{kind} वीडियो चुनें"
+  }
+}

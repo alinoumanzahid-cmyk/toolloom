@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Escribe tu número.",
+    "Elige la base en la que está escrito.",
+    "Léelo en binario, octal, decimal y hexadecimal, y en otra base si quieres.",
+    "Pulsa Copiar junto a cualquier resultado."
+  ],
+  "benefits": [
+    "Funciona con números enteros muy grandes, mucho más de lo que aguanta una calculadora normal.",
+    "Entiende los prefijos 0x, 0b y 0o, los espacios, los guiones bajos y el signo menos.",
+    "Cualquier base del 2 al 36.",
+    "Gratis y privado."
+  ],
+  "examples": [
+    "El decimal 255 es 11111111 en binario, 377 en octal y ff en hexadecimal.",
+    "El hexadecimal 0xFF es el decimal 255.",
+    "El zz en base 36 es el decimal 1295."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué son las bases numéricas?",
+      "a": "La base 10 es el sistema decimal de siempre. La base 2 (binario) usa solo 0 y 1, la base 8 (octal) usa del 0 al 7, y la base 16 (hexadecimal) usa del 0 al 9 y de la a a la f."
+    },
+    {
+      "q": "¿Puede convertir fracciones?",
+      "a": "No. Convierte números enteros, positivos o negativos."
+    },
+    {
+      "q": "¿Qué tan grande puede ser el número?",
+      "a": "Muy grande. Usa aritmética exacta de números enteros, así que no hay redondeo, hasta 2000 dígitos."
+    },
+    {
+      "q": "¿Qué significan las letras?",
+      "a": "En las bases mayores de 10, las letras de la a a la z representan los dígitos del 10 al 35."
+    }
+  ]
+}

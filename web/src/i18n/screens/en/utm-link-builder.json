@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "UTM link builder",
+    "websiteUrl": "Website URL",
+    "campaignSource": "Campaign source",
+    "campaignMedium": "Campaign medium",
+    "campaignName": "Campaign name",
+    "campaignId": "Campaign ID",
+    "campaignTerm": "Campaign term",
+    "campaignContent": "Campaign content",
+    "required": "required",
+    "optional": "optional",
+    "optionalTerm": "optional, paid keywords",
+    "optionalContent": "optional, tells ads apart",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "Options",
+    "lowercase": "Make all values lower case",
+    "spacesInValues": "Spaces in values",
+    "spaceEncode": "Encode as %20",
+    "spaceUnderscore": "Replace with _",
+    "spaceHyphen": "Replace with -",
+    "taggedLink": "Your tagged link",
+    "utmPlaceholder": "Your link with the utm tags appears here.",
+    "copyLink": "Copy link",
+    "error.enterUrl": "Enter the web address (URL) of your page.",
+    "error.invalidUrl": "That is not a valid web address. Start with https:// or http://.",
+    "error.urlProtocol": "The address must start with https:// or http://.",
+    "error.enterSource": "Enter a campaign source, for example newsletter or google.",
+    "error.enterMedium": "Enter a campaign medium, for example email or cpc.",
+    "error.enterCampaign": "Enter a campaign name, for example spring_sale."
+  }
+}

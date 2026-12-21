@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "आपका इनपुट",
+    "result": "नतीजा",
+    "resultPlaceholder": "नतीजा यहाँ दिखेगा।",
+    "common.copy": "कॉपी करें",
+    "common.copied": "कॉपी हो गया",
+    "common.clear": "साफ़ करें",
+    "htmlFormatter.label": "HTML फ़ॉर्मैटर",
+    "htmlFormatter.placeholder": "HTML यहाँ पेस्ट करें…",
+    "indent": "इंडेंट",
+    "indent.2": "2 स्पेस",
+    "indent.4": "4 स्पेस",
+    "indent.tab": "टैब"
+  }
+}

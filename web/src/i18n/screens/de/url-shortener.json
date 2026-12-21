@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "URL-Kürzer",
+    "linkLabel": "Link zum Kürzen",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "Wird gekürzt…",
+    "shorten": "Link kürzen",
+    "privacyNote": "Anders als unsere anderen Tools speichert dieses Ihren Link auf unserem Server, damit der Kurzlink funktioniert. Kürzen Sie keine Links, die private Informationen enthalten. Details finden Sie in der Datenschutzerklärung.",
+    "yourShortLink": "Ihr Kurzlink:",
+    "goesTo": "Führt zu {target}",
+    "copyShort": "Kurzlink kopieren",
+    "reportTitle": "Einen Link melden",
+    "reportIntro": "Haben Sie einen Kurzlink entdeckt, der für Spam, Betrug, Schadsoftware oder etwas Illegales genutzt wird? Melden Sie ihn hier. Ein Link, der von drei verschiedenen Personen gemeldet wird, wird abgeschaltet.",
+    "reportLinkLabel": "Zu meldender Kurzlink",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "Grund",
+    "reason.spam": "Spam",
+    "reason.phishing": "Betrug oder Phishing",
+    "reason.malware": "Schadsoftware",
+    "reason.illegal": "Illegale Inhalte",
+    "reason.else": "Etwas anderes",
+    "sendReport": "Meldung senden",
+    "error.network": "Der Dienst ist nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.",
+    "error.generic": "Etwas ist schiefgelaufen.",
+    "report.disabled": "Danke. Dieser Link wurde abgeschaltet.",
+    "report.received": "Danke. Ihre Meldung ist eingegangen."
+  }
+}

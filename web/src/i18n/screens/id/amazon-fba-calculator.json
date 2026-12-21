@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Hasil Anda",
+    "empty": "Isi kolom yang ditandai pada formulir untuk melihat hasilnya.",
+    "na": "n/a",
+    "error.number": "{label}: masukkan angka.",
+    "error.negative": "{label} tidak boleh negatif.",
+    "error.max": "{label} tidak boleh lebih dari {max}.",
+    "note": "Biaya referral Amazon tergantung kategori, dan biaya FBA tergantung ukuran dan berat produk, jadi cari keduanya di daftar biaya Amazon atau Seller Central lalu masukkan di sini. 15% hanyalah nilai awal.",
+    "group.product": "Produk Anda",
+    "group.fees": "Biaya Amazon",
+    "field.price": "Harga jual",
+    "field.itemCost": "Modal produk (per unit)",
+    "field.inbound": "Pengiriman ke Amazon (per unit)",
+    "field.storage": "Biaya penyimpanan (per unit)",
+    "field.adCost": "Iklan (per unit terjual)",
+    "field.other": "Biaya lain (per unit)",
+    "field.referralPct": "Biaya referral (%)",
+    "field.fbaFee": "Biaya fulfillment FBA (per unit)",
+    "row.referral": "Biaya referral",
+    "row.fees": "Biaya Amazon (referral + FBA)",
+    "row.profit": "Laba per unit",
+    "row.margin": "Margin laba",
+    "row.roi": "ROI terhadap modal produk",
+    "row.breakEven": "Harga impas"
+  }
+}

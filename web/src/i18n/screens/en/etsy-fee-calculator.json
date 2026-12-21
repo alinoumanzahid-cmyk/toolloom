@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Your results",
+    "empty": "Fill in the fields marked in the form to see your results.",
+    "na": "n/a",
+    "error.number": "{label}: enter a number.",
+    "error.negative": "{label} cannot be negative.",
+    "error.max": "{label} cannot be more than {max}.",
+    "note": "Rates are the US seller rates Etsy listed in December 2026. They differ by country and change over time, so check Etsy's fee page and edit the fields. This counts one listing fee per sale.",
+    "group.sale": "Your sale",
+    "group.rates": "Etsy fee rates",
+    "field.price": "Item price",
+    "field.shipCharged": "Shipping you charge the buyer",
+    "field.shipCost": "Shipping you pay",
+    "field.itemCost": "Cost of the item (materials, making)",
+    "field.listingFee": "Listing fee",
+    "field.txnPct": "Transaction fee (%)",
+    "field.procPct": "Payment processing (%)",
+    "field.procFixed": "Payment processing fixed fee",
+    "field.offsitePct": "Offsite Ads fee (%)",
+    "field.offsitePct.hint": "0 if not used; Etsy uses 12 or 15",
+    "field.offsiteCap": "Offsite Ads fee cap per order",
+    "row.revenue": "Buyer pays you",
+    "row.listing": "Listing fee",
+    "row.transaction": "Transaction fee",
+    "row.processing": "Payment processing",
+    "row.offsite": "Offsite Ads fee",
+    "row.fees": "Total Etsy fees",
+    "row.profit": "Your profit",
+    "row.margin": "Profit margin"
+  }
+}

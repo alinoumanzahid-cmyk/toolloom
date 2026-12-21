@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "텍스트 비교",
+    "original": "원본 텍스트",
+    "new": "새 텍스트",
+    "options": "옵션",
+    "ignoreCase": "대소문자 무시",
+    "ignoreSpace": "불필요한 공백 무시",
+    "error.tooManyLines": "텍스트는 각각 최대 {max}줄까지 가능합니다.",
+    "summary": "추가 {added}줄, 삭제 {removed}줄, 변경 없음 {same}줄.",
+    "summarySame": "추가 {added}줄, 삭제 {removed}줄, 변경 없음 {same}줄. 두 텍스트가 같습니다.",
+    "differences": "차이점"
+  }
+}

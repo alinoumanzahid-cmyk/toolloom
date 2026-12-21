@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci il prezzo di vendita e quanto ti costa il prodotto.",
+    "Aggiungi la spedizione verso Amazon, lo stoccaggio e la pubblicità per unità.",
+    "Inserisci la percentuale di commissione di segnalazione e la tariffa FBA del tuo prodotto.",
+    "Leggi profitto, margine, ROI e prezzo di pareggio."
+  ],
+  "benefits": [
+    "Profitto, margine e ROI per unità.",
+    "Prezzo di pareggio che include tutti i costi.",
+    "Le tue tariffe, così il calcolo resta preciso.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "Un prodotto da 29,99 che ti costa 8,00 con una tariffa FBA di 5,40: guarda il profitto.",
+    "Controlla quale prezzo ti serve per restare in attivo dopo la pubblicità."
+  ],
+  "faq": [
+    {
+      "q": "Dove trovo la tariffa FBA?",
+      "a": "Nel listino tariffe di Amazon o nel calcolatore dei ricavi in Seller Central. Dipende da dimensioni, peso e categoria del prodotto. Questo calcolatore non la indovina."
+    },
+    {
+      "q": "Che cos'è la commissione di segnalazione?",
+      "a": "Una percentuale del prezzo di vendita che Amazon addebita per ogni vendita. Dipende dalla categoria, quindi inserisci la tua."
+    },
+    {
+      "q": "Come si calcola il ROI?",
+      "a": "Il profitto diviso per il costo del prodotto, in percentuale."
+    },
+    {
+      "q": "Come si calcola il prezzo di pareggio?",
+      "a": "È il prezzo a cui il profitto è zero dopo la percentuale di segnalazione e tutti i tuoi costi."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

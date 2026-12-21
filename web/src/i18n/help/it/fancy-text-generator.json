@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Scrivi il tuo testo nella casella.",
+    "Scorri gli stili qui sotto. Si aggiornano mentre scrivi.",
+    "Premi Copia accanto a quello che ti piace e incollalo ovunque."
+  ],
+  "benefits": [
+    "19 stili, tra cui grassetto, corsivo calligrafico, gotico, doppio tratto, bolle e capovolto.",
+    "Funziona nella maggior parte dei posti, perché i caratteri sono semplice testo Unicode.",
+    "Si aggiorna mentre scrivi.",
+    "Gratis e privato."
+  ],
+  "examples": [
+    "Hello diventa 𝐇𝐞𝐥𝐥𝐨 in grassetto e ℍ𝕖𝕝𝕝𝕠 in doppio tratto.",
+    "Nello stile a bolle, abc diventa ⓐⓑⓒ.",
+    "Capovolto, hello si legge ollǝɥ."
+  ],
+  "faq": [
+    {
+      "q": "Sono caratteri veri?",
+      "a": "No. Sono lettere speciali dello standard Unicode che somigliano a font diversi. Per questo si possono incollare in app che non permettono di scegliere il font."
+    },
+    {
+      "q": "Perché alcuni caratteri appaiono come quadratini?",
+      "a": "Alcuni stili usano simboli rari, e certe app o dispositivi più vecchi non hanno un font che li mostri. In quel caso prova un altro stile."
+    },
+    {
+      "q": "Vanno bene per accessibilità o SEO?",
+      "a": "Non proprio. Gli screen reader possono leggerli lettera per lettera o saltarli, e i motori di ricerca potrebbero non associarli alle parole normali. Usali per decorare, non per i testi importanti."
+    },
+    {
+      "q": "Perché numeri o maiuscole restano uguali in alcuni stili?",
+      "a": "Alcuni alfabeti non hanno cifre o maiuscole in Unicode, quindi quei caratteri restano come sono."
+    }
+  ]
+}

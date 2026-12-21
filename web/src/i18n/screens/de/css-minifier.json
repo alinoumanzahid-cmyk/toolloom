@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "Ihre Eingabe",
+    "result": "Ergebnis",
+    "resultPlaceholder": "Das Ergebnis erscheint hier.",
+    "common.copy": "Kopieren",
+    "common.copied": "Kopiert",
+    "common.clear": "Leeren",
+    "cssMinifier.label": "CSS-Minifier",
+    "cssMinifier.placeholder": "CSS hier einfügen…",
+    "saved": "{before} → {after}. {saved} eingespart ({percent} %)."
+  }
+}

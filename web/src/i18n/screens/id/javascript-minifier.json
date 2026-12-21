@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "Minifier JavaScript",
+    "jsMinifier.yourJs": "JavaScript Anda",
+    "jsMinifier.placeholder": "Tempel JavaScript di sini…",
+    "options": "Opsi",
+    "jsMinifier.rename": "Persingkat nama variabel dan fungsi di dalam fungsi",
+    "jsMinifier.module": "Kode saya adalah modul ES (nama tingkat atas juga dipersingkat)",
+    "jsMinifier.minify": "Minify",
+    "jsMinifier.minifying": "Memproses…",
+    "jsMinifier.lineColumn": "Baris {line}, kolom {column}: ",
+    "jsMinifier.line": "Baris {line}: ",
+    "result": "Hasil",
+    "jsMinifier.outPlaceholder": "Kode hasil minify muncul di sini.",
+    "saved": "{before} → {after}. Hemat {saved} ({percent}%).",
+    "common.copy": "Salin",
+    "common.copied": "Tersalin",
+    "common.clear": "Bersihkan"
+  }
+}

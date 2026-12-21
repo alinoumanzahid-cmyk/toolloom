@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Fügen Sie das Token in das Feld ein. Ein vorangestelltes \"Bearer \" wird für Sie entfernt.",
+    "Lesen Sie den Header (Algorithmus und Typ) und die Payload (die Claims).",
+    "Prüfen Sie die Zeiten für Ausstellung, frühesten Gültigkeitsbeginn und Ablauf, dargestellt als lesbare Daten.",
+    "Sehen Sie, ob das Token abgelaufen ist. Denken Sie daran, dass die Signatur hier nicht geprüft wird."
+  ],
+  "benefits": [
+    "Zeigt Header, Payload und Signatur in getrennten, formatierten Blöcken.",
+    "Wandelt iat, nbf und exp in lesbare Daten um und zeigt, ob das Token abgelaufen ist.",
+    "Auch mit echten Tokens sicher nutzbar, weil nichts Ihren Browser verlässt.",
+    "Klare Meldungen, wenn das Token unvollständig oder beschädigt ist."
+  ],
+  "examples": [
+    "Ein Token mit {\"alg\":\"HS256\",\"typ\":\"JWT\"} als Header nutzt das Signaturverfahren HS256.",
+    "Eine Payload mit \"exp\":1516242622 läuft am 18. Januar 2018 um 02:30:22 UTC ab.",
+    "Ein Token, das mit einem Punkt endet und keine Signatur hat, nutzt den Algorithmus \"none\" und ist nicht signiert."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ein JWT?",
+      "a": "Ein JSON Web Token ist eine kompakte Zeichenkette aus drei durch Punkte getrennten Teilen: einem Header, einer Payload aus Claims und einer Signatur. Websites und APIs nutzen es, um zu zeigen, wer Sie sind."
+    },
+    {
+      "q": "Ist es sicher, mein Token hier einzufügen?",
+      "a": "Das Token wird von Ihrem Browser dekodiert und an keinen Server gesendet. Behandeln Sie Tokens trotzdem wie Passwörter und vermeiden Sie es, aktive Produktions-Tokens in Tools einzufügen, denen Sie nicht vertrauen."
+    },
+    {
+      "q": "Prüft das die Signatur?",
+      "a": "Nein. Dafür braucht es das Geheimnis oder den öffentlichen Schlüssel. Dieses Tool liest nur, was darin steht, was jeder kann. Ein dekodiertes Token ist also kein Beweis dafür, wer es gesendet hat."
+    },
+    {
+      "q": "Warum kann ich ein JWT ohne Schlüssel lesen?",
+      "a": "Header und Payload sind nur kodiert, nicht verschlüsselt. Legen Sie niemals Geheimnisse wie Passwörter in ein JWT."
+    },
+    {
+      "q": "Was bedeuten iat, nbf und exp?",
+      "a": "iat ist der Zeitpunkt der Ausstellung, nbf der Zeitpunkt, vor dem das Token nicht gültig ist, und exp der Zeitpunkt des Ablaufs. Alle drei sind Unix-Zeitstempel in Sekunden."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie Ihren Namen und die Angaben ein, die angezeigt werden sollen.",
+    "Wählen Sie eine Akzentfarbe und eine Schriftart.",
+    "Prüfen Sie die Vorschau.",
+    "Drücken Sie auf Signatur kopieren und fügen Sie sie in Ihre E-Mail-Einstellungen ein."
+  ],
+  "benefits": [
+    "Sauberes Layout, das in den meisten E-Mail-Programmen funktioniert.",
+    "Telefon, E-Mail und Website sind anklickbare Links.",
+    "Wählen Sie Farbe und Schrift.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Eine einfache Signatur mit Name, Position, Telefon und Website.",
+    "Eine Signatur nur mit Namen für private E-Mails."
+  ],
+  "faq": [
+    {
+      "q": "Wo füge ich sie ein?",
+      "a": "In den Signatur-Einstellungen Ihres E-Mail-Programms: Gmail (Einstellungen, Alle Einstellungen aufrufen, Signatur), Outlook (Einstellungen, Signaturen) oder Apple Mail (Einstellungen, Signaturen). Fügen Sie die kopierte Signatur in das Signaturfeld ein."
+    },
+    {
+      "q": "Warum gibt es kein Logo und kein Foto?",
+      "a": "Bilder in Signaturen müssen online gehostet oder angehängt werden, und jedes E-Mail-Programm geht anders damit um. Fügen Sie Ihr Logo nach dem Einfügen in Ihrem E-Mail-Programm hinzu."
+    },
+    {
+      "q": "Was ist, wenn sie als reiner Text eingefügt wird?",
+      "a": "Nutzen Sie HTML-Code kopieren. Manche Programme akzeptieren HTML in einem Signaturfeld, oder Sie fügen sie in ein Signaturfeld ein, das es unterstützt."
+    },
+    {
+      "q": "Sieht sie überall gleich aus?",
+      "a": "E-Mail-Programme unterscheiden sich, kleine Abweichungen sind daher normal. Das Layout nutzt eine einfache Tabelle und Inline-Styles, weil das in allen am besten funktioniert."
+    },
+    {
+      "q": "Werden meine Angaben hochgeladen?",
+      "a": "Nein. Die Signatur wird in Ihrem Browser erstellt."
+    }
+  ]
+}

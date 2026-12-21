@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "진법 변환기",
+    "numberBase.number": "숫자",
+    "numberBase.writtenIn": "입력한 진법",
+    "base.2": "2진수 (2)",
+    "base.8": "8진수 (8)",
+    "base.10": "10진수 (10)",
+    "base.16": "16진수 (16)",
+    "base.36": "36진수",
+    "numberBase.another": "다른 진법",
+    "numberBase.customAria": "직접 입력한 진법",
+    "numberBase.range": "2에서 36까지 입력하세요.",
+    "numberBase.groups": "2진수, 묶음 표시",
+    "numberBase.note": "매우 큰 정수도 계산할 수 있습니다. 알파벳 a부터 z는 숫자 10부터 35를 나타냅니다. 0x, 0b, 0o 접두사와 마이너스 부호도 사용할 수 있습니다."
+  }
+}

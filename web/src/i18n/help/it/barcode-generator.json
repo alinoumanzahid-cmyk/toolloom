@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Scegli un tipo di codice a barre.",
+    "Scrivi o incolla il testo o il numero.",
+    "Regola larghezza e altezza delle barre.",
+    "Scarica il PNG o l'SVG."
+  ],
+  "benefits": [
+    "Quattro tipi di codice a barre comuni.",
+    "Cifra di controllo aggiunta o verificata per EAN-13 e UPC-A.",
+    "PNG per i documenti, SVG per stampare a qualsiasi dimensione.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "Crea un codice a barre Code 128 per l'etichetta di un inventario.",
+    "Trasforma un numero EAN-13 in un'immagine per il mockup di un prodotto."
+  ],
+  "faq": [
+    {
+      "q": "Quale tipo devo scegliere?",
+      "a": "Code 128 per etichette generiche con lettere e numeri. EAN-13 e UPC-A per i prodotti al dettaglio. Code 39 per semplici codici in maiuscolo, come le etichette dei beni aziendali."
+    },
+    {
+      "q": "Posso usarli sui prodotti che vendo nei negozi?",
+      "a": "L'immagine verrà letta correttamente, ma negozi e marketplace si aspettano numeri registrati a tuo nome. Nella maggior parte dei paesi vengono assegnati da GS1, quindi acquista lì i tuoi numeri. Questo strumento disegna soltanto il codice a barre per il numero che inserisci."
+    },
+    {
+      "q": "Che cos'è la cifra di controllo?",
+      "a": "L'ultima cifra di un EAN-13 o UPC-A, calcolata dalle altre per individuare errori di battitura. Se inserisci 12 (o 11) cifre viene aggiunta; se le inserisci tutte viene verificata."
+    },
+    {
+      "q": "Come lo stampo perché si legga?",
+      "a": "Lascia lo spazio bianco su entrambi i lati, stampa in nero su bianco e non rimpicciolirlo troppo. Prima di stampare molte copie, prova a leggere una stampa di prova."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Il codice a barre viene disegnato nel tuo browser."
+    }
+  ]
+}

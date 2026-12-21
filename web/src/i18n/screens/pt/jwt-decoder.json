@@ -1,0 +1,28 @@
+{
+ "strings": {
+  "ariaLabel": "Decodificador de JWT",
+  "pasteLabel": "Cole um JWT",
+  "placeholder": "eyJhbGciOi…",
+  "state.no-expiry": "Este token não tem prazo de expiração.",
+  "state.valid": "Este token não expirou.",
+  "state.expired": "Este token expirou.",
+  "state.not-yet": "Este token ainda não é válido.",
+  "signature.pre": "A assinatura",
+  "signature.bold": "não é verificada",
+  "signature.post": "aqui, então não trate um token decodificado como prova de quem o enviou.",
+  "header": "Cabeçalho",
+  "payload": "Payload",
+  "signature": "Assinatura",
+  "empty": "(vazio)",
+  "time.iat": "Emitido em",
+  "time.nbf": "Não válido antes de",
+  "time.exp": "Expira em",
+  "error.empty": "Cole um token para decodificá-lo.",
+  "error.parts": "Um JWT tem três partes separadas por pontos. Este texto não tem.",
+  "error.notObject.header": "O cabeçalho não é um objeto JSON.",
+  "error.notObject.payload": "O payload não é um objeto JSON.",
+  "error.decode.header": "Não foi possível decodificar o cabeçalho. Verifique se o token está completo.",
+  "error.decode.payload": "Não foi possível decodificar o payload. Verifique se o token está completo.",
+  "privacy": "A decodificação acontece no seu navegador. O token nunca é enviado a lugar nenhum."
+ }
+}

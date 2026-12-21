@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Würfel und Münzwurf",
+    "rollTitle": "Würfeln",
+    "diceLabel": "Würfel (zum Beispiel d20, 2d6 oder 3d8+2)",
+    "quickAria": "Schnellwahl Würfel",
+    "error.notation": "Schreiben Sie Würfel wie d20, 2d6 oder 3d8+2.",
+    "error.count": "Würfeln Sie zwischen 1 und {max} Würfeln auf einmal.",
+    "error.sides": "Ein Würfel braucht zwischen 2 und {max} Seiten.",
+    "roll": "Würfeln",
+    "flipTitle": "Münzen werfen",
+    "coinsLabel": "Wie viele Münzen (1 bis {max})",
+    "flip": "Werfen",
+    "heads": "Kopf",
+    "tails": "Zahl",
+    "coinSummary": "{heads} mal Kopf, {tails} mal Zahl",
+    "history.coins.one": "{n} Münze",
+    "history.coins.other": "{n} Münzen",
+    "recentTitle": "Letzte Würfe",
+    "footnote": "Jeder Wurf nutzt die sicheren Zufallszahlen Ihres Browsers, daher ist jede Seite gleich wahrscheinlich."
+  }
+}

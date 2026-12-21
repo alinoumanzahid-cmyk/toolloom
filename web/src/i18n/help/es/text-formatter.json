@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pega tu texto en el cuadro de entrada.",
+    "Marca los pasos de limpieza que quieras, como recortar líneas o quitar duplicados.",
+    "El texto limpio aparece al instante en el cuadro de resultado.",
+    "Pulsa Copiar para copiarlo, o Borrar para empezar de nuevo."
+  ],
+  "benefits": [
+    "Seis limpiezas comunes en un solo lugar, que se combinan en un orden lógico.",
+    "Ideal para ordenar texto copiado de PDF, correos y hojas de cálculo, y para limpiar listas.",
+    "Quita líneas duplicadas y ordena listas, sin distinguir mayúsculas de minúsculas al ordenar.",
+    "Privado e instantáneo: tu texto nunca sale de tu navegador."
+  ],
+  "examples": [
+    "Tres líneas en blanco entre párrafos desaparecen con Quitar líneas vacías.",
+    "Una lista con nombres repetidos se reduce a uno de cada uno con Quitar líneas duplicadas."
+  ],
+  "faq": [
+    {
+      "q": "¿En qué orden se aplican los pasos?",
+      "a": "Recortar líneas, reducir espacios, quitar líneas vacías, quitar líneas duplicadas, ordenar líneas y, por último, unir las líneas en un solo párrafo. Puedes marcar cualquier combinación."
+    },
+    {
+      "q": "¿Qué hace Unir líneas?",
+      "a": "Une todas las líneas en un solo párrafo, separadas por espacios simples. Es útil para texto copiado de un PDF con un salto de línea al final de cada línea."
+    },
+    {
+      "q": "¿El orden distingue mayúsculas de minúsculas?",
+      "a": "No. Las líneas se ordenan de la A a la Z sin distinguir mayúsculas, y las líneas que coinciden al ignorarlas mantienen su orden original."
+    },
+    {
+      "q": "¿Quitar duplicados distingue mayúsculas de minúsculas?",
+      "a": "Sí. Solo se quitan las líneas exactamente iguales. Se conserva la primera."
+    },
+    {
+      "q": "¿Cambiará las palabras en sí?",
+      "a": "No. Solo cambia los espacios, los saltos de línea y el orden de las líneas. Usa el Conversor de mayúsculas y minúsculas para cambiar las mayúsculas."
+    },
+    {
+      "q": "¿Se guarda o se envía mi texto a algún lado?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

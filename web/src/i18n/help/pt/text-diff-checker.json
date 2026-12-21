@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Cole o texto original à esquerda e o texto novo à direita.",
+  "Escolha se quer ignorar maiúsculas ou espaços extras.",
+  "Veja o resultado: as linhas vermelhas foram removidas e as verdes foram adicionadas.",
+  "Confira os totais acima do resultado."
+ ],
+ "benefits": [
+  "Mostra as linhas adicionadas, removidas e inalteradas.",
+  "Destaca as palavras que mudaram dentro de uma linha.",
+  "Pode ignorar maiúsculas e espaçamento.",
+  "Privado: seus textos nunca saem do seu navegador."
+ ],
+ "examples": [
+  "Compare duas versões de um parágrafo de contrato para encontrar as edições.",
+  "Veja o que mudou entre duas cópias de um arquivo de configuração."
+ ],
+ "faq": [
+  {
+   "q": "Como ele compara?",
+   "a": "Linha por linha, buscando o maior conjunto de linhas iguais para que o menor número possível de linhas apareça como alterado."
+  },
+  {
+   "q": "O que significam as cores?",
+   "a": "Vermelho com sinal de menos estava no original mas não está no texto novo. Verde com sinal de mais é novo. As linhas cinzas são iguais."
+  },
+  {
+   "q": "Existe um limite de tamanho?",
+   "a": "Cada texto pode ter até 3.000 linhas."
+  },
+  {
+   "q": "Ele pode ignorar pequenas diferenças?",
+   "a": "Sim. Ignorar maiúsculas e Ignorar espaços extras fazem com que linhas que diferem só disso contem como iguais."
+  },
+  {
+   "q": "Meu texto é enviado para algum servidor?",
+   "a": "Não. Tudo acontece no seu navegador."
+  }
+ ]
+}

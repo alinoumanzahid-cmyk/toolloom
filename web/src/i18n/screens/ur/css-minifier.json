@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "آپ کا ان پٹ",
+    "result": "نتیجہ",
+    "resultPlaceholder": "نتیجہ یہاں نظر آئے گا۔",
+    "common.copy": "کاپی",
+    "common.copied": "کاپی ہو گیا",
+    "common.clear": "صاف کریں",
+    "cssMinifier.label": "CSS منیفائر",
+    "cssMinifier.placeholder": "CSS یہاں پیسٹ کریں…",
+    "saved": "{before} → {after}۔ {saved} ({percent}%) کی بچت۔"
+  }
+}

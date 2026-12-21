@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "Ваш текст",
+    "result": "Результат",
+    "resultPlaceholder": "Здесь появится результат.",
+    "common.copy": "Копировать",
+    "common.copied": "Скопировано",
+    "common.clear": "Очистить",
+    "cssMinifier.label": "Минификатор CSS",
+    "cssMinifier.placeholder": "Вставьте CSS сюда…",
+    "saved": "{before} → {after}. Сэкономлено {saved} ({percent}%)."
+  }
+}

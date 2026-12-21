@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "UTMリンク作成ツール",
+    "websiteUrl": "ウェブサイトのURL",
+    "campaignSource": "キャンペーンのソース",
+    "campaignMedium": "キャンペーンのメディア",
+    "campaignName": "キャンペーン名",
+    "campaignId": "キャンペーンID",
+    "campaignTerm": "キャンペーンのキーワード",
+    "campaignContent": "キャンペーンのコンテンツ",
+    "required": "必須",
+    "optional": "任意",
+    "optionalTerm": "任意、有料キーワード用",
+    "optionalContent": "任意、広告の見分けに使用",
+    "placeholderSource": "newsletter、google",
+    "placeholderMedium": "email、cpc、social",
+    "options": "オプション",
+    "lowercase": "すべての値を小文字にする",
+    "spacesInValues": "値に含まれるスペース",
+    "spaceEncode": "%20に変換",
+    "spaceUnderscore": "_に置き換え",
+    "spaceHyphen": "-に置き換え",
+    "taggedLink": "タグ付きリンク",
+    "utmPlaceholder": "UTMタグ付きのリンクがここに表示されます。",
+    "copyLink": "リンクをコピー",
+    "error.enterUrl": "ページのウェブアドレス（URL）を入力してください。",
+    "error.invalidUrl": "有効なウェブアドレスではありません。https://またはhttp://で始めてください。",
+    "error.urlProtocol": "アドレスはhttps://またはhttp://で始めてください。",
+    "error.enterSource": "キャンペーンのソースを入力してください（例：newsletter、google）。",
+    "error.enterMedium": "キャンペーンのメディアを入力してください（例：email、cpc）。",
+    "error.enterCampaign": "キャンペーン名を入力してください（例：spring_sale）。"
+  }
+}

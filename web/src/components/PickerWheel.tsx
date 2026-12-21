@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { MAX_ENTRIES, parseEntries, randomIndex, sliceAt, spinTarget } from '@/lib/gen/picker';
 
 const COLORS = ['#3b82f6', '#22c55e', '#f59e0b', '#ef4444', '#a855f7', '#14b8a6', '#ec4899', '#84cc16'];
@@ -14,6 +15,7 @@ function slicePath(i: number, n: number): string {
 }
 
 export function PickerWheel() {
+  const { s } = useScreen();
   const [text, setText] = useState('Alex\nBlake\nCasey\nDrew\nEmerson\nFinley');
   const [rotation, setRotation] = useState(0);
   const [spinning, setSpinning] = useState(false);
@@ -42,12 +44,12 @@ export function PickerWheel() {
   };
 
   return (
-    <section className="tool-box picker" aria-label="Random picker wheel">
+    <section className="tool-box picker" aria-label={s('aria.section')}>
       <div className="picker-grid">
         <div className="picker-wheel">
           <div className="picker-pointer" aria-hidden="true">▼</div>
           {n >= 2 ? (
-            <svg viewBox={`0 0 ${SIZE} ${SIZE}`} role="img" aria-label={`Wheel with ${n} entries`} style={{ transform: `rotate(${rotation}deg)`, transition: spinning && !reduced ? 'transform 4s cubic-bezier(0.12, 0.7, 0.1, 1)' : 'none' }}>
+            <svg viewBox={`0 0 ${SIZE} ${SIZE}`} role="img" aria-label={s('aria.wheel', { n })} style={{ transform: `rotate(${rotation}deg)`, transition: spinning && !reduced ? 'transform 4s cubic-bezier(0.12, 0.7, 0.1, 1)' : 'none' }}>
               {entries.map((e, i) => {
                 const mid = ((i + 0.5) * 360) / n - 90;
                 const label = e.length > 16 ? `${e.slice(0, 15)}…` : e;
@@ -61,21 +63,21 @@ export function PickerWheel() {
               <circle cx={C} cy={C} r="14" fill="#0b0f14" />
             </svg>
           ) : (
-            <p className="muted picker-empty">Add at least two entries to see the wheel.</p>
+            <p className="muted picker-empty">{s('empty')}</p>
           )}
         </div>
         <div>
-          <label className="field"><span>Entries <small className="muted">one per line, up to {MAX_ENTRIES}</small></span>
+          <label className="field"><span>{s('entries.label')} <small className="muted">{s('entries.hint', { max: MAX_ENTRIES })}</small></span>
             <textarea className="wc-text" rows={10} value={text} onChange={(e) => { setText(e.target.value); setWinner(null); }} spellCheck={false} disabled={spinning} />
           </label>
           <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={spin} disabled={n < 2 || spinning}>{spinning ? 'Spinning…' : 'Spin the wheel'}</button>
-            <button type="button" className="btn" onClick={() => setText('')} disabled={spinning}>Clear</button>
+            <button type="button" className="btn btn-primary" onClick={spin} disabled={n < 2 || spinning}>{spinning ? s('spinning') : s('spin')}</button>
+            <button type="button" className="btn" onClick={() => setText('')} disabled={spinning}>{s('common.clear')}</button>
           </div>
           <div role="status" aria-live="polite" data-testid="picker-result">
             {winner !== null && (
-              <p className="calc-result">Winner: <strong data-testid="picker-winner">{winner}</strong>{' '}
-                <button type="button" className="btn btn-quiet" onClick={removeWinner}>Remove from the list</button></p>
+              <p className="calc-result">{s('winner')} <strong data-testid="picker-winner">{winner}</strong>{' '}
+                <button type="button" className="btn btn-quiet" onClick={removeWinner}>{s('removeFromList')}</button></p>
             )}
           </div>
         </div>

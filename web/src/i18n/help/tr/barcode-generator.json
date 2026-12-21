@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Bir barkod türü seçin.",
+    "Metninizi veya numaranızı yazın ya da yapıştırın.",
+    "Çubuk genişliğini ve yüksekliğini ayarlayın.",
+    "PNG veya SVG olarak indirin."
+  ],
+  "benefits": [
+    "Yaygın dört barkod türü.",
+    "EAN-13 ve UPC-A için kontrol hanesi eklenir veya denetlenir.",
+    "Belgeler için PNG, istediğiniz boyutta baskı için SVG.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "Bir stok etiketi için Code 128 barkodu yapın.",
+    "Bir ürün maketi için EAN-13 numarasını görsele çevirin."
+  ],
+  "faq": [
+    {
+      "q": "Hangi türü seçmeliyim?",
+      "a": "Harf ve rakam içeren genel etiketler için Code 128. Perakende ürünleri için EAN-13 ve UPC-A. Demirbaş etiketi gibi yalnızca büyük harfli basit kodlar için Code 39."
+    },
+    {
+      "q": "Bunları mağazalarda sattığım ürünlerde kullanabilir miyim?",
+      "a": "Görsel doğru taranır, ancak mağazalar ve pazaryerleri adınıza kayıtlı numaralar bekler. Çoğu ülkede bunlar GS1’den alınır, numaralarınızı oradan edinin. Bu araç yalnızca verdiğiniz numara için barkodu çizer."
+    },
+    {
+      "q": "Kontrol hanesi nedir?",
+      "a": "EAN-13 veya UPC-A’nın son hanesidir; yazım hatalarını yakalamak için diğerlerinden hesaplanır. 12 (veya 11) hane verirseniz eklenir; tüm haneleri verirseniz denetlenir."
+    },
+    {
+      "q": "Taranması için nasıl yazdırırım?",
+      "a": "İki yandaki beyaz boşluğu koruyun, beyaz üzerine siyah yazdırın ve çok küçültmeyin. Çok sayıda basmadan önce bir deneme baskısını tarayın."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Barkod tarayıcınızda çizilir."
+    }
+  ]
+}

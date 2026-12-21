@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Textvergleich",
+    "original": "Originaltext",
+    "new": "Neuer Text",
+    "options": "Optionen",
+    "ignoreCase": "Groß- und Kleinschreibung ignorieren",
+    "ignoreSpace": "Zusätzliche Leerzeichen ignorieren",
+    "error.tooManyLines": "Jeder Text darf bis zu {max} Zeilen haben.",
+    "summary": "{added} hinzugefügt, {removed} entfernt, {same} unverändert.",
+    "summarySame": "{added} hinzugefügt, {removed} entfernt, {same} unverändert. Die Texte sind gleich.",
+    "differences": "Unterschiede"
+  }
+}

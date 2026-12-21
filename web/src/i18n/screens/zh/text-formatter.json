@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "文本整理工具",
+    "label.input": "你的文字",
+    "label.result": "结果",
+    "placeholder.input": "在这里粘贴你的文字…",
+    "placeholder.result": "整理后的文字会显示在这里。",
+    "legend": "整理步骤",
+    "step.trimLines": "删除每行开头和结尾的空格",
+    "step.collapseSpaces": "将重复的空格和制表符替换为一个空格",
+    "step.removeEmptyLines": "删除空行",
+    "step.removeDuplicates": "删除重复的行",
+    "step.sortLines": "按 A 到 Z 排序",
+    "step.joinLines": "将所有行合并为一段"
+  }
+}

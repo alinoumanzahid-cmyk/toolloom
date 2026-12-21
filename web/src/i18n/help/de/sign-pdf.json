@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Wählen Sie ein PDF aus oder ziehen Sie es auf das Feld.",
+    "Erstellen Sie Ihre Unterschrift: Zeichnen Sie sie mit der Maus oder dem Finger oder tippen Sie Ihren Namen.",
+    "Wählen Sie die Seite, stellen Sie die Größe ein und klicken Sie in der Seitenvorschau dorthin, wo die Unterschrift stehen soll.",
+    "Drücken Sie auf Unterschreiben und herunterladen."
+  ],
+  "benefits": [
+    "Zeichnen Sie mit Maus, Trackpad oder auf dem Smartphone mit dem Finger.",
+    "Sehen Sie die Unterschrift vor dem Speichern auf der Seite.",
+    "Ihr Dokument und Ihre Unterschrift verlassen nie Ihr Gerät.",
+    "Kein Konto, kein Wasserzeichen und keine Nutzungsgrenze."
+  ],
+  "examples": [
+    "Unterschreiben Sie ein Mietformular auf der letzten Seite und schicken Sie es zurück.",
+    "Fügen Sie einem kurzen Vertrag einen getippten Namen hinzu.",
+    "Platzieren Sie eine Unterschrift unten rechts in einem Brief."
+  ],
+  "faq": [
+    {
+      "q": "Ist das eine rechtsverbindliche Unterschrift?",
+      "a": "Es wird ein Bild Ihrer Unterschrift eingefügt, das viele Personen und Organisationen für alltägliche Dokumente akzeptieren. Es ist keine zertifizierte digitale Signatur. Wenn ein Vertrag eine zertifizierte Signatur verlangt, fragen Sie die andere Seite, was sie benötigt."
+    },
+    {
+      "q": "Wird mein Dokument hochgeladen?",
+      "a": "Nein. Das PDF und Ihre Unterschrift werden nur in Ihrem Browser verarbeitet."
+    },
+    {
+      "q": "Kann ich mehr als eine Seite unterschreiben?",
+      "a": "Unterschreiben Sie eine Seite, wählen Sie dann die unterschriebene Datei erneut aus und unterschreiben Sie die nächste Seite."
+    },
+    {
+      "q": "Warum kann ich eine gedrehte Seite nicht unterschreiben?",
+      "a": "Bei einer gedrehten Seite würde die Unterschrift an der falschen Stelle landen. Drehen Sie sie zuerst mit dem PDF-Dreher aufrecht."
+    },
+    {
+      "q": "Kann ich auch Textfelder ausfüllen?",
+      "a": "Nicht in diesem Tool. Es fügt nur ein Unterschriftenbild hinzu."
+    }
+  ]
+}

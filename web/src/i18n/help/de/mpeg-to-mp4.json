@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Wählen Sie ein MPEG-Video aus (bis 300 MB) oder ziehen Sie es hierher.",
+    "Drücken Sie auf In MP4 umwandeln. Beim ersten Mal werden etwa 30 MB Konvertercode heruntergeladen.",
+    "Warten Sie, bis die Umwandlung fertig ist. Lange Videos können mehrere Minuten dauern.",
+    "Ihre MP4-Datei wird in Ihren Downloads gespeichert."
+  ],
+  "benefits": [
+    "Funktioniert mit MPEG-Dateien, die Browser von sich aus weder abspielen noch umwandeln können.",
+    "Kein Upload, kein Wasserzeichen, keine Anmeldung.",
+    "H.264-Video und AAC-Ton, die fast überall abgespielt werden.",
+    "Zeigt den Fortschritt an und lässt sich abbrechen."
+  ],
+  "examples": [
+    "Machen Sie aus einer alten MPEG-Datei ein MP4, das auf dem Smartphone läuft.",
+    "Wandeln Sie eine MPEG-Datei in MP4 um, bevor Sie sie teilen."
+  ],
+  "faq": [
+    {
+      "q": "Wird mein Video hochgeladen?",
+      "a": "Nein. Die Umwandlung läuft in Ihrem Browser. Es wird nichts an einen Server gesendet."
+    },
+    {
+      "q": "Warum ist es langsam?",
+      "a": "Im Browser läuft ein vollständiger Videokonverter (FFmpeg), der nur einen Prozessorkern nutzt. Einige Minuten Video können einige Minuten Umwandlungszeit brauchen, und ein Smartphone ist langsamer als ein Computer. Lassen Sie diesen Tab geöffnet."
+    },
+    {
+      "q": "Warum werden 30 MB heruntergeladen?",
+      "a": "Das Konverterprogramm ist etwa 30 MB groß. Es wird beim ersten Mal heruntergeladen, wenn Sie einen dieser Konverter nutzen, und Ihr Browser behält es danach, sodass spätere Nutzungen schnell starten."
+    },
+    {
+      "q": "Sinkt die Qualität?",
+      "a": "Das Video wird neu kodiert, daher gibt es wie bei jeder Umwandlung einen kleinen Qualitätsverlust. Die Einstellungen zielen auf gute Qualität bei vernünftiger Dateigröße."
+    },
+    {
+      "q": "Was ist mit MPEG-Videos von DVDs oder alten Kameras?",
+      "a": "Standarddateien mit .mpg und .mpeg funktionieren. Zeilensprung-Video wird automatisch bereinigt. DVD-Ordner (VIDEO_TS) und verschlüsselte Discs werden nicht unterstützt."
+    },
+    {
+      "q": "Wie groß darf die Datei sein?",
+      "a": "Bis zu 300 MB. Das Video und das Ergebnis liegen beide im Arbeitsspeicher Ihres Browsers, daher können sehr große Dateien scheitern. Hilfreich ist es, andere Tabs zu schließen."
+    },
+    {
+      "q": "Welche Software wird dafür verwendet?",
+      "a": "FFmpeg, freie Open-Source-Software unter der GPL-Lizenz. Lizenzen und Quellcode finden Sie auf der Seite Open Source."
+    }
+  ]
+}

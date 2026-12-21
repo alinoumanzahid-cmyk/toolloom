@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Santimetre ve kilogram ya da inç ve pound seçin.",
+    "Paketin uzunluğunu, genişliğini, yüksekliğini ve ağırlığını girin.",
+    "Kargo firmanızın bölenini, yuvarlama adımını ve tarifelerini girin.",
+    "Kullanılan ağırlığı ve kargo maliyetini okuyun."
+  ],
+  "benefits": [
+    "Hacimsel (boyutsal) ağırlık sizin için hesaplanır.",
+    "Gerçek ve hacimsel ağırlıktan büyük olanı kullanır.",
+    "Kargo firmalarının yaptığı gibi yukarı yuvarlar.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "3 kg ağırlığındaki 40 × 30 × 20 cm’lik bir paket, 4,8 kg’lık hacimsel ağırlığı üzerinden faturalandırılır.",
+    "Kilogram başına ücreti değiştirerek maliyetleri karşılaştırın."
+  ],
+  "faq": [
+    {
+      "q": "Hacimsel ağırlık nedir?",
+      "a": "Kargo firmalarının hacimli ama hafif paketler için ücret almasının bir yoludur: uzunluk çarpı genişlik çarpı yükseklik, bir bölene bölünür. Firmalar gerçek ve hacimsel ağırlıktan büyük olanı faturalandırır."
+    },
+    {
+      "q": "Hangi böleni kullanmalıyım?",
+      "a": "Kargo firmanızın koşullarında yazanı. 5000 (cm ve kg) ve 139 (inç ve pound) yaygındır ama firmalar farklılık gösterir."
+    },
+    {
+      "q": "Gerçek kargo fiyatlarını biliyor mu?",
+      "a": "Hayır. Kargo fiyatları mesafeye, hizmete ve sözleşmeye bağlıdır; bu yüzden tarife listenizdeki sabit ücreti ve fiyatı siz girersiniz. Hesap makinesi yalnızca aritmetiği yapar."
+    },
+    {
+      "q": "Ağırlığı şuna yuvarla ne işe yarar?",
+      "a": "Birçok kargo firması 0,5 kg gibi adımlarla faturalandırır. Ağırlık bir sonraki adıma yukarı yuvarlanır. Kapatmak için 0 kullanın."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

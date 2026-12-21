@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Tus resultados",
+    "empty": "Completa los campos marcados del formulario para ver tus resultados.",
+    "na": "n/d",
+    "error.number": "{label}: escribe un número.",
+    "error.negative": "{label} no puede ser negativo.",
+    "error.max": "{label} no puede ser mayor que {max}.",
+    "note": "La tarifa de tarjeta es la tarifa en línea de Shopify en EE. UU. del plan Basic (2.9% + 0.30), según lo publicado en diciembre de 2026. Tu tarifa depende de tu plan y de tu país, así que revisa la configuración de Shopify y edita los campos. Usa el campo de terceros si además usas un proveedor de pagos distinto de Shopify Payments.",
+    "group.order": "Un pedido",
+    "group.costs": "Costos de Shopify",
+    "field.price": "Precio del producto",
+    "field.discountPct": "Descuento (%)",
+    "field.shipCharged": "Envío que cobras",
+    "field.shipCost": "Envío que pagas",
+    "field.itemCost": "Costo del producto",
+    "field.packaging": "Embalaje",
+    "field.adCost": "Costo de publicidad por pedido",
+    "field.payPct": "Tarifa de tarjeta (%)",
+    "field.payFixed": "Tarifa fija de tarjeta por pedido",
+    "field.thirdPartyPct": "Tarifa de pasarela de terceros (%)",
+    "field.planMonthly": "Precio mensual del plan",
+    "field.ordersPerMonth": "Pedidos al mes",
+    "row.revenue": "El cliente paga",
+    "row.processing": "Procesamiento de tarjeta",
+    "row.thirdParty": "Tarifa de terceros",
+    "row.plan": "Costo del plan por pedido",
+    "row.profit": "Ganancia por pedido",
+    "row.margin": "Margen de ganancia",
+    "row.monthly": "Ganancia al mes"
+  }
+}

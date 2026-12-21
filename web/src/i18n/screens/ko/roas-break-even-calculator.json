@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "계산 결과",
+    "empty": "양식에서 표시된 항목을 입력하면 결과가 나옵니다.",
+    "na": "해당 없음",
+    "error.number": "{label}: 숫자를 입력하세요.",
+    "error.negative": "{label}은(는) 음수일 수 없습니다.",
+    "error.max": "{label}은(는) {max}을(를) 넘을 수 없습니다.",
+    "group.order": "주문 1건",
+    "field.price": "판매 가격 (고객 결제 금액)",
+    "field.productCost": "상품 원가",
+    "field.shipCost": "내가 내는 배송비와 포장비",
+    "field.feePct": "결제 또는 마켓 수수료 (%)",
+    "field.feeFixed": "주문당 고정 수수료",
+    "field.otherCost": "주문당 기타 비용",
+    "field.targetProfitPct": "광고 후 목표 수익률 (%)",
+    "field.targetProfitPct.hint": "선택",
+    "error.impossible": "이 상품은 광고 전 주문당 {amount}의 수익이 나므로 광고로 손익분기에 도달할 수 없습니다. 가격을 올리거나 비용을 줄이세요.",
+    "error.targetTooHigh": "목표 수익률이 광고 전 마진보다 높아서 어떤 광고비로도 달성할 수 없습니다.",
+    "row.profitBeforeAds": "광고 전 주문당 수익",
+    "row.margin": "광고 전 마진",
+    "row.breakEvenRoas": "손익분기 ROAS",
+    "row.breakEvenCpa": "손익분기 주문당 비용",
+    "row.targetRoas": "수익률 {pct}%에 필요한 ROAS",
+    "row.targetCpa": "해당 수익을 위한 최대 주문당 비용"
+  }
+}

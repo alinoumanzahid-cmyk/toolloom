@@ -1,0 +1,20 @@
+{
+ "strings": {
+  "ariaLabel": "Visualizador de metadados de PDF",
+  "row.title": "Título",
+  "row.author": "Autor",
+  "row.subject": "Assunto",
+  "row.keywords": "Palavras-chave",
+  "row.creator": "Criado com",
+  "row.producer": "Gerador do PDF",
+  "row.created": "Criado em",
+  "row.modified": "Última modificação",
+  "row.pages": "Páginas",
+  "row.version": "Versão do PDF",
+  "row.pageSize": "Tamanho da primeira página",
+  "notSet": "Não definido",
+  "unknown": "Desconhecido",
+  "note": "Mostra as propriedades padrão do documento armazenadas no PDF. As datas são mostradas em UTC.",
+  "chooseAnother": "Escolher outro PDF"
+ }
+}

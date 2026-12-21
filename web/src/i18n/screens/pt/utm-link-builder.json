@@ -1,0 +1,33 @@
+{
+ "strings": {
+  "utmToolLabel": "Criador de links UTM",
+  "websiteUrl": "URL do site",
+  "campaignSource": "Origem da campanha",
+  "campaignMedium": "Meio da campanha",
+  "campaignName": "Nome da campanha",
+  "campaignId": "ID da campanha",
+  "campaignTerm": "Termo da campanha",
+  "campaignContent": "Conteúdo da campanha",
+  "required": "obrigatório",
+  "optional": "opcional",
+  "optionalTerm": "opcional, palavras-chave pagas",
+  "optionalContent": "opcional, diferencia os anúncios",
+  "placeholderSource": "newsletter, google",
+  "placeholderMedium": "email, cpc, social",
+  "options": "Opções",
+  "lowercase": "Deixar todos os valores em minúsculas",
+  "spacesInValues": "Espaços nos valores",
+  "spaceEncode": "Codificar como %20",
+  "spaceUnderscore": "Trocar por _",
+  "spaceHyphen": "Trocar por -",
+  "taggedLink": "Seu link com tags",
+  "utmPlaceholder": "Seu link com as tags utm aparece aqui.",
+  "copyLink": "Copiar link",
+  "error.enterUrl": "Digite o endereço (URL) da sua página.",
+  "error.invalidUrl": "Este não é um endereço válido. Comece com https:// ou http://.",
+  "error.urlProtocol": "O endereço deve começar com https:// ou http://.",
+  "error.enterSource": "Digite uma origem da campanha, por exemplo newsletter ou google.",
+  "error.enterMedium": "Digite um meio da campanha, por exemplo email ou cpc.",
+  "error.enterCampaign": "Digite um nome de campanha, por exemplo promo_primavera."
+ }
+}

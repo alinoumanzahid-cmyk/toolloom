@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Ketik atau tempel entri Anda, satu entri per baris.",
+    "Tekan Putar roda dan tunggu sampai berhenti.",
+    "Pemenang muncul di bawah roda.",
+    "Tekan Hapus dari daftar untuk mengeluarkan pemenang, lalu putar lagi untuk memilih orang kedua."
+  ],
+  "benefits": [
+    "Pemenang dipilih dengan pembangkit acak aman milik browser Anda, jadi setiap entri punya peluang yang sama.",
+    "Cocok untuk nama, hadiah, tugas, ide makan siang, dan apa saja.",
+    "Hingga 100 entri, dan berfungsi di ponsel.",
+    "Daftar Anda tidak pernah disimpan atau dikirim ke mana pun."
+  ],
+  "examples": [
+    "Tempel daftar kelas lalu putar untuk memilih siapa yang menjawab berikutnya.",
+    "Putar antara pizza, sushi, dan taco untuk menentukan makan malam.",
+    "Pilih pemenang giveaway, hapus dari daftar, lalu putar lagi untuk hadiah kedua dan ketiga."
+  ],
+  "faq": [
+    {
+      "q": "Apakah roda ini benar-benar acak?",
+      "a": "Ya. Hasil dipilih lebih dulu memakai pembangkit acak aman bawaan browser Anda, tanpa bias, lalu roda diputar hingga berhenti di hasil itu."
+    },
+    {
+      "q": "Berapa banyak entri yang bisa ditambahkan?",
+      "a": "Hingga 100. Baris setelah 100 baris pertama diabaikan."
+    },
+    {
+      "q": "Bisakah saya membuat beberapa entri lebih berpeluang?",
+      "a": "Tidak secara langsung, karena setiap entri punya peluang yang sama. Untuk memberi bobot, ketik entri itu lebih dari sekali."
+    },
+    {
+      "q": "Bisakah memilih beberapa pemenang?",
+      "a": "Bisa. Setelah setiap putaran, tekan Hapus dari daftar lalu putar lagi."
+    },
+    {
+      "q": "Apakah daftar saya disimpan?",
+      "a": "Tidak. Daftar hanya ada di halaman ini dan hilang saat Anda menutup atau memuat ulang halaman."
+    }
+  ]
+}

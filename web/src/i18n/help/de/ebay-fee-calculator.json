@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie Artikelpreis, berechneten Versand und eventuelle Umsatzsteuer des Käufers ein.",
+    "Geben Sie Ihre Artikelkosten und das von Ihnen gezahlte Porto ein.",
+    "Prüfen Sie die Gebührensätze und passen Sie sie für Ihre Kategorie an.",
+    "Lesen Sie Gesamtgebühren, Gewinn und Marge ab."
+  ],
+  "benefits": [
+    "Endwertgebühr mit der Stufe für höhere Beträge.",
+    "Gebühr pro Bestellung für kleine und größere Bestellungen.",
+    "Optionale Gebühr für Promoted Listings.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Ein Artikel für 40,00 mit 5,00 Porto: Sehen Sie Gebühren und Gewinn.",
+    "Fügen Sie die Umsatzsteuer des Käufers hinzu, um zu sehen, wie sie die Gebührenbasis erhöht."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird die Endwertgebühr berechnet?",
+      "a": "Als Prozentsatz der Gesamtsumme des Käufers, die Versand und Umsatzsteuer enthält, plus einer Gebühr pro Bestellung. Für den Teil oberhalb einer hohen Schwelle gilt ein niedrigerer Prozentsatz."
+    },
+    {
+      "q": "Sind die Gebührensätze aktuell?",
+      "a": "Die Startwerte wurden im Dezember 2026 anhand der eigenen Seiten des Marktplatzes für US-Verkäufer geprüft. Gebühren ändern sich und unterscheiden sich je nach Land, Kategorie und Konto. Prüfen Sie daher Ihre aktuellen Sätze und passen Sie die Felder an. Jeder Satz lässt sich ändern."
+    },
+    {
+      "q": "Warum unterscheiden sich die Kategoriesätze?",
+      "a": "eBay berechnet für einige Kategorien und für Store-Abonnenten andere Prozentsätze. Suchen Sie Ihren heraus und passen Sie den Prozentsatz an."
+    },
+    {
+      "q": "Wie wird die Werbegebühr berechnet?",
+      "a": "Als Prozentsatz des Artikelpreises, was eine Näherung ist. Lassen Sie es bei 0, wenn Sie das Angebot nicht bewerben."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

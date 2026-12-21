@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "ariaLabel": "视频压缩器",
+    "shrink": "压缩程度",
+    "level.light": "轻度：画质好，体积略小",
+    "level.balanced": "均衡：体积小很多，画质依然不错",
+    "level.strong": "强力：文件最小，画质较低",
+    "smaller": "体积减小了 {saved}%。",
+    "notSmaller": "结果没有比原文件更小，你可以选择保留原文件。",
+    "compress": "压缩视频",
+    "privacy": "你的视频只在你的设备上处理。压缩速度较慢，较长的视频可能需要很多分钟。首次使用时，此工具会下载约 30 MB。它使用 FFmpeg（见开源说明）。"
+  }
+}

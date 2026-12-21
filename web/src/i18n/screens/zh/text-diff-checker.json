@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "文本对比工具",
+    "original": "原文",
+    "new": "新文本",
+    "options": "选项",
+    "ignoreCase": "忽略大小写",
+    "ignoreSpace": "忽略多余的空格",
+    "error.tooManyLines": "每段文本最多 {max} 行。",
+    "summary": "新增 {added} 行，删除 {removed} 行，未变 {same} 行。",
+    "summarySame": "新增 {added} 行，删除 {removed} 行，未变 {same} 行。两段文本相同。",
+    "differences": "差异"
+  }
+}

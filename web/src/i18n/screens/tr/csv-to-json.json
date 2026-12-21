@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaCsvToJson": "CSV - JSON dönüştürücü",
+    "yourCsv": "CSV’niz",
+    "json": "JSON",
+    "separator": "Ayırıcı",
+    "delim.auto": "Otomatik algıla",
+    "delim.comma": "Virgül",
+    "delim.semicolon": "Noktalı virgül",
+    "delim.tab": "Sekme",
+    "delim.pipe": "Dikey çizgi",
+    "firstRowHeader": "İlk satır sütun adlarıdır",
+    "convertTypes": "Sayıları, true/false değerlerini ve boş hücreleri JSON değerlerine çevir",
+    "rowsConverted.one": "{n} satır dönüştürüldü.",
+    "rowsConverted.other": "{n} satır dönüştürüldü.",
+    "downloadJson": ".json indir",
+    "resultPlaceholder": "Sonuç burada görünür.",
+    "pastePlaceholder": "Buraya yapıştırın…"
+  }
+}

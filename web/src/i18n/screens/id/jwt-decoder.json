@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "Dekoder JWT",
+    "pasteLabel": "Tempel JWT",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "Token ini tidak punya waktu kedaluwarsa.",
+    "state.valid": "Token ini belum kedaluwarsa.",
+    "state.expired": "Token ini sudah kedaluwarsa.",
+    "state.not-yet": "Token ini belum berlaku.",
+    "signature.pre": "Tanda tangan ",
+    "signature.bold": "tidak diperiksa",
+    "signature.post": " di sini, jadi jangan anggap token yang sudah didekode sebagai bukti siapa pengirimnya.",
+    "header": "Header",
+    "payload": "Payload",
+    "signature": "Tanda tangan",
+    "empty": "(kosong)",
+    "time.iat": "Diterbitkan pada",
+    "time.nbf": "Tidak berlaku sebelum",
+    "time.exp": "Kedaluwarsa",
+    "error.empty": "Tempel token untuk mendekodenya.",
+    "error.parts": "JWT punya tiga bagian yang dipisahkan titik. Teks ini tidak.",
+    "error.notObject.header": "Header bukan objek JSON.",
+    "error.notObject.payload": "Payload bukan objek JSON.",
+    "error.decode.header": "Header tidak dapat didekode. Pastikan token lengkap.",
+    "error.decode.payload": "Payload tidak dapat didekode. Pastikan token lengkap.",
+    "privacy": "Dekode berjalan di browser Anda. Token tidak pernah dikirim ke mana pun."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan harga jual dan biaya produk.",
+    "Tambahkan ongkos kirim, biaya, dan biaya lain per pesanan.",
+    "Jika mau, masukkan persentase keuntungan yang Anda inginkan setelah iklan.",
+    "Lihat ROAS impas dan biaya tertinggi per pesanan."
+  ],
+  "benefits": [
+    "ROAS impas dan biaya per pesanan saat impas.",
+    "ROAS target untuk keuntungan yang Anda inginkan.",
+    "Memperhitungkan biaya dan ongkos kirim, bukan hanya biaya produk.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Produk 50,00 dengan biaya 15,00 dan ongkos kirim 5,00: berapa ROAS yang menutup biaya iklan?",
+    "Lihat ROAS yang Anda butuhkan untuk mempertahankan keuntungan 10%."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu ROAS impas?",
+      "a": "Return on ad spend (ROAS) saat iklan tepat menutup biayanya sendiri. Nilainya sama dengan harga jual dibagi keuntungan per pesanan sebelum iklan."
+    },
+    {
+      "q": "Mengapa nilainya lebih tinggi dari 1?",
+      "a": "Hanya sebagian dari setiap penjualan yang menjadi keuntungan setelah biaya. Pendapatan harus beberapa kali lipat dari biaya iklan untuk menutup biaya lain sekaligus iklannya."
+    },
+    {
+      "q": "Apa itu ROAS target?",
+      "a": "ROAS yang menyisakan persentase keuntungan yang Anda masukkan setelah iklan, dihitung dari pendapatan."
+    },
+    {
+      "q": "Biaya apa saja yang sebaiknya dimasukkan?",
+      "a": "Biaya produk, ongkos kirim, kemasan, biaya pembayaran, dan apa pun yang Anda bayar per pesanan, agar hasilnya tidak terlalu optimistis."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

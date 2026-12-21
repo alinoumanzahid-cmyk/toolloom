@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "مصغّر JavaScript",
+    "jsMinifier.yourJs": "كود JavaScript",
+    "jsMinifier.placeholder": "الصق كود JavaScript هنا…",
+    "options": "خيارات",
+    "jsMinifier.rename": "تقصير أسماء المتغيرات والدوال داخل الدوال",
+    "jsMinifier.module": "الكود الخاص بي وحدة ES (يقصّر أيضًا الأسماء في المستوى الأعلى)",
+    "jsMinifier.minify": "تصغير",
+    "jsMinifier.minifying": "جارٍ التصغير…",
+    "jsMinifier.lineColumn": "السطر {line}، العمود {column}: ",
+    "jsMinifier.line": "السطر {line}: ",
+    "result": "النتيجة",
+    "jsMinifier.outPlaceholder": "يظهر الكود المصغّر هنا.",
+    "saved": "{before} ← {after}. تم توفير {saved} ({percent}%).",
+    "common.copy": "نسخ",
+    "common.copied": "تم النسخ",
+    "common.clear": "مسح"
+  }
+}

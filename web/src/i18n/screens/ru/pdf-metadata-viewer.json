@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "Просмотр метаданных PDF",
+    "row.title": "Название",
+    "row.author": "Автор",
+    "row.subject": "Тема",
+    "row.keywords": "Ключевые слова",
+    "row.creator": "Создан в программе",
+    "row.producer": "Источник PDF",
+    "row.created": "Создан",
+    "row.modified": "Изменён",
+    "row.pages": "Страниц",
+    "row.version": "Версия PDF",
+    "row.pageSize": "Размер первой страницы",
+    "notSet": "Не указано",
+    "unknown": "Неизвестно",
+    "note": "Показывает стандартные свойства документа, сохранённые в PDF. Даты показаны в UTC.",
+    "chooseAnother": "Выбрать другой PDF"
+  }
+}

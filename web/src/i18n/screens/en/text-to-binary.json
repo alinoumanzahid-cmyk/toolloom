@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "Text to binary converter",
+    "direction": "Direction",
+    "textToCode": "Text to code",
+    "codeToText": "Code to text",
+    "base": "Base",
+    "baseBinary": "Binary",
+    "baseHex": "Hex",
+    "baseDecimal": "Decimal",
+    "baseOctal": "Octal",
+    "yourText": "Your text",
+    "yourCode": "Your code",
+    "result": "Result",
+    "common.clear": "Clear",
+    "error.multiple": "Without spaces, the length must be a multiple of {size} digits.",
+    "error.invalid": "\"{token}\" is not valid {base}.",
+    "error.tooLarge": "\"{token}\" is larger than one byte (255).",
+    "error.notUtf8": "Those bytes are not valid UTF-8 text."
+  }
+}

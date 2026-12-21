@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "Bersihkan",
+    "error.or": " atau ",
+    "error.wrongType": "Pilih file {exts}.",
+    "error.tooLarge": "File ini lebih besar dari {max} MB. Coba file yang lebih kecil.",
+    "error.unreadable": "File ini tidak dapat dibaca. Format atau codec-nya mungkin tidak didukung browser Anda.",
+    "error.convert": "Video tidak dapat dikonversi.",
+    "status.progress": "Progres",
+    "status.working": "Memproses…",
+    "status.cancel": "Batal",
+    "status.done": "Selesai. {name} ({size}) sudah disimpan ke folder unduhan Anda.",
+    "converter.label": "Konverter {kind} ke {to}",
+    "converter.convert": "Konversi ke {to}",
+    "converter.privacy": "Video Anda tetap ada di perangkat Anda.",
+    "converter.slow": "Konverter ini lebih lambat dan mengunduh sekitar 30 MB saat pertama kali dipakai. Konverter ini memakai FFmpeg (lihat Open source).",
+    "converter.large": "Video besar bisa memakan waktu lama dan banyak memori, jadi biarkan tab ini tetap terbuka.",
+    "video.title": "Seret dan lepas video {kind} di sini",
+    "video.reading": "Membaca video…",
+    "video.hint": "File {kind} hingga {limit} MB. Tidak ada yang diunggah.",
+    "video.button": "Pilih video {kind}",
+    "video.label": "Pilih video {kind}"
+  }
+}

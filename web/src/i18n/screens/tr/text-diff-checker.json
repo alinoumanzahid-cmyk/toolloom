@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Metin fark denetleyicisi",
+    "original": "Orijinal metin",
+    "new": "Yeni metin",
+    "options": "Seçenekler",
+    "ignoreCase": "Büyük/küçük harf farkını yok say",
+    "ignoreSpace": "Fazladan boşlukları yok say",
+    "error.tooManyLines": "Her metin en fazla {max} satır olabilir.",
+    "summary": "{added} eklendi, {removed} silindi, {same} aynı kaldı.",
+    "summarySame": "{added} eklendi, {removed} silindi, {same} aynı kaldı. Metinler aynı.",
+    "differences": "Farklar"
+  }
+}

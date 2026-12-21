@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "UTM لنک بلڈر",
+    "websiteUrl": "ویب سائٹ URL",
+    "campaignSource": "مہم کا ماخذ",
+    "campaignMedium": "مہم کا ذریعہ",
+    "campaignName": "مہم کا نام",
+    "campaignId": "مہم کی ID",
+    "campaignTerm": "مہم کا ٹرم",
+    "campaignContent": "مہم کا مواد",
+    "required": "ضروری",
+    "optional": "اختیاری",
+    "optionalTerm": "اختیاری، ادا شدہ کلیدی الفاظ",
+    "optionalContent": "اختیاری، اشتہارات میں فرق کرتا ہے",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "آپشنز",
+    "lowercase": "تمام قدریں چھوٹے حروف میں کریں",
+    "spacesInValues": "قدروں میں خالی جگہیں",
+    "spaceEncode": "%20 کے طور پر انکوڈ کریں",
+    "spaceUnderscore": "_ سے بدلیں",
+    "spaceHyphen": "- سے بدلیں",
+    "taggedLink": "آپ کا ٹیگ شدہ لنک",
+    "utmPlaceholder": "utm ٹیگز کے ساتھ آپ کا لنک یہاں نظر آئے گا۔",
+    "copyLink": "لنک کاپی کریں",
+    "error.enterUrl": "اپنے صفحے کا ویب ایڈریس (URL) درج کریں۔",
+    "error.invalidUrl": "یہ درست ویب ایڈریس نہیں ہے۔ https:// یا http:// سے شروع کریں۔",
+    "error.urlProtocol": "ایڈریس https:// یا http:// سے شروع ہونا چاہیے۔",
+    "error.enterSource": "مہم کا ماخذ درج کریں، مثلاً newsletter یا google۔",
+    "error.enterMedium": "مہم کا ذریعہ درج کریں، مثلاً email یا cpc۔",
+    "error.enterCampaign": "مہم کا نام درج کریں، مثلاً spring_sale۔"
+  }
+}

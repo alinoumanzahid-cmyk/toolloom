@@ -1,0 +1,20 @@
+{
+ "strings": {
+  "jsMinifier.label": "Minificador de JavaScript",
+  "jsMinifier.yourJs": "Seu JavaScript",
+  "jsMinifier.placeholder": "Cole o JavaScript aqui…",
+  "options": "Opções",
+  "jsMinifier.rename": "Encurtar nomes de variáveis e funções dentro de funções",
+  "jsMinifier.module": "Meu código é um módulo ES (também encurta nomes de nível superior)",
+  "jsMinifier.minify": "Minificar",
+  "jsMinifier.minifying": "Minificando…",
+  "jsMinifier.lineColumn": "Linha {line}, coluna {column}: ",
+  "jsMinifier.line": "Linha {line}: ",
+  "result": "Resultado",
+  "jsMinifier.outPlaceholder": "O código minificado aparece aqui.",
+  "saved": "{before} → {after}. Economia de {saved} ({percent}%).",
+  "common.copy": "Copiar",
+  "common.copied": "Copiado",
+  "common.clear": "Limpar"
+ }
+}

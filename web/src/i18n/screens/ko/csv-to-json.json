@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "ariaCsvToJson": "CSV를 JSON으로 변환",
+    "yourCsv": "CSV 입력",
+    "json": "JSON",
+    "separator": "구분자",
+    "delim.auto": "자동 감지",
+    "delim.comma": "쉼표",
+    "delim.semicolon": "세미콜론",
+    "delim.tab": "탭",
+    "delim.pipe": "파이프",
+    "firstRowHeader": "첫 번째 행이 열 이름입니다",
+    "convertTypes": "숫자, true/false, 빈 셀을 JSON 값으로 변환",
+    "rowsConverted.other": "{n}개 행을 변환했습니다.",
+    "downloadJson": ".json 다운로드",
+    "resultPlaceholder": "결과가 여기에 표시됩니다.",
+    "pastePlaceholder": "여기에 붙여넣으세요…"
+  }
+}

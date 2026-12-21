@@ -1,0 +1,32 @@
+{
+ "strings": {
+  "ariaLabel": "Assinar PDF",
+  "error.previewFailed": "A pré-visualização falhou.",
+  "error.pageNotShown": "Não foi possível mostrar esta página.",
+  "error.signFailed": "Não foi possível adicionar a assinatura.",
+  "result.signed": "Assinado. O PDF assinado foi salvo na sua pasta de downloads.",
+  "pages.one": "{n} página",
+  "pages.other": "{n} páginas",
+  "step1": "1. Faça sua assinatura",
+  "typeGroup": "Tipo de assinatura",
+  "drawIt": "Desenhar",
+  "typeIt": "Digitar",
+  "drawAria": "Desenhe sua assinatura aqui",
+  "yourName": "Seu nome",
+  "yourSignature": "Sua assinatura:",
+  "yourSignatureAlt": "Sua assinatura",
+  "step2": "2. Coloque-a na página",
+  "page": "Página",
+  "pageRange": "1 a {pages}",
+  "sizeLabel": "Tamanho da assinatura ({percent}% da largura da página)",
+  "rotated": "Esta página está girada. Deixe-a na posição normal com o Girador de PDF primeiro e depois volte aqui.",
+  "placeAria": "Clique onde a assinatura deve ficar",
+  "hint.move": "Clique de novo para mover.",
+  "hint.place": "Clique na página onde a assinatura deve ficar.",
+  "hint.make": "Faça sua assinatura primeiro.",
+  "working": "Processando…",
+  "signDownload": "Assinar e baixar",
+  "chooseAnother": "Escolher outro PDF",
+  "disclaimer": "Isto adiciona uma imagem da sua assinatura ao PDF. Não é uma assinatura digital certificada."
+ }
+}

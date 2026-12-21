@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Bir 3GP videosu seçin veya sürükleyip bırakın.",
+    "MP4’e dönüştür’e basın.",
+    "İşlem sürerken bekleyin. Büyük videolar daha uzun sürer.",
+    "MP4 dosyanız indirilenler klasörünüze kaydedilir."
+  ],
+  "benefits": [
+    "Yükleme yok; bu yüzden gizlidir ve büyük dosyalarla çalışır.",
+    "Filigran yok, kayıt yok, kaç dosya çevireceğinize sınır yok.",
+    "Çoğu zaman videoyu yeniden kodlamadan kopyalar, böylece kalite korunur.",
+    "İlerlemeyi gösterir ve iptal etmenize izin verir."
+  ],
+  "examples": [
+    "MP4 isteyen bir cihazda oynatmak için bir 3GP klibini dönüştürün.",
+    "Bir videonun web sitesi veya e-posta için MP4 sürümünü hazırlayın."
+  ],
+  "faq": [
+    {
+      "q": "Videom yükleniyor mu?",
+      "a": "Hayır. Dönüştürme tarayıcınızda yapılır. Hiçbir şey sunucuya gönderilmez."
+    },
+    {
+      "q": "Kalite düşer mi?",
+      "a": "3GP dosyanızdaki görüntü ve ses MP4’ün kabul ettiği biçimdeyse olduğu gibi kopyalanır; bu hızlıdır ve kalite kaybı olmaz. Değilse tarayıcınız bunları yeniden kodlar, bu da daha uzun sürer."
+    },
+    {
+      "q": "Videom neden dönüşmüyor?",
+      "a": "Tarayıcılar yalnızca bazı video biçimlerini çözebilir. H.264 ile hazırlanmış videolar neredeyse her zaman çalışır. HEVC (H.265) gibi bazı yeni biçimler her tarayıcıda çalışmaz."
+    },
+    {
+      "q": "3GP dosyası nedir?",
+      "a": "3GP, basit cep telefonlarından kalma eski bir biçimdir. Sesi çoğunlukla AMR’dir. Tarayıcınız sesi dönüştüremezse MP4 sessiz kaydedilir ve sayfa bunu size söyler."
+    },
+    {
+      "q": "Ses yoksa ne olur?",
+      "a": "Tarayıcınız bu dosya türünün sesini dönüştüremezse video sessiz kaydedilir ve sayfa bunu size söyler. Bilgisayarda Chrome veya Edge’i deneyin."
+    },
+    {
+      "q": "Dosya en fazla ne kadar büyük olabilir?",
+      "a": "800 MB’a kadar. Büyük videolar çok bellek kullanır; diğer sekmeleri kapatın ve bu sekmeyi açık tutun."
+    },
+    {
+      "q": "Birkaç dosyayı çevirebilir miyim?",
+      "a": "Teker teker. Temizle’ye basıp sonrakini seçin."
+    }
+  ]
+}

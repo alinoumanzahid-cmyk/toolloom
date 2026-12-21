@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Scegli o trascina un video MOV.",
+    "Imposta il tempo di inizio e la durata (fino a 30 secondi).",
+    "Scegli la larghezza e i fotogrammi al secondo. Più piccolo significa file più piccolo.",
+    "Premi Crea GIF. Il file viene salvato nei tuoi download."
+  ],
+  "benefits": [
+    "Scegli esattamente la parte del video.",
+    "Controlli la dimensione con larghezza e frequenza dei fotogrammi.",
+    "Nessuna filigrana e nessuna registrazione.",
+    "Privato: il tuo video non lascia mai il dispositivo."
+  ],
+  "examples": [
+    "Trasforma i 5 secondi migliori di una clip in una GIF per una chat.",
+    "Crea una piccola GIF in loop con la demo di un prodotto per una pagina web."
+  ],
+  "faq": [
+    {
+      "q": "Il mio video viene caricato?",
+      "a": "No. La GIF viene creata nel tuo browser. Non viene inviato nulla a un server."
+    },
+    {
+      "q": "Perché la mia GIF è così pesante?",
+      "a": "Le GIF memorizzano ogni immagine senza compressione video. Usa una larghezza minore, meno fotogrammi al secondo o una clip più corta."
+    },
+    {
+      "q": "Una GIF ha l'audio?",
+      "a": "No. I file GIF non possono contenere audio."
+    },
+    {
+      "q": "Quanto può durare la GIF?",
+      "a": "Fino a 30 secondi. Le GIF più lunghe diventano enormi."
+    },
+    {
+      "q": "Perché il mio video non si apre?",
+      "a": "Il browser riesce a leggere solo alcuni formati e codec video. I video H.264 di solito funzionano. Alcuni formati più recenti come HEVC (H.265) non funzionano in tutti i browser."
+    },
+    {
+      "q": "I colori sono esatti?",
+      "a": "I file GIF possono contenere solo 256 colori, quindi le foto appaiono un po' più granulose del video."
+    }
+  ]
+}

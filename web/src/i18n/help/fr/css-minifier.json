@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez votre CSS dans la zone.",
+    "Lisez le CSS minifié et la taille économisée.",
+    "Vérifiez que votre page s'affiche toujours correctement.",
+    "Appuyez sur Copier."
+  ],
+  "benefits": [
+    "Supprime les commentaires et les espaces inutiles.",
+    "Affiche les octets et le pourcentage économisés.",
+    "Préserve les chaînes, les url et les espaces dans calc().",
+    "Privé : votre code ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "Réduisez une feuille de style avant de la mettre sur un site en ligne.",
+    "Compressez un petit bloc de CSS pour un e-mail HTML."
+  ],
+  "faq": [
+    {
+      "q": "Est-ce sûr ?",
+      "a": "L'outil supprime seulement les commentaires et les espaces que le CSS ignore. Il ne renomme ni ne fusionne rien. Les espaces qui comptent, comme ceux de calc(1px + 2px) ou des sélecteurs a b, sont conservés."
+    },
+    {
+      "q": "Supprime-t-il le dernier point-virgule ?",
+      "a": "Oui. Le point-virgule avant une accolade fermante n'est pas nécessaire."
+    },
+    {
+      "q": "Garde-t-il les commentaires importants ?",
+      "a": "Non. Tous les commentaires sont supprimés, y compris ceux de licence. Gardez une copie de l'original."
+    },
+    {
+      "q": "Combien vais-je économiser ?",
+      "a": "En général de 20 à 40 pour cent pour du CSS écrit à la main, selon la quantité d'espaces et de commentaires."
+    },
+    {
+      "q": "Mon code est-il envoyé quelque part ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

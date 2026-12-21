@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Elige Texto a Morse o Morse a texto.",
+    "Escribe o pega tu mensaje. Para Morse, separa las letras con un espacio y las palabras con /.",
+    "Lee el resultado y pulsa Copiar.",
+    "Pulsa Reproducir sonido para oír el Morse a la velocidad que elijas."
+  ],
+  "benefits": [
+    "Traduce en ambos sentidos.",
+    "Incluye dígitos y signos de puntuación comunes.",
+    "Reproduce el código como sonido de 5 a 30 palabras por minuto.",
+    "Gratis y privado."
+  ],
+  "examples": [
+    "SOS es ... --- ...",
+    "HELLO WORLD es .... . .-.. .-.. --- / .-- --- .-. .-.. -..",
+    "Los números 123 son .---- ..--- ...--"
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo escribo código Morse?",
+      "a": "Usa un punto para una señal corta y una raya para una larga. Deja un espacio entre letras y una barra entre palabras."
+    },
+    {
+      "q": "¿Qué pasa con los acentos y otros idiomas?",
+      "a": "Los acentos se quitan, así que é se convierte en e. Los caracteres para los que el Morse no tiene código, como los emojis, se omiten, y la página los enumera."
+    },
+    {
+      "q": "¿Cómo se miden los tiempos del sonido?",
+      "a": "Una raya dura el triple que un punto. Hay un punto de silencio entre señales, tres entre letras y siete entre palabras, como indica el estándar."
+    },
+    {
+      "q": "¿Por qué no hay sonido?",
+      "a": "Sube el volumen de tu dispositivo. Los navegadores solo reproducen sonido después de que pulsas un botón, y Reproducir sonido es uno de ellos."
+    }
+  ]
+}

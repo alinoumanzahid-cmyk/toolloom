@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "Generatore di link UTM",
+    "websiteUrl": "URL del sito",
+    "campaignSource": "Origine della campagna",
+    "campaignMedium": "Mezzo della campagna",
+    "campaignName": "Nome della campagna",
+    "campaignId": "ID della campagna",
+    "campaignTerm": "Termine della campagna",
+    "campaignContent": "Contenuto della campagna",
+    "required": "obbligatorio",
+    "optional": "facoltativo",
+    "optionalTerm": "facoltativo, parole chiave a pagamento",
+    "optionalContent": "facoltativo, distingue gli annunci",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "Opzioni",
+    "lowercase": "Scrivi tutti i valori in minuscolo",
+    "spacesInValues": "Spazi nei valori",
+    "spaceEncode": "Codifica come %20",
+    "spaceUnderscore": "Sostituisci con _",
+    "spaceHyphen": "Sostituisci con -",
+    "taggedLink": "Il tuo link con i tag",
+    "utmPlaceholder": "Qui appare il tuo link con i tag utm.",
+    "copyLink": "Copia link",
+    "error.enterUrl": "Inserisci l'indirizzo web (URL) della tua pagina.",
+    "error.invalidUrl": "Non è un indirizzo web valido. Inizia con https:// o http://.",
+    "error.urlProtocol": "L'indirizzo deve iniziare con https:// o http://.",
+    "error.enterSource": "Inserisci un'origine della campagna, ad esempio newsletter o google.",
+    "error.enterMedium": "Inserisci un mezzo della campagna, ad esempio email o cpc.",
+    "error.enterCampaign": "Inserisci un nome della campagna, ad esempio spring_sale."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Ihre Ergebnisse",
+    "empty": "Füllen Sie die markierten Felder im Formular aus, um Ihre Ergebnisse zu sehen.",
+    "na": "k. A.",
+    "error.number": "{label}: Geben Sie eine Zahl ein.",
+    "error.negative": "{label} darf nicht negativ sein.",
+    "error.max": "{label} darf nicht größer als {max} sein.",
+    "group.order": "Eine Bestellung",
+    "field.price": "Verkaufspreis (was der Kunde zahlt)",
+    "field.productCost": "Produktkosten",
+    "field.shipCost": "Versand und Verpackung, die Sie bezahlen",
+    "field.feePct": "Zahlungs- oder Marktplatzgebühr (%)",
+    "field.feeFixed": "Feste Gebühr pro Bestellung",
+    "field.otherCost": "Sonstige Kosten pro Bestellung",
+    "field.targetProfitPct": "Gewünschter Gewinn nach Werbung (%)",
+    "field.targetProfitPct.hint": "optional",
+    "error.impossible": "Dieses Produkt bringt vor Werbung {amount} pro Bestellung. Die Werbung kann die Gewinnschwelle also nie erreichen. Erhöhen Sie den Preis oder senken Sie die Kosten.",
+    "error.targetTooHigh": "Der gewünschte Gewinn ist höher als die Marge vor Werbung. Mit keinem Werbebudget ist er zu erreichen.",
+    "row.profitBeforeAds": "Gewinn pro Bestellung vor Werbung",
+    "row.margin": "Marge vor Werbung",
+    "row.breakEvenRoas": "ROAS an der Gewinnschwelle",
+    "row.breakEvenCpa": "Kosten pro Bestellung an der Gewinnschwelle",
+    "row.targetRoas": "Nötiger ROAS für {pct} % Gewinn",
+    "row.targetCpa": "Höchste Kosten pro Bestellung für diesen Gewinn"
+  }
+}

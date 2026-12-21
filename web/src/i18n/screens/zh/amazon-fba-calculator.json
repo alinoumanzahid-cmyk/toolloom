@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "计算结果",
+    "empty": "请填写表单中标出的项目，即可查看结果。",
+    "na": "不适用",
+    "error.number": "{label}：请输入数字。",
+    "error.negative": "{label}不能为负数。",
+    "error.max": "{label}不能超过 {max}。",
+    "note": "Amazon 的佣金取决于商品类目，FBA 费用取决于商品的尺寸和重量，请在 Amazon 的费用表或 Seller Central 中查询后填写。15% 只是起始值。",
+    "group.product": "你的商品",
+    "group.fees": "Amazon 费用",
+    "field.price": "售价",
+    "field.itemCost": "商品成本（每件）",
+    "field.inbound": "发往 Amazon 的运费（每件）",
+    "field.storage": "仓储费（每件）",
+    "field.adCost": "广告费（每售出一件）",
+    "field.other": "其他成本（每件）",
+    "field.referralPct": "佣金（%）",
+    "field.fbaFee": "FBA 配送费（每件）",
+    "row.referral": "佣金",
+    "row.fees": "Amazon 费用（佣金 + FBA）",
+    "row.profit": "每件利润",
+    "row.margin": "利润率",
+    "row.roi": "商品成本回报率（ROI）",
+    "row.breakEven": "保本价"
+  }
+}

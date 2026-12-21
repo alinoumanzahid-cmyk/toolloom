@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "条形码生成器",
+    "barcodeType": "条形码类型",
+    "textOrNumber": "文本或数字",
+    "forExample": "例如 {example}",
+    "hint.code128": "可用字母、数字和符号，适合快递面单和库存管理。",
+    "hint.ean13": "12 或 13 位数字，用于世界上大多数地区销售的商品。",
+    "hint.upca": "11 或 12 位数字，用于美国和加拿大销售的商品。",
+    "hint.code39": "大写字母、数字，以及 - . $ / + % 和空格。",
+    "barWidthColon": "条宽：",
+    "barWidth": "条宽",
+    "heightColon": "高度：",
+    "height": "高度",
+    "showNumber": "在条形码下方显示数字",
+    "encoded": "编码内容：",
+    "barcodeFor": "{text} 的条形码",
+    "downloadPng": "下载 PNG",
+    "downloadSvg": "下载 SVG",
+    "error.ean13Digits": "EAN-13 需要 12 位数字（校验位会自动添加）或 13 位数字。",
+    "error.upcaDigits": "UPC-A 需要 11 位数字（校验位会自动添加）或 12 位数字。",
+    "error.enterText": "请输入内容。",
+    "error.max40": "最多 40 个字符。",
+    "error.max80": "最多 80 个字符。",
+    "error.code128Chars": "这里的 Code 128 只支持字母、数字和键盘符号（不支持带重音的字母和表情符号）。",
+    "error.checkDigit": "这组数字的最后一位应为 {cd}，而不是 {last}。请删除最后一位，系统会自动补上。",
+    "error.code39Char": "Code 39 无法包含“{bad}”。请使用大写字母、数字、空格和 - . $ / + %。"
+  }
+}

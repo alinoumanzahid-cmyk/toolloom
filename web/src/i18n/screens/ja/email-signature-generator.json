@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "メール署名作成ツール",
+    "fullName": "氏名",
+    "jobTitle": "役職",
+    "company": "会社名",
+    "phone": "電話番号",
+    "email": "メールアドレス",
+    "website": "ウェブサイト",
+    "address": "住所",
+    "accentColour": "アクセントカラー",
+    "font": "フォント",
+    "preview": "プレビュー",
+    "copySignature": "署名をコピー",
+    "copyHtml": "HTMLコードをコピー",
+    "pasteHelp": "コピーした署名を、お使いのメールソフトの署名設定に貼り付けてください。テキストとして貼り付けられる場合は、「HTMLコードをコピー」を使い、HTMLを使える項目を探すか、HTMLに対応した署名欄に貼り付けてください。",
+    "htmlCode": "HTMLコード",
+    "error.enterName": "名前を入力してください。",
+    "error.emailInvalid": "メールアドレスの形式が正しくないようです。",
+    "error.websiteInvalid": "ウェブサイトは、example.comやhttps://example.comのようなウェブアドレスで入力してください。"
+  }
+}

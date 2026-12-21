@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Sayınızı yazın.",
+    "Yazdığınız tabanı seçin.",
+    "Sayıyı ikili, sekizli, onlu ve onaltılı tabanda, isterseniz başka bir tabanda da okuyun.",
+    "Herhangi bir sonucun yanındaki Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Çok büyük tam sayılarla çalışır, sıradan bir hesap makinesinin tuttuğundan çok daha fazlasını.",
+    "0x, 0b ve 0o öneklerini, boşlukları, alt çizgileri ve eksi işaretini anlar.",
+    "2’den 36’ya kadar her taban.",
+    "Ücretsiz ve gizli."
+  ],
+  "examples": [
+    "Onlu 255, ikili 11111111, sekizli 377 ve onaltılı ff’dir.",
+    "Onaltılı 0xFF, onlu 255’tir.",
+    "36 tabanında zz, onlu 1295’tir."
+  ],
+  "faq": [
+    {
+      "q": "Sayı tabanları nedir?",
+      "a": "10 tabanı bildiğimiz onlu sistemdir. 2 tabanı (ikili) yalnızca 0 ve 1 kullanır, 8 tabanı (sekizli) 0’dan 7’ye kadar, 16 tabanı (onaltılı) ise 0’dan 9’a ve a’dan f’ye kadar kullanır."
+    },
+    {
+      "q": "Kesirli sayıları çevirebilir mi?",
+      "a": "Hayır. Pozitif veya negatif tam sayıları çevirir."
+    },
+    {
+      "q": "Ne kadar büyük bir sayı kullanabilirim?",
+      "a": "Çok büyük olanlar. Tam sayı aritmetiği kullandığı için yuvarlama olmaz, 2.000 basamağa kadar."
+    },
+    {
+      "q": "Harfler ne anlama geliyor?",
+      "a": "10’dan büyük tabanlarda a’dan z’ye kadar harfler 10’dan 35’e kadar olan rakamları temsil eder."
+    }
+  ]
+}

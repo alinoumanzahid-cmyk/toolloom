@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ürün fiyatını, aldığınız kargo ücretini ve alıcının ödediği satış vergisini girin.",
+    "Ürünün size maliyetini ve ödediğiniz kargo ücretini girin.",
+    "Ücret oranlarını kontrol edin ve kategorinize göre düzenleyin.",
+    "Toplam ücretleri, kârı ve marjı okuyun."
+  ],
+  "benefits": [
+    "Yüksek tutarlı kademesiyle nihai değer ücreti.",
+    "Küçük ve büyük siparişler için sipariş başına ücret.",
+    "İsteğe bağlı Promoted Listings ücreti.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "5,00 kargolu 40,00’lık bir ürün: ücretleri ve kârı görün.",
+    "Alıcı satış vergisinin ücret tabanını nasıl artırdığını görmek için ekleyin."
+  ],
+  "faq": [
+    {
+      "q": "Nihai değer ücreti nasıl hesaplanır?",
+      "a": "Kargo ve satış vergisi dahil alıcının toplamının yüzdesi olarak, artı sipariş başına bir ücretle. Yüksek bir eşiğin üzerindeki kısma daha düşük bir yüzde uygulanır."
+    },
+    {
+      "q": "Ücret oranları güncel mi?",
+      "a": "Başlangıç değerleri, ABD’li satıcılar için pazaryerinin kendi sayfalarına karşı Aralık 2026’da kontrol edildi. Ücretler değişir; ülkeye, kategoriye ve hesaba göre farklılık gösterir. Bu yüzden güncel oranlarınızı kontrol edip alanları düzenleyin. Her oran değiştirilebilir."
+    },
+    {
+      "q": "Kategori oranları neden farklı?",
+      "a": "eBay bazı kategoriler ve Store aboneleri için farklı yüzdeler uygular. Kendinizinkini bulup yüzdeyi düzenleyin."
+    },
+    {
+      "q": "Reklam ücreti nasıl hesaplanır?",
+      "a": "Ürün fiyatının yüzdesi olarak, bu bir yaklaşıklıktır. İlanı öne çıkarmıyorsanız 0’da bırakın."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

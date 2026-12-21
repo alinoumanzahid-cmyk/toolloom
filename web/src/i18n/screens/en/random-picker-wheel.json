@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "Random picker wheel",
+    "aria.wheel": "Wheel with {n} entries",
+    "empty": "Add at least two entries to see the wheel.",
+    "entries.label": "Entries",
+    "entries.hint": "one per line, up to {max}",
+    "spin": "Spin the wheel",
+    "spinning": "Spinning…",
+    "winner": "Winner:",
+    "removeFromList": "Remove from the list"
+  }
+}

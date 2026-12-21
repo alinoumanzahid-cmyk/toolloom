@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Escribe tus costos fijos del periodo.",
+    "Escribe tu precio de venta y el costo variable por unidad.",
+    "Si quieres, escribe la ganancia que buscas.",
+    "Lee las unidades y las ventas que necesitas."
+  ],
+  "benefits": [
+    "Unidades y ventas del punto de equilibrio en un solo paso.",
+    "Meta de ganancia opcional.",
+    "Muestra la contribución por unidad y el margen.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "5,000 de costos fijos, precio de 50, costo variable de 30: 250 unidades para llegar al equilibrio.",
+    "Añade una meta de ganancia de 2,000 para ver las unidades necesarias."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué son los costos fijos y variables?",
+      "a": "Los costos fijos son los mismos sin importar cuánto vendas, como el alquiler. Los costos variables suben con cada unidad, como los materiales y el envío."
+    },
+    {
+      "q": "¿Qué es la contribución por unidad?",
+      "a": "El precio de venta menos el costo variable. Cada venta aporta esa cantidad para cubrir tus costos fijos."
+    },
+    {
+      "q": "¿Por qué redondea hacia arriba?",
+      "a": "No puedes vender una parte de una unidad, así que la respuesta es el primer número entero de unidades igual o superior al punto de equilibrio."
+    },
+    {
+      "q": "¿Y si el precio es menor que el costo variable?",
+      "a": "Cada venta pierde dinero, así que nunca llegarás al equilibrio. La herramienta te indica que subas el precio o recortes costos."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

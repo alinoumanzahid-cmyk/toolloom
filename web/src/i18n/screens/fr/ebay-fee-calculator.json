@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Vos résultats",
+    "empty": "Remplissez les champs indiqués dans le formulaire pour voir vos résultats.",
+    "na": "n/d",
+    "error.number": "{label} : saisissez un nombre.",
+    "error.negative": "{label} ne peut pas être négatif.",
+    "error.max": "{label} ne peut pas dépasser {max}.",
+    "note": "Les valeurs par défaut correspondent au taux standard d'eBay aux États-Unis pour la plupart des catégories, tel que publié en décembre 2026. Les taux varient selon la catégorie et l'abonnement Boutique : consultez la page des frais d'eBay et modifiez les champs. Les frais de publicité sont calculés sur le prix de l'article.",
+    "group.sale": "Votre vente",
+    "group.rates": "Taux de frais eBay",
+    "field.price": "Prix de l'article",
+    "field.shipCharged": "Livraison facturée à l'acheteur",
+    "field.taxPct": "Taxe de vente de l'acheteur (%)",
+    "field.taxPct.hint": "eBay prélève ses frais sur le total taxes comprises",
+    "field.itemCost": "Ce que l'article vous a coûté",
+    "field.shipCost": "Livraison que vous payez",
+    "field.fvfPct": "Frais sur la valeur finale (%)",
+    "field.tierAbove": "Le taux réduit s'applique au-dessus de ce total",
+    "field.tierPct": "Taux au-dessus de ce seuil (%)",
+    "field.perOrderLow": "Frais par commande, jusqu'à 10",
+    "field.perOrderHigh": "Frais par commande, au-delà de 10",
+    "field.adPct": "Taux de publicité Promoted Listings (%)",
+    "row.buyerTotal": "Total de l'acheteur (base des frais)",
+    "row.finalValue": "Frais sur la valeur finale",
+    "row.perOrder": "Frais par commande",
+    "row.ads": "Frais de publicité",
+    "row.fees": "Total des frais eBay",
+    "row.profit": "Votre bénéfice",
+    "row.margin": "Marge bénéficiaire"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Sonuçlarınız",
+    "empty": "Sonuçları görmek için formdaki işaretli alanları doldurun.",
+    "na": "yok",
+    "error.number": "{label}: bir sayı girin.",
+    "error.negative": "{label} negatif olamaz.",
+    "error.max": "{label} en fazla {max} olabilir.",
+    "group.order": "Bir sipariş",
+    "field.price": "Satış fiyatı (müşterinin ödediği)",
+    "field.productCost": "Ürün maliyeti",
+    "field.shipCost": "Ödediğiniz kargo ve ambalaj",
+    "field.feePct": "Ödeme veya pazaryeri ücreti (%)",
+    "field.feeFixed": "Sipariş başına sabit ücret",
+    "field.otherCost": "Sipariş başına diğer maliyetler",
+    "field.targetProfitPct": "Reklamdan sonra istediğiniz kâr (%)",
+    "field.targetProfitPct.hint": "isteğe bağlı",
+    "error.impossible": "Bu ürün reklamdan önce sipariş başına {amount} kazandırıyor, bu yüzden reklamlar hiçbir zaman başabaş noktasına ulaşamaz. Fiyatı artırın veya maliyetleri düşürün.",
+    "error.targetTooHigh": "İstediğiniz kâr, reklamdan önceki marjdan yüksek, bu yüzden hiçbir reklam harcaması buna ulaşamaz.",
+    "row.profitBeforeAds": "Reklamdan önce sipariş başına kâr",
+    "row.margin": "Reklamdan önceki marj",
+    "row.breakEvenRoas": "Başabaş ROAS",
+    "row.breakEvenCpa": "Başabaş sipariş maliyeti",
+    "row.targetRoas": "%{pct} kâr için gereken ROAS",
+    "row.targetCpa": "Bu kâr için en yüksek sipariş maliyeti"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "फ़ैंसी टेक्स्ट जनरेटर",
+    "fancy.yourText": "आपका टेक्स्ट",
+    "fancy.style.bold": "बोल्ड",
+    "fancy.style.italic": "इटैलिक",
+    "fancy.style.bold-italic": "बोल्ड इटैलिक",
+    "fancy.style.script": "स्क्रिप्ट",
+    "fancy.style.bold-script": "बोल्ड स्क्रिप्ट",
+    "fancy.style.fraktur": "फ़्रैक्टूर",
+    "fancy.style.bold-fraktur": "बोल्ड फ़्रैक्टूर",
+    "fancy.style.double-struck": "डबल-स्ट्रक",
+    "fancy.style.sans": "सैन्स-सेरिफ़",
+    "fancy.style.sans-bold": "सैन्स-सेरिफ़ बोल्ड",
+    "fancy.style.sans-italic": "सैन्स-सेरिफ़ इटैलिक",
+    "fancy.style.monospace": "मोनोस्पेस",
+    "fancy.style.circled": "गोले में",
+    "fancy.style.squared": "चौकोर में",
+    "fancy.style.small-caps": "स्मॉल कैप्स",
+    "fancy.style.upside-down": "उलटा",
+    "fancy.style.strike": "कटा हुआ",
+    "fancy.style.underline": "रेखांकित",
+    "fancy.style.wide": "चौड़ा",
+    "fancy.note": "ये फ़ॉन्ट नहीं, खास Unicode अक्षर हैं, इसलिए इन्हें लगभग कहीं भी पेस्ट किया जा सकता है। स्क्रीन रीडर इन्हें ठीक से नहीं पढ़ पाते और कुछ ऐप में इनमें से कुछ खाली डिब्बों की तरह दिखते हैं। इन्हें मज़े के लिए इस्तेमाल करें, ज़रूरी जानकारी के लिए नहीं।"
+  }
+}

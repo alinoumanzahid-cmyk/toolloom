@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Comparador de textos",
+    "original": "Texto original",
+    "new": "Texto nuevo",
+    "options": "Opciones",
+    "ignoreCase": "Ignorar mayúsculas y minúsculas",
+    "ignoreSpace": "Ignorar espacios de más",
+    "error.tooManyLines": "Cada texto puede tener hasta {max} líneas.",
+    "summary": "{added} añadidas, {removed} eliminadas, {same} sin cambios.",
+    "summarySame": "{added} añadidas, {removed} eliminadas, {same} sin cambios. Los textos son iguales.",
+    "differences": "Diferencias"
+  }
+}

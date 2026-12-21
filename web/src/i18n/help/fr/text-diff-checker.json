@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez le texte d'origine à gauche et le nouveau texte à droite.",
+    "Choisissez d'ignorer ou non les majuscules ou les espaces en trop.",
+    "Lisez le résultat : les lignes rouges ont été supprimées, les vertes ont été ajoutées.",
+    "Consultez les totaux au-dessus du résultat."
+  ],
+  "benefits": [
+    "Montre les lignes ajoutées, supprimées et inchangées.",
+    "Met en évidence les mots modifiés à l'intérieur d'une ligne.",
+    "Peut ignorer la casse et les espaces.",
+    "Privé : vos textes ne quittent jamais votre navigateur."
+  ],
+  "examples": [
+    "Comparez deux versions d'un paragraphe de contrat pour repérer les modifications.",
+    "Voyez ce qui a changé entre deux copies d'un fichier de configuration."
+  ],
+  "faq": [
+    {
+      "q": "Comment la comparaison fonctionne-t-elle ?",
+      "a": "Ligne par ligne, en cherchant le plus grand ensemble de lignes identiques pour afficher aussi peu de lignes modifiées que possible."
+    },
+    {
+      "q": "Que signifient les couleurs ?",
+      "a": "Le rouge avec un signe moins était dans l'original mais pas dans le nouveau texte. Le vert avec un signe plus est nouveau. Les lignes grises sont identiques."
+    },
+    {
+      "q": "Y a-t-il une limite de taille ?",
+      "a": "Chaque texte peut avoir jusqu'à 3,000 lignes."
+    },
+    {
+      "q": "Peut-il ignorer les petites différences ?",
+      "a": "Oui. Ignorer les majuscules et Ignorer les espaces en trop font que des lignes qui ne diffèrent que par cela comptent comme identiques."
+    },
+    {
+      "q": "Mon texte est-il envoyé ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

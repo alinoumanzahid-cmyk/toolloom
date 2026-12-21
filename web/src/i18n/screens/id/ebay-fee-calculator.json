@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Hasil Anda",
+    "empty": "Isi kolom yang ditandai pada formulir untuk melihat hasilnya.",
+    "na": "n/a",
+    "error.number": "{label}: masukkan angka.",
+    "error.negative": "{label} tidak boleh negatif.",
+    "error.max": "{label} tidak boleh lebih dari {max}.",
+    "note": "Nilai awalnya adalah tarif standar eBay AS untuk sebagian besar kategori seperti yang dicantumkan pada Desember 2026. Tarif berbeda menurut kategori dan langganan Store, jadi cek halaman biaya eBay lalu ubah kolomnya. Biaya iklan dihitung dari harga barang.",
+    "group.sale": "Penjualan Anda",
+    "group.rates": "Tarif biaya eBay",
+    "field.price": "Harga barang",
+    "field.shipCharged": "Ongkos kirim yang Anda tagihkan ke pembeli",
+    "field.taxPct": "Pajak penjualan pembeli (%)",
+    "field.taxPct.hint": "eBay mengenakan biayanya pada total termasuk pajak",
+    "field.itemCost": "Modal barang Anda",
+    "field.shipCost": "Ongkos kirim yang Anda bayar",
+    "field.fvfPct": "Biaya nilai akhir (%)",
+    "field.tierAbove": "Tarif lebih rendah berlaku di atas total ini",
+    "field.tierPct": "Tarif di atas batas itu (%)",
+    "field.perOrderLow": "Biaya per pesanan, pesanan hingga 10",
+    "field.perOrderHigh": "Biaya per pesanan, pesanan di atas 10",
+    "field.adPct": "Tarif iklan Promoted Listings (%)",
+    "row.buyerTotal": "Total pembeli (dasar biaya)",
+    "row.finalValue": "Biaya nilai akhir",
+    "row.perOrder": "Biaya per pesanan",
+    "row.ads": "Biaya iklan",
+    "row.fees": "Total biaya eBay",
+    "row.profit": "Laba Anda",
+    "row.margin": "Margin laba"
+  }
+}

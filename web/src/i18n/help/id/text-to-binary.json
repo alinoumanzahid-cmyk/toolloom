@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih Teks ke kode atau Kode ke teks.",
+    "Pilih basisnya: biner, heksa, desimal, atau oktal.",
+    "Ketik atau tempel teks atau kode Anda. Hasil diperbarui saat Anda mengetik.",
+    "Tekan Salin untuk memakai hasilnya."
+  ],
+  "benefits": [
+    "Empat basis dalam satu alat.",
+    "Bisa untuk huruf beraksen, alfabet lain, dan emoji, memakai UTF-8.",
+    "Mengurai kode dengan atau tanpa spasi.",
+    "Gratis dan privat."
+  ],
+  "examples": [
+    "Hi dalam biner adalah 01001000 01101001.",
+    "Hi dalam heksa adalah 48 69, dan dalam desimal 72 105.",
+    "Huruf é adalah dua byte di UTF-8: C3 A9 dalam heksa."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana teks diubah menjadi biner?",
+      "a": "Setiap karakter diubah menjadi satu byte atau lebih memakai UTF-8, dan setiap byte ditulis sebagai delapan digit biner."
+    },
+    {
+      "q": "Mengapa satu karakter kadang menghasilkan beberapa kode?",
+      "a": "Di UTF-8, huruf Latin biasa memakai satu byte, tetapi huruf beraksen, alfabet lain, dan emoji memakai dua sampai empat byte."
+    },
+    {
+      "q": "Bisakah saya menempel biner tanpa spasi?",
+      "a": "Bisa. Biner dan heksa tanpa spasi otomatis dipotong menjadi byte utuh, selama panjangnya kelipatan 8 atau 2 digit."
+    },
+    {
+      "q": "Mengapa muncul pesan kesalahan saat mengurai?",
+      "a": "Kode mungkin memuat digit yang bukan bagian dari basis yang dipilih, nilai lebih besar dari 255, atau byte yang bukan teks yang valid. Periksa basis yang Anda pilih."
+    }
+  ]
+}

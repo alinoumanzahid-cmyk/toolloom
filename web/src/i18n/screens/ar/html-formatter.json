@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "المدخلات",
+    "result": "النتيجة",
+    "resultPlaceholder": "تظهر النتيجة هنا.",
+    "common.copy": "نسخ",
+    "common.copied": "تم النسخ",
+    "common.clear": "مسح",
+    "htmlFormatter.label": "منسّق HTML",
+    "htmlFormatter.placeholder": "الصق كود HTML هنا…",
+    "indent": "المسافة البادئة",
+    "indent.2": "مسافتان",
+    "indent.4": "4 مسافات",
+    "indent.tab": "Tab"
+  }
+}

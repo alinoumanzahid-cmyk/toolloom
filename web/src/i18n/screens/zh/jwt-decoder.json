@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "JWT 解码器",
+    "pasteLabel": "粘贴 JWT",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "此令牌没有过期时间。",
+    "state.valid": "此令牌尚未过期。",
+    "state.expired": "此令牌已过期。",
+    "state.not-yet": "此令牌尚未生效。",
+    "signature.pre": "此处",
+    "signature.bold": "不会校验签名",
+    "signature.post": "，所以不要把解码出的令牌当作发送者身份的证明。",
+    "header": "Header（头部）",
+    "payload": "Payload（载荷）",
+    "signature": "Signature（签名）",
+    "empty": "（空）",
+    "time.iat": "签发时间",
+    "time.nbf": "生效时间",
+    "time.exp": "过期时间",
+    "error.empty": "请粘贴令牌进行解码。",
+    "error.parts": "JWT 由三部分组成，以点号分隔。这段文字不符合。",
+    "error.notObject.header": "头部不是 JSON 对象。",
+    "error.notObject.payload": "载荷不是 JSON 对象。",
+    "error.decode.header": "无法解码头部。请检查令牌是否完整。",
+    "error.decode.payload": "无法解码载荷。请检查令牌是否完整。",
+    "privacy": "解码在你的浏览器中完成，令牌不会被发送到任何地方。"
+  }
+}

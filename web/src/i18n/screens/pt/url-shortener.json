@@ -1,0 +1,28 @@
+{
+ "strings": {
+  "ariaLabel": "Encurtador de URL",
+  "linkLabel": "Link para encurtar",
+  "linkPlaceholder": "https://exemplo.com/uma/pagina/bem/longa",
+  "shortening": "Encurtando…",
+  "shorten": "Encurtar link",
+  "privacyNote": "Diferente das nossas outras ferramentas, esta guarda seu link no nosso servidor para que o link curto funcione. Não encurte links que contenham informações privadas. Leia a política de privacidade para saber mais.",
+  "yourShortLink": "Seu link curto:",
+  "goesTo": "Leva para {target}",
+  "copyShort": "Copiar link curto",
+  "reportTitle": "Denunciar um link",
+  "reportIntro": "Encontrou um link curto usado para spam, golpes, malware ou algo ilegal? Denuncie aqui. Um link denunciado por três pessoas diferentes é desativado.",
+  "reportLinkLabel": "Link curto a denunciar",
+  "reportLinkPlaceholder": "https://…/s/abc2345",
+  "reasonLabel": "Motivo",
+  "reason.spam": "Spam",
+  "reason.phishing": "Golpe ou phishing",
+  "reason.malware": "Malware",
+  "reason.illegal": "Conteúdo ilegal",
+  "reason.else": "Outro motivo",
+  "sendReport": "Enviar denúncia",
+  "error.network": "Não foi possível acessar o serviço. Verifique sua conexão e tente de novo.",
+  "error.generic": "Algo deu errado.",
+  "report.disabled": "Obrigado. Este link foi desativado.",
+  "report.received": "Obrigado. Sua denúncia foi recebida."
+ }
+}

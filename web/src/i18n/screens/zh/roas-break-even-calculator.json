@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "计算结果",
+    "empty": "请填写表单中标出的项目，即可查看结果。",
+    "na": "不适用",
+    "error.number": "{label}：请输入数字。",
+    "error.negative": "{label}不能为负数。",
+    "error.max": "{label}不能超过 {max}。",
+    "group.order": "一笔订单",
+    "field.price": "售价（顾客支付的金额）",
+    "field.productCost": "商品成本",
+    "field.shipCost": "你支付的运费和包装费",
+    "field.feePct": "支付或平台手续费（%）",
+    "field.feeFixed": "每笔订单的固定费用",
+    "field.otherCost": "每笔订单的其他成本",
+    "field.targetProfitPct": "扣除广告后期望的利润（%）",
+    "field.targetProfitPct.hint": "选填",
+    "error.impossible": "此商品在投放广告前每笔订单只赚 {amount}，所以广告永远无法保本。请提高售价或降低成本。",
+    "error.targetTooHigh": "你期望的利润高于投放广告前的利润率，所以任何广告花费都无法达到。",
+    "row.profitBeforeAds": "投放广告前每笔订单利润",
+    "row.margin": "投放广告前利润率",
+    "row.breakEvenRoas": "保本 ROAS",
+    "row.breakEvenCpa": "保本单笔订单成本",
+    "row.targetRoas": "达到 {pct}% 利润所需的 ROAS",
+    "row.targetCpa": "该利润下的最高单笔订单成本"
+  }
+}

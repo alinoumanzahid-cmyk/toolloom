@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Untuk mengonversi, masukkan ukuran lalu pilih satuan yang Anda punya dan satuan yang Anda inginkan.",
+    "Untuk merencanakan penyimpanan, masukkan kapasitas drive, ponsel, atau kartu.",
+    "Masukkan ukuran umum satu file, misalnya 5 MB untuk sebuah foto.",
+    "Lihat berapa banyak file yang muat."
+  ],
+  "benefits": [
+    "Mendukung satuan desimal (GB, dipakai pembuat drive) dan satuan biner (GiB, dipakai banyak sistem operasi).",
+    "Menjelaskan mengapa drive 512 GB tampak sekitar 477 GiB di beberapa komputer.",
+    "Menghitung berapa banyak foto, lagu, atau video yang muat sebelum Anda membeli kartu atau drive.",
+    "Privat dan instan: tidak ada yang keluar dari browser Anda."
+  ],
+  "examples": [
+    "512 GB sama dengan 476,837 GiB, itulah sebabnya drive baru tampak lebih kecil dari yang diiklankan.",
+    "Kartu 64 GB memuat 12.800 foto masing-masing 5 MB."
+  ],
+  "faq": [
+    {
+      "q": "Apa bedanya GB dan GiB?",
+      "a": "Satu gigabyte (GB) adalah 1.000.000.000 byte. Satu gibibyte (GiB) adalah 1.073.741.824 byte. Pembuat drive memakai GB, sedangkan beberapa sistem operasi menampilkan GiB tetapi menamainya GB, sehingga drive tampak lebih kecil."
+    },
+    {
+      "q": "Mengapa drive baru saya menampilkan ruang lebih kecil dari yang diiklankan?",
+      "a": "Pembuat menghitung 1 GB sebagai 1.000.000.000 byte, sedangkan komputer Anda mungkin menghitung dalam kelipatan 1.024. Drive 512 GB yang diiklankan tampak sekitar 477 GiB. Pemformatan memakai sedikit ruang tambahan."
+    },
+    {
+      "q": "Berapa banyak foto yang muat di kartu 64 GB?",
+      "a": "Tergantung ukuran foto. Dengan 5 MB per foto, kartu 64 GB memuat sekitar 12.800 foto. Pakai kalkulator kedua untuk mencoba ukuran file Anda sendiri."
+    },
+    {
+      "q": "Apakah 1 KB itu 1.000 atau 1.024 byte?",
+      "a": "Keduanya dipakai. Secara tepat, KB berarti 1.000 byte dan KiB berarti 1.024 byte. Kalkulator ini memungkinkan Anda memilih salah satunya."
+    },
+    {
+      "q": "Apakah jumlah file memperhitungkan ruang untuk sistem?",
+      "a": "Tidak. Alat ini memakai seluruh kapasitas yang Anda masukkan. Sisakan ruang kosong untuk sistem dan keperluan mendatang."
+    },
+    {
+      "q": "Apakah data saya disimpan?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

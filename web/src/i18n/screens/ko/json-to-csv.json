@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaJsonToCsv": "JSON을 CSV로 변환",
+    "yourJson": "JSON 입력",
+    "csv": "CSV",
+    "separator": "구분자",
+    "delim.comma": "쉼표",
+    "delim.semicolon": "세미콜론",
+    "delim.tab": "탭",
+    "delim.pipe": "파이프",
+    "rowsConverted.other": "{n}개 행을 변환했습니다.",
+    "downloadCsv": ".csv 다운로드",
+    "resultPlaceholder": "결과가 여기에 표시됩니다.",
+    "pastePlaceholder": "여기에 붙여넣으세요…"
+  }
+}

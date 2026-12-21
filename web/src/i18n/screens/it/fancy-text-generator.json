@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "Generatore di testo elegante",
+    "fancy.yourText": "Il tuo testo",
+    "fancy.style.bold": "Grassetto",
+    "fancy.style.italic": "Corsivo",
+    "fancy.style.bold-italic": "Grassetto corsivo",
+    "fancy.style.script": "Calligrafico",
+    "fancy.style.bold-script": "Calligrafico grassetto",
+    "fancy.style.fraktur": "Fraktur",
+    "fancy.style.bold-fraktur": "Fraktur grassetto",
+    "fancy.style.double-struck": "Doppio tratto",
+    "fancy.style.sans": "Senza grazie",
+    "fancy.style.sans-bold": "Senza grazie grassetto",
+    "fancy.style.sans-italic": "Senza grazie corsivo",
+    "fancy.style.monospace": "Monospazio",
+    "fancy.style.circled": "Cerchiato",
+    "fancy.style.squared": "Quadrato",
+    "fancy.style.small-caps": "Maiuscoletto",
+    "fancy.style.upside-down": "Capovolto",
+    "fancy.style.strike": "Barrato",
+    "fancy.style.underline": "Sottolineato",
+    "fancy.style.wide": "Largo",
+    "fancy.note": "Sono caratteri Unicode speciali, non font, quindi si possono incollare quasi ovunque. I lettori di schermo potrebbero leggerli male e alcune app mostrano dei riquadri vuoti per alcuni di essi. Usali per divertimento, non per informazioni importanti."
+  }
+}

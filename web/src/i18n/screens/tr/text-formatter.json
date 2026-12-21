@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "Metin biçimlendirici",
+    "label.input": "Metniniz",
+    "label.result": "Sonuç",
+    "placeholder.input": "Metninizi buraya yapıştırın…",
+    "placeholder.result": "Temizlenen metin burada görünür.",
+    "legend": "Temizleme adımları",
+    "step.trimLines": "Her satırın başındaki ve sonundaki boşlukları sil",
+    "step.collapseSpaces": "Yinelenen boşlukları ve sekmeleri tek boşlukla değiştir",
+    "step.removeEmptyLines": "Boş satırları kaldır",
+    "step.removeDuplicates": "Yinelenen satırları kaldır",
+    "step.sortLines": "Satırları A’dan Z’ye sırala",
+    "step.joinLines": "Tüm satırları tek paragrafta birleştir"
+  }
+}

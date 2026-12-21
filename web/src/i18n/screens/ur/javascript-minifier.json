@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "JavaScript منیفائر",
+    "jsMinifier.yourJs": "آپ کا JavaScript",
+    "jsMinifier.placeholder": "JavaScript یہاں پیسٹ کریں…",
+    "options": "آپشنز",
+    "jsMinifier.rename": "فنکشنز کے اندر ویری ایبل اور فنکشن کے نام چھوٹے کریں",
+    "jsMinifier.module": "میرا کوڈ ES ماڈیول ہے (اوپری سطح کے نام بھی چھوٹے ہوں گے)",
+    "jsMinifier.minify": "منیفائی کریں",
+    "jsMinifier.minifying": "منیفائی ہو رہا ہے…",
+    "jsMinifier.lineColumn": "لائن {line}، کالم {column}: ",
+    "jsMinifier.line": "لائن {line}: ",
+    "result": "نتیجہ",
+    "jsMinifier.outPlaceholder": "منیفائی شدہ کوڈ یہاں نظر آئے گا۔",
+    "saved": "{before} → {after}۔ {saved} ({percent}%) کی بچت۔",
+    "common.copy": "کاپی",
+    "common.copied": "کاپی ہو گیا",
+    "common.clear": "صاف کریں"
+  }
+}

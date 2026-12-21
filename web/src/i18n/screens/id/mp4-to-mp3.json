@@ -1,0 +1,12 @@
+{
+  "strings": {
+    "ariaLabel": "Konverter MP4 ke MP3",
+    "quality": "Kualitas MP3",
+    "q128": "Standar, 128 kbps (terkecil)",
+    "q192": "Bagus, 192 kbps",
+    "q256": "Tinggi, 256 kbps",
+    "q320": "Terbaik, 320 kbps (terbesar)",
+    "extract": "Ekstrak MP3",
+    "privacy": "Video Anda tetap ada di perangkat Anda. Alat ini mengunduh sekitar 30 MB saat pertama kali dipakai. Alat ini memakai FFmpeg (lihat Open source)."
+  }
+}

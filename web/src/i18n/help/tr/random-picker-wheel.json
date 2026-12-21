@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Girişlerinizi her satıra bir tane gelecek şekilde yazın veya yapıştırın.",
+    "Çarkı Çevir’e basın ve durmasını bekleyin.",
+    "Kazanan çarkın altında görünür.",
+    "Kazananı çıkarmak için Listeden Çıkar’a basın, sonra ikinci kişiyi seçmek için yeniden çevirin."
+  ],
+  "benefits": [
+    "Kazanan, tarayıcınızın güvenli rastgele sayı üreticisiyle seçilir, böylece her girişin şansı eşittir.",
+    "İsimler, ödüller, görevler, öğle yemeği fikirleri ve başka her şey için çalışır.",
+    "100 girişe kadar, telefonlarda da çalışır.",
+    "Listeniz hiçbir yerde saklanmaz veya gönderilmez."
+  ],
+  "examples": [
+    "Bir sınıf listesini yapıştırın ve sıradaki cevap verecek kişiyi çarkla seçin.",
+    "Akşam yemeğine karar vermek için pizza, suşi ve tako arasında çevirin.",
+    "Bir çekilişin kazananını seçin, çıkarın ve ikinci ve üçüncü ödül için yeniden çevirin."
+  ],
+  "faq": [
+    {
+      "q": "Çark gerçekten rastgele mi?",
+      "a": "Evet. Sonuç önce tarayıcınızın yerleşik güvenli rastgele sayı üreticisiyle, taraflı olmadan seçilir, sonra çark o sonuca denk gelecek şekilde döndürülür."
+    },
+    {
+      "q": "Kaç giriş ekleyebilirim?",
+      "a": "100’e kadar. İlk 100 satırdan sonrası yok sayılır."
+    },
+    {
+      "q": "Bazı girişlerin şansını artırabilir miyim?",
+      "a": "Doğrudan değil, çünkü her girişin şansı eşittir. Birini ağırlıklandırmak için onu birden fazla kez yazın."
+    },
+    {
+      "q": "Birkaç kazanan seçebilir miyim?",
+      "a": "Evet. Her çevirmeden sonra Listeden Çıkar’a basın ve yeniden çevirin."
+    },
+    {
+      "q": "Listem kaydediliyor mu?",
+      "a": "Hayır. Yalnızca bu sayfada bulunur ve sayfayı kapattığınızda veya yenilediğinizde kaybolur."
+    }
+  ]
+}

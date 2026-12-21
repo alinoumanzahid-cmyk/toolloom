@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan nama Anda dan detail yang ingin ditampilkan.",
+    "Pilih warna aksen dan font.",
+    "Periksa pratinjau.",
+    "Tekan Salin tanda tangan, lalu tempel di pengaturan email Anda."
+  ],
+  "benefits": [
+    "Tata letak rapi yang bekerja di sebagian besar program email.",
+    "Telepon, email, dan situs web berupa tautan yang bisa diklik.",
+    "Pilih warna dan font Anda.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Tanda tangan sederhana dengan nama, jabatan, telepon, dan situs web.",
+    "Tanda tangan hanya nama untuk email pribadi."
+  ],
+  "faq": [
+    {
+      "q": "Ke mana saya menempelkannya?",
+      "a": "Di pengaturan tanda tangan program email Anda: Gmail (Setelan, Lihat semua setelan, Tanda tangan), Outlook (Pengaturan, Tanda tangan), atau Apple Mail (Pengaturan, Tanda tangan). Tempel tanda tangan yang sudah disalin ke kotak tanda tangan."
+    },
+    {
+      "q": "Mengapa tidak ada logo atau foto?",
+      "a": "Gambar di tanda tangan harus dihosting online atau dilampirkan, dan tiap program email menanganinya dengan cara berbeda. Tambahkan logo Anda di program email setelah menempel."
+    },
+    {
+      "q": "Bagaimana jika tertempel sebagai teks biasa?",
+      "a": "Gunakan Salin kode HTML. Sebagian program menerima HTML di kotak tanda tangan, atau Anda bisa menempel ke kolom tanda tangan yang mendukungnya."
+    },
+    {
+      "q": "Apakah tampilannya sama di mana-mana?",
+      "a": "Program email berbeda-beda, jadi perbedaan kecil itu wajar. Tata letaknya memakai tabel sederhana dan gaya inline karena itu paling cocok untuk semuanya."
+    },
+    {
+      "q": "Apakah informasi saya diunggah?",
+      "a": "Tidak. Tanda tangan dibuat di browser Anda."
+    }
+  ]
+}

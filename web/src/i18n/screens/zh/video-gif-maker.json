@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "common.clear": "清除",
+    "error.unreadable": "无法读取此文件，你的浏览器可能不支持它的格式或编码。",
+    "error.convert": "无法转换这个视频。",
+    "error.or": "或",
+    "error.wrongType": "请选择 {exts} 文件。",
+    "error.tooLarge": "此文件超过 {max} MB，请换一个较小的文件。",
+    "error.length": "时长必须大于 0，且不超过 {max} 秒。",
+    "error.start": "开始时间必须大于或等于 0。",
+    "status.progress": "进度",
+    "status.working": "处理中…",
+    "status.cancel": "取消",
+    "status.done": "完成。{name}（{size}）已保存到你的下载文件夹。",
+    "gif.label": "{kind} 转 GIF 转换器",
+    "gif.start": "开始时间（秒）",
+    "gif.length": "时长（秒，最长 {max}）",
+    "gif.width": "宽度",
+    "gif.pixels": "{n} 像素",
+    "gif.fps": "每秒帧数",
+    "gif.loop": "循环播放",
+    "gif.note": "{frames} 帧，{width}×{height}。",
+    "gif.make": "生成 GIF",
+    "gif.tip": "GIF 的体积增长很快。宽度更小、每秒帧数更少、时长更短，文件就会更小。",
+    "video.title": "将 {kind} 视频拖放到这里",
+    "video.reading": "正在读取视频…",
+    "video.hint": "{kind} 文件最大 {limit} MB。不会上传任何内容。",
+    "video.button": "选择 {kind} 视频",
+    "video.label": "选择 {kind} 视频"
+  }
+}

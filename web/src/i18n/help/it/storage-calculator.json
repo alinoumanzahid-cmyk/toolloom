@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Per convertire, inserisci una dimensione e scegli l'unità che hai e quella che vuoi.",
+    "Per pianificare lo spazio, inserisci la capacità del disco, del telefono o della scheda.",
+    "Inserisci la dimensione tipica di un file, per esempio 5 MB per una foto.",
+    "Leggi quanti file ci stanno."
+  ],
+  "benefits": [
+    "Gestisce sia le unità decimali (GB, usate dai produttori di dischi) sia quelle binarie (GiB, usate da molti sistemi operativi).",
+    "Spiega perché un disco da 512 GB appare come circa 477 GiB su alcuni computer.",
+    "Calcola quante foto, canzoni o video ci stanno prima di comprare una scheda o un disco.",
+    "Privato e istantaneo: nulla lascia il tuo browser."
+  ],
+  "examples": [
+    "512 GB sono 476,837 GiB, ed è per questo che un disco nuovo sembra più piccolo di quanto dichiarato.",
+    "Una scheda da 64 GB contiene 12.800 foto da 5 MB ciascuna."
+  ],
+  "faq": [
+    {
+      "q": "Qual è la differenza tra GB e GiB?",
+      "a": "Un gigabyte (GB) è 1.000.000.000 di byte. Un gibibyte (GiB) è 1.073.741.824 byte. I produttori di dischi usano i GB, mentre alcuni sistemi operativi mostrano i GiB ma li chiamano GB, e così il disco sembra più piccolo."
+    },
+    {
+      "q": "Perché il mio disco nuovo mostra meno spazio di quello dichiarato?",
+      "a": "Il produttore conta 1 GB come 1.000.000.000 di byte, mentre il computer può contare a passi di 1.024. 512 GB dichiarati appaiono come circa 477 GiB. La formattazione ne usa ancora un po'."
+    },
+    {
+      "q": "Quante foto ci stanno su una scheda da 64 GB?",
+      "a": "Dipende dalla dimensione delle foto. A 5 MB ciascuna, una scheda da 64 GB ne contiene circa 12.800. Usa il secondo calcolatore per provare la dimensione dei tuoi file."
+    },
+    {
+      "q": "1 KB sono 1.000 o 1.024 byte?",
+      "a": "Si usano entrambi. A rigore, KB significa 1.000 byte e KiB significa 1.024 byte. Questo calcolatore ti permette di scegliere l'uno o l'altro."
+    },
+    {
+      "q": "Il conteggio dei file tiene conto dello spazio per il sistema?",
+      "a": "No. Usa l'intera capacità che inserisci. Lascia un po' di spazio libero per il sistema e per gli usi futuri."
+    },
+    {
+      "q": "I miei dati vengono salvati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

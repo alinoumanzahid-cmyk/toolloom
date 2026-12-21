@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "ariaLabel": "Signer un PDF",
+    "error.previewFailed": "L'aperçu a échoué.",
+    "error.pageNotShown": "Cette page n'a pas pu être affichée.",
+    "error.signFailed": "La signature n'a pas pu être ajoutée.",
+    "result.signed": "Signé. Le PDF signé a été enregistré dans vos téléchargements.",
+    "pages.one": "{n} page",
+    "pages.other": "{n} pages",
+    "step1": "1. Créez votre signature",
+    "typeGroup": "Type de signature",
+    "drawIt": "La dessiner",
+    "typeIt": "La saisir",
+    "drawAria": "Dessinez votre signature ici",
+    "yourName": "Votre nom",
+    "yourSignature": "Votre signature :",
+    "yourSignatureAlt": "Votre signature",
+    "step2": "2. Placez-la sur la page",
+    "page": "Page",
+    "pageRange": "1 à {pages}",
+    "sizeLabel": "Taille de la signature ({percent}% de la largeur de la page)",
+    "rotated": "Cette page est pivotée. Remettez-la à l'endroit avec l'outil de rotation de PDF, puis revenez ici.",
+    "placeAria": "Cliquez à l'endroit où placer la signature",
+    "hint.move": "Cliquez à nouveau pour la déplacer.",
+    "hint.place": "Cliquez sur la page à l'endroit où placer la signature.",
+    "hint.make": "Créez d'abord votre signature.",
+    "working": "En cours…",
+    "signDownload": "Signer et télécharger",
+    "chooseAnother": "Choisir un autre PDF",
+    "disclaimer": "Cela ajoute une image de votre signature au PDF. Ce n'est pas une signature numérique certifiée."
+  }
+}

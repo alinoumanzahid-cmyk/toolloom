@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il tuo HTML nella casella.",
+    "Scegli 2 spazi, 4 spazi o una tabulazione per i rientri.",
+    "Leggi il risultato.",
+    "Premi Copia."
+  ],
+  "benefits": [
+    "Rientri puliti e coerenti.",
+    "Testo e tag inline come b e a restano insieme sulla stessa riga.",
+    "Il contenuto di pre, textarea, script e style resta protetto.",
+    "Privato: il tuo codice non lascia mai il browser."
+  ],
+  "examples": [
+    "Riordina l'HTML copiato dal sorgente di una pagina o da un modello di email.",
+    "Rendi leggibile un frammento minificato prima di modificarlo."
+  ],
+  "faq": [
+    {
+      "q": "La formattazione cambia l'aspetto della pagina?",
+      "a": "È pensata per non farlo. Gli spazi tra le parole vengono ridotti come fa un browser, e il testo dentro pre e textarea non viene toccato."
+    },
+    {
+      "q": "E se l'HTML è errato?",
+      "a": "Fa del suo meglio. I tag non chiusi restano come sono, e un tag di chiusura senza apertura viene tenuto su una riga a parte. Non corregge né convalida il tuo HTML."
+    },
+    {
+      "q": "Formatta anche il contenuto di script e style?",
+      "a": "Lo reindenta ma non cambia il codice in sé."
+    },
+    {
+      "q": "Può minificare l'HTML?",
+      "a": "Non ancora. Per gli stili usa il Minificatore CSS."
+    },
+    {
+      "q": "Il mio codice viene caricato?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

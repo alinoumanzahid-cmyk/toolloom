@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "آپ کا ان پٹ",
+    "result": "نتیجہ",
+    "resultPlaceholder": "نتیجہ یہاں نظر آئے گا۔",
+    "common.copy": "کاپی",
+    "common.copied": "کاپی ہو گیا",
+    "common.clear": "صاف کریں",
+    "htmlFormatter.label": "HTML فارمیٹر",
+    "htmlFormatter.placeholder": "HTML یہاں پیسٹ کریں…",
+    "indent": "انڈینٹ",
+    "indent.2": "2 اسپیس",
+    "indent.4": "4 اسپیس",
+    "indent.tab": "ٹیب"
+  }
+}

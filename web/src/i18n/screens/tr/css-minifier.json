@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "Girdiniz",
+    "result": "Sonuç",
+    "resultPlaceholder": "Sonuç burada görünür.",
+    "common.copy": "Kopyala",
+    "common.copied": "Kopyalandı",
+    "common.clear": "Temizle",
+    "cssMinifier.label": "CSS küçültücü",
+    "cssMinifier.placeholder": "CSS’i buraya yapıştırın…",
+    "saved": "{before} → {after}. {saved} kazanıldı (%{percent})."
+  }
+}

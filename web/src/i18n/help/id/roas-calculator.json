@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan jumlah yang Anda belanjakan untuk iklan.",
+    "Masukkan pendapatan yang dihasilkan iklan tersebut.",
+    "Jika mau, masukkan margin keuntungan Anda sebelum biaya iklan.",
+    "Lihat ROAS, ACOS, ROAS impas, dan keuntungan setelah iklan."
+  ],
+  "benefits": [
+    "Menampilkan ROAS sebagai kelipatan dan sebagai persentase.",
+    "ROAS impas menunjukkan ROAS terendah yang masih menutup biaya iklan Anda.",
+    "Cocok untuk Meta, Google, TikTok, Amazon, dan platform iklan lainnya.",
+    "Privat: angka Anda tetap di browser."
+  ],
+  "examples": [
+    "Belanja iklan 1.000 dan pendapatan 4.000 berarti ROAS 4,00, atau 400%.",
+    "Dengan margin 40%, ROAS impas adalah 2,50, jadi belanja 2.000 untuk pendapatan 5.000 menghasilkan keuntungan 0."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu ROAS?",
+      "a": "Return on ad spend adalah pendapatan dari iklan dibagi biaya iklan tersebut. ROAS 4 berarti setiap 1 yang dibelanjakan menghasilkan 4 pendapatan."
+    },
+    {
+      "q": "ROAS berapa yang dianggap bagus?",
+      "a": "Tergantung margin Anda. Bisnis dengan margin 50% impas di angka 2, sedangkan bisnis dengan margin 20% butuh 5. Pakai angka impas untuk menilai iklan Anda sendiri."
+    },
+    {
+      "q": "Apa bedanya ROAS dan ROI?",
+      "a": "ROAS hanya membandingkan pendapatan dengan biaya iklan. ROI melihat keuntungan setelah semua biaya, jadi ROAS yang bagus pun masih bisa merugi."
+    },
+    {
+      "q": "Apa itu ACOS?",
+      "a": "Advertising cost of sales adalah biaya iklan dibagi pendapatan. Ini kebalikan dari ROAS, ditampilkan sebagai persentase."
+    },
+    {
+      "q": "Margin berapa yang harus dimasukkan?",
+      "a": "Margin keuntungan Anda sebelum biaya iklan: pendapatan dikurangi biaya produk, ongkos kirim, dan biaya lain, sebagai persentase dari pendapatan."
+    }
+  ]
+}

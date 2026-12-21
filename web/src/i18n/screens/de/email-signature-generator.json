@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "E-Mail-Signatur-Generator",
+    "fullName": "Vollständiger Name",
+    "jobTitle": "Position",
+    "company": "Unternehmen",
+    "phone": "Telefon",
+    "email": "E-Mail",
+    "website": "Website",
+    "address": "Adresse",
+    "accentColour": "Akzentfarbe",
+    "font": "Schriftart",
+    "preview": "Vorschau",
+    "copySignature": "Signatur kopieren",
+    "copyHtml": "HTML-Code kopieren",
+    "pasteHelp": "Fügen Sie die kopierte Signatur in die Signatureinstellungen Ihres E-Mail-Programms ein. Wird sie als reiner Text eingefügt, nutzen Sie „HTML-Code kopieren“ und suchen Sie nach einer HTML-Option oder fügen Sie sie in ein Signaturfeld ein, das HTML akzeptiert.",
+    "htmlCode": "HTML-Code",
+    "error.enterName": "Geben Sie Ihren Namen ein.",
+    "error.emailInvalid": "Die E-Mail-Adresse sieht nicht richtig aus.",
+    "error.websiteInvalid": "Die Website muss eine Webadresse wie example.com oder https://example.com sein."
+  }
+}

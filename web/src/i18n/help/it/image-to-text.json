@@ -1,0 +1,46 @@
+{
+  "howTo": [
+    "Trascina un'immagine sulla pagina, oppure premi Scegli un'immagine.",
+    "Scegli la lingua del testo nell'immagine.",
+    "Premi Estrai testo e attendi la lettura. La prima volta per ogni lingua ci vuole un po' di più perché il lettore deve caricarsi.",
+    "Controlla il testo e correggi eventuali piccoli errori nella casella, poi premi Copia o scarica un file .txt."
+  ],
+  "benefits": [
+    "Privato: l'immagine viene letta sul tuo dispositivo e non viene mai caricata.",
+    "Funziona con foto di pagine, screenshot e scansioni.",
+    "Ti permette di modificare il testo prima di copiarlo o scaricarlo.",
+    "Gratis, senza registrazione e senza filigrana."
+  ],
+  "examples": [
+    "Fotografa una pagina stampata e copia il testo in un documento.",
+    "Estrai il testo da uno screenshot di un messaggio di errore o di una chat.",
+    "Trasforma lo scontrino scansionato in testo in cui puoi cercare.",
+    "Leggi la foto di un menu in spagnolo o di un cartello stradale in francese, poi copiala in un traduttore."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è l'OCR?",
+      "a": "OCR sta per riconoscimento ottico dei caratteri. È un software che legge le lettere in un'immagine e le trasforma in testo che puoi copiare e modificare."
+    },
+    {
+      "q": "La mia immagine viene caricata?",
+      "a": "No. Il lettore funziona sul tuo dispositivo e i suoi file vengono caricati da questo sito. La tua immagine non viene inviata da nessuna parte."
+    },
+    {
+      "q": "Quali lingue legge?",
+      "a": "Inglese, spagnolo, francese, tedesco, portoghese, italiano, russo, turco, arabo, urdu, hindi, cinese (semplificato), giapponese e coreano. Scegli la lingua del testo prima di iniziare, perché il lettore funziona meglio se sa cosa aspettarsi."
+    },
+    {
+      "q": "Come ottengo il risultato migliore?",
+      "a": "Usa un'immagine nitida, ben illuminata e frontale, con testo scuro su sfondo chiaro. Ritaglia tutto ciò che non è testo. Scrittura a mano, pagine curve e testo molto piccolo vengono letti con meno precisione."
+    },
+    {
+      "q": "Perché la prima volta ci vuole di più?",
+      "a": "Il lettore e i dati della tua lingua vengono caricati la prima volta: circa 7 MB per l'inglese e da 3 a 8 MB per le altre. Poi il browser li conserva, quindi le volte successive si parte più in fretta."
+    },
+    {
+      "q": "Può leggere una pagina con due lingue?",
+      "a": "Scegli la lingua principale. Le parole nell'altra lingua potrebbero uscire con errori, soprattutto se usa un alfabeto diverso."
+    }
+  ]
+}

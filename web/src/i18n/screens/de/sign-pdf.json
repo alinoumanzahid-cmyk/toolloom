@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "ariaLabel": "PDF unterschreiben",
+    "error.previewFailed": "Die Vorschau ist fehlgeschlagen.",
+    "error.pageNotShown": "Diese Seite konnte nicht angezeigt werden.",
+    "error.signFailed": "Die Unterschrift konnte nicht hinzugefügt werden.",
+    "result.signed": "Unterschrieben. Die unterschriebene PDF wurde in Ihren Downloads gespeichert.",
+    "pages.one": "{n} Seite",
+    "pages.other": "{n} Seiten",
+    "step1": "1. Unterschrift erstellen",
+    "typeGroup": "Art der Unterschrift",
+    "drawIt": "Zeichnen",
+    "typeIt": "Eintippen",
+    "drawAria": "Zeichnen Sie hier Ihre Unterschrift",
+    "yourName": "Ihr Name",
+    "yourSignature": "Ihre Unterschrift:",
+    "yourSignatureAlt": "Ihre Unterschrift",
+    "step2": "2. Auf der Seite platzieren",
+    "page": "Seite",
+    "pageRange": "1 bis {pages}",
+    "sizeLabel": "Größe der Unterschrift ({percent} % der Seitenbreite)",
+    "rotated": "Diese Seite ist gedreht. Stellen Sie sie zuerst mit dem PDF-Dreher aufrecht und kommen Sie dann zurück.",
+    "placeAria": "Klicken Sie dorthin, wo die Unterschrift hinsoll",
+    "hint.move": "Klicken Sie erneut, um sie zu verschieben.",
+    "hint.place": "Klicken Sie auf die Seite, wohin die Unterschrift soll.",
+    "hint.make": "Erstellen Sie zuerst Ihre Unterschrift.",
+    "working": "Wird bearbeitet…",
+    "signDownload": "Unterschreiben und herunterladen",
+    "chooseAnother": "Andere PDF auswählen",
+    "disclaimer": "Dadurch wird der PDF ein Bild Ihrer Unterschrift hinzugefügt. Es ist keine zertifizierte digitale Signatur."
+  }
+}

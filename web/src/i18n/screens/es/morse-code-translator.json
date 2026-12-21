@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "Traductor de código Morse",
+    "morse.direction": "Dirección",
+    "morse.textToMorse": "De texto a Morse",
+    "morse.morseToText": "De Morse a texto",
+    "morse.yourText": "Tu texto",
+    "morse.yourMorse": "Tu código Morse",
+    "morse.separate": "Separa las letras con un espacio y las palabras con / o dos espacios.",
+    "morse.skipped": "Se omitió porque el Morse no tiene código para: {chars}",
+    "morse.result": "Resultado",
+    "morse.speedBefore": "Velocidad de reproducción: ",
+    "morse.speedAfter": " palabras por minuto",
+    "morse.speed": "Velocidad",
+    "morse.stop": "Detener",
+    "morse.play": "Reproducir sonido",
+    "common.clear": "Borrar"
+  }
+}

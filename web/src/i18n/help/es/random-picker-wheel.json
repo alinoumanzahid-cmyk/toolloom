@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Escribe o pega tus opciones, una por línea.",
+    "Pulsa Girar la ruleta y espera a que se detenga.",
+    "El ganador aparece debajo de la ruleta.",
+    "Pulsa Quitar de la lista para sacar al ganador y vuelve a girar para elegir a una segunda persona."
+  ],
+  "benefits": [
+    "El ganador se elige con el generador aleatorio seguro de tu navegador, así que cada opción tiene la misma probabilidad.",
+    "Sirve para nombres, premios, tareas, ideas de almuerzo y lo que se te ocurra.",
+    "Hasta 100 opciones, y funciona en teléfonos.",
+    "Tu lista nunca se guarda ni se envía a ningún lado."
+  ],
+  "examples": [
+    "Pega la lista de un curso y gira para elegir quién responde a continuación.",
+    "Gira entre pizza, sushi y tacos para decidir la cena.",
+    "Elige al ganador de un sorteo, quítalo y vuelve a girar para el segundo y el tercer premio."
+  ],
+  "faq": [
+    {
+      "q": "¿La ruleta es realmente aleatoria?",
+      "a": "Sí. Primero se elige el resultado con el generador aleatorio seguro integrado en tu navegador, sin sesgo, y luego la ruleta gira hasta caer en él."
+    },
+    {
+      "q": "¿Cuántas opciones puedo agregar?",
+      "a": "Hasta 100. Lo que pase de las primeras 100 líneas se ignora."
+    },
+    {
+      "q": "¿Puedo hacer que algunas opciones sean más probables?",
+      "a": "No directamente, porque cada opción tiene la misma probabilidad. Para darle más peso a una, escríbela más de una vez."
+    },
+    {
+      "q": "¿Puedo elegir varios ganadores?",
+      "a": "Sí. Después de cada giro, pulsa Quitar de la lista y vuelve a girar."
+    },
+    {
+      "q": "¿Se guarda mi lista?",
+      "a": "No. Solo existe en esta página y desaparece al cerrarla o actualizarla."
+    }
+  ]
+}

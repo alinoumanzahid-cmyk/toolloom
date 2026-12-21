@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "바코드 생성기",
+    "barcodeType": "바코드 종류",
+    "textOrNumber": "텍스트 또는 숫자",
+    "forExample": "예: {example}",
+    "hint.code128": "문자, 숫자, 기호를 쓸 수 있습니다. 배송 라벨과 재고 관리에 좋습니다.",
+    "hint.ean13": "12자리 또는 13자리 숫자. 세계 대부분의 지역에서 판매되는 상품에 사용합니다.",
+    "hint.upca": "11자리 또는 12자리 숫자. 미국과 캐나다 상품에 사용합니다.",
+    "hint.code39": "영문 대문자, 숫자, - . $ / + %, 공백을 쓸 수 있습니다.",
+    "barWidthColon": "막대 너비:",
+    "barWidth": "막대 너비",
+    "heightColon": "높이:",
+    "height": "높이",
+    "showNumber": "막대 아래에 숫자 표시",
+    "encoded": "인코딩 값:",
+    "barcodeFor": "{text} 바코드",
+    "downloadPng": "PNG 다운로드",
+    "downloadSvg": "SVG 다운로드",
+    "error.ean13Digits": "EAN-13은 12자리(체크 숫자는 자동 추가) 또는 13자리가 필요합니다.",
+    "error.upcaDigits": "UPC-A는 11자리(체크 숫자는 자동 추가) 또는 12자리가 필요합니다.",
+    "error.enterText": "텍스트를 입력하세요.",
+    "error.max40": "40자 이내로 입력하세요.",
+    "error.max80": "80자 이내로 입력하세요.",
+    "error.code128Chars": "여기서 Code 128은 문자, 숫자, 키보드 기호만 지원합니다(악센트 문자와 이모지 불가).",
+    "error.checkDigit": "이 숫자의 마지막 자리는 {last}이(가) 아니라 {cd}이어야 합니다. 마지막 자리를 지우면 자동으로 추가됩니다.",
+    "error.code39Char": "Code 39에는 “{bad}”을(를) 쓸 수 없습니다. 영문 대문자, 숫자, 공백, - . $ / + %를 사용하세요."
+  }
+}

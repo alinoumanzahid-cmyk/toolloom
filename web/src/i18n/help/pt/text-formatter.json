@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Cole seu texto na caixa de entrada.",
+  "Marque as etapas de limpeza que você quer, como aparar linhas ou remover duplicatas.",
+  "O texto limpo aparece na hora na caixa de resultado.",
+  "Toque em Copiar para copiá-lo ou em Limpar para recomeçar."
+ ],
+ "benefits": [
+  "Seis limpezas comuns em um só lugar, combinadas em uma ordem sensata.",
+  "Ótimo para arrumar textos copiados de PDFs, e-mails e planilhas, e para limpar listas.",
+  "Remove linhas duplicadas e ordena listas, ignorando maiúsculas e minúsculas na ordenação.",
+  "Privado e instantâneo: seu texto nunca sai do seu navegador."
+ ],
+ "examples": [
+  "Três linhas em branco entre parágrafos viram nenhuma com Remover linhas vazias.",
+  "Uma lista com nomes repetidos é reduzida a um de cada com Remover linhas duplicadas."
+ ],
+ "faq": [
+  {
+   "q": "Em que ordem as etapas são aplicadas?",
+   "a": "Aparar linhas, juntar espaços, remover linhas vazias, remover linhas duplicadas, ordenar linhas e, por fim, unir as linhas em um parágrafo. Você pode marcar qualquer combinação."
+  },
+  {
+   "q": "O que faz Unir linhas?",
+   "a": "Une todas as linhas em um único parágrafo, separadas por espaços simples. É útil para textos copiados de um PDF com quebra de linha no fim de cada linha."
+  },
+  {
+   "q": "A ordenação diferencia maiúsculas de minúsculas?",
+   "a": "Não. As linhas são ordenadas de A a Z ignorando maiúsculas e minúsculas, e linhas iguais nessa comparação mantêm a ordem original."
+  },
+  {
+   "q": "A remoção de duplicatas diferencia maiúsculas de minúsculas?",
+   "a": "Sim. Só as linhas exatamente iguais são removidas. A primeira é mantida."
+  },
+  {
+   "q": "Ele muda as palavras em si?",
+   "a": "Não. Ele só muda espaços, quebras de linha e a ordem das linhas. Use o Conversor de maiúsculas e minúsculas para mudar as letras maiúsculas."
+  },
+  {
+   "q": "Meu texto é salvo ou enviado para algum lugar?",
+   "a": "Não. Tudo acontece no seu navegador."
+  }
+ ]
+}

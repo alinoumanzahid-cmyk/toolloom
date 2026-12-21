@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Ketik teks Anda di kotak.",
+    "Lihat gaya-gaya di bawahnya. Semuanya berubah saat Anda mengetik.",
+    "Tekan Salin di samping gaya yang Anda suka, lalu tempel di mana saja."
+  ],
+  "benefits": [
+    "19 gaya termasuk tebal, tulisan tangan, gotik, double-struck, gelembung, dan terbalik.",
+    "Bisa dipakai di banyak tempat, karena karakternya berupa teks Unicode biasa.",
+    "Diperbarui saat Anda mengetik.",
+    "Gratis dan privat."
+  ],
+  "examples": [
+    "Hello menjadi 𝐇𝐞𝐥𝐥𝐨 dalam gaya tebal dan ℍ𝕖𝕝𝕝𝕠 dalam gaya double-struck.",
+    "Dalam gaya gelembung, abc menjadi ⓐⓑⓒ.",
+    "Dalam gaya terbalik, hello terbaca ollǝɥ."
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini font sungguhan?",
+      "a": "Bukan. Ini adalah huruf khusus dari standar Unicode yang tampak seperti font berbeda. Karena itu bisa ditempel ke aplikasi yang tidak memungkinkan Anda memilih font."
+    },
+    {
+      "q": "Mengapa sebagian karakter tampil sebagai kotak?",
+      "a": "Beberapa gaya memakai simbol langka, dan sebagian aplikasi atau perangkat lama tidak punya font untuk menampilkannya. Coba gaya lain jika itu terjadi."
+    },
+    {
+      "q": "Apakah bagus untuk aksesibilitas atau SEO?",
+      "a": "Kurang. Pembaca layar mungkin membacanya huruf demi huruf atau melewatkannya, dan mesin pencari mungkin tidak mencocokkannya dengan kata biasa. Pakai untuk hiasan, bukan untuk teks penting."
+    },
+    {
+      "q": "Mengapa angka atau huruf kapital tidak berubah di sebagian gaya?",
+      "a": "Beberapa alfabet di Unicode tidak punya angka atau huruf kapital, jadi karakter tersebut tetap seperti semula."
+    }
+  ]
+}

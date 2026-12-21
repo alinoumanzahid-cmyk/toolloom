@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Bir video dosyası seçin veya kutuya sürükleyin.",
+    "MP3 kalitesini seçin. 192 kbps iyi bir denge sunar.",
+    "MP3 Çıkar’a basın ve bekleyin. İlk seferde 30 MB’lık bir dönüştürücü indirilir.",
+    "MP3 indirilenlere kaydedilir."
+  ],
+  "benefits": [
+    "MP4, MOV, MKV, WebM, AVI ve diğer yaygın video biçimleriyle çalışır.",
+    "128’den 320 kbps’ye dört kalite seviyesi.",
+    "Videonuz cihazınızdan hiç çıkmaz.",
+    "Kayıt yok, filigran yok, dosya boyutu dışında uzunluk sınırı yok."
+  ],
+  "examples": [
+    "Kayıtlı bir dersin sesini yolda dinlemek için kaydedin.",
+    "Kendi yaptığınız bir videodan müziği çıkarın.",
+    "Kayıtlı bir röportajı paylaşabileceğiniz küçük bir MP3’e çevirin."
+  ],
+  "faq": [
+    {
+      "q": "İlk dönüştürme neden biraz sürüyor?",
+      "a": "Dönüştürücü (yaklaşık 30 MB) ilk seferde indirilir ve sonra tarayıcınız tarafından saklanır. Sonraki dönüştürmeler hemen başlar."
+    },
+    {
+      "q": "Kullanabileceğim en büyük dosya nedir?",
+      "a": "300 MB. Video, dönüştürülürken tarayıcınızın belleğinde tutulur."
+    },
+    {
+      "q": "Hangi kaliteyi seçmeliyim?",
+      "a": "Konuşma için 128 kbps yeterlidir, çoğu müzik için 192 kbps uygundur, 256 veya 320 kbps ise daha büyük boyutta en iyi sesi verir."
+    },
+    {
+      "q": "Bana ait olmayan bir videodan ses çıkarabilir miyim?",
+      "a": "Yalnızca kendi yaptığınız veya kullanma izniniz olan videoları kullanın. Telif hakkı yasaları müziklerin ve kayıtların çoğunu korur."
+    },
+    {
+      "q": "Videoda ses yoksa ne olur?",
+      "a": "Araç, çıkarılacak ses olmadığını söyler."
+    }
+  ]
+}

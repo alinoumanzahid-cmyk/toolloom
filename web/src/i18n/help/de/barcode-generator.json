@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie einen Barcode-Typ.",
+    "Geben Sie Ihren Text oder Ihre Nummer ein oder fügen Sie sie ein.",
+    "Passen Sie Strichbreite und Höhe an.",
+    "Laden Sie die PNG- oder SVG-Datei herunter."
+  ],
+  "benefits": [
+    "Vier gängige Barcode-Typen.",
+    "Prüfziffer wird bei EAN-13 und UPC-A ergänzt oder geprüft.",
+    "PNG für Dokumente, SVG zum Drucken in beliebiger Größe.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Erstellen Sie einen Code-128-Barcode für ein Lageretikett.",
+    "Machen Sie aus einer EAN-13-Nummer ein Bild für ein Produkt-Mockup."
+  ],
+  "faq": [
+    {
+      "q": "Welchen Typ soll ich wählen?",
+      "a": "Code 128 für allgemeine Etiketten mit Buchstaben und Zahlen. EAN-13 und UPC-A für Handelsprodukte. Code 39 für einfache Codes aus Großbuchstaben, etwa für Inventarnummern."
+    },
+    {
+      "q": "Kann ich diese Barcodes für Produkte nutzen, die ich im Handel verkaufe?",
+      "a": "Das Bild lässt sich korrekt scannen, aber Händler und Marktplätze erwarten Nummern, die auf Sie registriert sind. In den meisten Ländern kommen diese von GS1, kaufen Sie Ihre Nummern also dort. Dieses Tool zeichnet nur den Barcode für die Nummer, die Sie eingeben."
+    },
+    {
+      "q": "Was ist die Prüfziffer?",
+      "a": "Die letzte Ziffer einer EAN-13 oder UPC-A, die aus den anderen berechnet wird, um Tippfehler zu erkennen. Geben Sie 12 (bzw. 11) Ziffern ein, wird sie ergänzt. Geben Sie alle Ziffern ein, wird sie geprüft."
+    },
+    {
+      "q": "Wie drucke ich ihn so, dass er sich scannen lässt?",
+      "a": "Lassen Sie auf beiden Seiten weißen Rand, drucken Sie schwarz auf weiß und verkleinern Sie ihn nicht zu stark. Scannen Sie einen Probedruck, bevor Sie viele drucken."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Der Barcode wird in Ihrem Browser gezeichnet."
+    }
+  ]
+}

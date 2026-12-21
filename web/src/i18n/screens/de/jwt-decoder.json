@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "JWT-Decoder",
+    "pasteLabel": "JWT einfügen",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "Dieses Token hat keine Ablaufzeit.",
+    "state.valid": "Dieses Token ist nicht abgelaufen.",
+    "state.expired": "Dieses Token ist abgelaufen.",
+    "state.not-yet": "Dieses Token ist noch nicht gültig.",
+    "signature.pre": "Die Signatur wird hier",
+    "signature.bold": "nicht geprüft",
+    "signature.post": ". Sehen Sie ein dekodiertes Token daher nicht als Beweis dafür an, von wem es stammt.",
+    "header": "Header",
+    "payload": "Payload",
+    "signature": "Signatur",
+    "empty": "(leer)",
+    "time.iat": "Ausgestellt am",
+    "time.nbf": "Nicht gültig vor",
+    "time.exp": "Läuft ab",
+    "error.empty": "Fügen Sie ein Token ein, um es zu dekodieren.",
+    "error.parts": "Ein JWT besteht aus drei Teilen, die durch Punkte getrennt sind. Dieser Text nicht.",
+    "error.notObject.header": "Der Header ist kein JSON-Objekt.",
+    "error.notObject.payload": "Die Payload ist kein JSON-Objekt.",
+    "error.decode.header": "Der Header konnte nicht dekodiert werden. Prüfen Sie, ob das Token vollständig ist.",
+    "error.decode.payload": "Die Payload konnte nicht dekodiert werden. Prüfen Sie, ob das Token vollständig ist.",
+    "privacy": "Das Dekodieren geschieht in Ihrem Browser. Das Token wird nirgendwohin gesendet."
+  }
+}

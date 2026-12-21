@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "Barcode-Generator",
+    "barcodeType": "Barcode-Typ",
+    "textOrNumber": "Text oder Zahl",
+    "forExample": "Zum Beispiel {example}",
+    "hint.code128": "Buchstaben, Zahlen und Symbole. Gut für Versandetiketten und Lagerbestand.",
+    "hint.ean13": "12 oder 13 Ziffern. Wird auf Produkten in den meisten Ländern der Welt verwendet.",
+    "hint.upca": "11 oder 12 Ziffern. Wird auf Produkten in den USA und Kanada verwendet.",
+    "hint.code39": "Großbuchstaben, Ziffern und - . $ / + % sowie Leerzeichen.",
+    "barWidthColon": "Balkenbreite:",
+    "barWidth": "Balkenbreite",
+    "heightColon": "Höhe:",
+    "height": "Höhe",
+    "showNumber": "Die Zahl unter den Balken anzeigen",
+    "encoded": "Kodiert:",
+    "barcodeFor": "Barcode für {text}",
+    "downloadPng": "PNG herunterladen",
+    "downloadSvg": "SVG herunterladen",
+    "error.ean13Digits": "EAN-13 braucht 12 Ziffern (die Prüfziffer wird ergänzt) oder 13 Ziffern.",
+    "error.upcaDigits": "UPC-A braucht 11 Ziffern (die Prüfziffer wird ergänzt) oder 12 Ziffern.",
+    "error.enterText": "Geben Sie einen Text ein.",
+    "error.max40": "Verwenden Sie höchstens 40 Zeichen.",
+    "error.max80": "Verwenden Sie höchstens 80 Zeichen.",
+    "error.code128Chars": "Code 128 unterstützt hier nur Buchstaben, Ziffern und Tastatursymbole (keine Akzente oder Emojis).",
+    "error.checkDigit": "Die letzte Ziffer sollte bei diesen Zahlen {cd} sein, nicht {last}. Entfernen Sie sie, dann wird sie für Sie ergänzt.",
+    "error.code39Char": "Code 39 kann „{bad}“ nicht darstellen. Verwenden Sie Großbuchstaben, Ziffern, Leerzeichen und - . $ / + %."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Tus resultados",
+    "empty": "Completa los campos marcados del formulario para ver tus resultados.",
+    "na": "n/d",
+    "error.number": "{label}: escribe un número.",
+    "error.negative": "{label} no puede ser negativo.",
+    "error.max": "{label} no puede ser mayor que {max}.",
+    "note": "Las tarifas son las de vendedores de EE. UU. que Etsy publicó en diciembre de 2026. Cambian según el país y con el tiempo, así que revisa la página de tarifas de Etsy y edita los campos. Se cuenta una tarifa de publicación por venta.",
+    "group.sale": "Tu venta",
+    "group.rates": "Tarifas de Etsy",
+    "field.price": "Precio del artículo",
+    "field.shipCharged": "Envío que cobras al comprador",
+    "field.shipCost": "Envío que pagas",
+    "field.itemCost": "Costo del artículo (materiales, elaboración)",
+    "field.listingFee": "Tarifa de publicación",
+    "field.txnPct": "Tarifa de transacción (%)",
+    "field.procPct": "Procesamiento de pagos (%)",
+    "field.procFixed": "Tarifa fija de procesamiento de pagos",
+    "field.offsitePct": "Tarifa de Offsite Ads (%)",
+    "field.offsitePct.hint": "0 si no lo usas; Etsy usa 12 o 15",
+    "field.offsiteCap": "Límite de la tarifa de Offsite Ads por pedido",
+    "row.revenue": "El comprador te paga",
+    "row.listing": "Tarifa de publicación",
+    "row.transaction": "Tarifa de transacción",
+    "row.processing": "Procesamiento de pagos",
+    "row.offsite": "Tarifa de Offsite Ads",
+    "row.fees": "Total de tarifas de Etsy",
+    "row.profit": "Tu ganancia",
+    "row.margin": "Margen de ganancia"
+  }
+}

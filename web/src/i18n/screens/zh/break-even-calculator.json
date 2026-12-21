@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "计算结果",
+    "empty": "请填写表单中标出的项目，即可查看结果。",
+    "na": "不适用",
+    "error.number": "{label}：请输入数字。",
+    "error.negative": "{label}不能为负数。",
+    "error.max": "{label}不能超过 {max}。",
+    "group.business": "你的生意",
+    "field.fixed": "固定成本（租金、软件、工资）",
+    "field.fixed.hint": "对应所选时期",
+    "field.price": "每件售价",
+    "field.variable": "每件可变成本",
+    "field.variable.hint": "材料、运费、手续费",
+    "field.target": "期望利润",
+    "field.target.hint": "选填，对应同一时期",
+    "error.impossible": "售价必须高于每件可变成本，否则永远无法保本。",
+    "row.unitsGoal": "达到利润目标所需的销量",
+    "row.units": "保本销量",
+    "row.revenue": "所需销售额",
+    "row.contribution": "每件边际贡献",
+    "row.contributionPct": "边际贡献率"
+  }
+}

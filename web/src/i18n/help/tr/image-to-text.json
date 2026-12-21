@@ -1,0 +1,46 @@
+{
+  "howTo": [
+    "Bir resmi sayfaya sürükleyin veya Resim seç’e basın.",
+    "Resimdeki metnin dilini seçin.",
+    "Metni çıkar’a basın ve okunmasını bekleyin. Her dilde ilk sefer biraz daha uzun sürer, çünkü okuyucusunun yüklenmesi gerekir.",
+    "Metni kontrol edin ve kutudaki küçük hataları düzeltin, sonra Kopyala’ya basın veya .txt dosyası indirin."
+  ],
+  "benefits": [
+    "Gizli: resim cihazınızda okunur ve asla yüklenmez.",
+    "Sayfa fotoğrafları, ekran görüntüleri ve taramalarla çalışır.",
+    "Kopyalamadan veya indirmeden önce metni düzenlemenize izin verir.",
+    "Ücretsiz, kayıt yok, filigran yok."
+  ],
+  "examples": [
+    "Basılı bir sayfanın fotoğrafını çekin ve metni bir belgeye kopyalayın.",
+    "Bir hata mesajının veya sohbetin ekran görüntüsünden metni çıkarın.",
+    "Taranmış bir fişi aranabilir metne dönüştürün.",
+    "İspanyolca bir menünün veya Fransızca bir sokak tabelasının fotoğrafını okuyup bir çeviriciye kopyalayın."
+  ],
+  "faq": [
+    {
+      "q": "OCR nedir?",
+      "a": "OCR, optik karakter tanıma anlamına gelir. Resimdeki harfleri okuyup kopyalayıp düzenleyebileceğiniz metne çeviren yazılımdır."
+    },
+    {
+      "q": "Resmim yükleniyor mu?",
+      "a": "Hayır. Okuyucu cihazınızda çalışır ve dosyaları bu siteden yüklenir. Resminiz hiçbir yere gönderilmez."
+    },
+    {
+      "q": "Hangi dilleri okur?",
+      "a": "İngilizce, İspanyolca, Fransızca, Almanca, Portekizce, İtalyanca, Rusça, Türkçe, Arapça, Urduca, Hintçe, Çince (Basitleştirilmiş), Japonca ve Korece. Başlamadan önce metnin dilini seçin, çünkü okuyucu ne bekleyeceğini bildiğinde en iyi sonucu verir."
+    },
+    {
+      "q": "En iyi sonucu nasıl alırım?",
+      "a": "Keskin, iyi aydınlatılmış, karşıdan çekilmiş; açık zemin üzerinde koyu metinli bir resim kullanın. Metin olmayan her şeyi kırpın. El yazısı, kavisli sayfalar ve çok küçük metin daha az doğru okunur."
+    },
+    {
+      "q": "İlk çalıştırma neden daha uzun sürer?",
+      "a": "Okuyucu ve dilinizin verileri ilk seferde yüklenir; İngilizce için yaklaşık 7 MB, diğerleri için 3 ile 8 MB. Sonra tarayıcınız bunları saklar, böylece sonraki çalıştırmalar daha hızlı başlar."
+    },
+    {
+      "q": "İki dilli bir sayfayı okuyabilir mi?",
+      "a": "Ana dili seçin. Diğer dildeki kelimeler, özellikle farklı bir alfabe kullanıyorsa, hatalı çıkabilir."
+    }
+  ]
+}

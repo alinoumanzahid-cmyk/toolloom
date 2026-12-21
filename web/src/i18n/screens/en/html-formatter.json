@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "Your input",
+    "result": "Result",
+    "resultPlaceholder": "The result appears here.",
+    "common.copy": "Copy",
+    "common.copied": "Copied",
+    "common.clear": "Clear",
+    "htmlFormatter.label": "HTML formatter",
+    "htmlFormatter.placeholder": "Paste HTML here…",
+    "indent": "Indent",
+    "indent.2": "2 spaces",
+    "indent.4": "4 spaces",
+    "indent.tab": "Tab"
+  }
+}

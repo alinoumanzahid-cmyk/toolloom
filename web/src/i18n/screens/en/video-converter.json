@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "Clear",
+    "error.or": " or ",
+    "error.wrongType": "Please choose a {exts} file.",
+    "error.tooLarge": "This file is larger than {max} MB. Try a smaller file.",
+    "error.unreadable": "This file could not be read. Its format or codec may not be supported by your browser.",
+    "error.convert": "The video could not be converted.",
+    "status.progress": "Progress",
+    "status.working": "Working…",
+    "status.cancel": "Cancel",
+    "status.done": "Done. {name} ({size}) was saved to your downloads.",
+    "converter.label": "{kind} to {to} converter",
+    "converter.convert": "Convert to {to}",
+    "converter.privacy": "Your video stays on your device.",
+    "converter.slow": "This converter is slower and downloads about 30 MB the first time. It uses FFmpeg (see Open source).",
+    "converter.large": "Large videos can take a while and use a lot of memory, so keep this tab open.",
+    "video.title": "Drag and drop a {kind} video here",
+    "video.reading": "Reading video…",
+    "video.hint": "{kind} files up to {limit} MB. Nothing is uploaded.",
+    "video.button": "Choose a {kind} video",
+    "video.label": "Choose a {kind} video"
+  }
+}

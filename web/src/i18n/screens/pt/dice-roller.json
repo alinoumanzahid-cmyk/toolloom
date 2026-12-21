@@ -1,0 +1,22 @@
+{
+ "strings": {
+  "ariaLabel": "Rolador de dados e cara ou coroa",
+  "rollTitle": "Rolar dados",
+  "diceLabel": "Dados (por exemplo d20, 2d6 ou 3d8+2)",
+  "quickAria": "Dados rápidos",
+  "error.notation": "Escreva os dados como d20, 2d6 ou 3d8+2.",
+  "error.count": "Role de 1 a {max} dados por vez.",
+  "error.sides": "Um dado precisa ter de 2 a {max} lados.",
+  "roll": "Rolar",
+  "flipTitle": "Jogar moedas",
+  "coinsLabel": "Quantas moedas (1 a {max})",
+  "flip": "Jogar",
+  "heads": "Cara",
+  "tails": "Coroa",
+  "coinSummary": "{heads} cara, {tails} coroa",
+  "history.coins.one": "{n} moeda",
+  "history.coins.other": "{n} moedas",
+  "recentTitle": "Jogadas recentes",
+  "footnote": "Cada jogada usa os números aleatórios seguros do seu navegador, então todos os lados têm a mesma chance."
+ }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega el texto original a la izquierda y el texto nuevo a la derecha.",
+    "Elige si quieres ignorar las mayúsculas o los espacios de más.",
+    "Lee el resultado: las líneas rojas se quitaron, las verdes se agregaron.",
+    "Revisa los totales sobre el resultado."
+  ],
+  "benefits": [
+    "Muestra las líneas agregadas, quitadas y sin cambios.",
+    "Resalta las palabras que cambiaron dentro de una línea.",
+    "Puede ignorar las mayúsculas y los espacios.",
+    "Privado: tus textos nunca salen de tu navegador."
+  ],
+  "examples": [
+    "Compara dos versiones de un párrafo de un contrato para detectar las ediciones.",
+    "Revisa qué cambió entre dos copias de un archivo de configuración."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo compara?",
+      "a": "Línea por línea, buscando el mayor conjunto de líneas que coinciden para que se muestren como cambiadas la menor cantidad posible."
+    },
+    {
+      "q": "¿Qué significan los colores?",
+      "a": "Rojo con un signo menos estaba en el original pero no en el texto nuevo. Verde con un signo más es nuevo. Las líneas grises son iguales."
+    },
+    {
+      "q": "¿Hay un límite de tamaño?",
+      "a": "Cada texto puede tener hasta 3000 líneas."
+    },
+    {
+      "q": "¿Puede ignorar diferencias pequeñas?",
+      "a": "Sí. Ignorar mayúsculas e Ignorar espacios de más hacen que las líneas que solo difieren en eso cuenten como iguales."
+    },
+    {
+      "q": "¿Se sube mi texto?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Lanceur de dés et pile ou face",
+    "rollTitle": "Lancer les dés",
+    "diceLabel": "Dés (par exemple d20, 2d6 ou 3d8+2)",
+    "quickAria": "Dés rapides",
+    "error.notation": "Écrivez les dés ainsi : d20, 2d6 ou 3d8+2.",
+    "error.count": "Lancez entre 1 et {max} dés à la fois.",
+    "error.sides": "Un dé doit avoir entre 2 et {max} faces.",
+    "roll": "Lancer",
+    "flipTitle": "Lancer des pièces",
+    "coinsLabel": "Nombre de pièces (1 à {max})",
+    "flip": "Lancer",
+    "heads": "Face",
+    "tails": "Pile",
+    "coinSummary": "{heads} face, {tails} pile",
+    "history.coins.one": "{n} pièce",
+    "history.coins.other": "{n} pièces",
+    "recentTitle": "Derniers lancers",
+    "footnote": "Chaque lancer utilise les nombres aléatoires sécurisés de votre navigateur : chaque face a donc la même probabilité."
+  }
+}

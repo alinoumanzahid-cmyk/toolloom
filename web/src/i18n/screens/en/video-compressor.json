@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "ariaLabel": "Video compressor",
+    "shrink": "How much to shrink it",
+    "level.light": "Light: good quality, a little smaller",
+    "level.balanced": "Balanced: much smaller, still looks good",
+    "level.strong": "Strong: smallest file, lower quality",
+    "smaller": "That is {saved}% smaller.",
+    "notSmaller": "The result is not smaller than the original, so keep the original if you prefer.",
+    "compress": "Compress video",
+    "privacy": "Your video stays on your device. Compressing is slow, so long videos can take many minutes. The first time, this tool downloads about 30 MB. It uses FFmpeg (see Open source)."
+  }
+}

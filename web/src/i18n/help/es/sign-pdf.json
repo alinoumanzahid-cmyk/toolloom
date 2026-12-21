@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Elige un PDF o arrástralo al recuadro.",
+    "Crea tu firma: dibújala con el mouse o con el dedo, o escribe tu nombre.",
+    "Elige la página, ajusta el tamaño y haz clic en la vista previa de la página donde debe ir la firma.",
+    "Pulsa Firmar y descargar."
+  ],
+  "benefits": [
+    "Dibuja con un mouse, un trackpad o con el dedo en un teléfono.",
+    "Mira la firma en la página antes de guardar.",
+    "Tu documento y tu firma nunca salen de tu dispositivo.",
+    "Sin cuenta, sin marca de agua y sin límite de uso."
+  ],
+  "examples": [
+    "Firma un formulario de alquiler en la última página y devuélvelo.",
+    "Agrega un nombre escrito a un contrato corto.",
+    "Coloca una firma en la parte inferior derecha de una carta."
+  ],
+  "faq": [
+    {
+      "q": "¿Es una firma con validez legal?",
+      "a": "Agrega una imagen de tu firma, que muchas personas y organizaciones aceptan para documentos de uso cotidiano. No es una firma digital certificada. Para contratos que necesitan una firma certificada, pregunta a la otra parte qué requiere."
+    },
+    {
+      "q": "¿Se sube mi documento?",
+      "a": "No. El PDF y tu firma se manejan solo en tu navegador."
+    },
+    {
+      "q": "¿Puedo firmar más de una página?",
+      "a": "Firma una página, luego elige de nuevo el archivo firmado y firma la siguiente."
+    },
+    {
+      "q": "¿Por qué no puedo firmar una página girada?",
+      "a": "Una página girada pondría la firma en el lugar equivocado. Primero ponla derecha con el Rotador de PDF."
+    },
+    {
+      "q": "¿Puedo rellenar también campos de texto?",
+      "a": "No en esta herramienta. Solo agrega una imagen de firma."
+    }
+  ]
+}

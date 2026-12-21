@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Geben Sie Würfel wie d20, 2d6 oder 3d8+2 ein oder drücken Sie eine Schnelltaste.",
+    "Drücken Sie auf Würfeln, um jeden Würfel und die Summe zu sehen.",
+    "Zum Münzwurf wählen Sie die Anzahl und drücken auf Werfen.",
+    "Ihre letzten Würfe stehen unten in der Liste."
+  ],
+  "benefits": [
+    "Übliche Tabletop-Schreibweise mit Modifikator.",
+    "Bis zu 100 Würfel mit 2 bis 1000 Seiten.",
+    "Faire Ergebnisse aus den sicheren Zufallszahlen Ihres Browsers.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "2d6 würfelt zwei sechsseitige Würfel und addiert sie.",
+    "3d8+2 würfelt drei achtseitige Würfel und addiert 2.",
+    "10 Münzen zu werfen könnte 6 Mal Kopf und 4 Mal Zahl ergeben."
+  ],
+  "faq": [
+    {
+      "q": "Was bedeutet 3d8+2?",
+      "a": "Würfeln Sie drei Würfel mit je acht Seiten, addieren Sie sie und addieren Sie 2. Die erste Zahl ist die Anzahl der Würfel, die Zahl nach dem d die Anzahl der Seiten, und ein Plus oder Minus gibt einen Bonus oder Malus."
+    },
+    {
+      "q": "Ist es wirklich zufällig?",
+      "a": "Ja. Es nutzt den sicheren Zufallszahlengenerator Ihres Browsers und vermeidet die kleine Verzerrung einfacher Methoden, sodass jede Seite gleich wahrscheinlich ist."
+    },
+    {
+      "q": "Kann ich einen d100 würfeln?",
+      "a": "Ja. Drücken Sie d100 oder geben Sie d100 ein. Jede Seitenzahl von 2 bis 1000 funktioniert."
+    },
+    {
+      "q": "Werden meine Würfe gespeichert?",
+      "a": "Die letzten zehn stehen auf der Seite, bis Sie sie schließen. Es wird nichts gesendet oder an anderer Stelle gespeichert."
+    }
+  ]
+}

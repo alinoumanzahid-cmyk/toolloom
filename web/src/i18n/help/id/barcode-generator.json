@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih jenis barcode.",
+    "Ketik atau tempel teks atau angka Anda.",
+    "Atur lebar dan tinggi batang.",
+    "Unduh PNG atau SVG."
+  ],
+  "benefits": [
+    "Empat jenis barcode yang umum.",
+    "Digit pemeriksa ditambahkan atau diperiksa untuk EAN-13 dan UPC-A.",
+    "PNG untuk dokumen, SVG untuk dicetak dalam ukuran berapa pun.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Buat barcode Code 128 untuk label inventaris.",
+    "Ubah nomor EAN-13 menjadi gambar untuk mockup produk."
+  ],
+  "faq": [
+    {
+      "q": "Jenis mana yang harus saya pilih?",
+      "a": "Code 128 untuk label umum dengan huruf dan angka. EAN-13 dan UPC-A untuk produk ritel. Code 39 untuk kode sederhana berhuruf kapital seperti label aset."
+    },
+    {
+      "q": "Bisakah dipakai untuk produk yang saya jual di toko?",
+      "a": "Gambarnya akan terbaca dengan benar, tetapi toko dan marketplace mengharapkan nomor yang terdaftar atas nama Anda. Di sebagian besar negara nomor ini berasal dari GS1, jadi belilah nomor Anda di sana. Alat ini hanya menggambar barcode dari nomor yang Anda berikan."
+    },
+    {
+      "q": "Apa itu digit pemeriksa?",
+      "a": "Digit terakhir pada EAN-13 atau UPC-A, dihitung dari digit lainnya untuk menangkap salah ketik. Jika Anda mengisi 12 (atau 11) digit, digit pemeriksa ditambahkan. Jika Anda mengisi semua digit, digit itu diperiksa."
+    },
+    {
+      "q": "Bagaimana mencetaknya agar terbaca?",
+      "a": "Sisakan ruang putih di kedua sisi, cetak hitam di atas putih, dan jangan diperkecil terlalu kecil. Pindai hasil cetak percobaan sebelum mencetak banyak."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Barcode digambar di browser Anda."
+    }
+  ]
+}

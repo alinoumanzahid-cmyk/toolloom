@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "Ruleta de selección aleatoria",
+    "aria.wheel": "Ruleta con {n} opciones",
+    "empty": "Añade al menos dos opciones para ver la ruleta.",
+    "entries.label": "Opciones",
+    "entries.hint": "una por línea, hasta {max}",
+    "spin": "Girar la ruleta",
+    "spinning": "Girando…",
+    "winner": "Ganador:",
+    "removeFromList": "Quitar de la lista"
+  }
+}

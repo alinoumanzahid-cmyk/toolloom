@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "バーコード生成ツール",
+    "barcodeType": "バーコードの種類",
+    "textOrNumber": "文字または数字",
+    "forExample": "例：{example}",
+    "hint.code128": "英数字と記号が使えます。配送ラベルや在庫管理に向いています。",
+    "hint.ean13": "12桁または13桁。世界の多くの国で商品に使われています。",
+    "hint.upca": "11桁または12桁。米国とカナダの商品に使われています。",
+    "hint.code39": "大文字の英字、数字、- . $ / + % とスペース。",
+    "barWidthColon": "バーの太さ：",
+    "barWidth": "バーの太さ",
+    "heightColon": "高さ：",
+    "height": "高さ",
+    "showNumber": "バーの下に数字を表示",
+    "encoded": "エンコード結果：",
+    "barcodeFor": "{text}のバーコード",
+    "downloadPng": "PNGをダウンロード",
+    "downloadSvg": "SVGをダウンロード",
+    "error.ean13Digits": "EAN-13は12桁（チェックデジットは自動で追加）または13桁で入力してください。",
+    "error.upcaDigits": "UPC-Aは11桁（チェックデジットは自動で追加）または12桁で入力してください。",
+    "error.enterText": "文字を入力してください。",
+    "error.max40": "40文字以内にしてください。",
+    "error.max80": "80文字以内にしてください。",
+    "error.code128Chars": "ここでのCode 128で使えるのは、英数字とキーボードの記号のみです（アクセント付き文字や絵文字は使えません）。",
+    "error.checkDigit": "この数字の最後の桁は{last}ではなく{cd}になるはずです。最後の桁を削除すると、自動で追加されます。",
+    "error.code39Char": "Code 39では「{bad}」は使えません。大文字の英字、数字、スペース、- . $ / + % を使ってください。"
+  }
+}

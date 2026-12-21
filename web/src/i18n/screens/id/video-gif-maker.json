@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "common.clear": "Bersihkan",
+    "error.unreadable": "File ini tidak dapat dibaca. Format atau codec-nya mungkin tidak didukung browser Anda.",
+    "error.convert": "Video tidak dapat dikonversi.",
+    "error.or": " atau ",
+    "error.wrongType": "Pilih file {exts}.",
+    "error.tooLarge": "File ini lebih besar dari {max} MB. Coba file yang lebih kecil.",
+    "error.length": "Durasi harus lebih dari 0 dan paling lama {max} detik.",
+    "error.start": "Waktu mulai harus 0 atau lebih.",
+    "status.progress": "Progres",
+    "status.working": "Memproses…",
+    "status.cancel": "Batal",
+    "status.done": "Selesai. {name} ({size}) sudah disimpan ke folder unduhan Anda.",
+    "gif.label": "Konverter {kind} ke GIF",
+    "gif.start": "Mulai pada (detik)",
+    "gif.length": "Durasi (detik, maksimal {max})",
+    "gif.width": "Lebar",
+    "gif.pixels": "{n} piksel",
+    "gif.fps": "Frame per detik",
+    "gif.loop": "Ulangi terus",
+    "gif.note": "{frames} frame, {width}×{height}.",
+    "gif.make": "Buat GIF",
+    "gif.tip": "GIF cepat membesar. Lebar yang lebih kecil, frame per detik yang lebih sedikit, dan durasi yang lebih pendek menghasilkan file yang lebih kecil.",
+    "video.title": "Seret dan lepas video {kind} di sini",
+    "video.reading": "Membaca video…",
+    "video.hint": "File {kind} hingga {limit} MB. Tidak ada yang diunggah.",
+    "video.button": "Pilih video {kind}",
+    "video.label": "Pilih video {kind}"
+  }
+}

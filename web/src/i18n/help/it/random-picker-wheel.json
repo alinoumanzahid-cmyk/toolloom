@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Scrivi o incolla le voci, una per riga.",
+    "Premi Gira la ruota e attendi che si fermi.",
+    "Il vincitore compare sotto la ruota.",
+    "Premi Rimuovi dalla lista per togliere il vincitore, poi gira di nuovo per sceglierne un secondo."
+  ],
+  "benefits": [
+    "Il vincitore è scelto con il generatore casuale sicuro del browser, quindi ogni voce ha la stessa probabilità.",
+    "Va bene per nomi, premi, compiti, idee per il pranzo e qualsiasi altra cosa.",
+    "Fino a 100 voci, e funziona anche sul telefono.",
+    "La tua lista non viene mai salvata né inviata da nessuna parte."
+  ],
+  "examples": [
+    "Incolla l'elenco di una classe e gira la ruota per scegliere chi risponde per primo.",
+    "Fai girare la ruota tra pizza, sushi e tacos per decidere la cena.",
+    "Estrai il vincitore di un concorso, rimuovilo e gira di nuovo per il secondo e il terzo premio."
+  ],
+  "faq": [
+    {
+      "q": "La ruota è davvero casuale?",
+      "a": "Sì. Il risultato viene scelto prima con il generatore casuale sicuro integrato nel browser, senza distorsioni, e poi la ruota viene fatta girare per fermarsi su di esso."
+    },
+    {
+      "q": "Quante voci posso aggiungere?",
+      "a": "Fino a 100. Le righe oltre le prime 100 vengono ignorate."
+    },
+    {
+      "q": "Posso rendere alcune voci più probabili?",
+      "a": "Non direttamente, perché ogni voce ha la stessa probabilità. Per dare più peso a una voce, scrivila più volte."
+    },
+    {
+      "q": "Posso estrarre più vincitori?",
+      "a": "Sì. Dopo ogni giro, premi Rimuovi dalla lista e gira di nuovo."
+    },
+    {
+      "q": "La mia lista viene salvata?",
+      "a": "No. Esiste solo in questa pagina e scompare quando la chiudi o la ricarichi."
+    }
+  ]
+}

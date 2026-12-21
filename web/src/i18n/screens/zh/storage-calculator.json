@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "convertTitle": "转换存储容量",
+    "size": "大小",
+    "fromUnit": "原单位",
+    "toUnit": "目标单位",
+    "enterSize": "请输入大于或等于 0 的大小。",
+    "fitTitle": "能放下多少文件",
+    "capacity": "硬盘或存储卡容量",
+    "capacityUnit": "容量单位",
+    "fileSize": "单个文件的大小",
+    "fileSizeUnit": "文件大小单位",
+    "error.negative": "容量不能为负数。",
+    "error.fileZero": "文件大小必须大于 0。",
+    "enterBoth": "请输入容量和文件大小。",
+    "fileFits": "个文件可放下",
+    "filesFit": "个文件可放下",
+    "unit.B": "字节（B）",
+    "unit.KB": "千字节（KB，1,000 B）",
+    "unit.MB": "兆字节（MB）",
+    "unit.GB": "吉字节（GB）",
+    "unit.TB": "太字节（TB）",
+    "unit.PB": "拍字节（PB）",
+    "unit.KiB": "二进制千字节（KiB，1,024 B）",
+    "unit.MiB": "二进制兆字节（MiB）",
+    "unit.GiB": "二进制吉字节（GiB）",
+    "unit.TiB": "二进制太字节（TiB）",
+    "unit.PiB": "二进制拍字节（PiB）"
+  }
+}

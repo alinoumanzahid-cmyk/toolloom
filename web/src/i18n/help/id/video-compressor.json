@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Pilih file video atau seret ke kotak.",
+    "Pilih seberapa kecil ukurannya: ringan, seimbang, atau kuat.",
+    "Tekan Kompres video dan biarkan tab tetap terbuka. Video panjang butuh waktu.",
+    "MP4 yang lebih kecil tersimpan di folder unduhan dan alat ini memberi tahu seberapa kecil hasilnya."
+  ],
+  "benefits": [
+    "Tiga tingkat yang jelas, jadi tidak perlu mempelajari pengaturan teknis.",
+    "Menyimpan MP4 standar yang bisa diputar hampir di mana saja.",
+    "Video Anda tidak pernah keluar dari perangkat.",
+    "Menampilkan seberapa banyak ruang yang dihemat."
+  ],
+  "examples": [
+    "Perkecil video ponsel agar muat di email.",
+    "Buat rekaman layar cukup kecil untuk dibagikan di aplikasi obrolan.",
+    "Bebaskan ruang dengan mengompres klip lama."
+  ],
+  "faq": [
+    {
+      "q": "Seberapa kecil video saya nanti?",
+      "a": "Tergantung videonya. Seimbang sering membuat video ponsel beberapa kali lebih kecil, dan Kuat membuatnya lebih kecil lagi. Alat ini menampilkan penghematannya setelah selesai."
+    },
+    {
+      "q": "Apakah kualitasnya akan menurun?",
+      "a": "Kompresi selalu menghilangkan sebagian detail. Ringan menjaga kualitas tetap tinggi, Seimbang terlihat bagus di ponsel dan laptop, dan Kuat untuk saat ukuran paling penting. Resolusi juga diturunkan ke 1080p, 720p, atau 480p jika videonya lebih besar."
+    },
+    {
+      "q": "Mengapa prosesnya lambat?",
+      "a": "Pekerjaan dilakukan di komputer atau ponsel Anda sendiri, bukan di server. Video panjang dan beresolusi tinggi bisa butuh banyak menit."
+    },
+    {
+      "q": "Berapa batas ukurannya?",
+      "a": "300 MB, karena video disimpan di memori browser Anda."
+    },
+    {
+      "q": "Bagaimana jika hasilnya lebih besar?",
+      "a": "Video yang sudah terkompresi bisa menghasilkan ukuran yang sama atau lebih besar. Alat ini akan memberi tahu, dan Anda bisa menyimpan yang asli."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre CSV-Daten in das erste Feld ein.",
+    "Lassen Sie das Trennzeichen auf Automatisch oder wählen Sie Komma, Semikolon, Tabulator oder senkrechten Strich.",
+    "Legen Sie fest, ob die erste Zeile die Spaltennamen enthält und ob Zahlen zu echten JSON-Zahlen werden sollen.",
+    "Kopieren Sie das JSON oder laden Sie es als Datei herunter."
+  ],
+  "benefits": [
+    "Folgt dem CSV-Standard für Anführungszeichen und Zeilenumbrüche in Werten.",
+    "Erkennt Komma, Semikolon, Tabulator und senkrechten Strich als Trennzeichen.",
+    "Wandelt auf Wunsch Zahlen, true/false und leere Zellen in JSON-Werte um.",
+    "Ihre Daten werden nie hochgeladen."
+  ],
+  "examples": [
+    "name,age in einer Zeile und Ada,36 in der nächsten wird zu [{\"name\":\"Ada\",\"age\":36}].",
+    "Ein Wert wie \"New York, NY\" in Anführungszeichen bleibt ein einzelner Wert.",
+    "Ist die erste Zeile ausgeschaltet, wird jede Zeile zu einem Array."
+  ],
+  "faq": [
+    {
+      "q": "Wie werden Anführungszeichen behandelt?",
+      "a": "Ein Wert in doppelten Anführungszeichen darf Kommas und Zeilenumbrüche enthalten, und zwei Anführungszeichen hintereinander stehen für eines. Das folgt dem gängigen CSV-Standard."
+    },
+    {
+      "q": "Was passiert mit leeren Zellen?",
+      "a": "Bei eingeschalteter Wertumwandlung werden sie zu null. Ist sie ausgeschaltet, bleiben sie leerer Text."
+    },
+    {
+      "q": "Warum bleiben manche Zahlen Text?",
+      "a": "Werte wie 007 oder 1e5 bleiben absichtlich Text, weil eine Umwandlung in Zahlen sie verändern würde. Nur einfache Zahlen werden umgewandelt."
+    },
+    {
+      "q": "Was ist, wenn zwei Spalten denselben Namen haben?",
+      "a": "Bei der zweiten wird ein Unterstrich angehängt, damit keine Daten verloren gehen."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "مقارنة النصوص",
+    "original": "النص الأصلي",
+    "new": "النص الجديد",
+    "options": "خيارات",
+    "ignoreCase": "تجاهل الأحرف الكبيرة",
+    "ignoreSpace": "تجاهل المسافات الزائدة",
+    "error.tooManyLines": "يمكن أن يحتوي كل نص على {max} سطر كحد أقصى.",
+    "summary": "{added} مضاف، {removed} محذوف، {same} دون تغيير.",
+    "summarySame": "{added} مضاف، {removed} محذوف، {same} دون تغيير. النصان متطابقان.",
+    "differences": "الاختلافات"
+  }
+}

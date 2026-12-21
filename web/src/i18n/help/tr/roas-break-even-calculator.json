@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Satış fiyatını ve ürün maliyetini girin.",
+    "Sipariş başına kargo, ücretler ve diğer maliyetleri ekleyin.",
+    "İsterseniz reklamlardan sonra istediğiniz kâr yüzdesini girin.",
+    "Başa baş ROAS’ınızı ve sipariş başına en yüksek maliyeti okuyun."
+  ],
+  "benefits": [
+    "Başa baş ROAS ve başa baş sipariş maliyeti.",
+    "İstediğiniz kâr için hedef ROAS.",
+    "Yalnızca ürün maliyetini değil, ücretleri ve kargoyu da hesaba katar.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "Maliyeti 15,00 ve kargosu 5,00 olan 50,00’lık bir ürün: reklamları hangi ROAS karşılar?",
+    "%10 kârı korumak için gereken ROAS’ı görün."
+  ],
+  "faq": [
+    {
+      "q": "Başa baş ROAS nedir?",
+      "a": "Reklamların kendini tam olarak karşıladığı reklam harcaması getirisidir. Satış fiyatının, reklamdan önceki sipariş başına kâra bölünmesine eşittir."
+    },
+    {
+      "q": "Neden 1’den yüksek?",
+      "a": "Maliyetlerden sonra her satışın yalnızca bir kısmı kârdır. Gelirin, hem maliyetleri hem reklamları karşılamak için reklam harcamasının birkaç katı olması gerekir."
+    },
+    {
+      "q": "Hedef ROAS nedir?",
+      "a": "Reklamlardan sonra, gelir üzerinden ölçülen, girdiğiniz kâr yüzdesini size bırakan ROAS’tır."
+    },
+    {
+      "q": "Hangi maliyetleri dahil etmeliyim?",
+      "a": "Ürün maliyeti, kargo, paketleme, ödeme ücretleri ve sipariş başına ödediğiniz her şey; böylece sonuç fazla iyimser olmaz."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

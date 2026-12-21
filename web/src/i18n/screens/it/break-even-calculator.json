@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "I tuoi risultati",
+    "empty": "Compila i campi segnati nel modulo per vedere i risultati.",
+    "na": "n/d",
+    "error.number": "{label}: inserisci un numero.",
+    "error.negative": "{label} non può essere negativo.",
+    "error.max": "{label} non può essere superiore a {max}.",
+    "group.business": "La tua attività",
+    "field.fixed": "Costi fissi (affitto, software, stipendi)",
+    "field.fixed.hint": "per il periodo",
+    "field.price": "Prezzo di vendita per unità",
+    "field.variable": "Costo variabile per unità",
+    "field.variable.hint": "materiali, spedizione, commissioni",
+    "field.target": "Profitto che vuoi ottenere",
+    "field.target.hint": "facoltativo, per lo stesso periodo",
+    "error.impossible": "Il prezzo di vendita deve essere più alto del costo variabile per unità, altrimenti non raggiungerai mai il pareggio.",
+    "row.unitsGoal": "Unità per raggiungere il tuo obiettivo di profitto",
+    "row.units": "Unità di pareggio",
+    "row.revenue": "Vendite necessarie",
+    "row.contribution": "Contributo per unità",
+    "row.contributionPct": "Margine di contribuzione"
+  }
+}

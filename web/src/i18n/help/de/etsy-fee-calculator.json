@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie Artikelpreis, berechneten Versand und gezahlten Versand ein.",
+    "Geben Sie ein, was der Artikel in Herstellung oder Einkauf kostet.",
+    "Prüfen Sie die Gebührensätze und passen Sie sie an Ihr Konto an.",
+    "Lesen Sie Gesamtgebühren, Gewinn und Marge ab."
+  ],
+  "benefits": [
+    "Zeigt jede Etsy-Gebühr einzeln.",
+    "Enthält Offsite Ads mit der Obergrenze pro Bestellung.",
+    "Jeder Satz ist für Ihr Land anpassbar.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Ein Artikel für 25,00 mit 4,50 gezahltem Versand und 7,00 Kosten: Sehen Sie, wie viel nach den Gebühren übrig bleibt.",
+    "Vergleichen Sie Ihren Gewinn mit und ohne Offsite Ads."
+  ],
+  "faq": [
+    {
+      "q": "Welche Gebühren sind enthalten?",
+      "a": "Die Einstellgebühr, die Transaktionsgebühr auf Artikelpreis plus Versand, die Zahlungsabwicklung (ein Prozentsatz plus ein fester Betrag) und, wenn Sie sie festlegen, die Offsite-Ads-Gebühr bis zu ihrer Obergrenze pro Bestellung."
+    },
+    {
+      "q": "Sind die Gebührensätze aktuell?",
+      "a": "Die Startwerte wurden im Dezember 2026 anhand der eigenen Seiten des Marktplatzes für US-Verkäufer geprüft. Gebühren ändern sich und unterscheiden sich je nach Land, Kategorie und Konto. Prüfen Sie daher Ihre aktuellen Sätze und passen Sie die Felder an. Jeder Satz lässt sich ändern."
+    },
+    {
+      "q": "Warum wird die Einstellgebühr pro Verkauf gerechnet?",
+      "a": "Eine Einstellgebühr wird einmal pro Angebot gezahlt, nicht pro Verkauf. Dieser Rechner zählt der Einfachheit halber eine pro Verkauf. Setzen Sie sie auf 0, wenn Sie sie weglassen möchten."
+    },
+    {
+      "q": "Sind Steuern oder Währungsumrechnungsgebühren enthalten?",
+      "a": "Nein. Fügen Sie sie als zusätzliche Kosten hinzu, falls sie bei Ihnen anfallen."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "Минификатор JavaScript",
+    "jsMinifier.yourJs": "Ваш JavaScript",
+    "jsMinifier.placeholder": "Вставьте JavaScript сюда…",
+    "options": "Параметры",
+    "jsMinifier.rename": "Сокращать имена переменных и функций внутри функций",
+    "jsMinifier.module": "Мой код — модуль ES (также сокращает имена верхнего уровня)",
+    "jsMinifier.minify": "Минифицировать",
+    "jsMinifier.minifying": "Минификация…",
+    "jsMinifier.lineColumn": "Строка {line}, столбец {column}: ",
+    "jsMinifier.line": "Строка {line}: ",
+    "result": "Результат",
+    "jsMinifier.outPlaceholder": "Здесь появится минифицированный код.",
+    "saved": "{before} → {after}. Сэкономлено {saved} ({percent}%).",
+    "common.copy": "Копировать",
+    "common.copied": "Скопировано",
+    "common.clear": "Очистить"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaJsonToCsv": "Konverter JSON ke CSV",
+    "yourJson": "JSON Anda",
+    "csv": "CSV",
+    "separator": "Pemisah",
+    "delim.comma": "Koma",
+    "delim.semicolon": "Titik koma",
+    "delim.tab": "Tab",
+    "delim.pipe": "Garis tegak",
+    "rowsConverted.other": "{n} baris dikonversi.",
+    "downloadCsv": "Unduh .csv",
+    "resultPlaceholder": "Hasilnya muncul di sini.",
+    "pastePlaceholder": "Tempel di sini…"
+  }
+}

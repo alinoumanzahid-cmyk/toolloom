@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "计算结果",
+    "empty": "请填写表单中标出的项目，即可查看结果。",
+    "na": "不适用",
+    "error.number": "{label}：请输入数字。",
+    "error.negative": "{label}不能为负数。",
+    "error.max": "{label}不能超过 {max}。",
+    "note": "刷卡费率为 Shopify 基础版套餐的美国线上费率（2.9% + 0.30），为 2026 年 12 月公布的数据。你的费率取决于所用套餐和所在国家，请查看 Shopify 设置并修改相应字段。如果你除了 Shopify Payments 之外还使用其他支付服务商，请填写第三方字段。",
+    "group.order": "一笔订单",
+    "group.costs": "Shopify 费用",
+    "field.price": "商品价格",
+    "field.discountPct": "折扣（%）",
+    "field.shipCharged": "你收取的运费",
+    "field.shipCost": "你支付的运费",
+    "field.itemCost": "商品成本",
+    "field.packaging": "包装",
+    "field.adCost": "每笔订单的广告费",
+    "field.payPct": "刷卡费率（%）",
+    "field.payFixed": "每笔订单的刷卡固定费用",
+    "field.thirdPartyPct": "第三方支付网关费用（%）",
+    "field.planMonthly": "套餐月费",
+    "field.ordersPerMonth": "每月订单数",
+    "row.revenue": "顾客支付",
+    "row.processing": "刷卡手续费",
+    "row.thirdParty": "第三方费用",
+    "row.plan": "每笔订单分摊的套餐费",
+    "row.profit": "每笔订单利润",
+    "row.margin": "利润率",
+    "row.monthly": "每月利润"
+  }
+}

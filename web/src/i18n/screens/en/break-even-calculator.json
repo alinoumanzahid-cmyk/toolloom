@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "Your results",
+    "empty": "Fill in the fields marked in the form to see your results.",
+    "na": "n/a",
+    "error.number": "{label}: enter a number.",
+    "error.negative": "{label} cannot be negative.",
+    "error.max": "{label} cannot be more than {max}.",
+    "group.business": "Your business",
+    "field.fixed": "Fixed costs (rent, software, salaries)",
+    "field.fixed.hint": "for the period",
+    "field.price": "Selling price per unit",
+    "field.variable": "Variable cost per unit",
+    "field.variable.hint": "materials, shipping, fees",
+    "field.target": "Profit you want",
+    "field.target.hint": "optional, for the same period",
+    "error.impossible": "The selling price must be higher than the variable cost per unit, or you can never break even.",
+    "row.unitsGoal": "Units to reach your profit goal",
+    "row.units": "Break-even units",
+    "row.revenue": "Sales needed",
+    "row.contribution": "Contribution per unit",
+    "row.contributionPct": "Contribution margin"
+  }
+}

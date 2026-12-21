@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "Generatore di firme email",
+    "fullName": "Nome e cognome",
+    "jobTitle": "Ruolo",
+    "company": "Azienda",
+    "phone": "Telefono",
+    "email": "Email",
+    "website": "Sito web",
+    "address": "Indirizzo",
+    "accentColour": "Colore in evidenza",
+    "font": "Carattere",
+    "preview": "Anteprima",
+    "copySignature": "Copia firma",
+    "copyHtml": "Copia codice HTML",
+    "pasteHelp": "Incolla la firma copiata nelle impostazioni della firma del tuo programma di posta. Se viene incollata come testo semplice, usa Copia codice HTML e cerca un'opzione HTML, oppure incollala in un campo firma che accetta HTML.",
+    "htmlCode": "Codice HTML",
+    "error.enterName": "Inserisci il tuo nome.",
+    "error.emailInvalid": "L'indirizzo email non sembra corretto.",
+    "error.websiteInvalid": "Il sito web deve essere un indirizzo web come example.com o https://example.com."
+  }
+}

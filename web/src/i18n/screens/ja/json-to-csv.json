@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaJsonToCsv": "JSONからCSVへの変換ツール",
+    "yourJson": "JSON",
+    "csv": "CSV",
+    "separator": "区切り文字",
+    "delim.comma": "カンマ",
+    "delim.semicolon": "セミコロン",
+    "delim.tab": "タブ",
+    "delim.pipe": "パイプ",
+    "rowsConverted.other": "{n}行を変換しました。",
+    "downloadCsv": ".csvをダウンロード",
+    "resultPlaceholder": "結果がここに表示されます。",
+    "pastePlaceholder": "ここに貼り付け…"
+  }
+}

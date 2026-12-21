@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "入力",
+    "result": "結果",
+    "resultPlaceholder": "結果がここに表示されます。",
+    "common.copy": "コピー",
+    "common.copied": "コピーしました",
+    "common.clear": "クリア",
+    "htmlFormatter.label": "HTML整形ツール",
+    "htmlFormatter.placeholder": "HTMLをここに貼り付け…",
+    "indent": "インデント",
+    "indent.2": "スペース2つ",
+    "indent.4": "スペース4つ",
+    "indent.tab": "タブ"
+  }
+}

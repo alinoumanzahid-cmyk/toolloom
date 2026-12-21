@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Escribe tu nombre y los datos que quieres mostrar.",
+    "Elige un color de acento y una fuente.",
+    "Revisa la vista previa.",
+    "Pulsa Copiar firma y pégala en la configuración de tu correo."
+  ],
+  "benefits": [
+    "Diseño limpio que funciona en la mayoría de los programas de correo.",
+    "El teléfono, el correo y el sitio web son enlaces en los que se puede hacer clic.",
+    "Elige tu color y tu fuente.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Una firma sencilla con nombre, cargo, teléfono y sitio web.",
+    "Una firma solo con el nombre para el correo personal."
+  ],
+  "faq": [
+    {
+      "q": "¿Dónde la pego?",
+      "a": "En la configuración de firma de tu programa de correo: Gmail (Configuración, Ver todos los ajustes, Firma), Outlook (Configuración, Firmas) o Apple Mail (Ajustes, Firmas). Pega la firma copiada en el cuadro de firma."
+    },
+    {
+      "q": "¿Por qué no hay logo ni foto?",
+      "a": "Las imágenes en las firmas deben estar alojadas en línea o adjuntas, y cada programa de correo las maneja de forma distinta. Añade tu logo en tu programa de correo después de pegar."
+    },
+    {
+      "q": "¿Y si se pega como texto sin formato?",
+      "a": "Usa Copiar código HTML. Algunos programas aceptan HTML en el cuadro de firma, o puedes pegarlo en un campo de firma que lo admita."
+    },
+    {
+      "q": "¿Se verá igual en todas partes?",
+      "a": "Los programas de correo son distintos, así que es normal que haya pequeñas diferencias. El diseño usa una tabla simple y estilos en línea porque es lo que mejor funciona en todos."
+    },
+    {
+      "q": "¿Se sube mi información?",
+      "a": "No. La firma se crea en tu navegador."
+    }
+  ]
+}

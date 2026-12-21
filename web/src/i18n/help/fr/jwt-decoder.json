@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Collez le jeton dans la zone. Un « Bearer » au début est retiré pour vous.",
+    "Lisez l'en-tête (l'algorithme et le type) et le contenu (les claims).",
+    "Consultez les heures d'émission, de début de validité et d'expiration, affichées en dates lisibles.",
+    "Regardez si le jeton a expiré. N'oubliez pas que la signature n'est pas vérifiée ici."
+  ],
+  "benefits": [
+    "Affiche l'en-tête, le contenu et la signature dans des blocs séparés et mis en forme.",
+    "Transforme iat, nbf et exp en dates lisibles et indique si le jeton a expiré.",
+    "Sûr avec de vrais jetons, car rien ne quitte votre navigateur.",
+    "Messages clairs quand le jeton est incomplet ou abîmé."
+  ],
+  "examples": [
+    "Un jeton dont l'en-tête est {\"alg\":\"HS256\",\"typ\":\"JWT\"} utilise la méthode de signature HS256.",
+    "Un contenu avec \"exp\":1516242622 expire le 18 janvier 2018 à 02:30:22 UTC.",
+    "Un jeton qui finit par un point sans signature utilise l'algorithme « none » et n'est pas signé."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un JWT ?",
+      "a": "Un JSON Web Token est une courte chaîne en trois parties séparées par des points : un en-tête, un contenu de claims et une signature. Les sites web et les API s'en servent pour indiquer qui vous êtes."
+    },
+    {
+      "q": "Est-il sûr de coller mon jeton ici ?",
+      "a": "Le jeton est décodé par votre navigateur et n'est envoyé à aucun serveur. Malgré tout, traitez les jetons comme des mots de passe et évitez de coller des jetons de production actifs dans des outils auxquels vous ne faites pas confiance."
+    },
+    {
+      "q": "Cet outil vérifie-t-il la signature ?",
+      "a": "Non. La vérification demande la clé secrète ou publique. Cet outil lit seulement ce qu'il y a dedans, ce que tout le monde peut faire : un jeton décodé n'est donc pas la preuve de qui l'a envoyé."
+    },
+    {
+      "q": "Pourquoi puis-je lire un JWT sans clé ?",
+      "a": "L'en-tête et le contenu sont seulement encodés, pas chiffrés. Ne mettez jamais de secrets, comme des mots de passe, dans un JWT."
+    },
+    {
+      "q": "Que signifient iat, nbf et exp ?",
+      "a": "iat est le moment d'émission du jeton, nbf est l'heure avant laquelle il n'est pas valide, et exp est son heure d'expiration. Les trois sont des horodatages Unix en secondes."
+    }
+  ]
+}

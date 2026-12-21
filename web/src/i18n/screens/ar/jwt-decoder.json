@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "فاك ترميز JWT",
+    "pasteLabel": "الصق JWT",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "ليس لهذا الرمز وقت انتهاء.",
+    "state.valid": "لم تنتهِ صلاحية هذا الرمز.",
+    "state.expired": "انتهت صلاحية هذا الرمز.",
+    "state.not-yet": "هذا الرمز غير صالح بعد.",
+    "signature.pre": "التوقيع",
+    "signature.bold": "لا يُتحقق منه",
+    "signature.post": "هنا، لذا لا تعتبر الرمز بعد فك ترميزه دليلًا على هوية مرسله.",
+    "header": "الترويسة",
+    "payload": "الحمولة",
+    "signature": "التوقيع",
+    "empty": "(فارغ)",
+    "time.iat": "وقت الإصدار",
+    "time.nbf": "غير صالح قبل",
+    "time.exp": "ينتهي في",
+    "error.empty": "الصق رمزًا لفك ترميزه.",
+    "error.parts": "يتكون JWT من ثلاثة أجزاء تفصل بينها نقاط. وهذا النص ليس كذلك.",
+    "error.notObject.header": "الترويسة ليست كائن JSON.",
+    "error.notObject.payload": "الحمولة ليست كائن JSON.",
+    "error.decode.header": "تعذر فك ترميز الترويسة. تحقق من أن الرمز كامل.",
+    "error.decode.payload": "تعذر فك ترميز الحمولة. تحقق من أن الرمز كامل.",
+    "privacy": "يتم فك الترميز في متصفحك. لا يُرسل الرمز إلى أي مكان."
+  }
+}

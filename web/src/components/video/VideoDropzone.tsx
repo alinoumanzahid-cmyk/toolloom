@@ -1,19 +1,21 @@
 'use client';
 
+import { useScreen } from '@/i18n/Screen';
 import { Dropzone } from '../image/Dropzone';
 
 export function VideoDropzone({ onFiles, loading, kind, accept, limitMb = 800 }: { onFiles: (files: File[]) => void; loading: boolean; kind: string; accept: string; limitMb?: number }) {
+  const { s } = useScreen();
   return (
     <Dropzone
       onFiles={onFiles}
       loading={loading}
       text={{
-        title: `Drag and drop a ${kind} video here`,
-        reading: 'Reading video…',
-        hint: `${kind} files up to ${limitMb} MB. Nothing is uploaded.`,
-        button: `Choose a ${kind} video`,
+        title: s('video.title', { kind }),
+        reading: s('video.reading'),
+        hint: s('video.hint', { kind, limit: limitMb }),
+        button: s('video.button', { kind }),
         accept,
-        label: `Choose a ${kind} video`,
+        label: s('video.label', { kind }),
         multiple: false,
       }}
     />

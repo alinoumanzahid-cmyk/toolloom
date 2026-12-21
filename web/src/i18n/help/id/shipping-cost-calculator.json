@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih sentimeter dan kilogram, atau inci dan pon.",
+    "Masukkan panjang, lebar, tinggi, dan berat paket.",
+    "Masukkan pembagi, langkah pembulatan, dan tarif dari kurir Anda.",
+    "Lihat berat yang dipakai dan biaya pengiriman."
+  ],
+  "benefits": [
+    "Berat volumetrik (dimensi) dihitung otomatis.",
+    "Memakai yang lebih besar antara berat sebenarnya dan berat volumetrik.",
+    "Dibulatkan ke atas seperti yang dilakukan kurir.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Paket 40 kali 30 kali 20 cm dengan berat 3 kg ditagih berdasarkan berat volumetriknya, 4,8 kg.",
+    "Bandingkan biaya dengan mengubah tarif per kilogram."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu berat volumetrik?",
+      "a": "Cara kurir menagih paket besar tetapi ringan: panjang kali lebar kali tinggi dibagi suatu pembagi. Kurir menagih yang lebih besar antara berat sebenarnya dan berat volumetrik."
+    },
+    {
+      "q": "Pembagi mana yang harus dipakai?",
+      "a": "Yang tertulis di ketentuan kurir Anda. 5000 (cm dan kg) dan 139 (inci dan pon) umum dipakai, tetapi tiap kurir berbeda."
+    },
+    {
+      "q": "Apakah alat ini tahu tarif kurir yang sebenarnya?",
+      "a": "Tidak. Tarif kurir bergantung pada jarak, layanan, dan kontrak, jadi Anda memasukkan biaya dasar dan tarif dari daftar tarif Anda. Kalkulator hanya menghitungnya."
+    },
+    {
+      "q": "Apa fungsi Bulatkan berat ke atas?",
+      "a": "Banyak kurir menagih per langkah seperti 0,5 kg. Berat dibulatkan ke atas ke langkah berikutnya. Isi 0 untuk mematikannya."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

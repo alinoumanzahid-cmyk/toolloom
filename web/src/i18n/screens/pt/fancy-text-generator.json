@@ -1,0 +1,26 @@
+{
+ "strings": {
+  "fancy.aria": "Gerador de texto estilizado",
+  "fancy.yourText": "Seu texto",
+  "fancy.style.bold": "Negrito",
+  "fancy.style.italic": "Itálico",
+  "fancy.style.bold-italic": "Negrito itálico",
+  "fancy.style.script": "Cursivo",
+  "fancy.style.bold-script": "Cursivo negrito",
+  "fancy.style.fraktur": "Fraktur",
+  "fancy.style.bold-fraktur": "Fraktur negrito",
+  "fancy.style.double-struck": "Traço duplo",
+  "fancy.style.sans": "Sem serifa",
+  "fancy.style.sans-bold": "Sem serifa negrito",
+  "fancy.style.sans-italic": "Sem serifa itálico",
+  "fancy.style.monospace": "Monoespaçado",
+  "fancy.style.circled": "Circulado",
+  "fancy.style.squared": "Quadrado",
+  "fancy.style.small-caps": "Versalete",
+  "fancy.style.upside-down": "De cabeça para baixo",
+  "fancy.style.strike": "Tachado",
+  "fancy.style.underline": "Sublinhado",
+  "fancy.style.wide": "Largo",
+  "fancy.note": "São caracteres Unicode especiais, não fontes, então podem ser colados em quase qualquer lugar. Leitores de tela podem lê-los mal, e alguns aplicativos mostram quadradinhos vazios para alguns deles. Use por diversão, não para informações importantes."
+ }
+}

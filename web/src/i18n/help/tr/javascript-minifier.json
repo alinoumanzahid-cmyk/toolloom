@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "JavaScript’inizi kutuya yapıştırın.",
+    "Adların kısaltılıp kısaltılmayacağını seçin; kodunuz bir modülse (import veya export kullanıyorsa) ES modülü’nü işaretleyin.",
+    "Küçült’e basın ve kazanılan boyutu kontrol edin.",
+    "Kopyala’ya basın ve kullanmadan önce sonucu test edin."
+  ],
+  "benefits": [
+    "Yaygın kullanılan açık kaynaklı bir küçültücü olan Terser’ı kullanır.",
+    "Kazanılan bayt ve yüzdeyi gösterir.",
+    "Kodda hata varsa satır ve sütunla birlikte net bir hata verir.",
+    "Gizli: kodunuz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "Bir web sayfasına eklemeden önce küçük bir betiği küçültün.",
+    "Bir parçanın, adları kısaltarak ve kısaltmadan ne kadar küçüldüğünü kontrol edin."
+  ],
+  "faq": [
+    {
+      "q": "Kodumun yaptığı işi değiştirir mi?",
+      "a": "Değiştirmeyecek şekilde tasarlandı. Yorumları ve boşlukları kaldırır, bir fonksiyona yerel adları kısaltır ve ifadeleri sadeleştirir. Yayınlamadan önce küçültülmüş kodu her zaman test edin."
+    },
+    {
+      "q": "Adları kısaltmak ne yapar?",
+      "a": "Başka fonksiyonların içindeki değişken ve fonksiyonlar a ve b gibi adlar alır. Bir betiğin en üst düzeyindeki adlar, diğer dosyalar kullanıyor olabileceği için korunur. Her adı korumak için seçeneği kapatın."
+    },
+    {
+      "q": "ES modülü seçeneği ne yapar?",
+      "a": "import veya export kullanan kod için işaretleyin. Modülün kendi kapsamı vardır, bu yüzden Terser en üst düzeydeki adları da güvenle kısaltabilir ve daha çok yer kazanır. Dışa aktarılan adlar her zaman korunur. Diğer betiklerin dayandığı düz bir betik için işaretlemeyin."
+    },
+    {
+      "q": "Yorumlarımı korur mu?",
+      "a": "Hayır, lisans yorumları dahil tüm yorumlar kaldırılır. Orijinalin bir kopyasını saklayın."
+    },
+    {
+      "q": "Kodum yükleniyor mu?",
+      "a": "Hayır. Küçültücü, Küçült’e ilk bastığınızda tarayıcınıza indirilir ve kodunuz orada işlenir."
+    },
+    {
+      "q": "Boyut sınırı var mı?",
+      "a": "2 milyon karaktere kadar. Çok büyük dosyalar birkaç saniye sürebilir."
+    }
+  ]
+}

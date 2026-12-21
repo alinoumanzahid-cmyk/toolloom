@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "Sonuçlarınız",
+    "empty": "Sonuçları görmek için formdaki işaretli alanları doldurun.",
+    "na": "yok",
+    "error.number": "{label}: bir sayı girin.",
+    "error.negative": "{label} negatif olamaz.",
+    "error.max": "{label} en fazla {max} olabilir.",
+    "group.business": "İşletmeniz",
+    "field.fixed": "Sabit giderler (kira, yazılım, maaşlar)",
+    "field.fixed.hint": "dönem için",
+    "field.price": "Birim satış fiyatı",
+    "field.variable": "Birim değişken maliyet",
+    "field.variable.hint": "malzeme, kargo, ücretler",
+    "field.target": "İstediğiniz kâr",
+    "field.target.hint": "isteğe bağlı, aynı dönem için",
+    "error.impossible": "Satış fiyatı birim değişken maliyetten yüksek olmalı, aksi halde hiçbir zaman başabaş noktasına ulaşamazsınız.",
+    "row.unitsGoal": "Kâr hedefinize ulaşmak için birim sayısı",
+    "row.units": "Başabaş birim sayısı",
+    "row.revenue": "Gereken satış",
+    "row.contribution": "Birim başına katkı",
+    "row.contributionPct": "Katkı marjı"
+  }
+}

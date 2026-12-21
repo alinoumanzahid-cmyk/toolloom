@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "ランダム抽選ルーレット",
+    "aria.wheel": "{n}件の項目があるルーレット",
+    "empty": "ルーレットを表示するには、2件以上の項目を追加してください。",
+    "entries.label": "項目",
+    "entries.hint": "1行に1件、最大{max}件",
+    "spin": "ルーレットを回す",
+    "spinning": "回転中…",
+    "winner": "当選：",
+    "removeFromList": "リストから削除"
+  }
+}

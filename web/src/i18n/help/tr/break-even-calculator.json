@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Dönem için sabit giderlerinizi girin.",
+    "Satış fiyatınızı ve birim başına değişken gideri girin.",
+    "İsterseniz hedeflediğiniz kârı girin.",
+    "Gereken adedi ve satış tutarını okuyun."
+  ],
+  "benefits": [
+    "Başa baş adedi ve satış tutarı tek adımda.",
+    "İsteğe bağlı kâr hedefi.",
+    "Birim başına katkıyı ve marjı gösterir.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "5.000 sabit gider, 50 fiyat, 30 değişken gider: başa baş için 250 adet.",
+    "Gereken adedi görmek için 2.000’lik bir kâr hedefi ekleyin."
+  ],
+  "faq": [
+    {
+      "q": "Sabit ve değişken gider nedir?",
+      "a": "Sabit giderler, ne kadar satarsanız satın değişmez; kira gibi. Değişken giderler her birimle artar; malzeme ve kargo gibi."
+    },
+    {
+      "q": "Birim başına katkı nedir?",
+      "a": "Satış fiyatından değişken giderin çıkarılmasıdır. Her satış, sabit giderlerinize bu kadar katkı yapar."
+    },
+    {
+      "q": "Neden yukarı yuvarlıyor?",
+      "a": "Bir birimin bir kısmını satamazsınız; bu yüzden sonuç, başa baş noktasına eşit veya üstündeki ilk tam sayıdır."
+    },
+    {
+      "q": "Fiyat değişken giderin altındaysa ne olur?",
+      "a": "Her satış zarar ettirir, yani asla başa baş gelemezsiniz. Araç size fiyatı artırmanızı veya giderleri kısmanızı söyler."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Digite o preço de venda e o custo do produto.",
+  "Adicione o frete, as taxas e outros custos por pedido.",
+  "Se quiser, informe a porcentagem de lucro que você deseja depois dos anúncios.",
+  "Veja o seu ROAS de equilíbrio e o custo máximo por pedido."
+ ],
+ "benefits": [
+  "ROAS de equilíbrio e custo por pedido de equilíbrio.",
+  "ROAS desejado para o lucro que você quer.",
+  "Conta taxas e frete, não só o custo do produto.",
+  "Privado: nada é enviado."
+ ],
+ "examples": [
+  "Um produto de 50,00 que custa 15,00 com 5,00 de frete: qual ROAS paga os anúncios?",
+  "Veja o ROAS necessário para manter 10% de lucro."
+ ],
+ "faq": [
+  {
+   "q": "O que é o ROAS de equilíbrio?",
+   "a": "É o retorno sobre o investimento em anúncios em que os anúncios se pagam exatamente. Ele é igual ao preço de venda dividido pelo lucro por pedido antes dos anúncios."
+  },
+  {
+   "q": "Por que ele é maior que 1?",
+   "a": "Só uma parte de cada venda é lucro depois dos custos. A receita precisa ser várias vezes o gasto com anúncios para cobrir os custos e também os anúncios."
+  },
+  {
+   "q": "O que é o ROAS desejado?",
+   "a": "É o ROAS que deixa a porcentagem de lucro que você informou depois dos anúncios, medida sobre a receita."
+  },
+  {
+   "q": "Quais custos devo incluir?",
+   "a": "Custo do produto, frete, embalagem, taxas de pagamento e tudo o mais que você paga por pedido, para o resultado não ficar otimista demais."
+  },
+  {
+   "q": "Meus dados são enviados para algum servidor?",
+   "a": "Não. Tudo é calculado no seu navegador."
+  }
+ ]
+}

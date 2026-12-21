@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Escribe tus datos y los de tu cliente.",
+    "Añade el número de factura, las fechas y la moneda.",
+    "Añade tus líneas con cantidad y precio, y cualquier descuento o impuesto.",
+    "Pulsa Descargar factura en PDF."
+  ],
+  "benefits": [
+    "Totales, descuento e impuesto calculados por ti.",
+    "Todas las líneas que necesites, con saltos de página.",
+    "Papel A4 o US Letter.",
+    "Privado: tu factura nunca sale de tu dispositivo."
+  ],
+  "examples": [
+    "Factura a un cliente tres servicios con un 20% de impuesto.",
+    "Haz una factura rápida de un trabajo con los datos de pago en las notas."
+  ],
+  "faq": [
+    {
+      "q": "¿Esto es asesoría contable o legal?",
+      "a": "No. Crea un documento de factura claro con lo que escribes. Las reglas de impuestos y facturación cambian según el país y el negocio, así que revisa lo que exige el tuyo, como números fiscales o textos específicos."
+    },
+    {
+      "q": "¿Dónde se guarda mi información?",
+      "a": "En ningún lado. El PDF se crea en tu navegador y no se envía ni se guarda nada en ningún servidor. Guarda una copia del PDF para tus registros."
+    },
+    {
+      "q": "¿Por qué no puedo usar algunos caracteres?",
+      "a": "El PDF usa una fuente estándar que admite letras de Europa occidental, números y símbolos comunes. Otros alfabetos, como el árabe o el chino, todavía no se admiten."
+    },
+    {
+      "q": "¿Cómo se calculan los totales?",
+      "a": "Cada línea es cantidad por precio. El descuento se resta del subtotal y luego se suma el impuesto a lo que queda. Los importes se redondean a dos decimales."
+    },
+    {
+      "q": "¿Puedo guardar una factura para editarla después?",
+      "a": "Todavía no. Descarga el PDF y guarda tus datos, o deja la página abierta mientras trabajas."
+    }
+  ]
+}

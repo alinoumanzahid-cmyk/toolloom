@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "common.clear": "Temizle",
+    "error.unreadable": "Bu dosya okunamadı. Biçimi veya codec’i tarayıcınız tarafından desteklenmiyor olabilir.",
+    "error.convert": "Video dönüştürülemedi.",
+    "error.or": " veya ",
+    "error.wrongType": "Lütfen bir {exts} dosyası seçin.",
+    "error.tooLarge": "Bu dosya {max} MB’tan büyük. Daha küçük bir dosya deneyin.",
+    "error.length": "Süre 0’dan büyük ve en fazla {max} saniye olmalı.",
+    "error.start": "Başlangıç zamanı 0 veya daha fazla olmalı.",
+    "status.progress": "İlerleme",
+    "status.working": "Çalışıyor…",
+    "status.cancel": "İptal",
+    "status.done": "Tamamlandı. {name} ({size}) indirilenlere kaydedildi.",
+    "gif.label": "{kind} - GIF dönüştürücü",
+    "gif.start": "Başlangıç (saniye)",
+    "gif.length": "Süre (saniye, en fazla {max})",
+    "gif.width": "Genişlik",
+    "gif.pixels": "{n} piksel",
+    "gif.fps": "Saniyedeki kare sayısı",
+    "gif.loop": "Sürekli tekrarla",
+    "gif.note": "{frames} kare, {width}×{height}.",
+    "gif.make": "GIF oluştur",
+    "gif.tip": "GIF’ler çabuk büyür. Daha dar bir genişlik, daha az kare sayısı ve daha kısa bir süre dosyayı küçültür.",
+    "video.title": "Bir {kind} videosunu buraya sürükleyip bırakın",
+    "video.reading": "Video okunuyor…",
+    "video.hint": "{kind} dosyaları en fazla {limit} MB. Hiçbir şey yüklenmez.",
+    "video.button": "Bir {kind} videosu seç",
+    "video.label": "Bir {kind} videosu seç"
+  }
+}

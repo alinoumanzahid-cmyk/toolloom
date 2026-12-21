@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez votre nom et les informations à afficher.",
+    "Choisissez une couleur d'accent et une police.",
+    "Vérifiez l'aperçu.",
+    "Appuyez sur Copier la signature, puis collez-la dans les paramètres de votre messagerie."
+  ],
+  "benefits": [
+    "Mise en page sobre qui fonctionne dans la plupart des messageries.",
+    "Le téléphone, l'e-mail et le site web sont des liens cliquables.",
+    "Choisissez votre couleur et votre police.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Une signature simple avec nom, poste, téléphone et site web.",
+    "Une signature avec le nom seul pour un e-mail personnel."
+  ],
+  "faq": [
+    {
+      "q": "Où la coller ?",
+      "a": "Dans les paramètres de signature de votre messagerie : Gmail (Paramètres, Voir tous les paramètres, Signature), Outlook (Paramètres, Signatures) ou Apple Mail (Réglages, Signatures). Collez la signature copiée dans la zone de signature."
+    },
+    {
+      "q": "Pourquoi n'y a-t-il ni logo ni photo ?",
+      "a": "Les images dans une signature doivent être hébergées en ligne ou jointes, et chaque messagerie les gère différemment. Ajoutez votre logo dans votre messagerie après avoir collé la signature."
+    },
+    {
+      "q": "Et si elle se colle en texte brut ?",
+      "a": "Utilisez Copier le code HTML. Certains programmes acceptent le HTML dans la zone de signature, ou vous pouvez la coller dans un champ de signature qui le gère."
+    },
+    {
+      "q": "Aura-t-elle le même aspect partout ?",
+      "a": "Les messageries diffèrent : de petites différences sont normales. La mise en page utilise un simple tableau et des styles en ligne, car c'est ce qui fonctionne le mieux partout."
+    },
+    {
+      "q": "Mes informations sont-elles envoyées quelque part ?",
+      "a": "Non. La signature est créée dans votre navigateur."
+    }
+  ]
+}

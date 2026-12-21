@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Saisissez ou collez vos entrées, une par ligne.",
+    "Appuyez sur Lancer la roue et attendez qu'elle s'arrête.",
+    "Le gagnant apparaît sous la roue.",
+    "Appuyez sur Retirer de la liste pour sortir le gagnant, puis relancez pour en tirer un deuxième."
+  ],
+  "benefits": [
+    "Le gagnant est choisi avec le générateur aléatoire sécurisé de votre navigateur, donc chaque entrée a la même chance.",
+    "Fonctionne pour des noms, des lots, des tâches, des idées de repas et tout le reste.",
+    "Jusqu'à 100 entrées, et ça marche sur téléphone.",
+    "Votre liste n'est jamais enregistrée ni envoyée nulle part."
+  ],
+  "examples": [
+    "Collez la liste d'une classe et lancez la roue pour choisir qui répond ensuite.",
+    "Faites tourner la roue entre pizza, sushi et tacos pour décider du dîner.",
+    "Tirez le gagnant d'un concours, retirez-le, puis relancez pour les deuxième et troisième prix."
+  ],
+  "faq": [
+    {
+      "q": "La roue est-elle vraiment aléatoire ?",
+      "a": "Oui. Le résultat est d'abord choisi avec le générateur aléatoire sécurisé intégré à votre navigateur, sans biais, puis la roue tourne pour s'arrêter dessus."
+    },
+    {
+      "q": "Combien d'entrées puis-je ajouter ?",
+      "a": "Jusqu'à 100. Tout ce qui dépasse les 100 premières lignes est ignoré."
+    },
+    {
+      "q": "Puis-je rendre certaines entrées plus probables ?",
+      "a": "Pas directement, car chaque entrée a la même chance. Pour en favoriser une, saisissez-la plusieurs fois."
+    },
+    {
+      "q": "Puis-je tirer plusieurs gagnants ?",
+      "a": "Oui. Après chaque tirage, appuyez sur Retirer de la liste et relancez la roue."
+    },
+    {
+      "q": "Ma liste est-elle enregistrée ?",
+      "a": "Non. Elle n'existe que sur cette page et disparaît quand vous la fermez ou l'actualisez."
+    }
+  ]
+}

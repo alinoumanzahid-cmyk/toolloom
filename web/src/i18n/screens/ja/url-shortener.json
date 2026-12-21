@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "URL短縮ツール",
+    "linkLabel": "短縮するリンク",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "短縮中…",
+    "shorten": "リンクを短縮",
+    "privacyNote": "他のツールと違い、このツールでは短縮リンクを機能させるために、入力したリンクを当社のサーバーに保存します。個人情報を含むリンクは短縮しないでください。詳しくはプライバシーポリシーをご覧ください。",
+    "yourShortLink": "短縮リンク：",
+    "goesTo": "{target}に移動します",
+    "copyShort": "短縮リンクをコピー",
+    "reportTitle": "リンクを報告",
+    "reportIntro": "スパム、詐欺、マルウェア、違法な目的に使われている短縮リンクを見つけましたか？ こちらから報告してください。3人の別々の人から報告されたリンクは無効になります。",
+    "reportLinkLabel": "報告する短縮リンク",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "理由",
+    "reason.spam": "スパム",
+    "reason.phishing": "詐欺またはフィッシング",
+    "reason.malware": "マルウェア",
+    "reason.illegal": "違法なコンテンツ",
+    "reason.else": "その他",
+    "sendReport": "報告を送信",
+    "error.network": "サービスに接続できませんでした。接続を確認して、もう一度お試しください。",
+    "error.generic": "問題が発生しました。",
+    "report.disabled": "ありがとうございます。このリンクは無効になりました。",
+    "report.received": "ありがとうございます。報告を受け付けました。"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ürün fiyatını, aldığınız kargo ücretini ve ödediğiniz kargo ücretini girin.",
+    "Ürünü yapmanın veya almanın size maliyetini girin.",
+    "Ücret oranlarını kontrol edin ve hesabınıza uyacak şekilde düzenleyin.",
+    "Toplam ücretlerinizi, kârınızı ve marjınızı okuyun."
+  ],
+  "benefits": [
+    "Her Etsy ücretini ayrı ayrı gösterir.",
+    "Sipariş başına üst sınırıyla Offsite Ads’i içerir.",
+    "Her oran ülkenize göre düzenlenebilir.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "4,50 kargo ödenen ve 7,00 maliyetli 25,00’lık bir ürün: ücretlerden sonra ne kadar kaldığını görün.",
+    "Kârınızı Offsite Ads’li ve reklamsız karşılaştırın."
+  ],
+  "faq": [
+    {
+      "q": "Hangi ücretleri içerir?",
+      "a": "Listeleme ücreti, ürün fiyatı artı kargo üzerinden işlem ücreti, ödeme işleme (bir yüzde artı sabit bir tutar) ve belirlerseniz sipariş başına üst sınırına kadar Offsite Ads ücreti."
+    },
+    {
+      "q": "Ücret oranları güncel mi?",
+      "a": "Başlangıç değerleri, ABD’li satıcılar için pazaryerinin kendi sayfalarına karşı Aralık 2026’da kontrol edildi. Ücretler değişir; ülkeye, kategoriye ve hesaba göre farklılık gösterir. Bu yüzden güncel oranlarınızı kontrol edip alanları düzenleyin. Her oran değiştirilebilir."
+    },
+    {
+      "q": "Listeleme ücreti neden satış başına sayılıyor?",
+      "a": "Listeleme ücreti her satışta değil, ilan başına bir kez ödenir. Bu hesaplayıcı işi basit tutmak için satış başına bir tane sayar; dışarıda bırakmak istiyorsanız 0 yapın."
+    },
+    {
+      "q": "Vergiyi veya para birimi dönüştürme ücretlerini içerir mi?",
+      "a": "Hayır. Sizin için geçerliyse bunları ek gider olarak ekleyin."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

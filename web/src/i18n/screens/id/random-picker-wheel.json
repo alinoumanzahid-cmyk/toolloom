@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "Roda pengundi acak",
+    "aria.wheel": "Roda dengan {n} entri",
+    "empty": "Tambahkan minimal dua entri untuk melihat roda.",
+    "entries.label": "Entri",
+    "entries.hint": "satu per baris, maksimal {max}",
+    "spin": "Putar roda",
+    "spinning": "Memutar…",
+    "winner": "Pemenang:",
+    "removeFromList": "Hapus dari daftar"
+  }
+}

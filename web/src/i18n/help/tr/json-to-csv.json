@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "JSON’unuzu, yani bir nesne dizisini, ilk kutuya yapıştırın.",
+    "İstediğiniz ayırıcıyı seçin.",
+    "CSV’yi kopyalayın veya Excel’de açılan bir .csv dosyası olarak indirin."
+  ],
+  "benefits": [
+    "Sütunları bulduğu her anahtardan oluşturur, böylece hiçbir veri atlanmaz.",
+    "Virgül, tırnak veya satır sonu içeren değerleri tırnak içine alır.",
+    "İndirilen dosya, aksanlar dahil Excel’de doğru açılır.",
+    "Verileriniz cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "[{\"a\":1},{\"a\":2}], a başlık satırı ve ardından 1 ile 2 olur.",
+    "Farklı anahtarlı nesneler her anahtar için bir sütun alır, boşluklar boş bırakılır.",
+    "İç içe nesneler ve listeler hücreye JSON metni olarak yazılır."
+  ],
+  "faq": [
+    {
+      "q": "Hangi JSON’u dönüştürebilirim?",
+      "a": "API verilerinin olağan biçimi olan bir nesne dizisi veya bir dizi dizisi. Tek bir nesne tek satır sayılır."
+    },
+    {
+      "q": "İç içe verilere ne olur?",
+      "a": "Bir değerin içindeki listeler ve nesneler, bir hesap tablosu hücresi yalnızca tek değer tuttuğu için o hücreye JSON metni olarak yazılır."
+    },
+    {
+      "q": "İndirme neden gizli bir işaretle başlıyor?",
+      "a": "Excel’e dosyanın UTF-8 olduğunu söyleyen bir bayt sırası işaretidir; böylece aksanlar ve diğer diller düzgün görünür."
+    },
+    {
+      "q": "Ayırıcıyı değiştirebilir miyim?",
+      "a": "Evet. Virgül, noktalı virgül, sekme veya dik çizgi seçin. Bazı bölgeler hesap tabloları için noktalı virgül kullanır."
+    }
+  ]
+}

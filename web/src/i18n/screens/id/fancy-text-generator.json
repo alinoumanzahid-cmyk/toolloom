@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "Generator teks cantik",
+    "fancy.yourText": "Teks Anda",
+    "fancy.style.bold": "Tebal",
+    "fancy.style.italic": "Miring",
+    "fancy.style.bold-italic": "Tebal miring",
+    "fancy.style.script": "Tulisan tangan",
+    "fancy.style.bold-script": "Tulisan tangan tebal",
+    "fancy.style.fraktur": "Fraktur",
+    "fancy.style.bold-fraktur": "Fraktur tebal",
+    "fancy.style.double-struck": "Garis ganda",
+    "fancy.style.sans": "Sans-serif",
+    "fancy.style.sans-bold": "Sans-serif tebal",
+    "fancy.style.sans-italic": "Sans-serif miring",
+    "fancy.style.monospace": "Monospace",
+    "fancy.style.circled": "Dalam lingkaran",
+    "fancy.style.squared": "Dalam kotak",
+    "fancy.style.small-caps": "Huruf kapital kecil",
+    "fancy.style.upside-down": "Terbalik",
+    "fancy.style.strike": "Coretan",
+    "fancy.style.underline": "Garis bawah",
+    "fancy.style.wide": "Lebar",
+    "fancy.note": "Ini adalah karakter Unicode khusus, bukan font, jadi bisa ditempel hampir di mana saja. Pembaca layar mungkin membacanya dengan buruk, dan beberapa aplikasi menampilkan kotak kosong untuk sebagian karakter. Gunakan untuk bersenang-senang, bukan untuk informasi penting."
+  }
+}

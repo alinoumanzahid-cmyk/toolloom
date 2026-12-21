@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez le prix de vente et le coût du produit.",
+    "Ajoutez la livraison, les frais et les autres coûts par commande.",
+    "Si vous le souhaitez, saisissez le pourcentage de bénéfice voulu après la publicité.",
+    "Lisez votre ROAS de seuil de rentabilité et le coût par commande maximal."
+  ],
+  "benefits": [
+    "ROAS de seuil de rentabilité et coût par commande au seuil de rentabilité.",
+    "ROAS cible pour le bénéfice que vous visez.",
+    "Prend en compte les frais et la livraison, pas seulement le coût du produit.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Un produit à 50.00 qui coûte 15.00, avec 5.00 de livraison : quel ROAS rentabilise la publicité ?",
+    "Voyez le ROAS dont vous avez besoin pour garder 10% de bénéfice."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que le ROAS de seuil de rentabilité ?",
+      "a": "C'est le retour sur dépenses publicitaires auquel la publicité se rembourse exactement. Il est égal au prix de vente divisé par le bénéfice par commande avant publicité."
+    },
+    {
+      "q": "Pourquoi est-il supérieur à 1 ?",
+      "a": "Seule une partie de chaque vente est du bénéfice après les coûts. Le chiffre d'affaires doit représenter plusieurs fois les dépenses publicitaires pour couvrir les coûts en plus de la publicité."
+    },
+    {
+      "q": "Qu'est-ce que le ROAS cible ?",
+      "a": "C'est le ROAS qui vous laisse, après publicité, le pourcentage de bénéfice que vous avez saisi, calculé sur le chiffre d'affaires."
+    },
+    {
+      "q": "Quels coûts dois-je inclure ?",
+      "a": "Le coût du produit, la livraison, l'emballage, les frais de paiement et tout ce que vous payez par commande, pour que le résultat ne soit pas trop optimiste."
+    },
+    {
+      "q": "Mes données sont-elles envoyées ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

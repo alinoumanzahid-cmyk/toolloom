@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Cole o endereço longo da web.",
+  "Toque em Encurtar link.",
+  "Copie o link curto.",
+  "Compartilhe em uma mensagem, e-mail ou post."
+ ],
+ "benefits": [
+  "Links curtos são mais fáceis de compartilhar e de digitar.",
+  "Não precisa de conta.",
+  "Os links são verificados, e abusos podem ser denunciados e desativados.",
+  "Links curtos não expiram."
+ ],
+ "examples": [
+  "Encurte o link longo de uma página de produto para uma mensagem de texto.",
+  "Encurte o link de um documento para um panfleto impresso."
+ ],
+ "faq": [
+  {
+   "q": "É grátis?",
+   "a": "Sim. Não há cadastro nem cobrança."
+  },
+  {
+   "q": "Os links curtos expiram?",
+   "a": "Não. Um link curto continua funcionando, a menos que seja denunciado e desativado."
+  },
+  {
+   "q": "Posso mudar para onde um link curto leva?",
+   "a": "Não. Depois de criado, um link curto sempre leva ao mesmo endereço. Crie um novo se precisar de outro destino."
+  },
+  {
+   "q": "Que links não são permitidos?",
+   "a": "Links que não sejam http ou https, links com nome de usuário ou senha, links para endereços IP ou endereços privados, links que já foram encurtados e links para este site."
+  },
+  {
+   "q": "Vocês rastreiam quem clica no meu link?",
+   "a": "Não. Não contamos nem registramos cliques."
+  },
+  {
+   "q": "Como denuncio um link ruim?",
+   "a": "Use o formulário Denunciar um link nesta página. Um link denunciado por três pessoas diferentes é desativado."
+  }
+ ]
+}

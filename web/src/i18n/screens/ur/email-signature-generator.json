@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "ای میل سگنیچر جنریٹر",
+    "fullName": "پورا نام",
+    "jobTitle": "عہدہ",
+    "company": "کمپنی",
+    "phone": "فون",
+    "email": "ای میل",
+    "website": "ویب سائٹ",
+    "address": "پتہ",
+    "accentColour": "نمایاں رنگ",
+    "font": "فونٹ",
+    "preview": "پیش منظر",
+    "copySignature": "سگنیچر کاپی کریں",
+    "copyHtml": "HTML کوڈ کاپی کریں",
+    "pasteHelp": "کاپی کیا ہوا سگنیچر اپنے ای میل پروگرام کی سگنیچر سیٹنگز میں پیسٹ کریں۔ اگر یہ سادہ متن کے طور پر پیسٹ ہو تو HTML کوڈ کاپی کریں اور HTML کا آپشن تلاش کریں، یا ایسے سگنیچر خانے میں پیسٹ کریں جو HTML لیتا ہو۔",
+    "htmlCode": "HTML کوڈ",
+    "error.enterName": "اپنا نام درج کریں۔",
+    "error.emailInvalid": "ای میل ایڈریس درست نہیں لگتا۔",
+    "error.websiteInvalid": "ویب سائٹ ویب ایڈریس ہونی چاہیے، جیسے example.com یا https://example.com۔"
+  }
+}

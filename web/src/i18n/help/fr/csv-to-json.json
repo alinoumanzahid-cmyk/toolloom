@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Collez votre CSV dans la première zone.",
+    "Laissez le séparateur sur automatique, ou choisissez virgule, point-virgule, tabulation ou barre verticale.",
+    "Indiquez si la première ligne contient les noms des colonnes, et si les nombres doivent devenir de vrais nombres JSON.",
+    "Copiez le JSON ou téléchargez-le sous forme de fichier."
+  ],
+  "benefits": [
+    "Respecte la norme CSV pour les guillemets et les sauts de ligne dans les valeurs.",
+    "Détecte les séparateurs virgule, point-virgule, tabulation et barre verticale.",
+    "Peut convertir les nombres, true/false et les cellules vides en valeurs JSON.",
+    "Vos données ne sont jamais envoyées."
+  ],
+  "examples": [
+    "name,age sur une ligne et Ada,36 sur la suivante donne [{\"name\":\"Ada\",\"age\":36}].",
+    "Une valeur comme \"New York, NY\" entre guillemets reste une seule valeur.",
+    "Si vous désactivez la première ligne, chaque ligne devient un tableau."
+  ],
+  "faq": [
+    {
+      "q": "Comment les guillemets sont-ils gérés ?",
+      "a": "Une valeur entre guillemets doubles peut contenir des virgules et des sauts de ligne, et deux guillemets de suite en représentent un seul. Cela suit la norme CSV courante."
+    },
+    {
+      "q": "Que deviennent les cellules vides ?",
+      "a": "Avec la conversion des valeurs activée, elles deviennent null. Sans elle, elles restent du texte vide."
+    },
+    {
+      "q": "Pourquoi certains de mes nombres restent-ils du texte ?",
+      "a": "Des valeurs comme 007 ou 1e5 sont gardées en texte volontairement, car les transformer en nombres les modifierait. Seuls les nombres simples sont convertis."
+    },
+    {
+      "q": "Et si deux colonnes portent le même nom ?",
+      "a": "La seconde reçoit un tiret bas en plus, afin qu'aucune donnée ne soit perdue."
+    }
+  ]
+}

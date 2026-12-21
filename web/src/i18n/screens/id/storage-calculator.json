@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "convertTitle": "Konversi ukuran penyimpanan",
+    "size": "Ukuran",
+    "fromUnit": "Dari satuan",
+    "toUnit": "Ke satuan",
+    "enterSize": "Masukkan ukuran nol atau lebih.",
+    "fitTitle": "Berapa file yang muat",
+    "capacity": "Kapasitas drive atau kartu",
+    "capacityUnit": "Satuan kapasitas",
+    "fileSize": "Ukuran satu file",
+    "fileSizeUnit": "Satuan ukuran file",
+    "error.negative": "Kapasitas tidak boleh negatif.",
+    "error.fileZero": "Ukuran file harus di atas nol.",
+    "enterBoth": "Masukkan kapasitas dan ukuran file.",
+    "fileFits": "file muat",
+    "filesFit": "file muat",
+    "unit.B": "Byte (B)",
+    "unit.KB": "Kilobyte (KB, 1.000 B)",
+    "unit.MB": "Megabyte (MB)",
+    "unit.GB": "Gigabyte (GB)",
+    "unit.TB": "Terabyte (TB)",
+    "unit.PB": "Petabyte (PB)",
+    "unit.KiB": "Kibibyte (KiB, 1.024 B)",
+    "unit.MiB": "Mebibyte (MiB)",
+    "unit.GiB": "Gibibyte (GiB)",
+    "unit.TiB": "Tebibyte (TiB)",
+    "unit.PiB": "Pebibyte (PiB)"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Ihre Ergebnisse",
+    "empty": "Füllen Sie die markierten Felder im Formular aus, um Ihre Ergebnisse zu sehen.",
+    "na": "k. A.",
+    "error.number": "{label}: Geben Sie eine Zahl ein.",
+    "error.negative": "{label} darf nicht negativ sein.",
+    "error.max": "{label} darf nicht größer als {max} sein.",
+    "note": "Der Kartensatz ist der Online-Satz von Shopify für die USA im Tarif Basic (2,9 % + 0,30), wie im Dezember 2026 veröffentlicht. Ihr Satz hängt von Ihrem Tarif und Land ab. Prüfen Sie daher Ihre Shopify-Einstellungen und passen Sie die Felder an. Nutzen Sie das Feld für Drittanbieter, wenn Sie zusätzlich einen anderen Zahlungsanbieter als Shopify Payments verwenden.",
+    "group.order": "Eine Bestellung",
+    "group.costs": "Shopify-Kosten",
+    "field.price": "Produktpreis",
+    "field.discountPct": "Rabatt (%)",
+    "field.shipCharged": "Versand, den Sie berechnen",
+    "field.shipCost": "Versand, den Sie bezahlen",
+    "field.itemCost": "Produktkosten",
+    "field.packaging": "Verpackung",
+    "field.adCost": "Werbekosten pro Bestellung",
+    "field.payPct": "Kartensatz (%)",
+    "field.payFixed": "Feste Kartengebühr pro Bestellung",
+    "field.thirdPartyPct": "Gebühr des Drittanbieter-Zahlungsdienstes (%)",
+    "field.planMonthly": "Monatspreis des Tarifs",
+    "field.ordersPerMonth": "Bestellungen pro Monat",
+    "row.revenue": "Der Kunde zahlt",
+    "row.processing": "Kartenabwicklung",
+    "row.thirdParty": "Drittanbieter-Gebühr",
+    "row.plan": "Tarifkosten pro Bestellung",
+    "row.profit": "Gewinn pro Bestellung",
+    "row.margin": "Gewinnmarge",
+    "row.monthly": "Gewinn pro Monat"
+  }
+}

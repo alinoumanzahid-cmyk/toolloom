@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie den Verkaufspreis und die Produktkosten ein.",
+    "Fügen Sie Versand, Gebühren und weitere Kosten pro Bestellung hinzu.",
+    "Geben Sie optional den gewünschten Gewinn nach Werbekosten in Prozent ein.",
+    "Lesen Sie Ihren Break-even-ROAS und die höchsten Kosten pro Bestellung ab."
+  ],
+  "benefits": [
+    "Break-even-ROAS und Break-even-Kosten pro Bestellung.",
+    "Ziel-ROAS für den gewünschten Gewinn.",
+    "Berücksichtigt Gebühren und Versand, nicht nur die Produktkosten.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Ein Produkt für 50,00 mit Kosten von 15,00 und 5,00 Versand: Welcher ROAS deckt die Werbung?",
+    "Sehen Sie, welchen ROAS Sie brauchen, um 10 % Gewinn zu behalten."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Break-even-ROAS?",
+      "a": "Der Return on Ad Spend, bei dem sich die Werbung genau selbst bezahlt. Er entspricht dem Verkaufspreis geteilt durch den Gewinn pro Bestellung vor Werbekosten."
+    },
+    {
+      "q": "Warum ist er höher als 1?",
+      "a": "Nach Abzug der Kosten ist nur ein Teil jedes Verkaufs Gewinn. Der Umsatz muss ein Vielfaches der Werbeausgaben betragen, um neben der Werbung auch die Kosten zu decken."
+    },
+    {
+      "q": "Was ist der Ziel-ROAS?",
+      "a": "Der ROAS, bei dem Ihnen nach der Werbung der eingegebene Gewinnanteil bleibt, bezogen auf den Umsatz."
+    },
+    {
+      "q": "Welche Kosten sollte ich einbeziehen?",
+      "a": "Produktkosten, Versand, Verpackung, Zahlungsgebühren und alles andere, was Sie pro Bestellung zahlen, damit das Ergebnis nicht zu optimistisch ausfällt."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

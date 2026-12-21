@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "Pembuat tautan UTM",
+    "websiteUrl": "URL situs web",
+    "campaignSource": "Sumber kampanye",
+    "campaignMedium": "Medium kampanye",
+    "campaignName": "Nama kampanye",
+    "campaignId": "ID kampanye",
+    "campaignTerm": "Kata kunci kampanye",
+    "campaignContent": "Konten kampanye",
+    "required": "wajib",
+    "optional": "opsional",
+    "optionalTerm": "opsional, kata kunci berbayar",
+    "optionalContent": "opsional, untuk membedakan iklan",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "Opsi",
+    "lowercase": "Ubah semua nilai menjadi huruf kecil",
+    "spacesInValues": "Spasi dalam nilai",
+    "spaceEncode": "Kodekan sebagai %20",
+    "spaceUnderscore": "Ganti dengan _",
+    "spaceHyphen": "Ganti dengan -",
+    "taggedLink": "Tautan bertag Anda",
+    "utmPlaceholder": "Tautan Anda dengan tag utm muncul di sini.",
+    "copyLink": "Salin tautan",
+    "error.enterUrl": "Masukkan alamat web (URL) halaman Anda.",
+    "error.invalidUrl": "Itu bukan alamat web yang valid. Mulailah dengan https:// atau http://.",
+    "error.urlProtocol": "Alamat harus diawali https:// atau http://.",
+    "error.enterSource": "Masukkan sumber kampanye, misalnya newsletter atau google.",
+    "error.enterMedium": "Masukkan medium kampanye, misalnya email atau cpc.",
+    "error.enterCampaign": "Masukkan nama kampanye, misalnya spring_sale."
+  }
+}

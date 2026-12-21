@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "پانسہ اور سکہ اچھالنے والا",
+    "rollTitle": "پانسے پھینکیں",
+    "diceLabel": "پانسے (مثلاً d20، 2d6 یا 3d8+2)",
+    "quickAria": "فوری پانسے",
+    "error.notation": "پانسے اس طرح لکھیں: d20، 2d6 یا 3d8+2۔",
+    "error.count": "ایک وقت میں 1 سے {max} پانسے پھینکیں۔",
+    "error.sides": "پانسے کے 2 سے {max} تک رخ ہونے چاہییں۔",
+    "roll": "پھینکیں",
+    "flipTitle": "سکے اچھالیں",
+    "coinsLabel": "کتنے سکے (1 سے {max})",
+    "flip": "اچھالیں",
+    "heads": "چت",
+    "tails": "پٹ",
+    "coinSummary": "{heads} چت، {tails} پٹ",
+    "history.coins.one": "{n} سکہ",
+    "history.coins.other": "{n} سکے",
+    "recentTitle": "حالیہ نتائج",
+    "footnote": "ہر بار آپ کے براؤزر کے محفوظ بے ترتیب نمبر استعمال ہوتے ہیں، اس لیے ہر رخ کے آنے کا امکان برابر ہے۔"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan biaya tetap Anda untuk periode tersebut.",
+    "Masukkan harga jual dan biaya variabel per unit.",
+    "Jika mau, masukkan laba yang Anda inginkan.",
+    "Lihat jumlah unit dan penjualan yang Anda butuhkan."
+  ],
+  "benefits": [
+    "Unit dan penjualan titik impas dalam satu langkah.",
+    "Target laba opsional.",
+    "Menampilkan kontribusi per unit dan margin.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Biaya tetap 5.000, harga 50, biaya variabel 30: 250 unit untuk balik modal.",
+    "Tambahkan target laba 2.000 untuk melihat unit yang dibutuhkan."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu biaya tetap dan biaya variabel?",
+      "a": "Biaya tetap besarnya sama berapa pun yang Anda jual, seperti sewa. Biaya variabel naik di setiap unit, seperti bahan dan ongkos kirim."
+    },
+    {
+      "q": "Apa itu kontribusi per unit?",
+      "a": "Harga jual dikurangi biaya variabel. Setiap penjualan menyumbang sebesar itu untuk menutup biaya tetap Anda."
+    },
+    {
+      "q": "Mengapa hasilnya dibulatkan ke atas?",
+      "a": "Anda tidak bisa menjual sebagian unit, jadi hasilnya adalah bilangan bulat pertama yang sama dengan atau di atas titik impas."
+    },
+    {
+      "q": "Bagaimana jika harga lebih rendah dari biaya variabel?",
+      "a": "Setiap penjualan merugi, jadi Anda tidak akan pernah balik modal. Alat ini akan menyarankan agar harga dinaikkan atau biaya dikurangi."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

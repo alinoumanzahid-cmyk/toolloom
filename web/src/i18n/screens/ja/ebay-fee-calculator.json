@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "計算結果",
+    "empty": "フォームの必須項目を入力すると、結果が表示されます。",
+    "na": "該当なし",
+    "error.number": "{label}：数値を入力してください。",
+    "error.negative": "{label}はマイナスにできません。",
+    "error.max": "{label}は{max}以下にしてください。",
+    "note": "初期値は、2026年12月時点でeBayが公表していた、ほとんどのカテゴリーに適用される米国の標準料率です。料率はカテゴリーやストアの契約によって異なるため、eBayの手数料のページを確認して各項目を編集してください。広告費は商品価格をもとに計算します。",
+    "group.sale": "販売内容",
+    "group.rates": "eBayの手数料率",
+    "field.price": "商品価格",
+    "field.shipCharged": "購入者に請求する送料",
+    "field.taxPct": "購入者の消費税（%）",
+    "field.taxPct.hint": "eBayは税込みの合計額に手数料をかけます",
+    "field.itemCost": "商品の仕入れ値",
+    "field.shipCost": "あなたが支払う送料",
+    "field.fvfPct": "落札手数料（%）",
+    "field.tierAbove": "この合計額を超えると低い料率を適用",
+    "field.tierPct": "それを超えた分の料率（%）",
+    "field.perOrderLow": "1注文あたりの手数料（10以下の注文）",
+    "field.perOrderHigh": "1注文あたりの手数料（10を超える注文）",
+    "field.adPct": "Promoted Listings広告の料率（%）",
+    "row.buyerTotal": "購入者の合計額（手数料の算出基準）",
+    "row.finalValue": "落札手数料",
+    "row.perOrder": "1注文あたりの手数料",
+    "row.ads": "広告費",
+    "row.fees": "eBay手数料の合計",
+    "row.profit": "利益",
+    "row.margin": "利益率"
+  }
+}

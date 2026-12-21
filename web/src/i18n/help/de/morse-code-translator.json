@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wählen Sie Text in Morse oder Morse in Text.",
+    "Geben Sie Ihre Nachricht ein oder fügen Sie sie ein. Trennen Sie bei Morse Buchstaben durch ein Leerzeichen und Wörter durch /.",
+    "Lesen Sie das Ergebnis und drücken Sie auf Kopieren.",
+    "Drücken Sie auf Ton abspielen, um den Morsecode in Ihrer gewählten Geschwindigkeit zu hören."
+  ],
+  "benefits": [
+    "Übersetzt in beide Richtungen.",
+    "Enthält Ziffern und gängige Satzzeichen.",
+    "Spielt den Code als Ton mit 5 bis 30 Wörtern pro Minute ab.",
+    "Kostenlos und privat."
+  ],
+  "examples": [
+    "SOS ist ... --- ...",
+    "HELLO WORLD ist .... . .-.. .-.. --- / .-- --- .-. .-.. -..",
+    "Die Zahl 123 ist .---- ..--- ...--"
+  ],
+  "faq": [
+    {
+      "q": "Wie schreibe ich Morsecode?",
+      "a": "Nutzen Sie einen Punkt für ein kurzes Signal und einen Strich für ein langes. Lassen Sie zwischen Buchstaben ein Leerzeichen und zwischen Wörtern einen Schrägstrich."
+    },
+    {
+      "q": "Was ist mit Akzenten und anderen Sprachen?",
+      "a": "Akzente werden entfernt, aus é wird also e. Zeichen, für die Morse keinen Code hat, etwa Emojis, werden übersprungen, und die Seite listet sie auf."
+    },
+    {
+      "q": "Wie ist der Ton getaktet?",
+      "a": "Ein Strich ist dreimal so lang wie ein Punkt. Zwischen den Signalen liegt eine Punktlänge Stille, zwischen Buchstaben drei und zwischen Wörtern sieben, wie im Standard."
+    },
+    {
+      "q": "Warum höre ich keinen Ton?",
+      "a": "Drehen Sie die Lautstärke Ihres Geräts auf. Browser spielen Ton erst ab, nachdem Sie eine Taste gedrückt haben, und Ton abspielen ist so eine Taste."
+    }
+  ]
+}

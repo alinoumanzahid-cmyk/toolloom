@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "Creador de enlaces UTM",
+    "websiteUrl": "URL del sitio web",
+    "campaignSource": "Fuente de la campaña",
+    "campaignMedium": "Medio de la campaña",
+    "campaignName": "Nombre de la campaña",
+    "campaignId": "ID de la campaña",
+    "campaignTerm": "Término de la campaña",
+    "campaignContent": "Contenido de la campaña",
+    "required": "obligatorio",
+    "optional": "opcional",
+    "optionalTerm": "opcional, palabras clave de pago",
+    "optionalContent": "opcional, distingue los anuncios",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "Opciones",
+    "lowercase": "Pasar todos los valores a minúsculas",
+    "spacesInValues": "Espacios en los valores",
+    "spaceEncode": "Codificar como %20",
+    "spaceUnderscore": "Reemplazar por _",
+    "spaceHyphen": "Reemplazar por -",
+    "taggedLink": "Tu enlace con etiquetas",
+    "utmPlaceholder": "Tu enlace con las etiquetas utm aparece aquí.",
+    "copyLink": "Copiar enlace",
+    "error.enterUrl": "Escribe la dirección web (URL) de tu página.",
+    "error.invalidUrl": "Esa no es una dirección web válida. Empieza con https:// o http://.",
+    "error.urlProtocol": "La dirección debe empezar con https:// o http://.",
+    "error.enterSource": "Escribe una fuente de campaña, por ejemplo newsletter o google.",
+    "error.enterMedium": "Escribe un medio de campaña, por ejemplo email o cpc.",
+    "error.enterCampaign": "Escribe un nombre de campaña, por ejemplo venta_primavera."
+  }
+}

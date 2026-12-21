@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "ariaCsvToJson": "CSV 转 JSON 转换器",
+    "yourCsv": "你的 CSV",
+    "json": "JSON",
+    "separator": "分隔符",
+    "delim.auto": "自动检测",
+    "delim.comma": "逗号",
+    "delim.semicolon": "分号",
+    "delim.tab": "制表符",
+    "delim.pipe": "竖线",
+    "firstRowHeader": "第一行是列名",
+    "convertTypes": "将数字、true/false 和空单元格转为 JSON 值",
+    "rowsConverted.other": "已转换 {n} 行。",
+    "downloadJson": "下载 .json",
+    "resultPlaceholder": "结果会显示在这里。",
+    "pastePlaceholder": "在这里粘贴…"
+  }
+}

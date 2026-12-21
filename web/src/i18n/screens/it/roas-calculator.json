@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "La spesa pubblicitaria deve essere maggiore di zero.",
+    "error.revenue": "Le entrate non possono essere negative.",
+    "error.margin": "Il margine di profitto deve essere maggiore di 0 e al massimo 100.",
+    "yourAds": "Le tue inserzioni",
+    "adSpend": "Spesa pubblicitaria",
+    "revenue": "Entrate dalle inserzioni",
+    "margin": "Margine di profitto prima della pubblicità (%)",
+    "optional": "facoltativo",
+    "yourResults": "I tuoi risultati",
+    "roas": "ROAS",
+    "return": "Ritorno",
+    "acos": "ACOS",
+    "breakEven": "ROAS di pareggio",
+    "profit": "Profitto dopo la spesa pubblicitaria",
+    "empty": "Inserisci la spesa pubblicitaria e le entrate."
+  }
+}

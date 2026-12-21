@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "JavaScript 压缩工具",
+    "jsMinifier.yourJs": "你的 JavaScript",
+    "jsMinifier.placeholder": "在这里粘贴 JavaScript…",
+    "options": "选项",
+    "jsMinifier.rename": "缩短函数内部的变量名和函数名",
+    "jsMinifier.module": "我的代码是 ES 模块（同时缩短顶层名称）",
+    "jsMinifier.minify": "压缩",
+    "jsMinifier.minifying": "正在压缩…",
+    "jsMinifier.lineColumn": "第 {line} 行，第 {column} 列：",
+    "jsMinifier.line": "第 {line} 行：",
+    "result": "结果",
+    "jsMinifier.outPlaceholder": "压缩后的代码会显示在这里。",
+    "saved": "{before} → {after}。节省 {saved}（{percent}%）。",
+    "common.copy": "复制",
+    "common.copied": "已复制",
+    "common.clear": "清除"
+  }
+}

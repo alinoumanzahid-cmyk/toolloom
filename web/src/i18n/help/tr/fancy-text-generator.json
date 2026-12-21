@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Metninizi kutuya yazın.",
+    "Aşağıdaki stillere göz atın. Siz yazdıkça hepsi güncellenir.",
+    "Beğendiğinizin yanındaki Kopyala’ya basın ve istediğiniz yere yapıştırın."
+  ],
+  "benefits": [
+    "Kalın, el yazısı, gotik, çift çizgili, balon ve ters çevrilmiş dahil 19 stil.",
+    "Karakterler düz Unicode metin olduğu için çoğu yerde çalışır.",
+    "Siz yazdıkça güncellenir.",
+    "Ücretsiz ve gizli."
+  ],
+  "examples": [
+    "Hello, kalın stilde 𝐇𝐞𝐥𝐥𝐨, çift çizgili stilde ℍ𝕖𝕝𝕝𝕠 olur.",
+    "Balon stilinde abc, ⓐⓑⓒ olur.",
+    "Ters çevrilmişken hello, ollǝɥ olarak okunur."
+  ],
+  "faq": [
+    {
+      "q": "Bunlar gerçek yazı tipleri mi?",
+      "a": "Hayır. Unicode standardındaki, farklı yazı tiplerine benzeyen özel harflerdir. Bu yüzden yazı tipi seçmenize izin vermeyen uygulamalara da yapıştırılabilirler."
+    },
+    {
+      "q": "Bazı karakterler neden kutu olarak görünüyor?",
+      "a": "Bazı stiller nadir simgeler kullanır ve bazı uygulamalarda veya eski cihazlarda bunları gösteren bir yazı tipi yoktur. Bu olursa başka bir stil deneyin."
+    },
+    {
+      "q": "Erişilebilirlik veya SEO için iyi mi?",
+      "a": "Pek değil. Ekran okuyucular bunları harf harf okuyabilir veya atlayabilir; arama motorları da bunları normal kelimelerle eşleştirmeyebilir. Önemli metin için değil, süsleme için kullanın."
+    },
+    {
+      "q": "Bazı stillerde rakamlar veya büyük harfler neden değişmiyor?",
+      "a": "Bazı alfabelerde Unicode’da rakam veya büyük harf yoktur; bu karakterler olduğu gibi kalır."
+    }
+  ]
+}

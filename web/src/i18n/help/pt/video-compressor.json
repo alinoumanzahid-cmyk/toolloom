@@ -1,0 +1,41 @@
+{
+ "howTo": [
+  "Escolha um arquivo de vídeo ou arraste-o para a caixa.",
+  "Escolha o quanto reduzir: leve, equilibrado ou forte.",
+  "Toque em Comprimir vídeo e mantenha a aba aberta. Vídeos longos demoram um pouco.",
+  "O MP4 menor é salvo na pasta de downloads e a ferramenta mostra quanto ele diminuiu."
+ ],
+ "benefits": [
+  "Três níveis claros, sem configurações técnicas para aprender.",
+  "Salva um MP4 padrão que toca em quase todo lugar.",
+  "Seu vídeo nunca sai do seu dispositivo.",
+  "Mostra quanto espaço você economizou."
+ ],
+ "examples": [
+  "Reduza um vídeo de celular para que ele caiba em um e-mail.",
+  "Deixe uma gravação de tela pequena o bastante para compartilhar em um app de conversa.",
+  "Libere espaço comprimindo vídeos antigos."
+ ],
+ "faq": [
+  {
+   "q": "Quanto menor meu vídeo vai ficar?",
+   "a": "Depende do vídeo. O equilibrado costuma deixar vídeos de celular várias vezes menores, e o forte os deixa menores ainda. A ferramenta mostra a economia quando termina."
+  },
+  {
+   "q": "A qualidade vai piorar?",
+   "a": "Comprimir sempre tira algum detalhe. O leve mantém a qualidade alta, o equilibrado fica bom em celulares e notebooks, e o forte é para quando o tamanho importa mais. Ele também reduz a resolução para 1080p, 720p ou 480p se o vídeo for maior."
+  },
+  {
+   "q": "Por que é lento?",
+   "a": "O trabalho acontece no seu computador ou celular, não em um servidor. Vídeos longos e de alta resolução podem levar muitos minutos."
+  },
+  {
+   "q": "Qual é o limite de tamanho?",
+   "a": "300 MB, porque o vídeo fica na memória do navegador."
+  },
+  {
+   "q": "E se o resultado ficar maior?",
+   "a": "Vídeos que já estão comprimidos podem sair do mesmo tamanho ou maiores. A ferramenta avisa, e você pode ficar com o original."
+  }
+ ]
+}

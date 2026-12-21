@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Incolla il tuo JSON, un array di oggetti, nella prima casella.",
+    "Scegli il separatore che preferisci.",
+    "Copia il CSV, oppure scaricalo come file .csv che si apre in Excel."
+  ],
+  "benefits": [
+    "Crea le colonne da ogni chiave che trova, quindi nessun dato va perso.",
+    "Mette tra virgolette i valori che contengono virgole, virgolette o a capo.",
+    "Il file scaricato si apre correttamente in Excel, accenti compresi.",
+    "I tuoi dati non lasciano mai il dispositivo."
+  ],
+  "examples": [
+    "[{\"a\":1},{\"a\":2}] diventa una riga di intestazione a seguita da 1 e 2.",
+    "Gli oggetti con chiavi diverse ottengono una colonna per ogni chiave, e i vuoti restano celle vuote.",
+    "Oggetti annidati ed elenchi vengono scritti come testo JSON dentro la cella."
+  ],
+  "faq": [
+    {
+      "q": "Quale JSON posso convertire?",
+      "a": "Un array di oggetti, che è la forma abituale dei dati delle API, oppure un array di array. Un singolo oggetto viene trattato come una riga."
+    },
+    {
+      "q": "Che fine fanno i dati annidati?",
+      "a": "Elenchi e oggetti dentro un valore vengono scritti come testo JSON in quella cella, perché una cella di un foglio di calcolo contiene un solo valore."
+    },
+    {
+      "q": "Perché il download inizia con un segno nascosto?",
+      "a": "È un byte order mark che dice a Excel che il file è in UTF-8, così accenti e altre lingue vengono visualizzati correttamente."
+    },
+    {
+      "q": "Posso cambiare il separatore?",
+      "a": "Sì. Scegli virgola, punto e virgola, tabulazione o barra verticale. In alcune regioni i fogli di calcolo usano il punto e virgola."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Bir PDF seçin veya kutuya sürükleyin.",
+    "İmzanızı oluşturun: fare veya parmağınızla çizin ya da adınızı yazın.",
+    "Sayfayı seçin, boyutu ayarlayın, sonra imzanın gelmesini istediğiniz yere sayfa önizlemesinde tıklayın.",
+    "İmzala ve indir’e basın."
+  ],
+  "benefits": [
+    "Fare, dokunmatik yüzey veya telefonda parmağınızla çizin.",
+    "Kaydetmeden önce imzayı sayfada görün.",
+    "Belgeniz ve imzanız cihazınızdan hiç çıkmaz.",
+    "Hesap yok, filigran yok, kullanım sınırı yok."
+  ],
+  "examples": [
+    "Bir kira formunu son sayfasından imzalayıp geri gönderin.",
+    "Kısa bir sözleşmeye yazılı bir ad ekleyin.",
+    "Bir mektubun sağ altına imza yerleştirin."
+  ],
+  "faq": [
+    {
+      "q": "Bu yasal olarak bağlayıcı bir imza mı?",
+      "a": "İmzanızın bir resmini ekler; birçok kişi ve kurum bunu günlük belgelerde kabul eder. Sertifikalı bir dijital imza değildir. Sertifikalı imza gerektiren sözleşmeler için karşı tarafa ne istediğini sorun."
+    },
+    {
+      "q": "Belgem yükleniyor mu?",
+      "a": "Hayır. PDF ve imzanız yalnızca tarayıcınızda işlenir."
+    },
+    {
+      "q": "Birden fazla sayfayı imzalayabilir miyim?",
+      "a": "Bir sayfayı imzalayın, sonra imzalı dosyayı yeniden seçip sonraki sayfayı imzalayın."
+    },
+    {
+      "q": "Döndürülmüş bir sayfayı neden imzalayamıyorum?",
+      "a": "Çevrilmiş bir sayfa imzayı yanlış yere koyar. Önce PDF Döndürücü ile sayfayı dik hale getirin."
+    },
+    {
+      "q": "Metin alanlarını da doldurabilir miyim?",
+      "a": "Bu araçta hayır. Yalnızca bir imza resmi ekler."
+    }
+  ]
+}

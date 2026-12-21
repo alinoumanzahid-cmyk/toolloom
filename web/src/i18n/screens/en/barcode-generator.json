@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "Barcode generator",
+    "barcodeType": "Barcode type",
+    "textOrNumber": "Text or number",
+    "forExample": "For example {example}",
+    "hint.code128": "Letters, numbers and symbols. Good for shipping labels and inventory.",
+    "hint.ean13": "12 or 13 digits. Used on products sold in most of the world.",
+    "hint.upca": "11 or 12 digits. Used on products in the USA and Canada.",
+    "hint.code39": "Capital letters, digits and - . $ / + % and space.",
+    "barWidthColon": "Bar width:",
+    "barWidth": "Bar width",
+    "heightColon": "Height:",
+    "height": "Height",
+    "showNumber": "Show the number under the bars",
+    "encoded": "Encoded:",
+    "barcodeFor": "Barcode for {text}",
+    "downloadPng": "Download PNG",
+    "downloadSvg": "Download SVG",
+    "error.ean13Digits": "EAN-13 needs 12 digits (the check digit is added) or 13 digits.",
+    "error.upcaDigits": "UPC-A needs 11 digits (the check digit is added) or 12 digits.",
+    "error.enterText": "Enter some text.",
+    "error.max40": "Use 40 characters or fewer.",
+    "error.max80": "Use 80 characters or fewer.",
+    "error.code128Chars": "Code 128 here supports letters, digits and keyboard symbols only (no accents or emoji).",
+    "error.checkDigit": "The last digit should be {cd} for these numbers, not {last}. Remove it and it will be added for you.",
+    "error.code39Char": "Code 39 cannot hold “{bad}”. Use capital letters, digits, space and - . $ / + %."
+  }
+}

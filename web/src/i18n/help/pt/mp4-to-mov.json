@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Escolha ou solte um vídeo MP4.",
+  "Toque em Converter para MOV.",
+  "Aguarde enquanto ele trabalha. Vídeos grandes demoram mais.",
+  "Seu arquivo MOV é salvo na pasta de downloads."
+ ],
+ "benefits": [
+  "Sem envio de arquivos, então é privado e funciona com arquivos grandes.",
+  "Sem marca d'água, sem cadastro e sem limite de quantidade.",
+  "Muitas vezes copia o vídeo sem recodificar, então a qualidade é mantida.",
+  "Mostra o progresso e permite cancelar."
+ ],
+ "examples": [
+  "Converta um vídeo MP4 para que ele toque em um aparelho que pede MOV.",
+  "Prepare uma versão MOV de um vídeo para um site ou um e-mail."
+ ],
+ "faq": [
+  {
+   "q": "Meu vídeo é enviado para algum servidor?",
+   "a": "Não. A conversão é feita no seu navegador. Nada é enviado a um servidor."
+  },
+  {
+   "q": "A qualidade vai cair?",
+   "a": "Se as imagens e o som do seu arquivo MP4 já estiverem em uma forma que o MOV aceita, eles são copiados como estão, o que é rápido e não perde qualidade. Se não, o navegador os codifica de novo, o que demora mais."
+  },
+  {
+   "q": "Por que meu vídeo não converte?",
+   "a": "Os navegadores só conseguem decodificar alguns formatos de vídeo. Vídeos feitos com H.264 quase sempre funcionam. Alguns formatos mais novos, como HEVC (H.265), não funcionam em todos os navegadores."
+  },
+  {
+   "q": "E se o som estiver faltando?",
+   "a": "Se o seu navegador não conseguir converter o som deste tipo de arquivo, o vídeo é salvo sem som e a página avisa. Tente o Chrome ou o Edge em um computador."
+  },
+  {
+   "q": "Qual é o tamanho máximo do arquivo?",
+   "a": "Até 800 MB. Vídeos grandes usam muita memória, então feche as outras abas e mantenha esta aberta."
+  },
+  {
+   "q": "Posso converter vários arquivos?",
+   "a": "Um de cada vez. Toque em Limpar e escolha o próximo."
+  }
+ ]
+}

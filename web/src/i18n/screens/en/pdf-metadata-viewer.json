@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "PDF metadata viewer",
+    "row.title": "Title",
+    "row.author": "Author",
+    "row.subject": "Subject",
+    "row.keywords": "Keywords",
+    "row.creator": "Created with",
+    "row.producer": "PDF producer",
+    "row.created": "Created",
+    "row.modified": "Last modified",
+    "row.pages": "Pages",
+    "row.version": "PDF version",
+    "row.pageSize": "First page size",
+    "notSet": "Not set",
+    "unknown": "Unknown",
+    "note": "Shows the standard document properties stored in the PDF. Dates are shown in UTC.",
+    "chooseAnother": "Choose another PDF"
+  }
+}

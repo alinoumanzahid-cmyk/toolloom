@@ -1,0 +1,43 @@
+{
+  "howTo": [
+    "Tambahkan PDF Anda.",
+    "Baca judul, penulis, tanggal, dan properti lainnya.",
+    "Periksa semuanya sebelum Anda membagikan file."
+  ],
+  "benefits": [
+    "Menampilkan apa yang diungkap file tentang Anda sebelum Anda mengirimnya.",
+    "Mencakup tanggal pembuatan dan perubahan dalam UTC.",
+    "Menampilkan jumlah halaman, versi PDF, dan ukuran halaman pertama.",
+    "Privat: PDF Anda tidak pernah keluar dari perangkat."
+  ],
+  "examples": [
+    "Periksa apakah kontrak masih mencantumkan nama Anda sebagai penulis sebelum dikirim lewat email.",
+    "Lihat program apa yang membuat sebuah PDF dan kapan terakhir diubah."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu metadata PDF?",
+      "a": "Informasi yang tersimpan di dalam PDF selain halamannya: judul, penulis, subjek, kata kunci, program pembuatnya, dan tanggal."
+    },
+    {
+      "q": "Mengapa ini penting?",
+      "a": "Metadata bisa menampilkan nama Anda, perusahaan Anda, atau software yang Anda pakai. Periksa dulu sebelum membagikan file secara publik."
+    },
+    {
+      "q": "Mengapa beberapa kolom tertulis Tidak diatur?",
+      "a": "Program yang membuat PDF tidak menyimpan nilai untuk kolom tersebut."
+    },
+    {
+      "q": "Apakah ini menampilkan semua detail tersembunyi?",
+      "a": "Alat ini menampilkan properti dokumen standar. Beberapa program menambahkan detail lain di tempat lain, yang tidak dibaca oleh alat ini."
+    },
+    {
+      "q": "Bisakah saya mengedit metadata di sini?",
+      "a": "Belum. Alat ini hanya menampilkannya."
+    },
+    {
+      "q": "Apakah PDF saya diunggah?",
+      "a": "Tidak. PDF dibaca di browser Anda dan tidak pernah dikirim ke server."
+    }
+  ]
+}

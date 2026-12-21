@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "Slug 生成器",
+    "yourText": "你的标题或文字",
+    "separator": "分隔符",
+    "dash": "连字符（-）",
+    "underscore": "下划线（_）",
+    "longest": "Slug 最大长度（字符）",
+    "optional": "选填",
+    "lower": "转为小写",
+    "stopWords": "删除常见的短词（a、the、of、and…）",
+    "yourSlug": "你的 Slug"
+  }
+}

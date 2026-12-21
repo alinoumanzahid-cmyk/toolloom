@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "모스 부호 번역기",
+    "morse.direction": "변환 방향",
+    "morse.textToMorse": "텍스트 → 모스 부호",
+    "morse.morseToText": "모스 부호 → 텍스트",
+    "morse.yourText": "텍스트 입력",
+    "morse.yourMorse": "모스 부호 입력",
+    "morse.separate": "글자는 공백으로, 단어는 / 또는 공백 두 칸으로 구분하세요.",
+    "morse.skipped": "모스 부호가 없는 문자는 건너뛰었습니다: {chars}",
+    "morse.result": "결과",
+    "morse.speedBefore": "재생 속도: ",
+    "morse.speedAfter": " WPM",
+    "morse.speed": "속도",
+    "morse.stop": "정지",
+    "morse.play": "소리 재생",
+    "common.clear": "지우기"
+  }
+}

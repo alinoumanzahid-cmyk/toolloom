@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "Pemendek URL",
+    "linkLabel": "Tautan yang akan dipendekkan",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "Memendekkan…",
+    "shorten": "Pendekkan tautan",
+    "privacyNote": "Berbeda dari alat kami yang lain, alat ini menyimpan tautan Anda di server kami agar tautan pendeknya bisa berfungsi. Jangan memendekkan tautan yang berisi informasi pribadi. Baca kebijakan privasi untuk detailnya.",
+    "yourShortLink": "Tautan pendek Anda:",
+    "goesTo": "Menuju ke {target}",
+    "copyShort": "Salin tautan pendek",
+    "reportTitle": "Laporkan tautan",
+    "reportIntro": "Menemukan tautan pendek yang dipakai untuk spam, penipuan, malware, atau hal ilegal? Laporkan di sini. Tautan yang dilaporkan oleh tiga orang berbeda akan dinonaktifkan.",
+    "reportLinkLabel": "Tautan pendek yang dilaporkan",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "Alasan",
+    "reason.spam": "Spam",
+    "reason.phishing": "Penipuan atau phishing",
+    "reason.malware": "Malware",
+    "reason.illegal": "Konten ilegal",
+    "reason.else": "Lainnya",
+    "sendReport": "Kirim laporan",
+    "error.network": "Tidak dapat menjangkau layanan. Periksa koneksi Anda lalu coba lagi.",
+    "error.generic": "Terjadi kesalahan.",
+    "report.disabled": "Terima kasih. Tautan ini sudah dinonaktifkan.",
+    "report.received": "Terima kasih. Laporan Anda sudah diterima."
+  }
+}

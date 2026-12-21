@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "ariaLabel": "Compressore video",
+    "shrink": "Quanto ridurre",
+    "level.light": "Leggera: buona qualità, un po' più piccolo",
+    "level.balanced": "Equilibrata: molto più piccolo, con un bell'aspetto",
+    "level.strong": "Forte: file più piccolo, qualità inferiore",
+    "smaller": "Il file è più piccolo del {saved}%.",
+    "notSmaller": "Il risultato non è più piccolo dell'originale, quindi se preferisci tieni l'originale.",
+    "compress": "Comprimi video",
+    "privacy": "Il tuo video resta sul tuo dispositivo. La compressione è lenta, quindi i video lunghi possono richiedere molti minuti. La prima volta questo strumento scarica circa 30 MB. Usa FFmpeg (vedi Open source)."
+  }
+}

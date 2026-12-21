@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "URL shortener",
+    "linkLabel": "Link to shorten",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "Shortening…",
+    "shorten": "Shorten link",
+    "privacyNote": "Unlike our other tools, this one stores your link on our server so the short link can work. Do not shorten links that contain private information. Read the privacy policy for details.",
+    "yourShortLink": "Your short link:",
+    "goesTo": "Goes to {target}",
+    "copyShort": "Copy short link",
+    "reportTitle": "Report a link",
+    "reportIntro": "Found a short link used for spam, scams, malware or anything illegal? Report it here. A link reported by three different people is switched off.",
+    "reportLinkLabel": "Short link to report",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "Reason",
+    "reason.spam": "Spam",
+    "reason.phishing": "Scam or phishing",
+    "reason.malware": "Malware",
+    "reason.illegal": "Illegal content",
+    "reason.else": "Something else",
+    "sendReport": "Send report",
+    "error.network": "Could not reach the service. Check your connection and try again.",
+    "error.generic": "Something went wrong.",
+    "report.disabled": "Thank you. This link has been switched off.",
+    "report.received": "Thank you. Your report was received."
+  }
+}

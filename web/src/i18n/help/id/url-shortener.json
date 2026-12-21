@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tempel alamat web yang panjang.",
+    "Tekan Persingkat tautan.",
+    "Salin tautan pendeknya.",
+    "Bagikan lewat pesan, email, atau postingan."
+  ],
+  "benefits": [
+    "Tautan pendek lebih mudah dibagikan dan diketik.",
+    "Tanpa perlu akun.",
+    "Tautan diperiksa, dan penyalahgunaan bisa dilaporkan lalu dinonaktifkan.",
+    "Tautan pendek tidak kedaluwarsa."
+  ],
+  "examples": [
+    "Persingkat tautan halaman produk yang panjang untuk pesan teks.",
+    "Persingkat tautan dokumen untuk brosur cetak."
+  ],
+  "faq": [
+    {
+      "q": "Apakah gratis?",
+      "a": "Ya. Tanpa daftar dan tanpa biaya."
+    },
+    {
+      "q": "Apakah tautan pendek kedaluwarsa?",
+      "a": "Tidak. Tautan pendek tetap berfungsi kecuali dilaporkan dan dinonaktifkan."
+    },
+    {
+      "q": "Bisakah saya mengubah tujuan tautan pendek?",
+      "a": "Tidak. Setelah dibuat, tautan pendek selalu menuju alamat yang sama. Buat yang baru jika Anda butuh tujuan lain."
+    },
+    {
+      "q": "Tautan apa yang tidak diizinkan?",
+      "a": "Tautan yang bukan http atau https, tautan dengan nama pengguna atau kata sandi, tautan ke alamat IP atau alamat privat, tautan yang sudah dipersingkat, dan tautan ke situs web ini."
+    },
+    {
+      "q": "Apakah klik pada tautan saya dilacak?",
+      "a": "Tidak. Kami tidak menghitung atau mencatat klik."
+    },
+    {
+      "q": "Bagaimana cara melaporkan tautan bermasalah?",
+      "a": "Gunakan formulir Laporkan tautan di halaman ini. Tautan yang dilaporkan oleh tiga orang berbeda akan dinonaktifkan."
+    }
+  ]
+}

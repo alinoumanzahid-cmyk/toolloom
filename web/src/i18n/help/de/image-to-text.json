@@ -1,0 +1,46 @@
+{
+  "howTo": [
+    "Ziehen Sie ein Bild auf die Seite oder drücken Sie auf Bild auswählen.",
+    "Wählen Sie die Sprache des Textes im Bild.",
+    "Drücken Sie auf Text extrahieren und warten Sie, bis er gelesen ist. Beim ersten Mal je Sprache dauert es etwas länger, weil das Lesemodul geladen werden muss.",
+    "Prüfen Sie den Text, korrigieren Sie kleine Fehler im Feld und drücken Sie dann auf Kopieren oder laden Sie eine .txt-Datei herunter."
+  ],
+  "benefits": [
+    "Privat: Das Bild wird auf Ihrem Gerät gelesen und nie hochgeladen.",
+    "Funktioniert mit Fotos von Seiten, Screenshots und Scans.",
+    "Sie können den Text bearbeiten, bevor Sie ihn kopieren oder herunterladen.",
+    "Kostenlos, ohne Anmeldung und ohne Wasserzeichen."
+  ],
+  "examples": [
+    "Fotografieren Sie eine gedruckte Seite und kopieren Sie den Text in ein Dokument.",
+    "Holen Sie den Text aus einem Screenshot einer Fehlermeldung oder eines Chats.",
+    "Machen Sie aus einem gescannten Kassenbon durchsuchbaren Text.",
+    "Lesen Sie das Foto einer spanischen Speisekarte oder eines französischen Straßenschilds und kopieren Sie es in einen Übersetzer."
+  ],
+  "faq": [
+    {
+      "q": "Was ist OCR?",
+      "a": "OCR steht für optische Zeichenerkennung (englisch optical character recognition). Diese Software liest die Buchstaben in einem Bild und macht daraus Text, den Sie kopieren und bearbeiten können."
+    },
+    {
+      "q": "Wird mein Bild hochgeladen?",
+      "a": "Nein. Das Lesemodul läuft auf Ihrem Gerät, und seine Dateien werden von dieser Seite geladen. Ihr Bild wird nirgendwohin gesendet."
+    },
+    {
+      "q": "Welche Sprachen kann es lesen?",
+      "a": "Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Italienisch, Russisch, Türkisch, Arabisch, Urdu, Hindi, Chinesisch (vereinfacht), Japanisch und Koreanisch. Wählen Sie die Sprache des Textes vor dem Start, denn das Lesemodul arbeitet am besten, wenn es weiß, was es erwarten kann."
+    },
+    {
+      "q": "Wie erhalte ich das beste Ergebnis?",
+      "a": "Nutzen Sie ein scharfes, gut beleuchtetes Bild von vorn mit dunklem Text auf hellem Hintergrund. Schneiden Sie alles weg, was kein Text ist. Handschrift, gewölbte Seiten und sehr kleine Schrift werden weniger genau gelesen."
+    },
+    {
+      "q": "Warum dauert der erste Durchlauf länger?",
+      "a": "Beim ersten Mal werden das Lesemodul und die Daten für Ihre Sprache geladen, etwa 7 MB für Englisch und 3 bis 8 MB für andere. Ihr Browser behält sie danach, sodass spätere Durchläufe schneller starten."
+    },
+    {
+      "q": "Kann es eine Seite mit zwei Sprachen lesen?",
+      "a": "Wählen Sie die Hauptsprache. Wörter in der anderen Sprache können Fehler enthalten, besonders wenn sie ein anderes Alphabet nutzt."
+    }
+  ]
+}

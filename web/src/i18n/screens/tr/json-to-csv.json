@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaJsonToCsv": "JSON - CSV dönüştürücü",
+    "yourJson": "JSON’unuz",
+    "csv": "CSV",
+    "separator": "Ayırıcı",
+    "delim.comma": "Virgül",
+    "delim.semicolon": "Noktalı virgül",
+    "delim.tab": "Sekme",
+    "delim.pipe": "Dikey çizgi",
+    "rowsConverted.one": "{n} satır dönüştürüldü.",
+    "rowsConverted.other": "{n} satır dönüştürüldü.",
+    "downloadCsv": ".csv indir",
+    "resultPlaceholder": "Sonuç burada görünür.",
+    "pastePlaceholder": "Buraya yapıştırın…"
+  }
+}

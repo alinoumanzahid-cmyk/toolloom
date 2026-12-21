@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "PDF मेटाडेटा व्यूअर",
+    "row.title": "शीर्षक",
+    "row.author": "लेखक",
+    "row.subject": "विषय",
+    "row.keywords": "कीवर्ड",
+    "row.creator": "जिससे बनी",
+    "row.producer": "PDF बनाने वाला",
+    "row.created": "बनाई गई",
+    "row.modified": "आख़िरी बार बदली गई",
+    "row.pages": "पन्ने",
+    "row.version": "PDF वर्ज़न",
+    "row.pageSize": "पहले पन्ने का आकार",
+    "notSet": "सेट नहीं है",
+    "unknown": "अज्ञात",
+    "note": "PDF में सेव की गई दस्तावेज़ की सामान्य जानकारी दिखाता है। तारीख़ें UTC में दिखाई गई हैं।",
+    "chooseAnother": "दूसरी PDF चुनें"
+  }
+}

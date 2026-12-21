@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "ईमेल सिग्नेचर जनरेटर",
+    "fullName": "पूरा नाम",
+    "jobTitle": "पद",
+    "company": "कंपनी",
+    "phone": "फ़ोन",
+    "email": "ईमेल",
+    "website": "वेबसाइट",
+    "address": "पता",
+    "accentColour": "मुख्य रंग",
+    "font": "फ़ॉन्ट",
+    "preview": "प्रीव्यू",
+    "copySignature": "सिग्नेचर कॉपी करें",
+    "copyHtml": "HTML कोड कॉपी करें",
+    "pasteHelp": "कॉपी किया सिग्नेचर अपने ईमेल प्रोग्राम की सिग्नेचर सेटिंग में पेस्ट करें। अगर वह सादे टेक्स्ट की तरह पेस्ट होता है, तो HTML कोड कॉपी करें और HTML विकल्प ढूँढें, या ऐसे सिग्नेचर खाने में पेस्ट करें जो HTML लेता हो।",
+    "htmlCode": "HTML कोड",
+    "error.enterName": "अपना नाम डालें।",
+    "error.emailInvalid": "ईमेल पता सही नहीं लग रहा।",
+    "error.websiteInvalid": "वेबसाइट एक वेब पता होना चाहिए, जैसे example.com या https://example.com।"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez Texte vers Morse ou Morse vers texte.",
+    "Saisissez ou collez votre message. Pour le Morse, séparez les lettres par une espace et les mots par /.",
+    "Lisez le résultat et appuyez sur Copier.",
+    "Appuyez sur Lire le son pour entendre le Morse à la vitesse choisie."
+  ],
+  "benefits": [
+    "Traduit dans les deux sens.",
+    "Inclut les chiffres et la ponctuation courante.",
+    "Joue le code en son de 5 à 30 mots par minute.",
+    "Gratuit et privé."
+  ],
+  "examples": [
+    "SOS donne ... --- ...",
+    "HELLO WORLD donne .... . .-.. .-.. --- / .-- --- .-. .-.. -..",
+    "Les nombres 123 donnent .---- ..--- ...--"
+  ],
+  "faq": [
+    {
+      "q": "Comment écrire en code Morse ?",
+      "a": "Utilisez un point pour un signal court et un tiret pour un signal long. Laissez une espace entre les lettres et une barre oblique entre les mots."
+    },
+    {
+      "q": "Et les accents et les autres langues ?",
+      "a": "Les accents sont retirés : é devient e. Les caractères sans code Morse, comme les emoji, sont ignorés, et la page les liste."
+    },
+    {
+      "q": "Comment le son est-il rythmé ?",
+      "a": "Un tiret dure trois fois plus longtemps qu'un point. Il y a un point de silence entre les signaux, trois entre les lettres et sept entre les mots, comme dans la norme."
+    },
+    {
+      "q": "Pourquoi n'y a-t-il pas de son ?",
+      "a": "Montez le volume de votre appareil. Les navigateurs ne jouent un son qu'après un appui sur un bouton, et Lire le son en est un."
+    }
+  ]
+}

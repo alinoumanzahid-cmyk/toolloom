@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "テキスト差分チェックツール",
+    "original": "元のテキスト",
+    "new": "新しいテキスト",
+    "options": "オプション",
+    "ignoreCase": "大文字と小文字を区別しない",
+    "ignoreSpace": "余分なスペースを無視",
+    "error.tooManyLines": "各テキストは{max}行までです。",
+    "summary": "追加{added}行、削除{removed}行、変更なし{same}行。",
+    "summarySame": "追加{added}行、削除{removed}行、変更なし{same}行。2つのテキストは同じです。",
+    "differences": "差分"
+  }
+}

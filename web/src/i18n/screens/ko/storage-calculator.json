@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "convertTitle": "저장 용량 변환",
+    "size": "크기",
+    "fromUnit": "변환 전 단위",
+    "toUnit": "변환 후 단위",
+    "enterSize": "0 이상의 크기를 입력하세요.",
+    "fitTitle": "저장할 수 있는 파일 수",
+    "capacity": "드라이브 또는 카드 용량",
+    "capacityUnit": "용량 단위",
+    "fileSize": "파일 1개의 크기",
+    "fileSizeUnit": "파일 크기 단위",
+    "error.negative": "용량은 음수일 수 없습니다.",
+    "error.fileZero": "파일 크기는 0보다 커야 합니다.",
+    "enterBoth": "용량과 파일 크기를 입력하세요.",
+    "fileFits": "개 저장 가능",
+    "filesFit": "개 저장 가능",
+    "unit.B": "바이트 (B)",
+    "unit.KB": "킬로바이트 (KB, 1,000 B)",
+    "unit.MB": "메가바이트 (MB)",
+    "unit.GB": "기가바이트 (GB)",
+    "unit.TB": "테라바이트 (TB)",
+    "unit.PB": "페타바이트 (PB)",
+    "unit.KiB": "키비바이트 (KiB, 1,024 B)",
+    "unit.MiB": "메비바이트 (MiB)",
+    "unit.GiB": "기비바이트 (GiB)",
+    "unit.TiB": "테비바이트 (TiB)",
+    "unit.PiB": "페비바이트 (PiB)"
+  }
+}

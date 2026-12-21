@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "텍스트 2진수 변환기",
+    "direction": "변환 방향",
+    "textToCode": "텍스트 → 코드",
+    "codeToText": "코드 → 텍스트",
+    "base": "진법",
+    "baseBinary": "2진수",
+    "baseHex": "16진수",
+    "baseDecimal": "10진수",
+    "baseOctal": "8진수",
+    "yourText": "텍스트 입력",
+    "yourCode": "코드 입력",
+    "result": "결과",
+    "common.clear": "지우기",
+    "error.multiple": "공백 없이 입력하면 자릿수가 {size}의 배수여야 합니다.",
+    "error.invalid": "\"{token}\"은(는) 올바른 {base} 값이 아닙니다.",
+    "error.tooLarge": "\"{token}\"이(가) 1바이트(255)보다 큽니다.",
+    "error.notUtf8": "이 바이트는 올바른 UTF-8 텍스트가 아닙니다."
+  }
+}

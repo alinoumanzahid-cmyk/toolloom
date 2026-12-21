@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Elige centímetros y kilogramos, o pulgadas y libras.",
+    "Ingresa el largo, el ancho, el alto y el peso del paquete.",
+    "Ingresa el divisor, el paso de redondeo y las tarifas de tu transportista.",
+    "Lee el peso utilizado y el costo de envío."
+  ],
+  "benefits": [
+    "Calcula el peso volumétrico (dimensional) por ti.",
+    "Usa el mayor entre el peso real y el volumétrico.",
+    "Redondea hacia arriba como lo hacen los transportistas.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Un paquete de 40 por 30 por 20 cm que pesa 3 kg se cobra por su peso volumétrico de 4.8 kg.",
+    "Compara costos cambiando la tarifa por kilogramo."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el peso volumétrico?",
+      "a": "Una forma en que los transportistas cobran los paquetes voluminosos y ligeros: largo por ancho por alto dividido entre un divisor. Los transportistas cobran el mayor entre el peso real y el volumétrico."
+    },
+    {
+      "q": "¿Qué divisor debo usar?",
+      "a": "El que aparece en las condiciones de tu transportista. 5000 (cm y kg) y 139 (pulgadas y libras) son comunes, pero los transportistas varían."
+    },
+    {
+      "q": "¿Conoce los precios reales de los transportistas?",
+      "a": "No. Los precios dependen de la distancia, el servicio y el contrato, así que ingresas la tarifa base y la tarifa de tu lista de precios. La calculadora hace la aritmética."
+    },
+    {
+      "q": "¿Qué hace Redondear el peso hacia arriba?",
+      "a": "Muchos transportistas cobran por escalones, como 0.5 kg. El peso se redondea hacia arriba al siguiente escalón. Usa 0 para desactivarlo."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

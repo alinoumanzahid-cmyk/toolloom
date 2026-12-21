@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scegli Testo in codice oppure Codice in testo.",
+    "Scegli la base: binario, esadecimale, decimale o ottale.",
+    "Scrivi o incolla il testo o il codice. Il risultato si aggiorna mentre scrivi.",
+    "Premi Copia per usare il risultato."
+  ],
+  "benefits": [
+    "Quattro basi in un solo strumento.",
+    "Funziona con accenti, altri alfabeti ed emoji, usando UTF-8.",
+    "Decodifica codici con o senza spazi.",
+    "Gratuito e privato."
+  ],
+  "examples": [
+    "Hi in binario è 01001000 01101001.",
+    "Hi in esadecimale è 48 69, e in decimale è 72 105.",
+    "La lettera é occupa due byte in UTF-8: C3 A9 in esadecimale."
+  ],
+  "faq": [
+    {
+      "q": "Come diventa binario il testo?",
+      "a": "Ogni carattere viene trasformato in uno o più byte con UTF-8, e ogni byte viene scritto come otto cifre binarie."
+    },
+    {
+      "q": "Perché a volte un carattere dà più codici?",
+      "a": "In UTF-8 le semplici lettere inglesi occupano un byte, ma le lettere accentate, gli altri alfabeti e le emoji ne occupano da due a quattro."
+    },
+    {
+      "q": "Posso incollare il binario senza spazi?",
+      "a": "Sì. Il binario e l'esadecimale senza spazi vengono divisi automaticamente in byte interi, purché la lunghezza sia un multiplo di 8 o di 2 cifre."
+    },
+    {
+      "q": "Perché vedo un errore durante la decodifica?",
+      "a": "Il codice può contenere una cifra che non appartiene alla base scelta, un valore superiore a 255 o byte che non sono testo valido. Controlla la base che hai scelto."
+    }
+  ]
+}

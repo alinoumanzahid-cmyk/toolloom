@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "Decodificatore JWT",
+    "pasteLabel": "Incolla un JWT",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "Questo token non ha una scadenza.",
+    "state.valid": "Questo token non è scaduto.",
+    "state.expired": "Questo token è scaduto.",
+    "state.not-yet": "Questo token non è ancora valido.",
+    "signature.pre": "La firma",
+    "signature.bold": "non viene verificata",
+    "signature.post": "qui, quindi non considerare un token decodificato come prova di chi lo ha inviato.",
+    "header": "Intestazione",
+    "payload": "Payload",
+    "signature": "Firma",
+    "empty": "(vuoto)",
+    "time.iat": "Emesso il",
+    "time.nbf": "Non valido prima del",
+    "time.exp": "Scade il",
+    "error.empty": "Incolla un token per decodificarlo.",
+    "error.parts": "Un JWT ha tre parti separate da punti. Questo testo no.",
+    "error.notObject.header": "L'intestazione non è un oggetto JSON.",
+    "error.notObject.payload": "Il payload non è un oggetto JSON.",
+    "error.decode.header": "Impossibile decodificare l'intestazione. Controlla che il token sia completo.",
+    "error.decode.payload": "Impossibile decodificare il payload. Controlla che il token sia completo.",
+    "privacy": "La decodifica avviene nel tuo browser. Il token non viene mai inviato da nessuna parte."
+  }
+}

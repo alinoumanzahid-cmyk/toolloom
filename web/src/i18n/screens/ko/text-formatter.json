@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "텍스트 정리",
+    "label.input": "텍스트 입력",
+    "label.result": "결과",
+    "placeholder.input": "텍스트를 여기에 붙여넣으세요…",
+    "placeholder.result": "정리된 텍스트가 여기에 표시됩니다.",
+    "legend": "정리 단계",
+    "step.trimLines": "각 줄 앞뒤 공백 제거",
+    "step.collapseSpaces": "반복된 공백과 탭을 공백 하나로 바꾸기",
+    "step.removeEmptyLines": "빈 줄 제거",
+    "step.removeDuplicates": "중복된 줄 제거",
+    "step.sortLines": "줄을 가나다순으로 정렬",
+    "step.joinLines": "모든 줄을 한 문단으로 합치기"
+  }
+}

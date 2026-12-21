@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih Teks ke Morse atau Morse ke teks.",
+    "Ketik atau tempel pesan Anda. Untuk Morse, pisahkan huruf dengan spasi dan kata dengan /.",
+    "Lihat hasilnya dan tekan Salin.",
+    "Tekan Putar suara untuk mendengar Morse pada kecepatan pilihan Anda."
+  ],
+  "benefits": [
+    "Menerjemahkan dua arah.",
+    "Mencakup angka dan tanda baca umum.",
+    "Memutar kode sebagai suara pada 5 sampai 30 kata per menit.",
+    "Gratis dan privat."
+  ],
+  "examples": [
+    "SOS adalah ... --- ...",
+    "HELLO WORLD adalah .... . .-.. .-.. --- / .-- --- .-. .-.. -..",
+    "Angka 123 adalah .---- ..--- ...--"
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara menulis kode Morse?",
+      "a": "Pakai titik untuk sinyal pendek dan garis untuk sinyal panjang. Beri spasi di antara huruf dan garis miring di antara kata."
+    },
+    {
+      "q": "Bagaimana dengan tanda aksen dan bahasa lain?",
+      "a": "Tanda aksen dihapus, jadi é menjadi e. Karakter yang tidak punya kode Morse, seperti emoji, dilewati, dan halaman mencantumkannya."
+    },
+    {
+      "q": "Bagaimana pengaturan waktu suaranya?",
+      "a": "Garis tiga kali lebih panjang dari titik. Ada jeda satu titik di antara sinyal, tiga titik di antara huruf, dan tujuh titik di antara kata, sesuai standar."
+    },
+    {
+      "q": "Mengapa tidak ada suara?",
+      "a": "Naikkan volume perangkat Anda. Browser hanya memutar suara setelah Anda menekan tombol, dan Putar suara adalah tombol seperti itu."
+    }
+  ]
+}

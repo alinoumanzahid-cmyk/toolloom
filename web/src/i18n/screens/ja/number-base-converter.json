@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "進数変換ツール",
+    "numberBase.number": "数値",
+    "numberBase.writtenIn": "入力する数値の進数",
+    "base.2": "2進数（2）",
+    "base.8": "8進数（8）",
+    "base.10": "10進数（10）",
+    "base.16": "16進数（16）",
+    "base.36": "36進数",
+    "numberBase.another": "その他の進数",
+    "numberBase.customAria": "任意の進数",
+    "numberBase.range": "2～36を指定してください。",
+    "numberBase.groups": "2進数（グループ表示）",
+    "numberBase.note": "非常に大きな整数にも対応しています。a～zの文字は10～35の数字を表します。0x、0b、0oの接頭辞やマイナス記号も使えます。"
+  }
+}

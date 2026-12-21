@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "मोर्स कोड ट्रांसलेटर",
+    "morse.direction": "दिशा",
+    "morse.textToMorse": "टेक्स्ट से मोर्स",
+    "morse.morseToText": "मोर्स से टेक्स्ट",
+    "morse.yourText": "आपका टेक्स्ट",
+    "morse.yourMorse": "आपका मोर्स कोड",
+    "morse.separate": "अक्षरों को स्पेस से और शब्दों को / या दो स्पेस से अलग करें।",
+    "morse.skipped": "छोड़ दिए गए, क्योंकि मोर्स में इनका कोड नहीं है: {chars}",
+    "morse.result": "नतीजा",
+    "morse.speedBefore": "प्ले होने की गति: ",
+    "morse.speedAfter": " शब्द प्रति मिनट",
+    "morse.speed": "गति",
+    "morse.stop": "रोकें",
+    "morse.play": "आवाज़ चलाएँ",
+    "common.clear": "साफ़ करें"
+  }
+}

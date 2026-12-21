@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "convertTitle": "容量の単位を変換",
+    "size": "サイズ",
+    "fromUnit": "変換前の単位",
+    "toUnit": "変換後の単位",
+    "enterSize": "0以上のサイズを入力してください。",
+    "fitTitle": "ファイルがいくつ入るか",
+    "capacity": "ドライブまたはカードの容量",
+    "capacityUnit": "容量の単位",
+    "fileSize": "ファイル1つのサイズ",
+    "fileSizeUnit": "ファイルサイズの単位",
+    "error.negative": "容量はマイナスにできません。",
+    "error.fileZero": "ファイルサイズは0より大きくしてください。",
+    "enterBoth": "容量とファイルサイズを入力してください。",
+    "fileFits": "個のファイルが入ります",
+    "filesFit": "個のファイルが入ります",
+    "unit.B": "バイト（B）",
+    "unit.KB": "キロバイト（KB、1,000 B）",
+    "unit.MB": "メガバイト（MB）",
+    "unit.GB": "ギガバイト（GB）",
+    "unit.TB": "テラバイト（TB）",
+    "unit.PB": "ペタバイト（PB）",
+    "unit.KiB": "キビバイト（KiB、1,024 B）",
+    "unit.MiB": "メビバイト（MiB）",
+    "unit.GiB": "ギビバイト（GiB）",
+    "unit.TiB": "テビバイト（TiB）",
+    "unit.PiB": "ペビバイト（PiB）"
+  }
+}

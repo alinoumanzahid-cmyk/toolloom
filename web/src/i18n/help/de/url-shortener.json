@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie die lange Webadresse ein.",
+    "Drücken Sie auf Link kürzen.",
+    "Kopieren Sie den kurzen Link.",
+    "Teilen Sie ihn in einer Nachricht, E-Mail oder einem Beitrag."
+  ],
+  "benefits": [
+    "Kurze Links lassen sich leichter teilen und eintippen.",
+    "Kein Konto nötig.",
+    "Links werden geprüft, und Missbrauch kann gemeldet und abgeschaltet werden.",
+    "Kurze Links laufen nicht ab."
+  ],
+  "examples": [
+    "Kürzen Sie den langen Link einer Produktseite für eine SMS.",
+    "Kürzen Sie einen Dokumentlink für einen gedruckten Flyer."
+  ],
+  "faq": [
+    {
+      "q": "Ist es kostenlos?",
+      "a": "Ja. Es gibt keine Anmeldung und keine Kosten."
+    },
+    {
+      "q": "Laufen kurze Links ab?",
+      "a": "Nein. Ein kurzer Link funktioniert weiter, es sei denn, er wird gemeldet und abgeschaltet."
+    },
+    {
+      "q": "Kann ich ändern, wohin ein kurzer Link führt?",
+      "a": "Nein. Ein einmal erstellter kurzer Link führt immer zur selben Adresse. Erstellen Sie einen neuen, wenn Sie ein anderes Ziel brauchen."
+    },
+    {
+      "q": "Welche Links sind nicht erlaubt?",
+      "a": "Links, die nicht http oder https sind, Links mit Benutzername oder Passwort, Links zu IP-Adressen oder privaten Adressen, bereits gekürzte Links und Links zu dieser Website."
+    },
+    {
+      "q": "Verfolgen Sie, wer auf meinen Link klickt?",
+      "a": "Nein. Wir zählen oder speichern keine Klicks."
+    },
+    {
+      "q": "Wie melde ich einen schlechten Link?",
+      "a": "Nutzen Sie das Formular Link melden auf dieser Seite. Ein Link, der von drei verschiedenen Personen gemeldet wird, wird abgeschaltet."
+    }
+  ]
+}

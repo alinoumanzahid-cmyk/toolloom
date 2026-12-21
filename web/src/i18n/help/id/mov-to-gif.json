@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pilih atau seret video MOV.",
+    "Atur waktu mulai dan durasi (hingga 30 detik).",
+    "Pilih lebar dan frame per detik. Semakin kecil, semakin kecil ukuran filenya.",
+    "Tekan Buat GIF. File tersimpan di folder unduhan."
+  ],
+  "benefits": [
+    "Pilih bagian video yang persis Anda inginkan.",
+    "Atur ukuran dengan lebar dan frame rate.",
+    "Tanpa watermark dan tanpa daftar akun.",
+    "Privat: video Anda tidak pernah keluar dari perangkat Anda."
+  ],
+  "examples": [
+    "Ubah 5 detik terbaik dari sebuah klip menjadi GIF untuk obrolan.",
+    "Buat GIF kecil yang berulang dari demo produk untuk halaman web."
+  ],
+  "faq": [
+    {
+      "q": "Apakah video saya diunggah?",
+      "a": "Tidak. GIF dibuat di browser Anda. Tidak ada yang dikirim ke server."
+    },
+    {
+      "q": "Mengapa GIF saya besar sekali?",
+      "a": "GIF menyimpan setiap gambar tanpa kompresi video. Pakai lebar yang lebih kecil, frame per detik yang lebih sedikit, atau klip yang lebih pendek."
+    },
+    {
+      "q": "Apakah GIF punya suara?",
+      "a": "Tidak. File GIF tidak bisa menyimpan suara."
+    },
+    {
+      "q": "Seberapa panjang GIF yang bisa dibuat?",
+      "a": "Hingga 30 detik. GIF yang lebih panjang menjadi sangat besar."
+    },
+    {
+      "q": "Mengapa video saya tidak bisa dibuka?",
+      "a": "Browser Anda hanya bisa membaca sebagian format dan codec video. Video berformat H.264 biasanya bisa. Beberapa format yang lebih baru seperti HEVC (H.265) tidak berfungsi di semua browser."
+    },
+    {
+      "q": "Apakah warnanya persis sama?",
+      "a": "File GIF hanya bisa menyimpan 256 warna, jadi foto tampak sedikit lebih berbintik dibandingkan videonya."
+    }
+  ]
+}

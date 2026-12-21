@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "ariaLabel": "رمي النرد وقلب العملة",
+    "rollTitle": "ارمِ النرد",
+    "diceLabel": "النرد (مثل d20 أو 2d6 أو 3d8+2)",
+    "quickAria": "نرد سريع",
+    "error.notation": "اكتب النرد بصيغة مثل d20 أو 2d6 أو 3d8+2.",
+    "error.count": "ارمِ من 1 إلى {max} من النرد في المرة الواحدة.",
+    "error.sides": "يحتاج النرد إلى عدد أوجه بين 2 و{max}.",
+    "roll": "رمي",
+    "flipTitle": "اقلب العملات",
+    "coinsLabel": "عدد العملات (من 1 إلى {max})",
+    "flip": "قلب",
+    "heads": "صورة",
+    "tails": "كتابة",
+    "coinSummary": "{heads} صورة، {tails} كتابة",
+    "history.coins.zero": "لا عملات ({n})",
+    "history.coins.one": "عملة واحدة ({n})",
+    "history.coins.two": "عملتان ({n})",
+    "history.coins.few": "{n} عملات",
+    "history.coins.many": "{n} عملة",
+    "history.coins.other": "{n} عملة",
+    "recentTitle": "الرميات الأخيرة",
+    "footnote": "تستخدم كل رمية الأرقام العشوائية الآمنة في متصفحك، لذا فاحتمال ظهور كل وجه متساوٍ."
+  }
+}

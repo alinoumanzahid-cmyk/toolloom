@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Elige o suelta un video AVI (hasta 300 MB).",
+    "Pulsa Convertir a MP4. La primera vez se descargan unos 30 MB de código del conversor.",
+    "Espera mientras se convierte. Los videos largos pueden tardar varios minutos.",
+    "Tu archivo MP4 se guarda en tus descargas."
+  ],
+  "benefits": [
+    "Funciona con archivos AVI que los navegadores no pueden reproducir ni convertir por sí solos.",
+    "Sin subir nada, sin marca de agua y sin registro.",
+    "Video H.264 y sonido AAC, que se reproducen casi en todas partes.",
+    "Muestra el progreso y te deja cancelar."
+  ],
+  "examples": [
+    "Convierte un archivo AVI antiguo en un MP4 que se reproduzca en un teléfono.",
+    "Convierte un archivo AVI a MP4 antes de compartirlo."
+  ],
+  "faq": [
+    {
+      "q": "¿Se sube mi video?",
+      "a": "No. La conversión se ejecuta en tu navegador. No se envía nada a ningún servidor."
+    },
+    {
+      "q": "¿Por qué es lento?",
+      "a": "Ejecuta un conversor de video completo (FFmpeg) dentro de tu navegador usando un solo núcleo del procesador. Unos minutos de video pueden tardar unos minutos en convertirse, y un teléfono será más lento que una computadora. Mantén esta pestaña abierta."
+    },
+    {
+      "q": "¿Por qué descarga 30 MB?",
+      "a": "El programa conversor pesa unos 30 MB. Se descarga la primera vez que usas cualquiera de estos conversores y luego tu navegador lo guarda, así que los siguientes usos arrancan rápido."
+    },
+    {
+      "q": "¿Bajará la calidad?",
+      "a": "El video se convierte de nuevo, así que hay una pequeña pérdida de calidad, como en cualquier conversión. Los ajustes buscan buena calidad con un tamaño de archivo razonable."
+    },
+    {
+      "q": "¿Qué tamaño puede tener el archivo?",
+      "a": "Hasta 300 MB. El video y el resultado se guardan en la memoria de tu navegador, así que los archivos muy grandes pueden fallar. Cerrar otras pestañas ayuda."
+    },
+    {
+      "q": "¿Qué software usa?",
+      "a": "FFmpeg, software libre y de código abierto con licencia GPL. Consulta la página de Código abierto para ver las licencias y el código fuente."
+    }
+  ]
+}

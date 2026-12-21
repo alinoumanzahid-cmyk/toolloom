@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Escribe el precio del artículo, el envío que cobras y el envío que pagas.",
+    "Escribe lo que te cuesta fabricar o comprar el artículo.",
+    "Revisa las tarifas y edítalas para que coincidan con tu cuenta.",
+    "Lee el total de tarifas, la ganancia y el margen."
+  ],
+  "benefits": [
+    "Muestra cada tarifa de Etsy por separado.",
+    "Incluye Offsite Ads con el límite por pedido.",
+    "Todas las tarifas se pueden editar según tu país.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Un artículo de 25.00 con 4.50 de envío pagado y 7.00 de costo: mira cuánto queda después de las tarifas.",
+    "Compara tu ganancia con y sin Offsite Ads."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tarifas incluye?",
+      "a": "La tarifa de publicación, la tarifa de transacción sobre el precio del artículo más el envío, el procesamiento de pagos (un porcentaje más un monto fijo) y, si la configuras, la tarifa de Offsite Ads hasta su límite por pedido."
+    },
+    {
+      "q": "¿Están actualizadas las tarifas?",
+      "a": "Los valores iniciales se comprobaron en las páginas del propio marketplace en diciembre de 2026, para vendedores de EE. UU. Las tarifas cambian y varían según el país, la categoría y la cuenta, así que revisa tus tarifas actuales y edita los campos. Todas las tarifas se pueden cambiar."
+    },
+    {
+      "q": "¿Por qué la tarifa de publicación se cuenta por venta?",
+      "a": "La tarifa de publicación se paga una vez por publicación, no por venta. Esta calculadora cuenta una por venta para simplificar; ponla en 0 si quieres dejarla fuera."
+    },
+    {
+      "q": "¿Incluye impuestos o tarifas de conversión de moneda?",
+      "a": "No. Añádelos como costos extra si te aplican."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "आपका इनपुट",
+    "result": "नतीजा",
+    "resultPlaceholder": "नतीजा यहाँ दिखेगा।",
+    "common.copy": "कॉपी करें",
+    "common.copied": "कॉपी हो गया",
+    "common.clear": "साफ़ करें",
+    "cssMinifier.label": "CSS मिनिफ़ायर",
+    "cssMinifier.placeholder": "CSS यहाँ पेस्ट करें…",
+    "saved": "{before} → {after}। {saved} ({percent}%) की बचत।"
+  }
+}

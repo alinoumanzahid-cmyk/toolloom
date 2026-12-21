@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "JavaScript圧縮ツール",
+    "jsMinifier.yourJs": "JavaScript",
+    "jsMinifier.placeholder": "JavaScriptをここに貼り付け…",
+    "options": "オプション",
+    "jsMinifier.rename": "関数内の変数名と関数名を短くする",
+    "jsMinifier.module": "コードはESモジュールである（トップレベルの名前も短くします）",
+    "jsMinifier.minify": "圧縮",
+    "jsMinifier.minifying": "圧縮中…",
+    "jsMinifier.lineColumn": "{line}行目、{column}列目：",
+    "jsMinifier.line": "{line}行目：",
+    "result": "結果",
+    "jsMinifier.outPlaceholder": "圧縮したコードがここに表示されます。",
+    "saved": "{before} → {after}。{saved}（{percent}%）削減しました。",
+    "common.copy": "コピー",
+    "common.copied": "コピーしました",
+    "common.clear": "クリア"
+  }
+}

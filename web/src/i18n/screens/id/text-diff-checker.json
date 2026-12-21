@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Pemeriksa perbedaan teks",
+    "original": "Teks asli",
+    "new": "Teks baru",
+    "options": "Opsi",
+    "ignoreCase": "Abaikan huruf kapital",
+    "ignoreSpace": "Abaikan spasi berlebih",
+    "error.tooManyLines": "Setiap teks bisa memiliki hingga {max} baris.",
+    "summary": "{added} ditambahkan, {removed} dihapus, {same} tidak berubah.",
+    "summarySame": "{added} ditambahkan, {removed} dihapus, {same} tidak berubah. Kedua teks sama.",
+    "differences": "Perbedaan"
+  }
+}

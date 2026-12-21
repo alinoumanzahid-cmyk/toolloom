@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez un type de code-barres.",
+    "Saisissez ou collez votre texte ou votre numéro.",
+    "Réglez la largeur et la hauteur des barres.",
+    "Téléchargez le PNG ou le SVG."
+  ],
+  "benefits": [
+    "Quatre types de codes-barres courants.",
+    "Chiffre de contrôle ajouté ou vérifié pour EAN-13 et UPC-A.",
+    "PNG pour les documents, SVG pour imprimer à n'importe quelle taille.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Créez un code-barres Code 128 pour une étiquette d'inventaire.",
+    "Transformez un numéro EAN-13 en image pour une maquette de produit."
+  ],
+  "faq": [
+    {
+      "q": "Quel type choisir ?",
+      "a": "Code 128 pour les étiquettes générales avec lettres et chiffres. EAN-13 et UPC-A pour les produits vendus en magasin. Code 39 pour des codes simples en majuscules, comme les étiquettes d'inventaire."
+    },
+    {
+      "q": "Puis-je les utiliser sur des produits vendus en magasin ?",
+      "a": "L'image se scannera correctement, mais les magasins et les places de marché attendent des numéros enregistrés à votre nom. Dans la plupart des pays, ils viennent de GS1 : achetez vos numéros là-bas. Cet outil dessine seulement le code-barres du numéro que vous lui donnez."
+    },
+    {
+      "q": "Qu'est-ce que le chiffre de contrôle ?",
+      "a": "Le dernier chiffre d'un EAN-13 ou d'un UPC-A, calculé à partir des autres pour repérer les fautes de frappe. Si vous saisissez 12 (ou 11) chiffres, il est ajouté ; si vous saisissez tous les chiffres, il est vérifié."
+    },
+    {
+      "q": "Comment l'imprimer pour qu'il se scanne bien ?",
+      "a": "Gardez la marge blanche de chaque côté, imprimez en noir sur blanc et ne le réduisez pas trop. Scannez une impression test avant d'en imprimer beaucoup."
+    },
+    {
+      "q": "Mes données sont-elles envoyées quelque part ?",
+      "a": "Non. Le code-barres est dessiné dans votre navigateur."
+    }
+  ]
+}

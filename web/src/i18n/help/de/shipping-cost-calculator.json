@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie Zentimeter und Kilogramm oder Zoll und Pfund.",
+    "Geben Sie Länge, Breite, Höhe und Gewicht des Pakets ein.",
+    "Geben Sie den Divisor, die Rundungsstufe und die Preise Ihres Versanddienstleisters ein.",
+    "Lesen Sie das berechnete Gewicht und die Versandkosten ab."
+  ],
+  "benefits": [
+    "Das Volumengewicht (Dimensionsgewicht) wird für Sie berechnet.",
+    "Verwendet das größere von tatsächlichem und Volumengewicht.",
+    "Rundet auf, wie es Versanddienstleister tun.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Ein Paket von 40 mal 30 mal 20 cm mit 3 kg wird nach seinem Volumengewicht von 4,8 kg berechnet.",
+    "Vergleichen Sie Kosten, indem Sie den Preis pro Kilogramm ändern."
+  ],
+  "faq": [
+    {
+      "q": "Was ist das Volumengewicht?",
+      "a": "Eine Methode, mit der Versanddienstleister sperrige, leichte Pakete berechnen: Länge mal Breite mal Höhe geteilt durch einen Divisor. Abgerechnet wird das größere von tatsächlichem und Volumengewicht."
+    },
+    {
+      "q": "Welchen Divisor soll ich verwenden?",
+      "a": "Den aus den Bedingungen Ihres Versanddienstleisters. Üblich sind 5000 (cm und kg) und 139 (Zoll und Pfund), aber die Anbieter unterscheiden sich."
+    },
+    {
+      "q": "Kennt es die echten Preise der Versanddienstleister?",
+      "a": "Nein. Die Preise hängen von Entfernung, Service und Vertrag ab, daher geben Sie Grundgebühr und Tarif aus Ihrer Preisliste ein. Der Rechner übernimmt nur die Rechnung."
+    },
+    {
+      "q": "Was bewirkt Gewicht aufrunden auf?",
+      "a": "Viele Versanddienstleister rechnen in Stufen wie 0,5 kg ab. Das Gewicht wird auf die nächste Stufe aufgerundet. Mit 0 schalten Sie es aus."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

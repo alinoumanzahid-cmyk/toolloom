@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Metinden Morse’a veya Morse’dan metne seçeneğini seçin.",
+    "Mesajınızı yazın veya yapıştırın. Morse için harfleri boşlukla, kelimeleri / ile ayırın.",
+    "Sonucu okuyun ve Kopyala’ya basın.",
+    "Morse’u seçtiğiniz hızda duymak için Sesi çal’a basın."
+  ],
+  "benefits": [
+    "Her iki yönde çevirir.",
+    "Rakamları ve yaygın noktalama işaretlerini içerir.",
+    "Kodu dakikada 5 ile 30 kelime hızında sese çevirir.",
+    "Ücretsiz ve gizli."
+  ],
+  "examples": [
+    "SOS, ... --- ... olur.",
+    "HELLO WORLD, .... . .-.. .-.. --- / .-- --- .-. .-.. -.. olur.",
+    "123 sayıları .---- ..--- ...-- olur."
+  ],
+  "faq": [
+    {
+      "q": "Morse kodu nasıl yazılır?",
+      "a": "Kısa sinyal için nokta, uzun sinyal için çizgi kullanın. Harflerin arasında boşluk, kelimelerin arasında eğik çizgi bırakın."
+    },
+    {
+      "q": "Aksanlar ve diğer diller ne olacak?",
+      "a": "Aksanlar kaldırılır, yani é, e olur. Emoji gibi Morse’da karşılığı olmayan karakterler atlanır ve sayfa bunları listeler."
+    },
+    {
+      "q": "Ses süresi nasıl ayarlanır?",
+      "a": "Bir çizgi, bir noktanın üç katı uzunluktadır. Standartta olduğu gibi sinyaller arasında bir nokta, harfler arasında üç, kelimeler arasında yedi nokta sessizlik vardır."
+    },
+    {
+      "q": "Neden ses yok?",
+      "a": "Cihazınızın sesini açın. Tarayıcılar yalnızca bir düğmeye bastıktan sonra ses çalar; Sesi çal da böyle bir düğmedir."
+    }
+  ]
+}

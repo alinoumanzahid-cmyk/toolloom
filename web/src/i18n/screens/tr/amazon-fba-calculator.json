@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Sonuçlarınız",
+    "empty": "Sonuçları görmek için formdaki işaretli alanları doldurun.",
+    "na": "yok",
+    "error.number": "{label}: bir sayı girin.",
+    "error.negative": "{label} negatif olamaz.",
+    "error.max": "{label} en fazla {max} olabilir.",
+    "note": "Amazon’un yönlendirme ücreti kategoriye, FBA ücreti ise ürünün boyutuna ve ağırlığına bağlıdır. İkisini de Amazon’un ücret tarifesinden veya Seller Central’dan bulup girin. %15 yalnızca başlangıç değeridir.",
+    "group.product": "Ürününüz",
+    "group.fees": "Amazon ücretleri",
+    "field.price": "Satış fiyatı",
+    "field.itemCost": "Ürün maliyeti (birim başına)",
+    "field.inbound": "Amazon’a kargo (birim başına)",
+    "field.storage": "Depolama ücretleri (birim başına)",
+    "field.adCost": "Reklam (satılan birim başına)",
+    "field.other": "Diğer maliyetler (birim başına)",
+    "field.referralPct": "Yönlendirme ücreti (%)",
+    "field.fbaFee": "FBA gönderim ücreti (birim başına)",
+    "row.referral": "Yönlendirme ücreti",
+    "row.fees": "Amazon ücretleri (yönlendirme + FBA)",
+    "row.profit": "Birim başına kâr",
+    "row.margin": "Kâr marjı",
+    "row.roi": "Ürün maliyetine göre ROI",
+    "row.breakEven": "Başabaş fiyatı"
+  }
+}

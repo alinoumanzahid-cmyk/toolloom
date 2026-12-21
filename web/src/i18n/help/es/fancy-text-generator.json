@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Escribe tu texto en el cuadro.",
+    "Mira los estilos de abajo. Todos se actualizan mientras escribes.",
+    "Pulsa Copiar junto al que te guste y pégalo donde quieras."
+  ],
+  "benefits": [
+    "19 estilos, entre ellos negrita, cursiva, gótico, doble trazo, burbuja y al revés.",
+    "Funciona en casi todas partes, porque los caracteres son texto Unicode normal.",
+    "Se actualiza mientras escribes.",
+    "Gratis y privado."
+  ],
+  "examples": [
+    "Hello se convierte en 𝐇𝐞𝐥𝐥𝐨 en negrita y en ℍ𝕖𝕝𝕝𝕠 en doble trazo.",
+    "En estilo burbuja, abc se convierte en ⓐⓑⓒ.",
+    "Al revés, hello se lee ollǝɥ."
+  ],
+  "faq": [
+    {
+      "q": "¿Son fuentes de verdad?",
+      "a": "No. Son letras especiales del estándar Unicode que parecen fuentes distintas. Por eso se pueden pegar en aplicaciones que no te dejan elegir una fuente."
+    },
+    {
+      "q": "¿Por qué algunos caracteres aparecen como cuadros?",
+      "a": "Algunos estilos usan símbolos poco comunes, y algunas aplicaciones o dispositivos antiguos no tienen una fuente que los muestre. Prueba con otro estilo si te pasa."
+    },
+    {
+      "q": "¿Son buenos para la accesibilidad o el SEO?",
+      "a": "No mucho. Los lectores de pantalla pueden leerlos letra por letra u omitirlos, y los buscadores pueden no relacionarlos con las palabras normales. Úsalos como decoración, no para texto importante."
+    },
+    {
+      "q": "¿Por qué los números o las mayúsculas no cambian en algunos estilos?",
+      "a": "Algunos alfabetos no tienen dígitos o mayúsculas en Unicode, así que esos caracteres se quedan como están."
+    }
+  ]
+}

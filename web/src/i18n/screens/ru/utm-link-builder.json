@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "Конструктор UTM-ссылок",
+    "websiteUrl": "Адрес сайта (URL)",
+    "campaignSource": "Источник кампании",
+    "campaignMedium": "Канал кампании",
+    "campaignName": "Название кампании",
+    "campaignId": "ID кампании",
+    "campaignTerm": "Ключевое слово кампании",
+    "campaignContent": "Содержание кампании",
+    "required": "обязательно",
+    "optional": "необязательно",
+    "optionalTerm": "необязательно, платные ключевые слова",
+    "optionalContent": "необязательно, помогает различать объявления",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "Параметры",
+    "lowercase": "Приводить все значения к нижнему регистру",
+    "spacesInValues": "Пробелы в значениях",
+    "spaceEncode": "Кодировать как %20",
+    "spaceUnderscore": "Заменять на _",
+    "spaceHyphen": "Заменять на -",
+    "taggedLink": "Ваша ссылка с метками",
+    "utmPlaceholder": "Здесь появится ваша ссылка с utm-метками.",
+    "copyLink": "Копировать ссылку",
+    "error.enterUrl": "Введите веб-адрес (URL) вашей страницы.",
+    "error.invalidUrl": "Это неверный веб-адрес. Начните с https:// или http://.",
+    "error.urlProtocol": "Адрес должен начинаться с https:// или http://.",
+    "error.enterSource": "Введите источник кампании, например newsletter или google.",
+    "error.enterMedium": "Введите канал кампании, например email или cpc.",
+    "error.enterCampaign": "Введите название кампании, например spring_sale."
+  }
+}

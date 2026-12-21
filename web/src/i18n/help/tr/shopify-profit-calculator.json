@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ürün fiyatını, varsa indirimi ve aldığınız ile ödediğiniz kargoyu girin.",
+    "Sipariş başına ürün maliyetini, paketlemeyi ve reklam maliyetini girin.",
+    "Kart oranını ve paket fiyatını kontrol edin, sonra aylık sipariş sayınızı girin.",
+    "Sipariş başına kârı, marjı ve aylık kârı okuyun."
+  ],
+  "benefits": [
+    "Kart ücretlerini, paket maliyetini ve reklamları içerir.",
+    "İndirimleri ve tahsil edilen kargoyu hesaba katar.",
+    "Sipariş başına olduğu kadar aylık kâr da gösterir.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "%20 indirimli 49,00’lık bir ürün: geriye ne kaldığını görün.",
+    "Sipariş hacminizde daha büyük bir paketin kendini ödeyip ödemediğini kontrol edin."
+  ],
+  "faq": [
+    {
+      "q": "Hangi kart oranını kullanmalıyım?",
+      "a": "Paketiniz ve ülkeniz için geçerli oran; Shopify ayarlarınızda ve Shopify’ın fiyatlandırma sayfasında yazar. 2,9% + 0,30 yalnızca bir ABD örneğidir."
+    },
+    {
+      "q": "Ücret oranları güncel mi?",
+      "a": "Başlangıç değerleri, ABD’li satıcılar için Aralık 2026’da pazaryerinin kendi sayfalarına göre kontrol edildi. Ücretler değişir ve ülkeye, kategoriye ve hesaba göre farklılık gösterir; bu yüzden güncel oranlarınızı kontrol edip alanları düzenleyin. Her oran değiştirilebilir."
+    },
+    {
+      "q": "Paket maliyeti neden siparişlere bölünüyor?",
+      "a": "Aylık paket fiyatınız sabit bir maliyettir; hesap makinesi bunu aylık sipariş sayınıza bölerek her siparişe etkisini gösterir."
+    },
+    {
+      "q": "Üçüncü taraf ücreti nedir?",
+      "a": "Başka bir ödeme sağlayıcısı kullandığınızda Shopify’ın alabileceği ek bir yüzdedir. Yalnızca Shopify Payments kullanıyorsanız 0’da bırakın."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez vos coûts fixes pour la période.",
+    "Saisissez votre prix de vente et votre coût variable par unité.",
+    "Si vous le souhaitez, saisissez le bénéfice visé.",
+    "Lisez le nombre d'unités et le chiffre d'affaires nécessaires."
+  ],
+  "benefits": [
+    "Unités et ventes du seuil de rentabilité en une seule étape.",
+    "Objectif de bénéfice facultatif.",
+    "Affiche la contribution par unité et la marge.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "5,000 de coûts fixes, un prix de 50, un coût variable de 30 : 250 unités pour atteindre le seuil de rentabilité.",
+    "Ajoutez un objectif de bénéfice de 2,000 pour voir les unités nécessaires."
+  ],
+  "faq": [
+    {
+      "q": "Que sont les coûts fixes et variables ?",
+      "a": "Les coûts fixes restent les mêmes quel que soit le volume vendu, comme un loyer. Les coûts variables augmentent avec chaque unité, comme les matériaux et l'expédition."
+    },
+    {
+      "q": "Qu'est-ce que la contribution par unité ?",
+      "a": "Le prix de vente moins le coût variable. Chaque vente contribue de ce montant à couvrir vos coûts fixes."
+    },
+    {
+      "q": "Pourquoi le résultat est-il arrondi à l'entier supérieur ?",
+      "a": "On ne peut pas vendre une fraction d'unité : la réponse est donc le premier nombre entier d'unités égal ou supérieur au seuil de rentabilité."
+    },
+    {
+      "q": "Et si le prix est inférieur au coût variable ?",
+      "a": "Chaque vente fait perdre de l'argent : vous ne pouvez donc jamais atteindre le seuil de rentabilité. L'outil vous invite à augmenter le prix ou à réduire les coûts."
+    },
+    {
+      "q": "Mes données sont-elles envoyées quelque part ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

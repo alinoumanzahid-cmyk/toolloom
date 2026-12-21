@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "I tuoi risultati",
+    "empty": "Compila i campi segnati nel modulo per vedere i risultati.",
+    "na": "n/d",
+    "error.number": "{label}: inserisci un numero.",
+    "error.negative": "{label} non può essere negativo.",
+    "error.max": "{label} non può essere superiore a {max}.",
+    "note": "La tariffa carta è quella online USA di Shopify sul piano Basic (2,9% + 0,30), come indicata a dicembre 2026. La tua tariffa dipende dal piano e dal paese, quindi controlla le impostazioni di Shopify e modifica i campi. Usa il campo per terze parti se oltre a Shopify Payments usi anche un altro fornitore di pagamenti.",
+    "group.order": "Un ordine",
+    "group.costs": "Costi Shopify",
+    "field.price": "Prezzo del prodotto",
+    "field.discountPct": "Sconto (%)",
+    "field.shipCharged": "Spedizione che addebiti",
+    "field.shipCost": "Spedizione che paghi tu",
+    "field.itemCost": "Costo del prodotto",
+    "field.packaging": "Imballaggio",
+    "field.adCost": "Costo pubblicitario per ordine",
+    "field.payPct": "Tariffa carta (%)",
+    "field.payFixed": "Commissione fissa carta per ordine",
+    "field.thirdPartyPct": "Commissione gateway di terze parti (%)",
+    "field.planMonthly": "Prezzo mensile del piano",
+    "field.ordersPerMonth": "Ordini al mese",
+    "row.revenue": "Il cliente paga",
+    "row.processing": "Elaborazione carta",
+    "row.thirdParty": "Commissione di terze parti",
+    "row.plan": "Costo del piano per ordine",
+    "row.profit": "Profitto per ordine",
+    "row.margin": "Margine di profitto",
+    "row.monthly": "Profitto al mese"
+  }
+}

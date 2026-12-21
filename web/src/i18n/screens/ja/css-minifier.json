@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "入力",
+    "result": "結果",
+    "resultPlaceholder": "結果がここに表示されます。",
+    "common.copy": "コピー",
+    "common.copied": "コピーしました",
+    "common.clear": "クリア",
+    "cssMinifier.label": "CSS圧縮ツール",
+    "cssMinifier.placeholder": "CSSをここに貼り付け…",
+    "saved": "{before} → {after}。{saved}（{percent}%）削減しました。"
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "strings": {
+  "sigToolLabel": "Gerador de assinatura de e-mail",
+  "fullName": "Nome completo",
+  "jobTitle": "Cargo",
+  "company": "Empresa",
+  "phone": "Telefone",
+  "email": "E-mail",
+  "website": "Site",
+  "address": "Endereço",
+  "accentColour": "Cor de destaque",
+  "font": "Fonte",
+  "preview": "Pré-visualização",
+  "copySignature": "Copiar assinatura",
+  "copyHtml": "Copiar código HTML",
+  "pasteHelp": "Cole a assinatura copiada nas configurações de assinatura do seu programa de e-mail. Se ela for colada como texto simples, use Copiar código HTML e procure uma opção HTML, ou cole em um campo de assinatura que aceite HTML.",
+  "htmlCode": "Código HTML",
+  "error.enterName": "Digite seu nome.",
+  "error.emailInvalid": "O endereço de e-mail não parece correto.",
+  "error.websiteInvalid": "O site deve ser um endereço da web, como exemplo.com ou https://exemplo.com."
+ }
+}

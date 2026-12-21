@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci i tuoi dati e quelli del cliente.",
+    "Aggiungi numero di fattura, date e valuta.",
+    "Aggiungi le righe con quantità e prezzo, ed eventuali sconto e imposta.",
+    "Premi Scarica fattura PDF."
+  ],
+  "benefits": [
+    "Totali, sconto e imposta calcolati per te.",
+    "Tutte le righe che ti servono, con interruzioni di pagina.",
+    "Carta A4 o US Letter.",
+    "Privato: la tua fattura non lascia mai il dispositivo."
+  ],
+  "examples": [
+    "Fattura a un cliente tre servizi con imposta al 20%.",
+    "Crea una fattura veloce per un singolo lavoro con i dati di pagamento nelle note."
+  ],
+  "faq": [
+    {
+      "q": "Questa è una consulenza contabile o legale?",
+      "a": "No. Crea un documento di fattura chiaro a partire da ciò che scrivi. Le regole su imposte e fatture variano a seconda del paese e dell'attività, quindi verifica cosa richiedono le tue, come partite IVA o diciture specifiche."
+    },
+    {
+      "q": "Dove vengono conservate le mie informazioni?",
+      "a": "In nessun posto. Il PDF viene creato nel tuo browser e non viene inviato a nessun server né salvato. Conserva una copia del PDF per i tuoi archivi."
+    },
+    {
+      "q": "Perché non posso usare alcuni caratteri?",
+      "a": "Il PDF usa un font standard che supporta lettere dell'Europa occidentale, numeri e simboli comuni. Altri alfabeti, come arabo o cinese, non sono ancora supportati."
+    },
+    {
+      "q": "Come si calcolano i totali?",
+      "a": "Ogni riga è quantità per prezzo. Lo sconto si toglie dal subtotale, poi l'imposta si aggiunge a ciò che resta. Gli importi sono arrotondati a due decimali."
+    },
+    {
+      "q": "Posso salvare una fattura per modificarla più tardi?",
+      "a": "Non ancora. Scarica il PDF e conserva i tuoi dati, oppure tieni aperta la pagina mentre lavori."
+    }
+  ]
+}

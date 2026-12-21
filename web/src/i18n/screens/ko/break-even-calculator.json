@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "계산 결과",
+    "empty": "양식에서 표시된 항목을 입력하면 결과가 나옵니다.",
+    "na": "해당 없음",
+    "error.number": "{label}: 숫자를 입력하세요.",
+    "error.negative": "{label}은(는) 음수일 수 없습니다.",
+    "error.max": "{label}은(는) {max}을(를) 넘을 수 없습니다.",
+    "group.business": "내 사업",
+    "field.fixed": "고정비 (임대료, 소프트웨어, 급여)",
+    "field.fixed.hint": "해당 기간 기준",
+    "field.price": "개당 판매 가격",
+    "field.variable": "개당 변동비",
+    "field.variable.hint": "재료비, 배송비, 수수료",
+    "field.target": "목표 수익",
+    "field.target.hint": "선택, 같은 기간 기준",
+    "error.impossible": "판매 가격이 개당 변동비보다 높아야 합니다. 그렇지 않으면 손익분기에 도달할 수 없습니다.",
+    "row.unitsGoal": "목표 수익 달성에 필요한 수량",
+    "row.units": "손익분기 수량",
+    "row.revenue": "필요한 매출",
+    "row.contribution": "개당 공헌이익",
+    "row.contributionPct": "공헌이익률"
+  }
+}

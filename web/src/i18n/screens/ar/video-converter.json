@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "مسح",
+    "error.or": " أو ",
+    "error.wrongType": "يرجى اختيار ملف {exts}.",
+    "error.tooLarge": "حجم هذا الملف أكبر من {max} MB. جرّب ملفًا أصغر.",
+    "error.unreadable": "تعذرت قراءة هذا الملف. قد لا يدعم متصفحك صيغته أو الترميز المستخدم فيه.",
+    "error.convert": "تعذر تحويل الفيديو.",
+    "status.progress": "التقدم",
+    "status.working": "جارٍ العمل…",
+    "status.cancel": "إلغاء",
+    "status.done": "تم. حُفظ {name} ({size}) في التنزيلات.",
+    "video.title": "اسحب فيديو {kind} وأفلته هنا",
+    "video.reading": "جارٍ قراءة الفيديو…",
+    "video.hint": "ملفات {kind} حتى {limit} MB. لا يُرفع أي شيء.",
+    "video.button": "اختيار فيديو {kind}",
+    "video.label": "اختيار فيديو {kind}",
+    "converter.label": "محوّل {kind} إلى {to}",
+    "converter.convert": "تحويل إلى {to}",
+    "converter.privacy": "يبقى الفيديو على جهازك.",
+    "converter.slow": "هذا المحوّل أبطأ ويُنزّل نحو 30 MB في المرة الأولى. يستخدم FFmpeg (انظر المصادر المفتوحة).",
+    "converter.large": "قد تستغرق الفيديوهات الكبيرة وقتًا طويلًا وتستهلك ذاكرة كثيرة، لذا أبقِ هذا التبويب مفتوحًا."
+  }
+}

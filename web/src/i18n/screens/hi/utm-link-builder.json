@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "UTM लिंक बिल्डर",
+    "websiteUrl": "वेबसाइट URL",
+    "campaignSource": "कैंपेन सोर्स",
+    "campaignMedium": "कैंपेन मीडियम",
+    "campaignName": "कैंपेन का नाम",
+    "campaignId": "कैंपेन ID",
+    "campaignTerm": "कैंपेन टर्म",
+    "campaignContent": "कैंपेन कंटेंट",
+    "required": "ज़रूरी",
+    "optional": "वैकल्पिक",
+    "optionalTerm": "वैकल्पिक, पेड कीवर्ड",
+    "optionalContent": "वैकल्पिक, विज्ञापनों में फ़र्क़ करने के लिए",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "विकल्प",
+    "lowercase": "सभी मान छोटे अक्षरों में करें",
+    "spacesInValues": "मानों में स्पेस",
+    "spaceEncode": "%20 में एन्कोड करें",
+    "spaceUnderscore": "_ से बदलें",
+    "spaceHyphen": "- से बदलें",
+    "taggedLink": "आपका टैग किया लिंक",
+    "utmPlaceholder": "utm टैग वाला आपका लिंक यहाँ दिखेगा।",
+    "copyLink": "लिंक कॉपी करें",
+    "error.enterUrl": "अपने पेज का वेब पता (URL) डालें।",
+    "error.invalidUrl": "यह सही वेब पता नहीं है। https:// या http:// से शुरू करें।",
+    "error.urlProtocol": "पता https:// या http:// से शुरू होना चाहिए।",
+    "error.enterSource": "कैंपेन सोर्स डालें, जैसे newsletter या google।",
+    "error.enterMedium": "कैंपेन मीडियम डालें, जैसे email या cpc।",
+    "error.enterCampaign": "कैंपेन का नाम डालें, जैसे spring_sale।"
+  }
+}

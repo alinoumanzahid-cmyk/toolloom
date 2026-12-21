@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez Texte vers code ou Code vers texte.",
+    "Choisissez la base : binaire, hexadécimal, décimal ou octal.",
+    "Saisissez ou collez votre texte ou votre code. Le résultat se met à jour pendant la saisie.",
+    "Appuyez sur Copier pour utiliser le résultat."
+  ],
+  "benefits": [
+    "Quatre bases dans un seul outil.",
+    "Fonctionne avec les accents, les autres alphabets et les emoji, en UTF-8.",
+    "Décode les codes avec ou sans espaces.",
+    "Gratuit et privé."
+  ],
+  "examples": [
+    "Hi en binaire donne 01001000 01101001.",
+    "Hi en hexadécimal donne 48 69, et en décimal 72 105.",
+    "La lettre é fait deux octets en UTF-8 : C3 A9 en hexadécimal."
+  ],
+  "faq": [
+    {
+      "q": "Comment le texte devient-il du binaire ?",
+      "a": "Chaque caractère est transformé en un ou plusieurs octets en UTF-8, et chaque octet est écrit avec huit chiffres binaires."
+    },
+    {
+      "q": "Pourquoi un caractère donne-t-il parfois plusieurs codes ?",
+      "a": "En UTF-8, les lettres anglaises simples prennent un octet, mais les lettres accentuées, les autres alphabets et les emoji prennent de deux à quatre octets."
+    },
+    {
+      "q": "Puis-je coller du binaire sans espaces ?",
+      "a": "Oui. Le binaire et l'hexadécimal sans espaces sont découpés automatiquement en octets entiers, tant que la longueur est un multiple de 8 ou de 2 chiffres."
+    },
+    {
+      "q": "Pourquoi vois-je une erreur au décodage ?",
+      "a": "Le code contient peut-être un chiffre qui n'appartient pas à la base choisie, une valeur supérieure à 255, ou des octets qui ne forment pas un texte valide. Vérifiez la base choisie."
+    }
+  ]
+}

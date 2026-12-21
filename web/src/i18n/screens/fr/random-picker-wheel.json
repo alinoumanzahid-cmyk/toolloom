@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "Roue de tirage au sort",
+    "aria.wheel": "Roue de {n} entrées",
+    "empty": "Ajoutez au moins deux entrées pour voir la roue.",
+    "entries.label": "Entrées",
+    "entries.hint": "une par ligne, jusqu'à {max}",
+    "spin": "Lancer la roue",
+    "spinning": "La roue tourne…",
+    "winner": "Gagnant :",
+    "removeFromList": "Retirer de la liste"
+  }
+}

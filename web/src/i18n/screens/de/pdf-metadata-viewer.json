@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "PDF-Metadaten-Anzeige",
+    "row.title": "Titel",
+    "row.author": "Autor",
+    "row.subject": "Thema",
+    "row.keywords": "Schlüsselwörter",
+    "row.creator": "Erstellt mit",
+    "row.producer": "PDF-Ersteller",
+    "row.created": "Erstellt",
+    "row.modified": "Zuletzt geändert",
+    "row.pages": "Seiten",
+    "row.version": "PDF-Version",
+    "row.pageSize": "Größe der ersten Seite",
+    "notSet": "Nicht festgelegt",
+    "unknown": "Unbekannt",
+    "note": "Zeigt die Standard-Dokumenteigenschaften, die in der PDF gespeichert sind. Datumsangaben werden in UTC angezeigt.",
+    "chooseAnother": "Andere PDF auswählen"
+  }
+}

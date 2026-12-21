@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "نتائجك",
+    "empty": "املأ الحقول المحددة في النموذج لعرض النتائج.",
+    "na": "غير متاح",
+    "error.number": "{label}: أدخل رقمًا.",
+    "error.negative": "لا يمكن أن يكون {label} سالبًا.",
+    "error.max": "لا يمكن أن يزيد {label} على {max}.",
+    "note": "تعتمد رسوم الإحالة في Amazon على الفئة، ورسوم FBA على حجم المنتج ووزنه، لذا ابحث عنهما في جدول رسوم Amazon أو Seller Central وأدخلهما. النسبة 15% مجرد قيمة مبدئية.",
+    "group.product": "منتجك",
+    "group.fees": "رسوم Amazon",
+    "field.price": "سعر البيع",
+    "field.itemCost": "تكلفة المنتج (للوحدة)",
+    "field.inbound": "الشحن إلى Amazon (للوحدة)",
+    "field.storage": "رسوم التخزين (للوحدة)",
+    "field.adCost": "الإعلانات (لكل وحدة مباعة)",
+    "field.other": "تكاليف أخرى (للوحدة)",
+    "field.referralPct": "رسوم الإحالة (%)",
+    "field.fbaFee": "رسوم تجهيز FBA (للوحدة)",
+    "row.referral": "رسوم الإحالة",
+    "row.fees": "رسوم Amazon (الإحالة + FBA)",
+    "row.profit": "الربح لكل وحدة",
+    "row.margin": "هامش الربح",
+    "row.roi": "العائد على تكلفة المنتج",
+    "row.breakEven": "سعر التعادل"
+  }
+}

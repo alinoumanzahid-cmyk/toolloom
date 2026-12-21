@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Tempel CSV Anda ke kotak pertama.",
+    "Biarkan pemisah di otomatis, atau pilih koma, titik koma, tab, atau pipa.",
+    "Pilih apakah baris pertama berisi nama kolom, dan apakah angka harus menjadi angka JSON sungguhan.",
+    "Salin JSON atau unduh sebagai file."
+  ],
+  "benefits": [
+    "Mengikuti standar CSV untuk tanda kutip dan baris baru di dalam nilai.",
+    "Mendeteksi pemisah koma, titik koma, tab, dan pipa.",
+    "Bisa mengubah angka, true/false, dan sel kosong menjadi nilai JSON.",
+    "Data Anda tidak pernah diunggah."
+  ],
+  "examples": [
+    "name,age di satu baris dan Ada,36 di baris berikutnya menjadi [{\"name\":\"Ada\",\"age\":36}].",
+    "Nilai seperti \"New York, NY\" dalam tanda kutip tetap menjadi satu nilai.",
+    "Jika baris pertama dimatikan, setiap baris menjadi array."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana tanda kutip ditangani?",
+      "a": "Nilai dalam tanda kutip ganda boleh berisi koma dan baris baru, dan dua tanda kutip berurutan berarti satu tanda kutip. Ini mengikuti standar CSV yang umum."
+    },
+    {
+      "q": "Bagaimana dengan sel kosong?",
+      "a": "Jika konversi nilai aktif, sel kosong menjadi null. Jika nonaktif, tetap berupa teks kosong."
+    },
+    {
+      "q": "Mengapa sebagian angka saya tetap berupa teks?",
+      "a": "Nilai seperti 007 atau 1e5 sengaja dipertahankan sebagai teks, karena mengubahnya menjadi angka akan mengubah nilainya. Hanya angka biasa yang dikonversi."
+    },
+    {
+      "q": "Bagaimana jika dua kolom punya nama yang sama?",
+      "a": "Kolom kedua ditambahi garis bawah, sehingga tidak ada data yang hilang."
+    }
+  ]
+}

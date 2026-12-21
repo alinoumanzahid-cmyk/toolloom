@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Ihre Ergebnisse",
+    "empty": "Füllen Sie die markierten Felder im Formular aus, um Ihre Ergebnisse zu sehen.",
+    "na": "k. A.",
+    "error.number": "{label}: Geben Sie eine Zahl ein.",
+    "error.negative": "{label} darf nicht negativ sein.",
+    "error.max": "{label} darf nicht größer als {max} sein.",
+    "note": "Die Verkaufsgebühr von Amazon hängt von der Kategorie ab, die FBA-Gebühr von Größe und Gewicht des Produkts. Schlagen Sie beide in der Gebührenübersicht von Amazon oder in Seller Central nach und tragen Sie sie ein. 15 % ist nur ein Startwert.",
+    "group.product": "Ihr Produkt",
+    "group.fees": "Amazon-Gebühren",
+    "field.price": "Verkaufspreis",
+    "field.itemCost": "Produktkosten (pro Stück)",
+    "field.inbound": "Versand zu Amazon (pro Stück)",
+    "field.storage": "Lagergebühren (pro Stück)",
+    "field.adCost": "Werbung (pro verkauftem Stück)",
+    "field.other": "Sonstige Kosten (pro Stück)",
+    "field.referralPct": "Verkaufsgebühr (%)",
+    "field.fbaFee": "FBA-Versandgebühr (pro Stück)",
+    "row.referral": "Verkaufsgebühr",
+    "row.fees": "Amazon-Gebühren (Verkaufsgebühr + FBA)",
+    "row.profit": "Gewinn pro Stück",
+    "row.margin": "Gewinnmarge",
+    "row.roi": "ROI auf die Produktkosten",
+    "row.breakEven": "Preis an der Gewinnschwelle"
+  }
+}

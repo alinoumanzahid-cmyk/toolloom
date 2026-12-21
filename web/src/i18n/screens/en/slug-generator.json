@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "Slug generator",
+    "yourText": "Your title or text",
+    "separator": "Separator",
+    "dash": "Dash (-)",
+    "underscore": "Underscore (_)",
+    "longest": "Longest slug (characters)",
+    "optional": "optional",
+    "lower": "Make it lower case",
+    "stopWords": "Remove small words (a, the, of, and…)",
+    "yourSlug": "Your slug"
+  }
+}

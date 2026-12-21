@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pilih atau seret video MKV (maksimal 300 MB).",
+    "Tekan Konversi ke AVI. Saat pertama kali, sekitar 30 MB kode konverter akan diunduh.",
+    "Tunggu sampai proses selesai. Video yang panjang bisa memakan waktu beberapa menit.",
+    "File AVI Anda tersimpan di folder unduhan."
+  ],
+  "benefits": [
+    "Bisa untuk file MKV yang tidak dapat diputar atau dikonversi sendiri oleh browser.",
+    "Tanpa unggah, tanpa watermark, tanpa daftar akun.",
+    "AVI klasik dengan video MPEG-4 dan suara MP3 untuk pemutar dan editor yang lebih lama.",
+    "Menampilkan progres dan bisa dibatalkan."
+  ],
+  "examples": [
+    "Buat AVI dari file MKV untuk pemutar atau program penyunting yang lebih lama.",
+    "Konversi file MKV ke AVI sebelum dibagikan."
+  ],
+  "faq": [
+    {
+      "q": "Apakah video saya diunggah?",
+      "a": "Tidak. Konversi berjalan di browser Anda. Tidak ada yang dikirim ke server."
+    },
+    {
+      "q": "Mengapa prosesnya lambat?",
+      "a": "Konverter video lengkap (FFmpeg) berjalan di dalam browser Anda dengan hanya satu inti prosesor. Video berdurasi beberapa menit bisa butuh beberapa menit untuk dikonversi, dan ponsel akan lebih lambat daripada komputer. Biarkan tab ini tetap terbuka."
+    },
+    {
+      "q": "Mengapa harus mengunduh 30 MB?",
+      "a": "Program konverternya berukuran sekitar 30 MB. Program ini diunduh saat pertama kali Anda memakai salah satu konverter ini, lalu disimpan oleh browser, sehingga pemakaian berikutnya langsung cepat."
+    },
+    {
+      "q": "Apakah kualitasnya turun?",
+      "a": "Video dikonversi ulang, jadi ada sedikit penurunan kualitas, seperti pada konversi apa pun. Pengaturannya dibuat untuk kualitas yang baik dengan ukuran file yang wajar."
+    },
+    {
+      "q": "Seberapa besar file yang boleh dipakai?",
+      "a": "Hingga 300 MB. Video dan hasilnya sama-sama disimpan di memori browser Anda, jadi file yang sangat besar bisa gagal. Menutup tab lain akan membantu."
+    },
+    {
+      "q": "Perangkat lunak apa yang dipakai?",
+      "a": "FFmpeg, perangkat lunak gratis dan sumber terbuka dengan lisensi GPL. Lihat halaman Sumber terbuka untuk lisensi dan kode sumbernya."
+    }
+  ]
+}

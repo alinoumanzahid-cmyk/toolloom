@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez le prix du produit, la remise éventuelle et la livraison que vous facturez et que vous payez.",
+    "Saisissez le coût du produit, l'emballage et le coût publicitaire par commande.",
+    "Vérifiez le taux de carte et le prix de l'abonnement, puis saisissez vos commandes par mois.",
+    "Lisez le bénéfice par commande, la marge et le bénéfice par mois."
+  ],
+  "benefits": [
+    "Inclut les frais de carte, le coût de l'abonnement et la publicité.",
+    "Gère les remises et la livraison facturée.",
+    "Bénéfice par mois en plus du bénéfice par commande.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Un produit à 49.00 avec 20% de remise : voyez ce qu'il vous reste.",
+    "Vérifiez si un abonnement supérieur est rentable avec votre volume de commandes."
+  ],
+  "faq": [
+    {
+      "q": "Quel taux de carte utiliser ?",
+      "a": "Le taux de votre abonnement et de votre pays, indiqué dans vos paramètres Shopify et sur la page des tarifs de Shopify. 2.9% + 0.30 n'est qu'un exemple américain."
+    },
+    {
+      "q": "Les taux de frais sont-ils à jour ?",
+      "a": "Les valeurs de départ ont été vérifiées sur les pages de la place de marché elle-même en décembre 2026, pour les vendeurs américains. Les frais changent et varient selon le pays, la catégorie et le compte : vérifiez vos taux actuels et modifiez les champs. Chaque taux peut être modifié."
+    },
+    {
+      "q": "Pourquoi le coût de l'abonnement est-il réparti sur les commandes ?",
+      "a": "Le prix mensuel de votre abonnement est un coût fixe : le calculateur le divise par vos commandes par mois pour montrer son effet sur chaque commande."
+    },
+    {
+      "q": "Que sont les frais de tiers ?",
+      "a": "Un pourcentage supplémentaire que Shopify peut facturer quand vous utilisez un autre prestataire de paiement. Laissez 0 si vous n'utilisez que Shopify Payments."
+    },
+    {
+      "q": "Mes données sont-elles envoyées ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "Metin - ikili dönüştürücü",
+    "direction": "Yön",
+    "textToCode": "Metinden koda",
+    "codeToText": "Koddan metne",
+    "base": "Taban",
+    "baseBinary": "İkili",
+    "baseHex": "Onaltılı",
+    "baseDecimal": "Onlu",
+    "baseOctal": "Sekizli",
+    "yourText": "Metniniz",
+    "yourCode": "Kodunuz",
+    "result": "Sonuç",
+    "common.clear": "Temizle",
+    "error.multiple": "Boşluk olmadan uzunluk, {size} rakamın katı olmalı.",
+    "error.invalid": "\"{token}\" geçerli bir {base} değeri değil.",
+    "error.tooLarge": "\"{token}\" bir bayttan (255) büyük.",
+    "error.notUtf8": "Bu baytlar geçerli bir UTF-8 metni değil."
+  }
+}

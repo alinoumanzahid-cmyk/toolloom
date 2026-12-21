@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "Temizle",
+    "error.or": " veya ",
+    "error.wrongType": "Lütfen bir {exts} dosyası seçin.",
+    "error.tooLarge": "Bu dosya {max} MB’tan büyük. Daha küçük bir dosya deneyin.",
+    "error.unreadable": "Bu dosya okunamadı. Biçimi veya codec’i tarayıcınız tarafından desteklenmiyor olabilir.",
+    "error.convert": "Video dönüştürülemedi.",
+    "status.progress": "İlerleme",
+    "status.working": "Çalışıyor…",
+    "status.cancel": "İptal",
+    "status.done": "Tamamlandı. {name} ({size}) indirilenlere kaydedildi.",
+    "converter.label": "{kind} - {to} dönüştürücü",
+    "converter.convert": "{to} biçimine dönüştür",
+    "converter.privacy": "Videonuz cihazınızda kalır.",
+    "converter.slow": "Bu dönüştürücü daha yavaştır ve ilk kullanımda yaklaşık 30 MB indirir. FFmpeg kullanır (Açık kaynak bölümüne bakın).",
+    "converter.large": "Büyük videolar uzun sürebilir ve çok bellek kullanır, bu yüzden bu sekmeyi açık tutun.",
+    "video.title": "Bir {kind} videosunu buraya sürükleyip bırakın",
+    "video.reading": "Video okunuyor…",
+    "video.hint": "{kind} dosyaları en fazla {limit} MB. Hiçbir şey yüklenmez.",
+    "video.button": "Bir {kind} videosu seç",
+    "video.label": "Bir {kind} videosu seç"
+  }
+}

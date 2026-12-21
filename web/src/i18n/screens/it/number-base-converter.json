@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "Convertitore di basi numeriche",
+    "numberBase.number": "Numero",
+    "numberBase.writtenIn": "Scritto in base",
+    "base.2": "Binario (2)",
+    "base.8": "Ottale (8)",
+    "base.10": "Decimale (10)",
+    "base.16": "Esadecimale (16)",
+    "base.36": "Base 36",
+    "numberBase.another": "Un'altra base",
+    "numberBase.customAria": "Base personalizzata",
+    "numberBase.range": "Usa da 2 a 36.",
+    "numberBase.groups": "Binario, a gruppi",
+    "numberBase.note": "Funziona con numeri interi molto grandi. Le lettere da a a z rappresentano le cifre da 10 a 35. Vanno bene i prefissi 0x, 0b e 0o e il segno meno."
+  }
+}

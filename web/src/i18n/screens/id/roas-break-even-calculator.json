@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Hasil Anda",
+    "empty": "Isi kolom yang ditandai pada formulir untuk melihat hasilnya.",
+    "na": "n/a",
+    "error.number": "{label}: masukkan angka.",
+    "error.negative": "{label} tidak boleh negatif.",
+    "error.max": "{label} tidak boleh lebih dari {max}.",
+    "group.order": "Satu pesanan",
+    "field.price": "Harga jual (yang dibayar pelanggan)",
+    "field.productCost": "Modal produk",
+    "field.shipCost": "Pengiriman dan kemasan yang Anda bayar",
+    "field.feePct": "Biaya pembayaran atau marketplace (%)",
+    "field.feeFixed": "Biaya tetap per pesanan",
+    "field.otherCost": "Biaya lain per pesanan",
+    "field.targetProfitPct": "Laba yang diinginkan setelah iklan (%)",
+    "field.targetProfitPct.hint": "opsional",
+    "error.impossible": "Produk ini menghasilkan {amount} per pesanan sebelum iklan, jadi iklan tidak akan pernah balik modal. Naikkan harga atau kurangi biaya.",
+    "error.targetTooHigh": "Laba yang Anda inginkan lebih tinggi dari margin sebelum iklan, jadi berapa pun biaya iklannya tidak akan tercapai.",
+    "row.profitBeforeAds": "Laba per pesanan sebelum iklan",
+    "row.margin": "Margin sebelum iklan",
+    "row.breakEvenRoas": "ROAS titik impas",
+    "row.breakEvenCpa": "Biaya per pesanan titik impas",
+    "row.targetRoas": "ROAS yang dibutuhkan untuk laba {pct}%",
+    "row.targetCpa": "Biaya per pesanan tertinggi untuk laba itu"
+  }
+}

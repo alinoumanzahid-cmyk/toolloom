@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "Sayı tabanı dönüştürücü",
+    "numberBase.number": "Sayı",
+    "numberBase.writtenIn": "Yazıldığı taban",
+    "base.2": "İkili (2)",
+    "base.8": "Sekizli (8)",
+    "base.10": "Onlu (10)",
+    "base.16": "Onaltılı (16)",
+    "base.36": "36’lık taban",
+    "numberBase.another": "Başka bir taban",
+    "numberBase.customAria": "Özel taban",
+    "numberBase.range": "2 ile 36 arasında bir değer girin.",
+    "numberBase.groups": "İkili, gruplar halinde",
+    "numberBase.note": "Çok büyük tam sayılarla çalışır. a’dan z’ye harfler 10’dan 35’e rakamları temsil eder. 0x, 0b ve 0o önekleri ile eksi işareti kullanılabilir."
+  }
+}

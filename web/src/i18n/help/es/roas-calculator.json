@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ingresa lo que gastaste en publicidad.",
+    "Ingresa los ingresos que generaron esos anuncios.",
+    "Si quieres, ingresa tu margen de ganancia antes de los costos publicitarios.",
+    "Lee el ROAS, el ACOS, el ROAS de equilibrio y la ganancia después de la publicidad."
+  ],
+  "benefits": [
+    "Muestra el ROAS como múltiplo y como porcentaje.",
+    "El ROAS de equilibrio te dice el ROAS más bajo con el que tus anuncios todavía se pagan solos.",
+    "Sirve para Meta, Google, TikTok, Amazon y cualquier otra plataforma publicitaria.",
+    "Privado: tus números se quedan en tu navegador."
+  ],
+  "examples": [
+    "Gastar 1000 y ganar 4000 es un ROAS de 4.00, o 400%.",
+    "Con un margen del 40%, el ROAS de equilibrio es 2.50, así que gastar 2000 para obtener 5000 de ingresos deja una ganancia de 0."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el ROAS?",
+      "a": "El retorno de la inversión publicitaria (ROAS) son los ingresos de los anuncios divididos entre su costo. Un ROAS de 4 significa que cada 1 gastado trajo 4 en ingresos."
+    },
+    {
+      "q": "¿Qué es un buen ROAS?",
+      "a": "Depende de tu margen. Un negocio con un margen del 50% llega al equilibrio con 2, mientras que uno con un margen del 20% necesita 5. Usa la cifra de equilibrio para juzgar tus propios anuncios."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre ROAS y ROI?",
+      "a": "El ROAS compara los ingresos solo con el gasto publicitario. El ROI mira la ganancia después de todos los costos, así que un buen ROAS aún puede dar pérdidas."
+    },
+    {
+      "q": "¿Qué es el ACOS?",
+      "a": "El costo publicitario de las ventas (ACOS) es el gasto publicitario dividido entre los ingresos. Es el ROAS al revés, mostrado como porcentaje."
+    },
+    {
+      "q": "¿Qué margen debo ingresar?",
+      "a": "Tu margen de ganancia antes de los costos publicitarios: ingresos menos producto, envío y comisiones, como porcentaje de los ingresos."
+    }
+  ]
+}

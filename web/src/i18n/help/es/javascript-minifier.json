@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pega tu JavaScript en el cuadro.",
+    "Elige si quieres acortar los nombres y marca Módulo ES si tu código es un módulo (usa import o export).",
+    "Pulsa Minificar y revisa el tamaño ahorrado.",
+    "Pulsa Copiar y prueba el resultado antes de usarlo."
+  ],
+  "benefits": [
+    "Usa Terser, un minificador de código abierto muy usado.",
+    "Muestra los bytes y el porcentaje ahorrados.",
+    "Error claro con línea y columna si el código tiene un fallo.",
+    "Privado: tu código nunca sale de tu navegador."
+  ],
+  "examples": [
+    "Reduce un script pequeño antes de añadirlo a una página web.",
+    "Comprueba cuánto se reduce un fragmento con y sin cambio de nombres."
+  ],
+  "faq": [
+    {
+      "q": "¿Cambiará lo que hace mi código?",
+      "a": "Está diseñado para que no. Quita comentarios y espacios, acorta los nombres locales de una función y simplifica expresiones. Prueba siempre el código minificado antes de publicarlo."
+    },
+    {
+      "q": "¿Qué hace acortar los nombres?",
+      "a": "Las variables y funciones dentro de otras funciones reciben nombres como a y b. Los nombres del nivel superior de un script se conservan, porque otros archivos pueden usarlos. Desactiva la opción para conservar todos los nombres."
+    },
+    {
+      "q": "¿Qué hace la opción Módulo ES?",
+      "a": "Márcala para código que usa import o export. Un módulo tiene su propio ámbito, así que Terser también puede acortar con seguridad los nombres del nivel superior, lo que ahorra más. Los nombres exportados siempre se conservan. No la marques para un script simple del que dependen otros scripts."
+    },
+    {
+      "q": "¿Conserva mis comentarios?",
+      "a": "No, se quitan todos los comentarios, incluidos los de licencia. Guarda una copia del original."
+    },
+    {
+      "q": "¿Se sube mi código?",
+      "a": "No. El minificador se descarga en tu navegador la primera vez que pulsas Minificar, y tu código se procesa ahí."
+    },
+    {
+      "q": "¿Hay un límite de tamaño?",
+      "a": "Hasta 2 millones de caracteres. Los archivos muy grandes pueden tardar unos segundos."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan harga barang, ongkos kirim yang Anda tagihkan, dan pajak penjualan pembeli.",
+    "Masukkan modal barang dan ongkos kirim yang Anda bayar.",
+    "Periksa tarif biaya dan ubah sesuai kategori Anda.",
+    "Lihat total biaya, laba, dan margin."
+  ],
+  "benefits": [
+    "Biaya nilai akhir dengan tingkat untuk nilai yang lebih tinggi.",
+    "Biaya per pesanan untuk pesanan kecil dan besar.",
+    "Biaya Promoted Listings opsional.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Barang 40,00 dengan ongkos kirim 5,00: lihat biaya dan labanya.",
+    "Tambahkan pajak penjualan pembeli untuk melihat bagaimana pajak menaikkan dasar biaya."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana biaya nilai akhir dihitung?",
+      "a": "Sebagai persentase dari total pembeli, yang mencakup ongkos kirim dan pajak penjualan, ditambah biaya per pesanan. Persentase yang lebih rendah berlaku untuk bagian di atas ambang batas yang tinggi."
+    },
+    {
+      "q": "Apakah tarif biayanya terbaru?",
+      "a": "Nilai awalnya diperiksa pada halaman resmi marketplace pada Desember 2026, untuk penjual di AS. Biaya bisa berubah dan berbeda menurut negara, kategori, dan akun, jadi periksa tarif terbaru Anda dan ubah isian yang ada. Semua tarif bisa diubah. Hasilnya hanya perkiraan, bukan nasihat akuntansi, pajak, atau hukum."
+    },
+    {
+      "q": "Mengapa tarif kategori berbeda-beda?",
+      "a": "eBay menerapkan persentase yang berbeda untuk sebagian kategori dan untuk pelanggan langganan Store. Cari tarif Anda lalu ubah persentasenya."
+    },
+    {
+      "q": "Bagaimana biaya iklan dihitung?",
+      "a": "Sebagai persentase dari harga barang, yang merupakan perkiraan. Biarkan di 0 jika Anda tidak mempromosikan listing."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

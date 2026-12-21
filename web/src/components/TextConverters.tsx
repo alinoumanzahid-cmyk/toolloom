@@ -79,35 +79,47 @@ export function RomanNumerals() {
 }
 
 export function TextBinary() {
+  const { s } = useScreen();
   const [dir, setDir] = useState<'encode' | 'decode'>('encode');
   const [base, setBase] = useState<Base>(2);
   const [text, setText] = useState('Hello');
   let out = '', error = '';
   if (dir === 'encode') out = encodeText(text, base);
   else { const r = decodeText(text, base); if (r.ok) out = r.text; else error = r.error; }
+  const baseLabel = (b: { base: Base; label: string }) => (({ 2: s('baseBinary'), 16: s('baseHex'), 10: s('baseDecimal'), 8: s('baseOctal') } as Record<number, string>)[b.base] ?? b.label);
+  // s('baseBinary') s('baseHex') s('baseDecimal') s('baseOctal')
+  const errText = (e: string) => {
+    let m;
+    if ((m = /^Without spaces, the length must be a multiple of (\d+) digits\.$/.exec(e))) return s('error.multiple', { size: m[1] });
+    if ((m = /^"(.*)" is not valid (\w+)\.$/.exec(e))) { const b = BASES.find((x) => x.label.toLowerCase() === m![2]); return s('error.invalid', { token: m[1], base: b ? baseLabel(b).toLowerCase() : m[2] }); }
+    if ((m = /^"(.*)" is larger than one byte \(255\)\.$/.exec(e))) return s('error.tooLarge', { token: m[1] });
+    if (e === 'Those bytes are not valid UTF-8 text.') return s('error.notUtf8');
+    return e;
+  };
   const tab = (d: 'encode' | 'decode', label: string) => (
     <button role="tab" aria-selected={dir === d} className={`tab${dir === d ? ' tab-active' : ''}`} onClick={() => { setDir(d); setText(''); }}>{label}</button>
   );
 
   return (
-    <section className="tool-box" aria-label="Text to binary converter">
-      <div className="tabs" role="tablist" aria-label="Direction">{tab('encode', 'Text to code')}{tab('decode', 'Code to text')}</div>
-      <label className="field"><span>Base</span>
-        <select value={base} onChange={(e) => setBase(Number(e.target.value) as Base)}>{BASES.map((b) => <option key={b.base} value={b.base}>{b.label}</option>)}</select>
+    <section className="tool-box" aria-label={s('aria')}>
+      <div className="tabs" role="tablist" aria-label={s('direction')}>{tab('encode', s('textToCode'))}{tab('decode', s('codeToText'))}</div>
+      <label className="field"><span>{s('base')}</span>
+        <select value={base} onChange={(e) => setBase(Number(e.target.value) as Base)}>{BASES.map((b) => <option key={b.base} value={b.base}>{baseLabel(b)}</option>)}</select>
       </label>
-      <label className="field"><span>{dir === 'encode' ? 'Your text' : 'Your code'}</span>
+      <label className="field"><span>{dir === 'encode' ? s('yourText') : s('yourCode')}</span>
         <textarea className="wc-text code" rows={5} value={text} onChange={(e) => setText(e.target.value)} spellCheck={false} data-testid="bin-input" />
       </label>
-      {error && <p className="error" role="status">{error}</p>}
-      <label className="field"><span>Result</span>
+      {error && <p className="error" role="status">{errText(error)}</p>}
+      <label className="field"><span>{s('result')}</span>
         <textarea className="wc-text code" rows={5} readOnly value={out} data-testid="bin-out" />
       </label>
-      <div className="actions"><CopyButton value={out} primary /><button type="button" className="btn" onClick={() => setText('')} disabled={!text}>Clear</button></div>
+      <div className="actions"><CopyButton value={out} primary /><button type="button" className="btn" onClick={() => setText('')} disabled={!text}>{s('common.clear')}</button></div>
     </section>
   );
 }
 
 export function SlugGenerator() {
+  const { s } = useScreen();
   const [text, setText] = useState('How to Make the Perfect Cup of Coffee: A Beginner’s Guide');
   const [sep, setSep] = useState<'-' | '_'>('-');
   const [lower, setLower] = useState(true);
@@ -116,21 +128,21 @@ export function SlugGenerator() {
   const m = Number(max);
   const out = slugify(text, { separator: sep, lowercase: lower, removeStopWords: stop, maxLength: Number.isInteger(m) && m > 0 ? m : undefined });
   return (
-    <section className="tool-box" aria-label="Slug generator">
-      <label className="field"><span>Your title or text</span>
+    <section className="tool-box" aria-label={s('aria')}>
+      <label className="field"><span>{s('yourText')}</span>
         <textarea className="wc-text" rows={3} value={text} onChange={(e) => setText(e.target.value)} data-testid="slug-input" />
       </label>
       <div className="controls">
-        <label className="field"><span>Separator</span>
-          <select value={sep} onChange={(e) => setSep(e.target.value as '-' | '_')}><option value="-">Dash (-)</option><option value="_">Underscore (_)</option></select>
+        <label className="field"><span>{s('separator')}</span>
+          <select value={sep} onChange={(e) => setSep(e.target.value as '-' | '_')}><option value="-">{s('dash')}</option><option value="_">{s('underscore')}</option></select>
         </label>
-        <label className="field"><span>Longest slug (characters) <small className="muted">optional</small></span>
+        <label className="field"><span>{s('longest')} <small className="muted">{s('optional')}</small></span>
           <input type="number" min={1} value={max} onChange={(e) => setMax(e.target.value)} />
         </label>
       </div>
-      <label className="check"><input type="checkbox" checked={lower} onChange={(e) => setLower(e.target.checked)} /> Make it lower case</label>
-      <label className="check"><input type="checkbox" checked={stop} onChange={(e) => setStop(e.target.checked)} /> Remove small words (a, the, of, and…)</label>
-      <label className="field"><span>Your slug</span>
+      <label className="check"><input type="checkbox" checked={lower} onChange={(e) => setLower(e.target.checked)} /> {s('lower')}</label>
+      <label className="check"><input type="checkbox" checked={stop} onChange={(e) => setStop(e.target.checked)} /> {s('stopWords')}</label>
+      <label className="field"><span>{s('yourSlug')}</span>
         <input type="text" readOnly value={out} className="code" data-testid="slug-out" />
       </label>
       <div className="actions"><CopyButton value={out} primary /></div>

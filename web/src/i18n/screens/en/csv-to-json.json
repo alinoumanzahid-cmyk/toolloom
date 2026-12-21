@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaCsvToJson": "CSV to JSON converter",
+    "yourCsv": "Your CSV",
+    "json": "JSON",
+    "separator": "Separator",
+    "delim.auto": "Detect automatically",
+    "delim.comma": "Comma",
+    "delim.semicolon": "Semicolon",
+    "delim.tab": "Tab",
+    "delim.pipe": "Pipe",
+    "firstRowHeader": "The first row is the column names",
+    "convertTypes": "Turn numbers, true/false and empty cells into JSON values",
+    "rowsConverted.one": "{n} row converted.",
+    "rowsConverted.other": "{n} rows converted.",
+    "downloadJson": "Download .json",
+    "resultPlaceholder": "The result appears here.",
+    "pastePlaceholder": "Paste here…"
+  }
+}

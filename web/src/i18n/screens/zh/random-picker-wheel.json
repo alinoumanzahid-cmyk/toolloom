@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "随机抽选转盘",
+    "aria.wheel": "包含 {n} 个选项的转盘",
+    "empty": "请至少添加两个选项，才能显示转盘。",
+    "entries.label": "选项",
+    "entries.hint": "每行一个，最多 {max} 个",
+    "spin": "转动转盘",
+    "spinning": "转动中…",
+    "winner": "中选：",
+    "removeFromList": "从列表中移除"
+  }
+}

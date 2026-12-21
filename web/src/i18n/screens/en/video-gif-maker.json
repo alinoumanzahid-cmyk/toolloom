@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "common.clear": "Clear",
+    "error.unreadable": "This file could not be read. Its format or codec may not be supported by your browser.",
+    "error.convert": "The video could not be converted.",
+    "error.or": " or ",
+    "error.wrongType": "Please choose a {exts} file.",
+    "error.tooLarge": "This file is larger than {max} MB. Try a smaller file.",
+    "error.length": "Length must be more than 0 and at most {max} seconds.",
+    "error.start": "The start time must be 0 or more.",
+    "status.progress": "Progress",
+    "status.working": "Working…",
+    "status.cancel": "Cancel",
+    "status.done": "Done. {name} ({size}) was saved to your downloads.",
+    "gif.label": "{kind} to GIF converter",
+    "gif.start": "Start at (seconds)",
+    "gif.length": "Length (seconds, up to {max})",
+    "gif.width": "Width",
+    "gif.pixels": "{n} pixels",
+    "gif.fps": "Frames per second",
+    "gif.loop": "Repeat forever",
+    "gif.note": "{frames} frames, {width}×{height}.",
+    "gif.make": "Make GIF",
+    "gif.tip": "GIFs get big quickly. A smaller width, fewer frames per second and a shorter length make a smaller file.",
+    "video.title": "Drag and drop a {kind} video here",
+    "video.reading": "Reading video…",
+    "video.hint": "{kind} files up to {limit} MB. Nothing is uploaded.",
+    "video.button": "Choose a {kind} video",
+    "video.label": "Choose a {kind} video"
+  }
+}

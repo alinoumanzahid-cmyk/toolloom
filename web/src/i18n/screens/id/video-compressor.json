@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "ariaLabel": "Kompresor video",
+    "shrink": "Seberapa kecil yang diinginkan",
+    "level.light": "Ringan: kualitas bagus, sedikit lebih kecil",
+    "level.balanced": "Seimbang: jauh lebih kecil, tetap terlihat bagus",
+    "level.strong": "Kuat: file terkecil, kualitas lebih rendah",
+    "smaller": "Ukurannya {saved}% lebih kecil.",
+    "notSmaller": "Hasilnya tidak lebih kecil dari aslinya, jadi simpan saja file aslinya jika Anda mau.",
+    "compress": "Kompres video",
+    "privacy": "Video Anda tetap ada di perangkat Anda. Kompresi berjalan lambat, jadi video yang panjang bisa memakan waktu beberapa menit. Saat pertama kali dipakai, alat ini mengunduh sekitar 30 MB. Alat ini memakai FFmpeg (lihat Open source)."
+  }
+}

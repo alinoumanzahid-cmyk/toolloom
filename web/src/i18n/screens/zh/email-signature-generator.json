@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "邮件签名生成器",
+    "fullName": "姓名",
+    "jobTitle": "职位",
+    "company": "公司",
+    "phone": "电话",
+    "email": "邮箱",
+    "website": "网站",
+    "address": "地址",
+    "accentColour": "强调色",
+    "font": "字体",
+    "preview": "预览",
+    "copySignature": "复制签名",
+    "copyHtml": "复制 HTML 代码",
+    "pasteHelp": "将复制的签名粘贴到你的邮件程序的签名设置中。如果粘贴后变成纯文本，请使用“复制 HTML 代码”并查找 HTML 选项，或者粘贴到支持 HTML 的签名栏中。",
+    "htmlCode": "HTML 代码",
+    "error.enterName": "请输入你的姓名。",
+    "error.emailInvalid": "邮箱地址格式不正确。",
+    "error.websiteInvalid": "网站必须是网址，例如 example.com 或 https://example.com。"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Metinden koda veya Koddan metne seçeneğini seçin.",
+    "Tabanı seçin: ikili, onaltılı, onlu veya sekizli.",
+    "Metninizi veya kodunuzu yazın ya da yapıştırın. Sonuç siz yazdıkça güncellenir.",
+    "Sonucu kullanmak için Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Tek araçta dört taban.",
+    "UTF-8 kullanarak aksanlar, diğer alfabeler ve emojilerle çalışır.",
+    "Boşluklu veya boşluksuz kodları çözer.",
+    "Ücretsiz ve gizli."
+  ],
+  "examples": [
+    "Hi ikili olarak 01001000 01101001’dir.",
+    "Hi onaltılı olarak 48 69, onlu olarak 72 105’tir.",
+    "é harfi UTF-8’de iki bayttır: onaltılı olarak C3 A9."
+  ],
+  "faq": [
+    {
+      "q": "Metin nasıl ikiliye dönüşür?",
+      "a": "Her karakter UTF-8 kullanılarak bir veya daha fazla bayta çevrilir ve her bayt sekiz ikili basamak olarak yazılır."
+    },
+    {
+      "q": "Bir karakter neden bazen birkaç kod veriyor?",
+      "a": "UTF-8’de sade İngilizce harfler bir bayt tutar, ama aksanlı harfler, diğer alfabeler ve emojiler iki ila dört bayt tutar."
+    },
+    {
+      "q": "İkiliyi boşluksuz yapıştırabilir miyim?",
+      "a": "Evet. Boşluksuz ikili ve onaltılı kodlar, uzunluk 8 veya 2 basamağın katı olduğu sürece otomatik olarak tam baytlara bölünür."
+    },
+    {
+      "q": "Çözerken neden hata görüyorum?",
+      "a": "Kodda seçilen tabana ait olmayan bir basamak, 255’ten büyük bir değer veya geçerli metin olmayan baytlar olabilir. Seçtiğiniz tabanı kontrol edin."
+    }
+  ]
+}

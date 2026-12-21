@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "مورس کوڈ مترجم",
+    "morse.direction": "سمت",
+    "morse.textToMorse": "متن سے مورس",
+    "morse.morseToText": "مورس سے متن",
+    "morse.yourText": "آپ کا متن",
+    "morse.yourMorse": "آپ کا مورس کوڈ",
+    "morse.separate": "حروف کو اسپیس سے اور الفاظ کو / یا دو اسپیس سے الگ کریں۔",
+    "morse.skipped": "چھوڑ دیے گئے، کیونکہ مورس میں ان کا کوڈ نہیں: {chars}",
+    "morse.result": "نتیجہ",
+    "morse.speedBefore": "چلانے کی رفتار: ",
+    "morse.speedAfter": " الفاظ فی منٹ",
+    "morse.speed": "رفتار",
+    "morse.stop": "روکیں",
+    "morse.play": "آواز چلائیں",
+    "common.clear": "صاف کریں"
+  }
+}

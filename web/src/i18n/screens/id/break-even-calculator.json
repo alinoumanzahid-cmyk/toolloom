@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "Hasil Anda",
+    "empty": "Isi kolom yang ditandai pada formulir untuk melihat hasilnya.",
+    "na": "n/a",
+    "error.number": "{label}: masukkan angka.",
+    "error.negative": "{label} tidak boleh negatif.",
+    "error.max": "{label} tidak boleh lebih dari {max}.",
+    "group.business": "Bisnis Anda",
+    "field.fixed": "Biaya tetap (sewa, software, gaji)",
+    "field.fixed.hint": "untuk periode tersebut",
+    "field.price": "Harga jual per unit",
+    "field.variable": "Biaya variabel per unit",
+    "field.variable.hint": "bahan, pengiriman, biaya",
+    "field.target": "Laba yang diinginkan",
+    "field.target.hint": "opsional, untuk periode yang sama",
+    "error.impossible": "Harga jual harus lebih tinggi dari biaya variabel per unit, kalau tidak Anda tidak akan pernah balik modal.",
+    "row.unitsGoal": "Unit untuk mencapai target laba",
+    "row.units": "Unit titik impas",
+    "row.revenue": "Penjualan yang dibutuhkan",
+    "row.contribution": "Kontribusi per unit",
+    "row.contributionPct": "Margin kontribusi"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Incolla l'indirizzo web lungo.",
+    "Premi Accorcia link.",
+    "Copia il link corto.",
+    "Condividilo in un messaggio, un'email o un post."
+  ],
+  "benefits": [
+    "I link corti sono più facili da condividere e da scrivere.",
+    "Non serve nessun account.",
+    "I link vengono controllati, e gli abusi possono essere segnalati e disattivati.",
+    "I link corti non scadono."
+  ],
+  "examples": [
+    "Accorcia il link lungo di una pagina prodotto per un SMS.",
+    "Accorcia il link di un documento per un volantino stampato."
+  ],
+  "faq": [
+    {
+      "q": "È gratuito?",
+      "a": "Sì. Non c'è registrazione e non si paga nulla."
+    },
+    {
+      "q": "I link corti scadono?",
+      "a": "No. Un link corto continua a funzionare a meno che non venga segnalato e disattivato."
+    },
+    {
+      "q": "Posso cambiare la destinazione di un link corto?",
+      "a": "No. Una volta creato, un link corto porta sempre allo stesso indirizzo. Creane uno nuovo se ti serve una destinazione diversa."
+    },
+    {
+      "q": "Quali link non sono ammessi?",
+      "a": "I link che non sono http o https, i link con nome utente o password, i link a indirizzi IP o indirizzi privati, i link già accorciati e i link a questo sito."
+    },
+    {
+      "q": "Tracciate chi clicca il mio link?",
+      "a": "No. Non contiamo né registriamo i clic."
+    },
+    {
+      "q": "Come segnalo un link inappropriato?",
+      "a": "Usa il modulo Segnala un link in questa pagina. Un link segnalato da tre persone diverse viene disattivato."
+    }
+  ]
+}

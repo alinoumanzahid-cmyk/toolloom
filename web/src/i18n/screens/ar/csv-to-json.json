@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "ariaCsvToJson": "محوّل CSV إلى JSON",
+    "yourCsv": "ملف CSV",
+    "json": "JSON",
+    "separator": "الفاصل",
+    "delim.auto": "اكتشاف تلقائي",
+    "delim.comma": "فاصلة",
+    "delim.semicolon": "فاصلة منقوطة",
+    "delim.tab": "Tab",
+    "delim.pipe": "الخط العمودي |",
+    "firstRowHeader": "الصف الأول هو أسماء الأعمدة",
+    "convertTypes": "تحويل الأرقام وtrue/false والخلايا الفارغة إلى قيم JSON",
+    "rowsConverted.zero": "لم يُحوَّل أي صف ({n}).",
+    "rowsConverted.one": "تم تحويل صف واحد ({n}).",
+    "rowsConverted.two": "تم تحويل صفين ({n}).",
+    "rowsConverted.few": "تم تحويل {n} صفوف.",
+    "rowsConverted.many": "تم تحويل {n} صفًا.",
+    "rowsConverted.other": "تم تحويل {n} صف.",
+    "downloadJson": "تنزيل .json",
+    "resultPlaceholder": "تظهر النتيجة هنا.",
+    "pastePlaceholder": "الصق هنا…"
+  }
+}

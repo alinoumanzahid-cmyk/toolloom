@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Escribe o pega tu título.",
+    "Elige guion o guion bajo, y marca las opciones que quieras.",
+    "Si quieres, define la longitud máxima del slug.",
+    "Pulsa Copiar para usar el slug."
+  ],
+  "benefits": [
+    "Quita acentos, símbolos y espacios de más.",
+    "Límite de longitud opcional que corta en una palabra completa.",
+    "Eliminación opcional de palabras pequeñas como el, la y de.",
+    "Gratis y privado."
+  ],
+  "examples": [
+    "How to Make the Perfect Cup of Coffee se convierte en how-to-make-the-perfect-cup-of-coffee.",
+    "Café Münster & Co. se convierte en cafe-munster-and-co.",
+    "Con las palabras pequeñas eliminadas, The Art of War se convierte en art-war."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es un slug?",
+      "a": "El slug es la parte de una dirección web que nombra una página, como how-to-make-coffee en example.com/how-to-make-coffee."
+    },
+    {
+      "q": "¿Debo usar guiones o guiones bajos?",
+      "a": "Los guiones son la opción habitual, y los buscadores los tratan como separadores de palabras."
+    },
+    {
+      "q": "¿Qué longitud debe tener un slug?",
+      "a": "Corto y claro es lo mejor. Mantenerlo en pocas palabras y por debajo de unos 60 caracteres ayuda a los lectores y se ve ordenado en los resultados de búsqueda."
+    },
+    {
+      "q": "¿Qué pasa con las letras no latinas?",
+      "a": "Las letras de alfabetos como el árabe, el chino o el cirílico no se convierten, así que un título escrito solo en esas escrituras da un slug vacío. En ese caso, escribe a mano un slug corto con letras latinas."
+    }
+  ]
+}

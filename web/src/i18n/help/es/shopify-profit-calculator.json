@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ingresa el precio del producto, el descuento y el envío que cobras y que pagas.",
+    "Ingresa el costo del producto, el empaque y el costo publicitario por pedido.",
+    "Revisa la tarifa de tarjeta y el precio del plan, y luego ingresa tus pedidos por mes.",
+    "Lee la ganancia por pedido, el margen y la ganancia por mes."
+  ],
+  "benefits": [
+    "Incluye las comisiones de tarjeta, el costo del plan y la publicidad.",
+    "Maneja descuentos y el envío cobrado.",
+    "Ganancia por mes además de por pedido.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Un producto de 49.00 con un 20% de descuento: mira cuánto queda.",
+    "Comprueba si un plan más grande vale la pena con tu volumen de pedidos."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tarifa de tarjeta debo usar?",
+      "a": "La tarifa de tu plan y tu país, que aparece en los ajustes de Shopify y en la página de precios de Shopify. 2.9% + 0.30 es solo un ejemplo de EE. UU."
+    },
+    {
+      "q": "¿Las tarifas están actualizadas?",
+      "a": "Los valores iniciales se comprobaron con las páginas del propio marketplace en diciembre de 2026, para vendedores de EE. UU. Las comisiones cambian y varían según el país, la categoría y la cuenta, así que revisa tus tarifas actuales y edita los campos. Todas las tarifas se pueden cambiar."
+    },
+    {
+      "q": "¿Por qué el costo del plan se reparte entre los pedidos?",
+      "a": "El precio mensual de tu plan es un costo fijo, así que la calculadora lo divide entre tus pedidos por mes para mostrar su efecto en cada pedido."
+    },
+    {
+      "q": "¿Qué es la comisión de terceros?",
+      "a": "Un porcentaje extra que Shopify puede cobrar cuando usas otro proveedor de pagos. Déjalo en 0 si solo usas Shopify Payments."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

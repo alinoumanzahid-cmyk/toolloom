@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "Number base converter",
+    "numberBase.number": "Number",
+    "numberBase.writtenIn": "Written in base",
+    "base.2": "Binary (2)",
+    "base.8": "Octal (8)",
+    "base.10": "Decimal (10)",
+    "base.16": "Hexadecimal (16)",
+    "base.36": "Base 36",
+    "numberBase.another": "Another base",
+    "numberBase.customAria": "Custom base",
+    "numberBase.range": "Use 2 to 36.",
+    "numberBase.groups": "Binary, in groups",
+    "numberBase.note": "Works with very large whole numbers. Letters a to z stand for digits 10 to 35. Prefixes 0x, 0b and 0o and a minus sign are fine."
+  }
+}

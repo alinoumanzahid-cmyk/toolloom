@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "Zahlensystem-Umrechner",
+    "numberBase.number": "Zahl",
+    "numberBase.writtenIn": "Geschrieben im Zahlensystem zur Basis",
+    "base.2": "Binär (2)",
+    "base.8": "Oktal (8)",
+    "base.10": "Dezimal (10)",
+    "base.16": "Hexadezimal (16)",
+    "base.36": "Basis 36",
+    "numberBase.another": "Andere Basis",
+    "numberBase.customAria": "Eigene Basis",
+    "numberBase.range": "Verwenden Sie 2 bis 36.",
+    "numberBase.groups": "Binär, in Gruppen",
+    "numberBase.note": "Funktioniert mit sehr großen ganzen Zahlen. Die Buchstaben a bis z stehen für die Ziffern 10 bis 35. Die Präfixe 0x, 0b und 0o sowie ein Minuszeichen sind erlaubt."
+  }
+}

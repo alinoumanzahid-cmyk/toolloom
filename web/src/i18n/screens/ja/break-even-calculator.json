@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "計算結果",
+    "empty": "フォームの必須項目を入力すると、結果が表示されます。",
+    "na": "該当なし",
+    "error.number": "{label}：数値を入力してください。",
+    "error.negative": "{label}はマイナスにできません。",
+    "error.max": "{label}は{max}以下にしてください。",
+    "group.business": "事業の情報",
+    "field.fixed": "固定費（家賃、ソフトウェア、給与など）",
+    "field.fixed.hint": "対象期間の合計",
+    "field.price": "1個あたりの販売価格",
+    "field.variable": "1個あたりの変動費",
+    "field.variable.hint": "材料費、送料、手数料など",
+    "field.target": "目標利益",
+    "field.target.hint": "任意。同じ期間の金額",
+    "error.impossible": "販売価格が1個あたりの変動費より高くないと、損益分岐点には届きません。",
+    "row.unitsGoal": "目標利益に必要な販売数",
+    "row.units": "損益分岐点の販売数",
+    "row.revenue": "必要な売上",
+    "row.contribution": "1個あたりの限界利益",
+    "row.contributionPct": "限界利益率"
+  }
+}

@@ -5,10 +5,12 @@ import { checkFile } from '@/lib/image/validate';
 import { LANGUAGES, countWords, languageOf, recognize, textFileName, type OcrResult } from '@/lib/image/ocr';
 import { download } from '@/lib/image/codec';
 import { formatBytes } from '@/lib/image/format';
+import { useScreen } from '@/i18n/Screen';
 import { CopyButton } from '../Copy';
 import { Dropzone } from './Dropzone';
 
 export function ImageToText() {
+  const { s } = useScreen();
   const [file, setFile] = useState<File | null>(null);
   const [preview, setPreview] = useState('');
   const [busy, setBusy] = useState(false);
@@ -36,42 +38,43 @@ export function ImageToText() {
 
   const run = async () => {
     if (!file) return;
-    setBusy(true); setError(''); setResult(null); setProgress({ percent: 0, status: 'Getting the reader ready…' });
+    setBusy(true); setError(''); setResult(null); setProgress({ percent: 0, status: s('status.getting') });
     try {
-      const r = await recognize(file, lang, { evenLight }, (percent, status) => setProgress({ percent, status }));
+      const r = await recognize(file, lang, { evenLight }, (percent, status) => setProgress({ percent, status: status === 'Getting the reader ready…' ? s('status.getting') : s('status.reading') }));
       setResult(r); setText(r.text);
     } catch (e) {
-      setError(e instanceof Error && /could not be read|larger than/.test(e.message) ? e.message : 'The text could not be read from this image. Try a clearer picture.');
+      setError(e instanceof Error && /could not be read|larger than/.test(e.message) ? e.message : s('error.read'));
     } finally { setBusy(false); }
   };
 
   const clear = () => { setFile(null); setPreview(''); setResult(null); setText(''); setError(''); };
 
   return (
-    <section className="tool-box" aria-label="Image to text">
-      {!file && <Dropzone onFiles={choose} loading={false} text={{ title: 'Drag and drop a picture here', hint: 'JPG, PNG or WebP, up to 50 MB. A photo of a page, a screenshot or a scan. 14 languages.', button: 'Choose a picture', label: 'Choose a picture', multiple: false }} />}
+    <section className="tool-box" aria-label={s('ariaLabel')}>
+      {!file && <Dropzone onFiles={choose} loading={false} text={{ title: s('drop.title'), hint: s('drop.hint'), button: s('drop.button'), label: s('drop.button'), multiple: false }} />}
       {error && <p className="error" role="alert" data-testid="ocr-error">{error}</p>}
       {file && (
         <>
           <div className="ocr-file">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            {preview && <img src={preview} alt="The picture you chose" className="ocr-preview" />}
+            {preview && <img src={preview} alt={s('preview.alt')} className="ocr-preview" />}
             <p data-testid="ocr-file"><strong>{file.name}</strong> ({formatBytes(file.size)})</p>
           </div>
-          <label className="field"><span>Language of the text</span>
+          <label className="field"><span>{s('language')}</span>
+            {/* s('lang.eng') s('lang.spa') s('lang.fra') s('lang.deu') s('lang.por') s('lang.ita') s('lang.rus') s('lang.tur') s('lang.ara') s('lang.urd') s('lang.hin') s('lang.chi_sim') s('lang.jpn') s('lang.kor') */}
             <select value={lang} onChange={(e) => { setLang(e.target.value); setResult(null); setText(''); }} disabled={busy} data-testid="ocr-lang">
-              {LANGUAGES.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}
+              {LANGUAGES.map((l) => <option key={l.code} value={l.code}>{s(`lang.${l.code}`)}</option>)}
             </select>
           </label>
-          <label className="check"><input type="checkbox" checked={evenLight} onChange={(e) => setEvenLight(e.target.checked)} disabled={busy} data-testid="ocr-even" /> Even out shadows and uneven light</label>
+          <label className="check"><input type="checkbox" checked={evenLight} onChange={(e) => setEvenLight(e.target.checked)} disabled={busy} data-testid="ocr-even" /> {s('evenLight')}</label>
           <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={run} disabled={busy}>{busy ? 'Reading…' : result ? 'Read it again' : 'Extract text'}</button>
-            <button type="button" className="btn" onClick={clear} disabled={busy}>Choose another picture</button>
+            <button type="button" className="btn btn-primary" onClick={run} disabled={busy}>{busy ? s('reading') : result ? s('readAgain') : s('extract')}</button>
+            <button type="button" className="btn" onClick={clear} disabled={busy}>{s('chooseAnother')}</button>
           </div>
           {busy && (
             <div role="status" aria-live="polite" data-testid="ocr-progress">
-              <progress max={100} value={progress.percent} aria-label="Progress" />
-              <p className="muted">{progress.status} {progress.percent}%{progress.percent === 0 && ' The first time can take a few seconds while the reader loads.'}</p>
+              <progress max={100} value={progress.percent} aria-label={s('progress')} />
+              <p className="muted">{progress.status} {progress.percent}%{progress.percent === 0 && ` ${s('firstTime')}`}</p>
             </div>
           )}
         </>
@@ -80,20 +83,20 @@ export function ImageToText() {
         <div role="status" aria-live="polite">
           {result.text ? (
             <>
-              <p data-testid="ocr-confidence">Found <strong>{countWords(text)}</strong> words. Confidence about <strong>{result.confidence}%</strong>. Check the text, since small mistakes are normal. You can edit it below.</p>
-              {result.confidence < 75 && !evenLight && <p className="muted" data-testid="ocr-hint">Low confidence. If the picture has a shadow or uneven light, tick Even out shadows and uneven light, then read it again.</p>}
-              <label className="field"><span>Your text</span>
+              <p data-testid="ocr-confidence">{s('found', { words: '\u0000w', confidence: '\u0000c' }).split(/(\u0000[wc])/).map((part, i) => part === '\u0000w' ? <strong key={i}>{countWords(text)}</strong> : part === '\u0000c' ? <strong key={i}>{result.confidence}%</strong> : part)}</p>
+              {result.confidence < 75 && !evenLight && <p className="muted" data-testid="ocr-hint">{s('lowConfidence')}</p>}
+              <label className="field"><span>{s('yourText')}</span>
                 <textarea className="wc-text" rows={12} dir={languageOf(lang).rtl ? 'rtl' : 'auto'} value={text} onChange={(e) => setText(e.target.value)} data-testid="ocr-text" />
               </label>
               <div className="actions">
                 <CopyButton value={text} primary />
-                <button type="button" className="btn" onClick={() => download(new Blob([text], { type: 'text/plain;charset=utf-8' }), textFileName(file!.name))}>Download .txt</button>
+                <button type="button" className="btn" onClick={() => download(new Blob([text], { type: 'text/plain;charset=utf-8' }), textFileName(file!.name))}>{s('downloadTxt')}</button>
               </div>
             </>
-          ) : <p className="error" data-testid="ocr-empty">No text was found. Try a sharper, straighter picture with dark text on a light background.</p>}
+          ) : <p className="error" data-testid="ocr-empty">{s('empty')}</p>}
         </div>
       )}
-      <p className="muted"><small>The picture is read on your device. It is never uploaded. Pick the language of the text before you start.</small></p>
+      <p className="muted"><small>{s('privacy')}</small></p>
     </section>
   );
 }

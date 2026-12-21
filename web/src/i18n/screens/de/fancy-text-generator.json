@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "Generator für verzierten Text",
+    "fancy.yourText": "Ihr Text",
+    "fancy.style.bold": "Fett",
+    "fancy.style.italic": "Kursiv",
+    "fancy.style.bold-italic": "Fett kursiv",
+    "fancy.style.script": "Schreibschrift",
+    "fancy.style.bold-script": "Fette Schreibschrift",
+    "fancy.style.fraktur": "Fraktur",
+    "fancy.style.bold-fraktur": "Fette Fraktur",
+    "fancy.style.double-struck": "Doppelt gestrichen",
+    "fancy.style.sans": "Serifenlos",
+    "fancy.style.sans-bold": "Serifenlos fett",
+    "fancy.style.sans-italic": "Serifenlos kursiv",
+    "fancy.style.monospace": "Monospace",
+    "fancy.style.circled": "Eingekreist",
+    "fancy.style.squared": "Eingerahmt",
+    "fancy.style.small-caps": "Kapitälchen",
+    "fancy.style.upside-down": "Auf dem Kopf",
+    "fancy.style.strike": "Durchgestrichen",
+    "fancy.style.underline": "Unterstrichen",
+    "fancy.style.wide": "Breit",
+    "fancy.note": "Das sind spezielle Unicode-Zeichen und keine Schriftarten, daher lassen sie sich fast überall einfügen. Screenreader lesen sie womöglich schlecht vor, und manche Apps zeigen bei einigen davon leere Kästchen an. Nutzen Sie sie zum Spaß, nicht für wichtige Informationen."
+  }
+}

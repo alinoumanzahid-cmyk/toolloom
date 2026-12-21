@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "Accorcia URL",
+    "linkLabel": "Link da accorciare",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "Accorciamento…",
+    "shorten": "Accorcia link",
+    "privacyNote": "A differenza degli altri nostri strumenti, questo salva il tuo link sul nostro server perché il link breve possa funzionare. Non accorciare link che contengono informazioni private. Leggi l'informativa sulla privacy per i dettagli.",
+    "yourShortLink": "Il tuo link breve:",
+    "goesTo": "Porta a {target}",
+    "copyShort": "Copia link breve",
+    "reportTitle": "Segnala un link",
+    "reportIntro": "Hai trovato un link breve usato per spam, truffe, malware o qualcosa di illegale? Segnalalo qui. Un link segnalato da tre persone diverse viene disattivato.",
+    "reportLinkLabel": "Link breve da segnalare",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "Motivo",
+    "reason.spam": "Spam",
+    "reason.phishing": "Truffa o phishing",
+    "reason.malware": "Malware",
+    "reason.illegal": "Contenuto illegale",
+    "reason.else": "Altro",
+    "sendReport": "Invia segnalazione",
+    "error.network": "Impossibile raggiungere il servizio. Controlla la connessione e riprova.",
+    "error.generic": "Qualcosa è andato storto.",
+    "report.disabled": "Grazie. Questo link è stato disattivato.",
+    "report.received": "Grazie. La tua segnalazione è stata ricevuta."
+  }
+}

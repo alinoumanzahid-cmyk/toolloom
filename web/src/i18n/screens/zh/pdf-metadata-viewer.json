@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 元数据查看器",
+    "row.title": "标题",
+    "row.author": "作者",
+    "row.subject": "主题",
+    "row.keywords": "关键词",
+    "row.creator": "创建软件",
+    "row.producer": "PDF 生成程序",
+    "row.created": "创建时间",
+    "row.modified": "最后修改时间",
+    "row.pages": "页数",
+    "row.version": "PDF 版本",
+    "row.pageSize": "第一页尺寸",
+    "notSet": "未设置",
+    "unknown": "未知",
+    "note": "显示 PDF 中保存的标准文档属性。日期按 UTC 显示。",
+    "chooseAnother": "选择另一个 PDF"
+  }
+}

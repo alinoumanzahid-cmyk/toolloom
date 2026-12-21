@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "UTM bağlantı oluşturucu",
+    "websiteUrl": "Web sitesi URL’si",
+    "campaignSource": "Kampanya kaynağı",
+    "campaignMedium": "Kampanya ortamı",
+    "campaignName": "Kampanya adı",
+    "campaignId": "Kampanya kimliği",
+    "campaignTerm": "Kampanya terimi",
+    "campaignContent": "Kampanya içeriği",
+    "required": "zorunlu",
+    "optional": "isteğe bağlı",
+    "optionalTerm": "isteğe bağlı, ücretli anahtar kelimeler",
+    "optionalContent": "isteğe bağlı, reklamları ayırt eder",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "Seçenekler",
+    "lowercase": "Tüm değerleri küçük harf yap",
+    "spacesInValues": "Değerlerdeki boşluklar",
+    "spaceEncode": "%20 olarak kodla",
+    "spaceUnderscore": "_ ile değiştir",
+    "spaceHyphen": "- ile değiştir",
+    "taggedLink": "Etiketli bağlantınız",
+    "utmPlaceholder": "utm etiketli bağlantınız burada görünür.",
+    "copyLink": "Bağlantıyı kopyala",
+    "error.enterUrl": "Sayfanızın web adresini (URL) girin.",
+    "error.invalidUrl": "Bu geçerli bir web adresi değil. https:// veya http:// ile başlayın.",
+    "error.urlProtocol": "Adres https:// veya http:// ile başlamalı.",
+    "error.enterSource": "Bir kampanya kaynağı girin, örneğin newsletter veya google.",
+    "error.enterMedium": "Bir kampanya ortamı girin, örneğin email veya cpc.",
+    "error.enterCampaign": "Bir kampanya adı girin, örneğin spring_sale."
+  }
+}

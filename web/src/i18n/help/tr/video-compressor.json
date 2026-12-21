@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Bir video dosyası seçin veya kutuya sürükleyin.",
+    "Ne kadar küçülteceğinizi seçin: hafif, dengeli veya güçlü.",
+    "Videoyu Sıkıştır’a basın ve sekmeyi açık tutun. Uzun videolar biraz sürer.",
+    "Daha küçük MP4 indirilenlere kaydedilir ve araç ne kadar küçüldüğünü söyler."
+  ],
+  "benefits": [
+    "Üç net seviye; öğrenmeniz gereken teknik ayar yok.",
+    "Neredeyse her yerde oynayan standart bir MP4 kaydeder.",
+    "Videonuz cihazınızdan hiç çıkmaz.",
+    "Ne kadar yer kazandığınızı gösterir."
+  ],
+  "examples": [
+    "Bir telefon videosunu e-postaya sığacak kadar küçültün.",
+    "Bir ekran kaydını sohbet uygulamasında paylaşılacak kadar küçük yapın.",
+    "Eski klipleri sıkıştırarak yer açın."
+  ],
+  "faq": [
+    {
+      "q": "Videom ne kadar küçülecek?",
+      "a": "Videoya bağlıdır. Dengeli çoğu zaman telefon videolarını birkaç kat küçültür, Güçlü ise daha da küçültür. Araç bittiğinde kazancı gösterir."
+    },
+    {
+      "q": "Kalite kötüleşir mi?",
+      "a": "Sıkıştırma her zaman biraz ayrıntıyı kaldırır. Hafif kaliteyi yüksek tutar, Dengeli telefonlarda ve dizüstü bilgisayarlarda iyi görünür, Güçlü ise boyutun en önemli olduğu durumlar içindir. Video daha büyükse çözünürlüğü de 1080p, 720p veya 480p’ye düşürür."
+    },
+    {
+      "q": "Neden yavaş?",
+      "a": "İş bir sunucuda değil, kendi bilgisayarınızda veya telefonunuzda yapılır. Uzun ve yüksek çözünürlüklü videolar birçok dakika sürebilir."
+    },
+    {
+      "q": "Boyut sınırı nedir?",
+      "a": "300 MB, çünkü video tarayıcınızın belleğinde tutulur."
+    },
+    {
+      "q": "Sonuç daha büyük çıkarsa ne olur?",
+      "a": "Zaten sıkıştırılmış videolar aynı boyutta veya daha büyük çıkabilir. Araç size bunu söyler ve orijinali saklayabilirsiniz."
+    }
+  ]
+}

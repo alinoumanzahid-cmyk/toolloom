@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "Convertisseur de texte en binaire",
+    "direction": "Sens",
+    "textToCode": "Texte vers code",
+    "codeToText": "Code vers texte",
+    "base": "Base",
+    "baseBinary": "Binaire",
+    "baseHex": "Hexadécimal",
+    "baseDecimal": "Décimal",
+    "baseOctal": "Octal",
+    "yourText": "Votre texte",
+    "yourCode": "Votre code",
+    "result": "Résultat",
+    "common.clear": "Effacer",
+    "error.multiple": "Sans espaces, la longueur doit être un multiple de {size} chiffres.",
+    "error.invalid": "« {token} » n'est pas un {base} valide.",
+    "error.tooLarge": "« {token} » dépasse un octet (255).",
+    "error.notUtf8": "Ces octets ne forment pas un texte UTF-8 valide."
+  }
+}

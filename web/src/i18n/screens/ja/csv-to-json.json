@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "ariaCsvToJson": "CSVからJSONへの変換ツール",
+    "yourCsv": "CSV",
+    "json": "JSON",
+    "separator": "区切り文字",
+    "delim.auto": "自動で判別",
+    "delim.comma": "カンマ",
+    "delim.semicolon": "セミコロン",
+    "delim.tab": "タブ",
+    "delim.pipe": "パイプ",
+    "firstRowHeader": "1行目は列名",
+    "convertTypes": "数値、true/false、空のセルをJSONの値に変換",
+    "rowsConverted.other": "{n}行を変換しました。",
+    "downloadJson": ".jsonをダウンロード",
+    "resultPlaceholder": "結果がここに表示されます。",
+    "pastePlaceholder": "ここに貼り付け…"
+  }
+}

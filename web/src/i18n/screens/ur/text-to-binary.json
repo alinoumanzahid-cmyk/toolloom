@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "متن سے بائنری کنورٹر",
+    "direction": "سمت",
+    "textToCode": "متن سے کوڈ",
+    "codeToText": "کوڈ سے متن",
+    "base": "بیس",
+    "baseBinary": "بائنری",
+    "baseHex": "ہیکس",
+    "baseDecimal": "ڈیسیمل",
+    "baseOctal": "اوکٹل",
+    "yourText": "آپ کا متن",
+    "yourCode": "آپ کا کوڈ",
+    "result": "نتیجہ",
+    "common.clear": "صاف کریں",
+    "error.multiple": "اسپیس کے بغیر، لمبائی {size} ہندسوں کا ضرب ہونی چاہیے۔",
+    "error.invalid": "\"{token}\" درست {base} نہیں ہے۔",
+    "error.tooLarge": "\"{token}\" ایک بائٹ (255) سے بڑا ہے۔",
+    "error.notUtf8": "یہ بائٹس درست UTF-8 متن نہیں ہیں۔"
+  }
+}

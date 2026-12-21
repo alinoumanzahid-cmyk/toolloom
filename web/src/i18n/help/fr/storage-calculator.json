@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pour convertir, saisissez une taille et choisissez l'unité de départ et celle d'arrivée.",
+    "Pour planifier le stockage, saisissez la capacité du disque, du téléphone ou de la carte.",
+    "Saisissez la taille typique d'un fichier, par exemple 5 MB pour une photo.",
+    "Lisez combien de fichiers tiennent."
+  ],
+  "benefits": [
+    "Gère les unités décimales (GB, utilisées par les fabricants de disques) et binaires (GiB, utilisées par de nombreux systèmes d'exploitation).",
+    "Explique pourquoi un disque de 512 GB apparaît à environ 477 GiB sur certains ordinateurs.",
+    "Calcule combien de photos, de morceaux ou de vidéos tiennent avant d'acheter une carte ou un disque.",
+    "Privé et instantané : rien ne quitte votre navigateur."
+  ],
+  "examples": [
+    "512 GB font 476.837 GiB, ce qui explique pourquoi un disque neuf paraît plus petit que annoncé.",
+    "Une carte de 64 GB contient 12,800 photos de 5 MB chacune."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre GB et GiB ?",
+      "a": "Un gigaoctet (GB) vaut 1,000,000,000 octets. Un gibioctet (GiB) vaut 1,073,741,824 octets. Les fabricants de disques utilisent le GB, alors que certains systèmes d'exploitation affichent des GiB mais les nomment GB, ce qui fait paraître le disque plus petit."
+    },
+    {
+      "q": "Pourquoi mon disque neuf affiche-t-il moins d'espace que annoncé ?",
+      "a": "Le fabricant compte 1 GB comme 1,000,000,000 octets, alors que votre ordinateur peut compter par pas de 1,024. Un disque annoncé à 512 GB apparaît à environ 477 GiB. Le formatage en utilise encore un peu."
+    },
+    {
+      "q": "Combien de photos tiennent sur une carte de 64 GB ?",
+      "a": "Cela dépend de la taille des photos. À 5 MB chacune, une carte de 64 GB contient environ 12,800 photos. Utilisez le second calculateur pour essayer votre propre taille de fichier."
+    },
+    {
+      "q": "1 KB, est-ce 1,000 ou 1,024 octets ?",
+      "a": "Les deux sont utilisés. Strictement, KB signifie 1,000 octets et KiB signifie 1,024 octets. Ce calculateur vous laisse choisir l'un ou l'autre."
+    },
+    {
+      "q": "Le nombre de fichiers tient-il compte de la place pour le système ?",
+      "a": "Non. Il utilise toute la capacité que vous saisissez. Gardez de l'espace libre pour le système et pour plus tard."
+    },
+    {
+      "q": "Mes données sont-elles enregistrées ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

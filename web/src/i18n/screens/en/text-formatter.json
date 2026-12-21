@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "Text formatter",
+    "label.input": "Your text",
+    "label.result": "Result",
+    "placeholder.input": "Paste your text here…",
+    "placeholder.result": "The cleaned text appears here.",
+    "legend": "Clean-up steps",
+    "step.trimLines": "Trim spaces at the start and end of each line",
+    "step.collapseSpaces": "Replace repeated spaces and tabs with one space",
+    "step.removeEmptyLines": "Remove empty lines",
+    "step.removeDuplicates": "Remove duplicate lines",
+    "step.sortLines": "Sort lines A to Z",
+    "step.joinLines": "Join all lines into one paragraph"
+  }
+}

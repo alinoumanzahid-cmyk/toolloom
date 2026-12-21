@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Başlığınızı yazın veya yapıştırın.",
+    "Tire veya alt çizgi seçin ve istediğiniz seçenekleri ayarlayın.",
+    "İsterseniz en uzun slug uzunluğunu belirleyin.",
+    "Slug’ı kullanmak için Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Aksanları, simgeleri ve fazla boşlukları kaldırır.",
+    "Tam kelimede kesen isteğe bağlı uzunluk sınırı.",
+    "the, a ve of gibi küçük kelimeleri isteğe bağlı kaldırma.",
+    "Ücretsiz ve gizli."
+  ],
+  "examples": [
+    "How to Make the Perfect Cup of Coffee, how-to-make-the-perfect-cup-of-coffee olur.",
+    "Café Münster & Co., cafe-munster-and-co olur.",
+    "Küçük kelimeler kaldırılınca The Art of War, art-war olur."
+  ],
+  "faq": [
+    {
+      "q": "Slug nedir?",
+      "a": "Slug, bir web adresinde sayfayı adlandıran kısımdır; örneğin example.com/how-to-make-coffee içindeki how-to-make-coffee."
+    },
+    {
+      "q": "Tire mi alt çizgi mi kullanmalıyım?",
+      "a": "Tire olağan tercihtir ve arama motorları tireyi kelime ayırıcı olarak görür."
+    },
+    {
+      "q": "Slug ne kadar uzun olmalı?",
+      "a": "Kısa ve net en iyisidir. Birkaç kelimeyle ve yaklaşık 60 karakterin altında tutmak okuyuculara yardımcı olur ve arama sonuçlarında düzenli görünür."
+    },
+    {
+      "q": "Latin olmayan harflere ne olur?",
+      "a": "Arapça, Çince veya Kiril gibi alfabelerdeki harfler dönüştürülmez; bu yüzden yalnızca bu yazılarla yazılmış bir başlık boş slug verir. Bu durumda Latin harfleriyle kısa bir slug’ı elle yazın."
+    }
+  ]
+}

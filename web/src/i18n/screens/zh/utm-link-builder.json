@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "UTM 链接生成器",
+    "websiteUrl": "网站网址",
+    "campaignSource": "广告来源",
+    "campaignMedium": "广告媒介",
+    "campaignName": "广告名称",
+    "campaignId": "广告 ID",
+    "campaignTerm": "广告关键词",
+    "campaignContent": "广告内容",
+    "required": "必填",
+    "optional": "选填",
+    "optionalTerm": "选填，付费关键词",
+    "optionalContent": "选填，用于区分不同广告",
+    "placeholderSource": "newsletter、google",
+    "placeholderMedium": "email、cpc、social",
+    "options": "选项",
+    "lowercase": "所有值转为小写",
+    "spacesInValues": "值中的空格",
+    "spaceEncode": "编码为 %20",
+    "spaceUnderscore": "替换为 _",
+    "spaceHyphen": "替换为 -",
+    "taggedLink": "带标记的链接",
+    "utmPlaceholder": "带有 utm 标记的链接会显示在这里。",
+    "copyLink": "复制链接",
+    "error.enterUrl": "请输入你的页面的网址（URL）。",
+    "error.invalidUrl": "这不是有效的网址，请以 https:// 或 http:// 开头。",
+    "error.urlProtocol": "网址必须以 https:// 或 http:// 开头。",
+    "error.enterSource": "请输入广告来源，例如 newsletter 或 google。",
+    "error.enterMedium": "请输入广告媒介，例如 email 或 cpc。",
+    "error.enterCampaign": "请输入广告名称，例如 spring_sale。"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "منشئ روابط UTM",
+    "websiteUrl": "رابط الموقع",
+    "campaignSource": "مصدر الحملة",
+    "campaignMedium": "وسيط الحملة",
+    "campaignName": "اسم الحملة",
+    "campaignId": "معرّف الحملة",
+    "campaignTerm": "كلمة الحملة",
+    "campaignContent": "محتوى الحملة",
+    "required": "مطلوب",
+    "optional": "اختياري",
+    "optionalTerm": "اختياري، الكلمات المفتاحية المدفوعة",
+    "optionalContent": "اختياري، للتمييز بين الإعلانات",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "خيارات",
+    "lowercase": "تحويل كل القيم إلى أحرف صغيرة",
+    "spacesInValues": "المسافات في القيم",
+    "spaceEncode": "ترميزها إلى %20",
+    "spaceUnderscore": "استبدالها بـ _",
+    "spaceHyphen": "استبدالها بـ -",
+    "taggedLink": "رابطك بعد الوسم",
+    "utmPlaceholder": "يظهر هنا رابطك مع وسوم utm.",
+    "copyLink": "نسخ الرابط",
+    "error.enterUrl": "أدخل عنوان الويب (URL) لصفحتك.",
+    "error.invalidUrl": "هذا ليس عنوان ويب صالحًا. ابدأ بـ https:// أو http://.",
+    "error.urlProtocol": "يجب أن يبدأ العنوان بـ https:// أو http://.",
+    "error.enterSource": "أدخل مصدر الحملة، مثل newsletter أو google.",
+    "error.enterMedium": "أدخل وسيط الحملة، مثل email أو cpc.",
+    "error.enterCampaign": "أدخل اسم الحملة، مثل spring_sale."
+  }
+}

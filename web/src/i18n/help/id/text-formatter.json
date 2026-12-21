@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tempel teks Anda ke kotak masukan.",
+    "Centang langkah pembersihan yang Anda mau, seperti merapikan baris atau menghapus duplikat.",
+    "Teks yang sudah bersih langsung muncul di kotak hasil.",
+    "Tekan Salin untuk menyalinnya, atau Bersihkan untuk mulai lagi."
+  ],
+  "benefits": [
+    "Enam pembersihan umum di satu tempat, dan digabungkan dengan urutan yang masuk akal.",
+    "Cocok untuk merapikan teks yang disalin dari PDF, email, dan spreadsheet, serta membersihkan daftar.",
+    "Menghapus baris duplikat dan mengurutkan daftar, tanpa membedakan huruf besar dan kecil saat mengurutkan.",
+    "Privat dan instan: teks Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Tiga baris kosong di antara paragraf menjadi tidak ada dengan Hapus baris kosong.",
+    "Daftar dengan nama berulang diringkas menjadi satu per nama dengan Hapus baris duplikat."
+  ],
+  "faq": [
+    {
+      "q": "Dalam urutan apa langkah-langkahnya diterapkan?",
+      "a": "Rapikan baris, ciutkan spasi, hapus baris kosong, hapus baris duplikat, urutkan baris, dan terakhir gabungkan baris menjadi satu paragraf. Anda bisa mencentang kombinasi apa pun."
+    },
+    {
+      "q": "Apa fungsi Gabungkan baris?",
+      "a": "Menggabungkan semua baris menjadi satu paragraf, dipisahkan satu spasi. Berguna untuk teks yang disalin dari PDF dengan pemisah baris di akhir setiap baris."
+    },
+    {
+      "q": "Apakah pengurutan membedakan huruf besar dan kecil?",
+      "a": "Tidak. Baris diurutkan A sampai Z tanpa memperhatikan huruf besar-kecil, dan baris yang sama saat huruf besar-kecil diabaikan tetap dalam urutan aslinya."
+    },
+    {
+      "q": "Apakah penghapusan duplikat membedakan huruf besar dan kecil?",
+      "a": "Ya. Hanya baris yang persis sama yang dihapus. Yang pertama dipertahankan."
+    },
+    {
+      "q": "Apakah kata-katanya akan berubah?",
+      "a": "Tidak. Alat ini hanya mengubah spasi, pemisah baris, dan urutan baris. Gunakan Pengubah Huruf untuk mengubah huruf kapital."
+    },
+    {
+      "q": "Apakah teks saya disimpan atau dikirim ke mana pun?",
+      "a": "Tidak. Semuanya terjadi di browser Anda."
+    }
+  ]
+}

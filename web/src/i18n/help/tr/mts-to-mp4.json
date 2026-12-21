@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Bir MTS videosu seçin veya kutuya bırakın.",
+    "MP4’e Dönüştür’e basın.",
+    "İşlem bitene kadar bekleyin. Büyük videolar daha uzun sürer.",
+    "MP4 dosyanız indirilenlere kaydedilir."
+  ],
+  "benefits": [
+    "Yükleme yok, bu yüzden gizlidir ve büyük dosyalarla çalışır.",
+    "Filigran yok, kayıt yok, kaç dosya çevireceğinize sınır yok.",
+    "Çoğu zaman videoyu yeniden kodlamadan kopyalar, böylece kalite korunur.",
+    "İlerlemeyi gösterir ve iptal etmenize izin verir."
+  ],
+  "examples": [
+    "MP4 isteyen bir cihazda oynatılsın diye bir MTS klibini dönüştürün.",
+    "Bir videonun MP4 sürümünü web sitesi veya e-posta için hazırlayın."
+  ],
+  "faq": [
+    {
+      "q": "Videom yükleniyor mu?",
+      "a": "Hayır. Dönüştürme tarayıcınızda yapılır. Hiçbir şey sunucuya gönderilmez."
+    },
+    {
+      "q": "Kalite düşer mi?",
+      "a": "MTS dosyanızdaki görüntü ve ses zaten MP4’in izin verdiği biçimdeyse olduğu gibi kopyalanır; bu hızlıdır ve kalite kaybı olmaz. Değilse tarayıcınız bunları yeniden kodlar, bu daha uzun sürer."
+    },
+    {
+      "q": "Videom neden dönüşmüyor?",
+      "a": "Tarayıcılar yalnızca bazı video biçimlerini çözebilir. H.264 ile üretilen videolar neredeyse her zaman çalışır. HEVC (H.265) gibi bazı yeni biçimler her tarayıcıda çalışmaz."
+    },
+    {
+      "q": "MTS dosyası nedir?",
+      "a": "MTS (veya M2TS), birçok video kameranın kullandığı video biçimidir (AVCHD). Bunların Dolby Digital (AC-3) sesi MP4’e olduğu gibi kopyalanır. Chrome dahil bazı oynatıcılar MP4 içindeki AC-3’ü oynatamaz, Safari, QuickTime ve VLC oynatabilir. Ses sizin için önemliyse istediğiniz yerde çalıp çalmadığını kontrol edin."
+    },
+    {
+      "q": "Ses yoksa ne olur?",
+      "a": "Tarayıcınız bu dosya türü için sesi dönüştüremezse video sessiz kaydedilir ve sayfa size bunu söyler. Bir bilgisayarda Chrome veya Edge deneyin."
+    },
+    {
+      "q": "Dosya ne kadar büyük olabilir?",
+      "a": "800 MB’a kadar. Büyük videolar çok bellek kullanır, bu yüzden diğer sekmeleri kapatın ve bu sekmeyi açık tutun."
+    },
+    {
+      "q": "Birkaç dosyayı çevirebilir miyim?",
+      "a": "Teker teker. Temizle’ye basın ve sonrakini seçin."
+    }
+  ]
+}

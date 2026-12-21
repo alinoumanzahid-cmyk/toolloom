@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Saisissez des dés comme d20, 2d6 ou 3d8+2, ou appuyez sur un bouton rapide.",
+    "Appuyez sur Lancer pour voir chaque dé et le total.",
+    "Pour lancer des pièces, choisissez combien et appuyez sur Lancer la pièce.",
+    "Vos derniers lancers sont listés en dessous."
+  ],
+  "benefits": [
+    "Notation classique des jeux de plateau, avec modificateur.",
+    "Jusqu'à 100 dés de 2 à 1000 faces.",
+    "Résultats équitables grâce aux nombres aléatoires sécurisés de votre navigateur.",
+    "Gratuit, sans inscription."
+  ],
+  "examples": [
+    "2d6 lance deux dés à six faces et les additionne.",
+    "3d8+2 lance trois dés à huit faces et ajoute 2.",
+    "Lancer 10 pièces peut donner 6 face et 4 pile."
+  ],
+  "faq": [
+    {
+      "q": "Que signifie 3d8+2 ?",
+      "a": "Lancez trois dés de huit faces chacun, additionnez-les et ajoutez 2. Le premier nombre est le nombre de dés, le nombre après le d est le nombre de faces, et un plus ou un moins ajoute un bonus ou une pénalité."
+    },
+    {
+      "q": "Est-ce vraiment aléatoire ?",
+      "a": "Oui. L'outil utilise le générateur de nombres aléatoires sécurisé intégré à votre navigateur et évite le petit biais des méthodes simples : chaque face a la même probabilité."
+    },
+    {
+      "q": "Puis-je lancer un d100 ?",
+      "a": "Oui. Appuyez sur d100 ou saisissez d100. N'importe quel nombre de faces de 2 à 1000 fonctionne."
+    },
+    {
+      "q": "Mes lancers sont-ils enregistrés ?",
+      "a": "Les dix derniers sont listés sur la page jusqu'à sa fermeture. Rien n'est envoyé ni stocké ailleurs."
+    }
+  ]
+}

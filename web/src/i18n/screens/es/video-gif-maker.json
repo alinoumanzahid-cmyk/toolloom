@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "common.clear": "Borrar",
+    "error.unreadable": "No se pudo leer este archivo. Es posible que tu navegador no admita su formato o códec.",
+    "error.convert": "No se pudo convertir el video.",
+    "error.or": " o ",
+    "error.wrongType": "Elige un archivo {exts}.",
+    "error.tooLarge": "Este archivo supera los {max} MB. Prueba con uno más pequeño.",
+    "error.length": "La duración debe ser mayor que 0 y de {max} segundos como máximo.",
+    "error.start": "El tiempo de inicio debe ser 0 o más.",
+    "status.progress": "Progreso",
+    "status.working": "Trabajando…",
+    "status.cancel": "Cancelar",
+    "status.done": "Listo. {name} ({size}) se guardó en tus descargas.",
+    "gif.label": "Convertidor de {kind} a GIF",
+    "gif.start": "Empezar en (segundos)",
+    "gif.length": "Duración (segundos, hasta {max})",
+    "gif.width": "Ancho",
+    "gif.pixels": "{n} píxeles",
+    "gif.fps": "Fotogramas por segundo",
+    "gif.loop": "Repetir sin fin",
+    "gif.note": "{frames} fotogramas, {width}×{height}.",
+    "gif.make": "Crear GIF",
+    "gif.tip": "Los GIF crecen muy rápido. Un ancho menor, menos fotogramas por segundo y una duración más corta dan un archivo más pequeño.",
+    "video.title": "Arrastra y suelta un video {kind} aquí",
+    "video.reading": "Leyendo video…",
+    "video.hint": "Archivos {kind} de hasta {limit} MB. No se sube nada.",
+    "video.button": "Elegir un video {kind}",
+    "video.label": "Elegir un video {kind}"
+  }
+}

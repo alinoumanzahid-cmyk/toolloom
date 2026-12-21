@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "Biaya iklan harus di atas nol.",
+    "error.revenue": "Pendapatan tidak boleh negatif.",
+    "error.margin": "Margin laba harus di atas 0 dan tidak lebih dari 100.",
+    "yourAds": "Iklan Anda",
+    "adSpend": "Biaya iklan",
+    "revenue": "Pendapatan dari iklan",
+    "margin": "Margin laba sebelum iklan (%)",
+    "optional": "opsional",
+    "yourResults": "Hasil Anda",
+    "roas": "ROAS",
+    "return": "Imbal hasil",
+    "acos": "ACOS",
+    "breakEven": "ROAS titik impas",
+    "profit": "Laba setelah biaya iklan",
+    "empty": "Masukkan biaya iklan dan pendapatan Anda."
+  }
+}

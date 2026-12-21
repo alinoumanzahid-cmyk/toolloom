@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega tu HTML en el cuadro.",
+    "Elige 2 espacios, 4 espacios o un tabulador para la sangría.",
+    "Lee el resultado.",
+    "Pulsa Copiar."
+  ],
+  "benefits": [
+    "Sangría limpia y uniforme.",
+    "El texto y las etiquetas en línea como b y a se mantienen juntos en una línea.",
+    "El contenido de pre, textarea, script y style se conserva intacto.",
+    "Privado: tu código nunca sale de tu navegador."
+  ],
+  "examples": [
+    "Ordena HTML copiado del código fuente de una página o de una plantilla de correo.",
+    "Haz legible un fragmento minificado antes de editarlo."
+  ],
+  "faq": [
+    {
+      "q": "¿Formatear cambia el aspecto de la página?",
+      "a": "Está diseñado para que no. Los espacios entre palabras se colapsan como lo hace un navegador, y el texto dentro de pre y textarea no se toca."
+    },
+    {
+      "q": "¿Qué pasa con el HTML roto?",
+      "a": "Hace lo que puede. Las etiquetas sin cerrar se dejan como están, y una etiqueta de cierre sin su apertura se mantiene en su propia línea. No corrige ni valida tu HTML."
+    },
+    {
+      "q": "¿Formatea el contenido de script y style?",
+      "a": "Lo vuelve a sangrar, pero no cambia el código en sí."
+    },
+    {
+      "q": "¿Puede minificar HTML?",
+      "a": "Todavía no. Usa el Minificador de CSS para los estilos."
+    },
+    {
+      "q": "¿Se sube mi código?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

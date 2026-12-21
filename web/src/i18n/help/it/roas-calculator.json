@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci l'importo speso in pubblicità.",
+    "Inserisci il fatturato generato da quegli annunci.",
+    "Se vuoi, inserisci il tuo margine di profitto prima dei costi pubblicitari.",
+    "Leggi ROAS, ACOS, ROAS di pareggio e profitto dopo la pubblicità."
+  ],
+  "benefits": [
+    "Mostra il ROAS come multiplo e come percentuale.",
+    "Il ROAS di pareggio indica il ROAS minimo al quale i tuoi annunci si ripagano ancora.",
+    "Va bene per Meta, Google, TikTok, Amazon e qualsiasi altra piattaforma pubblicitaria.",
+    "Privato: i tuoi numeri restano nel tuo browser."
+  ],
+  "examples": [
+    "Spendere 1.000 e incassare 4.000 dà un ROAS di 4,00, cioè 400%.",
+    "Con un margine del 40%, il ROAS di pareggio è 2,50, quindi spendere 2.000 per 5.000 di fatturato dà un profitto pari a 0."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è il ROAS?",
+      "a": "Il ritorno sulla spesa pubblicitaria è il fatturato generato dagli annunci diviso per il loro costo. Un ROAS di 4 significa che ogni 1 speso ha riportato 4 di fatturato."
+    },
+    {
+      "q": "Qual è un buon ROAS?",
+      "a": "Dipende dal tuo margine. Un'attività con un margine del 50% va in pareggio a 2, mentre una con un margine del 20% ha bisogno di 5. Usa il valore di pareggio per giudicare i tuoi annunci."
+    },
+    {
+      "q": "Qual è la differenza tra ROAS e ROI?",
+      "a": "Il ROAS confronta il fatturato solo con la spesa pubblicitaria. Il ROI guarda il profitto dopo tutti i costi, quindi un buon ROAS può comunque far perdere denaro."
+    },
+    {
+      "q": "Che cos'è l'ACOS?",
+      "a": "Il costo pubblicitario delle vendite è la spesa pubblicitaria divisa per il fatturato. È il ROAS capovolto, mostrato come percentuale."
+    },
+    {
+      "q": "Quale margine devo inserire?",
+      "a": "Il tuo margine di profitto prima dei costi pubblicitari: fatturato meno prodotto, spedizione e commissioni, in percentuale del fatturato."
+    }
+  ]
+}

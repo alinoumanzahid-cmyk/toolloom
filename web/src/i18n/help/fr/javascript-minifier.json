@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Collez votre JavaScript dans la zone.",
+    "Choisissez de raccourcir ou non les noms, et cochez Module ES si votre code est un module (il utilise import ou export).",
+    "Appuyez sur Minifier et vérifiez la taille économisée.",
+    "Appuyez sur Copier et testez le résultat avant de l'utiliser."
+  ],
+  "benefits": [
+    "Utilise Terser, un minifieur open source très répandu.",
+    "Affiche les octets et le pourcentage économisés.",
+    "Message d'erreur clair avec la ligne et la colonne si le code contient une faute.",
+    "Privé : votre code ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "Réduisez un petit script avant de l'ajouter à une page web.",
+    "Voyez de combien un extrait rétrécit avec et sans renommage."
+  ],
+  "faq": [
+    {
+      "q": "Va-t-il changer ce que fait mon code ?",
+      "a": "Il est conçu pour ne pas le faire. Il supprime les commentaires et les espaces, raccourcit les noms locaux à une fonction et simplifie les expressions. Testez toujours le code minifié avant de le publier."
+    },
+    {
+      "q": "Que fait le raccourcissement des noms ?",
+      "a": "Les variables et fonctions à l'intérieur d'autres fonctions reçoivent des noms comme a et b. Les noms de premier niveau d'un script sont conservés, car d'autres fichiers peuvent les utiliser. Désactivez l'option pour garder tous les noms."
+    },
+    {
+      "q": "Que fait l'option Module ES ?",
+      "a": "Cochez-la pour du code qui utilise import ou export. Un module a sa propre portée : Terser peut donc raccourcir aussi les noms de premier niveau sans risque, ce qui économise davantage. Les noms exportés sont toujours conservés. Ne la cochez pas pour un script classique dont d'autres scripts dépendent."
+    },
+    {
+      "q": "Garde-t-il mes commentaires ?",
+      "a": "Non, tous les commentaires sont supprimés, y compris ceux de licence. Gardez une copie de l'original."
+    },
+    {
+      "q": "Mon code est-il envoyé quelque part ?",
+      "a": "Non. Le minifieur est téléchargé dans votre navigateur la première fois que vous appuyez sur Minifier, et votre code y est traité."
+    },
+    {
+      "q": "Y a-t-il une limite de taille ?",
+      "a": "Jusqu'à 2 millions de caractères. Les très gros fichiers peuvent prendre quelques secondes."
+    }
+  ]
+}

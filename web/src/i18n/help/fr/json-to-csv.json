@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Collez votre JSON, un tableau d'objets, dans la première zone.",
+    "Choisissez le séparateur voulu.",
+    "Copiez le CSV, ou téléchargez-le sous forme de fichier .csv qui s'ouvre dans Excel."
+  ],
+  "benefits": [
+    "Construit les colonnes à partir de toutes les clés trouvées : aucune donnée n'est perdue.",
+    "Met entre guillemets les valeurs qui contiennent des virgules, des guillemets ou des sauts de ligne.",
+    "Le fichier téléchargé s'ouvre correctement dans Excel, accents compris.",
+    "Vos données ne quittent jamais votre appareil."
+  ],
+  "examples": [
+    "[{\"a\":1},{\"a\":2}] donne une ligne d'en-tête a suivie de 1 et 2.",
+    "Des objets avec des clés différentes reçoivent une colonne par clé, et les vides sont laissés vides.",
+    "Les objets et listes imbriqués sont écrits en texte JSON dans la cellule."
+  ],
+  "faq": [
+    {
+      "q": "Quel JSON puis-je convertir ?",
+      "a": "Un tableau d'objets, qui est la forme habituelle des données d'API, ou un tableau de tableaux. Un objet seul est traité comme une ligne."
+    },
+    {
+      "q": "Que deviennent les données imbriquées ?",
+      "a": "Les listes et les objets à l'intérieur d'une valeur sont écrits en texte JSON dans cette cellule, car une cellule de tableur ne contient qu'une seule valeur."
+    },
+    {
+      "q": "Pourquoi le téléchargement commence-t-il par un caractère caché ?",
+      "a": "C'est une marque d'ordre des octets (BOM) qui indique à Excel que le fichier est en UTF-8, pour que les accents et les autres langues s'affichent correctement."
+    },
+    {
+      "q": "Puis-je changer le séparateur ?",
+      "a": "Oui. Choisissez virgule, point-virgule, tabulation ou barre verticale. Certaines régions utilisent le point-virgule pour les tableurs."
+    }
+  ]
+}

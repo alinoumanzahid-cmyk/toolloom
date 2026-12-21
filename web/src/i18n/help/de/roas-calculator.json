@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie den Betrag ein, den Sie für Werbung ausgegeben haben.",
+    "Geben Sie den Umsatz ein, den diese Werbung erzielt hat.",
+    "Geben Sie optional Ihre Gewinnmarge vor Werbekosten ein.",
+    "Lesen Sie ROAS, ACOS, Break-even-ROAS und den Gewinn nach Werbung ab."
+  ],
+  "benefits": [
+    "Zeigt den ROAS als Vielfaches und als Prozentwert.",
+    "Der Break-even-ROAS zeigt den niedrigsten ROAS, bei dem sich Ihre Werbung noch selbst bezahlt.",
+    "Funktioniert für Meta, Google, TikTok, Amazon und jede andere Werbeplattform.",
+    "Privat: Ihre Zahlen bleiben in Ihrem Browser."
+  ],
+  "examples": [
+    "Bei 1.000 Ausgaben und 4.000 Umsatz beträgt der ROAS 4,00 oder 400 %.",
+    "Bei 40 % Marge liegt der Break-even-ROAS bei 2,50, sodass 2.000 Ausgaben für 5.000 Umsatz einen Gewinn von 0 ergeben."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ROAS?",
+      "a": "Return on Ad Spend ist der Umsatz aus der Werbung geteilt durch deren Kosten. Ein ROAS von 4 bedeutet, dass jede ausgegebene 1 einen Umsatz von 4 gebracht hat."
+    },
+    {
+      "q": "Was ist ein guter ROAS?",
+      "a": "Das hängt von Ihrer Marge ab. Ein Unternehmen mit 50 % Marge erreicht die Gewinnschwelle bei 2, eines mit 20 % Marge braucht 5. Beurteilen Sie Ihre Werbung anhand des Break-even-Werts."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen ROAS und ROI?",
+      "a": "Der ROAS vergleicht nur den Umsatz mit den Werbeausgaben. Der ROI betrachtet den Gewinn nach allen Kosten, ein guter ROAS kann also trotzdem Verlust bedeuten."
+    },
+    {
+      "q": "Was ist ACOS?",
+      "a": "Die Werbekosten pro Umsatz (Advertising Cost of Sales) sind die Werbeausgaben geteilt durch den Umsatz. Sie sind der umgekehrte ROAS, als Prozentwert dargestellt."
+    },
+    {
+      "q": "Welche Marge soll ich eingeben?",
+      "a": "Ihre Gewinnmarge vor Werbekosten: Umsatz minus Produkt-, Versand- und Gebührenkosten, als Prozentsatz des Umsatzes."
+    }
+  ]
+}

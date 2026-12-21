@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci il prezzo del prodotto, l'eventuale sconto e la spedizione che addebiti e che paghi.",
+    "Inserisci costo del prodotto, imballaggio e costo pubblicitario per ordine.",
+    "Controlla la tariffa carta e il prezzo del piano, poi inserisci gli ordini al mese.",
+    "Leggi il profitto per ordine, il margine e il profitto al mese."
+  ],
+  "benefits": [
+    "Include commissioni sulle carte, costo del piano e pubblicità.",
+    "Gestisce sconti e spedizione addebitata.",
+    "Profitto al mese oltre che per ordine.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "Un prodotto da 49,00 con il 20% di sconto: scopri che cosa resta.",
+    "Verifica se un piano più grande conviene con il tuo volume di ordini."
+  ],
+  "faq": [
+    {
+      "q": "Quale tariffa carta devo usare?",
+      "a": "La tariffa del tuo piano e del tuo paese, indicata nelle impostazioni di Shopify e nella pagina dei prezzi di Shopify. 2,9% + 0,30 è solo un esempio per gli Stati Uniti."
+    },
+    {
+      "q": "Le tariffe delle commissioni sono aggiornate?",
+      "a": "I valori iniziali sono stati controllati sulle pagine del marketplace a dicembre 2026, per i venditori statunitensi. Le commissioni cambiano e variano per paese, categoria e account, quindi controlla le tue tariffe attuali e modifica i campi. Ogni tariffa si può cambiare."
+    },
+    {
+      "q": "Perché il costo del piano viene ripartito sugli ordini?",
+      "a": "Il prezzo mensile del piano è un costo fisso, quindi il calcolatore lo divide per i tuoi ordini al mese per mostrare quanto incide su ciascun ordine."
+    },
+    {
+      "q": "Che cos'è la commissione di terze parti?",
+      "a": "Una percentuale aggiuntiva che Shopify può addebitare quando usi un altro fornitore di pagamenti. Lasciala a 0 se usi solo Shopify Payments."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

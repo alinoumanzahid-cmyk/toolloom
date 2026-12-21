@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "HTML’inizi kutuya yapıştırın.",
+    "Girinti için 2 boşluk, 4 boşluk veya sekme seçin.",
+    "Sonucu okuyun.",
+    "Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Temiz, tutarlı girinti.",
+    "Metin ve b ile a gibi satır içi etiketler aynı satırda kalır.",
+    "pre, textarea, script ve style içeriği korunur.",
+    "Gizli: kodunuz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "Bir sayfa kaynağından veya e-posta şablonundan kopyalanan HTML’i düzenleyin.",
+    "Küçültülmüş bir parçayı düzenlemeden önce okunur hâle getirin."
+  ],
+  "faq": [
+    {
+      "q": "Biçimlendirme sayfanın görünümünü değiştirir mi?",
+      "a": "Değiştirmeyecek şekilde tasarlandı. Kelimeler arasındaki boşluk, tarayıcının yaptığı gibi birleştirilir; pre ve textarea içindeki metne dokunulmaz."
+    },
+    {
+      "q": "Bozuk HTML’e ne olur?",
+      "a": "Elinden geleni yapar. Kapatılmamış etiketler olduğu gibi bırakılır, açılışı olmayan bir kapanış etiketi kendi satırında tutulur. HTML’inizi düzeltmez veya doğrulamaz."
+    },
+    {
+      "q": "Script ve style içeriğini de biçimlendirir mi?",
+      "a": "Girintisini yeniden düzenler ama kodun kendisini değiştirmez."
+    },
+    {
+      "q": "HTML’i küçültebilir mi?",
+      "a": "Henüz değil. Stiller için CSS Küçültücü’yü kullanın."
+    },
+    {
+      "q": "Kodum yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda olur."
+    }
+  ]
+}

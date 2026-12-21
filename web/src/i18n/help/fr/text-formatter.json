@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Collez votre texte dans la zone de saisie.",
+    "Cochez les nettoyages voulus, comme supprimer les espaces en début et fin de ligne ou retirer les doublons.",
+    "Le texte nettoyé apparaît instantanément dans la zone de résultat.",
+    "Appuyez sur Copier pour le copier, ou sur Effacer pour recommencer."
+  ],
+  "benefits": [
+    "Six nettoyages courants au même endroit, combinés dans un ordre logique.",
+    "Idéal pour remettre en forme du texte copié depuis des PDF, des e-mails et des tableurs, et pour nettoyer des listes.",
+    "Supprime les lignes en double et trie les listes, sans tenir compte des majuscules et minuscules pour le tri.",
+    "Privé et instantané : votre texte ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "Trois lignes vides entre des paragraphes disparaissent avec Supprimer les lignes vides.",
+    "Une liste avec des noms répétés est réduite à un exemplaire de chaque avec Supprimer les lignes en double."
+  ],
+  "faq": [
+    {
+      "q": "Dans quel ordre les étapes sont-elles appliquées ?",
+      "a": "Suppression des espaces en début et fin de ligne, regroupement des espaces, suppression des lignes vides, suppression des lignes en double, tri des lignes, et enfin jonction des lignes en un seul paragraphe. Vous pouvez cocher n'importe quelle combinaison."
+    },
+    {
+      "q": "À quoi sert Joindre les lignes ?",
+      "a": "Cela réunit toutes les lignes en un seul paragraphe, séparées par des espaces simples. C'est utile pour du texte copié d'un PDF avec un saut de ligne à la fin de chaque ligne."
+    },
+    {
+      "q": "Le tri tient-il compte de la casse ?",
+      "a": "Non. Les lignes sont triées de A à Z sans tenir compte de la casse, et les lignes identiques sans la casse gardent leur ordre d'origine."
+    },
+    {
+      "q": "La suppression des doublons tient-elle compte de la casse ?",
+      "a": "Oui. Seules les lignes exactement identiques sont supprimées. La première est conservée."
+    },
+    {
+      "q": "Va-t-il modifier les mots eux-mêmes ?",
+      "a": "Non. Il ne change que les espaces, les sauts de ligne et l'ordre des lignes. Utilisez le convertisseur de casse pour changer les majuscules."
+    },
+    {
+      "q": "Mon texte est-il enregistré ou envoyé quelque part ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

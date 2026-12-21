@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Ketik angka Anda.",
+    "Pilih basis tempat angka itu ditulis.",
+    "Lihat hasilnya dalam biner, oktal, desimal, dan heksadesimal, serta basis lain jika diinginkan.",
+    "Tekan Salin di samping hasil mana pun."
+  ],
+  "benefits": [
+    "Bisa untuk bilangan bulat yang sangat besar, jauh melebihi kapasitas kalkulator biasa.",
+    "Memahami awalan 0x, 0b, dan 0o, spasi, garis bawah, dan tanda minus.",
+    "Basis apa pun dari 2 sampai 36.",
+    "Gratis dan privat."
+  ],
+  "examples": [
+    "Desimal 255 adalah biner 11111111, oktal 377, dan heksadesimal ff.",
+    "Heksadesimal 0xFF adalah desimal 255.",
+    "Basis 36 zz adalah desimal 1295."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu basis bilangan?",
+      "a": "Basis 10 adalah sistem desimal yang biasa kita pakai. Basis 2 (biner) hanya memakai 0 dan 1, basis 8 (oktal) memakai 0 sampai 7, dan basis 16 (heksadesimal) memakai 0 sampai 9 dan a sampai f."
+    },
+    {
+      "q": "Bisakah mengonversi pecahan?",
+      "a": "Tidak. Alat ini mengonversi bilangan bulat, positif maupun negatif."
+    },
+    {
+      "q": "Seberapa besar angka yang bisa dipakai?",
+      "a": "Sangat besar. Alat ini memakai aritmetika bilangan bulat yang tepat, jadi tidak ada pembulatan, hingga 2.000 digit."
+    },
+    {
+      "q": "Apa arti huruf-hurufnya?",
+      "a": "Pada basis di atas 10, huruf a sampai z mewakili digit 10 sampai 35."
+    }
+  ]
+}

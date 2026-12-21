@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Wählen Sie eine Videodatei aus oder ziehen Sie sie auf das Feld.",
+    "Wählen Sie, wie stark verkleinert werden soll: leicht, ausgewogen oder stark.",
+    "Drücken Sie auf Video komprimieren und lassen Sie den Tab geöffnet. Lange Videos brauchen eine Weile.",
+    "Das kleinere MP4 wird in Ihren Downloads gespeichert, und das Tool zeigt Ihnen, um wie viel kleiner es ist."
+  ],
+  "benefits": [
+    "Drei klare Stufen, sodass Sie keine technischen Einstellungen lernen müssen.",
+    "Speichert ein Standard-MP4, das fast überall abgespielt wird.",
+    "Ihr Video verlässt nie Ihr Gerät.",
+    "Zeigt, wie viel Speicherplatz Sie gespart haben."
+  ],
+  "examples": [
+    "Verkleinern Sie ein Smartphone-Video, damit es in eine E-Mail passt.",
+    "Machen Sie eine Bildschirmaufnahme klein genug, um sie in einer Chat-App zu teilen.",
+    "Schaffen Sie Platz, indem Sie alte Clips komprimieren."
+  ],
+  "faq": [
+    {
+      "q": "Wie viel kleiner wird mein Video?",
+      "a": "Das hängt vom Video ab. Ausgewogen macht Smartphone-Videos oft mehrfach kleiner, und Stark macht sie noch kleiner. Das Tool zeigt die Ersparnis am Ende an."
+    },
+    {
+      "q": "Wird die Qualität schlechter?",
+      "a": "Beim Komprimieren gehen immer einige Details verloren. Leicht hält die Qualität hoch, Ausgewogen sieht auf Smartphones und Laptops gut aus, und Stark ist für den Fall, dass die Größe am wichtigsten ist. Außerdem wird die Auflösung auf 1080p, 720p oder 480p gesenkt, wenn das Video größer ist."
+    },
+    {
+      "q": "Warum ist es langsam?",
+      "a": "Die Arbeit geschieht auf Ihrem eigenen Computer oder Smartphone, nicht auf einem Server. Lange Videos und solche mit hoher Auflösung können viele Minuten dauern."
+    },
+    {
+      "q": "Was ist die Größenbegrenzung?",
+      "a": "300 MB, da das Video im Arbeitsspeicher Ihres Browsers gehalten wird."
+    },
+    {
+      "q": "Was ist, wenn das Ergebnis größer ist?",
+      "a": "Bereits komprimierte Videos können gleich groß oder größer herauskommen. Das Tool teilt es Ihnen mit, und Sie können das Original behalten."
+    }
+  ]
+}

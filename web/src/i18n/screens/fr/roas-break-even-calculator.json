@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Vos résultats",
+    "empty": "Remplissez les champs indiqués dans le formulaire pour voir vos résultats.",
+    "na": "n/d",
+    "error.number": "{label} : saisissez un nombre.",
+    "error.negative": "{label} ne peut pas être négatif.",
+    "error.max": "{label} ne peut pas dépasser {max}.",
+    "group.order": "Une commande",
+    "field.price": "Prix de vente (ce que paie le client)",
+    "field.productCost": "Coût du produit",
+    "field.shipCost": "Livraison et emballage que vous payez",
+    "field.feePct": "Frais de paiement ou de place de marché (%)",
+    "field.feeFixed": "Frais fixes par commande",
+    "field.otherCost": "Autres coûts par commande",
+    "field.targetProfitPct": "Bénéfice souhaité après publicité (%)",
+    "field.targetProfitPct.hint": "facultatif",
+    "error.impossible": "Ce produit rapporte {amount} par commande avant publicité : la publicité ne pourra donc jamais être rentable. Augmentez le prix ou réduisez les coûts.",
+    "error.targetTooHigh": "Le bénéfice souhaité est supérieur à la marge avant publicité : aucun budget publicitaire ne peut l'atteindre.",
+    "row.profitBeforeAds": "Bénéfice par commande avant publicité",
+    "row.margin": "Marge avant publicité",
+    "row.breakEvenRoas": "ROAS d'équilibre",
+    "row.breakEvenCpa": "Coût par commande d'équilibre",
+    "row.targetRoas": "ROAS nécessaire pour {pct}% de bénéfice",
+    "row.targetCpa": "Coût par commande maximal pour ce bénéfice"
+  }
+}

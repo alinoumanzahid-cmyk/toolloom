@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Satış fiyatınızı ve ürünün size maliyetini girin.",
+    "Amazon’a gönderim, depolama ve birim başına reklam giderini ekleyin.",
+    "Ürününüz için satış komisyonu yüzdesini ve FBA ücretini girin.",
+    "Kârınızı, marjınızı, ROI’nizi ve başa baş fiyatınızı okuyun."
+  ],
+  "benefits": [
+    "Birim başına kâr, marj ve ROI.",
+    "Tüm giderleri içeren başa baş fiyatı.",
+    "Ücretleri siz girersiniz, böylece sonuç doğru kalır.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "Maliyeti 8,00 olan, 5,40 FBA ücretli 29,99’luk bir ürün: kârı görün.",
+    "Reklamlardan sonra kârlı kalmak için hangi fiyata ihtiyacınız olduğunu kontrol edin."
+  ],
+  "faq": [
+    {
+      "q": "FBA ücretini nerede bulurum?",
+      "a": "Amazon’un ücret tarifesinde veya Seller Central’daki gelir hesaplayıcısında. Ürününüzün boyutuna, ağırlığına ve kategorisine bağlıdır. Bu hesaplayıcı onu tahmin etmez."
+    },
+    {
+      "q": "Satış komisyonu nedir?",
+      "a": "Amazon’un her satıştan aldığı, satış fiyatının bir yüzdesidir. Kategoriye göre değişir, bu yüzden kendinizinkini girin."
+    },
+    {
+      "q": "ROI nasıl hesaplanır?",
+      "a": "Kârın ürün maliyetine bölünmesiyle bulunan yüzdedir."
+    },
+    {
+      "q": "Başa baş fiyatı nasıl hesaplanır?",
+      "a": "Komisyon yüzdesi ve tüm giderleriniz düşüldükten sonra kârın sıfır olduğu fiyattır."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

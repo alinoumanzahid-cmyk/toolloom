@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "Süslü yazı oluşturucu",
+    "fancy.yourText": "Metniniz",
+    "fancy.style.bold": "Kalın",
+    "fancy.style.italic": "İtalik",
+    "fancy.style.bold-italic": "Kalın italik",
+    "fancy.style.script": "El yazısı",
+    "fancy.style.bold-script": "Kalın el yazısı",
+    "fancy.style.fraktur": "Fraktur",
+    "fancy.style.bold-fraktur": "Kalın fraktur",
+    "fancy.style.double-struck": "Çift çizgili",
+    "fancy.style.sans": "Tırnaksız",
+    "fancy.style.sans-bold": "Tırnaksız kalın",
+    "fancy.style.sans-italic": "Tırnaksız italik",
+    "fancy.style.monospace": "Sabit aralıklı",
+    "fancy.style.circled": "Daire içinde",
+    "fancy.style.squared": "Kare içinde",
+    "fancy.style.small-caps": "Küçük büyük harf",
+    "fancy.style.upside-down": "Ters çevrilmiş",
+    "fancy.style.strike": "Üstü çizili",
+    "fancy.style.underline": "Altı çizili",
+    "fancy.style.wide": "Geniş",
+    "fancy.note": "Bunlar yazı tipi değil, özel Unicode karakterleridir; bu yüzden neredeyse her yere yapıştırılabilir. Ekran okuyucular bunları kötü okuyabilir ve bazı uygulamalar birkaçı için boş kutu gösterebilir. Eğlence için kullanın, önemli bilgiler için kullanmayın."
+  }
+}

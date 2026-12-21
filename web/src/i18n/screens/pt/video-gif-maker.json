@@ -1,0 +1,31 @@
+{
+ "strings": {
+  "common.clear": "Limpar",
+  "error.unreadable": "Não foi possível ler este arquivo. O formato ou o codec pode não ser compatível com seu navegador.",
+  "error.convert": "Não foi possível converter o vídeo.",
+  "error.or": " ou ",
+  "error.wrongType": "Escolha um arquivo {exts}.",
+  "error.tooLarge": "Este arquivo é maior que {max} MB. Tente um arquivo menor.",
+  "error.length": "A duração deve ser maior que 0 e no máximo {max} segundos.",
+  "error.start": "O tempo de início deve ser 0 ou mais.",
+  "status.progress": "Progresso",
+  "status.working": "Processando…",
+  "status.cancel": "Cancelar",
+  "status.done": "Pronto. {name} ({size}) foi salvo na sua pasta de downloads.",
+  "gif.label": "Conversor de {kind} para GIF",
+  "gif.start": "Começar em (segundos)",
+  "gif.length": "Duração (segundos, até {max})",
+  "gif.width": "Largura",
+  "gif.pixels": "{n} pixels",
+  "gif.fps": "Quadros por segundo",
+  "gif.loop": "Repetir sempre",
+  "gif.note": "{frames} quadros, {width}×{height}.",
+  "gif.make": "Criar GIF",
+  "gif.tip": "Os GIFs ficam grandes rapidinho. Uma largura menor, menos quadros por segundo e uma duração mais curta geram um arquivo menor.",
+  "video.title": "Arraste e solte um vídeo {kind} aqui",
+  "video.reading": "Lendo vídeo…",
+  "video.hint": "Arquivos {kind} de até {limit} MB. Nada é enviado.",
+  "video.button": "Escolher um vídeo {kind}",
+  "video.label": "Escolher um vídeo {kind}"
+ }
+}

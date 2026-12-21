@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci il prezzo dell'articolo, la spedizione che addebiti e l'eventuale imposta sulle vendite pagata dall'acquirente.",
+    "Inserisci quanto ti è costato l'articolo e la spedizione che paghi.",
+    "Controlla le percentuali delle commissioni e modificale per la tua categoria.",
+    "Leggi commissioni totali, profitto e margine."
+  ],
+  "benefits": [
+    "Commissione sul valore finale con la fascia per i valori più alti.",
+    "Commissione per ordine, per ordini piccoli e più grandi.",
+    "Commissione facoltativa per gli annunci Promoted Listings.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "Un articolo da 40,00 con 5,00 di spedizione: guarda commissioni e profitto.",
+    "Aggiungi l'imposta sulle vendite dell'acquirente per vedere come aumenta la base su cui si calcola la commissione."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola la commissione sul valore finale?",
+      "a": "Come percentuale del totale dell'acquirente, che comprende spedizione e imposta sulle vendite, più una commissione per ordine. Sulla parte che supera una soglia alta si applica una percentuale più bassa."
+    },
+    {
+      "q": "Le percentuali sono aggiornate?",
+      "a": "I valori iniziali sono stati controllati sulle pagine del marketplace a dicembre 2026, per i venditori statunitensi. Le commissioni cambiano e variano per paese, categoria e account, quindi verifica le tariffe attuali e modifica i campi. Ogni percentuale si può cambiare."
+    },
+    {
+      "q": "Perché le percentuali cambiano per categoria?",
+      "a": "eBay applica percentuali diverse ad alcune categorie e agli abbonati Store. Cerca la tua e modifica la percentuale."
+    },
+    {
+      "q": "Come si calcola la commissione pubblicitaria?",
+      "a": "Come percentuale del prezzo dell'articolo, che è un'approssimazione. Lasciala a 0 se non promuovi l'inserzione."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

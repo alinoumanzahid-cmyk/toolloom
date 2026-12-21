@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez votre HTML dans la zone.",
+    "Choisissez 2 espaces, 4 espaces ou une tabulation pour l'indentation.",
+    "Lisez le résultat.",
+    "Appuyez sur Copier."
+  ],
+  "benefits": [
+    "Indentation propre et cohérente.",
+    "Le texte et les balises en ligne comme b et a restent ensemble sur une ligne.",
+    "Le contenu de pre, textarea, script et style est préservé.",
+    "Privé : votre code ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "Remettez en forme du HTML copié depuis le code source d'une page ou un modèle d'e-mail.",
+    "Rendez lisible un extrait minifié avant de le modifier."
+  ],
+  "faq": [
+    {
+      "q": "La mise en forme change-t-elle l'aspect de la page ?",
+      "a": "Elle est conçue pour ne pas le faire. Les espaces entre les mots sont réduits comme le fait un navigateur, et le texte dans pre et textarea n'est pas touché."
+    },
+    {
+      "q": "Et le HTML cassé ?",
+      "a": "L'outil fait de son mieux. Les balises non fermées sont laissées telles quelles, et une balise fermante sans balise ouvrante reste sur sa propre ligne. Il ne corrige ni ne valide votre HTML."
+    },
+    {
+      "q": "Met-il en forme le contenu de script et de style ?",
+      "a": "Il le ré-indente mais ne modifie pas le code lui-même."
+    },
+    {
+      "q": "Peut-il minifier du HTML ?",
+      "a": "Pas encore. Utilisez le Minifieur CSS pour les styles."
+    },
+    {
+      "q": "Mon code est-il envoyé quelque part ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

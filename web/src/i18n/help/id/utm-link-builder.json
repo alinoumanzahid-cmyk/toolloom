@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel alamat web halaman Anda.",
+    "Isi sumber, medium, dan nama kampanye.",
+    "Tambahkan ID, term, atau content opsional jika Anda memakainya.",
+    "Salin tautan yang sudah jadi."
+  ],
+  "benefits": [
+    "Membuat tautan saat Anda mengetik.",
+    "Mempertahankan parameter yang sudah ada dan #bagian.",
+    "Opsi untuk huruf kecil dan untuk spasi.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Beri tag pada tautan buletin dengan source newsletter, medium email, dan nama spring_sale.",
+    "Beri tag pada dua versi iklan memakai campaign content."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu tag UTM?",
+      "a": "Label pendek yang ditambahkan di akhir tautan, seperti utm_source=newsletter. Alat analitik membacanya untuk melaporkan dari mana pengunjung datang."
+    },
+    {
+      "q": "Apa arti source, medium, dan campaign?",
+      "a": "Source adalah tempat tautan berada, seperti buletin atau Google. Medium adalah jenisnya, seperti email atau media sosial. Campaign adalah nama promosinya."
+    },
+    {
+      "q": "Mengapa memakai huruf kecil?",
+      "a": "Alat analitik biasanya menganggap Email dan email sebagai nilai berbeda, sehingga laporan Anda terpecah. Memakai satu gaya menghindari hal itu."
+    },
+    {
+      "q": "Apakah parameter yang sudah ada diubah?",
+      "a": "Tidak. Parameter yang sudah Anda punya tetap di tempatnya. Tag utm_ lama diganti oleh yang baru."
+    },
+    {
+      "q": "Apakah tautan saya dikirim ke mana pun?",
+      "a": "Tidak. Tautan dibuat di browser Anda."
+    }
+  ]
+}

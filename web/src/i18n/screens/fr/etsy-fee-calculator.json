@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Vos résultats",
+    "empty": "Remplissez les champs indiqués dans le formulaire pour voir vos résultats.",
+    "na": "n/d",
+    "error.number": "{label} : saisissez un nombre.",
+    "error.negative": "{label} ne peut pas être négatif.",
+    "error.max": "{label} ne peut pas dépasser {max}.",
+    "note": "Les taux sont ceux des vendeurs américains publiés par Etsy en décembre 2026. Ils varient selon le pays et changent avec le temps : consultez la page des frais d'Etsy et modifiez les champs. Un seul frais de mise en vente est compté par vente.",
+    "group.sale": "Votre vente",
+    "group.rates": "Taux de frais Etsy",
+    "field.price": "Prix de l'article",
+    "field.shipCharged": "Livraison facturée à l'acheteur",
+    "field.shipCost": "Livraison que vous payez",
+    "field.itemCost": "Coût de l'article (matériaux, fabrication)",
+    "field.listingFee": "Frais de mise en vente",
+    "field.txnPct": "Frais de transaction (%)",
+    "field.procPct": "Traitement du paiement (%)",
+    "field.procFixed": "Frais fixes de traitement du paiement",
+    "field.offsitePct": "Frais Offsite Ads (%)",
+    "field.offsitePct.hint": "0 si non utilisé ; Etsy applique 12 ou 15",
+    "field.offsiteCap": "Plafond des frais Offsite Ads par commande",
+    "row.revenue": "L'acheteur vous paie",
+    "row.listing": "Frais de mise en vente",
+    "row.transaction": "Frais de transaction",
+    "row.processing": "Traitement du paiement",
+    "row.offsite": "Frais Offsite Ads",
+    "row.fees": "Total des frais Etsy",
+    "row.profit": "Votre bénéfice",
+    "row.margin": "Marge bénéficiaire"
+  }
+}

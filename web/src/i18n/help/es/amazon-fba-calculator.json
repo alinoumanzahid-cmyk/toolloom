@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Escribe tu precio de venta y lo que te cuesta el producto.",
+    "Añade el envío a Amazon, el almacenamiento y la publicidad por unidad.",
+    "Escribe el porcentaje de referencia y la tarifa FBA de tu producto.",
+    "Lee tu ganancia, margen, ROI y precio de equilibrio."
+  ],
+  "benefits": [
+    "Ganancia, margen y ROI por unidad.",
+    "Precio de equilibrio con todos los costos incluidos.",
+    "Usas tus propias tarifas, así que se mantiene preciso.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Un producto de 29.99 que te cuesta 8.00 con una tarifa FBA de 5.40: mira la ganancia.",
+    "Comprueba qué precio necesitas para seguir ganando después de la publicidad."
+  ],
+  "faq": [
+    {
+      "q": "¿Dónde encuentro la tarifa FBA?",
+      "a": "En la lista de tarifas de Amazon o en la calculadora de ingresos de Seller Central. Depende del tamaño, el peso y la categoría de tu producto. Esta calculadora no la adivina."
+    },
+    {
+      "q": "¿Qué es la tarifa de referencia?",
+      "a": "Un porcentaje del precio de venta que Amazon cobra por cada venta. Depende de la categoría, así que escribe el tuyo."
+    },
+    {
+      "q": "¿Cómo se calcula el ROI?",
+      "a": "Ganancia dividida entre el costo del producto, en porcentaje."
+    },
+    {
+      "q": "¿Cómo se calcula el precio de equilibrio?",
+      "a": "Es el precio en el que la ganancia es cero tras el porcentaje de referencia y todos tus costos."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Escolha ou solte um vídeo WMV (até 300 MB).",
+  "Toque em Converter para MP4. Na primeira vez, cerca de 30 MB de código do conversor são baixados.",
+  "Aguarde a conversão. Vídeos longos podem levar vários minutos.",
+  "Seu arquivo MP4 é salvo na pasta de downloads."
+ ],
+ "benefits": [
+  "Funciona com arquivos WMV que os navegadores não conseguem reproduzir nem converter sozinhos.",
+  "Sem envio de arquivos, sem marca d'água e sem cadastro.",
+  "Vídeo H.264 e som AAC, que tocam em quase todo lugar.",
+  "Mostra o progresso e permite cancelar."
+ ],
+ "examples": [
+  "Transforme um arquivo WMV antigo em um MP4 que toca no celular.",
+  "Converta um arquivo WMV para MP4 antes de compartilhá-lo."
+ ],
+ "faq": [
+  {
+   "q": "Meu vídeo é enviado para algum servidor?",
+   "a": "Não. A conversão roda no seu navegador. Nada é enviado a um servidor."
+  },
+  {
+   "q": "Por que é lento?",
+   "a": "Ele executa um conversor de vídeo completo (FFmpeg) dentro do navegador, usando apenas um núcleo do processador. Alguns minutos de vídeo podem levar alguns minutos para converter, e um celular será mais lento que um computador. Mantenha esta aba aberta."
+  },
+  {
+   "q": "Por que ele baixa 30 MB?",
+   "a": "O programa conversor tem cerca de 30 MB. Ele é baixado na primeira vez que você usa qualquer um destes conversores e depois o navegador o guarda, então os próximos usos começam rápido."
+  },
+  {
+   "q": "A qualidade vai cair?",
+   "a": "O vídeo é convertido de novo, então há uma pequena perda de qualidade, como em qualquer conversão. As configurações buscam boa qualidade com um tamanho de arquivo razoável."
+  },
+  {
+   "q": "Qual é o tamanho máximo do arquivo?",
+   "a": "Até 300 MB. O vídeo e o resultado ficam na memória do navegador, então arquivos muito grandes podem falhar. Fechar outras abas ajuda."
+  },
+  {
+   "q": "Que software ele usa?",
+   "a": "FFmpeg, um software gratuito e de código aberto sob a licença GPL. Veja a página Código aberto para licenças e código-fonte."
+  }
+ ]
+}

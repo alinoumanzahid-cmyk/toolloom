@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Scegli o trascina un video MKV (fino a 300 MB).",
+    "Premi Converti in AVI. La prima volta si scaricano circa 30 MB di codice del convertitore.",
+    "Attendi la conversione. I video lunghi possono richiedere diversi minuti.",
+    "Il file AVI viene salvato nei tuoi download."
+  ],
+  "benefits": [
+    "Funziona con file MKV che i browser non riescono a riprodurre o convertire da soli.",
+    "Nessun caricamento, nessuna filigrana, nessuna registrazione.",
+    "AVI classico con video MPEG-4 e audio MP3, per lettori e programmi di montaggio più vecchi.",
+    "Mostra l'avanzamento e ti permette di annullare."
+  ],
+  "examples": [
+    "Crea un AVI da un file MKV per un lettore o un programma di montaggio più vecchio.",
+    "Converti un file MKV in AVI prima di condividerlo."
+  ],
+  "faq": [
+    {
+      "q": "Il mio video viene caricato?",
+      "a": "No. La conversione avviene nel tuo browser. Non viene inviato nulla a un server."
+    },
+    {
+      "q": "Perché è lento?",
+      "a": "Esegue un convertitore video completo (FFmpeg) dentro il browser, usando un solo core del processore. Alcuni minuti di video possono richiedere alcuni minuti di conversione, e un telefono è più lento di un computer. Tieni aperta questa scheda."
+    },
+    {
+      "q": "Perché scarica 30 MB?",
+      "a": "Il programma di conversione pesa circa 30 MB. Viene scaricato la prima volta che usi uno di questi convertitori e poi il browser lo conserva, quindi gli usi successivi partono subito."
+    },
+    {
+      "q": "La qualità peggiora?",
+      "a": "Il video viene convertito di nuovo, quindi c'è una piccola perdita di qualità, come in qualsiasi conversione. Le impostazioni puntano a una buona qualità con una dimensione ragionevole."
+    },
+    {
+      "q": "Quanto può essere grande il file?",
+      "a": "Fino a 300 MB. Il video e il risultato restano entrambi nella memoria del browser, quindi i file molto grandi possono dare errore. Chiudere le altre schede aiuta."
+    },
+    {
+      "q": "Quale software usa?",
+      "a": "FFmpeg, software libero e open source con licenza GPL. Nella pagina Open source trovi licenze e codice sorgente."
+    }
+  ]
+}

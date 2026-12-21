@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il tuo CSS nella casella.",
+    "Leggi il CSS minificato e lo spazio risparmiato.",
+    "Controlla che la pagina abbia ancora l'aspetto giusto.",
+    "Premi Copia."
+  ],
+  "benefits": [
+    "Rimuove commenti e spazi superflui.",
+    "Mostra i byte e la percentuale risparmiati.",
+    "Mantiene intatti stringhe, url e gli spazi di calc().",
+    "Privato: il tuo codice non lascia mai il browser."
+  ],
+  "examples": [
+    "Riduci un foglio di stile prima di metterlo su un sito online.",
+    "Comprimi un piccolo blocco di CSS per un'email HTML."
+  ],
+  "faq": [
+    {
+      "q": "È sicuro?",
+      "a": "Rimuove solo i commenti e gli spazi che il CSS ignora. Non rinomina e non unisce nulla. Gli spazi che contano, come quelli in calc(1px + 2px) o nei selettori a b, vengono mantenuti."
+    },
+    {
+      "q": "Rimuove l'ultimo punto e virgola?",
+      "a": "Sì. Il punto e virgola prima della parentesi graffa di chiusura non serve."
+    },
+    {
+      "q": "Mantiene i commenti importanti?",
+      "a": "No. Tutti i commenti vengono rimossi, compresi quelli sulla licenza. Conserva una copia dell'originale."
+    },
+    {
+      "q": "Quanto risparmierò?",
+      "a": "In genere dal 20 al 40 per cento per il CSS scritto a mano, a seconda di quanti spazi e commenti contiene."
+    },
+    {
+      "q": "Il mio codice viene caricato?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "ariaLabel": "Tanda tangan PDF",
+    "error.previewFailed": "Pratinjau gagal.",
+    "error.pageNotShown": "Halaman ini tidak dapat ditampilkan.",
+    "error.signFailed": "Tanda tangan tidak dapat ditambahkan.",
+    "result.signed": "Selesai ditandatangani. PDF yang sudah ditandatangani disimpan ke folder unduhan Anda.",
+    "pages.other": "{n} halaman",
+    "step1": "1. Buat tanda tangan Anda",
+    "typeGroup": "Jenis tanda tangan",
+    "drawIt": "Gambar",
+    "typeIt": "Ketik",
+    "drawAria": "Gambar tanda tangan Anda di sini",
+    "yourName": "Nama Anda",
+    "yourSignature": "Tanda tangan Anda:",
+    "yourSignatureAlt": "Tanda tangan Anda",
+    "step2": "2. Tempatkan di halaman",
+    "page": "Halaman",
+    "pageRange": "1 sampai {pages}",
+    "sizeLabel": "Ukuran tanda tangan ({percent}% dari lebar halaman)",
+    "rotated": "Halaman ini diputar. Tegakkan dulu dengan Pemutar PDF, lalu kembali ke sini.",
+    "placeAria": "Klik di tempat tanda tangan akan diletakkan",
+    "hint.move": "Klik lagi untuk memindahkannya.",
+    "hint.place": "Klik di halaman tempat tanda tangan akan diletakkan.",
+    "hint.make": "Buat tanda tangan Anda dulu.",
+    "working": "Memproses…",
+    "signDownload": "Tandatangani dan unduh",
+    "chooseAnother": "Pilih PDF lain",
+    "disclaimer": "Ini menambahkan gambar tanda tangan Anda ke PDF. Ini bukan tanda tangan digital tersertifikasi."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "فینسی ٹیکسٹ جنریٹر",
+    "fancy.yourText": "آپ کا متن",
+    "fancy.style.bold": "بولڈ",
+    "fancy.style.italic": "ترچھا",
+    "fancy.style.bold-italic": "بولڈ ترچھا",
+    "fancy.style.script": "اسکرپٹ",
+    "fancy.style.bold-script": "بولڈ اسکرپٹ",
+    "fancy.style.fraktur": "فراکٹر",
+    "fancy.style.bold-fraktur": "بولڈ فراکٹر",
+    "fancy.style.double-struck": "ڈبل اسٹرک",
+    "fancy.style.sans": "سینز سیرف",
+    "fancy.style.sans-bold": "سینز سیرف بولڈ",
+    "fancy.style.sans-italic": "سینز سیرف ترچھا",
+    "fancy.style.monospace": "مونو اسپیس",
+    "fancy.style.circled": "دائرے میں",
+    "fancy.style.squared": "چوکور میں",
+    "fancy.style.small-caps": "اسمال کیپس",
+    "fancy.style.upside-down": "الٹا",
+    "fancy.style.strike": "کٹا ہوا",
+    "fancy.style.underline": "انڈر لائن",
+    "fancy.style.wide": "چوڑا",
+    "fancy.note": "یہ خاص Unicode حروف ہیں، فونٹ نہیں، اس لیے انہیں تقریباً کہیں بھی پیسٹ کیا جا سکتا ہے۔ اسکرین ریڈرز انہیں ٹھیک سے نہیں پڑھ پاتے اور کچھ ایپس میں ان میں سے چند خالی ڈبوں کی صورت میں نظر آتے ہیں۔ انہیں تفریح کے لیے استعمال کریں، اہم معلومات کے لیے نہیں۔"
+  }
+}

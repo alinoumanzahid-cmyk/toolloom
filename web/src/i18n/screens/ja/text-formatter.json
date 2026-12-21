@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "テキスト整形ツール",
+    "label.input": "テキスト",
+    "label.result": "結果",
+    "placeholder.input": "テキストをここに貼り付け…",
+    "placeholder.result": "整形したテキストがここに表示されます。",
+    "legend": "整形の手順",
+    "step.trimLines": "各行の先頭と末尾のスペースを削除",
+    "step.collapseSpaces": "連続するスペースやタブを1つのスペースにまとめる",
+    "step.removeEmptyLines": "空の行を削除",
+    "step.removeDuplicates": "重複する行を削除",
+    "step.sortLines": "行をA～Zの順に並べ替え",
+    "step.joinLines": "すべての行を1つの段落につなげる"
+  }
+}

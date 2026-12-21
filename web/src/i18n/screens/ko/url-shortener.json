@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "URL 단축기",
+    "linkLabel": "단축할 링크",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "단축하는 중…",
+    "shorten": "링크 단축",
+    "privacyNote": "다른 도구와 달리 이 도구는 짧은 링크가 작동하도록 링크를 서버에 저장합니다. 개인 정보가 들어 있는 링크는 단축하지 마세요. 자세한 내용은 개인정보 처리방침을 읽어 보세요.",
+    "yourShortLink": "단축된 링크:",
+    "goesTo": "연결 주소: {target}",
+    "copyShort": "짧은 링크 복사",
+    "reportTitle": "링크 신고",
+    "reportIntro": "스팸, 사기, 악성 코드, 불법 목적으로 쓰이는 짧은 링크를 발견하셨나요? 여기에서 신고하세요. 서로 다른 세 사람이 신고한 링크는 비활성화됩니다.",
+    "reportLinkLabel": "신고할 짧은 링크",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "사유",
+    "reason.spam": "스팸",
+    "reason.phishing": "사기 또는 피싱",
+    "reason.malware": "악성 코드",
+    "reason.illegal": "불법 콘텐츠",
+    "reason.else": "기타",
+    "sendReport": "신고 보내기",
+    "error.network": "서비스에 연결할 수 없습니다. 연결 상태를 확인하고 다시 시도하세요.",
+    "error.generic": "문제가 발생했습니다.",
+    "report.disabled": "감사합니다. 이 링크는 비활성화되었습니다.",
+    "report.received": "감사합니다. 신고가 접수되었습니다."
+  }
+}

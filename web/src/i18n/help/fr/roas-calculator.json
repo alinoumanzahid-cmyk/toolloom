@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez le montant dépensé en publicité.",
+    "Saisissez le chiffre d'affaires généré par ces publicités.",
+    "Si vous le souhaitez, saisissez votre marge bénéficiaire avant coûts publicitaires.",
+    "Lisez le ROAS, l'ACOS, le ROAS de seuil de rentabilité et le bénéfice après publicité."
+  ],
+  "benefits": [
+    "Affiche le ROAS sous forme de multiple et de pourcentage.",
+    "Le ROAS de seuil de rentabilité indique le ROAS minimal à partir duquel vos publicités se rentabilisent.",
+    "Fonctionne pour Meta, Google, TikTok, Amazon et toute autre plateforme publicitaire.",
+    "Privé : vos chiffres restent dans votre navigateur."
+  ],
+  "examples": [
+    "Dépenser 1,000 pour gagner 4,000 donne un ROAS de 4.00, soit 400%.",
+    "Avec une marge de 40%, le ROAS de seuil de rentabilité est de 2.50 : dépenser 2,000 pour 5,000 de chiffre d'affaires donne donc un bénéfice de 0."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que le ROAS ?",
+      "a": "Le retour sur dépenses publicitaires (ROAS) est le chiffre d'affaires généré par les publicités divisé par leur coût. Un ROAS de 4 signifie que chaque 1 dépensé a rapporté 4 de chiffre d'affaires."
+    },
+    {
+      "q": "Qu'est-ce qu'un bon ROAS ?",
+      "a": "Cela dépend de votre marge. Une entreprise avec 50% de marge est à l'équilibre à 2, alors qu'avec 20% de marge il faut 5. Utilisez le seuil de rentabilité pour juger vos propres publicités."
+    },
+    {
+      "q": "Quelle est la différence entre ROAS et ROI ?",
+      "a": "Le ROAS compare le chiffre d'affaires aux seules dépenses publicitaires. Le ROI regarde le bénéfice après tous les coûts : un bon ROAS peut donc quand même faire perdre de l'argent."
+    },
+    {
+      "q": "Qu'est-ce que l'ACOS ?",
+      "a": "Le coût publicitaire des ventes (ACOS) est la dépense publicitaire divisée par le chiffre d'affaires. C'est l'inverse du ROAS, affiché en pourcentage."
+    },
+    {
+      "q": "Quelle marge dois-je saisir ?",
+      "a": "Votre marge bénéficiaire avant coûts publicitaires : chiffre d'affaires moins produit, livraison et frais, en pourcentage du chiffre d'affaires."
+    }
+  ]
+}

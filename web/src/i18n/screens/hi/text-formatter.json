@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "टेक्स्ट फ़ॉर्मैटर",
+    "label.input": "आपका टेक्स्ट",
+    "label.result": "नतीजा",
+    "placeholder.input": "अपना टेक्स्ट यहाँ पेस्ट करें…",
+    "placeholder.result": "साफ़ किया हुआ टेक्स्ट यहाँ दिखेगा।",
+    "legend": "सफ़ाई के चरण",
+    "step.trimLines": "हर लाइन के शुरू और अंत के स्पेस हटाएँ",
+    "step.collapseSpaces": "बार-बार आए स्पेस और टैब की जगह एक स्पेस रखें",
+    "step.removeEmptyLines": "खाली लाइनें हटाएँ",
+    "step.removeDuplicates": "दोहराई गई लाइनें हटाएँ",
+    "step.sortLines": "लाइनों को A से Z क्रम में लगाएँ",
+    "step.joinLines": "सारी लाइनों को एक पैराग्राफ़ में जोड़ें"
+  }
+}

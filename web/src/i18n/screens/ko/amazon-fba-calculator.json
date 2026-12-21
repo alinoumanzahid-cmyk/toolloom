@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "계산 결과",
+    "empty": "양식에서 표시된 항목을 입력하면 결과가 나옵니다.",
+    "na": "해당 없음",
+    "error.number": "{label}: 숫자를 입력하세요.",
+    "error.negative": "{label}은(는) 음수일 수 없습니다.",
+    "error.max": "{label}은(는) {max}을(를) 넘을 수 없습니다.",
+    "note": "Amazon 판매 수수료는 카테고리에 따라, FBA 수수료는 상품의 크기와 무게에 따라 달라집니다. 두 가지를 Amazon 수수료표나 Seller Central에서 찾아 직접 입력하세요. 15%는 시작값일 뿐입니다. 참고용 추정치입니다.",
+    "group.product": "상품 정보",
+    "group.fees": "Amazon 수수료",
+    "field.price": "판매 가격",
+    "field.itemCost": "상품 원가 (개당)",
+    "field.inbound": "Amazon까지 배송비 (개당)",
+    "field.storage": "보관 수수료 (개당)",
+    "field.adCost": "광고비 (판매 1개당)",
+    "field.other": "기타 비용 (개당)",
+    "field.referralPct": "판매 수수료 (%)",
+    "field.fbaFee": "FBA 풀필먼트 수수료 (개당)",
+    "row.referral": "판매 수수료",
+    "row.fees": "Amazon 수수료 (판매 수수료 + FBA)",
+    "row.profit": "개당 수익",
+    "row.margin": "수익률",
+    "row.roi": "상품 원가 대비 ROI",
+    "row.breakEven": "손익분기 가격"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "Raccourcisseur d'URL",
+    "linkLabel": "Lien à raccourcir",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "Raccourcissement…",
+    "shorten": "Raccourcir le lien",
+    "privacyNote": "Contrairement à nos autres outils, celui-ci enregistre votre lien sur notre serveur pour que le lien court fonctionne. Ne raccourcissez pas de liens contenant des informations privées. Lisez la politique de confidentialité pour plus de détails.",
+    "yourShortLink": "Votre lien court :",
+    "goesTo": "Mène vers {target}",
+    "copyShort": "Copier le lien court",
+    "reportTitle": "Signaler un lien",
+    "reportIntro": "Vous avez trouvé un lien court utilisé pour du spam, des arnaques, des logiciels malveillants ou quoi que ce soit d'illégal ? Signalez-le ici. Un lien signalé par trois personnes différentes est désactivé.",
+    "reportLinkLabel": "Lien court à signaler",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "Motif",
+    "reason.spam": "Spam",
+    "reason.phishing": "Arnaque ou hameçonnage",
+    "reason.malware": "Logiciel malveillant",
+    "reason.illegal": "Contenu illégal",
+    "reason.else": "Autre chose",
+    "sendReport": "Envoyer le signalement",
+    "error.network": "Impossible de joindre le service. Vérifiez votre connexion et réessayez.",
+    "error.generic": "Une erreur s'est produite.",
+    "report.disabled": "Merci. Ce lien a été désactivé.",
+    "report.received": "Merci. Votre signalement a bien été reçu."
+  }
+}

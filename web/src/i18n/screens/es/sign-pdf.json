@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "ariaLabel": "Firmar PDF",
+    "error.previewFailed": "Falló la vista previa.",
+    "error.pageNotShown": "No se pudo mostrar esta página.",
+    "error.signFailed": "No se pudo añadir la firma.",
+    "result.signed": "Firmado. El PDF firmado se guardó en tus descargas.",
+    "pages.one": "{n} página",
+    "pages.other": "{n} páginas",
+    "step1": "1. Crea tu firma",
+    "typeGroup": "Tipo de firma",
+    "drawIt": "Dibujarla",
+    "typeIt": "Escribirla",
+    "drawAria": "Dibuja tu firma aquí",
+    "yourName": "Tu nombre",
+    "yourSignature": "Tu firma:",
+    "yourSignatureAlt": "Tu firma",
+    "step2": "2. Colócala en la página",
+    "page": "Página",
+    "pageRange": "1 a {pages}",
+    "sizeLabel": "Tamaño de la firma ({percent}% del ancho de la página)",
+    "rotated": "Esta página está girada. Enderézala primero con el Rotador de PDF y vuelve aquí.",
+    "placeAria": "Haz clic donde debe ir la firma",
+    "hint.move": "Haz clic de nuevo para moverla.",
+    "hint.place": "Haz clic en la página donde debe ir la firma.",
+    "hint.make": "Primero crea tu firma.",
+    "working": "Trabajando…",
+    "signDownload": "Firmar y descargar",
+    "chooseAnother": "Elegir otro PDF",
+    "disclaimer": "Esto añade una imagen de tu firma al PDF. No es una firma digital certificada."
+  }
+}

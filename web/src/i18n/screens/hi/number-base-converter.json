@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "संख्या आधार कन्वर्टर",
+    "numberBase.number": "संख्या",
+    "numberBase.writtenIn": "इस आधार में लिखी",
+    "base.2": "बाइनरी (2)",
+    "base.8": "ऑक्टल (8)",
+    "base.10": "दशमलव (10)",
+    "base.16": "हेक्साडेसिमल (16)",
+    "base.36": "आधार 36",
+    "numberBase.another": "कोई और आधार",
+    "numberBase.customAria": "अपना आधार",
+    "numberBase.range": "2 से 36 के बीच डालें।",
+    "numberBase.groups": "बाइनरी, समूहों में",
+    "numberBase.note": "बहुत बड़ी पूर्ण संख्याओं के साथ भी काम करता है। अक्षर a से z अंक 10 से 35 को दर्शाते हैं। 0x, 0b और 0o उपसर्ग और ऋण चिह्न चल सकते हैं।"
+  }
+}

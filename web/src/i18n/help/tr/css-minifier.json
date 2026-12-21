@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "CSS’inizi kutuya yapıştırın.",
+    "Küçültülmüş CSS’i ve kazandığınız boyutu okuyun.",
+    "Sayfanızın hâlâ doğru göründüğünü kontrol edin.",
+    "Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Yorumları ve gereksiz boşlukları kaldırır.",
+    "Kazanılan bayt ve yüzdeyi gösterir.",
+    "Dizeleri, url’leri ve calc() boşluklarını korur.",
+    "Gizli: kodunuz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "Canlı bir siteye koymadan önce bir stil dosyasını küçültün.",
+    "Bir HTML e-postası için küçük bir CSS bloğunu sıkıştırın."
+  ],
+  "faq": [
+    {
+      "q": "Güvenli mi?",
+      "a": "Yalnızca CSS’in yok saydığı yorumları ve boşlukları kaldırır. Hiçbir şeyi yeniden adlandırmaz veya birleştirmez. calc(1px + 2px) içindeki veya a b seçicilerindeki gibi önemli boşluklar korunur."
+    },
+    {
+      "q": "Son noktalı virgülü kaldırır mı?",
+      "a": "Evet. Kapanış süslü parantezinden önceki noktalı virgül gerekli değildir."
+    },
+    {
+      "q": "Önemli yorumları korur mu?",
+      "a": "Hayır. Lisans yorumları dahil tüm yorumlar kaldırılır. Orijinalin bir kopyasını saklayın."
+    },
+    {
+      "q": "Ne kadar kazanırım?",
+      "a": "El yazması CSS’te, boşluk ve yorum miktarına bağlı olarak genellikle yüzde 20 ile 40 arası."
+    },
+    {
+      "q": "Kodum yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda olur."
+    }
+  ]
+}

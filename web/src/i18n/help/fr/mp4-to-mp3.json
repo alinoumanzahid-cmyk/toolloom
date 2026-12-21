@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Choisissez un fichier vidéo ou faites-le glisser dans la zone.",
+    "Choisissez la qualité MP3. 192 kbps est un bon compromis.",
+    "Appuyez sur Extraire le MP3 et patientez. La première fois, un convertisseur de 30 MB est téléchargé.",
+    "Le MP3 est enregistré dans vos téléchargements."
+  ],
+  "benefits": [
+    "Fonctionne avec MP4, MOV, MKV, WebM, AVI et d'autres formats vidéo courants.",
+    "Quatre niveaux de qualité, de 128 à 320 kbps.",
+    "Votre vidéo ne quitte jamais votre appareil.",
+    "Sans inscription, sans filigrane et sans limite de durée autre que la taille du fichier."
+  ],
+  "examples": [
+    "Gardez le son d'un cours enregistré pour l'écouter en déplacement.",
+    "Récupérez la musique d'une vidéo que vous avez réalisée.",
+    "Transformez un entretien enregistré en petit MP3 facile à partager."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi la première conversion prend-elle du temps ?",
+      "a": "Le convertisseur (environ 30 MB) est téléchargé la première fois, puis conservé par votre navigateur. Les conversions suivantes démarrent tout de suite."
+    },
+    {
+      "q": "Quel est le plus gros fichier accepté ?",
+      "a": "300 MB. La vidéo est conservée dans la mémoire de votre navigateur pendant la conversion."
+    },
+    {
+      "q": "Quelle qualité choisir ?",
+      "a": "128 kbps convient pour la voix, 192 kbps pour la plupart des musiques, et 256 ou 320 kbps donnent le meilleur son pour une taille plus grande."
+    },
+    {
+      "q": "Puis-je extraire le son d'une vidéo qui ne m'appartient pas ?",
+      "a": "N'utilisez que des vidéos que vous avez réalisées ou que vous avez le droit d'utiliser. Le droit d'auteur protège la plupart des musiques et des enregistrements."
+    },
+    {
+      "q": "Et si la vidéo n'a pas de son ?",
+      "a": "L'outil vous indique qu'il n'y a pas de son à extraire."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "JWT 디코더",
+    "pasteLabel": "JWT 붙여넣기",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "이 토큰에는 만료 시간이 없습니다.",
+    "state.valid": "이 토큰은 아직 만료되지 않았습니다.",
+    "state.expired": "이 토큰은 만료되었습니다.",
+    "state.not-yet": "이 토큰은 아직 유효하지 않습니다.",
+    "signature.pre": "서명은 여기서",
+    "signature.bold": "검증하지 않으므로",
+    "signature.post": "디코딩된 토큰을 보낸 사람의 증거로 여기지 마세요.",
+    "header": "헤더",
+    "payload": "페이로드",
+    "signature": "서명",
+    "empty": "(비어 있음)",
+    "time.iat": "발급 시각",
+    "time.nbf": "유효 시작 시각",
+    "time.exp": "만료 시각",
+    "error.empty": "디코딩할 토큰을 붙여넣으세요.",
+    "error.parts": "JWT는 점으로 구분된 세 부분으로 이루어져 있습니다. 이 텍스트는 그렇지 않습니다.",
+    "error.notObject.header": "헤더가 JSON 객체가 아닙니다.",
+    "error.notObject.payload": "페이로드가 JSON 객체가 아닙니다.",
+    "error.decode.header": "헤더를 디코딩할 수 없습니다. 토큰이 완전한지 확인하세요.",
+    "error.decode.payload": "페이로드를 디코딩할 수 없습니다. 토큰이 완전한지 확인하세요.",
+    "privacy": "디코딩은 브라우저에서 이루어집니다. 토큰은 어디로도 전송되지 않습니다."
+  }
+}

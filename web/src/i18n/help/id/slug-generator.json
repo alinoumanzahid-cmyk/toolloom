@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Ketik atau tempel judul Anda.",
+    "Pilih tanda hubung atau garis bawah, lalu atur opsi yang Anda mau.",
+    "Jika mau, atur panjang maksimal slug.",
+    "Tekan Salin untuk memakai slug."
+  ],
+  "benefits": [
+    "Menghapus aksen, simbol, dan spasi berlebih.",
+    "Batas panjang opsional yang memotong di batas kata utuh.",
+    "Penghapusan kata kecil opsional seperti the, a, dan of.",
+    "Gratis dan privat."
+  ],
+  "examples": [
+    "How to Make the Perfect Cup of Coffee menjadi how-to-make-the-perfect-cup-of-coffee.",
+    "Café Münster & Co. menjadi cafe-munster-and-co.",
+    "Dengan kata kecil dihapus, The Art of War menjadi art-war."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu slug?",
+      "a": "Slug adalah bagian alamat web yang menamai sebuah halaman, seperti how-to-make-coffee pada example.com/how-to-make-coffee."
+    },
+    {
+      "q": "Sebaiknya pakai tanda hubung atau garis bawah?",
+      "a": "Tanda hubung adalah pilihan yang umum, dan mesin pencari menganggapnya sebagai pemisah kata."
+    },
+    {
+      "q": "Seberapa panjang slug yang baik?",
+      "a": "Pendek dan jelas paling baik. Cukup beberapa kata, dan di bawah sekitar 60 karakter, membantu pembaca dan terlihat rapi di hasil pencarian."
+    },
+    {
+      "q": "Bagaimana dengan huruf non-Latin?",
+      "a": "Huruf dari alfabet seperti Arab, Mandarin, atau Sirilik tidak dikonversi, jadi judul yang hanya ditulis dengan aksara itu menghasilkan slug kosong. Dalam kasus itu, tulis slug pendek dengan huruf Latin secara manual."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "モールス信号変換ツール",
+    "morse.direction": "変換の方向",
+    "morse.textToMorse": "テキストからモールス信号へ",
+    "morse.morseToText": "モールス信号からテキストへ",
+    "morse.yourText": "テキスト",
+    "morse.yourMorse": "モールス信号",
+    "morse.separate": "文字はスペースで、単語は/またはスペース2つで区切ってください。",
+    "morse.skipped": "モールス信号にない文字のため、スキップしました：{chars}",
+    "morse.result": "結果",
+    "morse.speedBefore": "再生速度：1分あたり",
+    "morse.speedAfter": "語",
+    "morse.speed": "速度",
+    "morse.stop": "停止",
+    "morse.play": "音を再生",
+    "common.clear": "クリア"
+  }
+}

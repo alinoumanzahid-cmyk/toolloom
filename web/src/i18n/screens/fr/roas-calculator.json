@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "Les dépenses publicitaires doivent être supérieures à zéro.",
+    "error.revenue": "Le chiffre d'affaires ne peut pas être négatif.",
+    "error.margin": "La marge bénéficiaire doit être supérieure à 0 et ne pas dépasser 100.",
+    "yourAds": "Vos publicités",
+    "adSpend": "Dépenses publicitaires",
+    "revenue": "Chiffre d'affaires des publicités",
+    "margin": "Marge bénéficiaire avant publicité (%)",
+    "optional": "facultatif",
+    "yourResults": "Vos résultats",
+    "roas": "ROAS",
+    "return": "Retour",
+    "acos": "ACOS",
+    "breakEven": "ROAS d'équilibre",
+    "profit": "Bénéfice après dépenses publicitaires",
+    "empty": "Saisissez vos dépenses publicitaires et votre chiffre d'affaires."
+  }
+}

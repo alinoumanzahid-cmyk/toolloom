@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "آپ کے نتائج",
+    "empty": "نتائج دیکھنے کے لیے فارم میں نشان زد خانے بھریں۔",
+    "na": "دستیاب نہیں",
+    "error.number": "{label}: عدد درج کریں۔",
+    "error.negative": "{label} منفی نہیں ہو سکتا۔",
+    "error.max": "{label} {max} سے زیادہ نہیں ہو سکتا۔",
+    "group.business": "آپ کا کاروبار",
+    "field.fixed": "مقررہ اخراجات (کرایہ، سافٹ ویئر، تنخواہیں)",
+    "field.fixed.hint": "اسی مدت کے لیے",
+    "field.price": "فی یونٹ فروخت کی قیمت",
+    "field.variable": "فی یونٹ متغیر لاگت",
+    "field.variable.hint": "مواد، شپنگ، فیسیں",
+    "field.target": "مطلوبہ منافع",
+    "field.target.hint": "اختیاری، اسی مدت کے لیے",
+    "error.impossible": "فروخت کی قیمت فی یونٹ متغیر لاگت سے زیادہ ہونی چاہیے، ورنہ بریک ایون ممکن نہیں۔",
+    "row.unitsGoal": "منافع کا ہدف پورا کرنے کے لیے یونٹس",
+    "row.units": "بریک ایون یونٹس",
+    "row.revenue": "درکار فروخت",
+    "row.contribution": "فی یونٹ حصہ",
+    "row.contributionPct": "کنٹری بیوشن مارجن"
+  }
+}

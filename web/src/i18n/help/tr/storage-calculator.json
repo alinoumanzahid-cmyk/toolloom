@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Dönüştürmek için bir boyut girin ve elinizdeki birimi ve istediğiniz birimi seçin.",
+    "Depolamayı planlamak için diskin, telefonun veya kartın kapasitesini girin.",
+    "Tek bir dosyanın tipik boyutunu girin; örneğin bir fotoğraf için 5 MB.",
+    "Kaç dosya sığdığını okuyun."
+  ],
+  "benefits": [
+    "Hem ondalık birimleri (disk üreticilerinin kullandığı GB) hem ikili birimleri (birçok işletim sisteminin kullandığı GiB) destekler.",
+    "512 GB’lık bir diskin bazı bilgisayarlarda neden yaklaşık 477 GiB göründüğünü açıklar.",
+    "Kart veya disk almadan önce kaç fotoğraf, şarkı veya video sığacağını hesaplar.",
+    "Gizli ve anında: hiçbir şey tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "512 GB, 476,837 GiB’dir; yeni bir diskin neden reklamdakinden küçük göründüğü budur.",
+    "64 GB’lık bir kart, her biri 5 MB olan 12.800 fotoğraf alır."
+  ],
+  "faq": [
+    {
+      "q": "GB ile GiB arasındaki fark nedir?",
+      "a": "Bir gigabayt (GB) 1.000.000.000 bayttır. Bir gibibayt (GiB) 1.073.741.824 bayttır. Disk üreticileri GB kullanır, bazı işletim sistemleri ise GiB gösterip GB diye etiketler; bu yüzden disk daha küçük görünür."
+    },
+    {
+      "q": "Yeni diskim neden reklamdakinden az alan gösteriyor?",
+      "a": "Üretici 1 GB’ı 1.000.000.000 bayt sayar, bilgisayarınız ise 1.024’lük adımlarla sayabilir. Reklamı yapılan 512 GB, yaklaşık 477 GiB olarak görünür. Biçimlendirme biraz daha yer kullanır."
+    },
+    {
+      "q": "64 GB’lık karta kaç fotoğraf sığar?",
+      "a": "Fotoğraf boyutuna bağlıdır. Her biri 5 MB ise 64 GB’lık bir kart yaklaşık 12.800 fotoğraf alır. Kendi dosya boyutunuzu denemek için ikinci hesap makinesini kullanın."
+    },
+    {
+      "q": "1 KB 1.000 bayt mı, 1.024 bayt mı?",
+      "a": "İkisi de kullanılır. Kesin olarak KB 1.000 bayt, KiB 1.024 bayt demektir. Bu hesap makinesi ikisinden birini seçmenize izin verir."
+    },
+    {
+      "q": "Dosya sayısı sistem için yer ayırıyor mu?",
+      "a": "Hayır. Girdiğiniz kapasitenin tamamını kullanır. Sistem ve ileride kullanım için biraz boş yer bırakın."
+    },
+    {
+      "q": "Verilerim saklanıyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

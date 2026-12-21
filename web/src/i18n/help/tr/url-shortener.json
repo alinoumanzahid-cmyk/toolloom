@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Uzun web adresini yapıştırın.",
+    "Bağlantıyı Kısalt’a basın.",
+    "Kısa bağlantıyı kopyalayın.",
+    "Mesajda, e-postada veya gönderide paylaşın."
+  ],
+  "benefits": [
+    "Kısa bağlantıları paylaşmak ve yazmak daha kolaydır.",
+    "Hesap gerekmez.",
+    "Bağlantılar kontrol edilir; kötüye kullanım bildirilebilir ve kapatılabilir.",
+    "Kısa bağlantıların süresi dolmaz."
+  ],
+  "examples": [
+    "Uzun bir ürün sayfası bağlantısını kısa mesaj için kısaltın.",
+    "Bir belge bağlantısını basılı bir broşür için kısaltın."
+  ],
+  "faq": [
+    {
+      "q": "Ücretsiz mi?",
+      "a": "Evet. Kayıt yok, ücret yok."
+    },
+    {
+      "q": "Kısa bağlantıların süresi dolar mı?",
+      "a": "Hayır. Kısa bağlantı, bildirilip kapatılmadığı sürece çalışmaya devam eder."
+    },
+    {
+      "q": "Kısa bağlantının gittiği yeri değiştirebilir miyim?",
+      "a": "Hayır. Oluşturulduktan sonra kısa bağlantı her zaman aynı adrese gider. Farklı bir hedef gerekiyorsa yeni bir tane oluşturun."
+    },
+    {
+      "q": "Hangi bağlantılara izin verilmez?",
+      "a": "http veya https olmayan bağlantılar, kullanıcı adı veya parola içeren bağlantılar, IP adreslerine veya özel adreslere giden bağlantılar, zaten kısaltılmış bağlantılar ve bu web sitesine giden bağlantılar."
+    },
+    {
+      "q": "Bağlantıma kimin tıkladığını izliyor musunuz?",
+      "a": "Hayır. Tıklamaları saymıyor veya kaydetmiyoruz."
+    },
+    {
+      "q": "Kötü bir bağlantıyı nasıl bildiririm?",
+      "a": "Bu sayfadaki Bağlantı bildir formunu kullanın. Üç farklı kişi tarafından bildirilen bağlantı kapatılır."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Geben Sie Ihre Einträge ein oder fügen Sie sie ein, einen pro Zeile.",
+    "Drücken Sie auf Rad drehen und warten Sie, bis es stehen bleibt.",
+    "Der Gewinner erscheint unter dem Rad.",
+    "Drücken Sie auf Aus der Liste entfernen, um den Gewinner herauszunehmen, und drehen Sie erneut, um eine zweite Person zu ziehen."
+  ],
+  "benefits": [
+    "Der Gewinner wird mit dem sicheren Zufallsgenerator Ihres Browsers bestimmt, sodass jeder Eintrag die gleiche Chance hat.",
+    "Geeignet für Namen, Preise, Aufgaben, Ideen fürs Mittagessen und alles andere.",
+    "Bis zu 100 Einträge, und es funktioniert auch auf Smartphones.",
+    "Ihre Liste wird nie gespeichert oder irgendwohin gesendet."
+  ],
+  "examples": [
+    "Fügen Sie eine Klassenliste ein und drehen Sie, wer als Nächstes antwortet.",
+    "Drehen Sie zwischen Pizza, Sushi und Tacos, um das Abendessen zu entscheiden.",
+    "Ziehen Sie einen Gewinner bei einem Gewinnspiel, entfernen Sie ihn und drehen Sie erneut für den zweiten und dritten Preis."
+  ],
+  "faq": [
+    {
+      "q": "Ist das Rad wirklich zufällig?",
+      "a": "Ja. Das Ergebnis wird zuerst mit dem sicheren Zufallsgenerator Ihres Browsers ohne Verzerrung bestimmt, und das Rad wird dann so gedreht, dass es darauf landet."
+    },
+    {
+      "q": "Wie viele Einträge kann ich hinzufügen?",
+      "a": "Bis zu 100. Alles nach den ersten 100 Zeilen wird ignoriert."
+    },
+    {
+      "q": "Kann ich manche Einträge wahrscheinlicher machen?",
+      "a": "Nicht direkt, da jeder Eintrag die gleiche Chance hat. Um einen zu gewichten, geben Sie ihn mehrfach ein."
+    },
+    {
+      "q": "Kann ich mehrere Gewinner ziehen?",
+      "a": "Ja. Drücken Sie nach jedem Dreh auf Aus der Liste entfernen und drehen Sie erneut."
+    },
+    {
+      "q": "Wird meine Liste gespeichert?",
+      "a": "Nein. Sie existiert nur auf dieser Seite und verschwindet, wenn Sie sie schließen oder neu laden."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Fügen Sie Ihr JSON, ein Array von Objekten, in das erste Feld ein.",
+    "Wählen Sie das gewünschte Trennzeichen.",
+    "Kopieren Sie das CSV oder laden Sie es als .csv-Datei herunter, die sich in Excel öffnen lässt."
+  ],
+  "benefits": [
+    "Bildet die Spalten aus jedem gefundenen Schlüssel, sodass keine Daten verloren gehen.",
+    "Setzt Werte mit Kommas, Anführungszeichen oder Zeilenumbrüchen in Anführungszeichen.",
+    "Die heruntergeladene Datei öffnet sich in Excel korrekt, auch mit Umlauten und Akzenten.",
+    "Ihre Daten verlassen Ihr Gerät nie."
+  ],
+  "examples": [
+    "[{\"a\":1},{\"a\":2}] wird zu einer Kopfzeile a, gefolgt von 1 und 2.",
+    "Objekte mit unterschiedlichen Schlüsseln bekommen für jeden Schlüssel eine Spalte, Lücken bleiben leer.",
+    "Verschachtelte Objekte und Listen werden als JSON-Text in die Zelle geschrieben."
+  ],
+  "faq": [
+    {
+      "q": "Welches JSON kann ich umwandeln?",
+      "a": "Ein Array von Objekten, die übliche Form von API-Daten, oder ein Array von Arrays. Ein einzelnes Objekt wird als eine Zeile behandelt."
+    },
+    {
+      "q": "Was passiert mit verschachtelten Daten?",
+      "a": "Listen und Objekte innerhalb eines Wertes werden als JSON-Text in diese Zelle geschrieben, da eine Tabellenzelle nur einen Wert enthält."
+    },
+    {
+      "q": "Warum beginnt der Download mit einem versteckten Zeichen?",
+      "a": "Es ist eine Byte-Order-Mark, die Excel mitteilt, dass die Datei UTF-8 ist, damit Umlaute und andere Sprachen richtig angezeigt werden."
+    },
+    {
+      "q": "Kann ich das Trennzeichen ändern?",
+      "a": "Ja. Wählen Sie Komma, Semikolon, Tabulator oder senkrechten Strich. Einige Regionen nutzen für Tabellen Semikolons."
+    }
+  ]
+}

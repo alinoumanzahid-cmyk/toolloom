@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "計算結果",
+    "empty": "フォームの必須項目を入力すると、結果が表示されます。",
+    "na": "該当なし",
+    "error.number": "{label}：数値を入力してください。",
+    "error.negative": "{label}はマイナスにできません。",
+    "error.max": "{label}は{max}以下にしてください。",
+    "note": "料率は、2026年12月にEtsyが公表していた米国の出品者向けの料率です。国によって異なり、時期によっても変わるため、Etsyの手数料のページを確認して各項目を編集してください。1回の販売につき出品手数料を1回分で計算します。",
+    "group.sale": "販売内容",
+    "group.rates": "Etsyの手数料率",
+    "field.price": "商品価格",
+    "field.shipCharged": "購入者に請求する送料",
+    "field.shipCost": "あなたが支払う送料",
+    "field.itemCost": "商品の原価（材料費、制作費）",
+    "field.listingFee": "出品手数料",
+    "field.txnPct": "取引手数料（%）",
+    "field.procPct": "決済手数料（%）",
+    "field.procFixed": "決済手数料の固定額",
+    "field.offsitePct": "オフサイト広告手数料（%）",
+    "field.offsitePct.hint": "利用しない場合は0。Etsyでは12または15",
+    "field.offsiteCap": "1注文あたりのオフサイト広告手数料の上限",
+    "row.revenue": "購入者からの支払額",
+    "row.listing": "出品手数料",
+    "row.transaction": "取引手数料",
+    "row.processing": "決済手数料",
+    "row.offsite": "オフサイト広告手数料",
+    "row.fees": "Etsy手数料の合計",
+    "row.profit": "利益",
+    "row.margin": "利益率"
+  }
+}

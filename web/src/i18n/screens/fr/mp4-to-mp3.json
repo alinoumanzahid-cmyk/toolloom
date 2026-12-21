@@ -1,0 +1,12 @@
+{
+  "strings": {
+    "ariaLabel": "Convertisseur MP4 vers MP3",
+    "quality": "Qualité MP3",
+    "q128": "Standard, 128 kbps (le plus léger)",
+    "q192": "Bonne, 192 kbps",
+    "q256": "Élevée, 256 kbps",
+    "q320": "Maximale, 320 kbps (le plus lourd)",
+    "extract": "Extraire le MP3",
+    "privacy": "Votre vidéo reste sur votre appareil. Cet outil télécharge environ 30 MB la première fois. Il utilise FFmpeg (voir Open source)."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Vos résultats",
+    "empty": "Remplissez les champs indiqués dans le formulaire pour voir vos résultats.",
+    "na": "n/d",
+    "error.number": "{label} : saisissez un nombre.",
+    "error.negative": "{label} ne peut pas être négatif.",
+    "error.max": "{label} ne peut pas dépasser {max}.",
+    "note": "Le taux de carte est le taux en ligne américain de Shopify avec l'offre Basic (2,9% + 0,30), tel que publié en décembre 2026. Votre taux dépend de votre offre et de votre pays : consultez les paramètres de votre boutique Shopify et modifiez les champs. Utilisez le champ tiers si vous employez aussi un prestataire de paiement autre que Shopify Payments.",
+    "group.order": "Une commande",
+    "group.costs": "Coûts Shopify",
+    "field.price": "Prix du produit",
+    "field.discountPct": "Remise (%)",
+    "field.shipCharged": "Livraison que vous facturez",
+    "field.shipCost": "Livraison que vous payez",
+    "field.itemCost": "Coût du produit",
+    "field.packaging": "Emballage",
+    "field.adCost": "Coût de publicité par commande",
+    "field.payPct": "Taux de carte (%)",
+    "field.payFixed": "Frais fixes de carte par commande",
+    "field.thirdPartyPct": "Frais de passerelle tierce (%)",
+    "field.planMonthly": "Prix mensuel de l'offre",
+    "field.ordersPerMonth": "Commandes par mois",
+    "row.revenue": "Le client paie",
+    "row.processing": "Traitement des cartes",
+    "row.thirdParty": "Frais tiers",
+    "row.plan": "Coût de l'offre par commande",
+    "row.profit": "Bénéfice par commande",
+    "row.margin": "Marge bénéficiaire",
+    "row.monthly": "Bénéfice par mois"
+  }
+}

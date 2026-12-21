@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci i costi fissi del periodo.",
+    "Inserisci il prezzo di vendita e il costo variabile per unità.",
+    "Se vuoi, inserisci il profitto desiderato.",
+    "Leggi le unità e le vendite che ti servono."
+  ],
+  "benefits": [
+    "Unità e vendite di pareggio in un solo passaggio.",
+    "Obiettivo di profitto facoltativo.",
+    "Mostra il contributo per unità e il margine.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "5.000 di costi fissi, prezzo 50, costo variabile 30: servono 250 unità per andare in pareggio.",
+    "Aggiungi un obiettivo di profitto di 2.000 per vedere le unità necessarie."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa sono costi fissi e variabili?",
+      "a": "I costi fissi restano uguali qualunque sia la quantità venduta, come l'affitto. I costi variabili crescono con ogni unità, come materiali e spedizione."
+    },
+    {
+      "q": "Che cos'è il contributo per unità?",
+      "a": "Il prezzo di vendita meno il costo variabile. Ogni vendita contribuisce con quella cifra a coprire i costi fissi."
+    },
+    {
+      "q": "Perché arrotonda per eccesso?",
+      "a": "Non puoi vendere una parte di unità, quindi il risultato è il primo numero intero di unità pari o superiore al punto di pareggio."
+    },
+    {
+      "q": "E se il prezzo è inferiore al costo variabile?",
+      "a": "Ogni vendita è in perdita, quindi non andrai mai in pareggio. Lo strumento ti suggerisce di alzare il prezzo o ridurre i costi."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

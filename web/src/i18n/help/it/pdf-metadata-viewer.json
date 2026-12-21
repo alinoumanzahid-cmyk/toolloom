@@ -1,0 +1,43 @@
+{
+  "howTo": [
+    "Aggiungi il tuo PDF.",
+    "Leggi titolo, autore, date e altre proprietà.",
+    "Controllali prima di condividere il file."
+  ],
+  "benefits": [
+    "Mostra che cosa rivela il file su di te prima che tu lo invii.",
+    "Include le date di creazione e modifica in UTC.",
+    "Mostra numero di pagine, versione del PDF e dimensione della prima pagina.",
+    "Privato: il tuo PDF non lascia mai il tuo dispositivo."
+  ],
+  "examples": [
+    "Controlla se un contratto ha ancora il tuo nome come autore prima di mandarlo per email.",
+    "Scopri quale programma ha prodotto un PDF e quando è stato modificato l'ultima volta."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa sono i metadati di un PDF?",
+      "a": "Sono informazioni salvate nel PDF oltre alle pagine: titolo, autore, oggetto, parole chiave, il programma che lo ha creato e le date."
+    },
+    {
+      "q": "Perché è importante?",
+      "a": "Possono mostrare il tuo nome, la tua azienda o il software che hai usato. Controllali prima di condividere un file pubblicamente."
+    },
+    {
+      "q": "Perché alcuni campi indicano Non impostato?",
+      "a": "Il programma che ha creato il PDF non ha salvato alcun valore per quel campo."
+    },
+    {
+      "q": "Mostra ogni dettaglio nascosto?",
+      "a": "Mostra le proprietà standard del documento. Alcuni programmi aggiungono altri dettagli in altre posizioni, che questo strumento non legge."
+    },
+    {
+      "q": "Posso modificare i metadati qui?",
+      "a": "Non ancora. Questo strumento li mostra soltanto."
+    },
+    {
+      "q": "Il mio PDF viene caricato?",
+      "a": "No. Viene letto nel tuo browser e non viene mai inviato a un server."
+    }
+  ]
+}

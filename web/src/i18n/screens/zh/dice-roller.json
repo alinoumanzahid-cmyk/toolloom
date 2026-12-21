@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "骰子和抛硬币",
+    "rollTitle": "掷骰子",
+    "diceLabel": "骰子（例如 d20、2d6 或 3d8+2）",
+    "quickAria": "快捷骰子",
+    "error.notation": "请这样写骰子：d20、2d6 或 3d8+2。",
+    "error.count": "一次可掷 1 到 {max} 个骰子。",
+    "error.sides": "骰子的面数需在 2 到 {max} 之间。",
+    "roll": "掷骰子",
+    "flipTitle": "抛硬币",
+    "coinsLabel": "硬币数量（1 到 {max}）",
+    "flip": "抛",
+    "heads": "正面",
+    "tails": "反面",
+    "coinSummary": "{heads} 个正面，{tails} 个反面",
+    "history.coins.other": "{n} 枚硬币",
+    "recentTitle": "最近的结果",
+    "footnote": "每次投掷都使用浏览器的安全随机数，所以每一面出现的概率相同。"
+  }
+}

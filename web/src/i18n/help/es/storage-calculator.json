@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Para convertir, ingresa un tamaño y elige la unidad que tienes y la que quieres.",
+    "Para planificar el almacenamiento, ingresa la capacidad del disco, teléfono o tarjeta.",
+    "Ingresa el tamaño típico de un archivo, como 5 MB para una foto.",
+    "Lee cuántos archivos caben."
+  ],
+  "benefits": [
+    "Maneja tanto las unidades decimales (GB, que usan los fabricantes de discos) como las binarias (GiB, que usan muchos sistemas operativos).",
+    "Explica por qué un disco de 512 GB aparece como unos 477 GiB en algunas computadoras.",
+    "Calcula cuántas fotos, canciones o videos caben antes de comprar una tarjeta o un disco.",
+    "Privado e instantáneo: nada sale de tu navegador."
+  ],
+  "examples": [
+    "512 GB son 476.837 GiB, por eso un disco nuevo se ve más pequeño de lo anunciado.",
+    "Una tarjeta de 64 GB guarda 12 800 fotos de 5 MB cada una."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre GB y GiB?",
+      "a": "Un gigabyte (GB) son 1 000 000 000 de bytes. Un gibibyte (GiB) son 1 073 741 824 bytes. Los fabricantes de discos usan GB, mientras que algunos sistemas operativos muestran GiB pero lo rotulan como GB, y por eso el disco parece más pequeño."
+    },
+    {
+      "q": "¿Por qué mi disco nuevo muestra menos espacio del anunciado?",
+      "a": "El fabricante cuenta 1 GB como 1 000 000 000 de bytes, mientras que tu computadora puede contar en pasos de 1024. Un disco anunciado de 512 GB aparece como unos 477 GiB. El formateo usa un poco más."
+    },
+    {
+      "q": "¿Cuántas fotos caben en una tarjeta de 64 GB?",
+      "a": "Depende del tamaño de la foto. Con 5 MB cada una, una tarjeta de 64 GB guarda unas 12 800 fotos. Usa la segunda calculadora para probar con el tamaño de tus archivos."
+    },
+    {
+      "q": "¿1 KB son 1000 o 1024 bytes?",
+      "a": "Se usan ambos. En sentido estricto, KB significa 1000 bytes y KiB significa 1024 bytes. Esta calculadora te deja elegir cualquiera."
+    },
+    {
+      "q": "¿El número de archivos incluye espacio para el sistema?",
+      "a": "No. Usa toda la capacidad que ingreses. Deja algo de espacio libre para el sistema y para el futuro."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

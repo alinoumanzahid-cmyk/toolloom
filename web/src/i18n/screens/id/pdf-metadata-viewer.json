@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "Penampil metadata PDF",
+    "row.title": "Judul",
+    "row.author": "Penulis",
+    "row.subject": "Subjek",
+    "row.keywords": "Kata kunci",
+    "row.creator": "Dibuat dengan",
+    "row.producer": "Pembuat PDF",
+    "row.created": "Dibuat",
+    "row.modified": "Terakhir diubah",
+    "row.pages": "Halaman",
+    "row.version": "Versi PDF",
+    "row.pageSize": "Ukuran halaman pertama",
+    "notSet": "Tidak diatur",
+    "unknown": "Tidak diketahui",
+    "note": "Menampilkan properti dokumen standar yang tersimpan di PDF. Tanggal ditampilkan dalam UTC.",
+    "chooseAnother": "Pilih PDF lain"
+  }
+}

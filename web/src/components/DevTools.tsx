@@ -189,24 +189,28 @@ export function UrlTool() {
 }
 
 export function HtmlFormatter() {
+  const { s } = useScreen();
+  const t = useBoxText();
   const [text, setText] = useState('');
   const [indent, setIndent] = useState<2 | 4 | 'tab'>(2);
   return (
-    <Box label="HTML formatter" text={text} setText={setText} code out={text.trim() ? formatHtml(text, indent) : ''} placeholder="Paste HTML here…"
-      options={<div className="controls"><label className="field"><span>Indent</span>
+    <Box t={t} label={s('htmlFormatter.label')} text={text} setText={setText} code out={text.trim() ? formatHtml(text, indent) : ''} placeholder={s('htmlFormatter.placeholder')}
+      options={<div className="controls"><label className="field"><span>{s('indent')}</span>
         <select value={String(indent)} onChange={(e) => setIndent(e.target.value === 'tab' ? 'tab' : (Number(e.target.value) as 2 | 4))}>
-          <option value="2">2 spaces</option><option value="4">4 spaces</option><option value="tab">Tab</option>
+          <option value="2">{s('indent.2')}</option><option value="4">{s('indent.4')}</option><option value="tab">{s('indent.tab')}</option>
         </select></label></div>} />
   );
 }
 
 export function CssMinifier() {
+  const { s } = useScreen();
+  const t = useBoxText();
   const [text, setText] = useState('');
   const r = minifyCss(text);
   const saved = r.before - r.after;
   return (
-    <Box label="CSS minifier" text={text} setText={setText} code out={text.trim() ? r.text : ''} placeholder="Paste CSS here…"
-      note={text.trim() ? <p data-testid="css-saved">{formatBytes(r.before)} → {formatBytes(r.after)}. Saved {formatBytes(Math.max(0, saved))} ({r.before ? Math.round((Math.max(0, saved) / r.before) * 100) : 0}%).</p> : undefined} />
+    <Box t={t} label={s('cssMinifier.label')} text={text} setText={setText} code out={text.trim() ? r.text : ''} placeholder={s('cssMinifier.placeholder')}
+      note={text.trim() ? <p data-testid="css-saved">{s('saved', { before: formatBytes(r.before), after: formatBytes(r.after), saved: formatBytes(Math.max(0, saved)), percent: r.before ? Math.round((Math.max(0, saved) / r.before) * 100) : 0 })}</p> : undefined} />
   );
 }
 
@@ -275,6 +279,7 @@ export function RandomNumberGenerator() {
 }
 
 export function JsMinifier() {
+  const { s } = useScreen();
   const [text, setText] = useState('');
   const [rename, setRename] = useState(true);
   const [module, setModule] = useState(false);
@@ -288,23 +293,23 @@ export function JsMinifier() {
     try { setRes(await minifyJs(text, { rename, module })); } finally { setBusy(false); }
   };
   return (
-    <section className="tool-box" aria-label="JavaScript minifier">
-      <label htmlFor="js-in" className="visually-hidden">Your JavaScript</label>
-      <textarea id="js-in" className="wc-text code" rows={10} placeholder="Paste JavaScript here…" value={text} onChange={(e) => { setText(e.target.value); setRes(null); }} spellCheck={false} />
-      <fieldset className="checks"><legend>Options</legend>
-        <Check label="Shorten variable and function names inside functions" checked={rename} onChange={(v) => { setRename(v); setRes(null); }} />
-        <Check label="My code is an ES module (also shortens top-level names)" checked={module} onChange={(v) => { setModule(v); setRes(null); }} />
+    <section className="tool-box" aria-label={s('jsMinifier.label')}>
+      <label htmlFor="js-in" className="visually-hidden">{s('jsMinifier.yourJs')}</label>
+      <textarea id="js-in" className="wc-text code" rows={10} placeholder={s('jsMinifier.placeholder')} value={text} onChange={(e) => { setText(e.target.value); setRes(null); }} spellCheck={false} />
+      <fieldset className="checks"><legend>{s('options')}</legend>
+        <Check label={s('jsMinifier.rename')} checked={rename} onChange={(v) => { setRename(v); setRes(null); }} />
+        <Check label={s('jsMinifier.module')} checked={module} onChange={(v) => { setModule(v); setRes(null); }} />
       </fieldset>
-      <div className="actions"><button type="button" className="btn btn-primary" onClick={run} disabled={busy || !text.trim()}>{busy ? 'Minifying…' : 'Minify'}</button></div>
+      <div className="actions"><button type="button" className="btn btn-primary" onClick={run} disabled={busy || !text.trim()}>{busy ? s('jsMinifier.minifying') : s('jsMinifier.minify')}</button></div>
       <div role="status" aria-live="polite" data-testid="js-note">
-        {res && !res.ok && <p className="error">{res.line ? `Line ${res.line}${res.column ? `, column ${res.column}` : ''}: ` : ''}{res.message}</p>}
-        {res && res.ok && <p data-testid="js-saved">{formatBytes(res.before)} → {formatBytes(res.after)}. Saved {formatBytes(Math.max(0, res.before - res.after))} ({res.before ? Math.round((Math.max(0, res.before - res.after) / res.before) * 100) : 0}%).</p>}
+        {res && !res.ok && <p className="error">{res.line ? (res.column ? s('jsMinifier.lineColumn', { line: res.line, column: res.column }) : s('jsMinifier.line', { line: res.line })) : ''}{res.message}</p>}
+        {res && res.ok && <p data-testid="js-saved">{s('saved', { before: formatBytes(res.before), after: formatBytes(res.after), saved: formatBytes(Math.max(0, res.before - res.after)), percent: res.before ? Math.round((Math.max(0, res.before - res.after) / res.before) * 100) : 0 })}</p>}
       </div>
-      <label htmlFor="js-out" className="visually-hidden">Result</label>
-      <textarea id="js-out" className="wc-text code" rows={8} readOnly placeholder="The minified code appears here." value={out} data-testid="dv-out" spellCheck={false} />
+      <label htmlFor="js-out" className="visually-hidden">{s('result')}</label>
+      <textarea id="js-out" className="wc-text code" rows={8} readOnly placeholder={s('jsMinifier.outPlaceholder')} value={out} data-testid="dv-out" spellCheck={false} />
       <div className="actions">
-        <button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? 'Copied' : 'Copy'}</button>
-        <button type="button" className="btn" onClick={() => { setText(''); setRes(null); }} disabled={!text}>Clear</button>
+        <button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? s('common.copied') : s('common.copy')}</button>
+        <button type="button" className="btn" onClick={() => { setText(''); setRes(null); }} disabled={!text}>{s('common.clear')}</button>
       </div>
     </section>
   );

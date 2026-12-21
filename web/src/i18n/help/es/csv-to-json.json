@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pega tu CSV en el primer cuadro.",
+    "Deja el separador en automático, o elige coma, punto y coma, tabulador o barra vertical.",
+    "Elige si la primera fila contiene los nombres de las columnas y si los números deben convertirse en números JSON reales.",
+    "Copia el JSON o descárgalo como archivo."
+  ],
+  "benefits": [
+    "Sigue el estándar CSV para las comillas y los saltos de línea dentro de los valores.",
+    "Detecta separadores de coma, punto y coma, tabulador y barra vertical.",
+    "Opcionalmente convierte números, true/false y celdas vacías en valores JSON.",
+    "Tus datos nunca se suben."
+  ],
+  "examples": [
+    "name,age en una fila y Ada,36 en la siguiente se convierte en [{\"name\":\"Ada\",\"age\":36}].",
+    "Un valor como \"New York, NY\" entre comillas se mantiene como un solo valor.",
+    "Con la primera fila desactivada, cada fila se convierte en una lista."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se manejan las comillas?",
+      "a": "Un valor entre comillas dobles puede contener comas y saltos de línea, y dos comillas seguidas representan una. Esto sigue el estándar CSV común."
+    },
+    {
+      "q": "¿Qué pasa con las celdas vacías?",
+      "a": "Con la conversión de valores activada se vuelven null. Con ella desactivada se quedan como texto vacío."
+    },
+    {
+      "q": "¿Por qué algunos de mis números se quedan como texto?",
+      "a": "Valores como 007 o 1e5 se mantienen como texto a propósito, porque convertirlos en números los cambiaría. Solo se convierten los números simples."
+    },
+    {
+      "q": "¿Y si dos columnas tienen el mismo nombre?",
+      "a": "A la segunda se le añade un guion bajo, para que no se pierdan datos."
+    }
+  ]
+}

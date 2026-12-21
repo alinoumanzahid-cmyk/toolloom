@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "ariaLabel": "PDF imzala",
+    "error.previewFailed": "Önizleme başarısız oldu.",
+    "error.pageNotShown": "Bu sayfa gösterilemedi.",
+    "error.signFailed": "İmza eklenemedi.",
+    "result.signed": "İmzalandı. İmzalı PDF indirilenlere kaydedildi.",
+    "pages.one": "{n} sayfa",
+    "pages.other": "{n} sayfa",
+    "step1": "1. İmzanızı oluşturun",
+    "typeGroup": "İmza türü",
+    "drawIt": "Çiz",
+    "typeIt": "Yaz",
+    "drawAria": "İmzanızı buraya çizin",
+    "yourName": "Adınız",
+    "yourSignature": "İmzanız:",
+    "yourSignatureAlt": "İmzanız",
+    "step2": "2. Sayfaya yerleştirin",
+    "page": "Sayfa",
+    "pageRange": "1 - {pages}",
+    "sizeLabel": "İmza boyutu (sayfa genişliğinin %{percent}’i)",
+    "rotated": "Bu sayfa döndürülmüş. Önce PDF Döndürücü ile dik hale getirin, sonra buraya dönün.",
+    "placeAria": "İmzanın gideceği yere tıklayın",
+    "hint.move": "Taşımak için tekrar tıklayın.",
+    "hint.place": "Sayfada imzanın gideceği yere tıklayın.",
+    "hint.make": "Önce imzanızı oluşturun.",
+    "working": "Çalışıyor…",
+    "signDownload": "İmzala ve indir",
+    "chooseAnother": "Başka bir PDF seç",
+    "disclaimer": "Bu işlem, PDF’e imzanızın bir resmini ekler. Sertifikalı bir dijital imza değildir."
+  }
+}

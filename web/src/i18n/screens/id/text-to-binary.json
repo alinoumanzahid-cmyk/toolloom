@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "Konverter teks ke biner",
+    "direction": "Arah",
+    "textToCode": "Teks ke kode",
+    "codeToText": "Kode ke teks",
+    "base": "Basis",
+    "baseBinary": "Biner",
+    "baseHex": "Heksadesimal",
+    "baseDecimal": "Desimal",
+    "baseOctal": "Oktal",
+    "yourText": "Teks Anda",
+    "yourCode": "Kode Anda",
+    "result": "Hasil",
+    "common.clear": "Bersihkan",
+    "error.multiple": "Tanpa spasi, panjangnya harus kelipatan {size} digit.",
+    "error.invalid": "\"{token}\" bukan {base} yang valid.",
+    "error.tooLarge": "\"{token}\" lebih besar dari satu byte (255).",
+    "error.notUtf8": "Byte tersebut bukan teks UTF-8 yang valid."
+  }
+}

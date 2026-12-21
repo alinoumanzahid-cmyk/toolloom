@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "PDF میٹا ڈیٹا ویور",
+    "row.title": "عنوان",
+    "row.author": "مصنف",
+    "row.subject": "موضوع",
+    "row.keywords": "کلیدی الفاظ",
+    "row.creator": "بنانے کا ٹول",
+    "row.producer": "PDF پروڈیوسر",
+    "row.created": "بنائی گئی",
+    "row.modified": "آخری ترمیم",
+    "row.pages": "صفحات",
+    "row.version": "PDF ورژن",
+    "row.pageSize": "پہلے صفحے کا سائز",
+    "notSet": "مقرر نہیں",
+    "unknown": "نامعلوم",
+    "note": "PDF میں محفوظ دستاویز کی معیاری خصوصیات دکھاتا ہے۔ تاریخیں UTC میں دکھائی گئی ہیں۔",
+    "chooseAnother": "دوسری PDF منتخب کریں"
+  }
+}

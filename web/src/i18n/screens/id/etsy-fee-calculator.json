@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Hasil Anda",
+    "empty": "Isi kolom yang ditandai pada formulir untuk melihat hasilnya.",
+    "na": "n/a",
+    "error.number": "{label}: masukkan angka.",
+    "error.negative": "{label} tidak boleh negatif.",
+    "error.max": "{label} tidak boleh lebih dari {max}.",
+    "note": "Tarif yang tercantum adalah tarif penjual AS yang dicantumkan Etsy pada Desember 2026. Tarif berbeda di tiap negara dan bisa berubah, jadi cek halaman biaya Etsy lalu ubah kolomnya. Perhitungan ini memakai satu biaya listing per penjualan.",
+    "group.sale": "Penjualan Anda",
+    "group.rates": "Tarif biaya Etsy",
+    "field.price": "Harga barang",
+    "field.shipCharged": "Ongkos kirim yang Anda tagihkan ke pembeli",
+    "field.shipCost": "Ongkos kirim yang Anda bayar",
+    "field.itemCost": "Biaya barang (bahan, pembuatan)",
+    "field.listingFee": "Biaya listing",
+    "field.txnPct": "Biaya transaksi (%)",
+    "field.procPct": "Pemrosesan pembayaran (%)",
+    "field.procFixed": "Biaya tetap pemrosesan pembayaran",
+    "field.offsitePct": "Biaya Offsite Ads (%)",
+    "field.offsitePct.hint": "0 jika tidak dipakai; Etsy memakai 12 atau 15",
+    "field.offsiteCap": "Batas biaya Offsite Ads per pesanan",
+    "row.revenue": "Pembeli membayar Anda",
+    "row.listing": "Biaya listing",
+    "row.transaction": "Biaya transaksi",
+    "row.processing": "Pemrosesan pembayaran",
+    "row.offsite": "Biaya Offsite Ads",
+    "row.fees": "Total biaya Etsy",
+    "row.profit": "Laba Anda",
+    "row.margin": "Margin laba"
+  }
+}

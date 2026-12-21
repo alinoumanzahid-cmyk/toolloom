@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "common.clear": "지우기",
+    "error.unreadable": "이 파일을 읽을 수 없습니다. 브라우저가 지원하지 않는 형식이나 코덱일 수 있습니다.",
+    "error.convert": "동영상을 변환할 수 없습니다.",
+    "error.or": " 또는 ",
+    "error.wrongType": "{exts} 파일을 선택하세요.",
+    "error.tooLarge": "파일이 {max} MB보다 큽니다. 더 작은 파일을 사용해 보세요.",
+    "error.length": "길이는 0보다 크고 최대 {max}초여야 합니다.",
+    "error.start": "시작 시간은 0 이상이어야 합니다.",
+    "status.progress": "진행률",
+    "status.working": "작업 중…",
+    "status.cancel": "취소",
+    "status.done": "완료되었습니다. {name}({size}) 파일이 다운로드 폴더에 저장되었습니다.",
+    "gif.label": "{kind}을(를) GIF로 변환",
+    "gif.start": "시작 시점 (초)",
+    "gif.length": "길이 (초, 최대 {max})",
+    "gif.width": "너비",
+    "gif.pixels": "{n}픽셀",
+    "gif.fps": "초당 프레임 수",
+    "gif.loop": "무한 반복",
+    "gif.note": "{frames}프레임, {width}×{height}.",
+    "gif.make": "GIF 만들기",
+    "gif.tip": "GIF는 금방 커집니다. 너비를 줄이고, 초당 프레임 수를 낮추고, 길이를 짧게 하면 파일이 작아집니다.",
+    "video.title": "{kind} 동영상을 여기로 끌어다 놓으세요",
+    "video.reading": "동영상을 읽는 중…",
+    "video.hint": "{kind} 파일, 최대 {limit} MB. 업로드되지 않습니다.",
+    "video.button": "{kind} 동영상 선택",
+    "video.label": "{kind} 동영상 선택"
+  }
+}

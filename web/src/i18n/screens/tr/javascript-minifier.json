@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "JavaScript küçültücü",
+    "jsMinifier.yourJs": "JavaScript kodunuz",
+    "jsMinifier.placeholder": "JavaScript’i buraya yapıştırın…",
+    "options": "Seçenekler",
+    "jsMinifier.rename": "Fonksiyonların içindeki değişken ve fonksiyon adlarını kısalt",
+    "jsMinifier.module": "Kodum bir ES modülü (üst düzey adları da kısaltır)",
+    "jsMinifier.minify": "Küçült",
+    "jsMinifier.minifying": "Küçültülüyor…",
+    "jsMinifier.lineColumn": "Satır {line}, sütun {column}: ",
+    "jsMinifier.line": "Satır {line}: ",
+    "result": "Sonuç",
+    "jsMinifier.outPlaceholder": "Küçültülmüş kod burada görünür.",
+    "saved": "{before} → {after}. {saved} kazanıldı (%{percent}).",
+    "common.copy": "Kopyala",
+    "common.copied": "Kopyalandı",
+    "common.clear": "Temizle"
+  }
+}

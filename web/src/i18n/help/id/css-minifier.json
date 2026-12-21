@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel CSS Anda ke dalam kotak.",
+    "Lihat CSS yang sudah diminify dan ukuran yang dihemat.",
+    "Pastikan tampilan halaman Anda masih benar.",
+    "Tekan Salin."
+  ],
+  "benefits": [
+    "Menghapus komentar dan spasi yang tidak perlu.",
+    "Menampilkan jumlah byte dan persentase yang dihemat.",
+    "String, url, dan spasi pada calc() tetap utuh.",
+    "Privat: kode Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Perkecil stylesheet sebelum dipasang di situs yang sudah live.",
+    "Kompres blok CSS kecil untuk email HTML."
+  ],
+  "faq": [
+    {
+      "q": "Apakah aman?",
+      "a": "Alat ini hanya menghapus komentar dan spasi yang diabaikan CSS. Tidak ada yang diganti namanya atau digabung. Spasi yang penting, seperti pada calc(1px + 2px) atau pada selector a b, tetap dipertahankan."
+    },
+    {
+      "q": "Apakah titik koma terakhir dihapus?",
+      "a": "Ya. Titik koma sebelum kurung kurawal penutup tidak diperlukan."
+    },
+    {
+      "q": "Apakah komentar penting tetap disimpan?",
+      "a": "Tidak. Semua komentar dihapus, termasuk komentar lisensi. Simpan salinan aslinya."
+    },
+    {
+      "q": "Berapa banyak yang bisa dihemat?",
+      "a": "Biasanya 20 sampai 40 persen untuk CSS yang ditulis manual, tergantung banyaknya spasi dan komentar."
+    },
+    {
+      "q": "Apakah kode saya diunggah?",
+      "a": "Tidak. Semuanya terjadi di browser Anda."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Geben Sie Ihren Titel ein oder fügen Sie ihn ein.",
+    "Wählen Sie Bindestrich oder Unterstrich und stellen Sie die gewünschten Optionen ein.",
+    "Legen Sie optional die maximale Länge des Slugs fest.",
+    "Drücken Sie auf Kopieren, um den Slug zu verwenden."
+  ],
+  "benefits": [
+    "Entfernt Akzente, Sonderzeichen und überflüssige Leerzeichen.",
+    "Optionale Längenbegrenzung, die an einem ganzen Wort abschneidet.",
+    "Optionales Entfernen kleiner Wörter wie the, a und of.",
+    "Kostenlos und privat."
+  ],
+  "examples": [
+    "How to Make the Perfect Cup of Coffee wird zu how-to-make-the-perfect-cup-of-coffee.",
+    "Café Münster & Co. wird zu cafe-munster-and-co.",
+    "Ohne kleine Wörter wird The Art of War zu art-war."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ein Slug?",
+      "a": "Der Teil einer Webadresse, der eine Seite benennt, zum Beispiel how-to-make-coffee in example.com/how-to-make-coffee."
+    },
+    {
+      "q": "Soll ich Bindestriche oder Unterstriche verwenden?",
+      "a": "Bindestriche sind die übliche Wahl, und Suchmaschinen behandeln sie als Worttrenner."
+    },
+    {
+      "q": "Wie lang sollte ein Slug sein?",
+      "a": "Kurz und klar ist am besten. Wenige Wörter und unter etwa 60 Zeichen helfen den Lesern und sehen in den Suchergebnissen ordentlich aus."
+    },
+    {
+      "q": "Was passiert mit nicht-lateinischen Buchstaben?",
+      "a": "Buchstaben aus Schriften wie Arabisch, Chinesisch oder Kyrillisch werden nicht umgewandelt, ein Titel nur in diesen Schriften ergibt daher einen leeren Slug. Schreiben Sie in diesem Fall von Hand einen kurzen Slug in lateinischen Buchstaben."
+    }
+  ]
+}

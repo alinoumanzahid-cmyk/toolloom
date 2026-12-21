@@ -1,0 +1,30 @@
+{
+  "strings": {
+    "convertTitle": "Depolama boyutlarını dönüştür",
+    "size": "Boyut",
+    "fromUnit": "Kaynak birim",
+    "toUnit": "Hedef birim",
+    "enterSize": "Sıfır veya daha büyük bir boyut girin.",
+    "fitTitle": "Kaç dosya sığar",
+    "capacity": "Disk veya kart kapasitesi",
+    "capacityUnit": "Kapasite birimi",
+    "fileSize": "Bir dosyanın boyutu",
+    "fileSizeUnit": "Dosya boyutu birimi",
+    "error.negative": "Kapasite negatif olamaz.",
+    "error.fileZero": "Dosya boyutu sıfırdan büyük olmalı.",
+    "enterBoth": "Kapasiteyi ve dosya boyutunu girin.",
+    "fileFits": "dosya sığar",
+    "filesFit": "dosya sığar",
+    "unit.B": "Bayt (B)",
+    "unit.KB": "Kilobayt (KB, 1.000 B)",
+    "unit.MB": "Megabayt (MB)",
+    "unit.GB": "Gigabayt (GB)",
+    "unit.TB": "Terabayt (TB)",
+    "unit.PB": "Petabayt (PB)",
+    "unit.KiB": "Kibibayt (KiB, 1.024 B)",
+    "unit.MiB": "Mebibayt (MiB)",
+    "unit.GiB": "Gibibayt (GiB)",
+    "unit.TiB": "Tebibayt (TiB)",
+    "unit.PiB": "Pebibayt (PiB)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "Convertitore da testo a binario",
+    "direction": "Direzione",
+    "textToCode": "Da testo a codice",
+    "codeToText": "Da codice a testo",
+    "base": "Base",
+    "baseBinary": "Binario",
+    "baseHex": "Esadecimale",
+    "baseDecimal": "Decimale",
+    "baseOctal": "Ottale",
+    "yourText": "Il tuo testo",
+    "yourCode": "Il tuo codice",
+    "result": "Risultato",
+    "common.clear": "Cancella",
+    "error.multiple": "Senza spazi, la lunghezza deve essere un multiplo di {size} cifre.",
+    "error.invalid": "\"{token}\" non è {base} valido.",
+    "error.tooLarge": "\"{token}\" è più grande di un byte (255).",
+    "error.notUtf8": "Questi byte non sono un testo UTF-8 valido."
+  }
+}

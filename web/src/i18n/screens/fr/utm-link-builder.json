@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "Générateur de lien UTM",
+    "websiteUrl": "URL du site",
+    "campaignSource": "Source de la campagne",
+    "campaignMedium": "Support de la campagne",
+    "campaignName": "Nom de la campagne",
+    "campaignId": "ID de la campagne",
+    "campaignTerm": "Terme de la campagne",
+    "campaignContent": "Contenu de la campagne",
+    "required": "obligatoire",
+    "optional": "facultatif",
+    "optionalTerm": "facultatif, mots-clés payants",
+    "optionalContent": "facultatif, distingue les annonces",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "Options",
+    "lowercase": "Mettre toutes les valeurs en minuscules",
+    "spacesInValues": "Espaces dans les valeurs",
+    "spaceEncode": "Encoder en %20",
+    "spaceUnderscore": "Remplacer par _",
+    "spaceHyphen": "Remplacer par -",
+    "taggedLink": "Votre lien balisé",
+    "utmPlaceholder": "Votre lien avec les balises utm apparaît ici.",
+    "copyLink": "Copier le lien",
+    "error.enterUrl": "Saisissez l'adresse web (URL) de votre page.",
+    "error.invalidUrl": "Ce n'est pas une adresse web valide. Commencez par https:// ou http://.",
+    "error.urlProtocol": "L'adresse doit commencer par https:// ou http://.",
+    "error.enterSource": "Saisissez une source de campagne, par exemple newsletter ou google.",
+    "error.enterMedium": "Saisissez un support de campagne, par exemple email ou cpc.",
+    "error.enterCampaign": "Saisissez un nom de campagne, par exemple spring_sale."
+  }
+}

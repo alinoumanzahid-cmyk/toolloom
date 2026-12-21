@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "花式文字生成器",
+    "fancy.yourText": "你的文字",
+    "fancy.style.bold": "粗体",
+    "fancy.style.italic": "斜体",
+    "fancy.style.bold-italic": "粗斜体",
+    "fancy.style.script": "手写体",
+    "fancy.style.bold-script": "粗手写体",
+    "fancy.style.fraktur": "哥特体",
+    "fancy.style.bold-fraktur": "粗哥特体",
+    "fancy.style.double-struck": "双线体",
+    "fancy.style.sans": "无衬线体",
+    "fancy.style.sans-bold": "无衬线粗体",
+    "fancy.style.sans-italic": "无衬线斜体",
+    "fancy.style.monospace": "等宽体",
+    "fancy.style.circled": "圆圈字",
+    "fancy.style.squared": "方框字",
+    "fancy.style.small-caps": "小型大写",
+    "fancy.style.upside-down": "倒转",
+    "fancy.style.strike": "删除线",
+    "fancy.style.underline": "下划线",
+    "fancy.style.wide": "宽体",
+    "fancy.note": "这些是特殊的 Unicode 字符，不是字体，所以几乎可以粘贴到任何地方。屏幕阅读器可能读不好这些字符，部分应用也会把其中一些显示成空方框。请只用于娱乐，不要用来表达重要信息。"
+  }
+}

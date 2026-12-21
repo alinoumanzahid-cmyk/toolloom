@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "Generator slug",
+    "yourText": "Judul atau teks Anda",
+    "separator": "Pemisah",
+    "dash": "Tanda hubung (-)",
+    "underscore": "Garis bawah (_)",
+    "longest": "Slug terpanjang (karakter)",
+    "optional": "opsional",
+    "lower": "Ubah menjadi huruf kecil",
+    "stopWords": "Hapus kata-kata kecil (di, dan, yang, ke…)",
+    "yourSlug": "Slug Anda"
+  }
+}

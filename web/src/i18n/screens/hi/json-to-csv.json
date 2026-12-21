@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "ariaJsonToCsv": "JSON से CSV कन्वर्टर",
+    "yourJson": "आपका JSON",
+    "csv": "CSV",
+    "separator": "विभाजक",
+    "delim.comma": "कॉमा",
+    "delim.semicolon": "सेमीकोलन",
+    "delim.tab": "टैब",
+    "delim.pipe": "पाइप",
+    "rowsConverted.one": "{n} पंक्ति बदली गई।",
+    "rowsConverted.other": "{n} पंक्तियाँ बदली गईं।",
+    "downloadCsv": ".csv डाउनलोड करें",
+    "resultPlaceholder": "नतीजा यहाँ दिखेगा।",
+    "pastePlaceholder": "यहाँ पेस्ट करें…"
+  }
+}

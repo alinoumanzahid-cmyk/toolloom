@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 메타데이터 보기",
+    "row.title": "제목",
+    "row.author": "작성자",
+    "row.subject": "주제",
+    "row.keywords": "키워드",
+    "row.creator": "작성 프로그램",
+    "row.producer": "PDF 생성 프로그램",
+    "row.created": "만든 날짜",
+    "row.modified": "마지막 수정",
+    "row.pages": "페이지 수",
+    "row.version": "PDF 버전",
+    "row.pageSize": "첫 페이지 크기",
+    "notSet": "설정 안 됨",
+    "unknown": "알 수 없음",
+    "note": "PDF에 저장된 표준 문서 속성을 보여 줍니다. 날짜는 UTC 기준입니다.",
+    "chooseAnother": "다른 PDF 선택"
+  }
+}

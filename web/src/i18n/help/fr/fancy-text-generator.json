@@ -1,0 +1,36 @@
+{
+  "howTo": [
+    "Saisissez votre texte dans la zone.",
+    "Parcourez les styles ci-dessous. Ils se mettent tous à jour pendant que vous saisissez.",
+    "Appuyez sur Copier à côté de celui que vous aimez et collez-le où vous voulez."
+  ],
+  "benefits": [
+    "19 styles dont gras, script, gothique, double trait, bulle et à l'envers.",
+    "Fonctionne presque partout, car ce sont de simples caractères Unicode.",
+    "Se met à jour pendant la saisie.",
+    "Gratuit et privé."
+  ],
+  "examples": [
+    "Hello devient 𝐇𝐞𝐥𝐥𝐨 en gras et ℍ𝕖𝕝𝕝𝕠 en double trait.",
+    "En style bulle, abc devient ⓐⓑⓒ.",
+    "À l'envers, hello se lit ollǝɥ."
+  ],
+  "faq": [
+    {
+      "q": "Ce sont de vraies polices ?",
+      "a": "Non. Ce sont des lettres spéciales de la norme Unicode qui ressemblent à d'autres polices. C'est pourquoi on peut les coller dans des applications qui ne permettent pas de choisir une police."
+    },
+    {
+      "q": "Pourquoi certains caractères s'affichent-ils comme des carrés ?",
+      "a": "Quelques styles utilisent des symboles rares, et certaines applications ou anciens appareils n'ont pas de police pour les afficher. Essayez un autre style dans ce cas."
+    },
+    {
+      "q": "Sont-ils adaptés à l'accessibilité ou au référencement ?",
+      "a": "Pas vraiment. Les lecteurs d'écran peuvent les lire lettre par lettre ou les ignorer, et les moteurs de recherche peuvent ne pas les associer aux mots normaux. Utilisez-les pour décorer, pas pour du texte important."
+    },
+    {
+      "q": "Pourquoi les chiffres ou les majuscules ne changent-ils pas dans certains styles ?",
+      "a": "Certains alphabets n'ont pas de chiffres ou de majuscules dans Unicode : ces caractères restent donc tels quels."
+    }
+  ]
+}

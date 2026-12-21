@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "common.clear": "مسح",
+    "error.or": " أو ",
+    "error.wrongType": "يرجى اختيار ملف {exts}.",
+    "error.tooLarge": "حجم هذا الملف أكبر من {max} MB. جرّب ملفًا أصغر.",
+    "error.unreadable": "تعذرت قراءة هذا الملف. قد لا يدعم متصفحك صيغته أو الترميز المستخدم فيه.",
+    "error.convert": "تعذر تحويل الفيديو.",
+    "status.progress": "التقدم",
+    "status.working": "جارٍ العمل…",
+    "status.cancel": "إلغاء",
+    "status.done": "تم. حُفظ {name} ({size}) في التنزيلات.",
+    "video.title": "اسحب فيديو {kind} وأفلته هنا",
+    "video.reading": "جارٍ قراءة الفيديو…",
+    "video.hint": "ملفات {kind} حتى {limit} MB. لا يُرفع أي شيء.",
+    "video.button": "اختيار فيديو {kind}",
+    "video.label": "اختيار فيديو {kind}",
+    "error.length": "يجب أن تكون المدة أكبر من 0 وألا تزيد على {max} ثانية.",
+    "error.start": "يجب أن يكون وقت البداية 0 أو أكثر.",
+    "gif.label": "محوّل {kind} إلى GIF",
+    "gif.start": "البدء عند (بالثواني)",
+    "gif.length": "المدة (بالثواني، حتى {max})",
+    "gif.width": "العرض",
+    "gif.pixels": "{n} بكسل",
+    "gif.fps": "عدد الإطارات في الثانية",
+    "gif.loop": "تكرار بلا نهاية",
+    "gif.note": "{frames} إطار، {width}×{height}.",
+    "gif.make": "إنشاء GIF",
+    "gif.tip": "يكبر حجم ملفات GIF بسرعة. العرض الأصغر وعدد الإطارات الأقل في الثانية والمدة الأقصر تعطي ملفًا أصغر."
+  }
+}

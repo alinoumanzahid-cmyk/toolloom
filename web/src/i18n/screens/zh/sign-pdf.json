@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 签名",
+    "error.previewFailed": "预览失败。",
+    "error.pageNotShown": "无法显示此页面。",
+    "error.signFailed": "无法添加签名。",
+    "result.signed": "已签名。签名后的 PDF 已保存到你的下载文件夹。",
+    "pages.other": "{n} 页",
+    "step1": "1. 制作你的签名",
+    "typeGroup": "签名方式",
+    "drawIt": "手写",
+    "typeIt": "键入",
+    "drawAria": "在这里手写你的签名",
+    "yourName": "你的姓名",
+    "yourSignature": "你的签名：",
+    "yourSignatureAlt": "你的签名",
+    "step2": "2. 放到页面上",
+    "page": "页码",
+    "pageRange": "1 到 {pages}",
+    "sizeLabel": "签名大小（占页面宽度的 {percent}%）",
+    "rotated": "此页面已旋转。请先用 PDF 旋转工具将它转正，再回到这里。",
+    "placeAria": "点击签名要放置的位置",
+    "hint.move": "再次点击可移动签名。",
+    "hint.place": "在页面上点击签名要放置的位置。",
+    "hint.make": "请先制作你的签名。",
+    "working": "处理中…",
+    "signDownload": "签名并下载",
+    "chooseAnother": "选择另一个 PDF",
+    "disclaimer": "这只是把你的签名图片添加到 PDF 中，不是经过认证的数字签名。"
+  }
+}

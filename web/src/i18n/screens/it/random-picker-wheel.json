@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "aria.section": "Ruota per la scelta casuale",
+    "aria.wheel": "Ruota con {n} voci",
+    "empty": "Aggiungi almeno due voci per vedere la ruota.",
+    "entries.label": "Voci",
+    "entries.hint": "una per riga, fino a {max}",
+    "spin": "Fai girare la ruota",
+    "spinning": "In rotazione…",
+    "winner": "Vincitore:",
+    "removeFromList": "Rimuovi dalla lista"
+  }
+}

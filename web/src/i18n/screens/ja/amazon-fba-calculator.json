@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "計算結果",
+    "empty": "フォームの必須項目を入力すると、結果が表示されます。",
+    "na": "該当なし",
+    "error.number": "{label}：数値を入力してください。",
+    "error.negative": "{label}はマイナスにできません。",
+    "error.max": "{label}は{max}以下にしてください。",
+    "note": "Amazonの販売手数料はカテゴリーによって、FBA手数料は商品のサイズと重量によって決まります。Amazonの手数料表またはセラーセントラルで確認して入力してください。15%はあくまで開始時の値です。",
+    "group.product": "商品",
+    "group.fees": "Amazonの手数料",
+    "field.price": "販売価格",
+    "field.itemCost": "商品の原価（1個あたり）",
+    "field.inbound": "Amazonへの発送費（1個あたり）",
+    "field.storage": "保管手数料（1個あたり）",
+    "field.adCost": "広告費（販売1個あたり）",
+    "field.other": "その他の費用（1個あたり）",
+    "field.referralPct": "販売手数料（%）",
+    "field.fbaFee": "FBA出荷手数料（1個あたり）",
+    "row.referral": "販売手数料",
+    "row.fees": "Amazonの手数料（販売手数料＋FBA）",
+    "row.profit": "1個あたりの利益",
+    "row.margin": "利益率",
+    "row.roi": "商品原価に対するROI",
+    "row.breakEven": "損益分岐価格"
+  }
+}

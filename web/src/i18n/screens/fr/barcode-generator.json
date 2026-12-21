@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "Générateur de code-barres",
+    "barcodeType": "Type de code-barres",
+    "textOrNumber": "Texte ou nombre",
+    "forExample": "Par exemple {example}",
+    "hint.code128": "Lettres, chiffres et symboles. Idéal pour les étiquettes d'expédition et les stocks.",
+    "hint.ean13": "12 ou 13 chiffres. Utilisé sur les produits vendus dans la plupart des pays.",
+    "hint.upca": "11 ou 12 chiffres. Utilisé sur les produits aux États-Unis et au Canada.",
+    "hint.code39": "Lettres majuscules, chiffres et - . $ / + % et espace.",
+    "barWidthColon": "Largeur des barres :",
+    "barWidth": "Largeur des barres",
+    "heightColon": "Hauteur :",
+    "height": "Hauteur",
+    "showNumber": "Afficher le nombre sous les barres",
+    "encoded": "Encodé :",
+    "barcodeFor": "Code-barres pour {text}",
+    "downloadPng": "Télécharger en PNG",
+    "downloadSvg": "Télécharger en SVG",
+    "error.ean13Digits": "L'EAN-13 demande 12 chiffres (le chiffre de contrôle est ajouté) ou 13 chiffres.",
+    "error.upcaDigits": "L'UPC-A demande 11 chiffres (le chiffre de contrôle est ajouté) ou 12 chiffres.",
+    "error.enterText": "Saisissez du texte.",
+    "error.max40": "Utilisez 40 caractères au maximum.",
+    "error.max80": "Utilisez 80 caractères au maximum.",
+    "error.code128Chars": "Le Code 128 ne prend en charge ici que les lettres, les chiffres et les symboles du clavier (pas d'accents ni d'emoji).",
+    "error.checkDigit": "Le dernier chiffre devrait être {cd} pour ces nombres, et non {last}. Supprimez-le : il sera ajouté pour vous.",
+    "error.code39Char": "Le Code 39 ne peut pas contenir « {bad} ». Utilisez des lettres majuscules, des chiffres, un espace et - . $ / + %."
+  }
+}

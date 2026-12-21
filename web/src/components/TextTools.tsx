@@ -195,6 +195,7 @@ function Line({ op, other }: { op: { type: 'same' | 'added' | 'removed'; text: s
 }
 
 export function TextDiffChecker() {
+  const { s } = useScreen();
   const [a, setA] = useState('');
   const [b, setB] = useState('');
   const [ignoreCase, setIgnoreCase] = useState(false);
@@ -212,20 +213,21 @@ export function TextDiffChecker() {
     }
   }
   return (
-    <section className="tool-box" aria-label="Text diff checker">
+    <section className="tool-box" aria-label={s('label')}>
       <div className="diff-inputs">
-        <div><label htmlFor="df-a"><strong>Original text</strong></label><textarea id="df-a" className="wc-text" rows={8} value={a} onChange={(e) => setA(e.target.value)} /></div>
-        <div><label htmlFor="df-b"><strong>New text</strong></label><textarea id="df-b" className="wc-text" rows={8} value={b} onChange={(e) => setB(e.target.value)} /></div>
+        <div><label htmlFor="df-a"><strong>{s('original')}</strong></label><textarea id="df-a" className="wc-text" rows={8} value={a} onChange={(e) => setA(e.target.value)} /></div>
+        <div><label htmlFor="df-b"><strong>{s('new')}</strong></label><textarea id="df-b" className="wc-text" rows={8} value={b} onChange={(e) => setB(e.target.value)} /></div>
       </div>
-      <fieldset className="checks"><legend>Options</legend>
-        <Check label="Ignore capital letters" checked={ignoreCase} onChange={setIgnoreCase} />
-        <Check label="Ignore extra spaces" checked={ignoreSpace} onChange={setIgnoreSpace} />
+      <fieldset className="checks"><legend>{s('options')}</legend>
+        <Check label={s('ignoreCase')} checked={ignoreCase} onChange={setIgnoreCase} />
+        <Check label={s('ignoreSpace')} checked={ignoreSpace} onChange={setIgnoreSpace} />
       </fieldset>
-      {res && 'error' in res && <p className="error" role="alert">{res.error.replace('3000', String(MAX_DIFF_LINES))}</p>}
+      {res && 'error' in res && <p className="error" role="alert">{res.error === `Each text can have up to ${MAX_DIFF_LINES} lines.` ? s('error.tooManyLines', { max: MAX_DIFF_LINES }) : res.error.replace('3000', String(MAX_DIFF_LINES))}</p>}
       {diff && (
         <>
-          <p role="status" aria-live="polite" data-testid="df-summary">{diff.added} added, {diff.removed} removed, {diff.same} unchanged.{diff.added === 0 && diff.removed === 0 ? ' The texts are the same.' : ''}</p>
-          <div className="diff" data-testid="df-result" role="region" aria-label="Differences">{rows.map((r, i) => <Line key={i} op={r.op} other={r.other} />)}</div>
+          {/* s('summary') s('summarySame') */}
+          <p role="status" aria-live="polite" data-testid="df-summary">{s(diff.added === 0 && diff.removed === 0 ? 'summarySame' : 'summary', { added: diff.added, removed: diff.removed, same: diff.same })}</p>
+          <div className="diff" data-testid="df-result" role="region" aria-label={s('differences')}>{rows.map((r, i) => <Line key={i} op={r.op} other={r.other} />)}</div>
         </>
       )}
     </section>

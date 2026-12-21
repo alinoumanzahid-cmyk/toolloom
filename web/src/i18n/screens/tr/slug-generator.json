@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "Slug oluşturucu",
+    "yourText": "Başlığınız veya metniniz",
+    "separator": "Ayırıcı",
+    "dash": "Tire (-)",
+    "underscore": "Alt çizgi (_)",
+    "longest": "En uzun slug (karakter)",
+    "optional": "isteğe bağlı",
+    "lower": "Küçük harfe çevir",
+    "stopWords": "Küçük kelimeleri kaldır (ve, ile, bir, bu…)",
+    "yourSlug": "Slug’ınız"
+  }
+}

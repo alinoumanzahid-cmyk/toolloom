@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "I tuoi risultati",
+    "empty": "Compila i campi segnati nel modulo per vedere i risultati.",
+    "na": "n/d",
+    "error.number": "{label}: inserisci un numero.",
+    "error.negative": "{label} non può essere negativo.",
+    "error.max": "{label} non può essere superiore a {max}.",
+    "group.order": "Un ordine",
+    "field.price": "Prezzo di vendita (quello che paga il cliente)",
+    "field.productCost": "Costo del prodotto",
+    "field.shipCost": "Spedizione e imballaggio che paghi tu",
+    "field.feePct": "Commissione di pagamento o marketplace (%)",
+    "field.feeFixed": "Commissione fissa per ordine",
+    "field.otherCost": "Altri costi per ordine",
+    "field.targetProfitPct": "Profitto che vuoi dopo la pubblicità (%)",
+    "field.targetProfitPct.hint": "facoltativo",
+    "error.impossible": "Questo prodotto rende {amount} per ordine prima della pubblicità, quindi le inserzioni non raggiungeranno mai il pareggio. Alza il prezzo o riduci i costi.",
+    "error.targetTooHigh": "Il profitto che vuoi è più alto del margine prima della pubblicità, quindi nessuna spesa pubblicitaria può raggiungerlo.",
+    "row.profitBeforeAds": "Profitto per ordine prima della pubblicità",
+    "row.margin": "Margine prima della pubblicità",
+    "row.breakEvenRoas": "ROAS di pareggio",
+    "row.breakEvenCpa": "Costo per ordine di pareggio",
+    "row.targetRoas": "ROAS necessario per un profitto del {pct}%",
+    "row.targetCpa": "Costo per ordine massimo per quel profitto"
+  }
+}

@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Digite ou cole seu título.",
+  "Escolha hífen ou sublinhado e defina as opções que quiser.",
+  "Se quiser, defina o tamanho máximo do slug.",
+  "Toque em Copiar para usar o slug."
+ ],
+ "benefits": [
+  "Remove acentos, símbolos e espaços extras.",
+  "Limite de tamanho opcional que corta em uma palavra inteira.",
+  "Remoção opcional de palavras pequenas como the, a e of.",
+  "Grátis e privado."
+ ],
+ "examples": [
+  "How to Make the Perfect Cup of Coffee vira how-to-make-the-perfect-cup-of-coffee.",
+  "Café Münster & Co. vira cafe-munster-and-co.",
+  "Com as palavras pequenas removidas, The Art of War vira art-war."
+ ],
+ "faq": [
+  {
+   "q": "O que é um slug?",
+   "a": "O slug é a parte de um endereço da web que dá nome a uma página, como how-to-make-coffee em example.com/how-to-make-coffee."
+  },
+  {
+   "q": "Devo usar hífens ou sublinhados?",
+   "a": "Os hífens são a escolha usual, e os buscadores os tratam como separadores de palavras."
+  },
+  {
+   "q": "Qual deve ser o tamanho de um slug?",
+   "a": "Curto e claro é o melhor. Manter em poucas palavras, e abaixo de uns 60 caracteres, ajuda os leitores e fica bem nos resultados de busca."
+  },
+  {
+   "q": "O que acontece com letras não latinas?",
+   "a": "Letras de alfabetos como árabe, chinês ou cirílico não são convertidas, então um título escrito só nessas escritas gera um slug vazio. Nesse caso, escreva à mão um slug curto com letras latinas."
+  }
+ ]
+}

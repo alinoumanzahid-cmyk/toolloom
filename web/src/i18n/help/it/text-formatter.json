@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Incolla il testo nella casella di input.",
+    "Seleziona le pulizie che vuoi, come togliere gli spazi a inizio e fine riga o rimuovere i duplicati.",
+    "Il testo pulito compare subito nella casella del risultato.",
+    "Premi Copia per copiarlo, oppure Cancella per ricominciare."
+  ],
+  "benefits": [
+    "Sei pulizie comuni in un unico posto, che si combinano in un ordine sensato.",
+    "Ottimo per sistemare testo copiato da PDF, email e fogli di calcolo, e per ripulire elenchi.",
+    "Rimuove le righe duplicate e ordina gli elenchi, ignorando maiuscole e minuscole nell'ordinamento.",
+    "Privato e istantaneo: il tuo testo non lascia mai il browser."
+  ],
+  "examples": [
+    "Tre righe vuote tra i paragrafi scompaiono con Rimuovi righe vuote.",
+    "Un elenco con nomi ripetuti si riduce a uno solo per nome con Rimuovi righe duplicate."
+  ],
+  "faq": [
+    {
+      "q": "In che ordine vengono applicati i passaggi?",
+      "a": "Rimozione degli spazi a inizio e fine riga, riduzione degli spazi multipli, rimozione delle righe vuote, rimozione delle righe duplicate, ordinamento delle righe e infine unione delle righe in un unico paragrafo. Puoi selezionare qualsiasi combinazione."
+    },
+    {
+      "q": "Che cosa fa Unisci righe?",
+      "a": "Unisce tutte le righe in un unico paragrafo, separate da singoli spazi. È utile per il testo copiato da un PDF con un a capo alla fine di ogni riga."
+    },
+    {
+      "q": "L'ordinamento distingue maiuscole e minuscole?",
+      "a": "No. Le righe sono ordinate da A a Z ignorando maiuscole e minuscole, e quelle uguali ignorando le maiuscole mantengono l'ordine originale."
+    },
+    {
+      "q": "La rimozione dei duplicati distingue maiuscole e minuscole?",
+      "a": "Sì. Vengono rimosse solo le righe esattamente uguali. La prima viene mantenuta."
+    },
+    {
+      "q": "Cambia le parole stesse?",
+      "a": "No. Cambia solo spazi, a capo e ordine delle righe. Usa il Convertitore maiuscole/minuscole per cambiare le lettere maiuscole."
+    },
+    {
+      "q": "Il mio testo viene salvato o inviato da qualche parte?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

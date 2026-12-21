@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Sonuçlarınız",
+    "empty": "Sonuçları görmek için formdaki işaretli alanları doldurun.",
+    "na": "yok",
+    "error.number": "{label}: bir sayı girin.",
+    "error.negative": "{label} negatif olamaz.",
+    "error.max": "{label} en fazla {max} olabilir.",
+    "note": "Oranlar, Etsy’nin Aralık 2026’da yayımladığı ABD satıcı oranlarıdır. Ülkeye göre farklılık gösterir ve zamanla değişir, bu yüzden Etsy’nin ücret sayfasına bakın ve alanları düzenleyin. Her satış için bir listeleme ücreti hesaplanır.",
+    "group.sale": "Satışınız",
+    "group.rates": "Etsy ücret oranları",
+    "field.price": "Ürün fiyatı",
+    "field.shipCharged": "Alıcıdan aldığınız kargo ücreti",
+    "field.shipCost": "Ödediğiniz kargo ücreti",
+    "field.itemCost": "Ürün maliyeti (malzeme, üretim)",
+    "field.listingFee": "Listeleme ücreti",
+    "field.txnPct": "İşlem ücreti (%)",
+    "field.procPct": "Ödeme işleme (%)",
+    "field.procFixed": "Ödeme işleme sabit ücreti",
+    "field.offsitePct": "Offsite Ads ücreti (%)",
+    "field.offsitePct.hint": "Kullanılmıyorsa 0; Etsy 12 veya 15 uygular",
+    "field.offsiteCap": "Sipariş başına Offsite Ads ücreti üst sınırı",
+    "row.revenue": "Alıcının size ödediği",
+    "row.listing": "Listeleme ücreti",
+    "row.transaction": "İşlem ücreti",
+    "row.processing": "Ödeme işleme",
+    "row.offsite": "Offsite Ads ücreti",
+    "row.fees": "Toplam Etsy ücretleri",
+    "row.profit": "Kârınız",
+    "row.margin": "Kâr marjı"
+  }
+}

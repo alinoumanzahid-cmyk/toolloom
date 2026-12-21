@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "Die Werbeausgaben müssen größer als null sein.",
+    "error.revenue": "Der Umsatz darf nicht negativ sein.",
+    "error.margin": "Die Gewinnmarge muss größer als 0 und höchstens 100 sein.",
+    "yourAds": "Ihre Werbung",
+    "adSpend": "Werbeausgaben",
+    "revenue": "Umsatz aus der Werbung",
+    "margin": "Gewinnmarge vor Werbung (%)",
+    "optional": "optional",
+    "yourResults": "Ihre Ergebnisse",
+    "roas": "ROAS",
+    "return": "Rückfluss",
+    "acos": "ACOS",
+    "breakEven": "ROAS an der Gewinnschwelle",
+    "profit": "Gewinn nach Werbeausgaben",
+    "empty": "Geben Sie Ihre Werbeausgaben und Ihren Umsatz ein."
+  }
+}

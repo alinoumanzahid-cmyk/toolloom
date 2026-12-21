@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "꾸민 글씨 생성기",
+    "fancy.yourText": "텍스트 입력",
+    "fancy.style.bold": "굵게",
+    "fancy.style.italic": "기울임",
+    "fancy.style.bold-italic": "굵은 기울임",
+    "fancy.style.script": "필기체",
+    "fancy.style.bold-script": "굵은 필기체",
+    "fancy.style.fraktur": "프락투어",
+    "fancy.style.bold-fraktur": "굵은 프락투어",
+    "fancy.style.double-struck": "이중선",
+    "fancy.style.sans": "산세리프",
+    "fancy.style.sans-bold": "굵은 산세리프",
+    "fancy.style.sans-italic": "기울인 산세리프",
+    "fancy.style.monospace": "고정폭",
+    "fancy.style.circled": "원 안 글자",
+    "fancy.style.squared": "네모 안 글자",
+    "fancy.style.small-caps": "작은 대문자",
+    "fancy.style.upside-down": "거꾸로",
+    "fancy.style.strike": "취소선",
+    "fancy.style.underline": "밑줄",
+    "fancy.style.wide": "넓게",
+    "fancy.note": "글꼴이 아니라 특수 유니코드 문자이므로 거의 어디에나 붙여넣을 수 있습니다. 스크린 리더가 제대로 읽지 못할 수 있고, 일부 앱에서는 몇몇 문자가 빈 네모로 보일 수 있습니다. 재미로만 사용하고 중요한 정보에는 쓰지 마세요."
+  }
+}

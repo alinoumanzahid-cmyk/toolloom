@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel teks asli di kiri dan teks baru di kanan.",
+    "Pilih apakah huruf kapital atau spasi berlebih diabaikan.",
+    "Baca hasilnya: baris merah dihapus, baris hijau ditambahkan.",
+    "Periksa total di atas hasil."
+  ],
+  "benefits": [
+    "Menampilkan baris yang ditambahkan, dihapus, dan tidak berubah.",
+    "Menyorot kata yang berubah di dalam sebuah baris.",
+    "Bisa mengabaikan huruf besar-kecil dan spasi.",
+    "Privat: teks Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Bandingkan dua versi paragraf kontrak untuk melihat perubahannya.",
+    "Periksa apa yang berubah di antara dua salinan file konfigurasi."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara membandingkannya?",
+      "a": "Baris demi baris, mencari kumpulan baris cocok terbesar agar sesedikit mungkin baris yang ditampilkan sebagai berubah."
+    },
+    {
+      "q": "Apa arti warnanya?",
+      "a": "Merah dengan tanda minus ada di teks asli tetapi tidak di teks baru. Hijau dengan tanda plus adalah yang baru. Baris abu-abu sama."
+    },
+    {
+      "q": "Apakah ada batas ukuran?",
+      "a": "Setiap teks bisa memuat hingga 3.000 baris."
+    },
+    {
+      "q": "Bisakah perbedaan kecil diabaikan?",
+      "a": "Bisa. Abaikan huruf kapital dan Abaikan spasi berlebih membuat baris yang hanya berbeda dalam hal itu dianggap sama."
+    },
+    {
+      "q": "Apakah teks saya diunggah?",
+      "a": "Tidak. Semuanya terjadi di browser Anda."
+    }
+  ]
+}

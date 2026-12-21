@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie den Produktpreis, einen eventuellen Rabatt sowie den Versand ein, den Sie berechnen und zahlen.",
+    "Geben Sie Produktkosten, Verpackung und Werbekosten pro Bestellung ein.",
+    "Prüfen Sie den Kartensatz und den Tarifpreis und geben Sie Ihre Bestellungen pro Monat ein.",
+    "Lesen Sie Gewinn pro Bestellung, Marge und Gewinn pro Monat ab."
+  ],
+  "benefits": [
+    "Berücksichtigt Kartengebühren, Tarifkosten und Werbung.",
+    "Behandelt Rabatte und berechneten Versand.",
+    "Gewinn pro Monat und pro Bestellung.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Ein Produkt für 49,00 mit 20 % Rabatt: Sehen Sie, was übrig bleibt.",
+    "Prüfen Sie, ob sich ein größerer Tarif bei Ihrem Bestellvolumen lohnt."
+  ],
+  "faq": [
+    {
+      "q": "Welchen Kartensatz soll ich verwenden?",
+      "a": "Den Satz für Ihren Tarif und Ihr Land, den Sie in Ihren Shopify-Einstellungen und auf der Preisseite von Shopify sehen. 2,9 % + 0,30 ist nur ein Beispiel für die USA."
+    },
+    {
+      "q": "Sind die Gebührensätze aktuell?",
+      "a": "Die Startwerte wurden im Dezember 2026 anhand der eigenen Seiten des Marktplatzes für Verkäufer in den USA geprüft. Gebühren ändern sich und unterscheiden sich nach Land, Kategorie und Konto, prüfen Sie daher Ihre aktuellen Sätze und passen Sie die Felder an. Jeder Satz lässt sich ändern."
+    },
+    {
+      "q": "Warum werden die Tarifkosten auf die Bestellungen verteilt?",
+      "a": "Ihr monatlicher Tarifpreis ist eine Fixkost. Der Rechner teilt ihn durch Ihre Bestellungen pro Monat, um seine Wirkung auf jede Bestellung zu zeigen."
+    },
+    {
+      "q": "Was ist die Gebühr für Drittanbieter?",
+      "a": "Ein zusätzlicher Prozentsatz, den Shopify berechnen kann, wenn Sie einen anderen Zahlungsanbieter nutzen. Lassen Sie ihn auf 0, wenn Sie nur Shopify Payments verwenden."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

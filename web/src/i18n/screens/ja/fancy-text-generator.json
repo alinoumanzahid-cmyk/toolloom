@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "装飾テキスト生成ツール",
+    "fancy.yourText": "テキスト",
+    "fancy.style.bold": "太字",
+    "fancy.style.italic": "斜体",
+    "fancy.style.bold-italic": "太字の斜体",
+    "fancy.style.script": "筆記体",
+    "fancy.style.bold-script": "太字の筆記体",
+    "fancy.style.fraktur": "フラクトゥール",
+    "fancy.style.bold-fraktur": "太字のフラクトゥール",
+    "fancy.style.double-struck": "二重線文字",
+    "fancy.style.sans": "ゴシック体",
+    "fancy.style.sans-bold": "太字のゴシック体",
+    "fancy.style.sans-italic": "斜体のゴシック体",
+    "fancy.style.monospace": "等幅",
+    "fancy.style.circled": "丸囲み",
+    "fancy.style.squared": "四角囲み",
+    "fancy.style.small-caps": "スモールキャップ",
+    "fancy.style.upside-down": "上下反転",
+    "fancy.style.strike": "取り消し線",
+    "fancy.style.underline": "下線",
+    "fancy.style.wide": "全角風",
+    "fancy.note": "これらはフォントではなく特殊なUnicode文字なので、ほとんどの場所に貼り付けられます。ただし、スクリーンリーダーでは正しく読み上げられないことがあり、一部の文字が空の四角で表示されるアプリもあります。遊びでの利用にとどめ、大切な情報には使わないでください。"
+  }
+}

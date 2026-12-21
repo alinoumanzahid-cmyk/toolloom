@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "Ad spend must be above zero.",
+    "error.revenue": "Revenue cannot be negative.",
+    "error.margin": "Profit margin must be above 0 and no more than 100.",
+    "yourAds": "Your ads",
+    "adSpend": "Ad spend",
+    "revenue": "Revenue from ads",
+    "margin": "Profit margin before ads (%)",
+    "optional": "optional",
+    "yourResults": "Your results",
+    "roas": "ROAS",
+    "return": "Return",
+    "acos": "ACOS",
+    "breakEven": "Break-even ROAS",
+    "profit": "Profit after ad spend",
+    "empty": "Enter your ad spend and revenue."
+  }
+}

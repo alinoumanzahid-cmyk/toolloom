@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pega la dirección web larga.",
+    "Pulsa Acortar enlace.",
+    "Copia el enlace corto.",
+    "Compártelo en un mensaje, un correo o una publicación."
+  ],
+  "benefits": [
+    "Los enlaces cortos son más fáciles de compartir y de escribir.",
+    "No necesitas cuenta.",
+    "Los enlaces se revisan, y los abusos se pueden denunciar y desactivar.",
+    "Los enlaces cortos no caducan."
+  ],
+  "examples": [
+    "Acorta el enlace largo de una página de producto para un mensaje de texto.",
+    "Acorta el enlace de un documento para un volante impreso."
+  ],
+  "faq": [
+    {
+      "q": "¿Es gratis?",
+      "a": "Sí. No hay registro ni costo."
+    },
+    {
+      "q": "¿Caducan los enlaces cortos?",
+      "a": "No. Un enlace corto sigue funcionando a menos que se denuncie y se desactive."
+    },
+    {
+      "q": "¿Puedo cambiar el destino de un enlace corto?",
+      "a": "No. Una vez creado, un enlace corto siempre lleva a la misma dirección. Crea uno nuevo si necesitas otro destino."
+    },
+    {
+      "q": "¿Qué enlaces no se permiten?",
+      "a": "Los enlaces que no son http o https, los enlaces con usuario o contraseña, los enlaces a direcciones IP o direcciones privadas, los enlaces que ya están acortados y los enlaces a este sitio web."
+    },
+    {
+      "q": "¿Rastrean quién hace clic en mi enlace?",
+      "a": "No. No contamos ni registramos los clics."
+    },
+    {
+      "q": "¿Cómo denuncio un enlace malo?",
+      "a": "Usa el formulario Denunciar un enlace de esta página. Un enlace denunciado por tres personas distintas se desactiva."
+    }
+  ]
+}

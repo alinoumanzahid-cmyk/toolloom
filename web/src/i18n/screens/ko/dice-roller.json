@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "주사위 굴리기와 동전 던지기",
+    "rollTitle": "주사위 굴리기",
+    "diceLabel": "주사위 (예: d20, 2d6, 3d8+2)",
+    "quickAria": "빠른 주사위",
+    "error.notation": "d20, 2d6, 3d8+2처럼 입력하세요.",
+    "error.count": "한 번에 주사위 1개에서 {max}개까지 굴릴 수 있습니다.",
+    "error.sides": "주사위는 면이 2개에서 {max}개 사이여야 합니다.",
+    "roll": "굴리기",
+    "flipTitle": "동전 던지기",
+    "coinsLabel": "동전 개수 (1~{max})",
+    "flip": "던지기",
+    "heads": "앞면",
+    "tails": "뒷면",
+    "coinSummary": "앞면 {heads}개, 뒷면 {tails}개",
+    "history.coins.other": "동전 {n}개",
+    "recentTitle": "최근 결과",
+    "footnote": "모든 결과는 브라우저의 보안 난수를 사용하므로 각 면이 나올 확률은 같습니다."
+  }
+}

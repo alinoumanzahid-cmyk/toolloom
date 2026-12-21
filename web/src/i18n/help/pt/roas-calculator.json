@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Digite o valor que você gastou com anúncios.",
+  "Digite a receita que esses anúncios geraram.",
+  "Se quiser, informe sua margem de lucro antes dos custos de anúncios.",
+  "Veja o ROAS, o ACOS, o ROAS de equilíbrio e o lucro depois dos anúncios."
+ ],
+ "benefits": [
+  "Mostra o ROAS como múltiplo e como porcentagem.",
+  "O ROAS de equilíbrio mostra o menor ROAS em que seus anúncios ainda se pagam.",
+  "Serve para Meta, Google, TikTok, Amazon e qualquer outra plataforma de anúncios.",
+  "Privado: seus números ficam no seu navegador."
+ ],
+ "examples": [
+  "Gastar 1.000 e ganhar 4.000 dá um ROAS de 4,00, ou 400%.",
+  "Com uma margem de 40%, o ROAS de equilíbrio é 2,50, então gastar 2.000 para ter 5.000 de receita dá lucro 0."
+ ],
+ "faq": [
+  {
+   "q": "O que é ROAS?",
+   "a": "O retorno sobre o investimento em anúncios (ROAS) é a receita dos anúncios dividida pelo custo deles. Um ROAS de 4 significa que cada 1 gasto trouxe 4 de receita."
+  },
+  {
+   "q": "O que é um bom ROAS?",
+   "a": "Depende da sua margem. Um negócio com margem de 50% empata em 2, enquanto um com margem de 20% precisa de 5. Use o número de equilíbrio para avaliar seus próprios anúncios."
+  },
+  {
+   "q": "Qual é a diferença entre ROAS e ROI?",
+   "a": "O ROAS compara só a receita com o gasto em anúncios. O ROI olha o lucro depois de todos os custos, então um bom ROAS ainda pode dar prejuízo."
+  },
+  {
+   "q": "O que é ACOS?",
+   "a": "O custo de publicidade sobre vendas (ACOS) é o gasto com anúncios dividido pela receita. É o ROAS de cabeça para baixo, mostrado como porcentagem."
+  },
+  {
+   "q": "Que margem devo informar?",
+   "a": "Sua margem de lucro antes dos custos de anúncios: receita menos produto, frete e taxas, como porcentagem da receita."
+  }
+ ]
+}

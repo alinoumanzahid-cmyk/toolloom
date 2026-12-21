@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Ihre Ergebnisse",
+    "empty": "Füllen Sie die markierten Felder im Formular aus, um Ihre Ergebnisse zu sehen.",
+    "na": "k. A.",
+    "error.number": "{label}: Geben Sie eine Zahl ein.",
+    "error.negative": "{label} darf nicht negativ sein.",
+    "error.max": "{label} darf nicht größer als {max} sein.",
+    "note": "Die Sätze sind die Verkäufersätze für die USA, die Etsy im Dezember 2026 veröffentlicht hat. Sie unterscheiden sich je nach Land und ändern sich mit der Zeit. Prüfen Sie daher die Gebührenseite von Etsy und passen Sie die Felder an. Pro Verkauf wird eine Einstellgebühr gerechnet.",
+    "group.sale": "Ihr Verkauf",
+    "group.rates": "Etsy-Gebührensätze",
+    "field.price": "Artikelpreis",
+    "field.shipCharged": "Versand, den Sie dem Käufer berechnen",
+    "field.shipCost": "Versand, den Sie bezahlen",
+    "field.itemCost": "Kosten des Artikels (Material, Herstellung)",
+    "field.listingFee": "Einstellgebühr",
+    "field.txnPct": "Transaktionsgebühr (%)",
+    "field.procPct": "Zahlungsabwicklung (%)",
+    "field.procFixed": "Feste Gebühr der Zahlungsabwicklung",
+    "field.offsitePct": "Offsite-Ads-Gebühr (%)",
+    "field.offsitePct.hint": "0, wenn nicht genutzt; Etsy verwendet 12 oder 15",
+    "field.offsiteCap": "Obergrenze der Offsite-Ads-Gebühr pro Bestellung",
+    "row.revenue": "Der Käufer zahlt Ihnen",
+    "row.listing": "Einstellgebühr",
+    "row.transaction": "Transaktionsgebühr",
+    "row.processing": "Zahlungsabwicklung",
+    "row.offsite": "Offsite-Ads-Gebühr",
+    "row.fees": "Etsy-Gebühren gesamt",
+    "row.profit": "Ihr Gewinn",
+    "row.margin": "Gewinnmarge"
+  }
+}

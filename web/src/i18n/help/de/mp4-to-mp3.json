@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Wählen Sie eine Videodatei aus oder ziehen Sie sie auf das Feld.",
+    "Wählen Sie die MP3-Qualität. 192 kbps ist ein guter Kompromiss.",
+    "Drücken Sie auf MP3 extrahieren und warten Sie. Beim ersten Mal wird ein 30 MB großer Konverter heruntergeladen.",
+    "Die MP3-Datei wird in Ihren Downloads gespeichert."
+  ],
+  "benefits": [
+    "Funktioniert mit MP4, MOV, MKV, WebM, AVI und anderen gängigen Videoformaten.",
+    "Vier Qualitätsstufen von 128 bis 320 kbps.",
+    "Ihr Video verlässt nie Ihr Gerät.",
+    "Keine Anmeldung, kein Wasserzeichen und keine Längenbegrenzung außer der Dateigröße."
+  ],
+  "examples": [
+    "Speichern Sie den Ton einer aufgezeichneten Vorlesung, um ihn unterwegs zu hören.",
+    "Ziehen Sie die Musik aus einem Video, das Sie selbst gemacht haben.",
+    "Machen Sie aus einem aufgezeichneten Interview eine kleine MP3-Datei zum Teilen."
+  ],
+  "faq": [
+    {
+      "q": "Warum dauert die erste Umwandlung eine Weile?",
+      "a": "Der Konverter (etwa 30 MB) wird beim ersten Mal heruntergeladen und dann von Ihrem Browser gespeichert. Spätere Umwandlungen starten sofort."
+    },
+    {
+      "q": "Wie groß darf die Datei höchstens sein?",
+      "a": "300 MB. Das Video liegt während der Umwandlung im Arbeitsspeicher Ihres Browsers."
+    },
+    {
+      "q": "Welche Qualität soll ich wählen?",
+      "a": "128 kbps reicht für Sprache, 192 kbps passt für die meiste Musik, und 256 oder 320 kbps klingen am besten, brauchen aber mehr Platz."
+    },
+    {
+      "q": "Darf ich den Ton aus einem Video extrahieren, das mir nicht gehört?",
+      "a": "Verwenden Sie nur Videos, die Sie selbst gemacht haben oder deren Nutzung Ihnen erlaubt ist. Das Urheberrecht schützt die meiste Musik und viele Aufnahmen."
+    },
+    {
+      "q": "Was ist, wenn das Video keinen Ton hat?",
+      "a": "Das Tool teilt Ihnen mit, dass kein Ton zum Extrahieren vorhanden ist."
+    }
+  ]
+}

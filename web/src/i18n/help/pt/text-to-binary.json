@@ -1,0 +1,37 @@
+{
+ "howTo": [
+  "Escolha Texto para código ou Código para texto.",
+  "Escolha a base: binário, hexadecimal, decimal ou octal.",
+  "Digite ou cole seu texto ou código. O resultado se atualiza enquanto você digita.",
+  "Toque em Copiar para usar o resultado."
+ ],
+ "benefits": [
+  "Quatro bases em uma só ferramenta.",
+  "Funciona com acentos, outros alfabetos e emojis, usando UTF-8.",
+  "Decodifica códigos com ou sem espaços.",
+  "Grátis e privado."
+ ],
+ "examples": [
+  "Hi em binário é 01001000 01101001.",
+  "Hi em hexadecimal é 48 69, e em decimal é 72 105.",
+  "A letra é tem dois bytes em UTF-8: C3 A9 em hexadecimal."
+ ],
+ "faq": [
+  {
+   "q": "Como o texto vira binário?",
+   "a": "Cada caractere é transformado em um ou mais bytes usando UTF-8, e cada byte é escrito como oito dígitos binários."
+  },
+  {
+   "q": "Por que às vezes um caractere gera vários códigos?",
+   "a": "Em UTF-8, as letras simples do inglês ocupam um byte, mas letras acentuadas, outros alfabetos e emojis ocupam de dois a quatro bytes."
+  },
+  {
+   "q": "Posso colar o binário sem espaços?",
+   "a": "Pode. Binário e hexadecimal sem espaços são divididos em bytes inteiros automaticamente, desde que o tamanho seja múltiplo de 8 ou de 2 dígitos."
+  },
+  {
+   "q": "Por que aparece um erro ao decodificar?",
+   "a": "O código pode ter um dígito que não pertence à base escolhida, um valor maior que 255 ou bytes que não formam um texto válido. Confira a base que você escolheu."
+  }
+ ]
+}

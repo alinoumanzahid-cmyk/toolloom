@@ -1,0 +1,30 @@
+{
+ "strings": {
+  "convertTitle": "Converter tamanhos de armazenamento",
+  "size": "Tamanho",
+  "fromUnit": "Unidade de origem",
+  "toUnit": "Unidade de destino",
+  "enterSize": "Digite um tamanho de zero ou mais.",
+  "fitTitle": "Quantos arquivos cabem",
+  "capacity": "Capacidade do disco ou cartão",
+  "capacityUnit": "Unidade da capacidade",
+  "fileSize": "Tamanho de um arquivo",
+  "fileSizeUnit": "Unidade do tamanho do arquivo",
+  "error.negative": "A capacidade não pode ser negativa.",
+  "error.fileZero": "O tamanho do arquivo deve ser maior que zero.",
+  "enterBoth": "Digite a capacidade e o tamanho do arquivo.",
+  "fileFits": "arquivo cabe",
+  "filesFit": "arquivos cabem",
+  "unit.B": "Bytes (B)",
+  "unit.KB": "Quilobytes (KB, 1.000 B)",
+  "unit.MB": "Megabytes (MB)",
+  "unit.GB": "Gigabytes (GB)",
+  "unit.TB": "Terabytes (TB)",
+  "unit.PB": "Petabytes (PB)",
+  "unit.KiB": "Kibibytes (KiB, 1.024 B)",
+  "unit.MiB": "Mebibytes (MiB)",
+  "unit.GiB": "Gibibytes (GiB)",
+  "unit.TiB": "Tebibytes (TiB)",
+  "unit.PiB": "Pebibytes (PiB)"
+ }
+}

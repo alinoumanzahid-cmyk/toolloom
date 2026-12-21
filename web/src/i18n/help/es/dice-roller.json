@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Escribe dados como d20, 2d6 o 3d8+2, o pulsa un botón rápido.",
+    "Pulsa Tirar para ver cada dado y el total.",
+    "Para lanzar monedas, elige cuántas y pulsa Lanzar.",
+    "Tus tiradas recientes aparecen más abajo."
+  ],
+  "benefits": [
+    "Notación estándar de juegos de mesa con modificador.",
+    "Hasta 100 dados con 2 a 1000 caras.",
+    "Resultados justos con los números aleatorios seguros de tu navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "2d6 tira dos dados de seis caras y los suma.",
+    "3d8+2 tira tres dados de ocho caras y suma 2.",
+    "Lanzar 10 monedas puede dar 6 caras y 4 cruces."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué significa 3d8+2?",
+      "a": "Tira tres dados de ocho caras cada uno, súmalos y suma 2. El primer número es cuántos dados, el número después de la d es cuántas caras, y un más o un menos añade una bonificación o una penalización."
+    },
+    {
+      "q": "¿Es realmente aleatorio?",
+      "a": "Sí. Usa el generador de números aleatorios seguro integrado en tu navegador y evita el pequeño sesgo de los métodos simples, así que todas las caras son igual de probables."
+    },
+    {
+      "q": "¿Puedo tirar un d100?",
+      "a": "Sí. Pulsa d100 o escribe d100. Sirve cualquier número de caras de 2 a 1000."
+    },
+    {
+      "q": "¿Se guardan mis tiradas?",
+      "a": "Las últimas diez aparecen en la página hasta que la cierres. No se envía ni se guarda nada en ningún otro sitio."
+    }
+  ]
+}

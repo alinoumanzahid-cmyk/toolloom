@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tempel JavaScript Anda ke dalam kotak.",
+    "Pilih apakah nama akan dipersingkat, dan centang ES module jika kode Anda berupa modul (memakai import atau export).",
+    "Tekan Minify dan lihat ukuran yang dihemat.",
+    "Tekan Salin dan uji hasilnya sebelum dipakai."
+  ],
+  "benefits": [
+    "Memakai Terser, minifier sumber terbuka yang banyak dipakai.",
+    "Menampilkan jumlah byte dan persentase yang dihemat.",
+    "Pesan galat yang jelas dengan baris dan kolom jika kode ada kesalahan.",
+    "Privat: kode Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Perkecil skrip kecil sebelum ditambahkan ke halaman web.",
+    "Cek seberapa kecil sebuah potongan kode dengan dan tanpa penggantian nama."
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini akan mengubah cara kerja kode saya?",
+      "a": "Dirancang agar tidak. Alat ini menghapus komentar dan spasi, mempersingkat nama yang bersifat lokal dalam fungsi, dan menyederhanakan ekspresi. Selalu uji kode hasil minify sebelum dipublikasikan."
+    },
+    {
+      "q": "Apa fungsi mempersingkat nama?",
+      "a": "Variabel dan fungsi di dalam fungsi lain diberi nama seperti a dan b. Nama di tingkat atas sebuah skrip dipertahankan, karena file lain mungkin memakainya. Matikan opsi ini untuk mempertahankan semua nama."
+    },
+    {
+      "q": "Apa fungsi opsi ES module?",
+      "a": "Centang untuk kode yang memakai import atau export. Modul punya cakupan sendiri, jadi Terser aman mempersingkat nama tingkat atas juga, yang menghemat lebih banyak. Nama yang diekspor selalu dipertahankan. Jangan centang untuk skrip biasa yang dipakai oleh skrip lain."
+    },
+    {
+      "q": "Apakah komentar saya disimpan?",
+      "a": "Tidak, semua komentar dihapus, termasuk komentar lisensi. Simpan salinan aslinya."
+    },
+    {
+      "q": "Apakah kode saya diunggah?",
+      "a": "Tidak. Minifier diunduh ke browser Anda saat pertama kali Anda menekan Minify, dan kode Anda diproses di sana."
+    },
+    {
+      "q": "Apakah ada batas ukuran?",
+      "a": "Hingga 2 juta karakter. File yang sangat besar bisa butuh beberapa detik."
+    }
+  ]
+}

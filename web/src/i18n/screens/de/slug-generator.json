@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "Slug-Generator",
+    "yourText": "Ihr Titel oder Text",
+    "separator": "Trennzeichen",
+    "dash": "Bindestrich (-)",
+    "underscore": "Unterstrich (_)",
+    "longest": "Längster Slug (Zeichen)",
+    "optional": "optional",
+    "lower": "In Kleinbuchstaben umwandeln",
+    "stopWords": "Kleine Wörter entfernen (a, the, of, and…)",
+    "yourSlug": "Ihr Slug"
+  }
+}

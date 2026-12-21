@@ -1,0 +1,43 @@
+{
+  "howTo": [
+    "Fügen Sie Ihr PDF hinzu.",
+    "Lesen Sie Titel, Autor, Datumsangaben und weitere Eigenschaften ab.",
+    "Prüfen Sie sie, bevor Sie die Datei weitergeben."
+  ],
+  "benefits": [
+    "Zeigt, was die Datei über Sie verrät, bevor Sie sie versenden.",
+    "Enthält Erstellungs- und Änderungsdatum in UTC.",
+    "Zeigt Seitenzahl, PDF-Version und die Größe der ersten Seite.",
+    "Privat: Ihr PDF verlässt nie Ihr Gerät."
+  ],
+  "examples": [
+    "Prüfen Sie, ob in einem Vertrag noch Ihr Name als Autor steht, bevor Sie ihn per E-Mail senden.",
+    "Sehen Sie, mit welchem Programm ein PDF erstellt und wann es zuletzt geändert wurde."
+  ],
+  "faq": [
+    {
+      "q": "Was sind PDF-Metadaten?",
+      "a": "Informationen, die zusätzlich zu den Seiten in einem PDF gespeichert sind: Titel, Autor, Thema, Stichwörter, das erstellende Programm und Datumsangaben."
+    },
+    {
+      "q": "Warum ist das wichtig?",
+      "a": "Sie können Ihren Namen, Ihre Firma oder die verwendete Software zeigen. Prüfen Sie sie, bevor Sie eine Datei öffentlich weitergeben."
+    },
+    {
+      "q": "Warum steht bei manchen Feldern Nicht festgelegt?",
+      "a": "Das Programm, das das PDF erstellt hat, hat für dieses Feld keinen Wert gespeichert."
+    },
+    {
+      "q": "Zeigt das jedes versteckte Detail?",
+      "a": "Es zeigt die Standardeigenschaften des Dokuments. Manche Programme legen zusätzliche Angaben an anderen Stellen ab, die dieses Tool nicht liest."
+    },
+    {
+      "q": "Kann ich die Metadaten hier bearbeiten?",
+      "a": "Noch nicht. Dieses Tool zeigt sie nur an."
+    },
+    {
+      "q": "Wird mein PDF hochgeladen?",
+      "a": "Nein. Es wird in Ihrem Browser gelesen und nie an einen Server gesendet."
+    }
+  ]
+}

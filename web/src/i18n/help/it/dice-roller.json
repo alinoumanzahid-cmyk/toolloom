@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scrivi i dadi, per esempio d20, 2d6 o 3d8+2, oppure premi un pulsante rapido.",
+    "Premi Lancia per vedere ogni dado e il totale.",
+    "Per lanciare monete, scegli quante e premi Lancia la moneta.",
+    "I tuoi ultimi lanci sono elencati qui sotto."
+  ],
+  "benefits": [
+    "Notazione standard da gioco da tavolo, con modificatore.",
+    "Fino a 100 dadi con da 2 a 1000 facce.",
+    "Risultati equi grazie ai numeri casuali sicuri del tuo browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "2d6 lancia due dadi a sei facce e li somma.",
+    "3d8+2 lancia tre dadi a otto facce e aggiunge 2.",
+    "Lanciando 10 monete potresti ottenere 6 teste e 4 croci."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa significa 3d8+2?",
+      "a": "Lancia tre dadi con otto facce ciascuno, sommali e aggiungi 2. Il primo numero indica quanti dadi, il numero dopo la d indica quante facce, e un più o un meno aggiunge un bonus o una penalità."
+    },
+    {
+      "q": "È davvero casuale?",
+      "a": "Sì. Usa il generatore di numeri casuali sicuro integrato nel browser ed evita la piccola distorsione dei metodi semplici, quindi ogni faccia ha la stessa probabilità."
+    },
+    {
+      "q": "Posso lanciare un d100?",
+      "a": "Sì. Premi d100 oppure scrivi d100. Funziona qualsiasi numero di facce da 2 a 1000."
+    },
+    {
+      "q": "I miei lanci vengono salvati?",
+      "a": "Gli ultimi dieci restano elencati nella pagina finché non la chiudi. Non viene inviato né salvato nulla altrove."
+    }
+  ]
+}

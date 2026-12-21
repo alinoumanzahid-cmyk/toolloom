@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Pilih file video atau seret ke kotak.",
+    "Pilih kualitas MP3. 192 kbps adalah keseimbangan yang baik.",
+    "Tekan Ekstrak MP3 dan tunggu. Saat pertama kali, konverter 30 MB akan diunduh.",
+    "MP3 tersimpan di folder unduhan."
+  ],
+  "benefits": [
+    "Bisa untuk MP4, MOV, MKV, WebM, AVI, dan format video umum lainnya.",
+    "Empat tingkat kualitas dari 128 hingga 320 kbps.",
+    "Video Anda tidak pernah keluar dari perangkat.",
+    "Tanpa daftar akun, tanpa watermark, dan tanpa batas durasi selain ukuran file."
+  ],
+  "examples": [
+    "Simpan audio dari rekaman kuliah untuk didengarkan saat bepergian.",
+    "Ambil musik dari video yang Anda buat sendiri.",
+    "Ubah rekaman wawancara menjadi MP3 kecil yang bisa dibagikan."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa konversi pertama butuh waktu?",
+      "a": "Konverter (sekitar 30 MB) diunduh saat pertama kali, lalu disimpan oleh browser Anda. Konversi berikutnya langsung dimulai."
+    },
+    {
+      "q": "Berapa ukuran file terbesar yang bisa dipakai?",
+      "a": "300 MB. Video disimpan di memori browser Anda selama dikonversi."
+    },
+    {
+      "q": "Kualitas mana yang sebaiknya dipilih?",
+      "a": "128 kbps cukup untuk suara bicara, 192 kbps cocok untuk kebanyakan musik, dan 256 atau 320 kbps memberi suara terbaik dengan ukuran lebih besar."
+    },
+    {
+      "q": "Bolehkah mengambil audio dari video yang bukan milik saya?",
+      "a": "Gunakan hanya video yang Anda buat atau yang Anda punya izin untuk memakainya. Hukum hak cipta melindungi sebagian besar musik dan rekaman."
+    },
+    {
+      "q": "Bagaimana jika videonya tidak ada suara?",
+      "a": "Alat ini akan memberi tahu bahwa tidak ada audio yang bisa diekstrak."
+    }
+  ]
+}

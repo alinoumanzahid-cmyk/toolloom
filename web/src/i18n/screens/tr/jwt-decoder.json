@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "JWT çözücü",
+    "pasteLabel": "Bir JWT yapıştırın",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "Bu belirtecin son kullanma zamanı yok.",
+    "state.valid": "Bu belirtecin süresi dolmadı.",
+    "state.expired": "Bu belirtecin süresi doldu.",
+    "state.not-yet": "Bu belirteç henüz geçerli değil.",
+    "signature.pre": "İmza burada",
+    "signature.bold": "kontrol edilmez",
+    "signature.post": ", bu yüzden çözülen bir belirteci kimin gönderdiğinin kanıtı saymayın.",
+    "header": "Başlık",
+    "payload": "İçerik",
+    "signature": "İmza",
+    "empty": "(boş)",
+    "time.iat": "Düzenlenme zamanı",
+    "time.nbf": "Şundan önce geçerli değil",
+    "time.exp": "Sona erme zamanı",
+    "error.empty": "Çözmek için bir belirteç yapıştırın.",
+    "error.parts": "Bir JWT noktalarla ayrılmış üç bölümden oluşur. Bu metin öyle değil.",
+    "error.notObject.header": "Başlık bir JSON nesnesi değil.",
+    "error.notObject.payload": "İçerik bir JSON nesnesi değil.",
+    "error.decode.header": "Başlık çözülemedi. Belirtecin eksiksiz olduğundan emin olun.",
+    "error.decode.payload": "İçerik çözülemedi. Belirtecin eksiksiz olduğundan emin olun.",
+    "privacy": "Çözme işlemi tarayıcınızda yapılır. Belirteç hiçbir yere gönderilmez."
+  }
+}

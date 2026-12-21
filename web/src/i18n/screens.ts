@@ -87,6 +87,60 @@ export const SCREEN_TOOLS: Record<string, string> = {
   'svg-to-png': 'svg-to-png',
   'fuel-cost-calculator': 'fuel-cost-calculator',
   'image-to-base64': 'image-to-base64',
+  '3gp-to-mp4': 'video-converter',
+  'avi-to-mp4': 'video-converter',
+  'flv-to-mp4': 'video-converter',
+  'mkv-to-avi': 'video-converter',
+  'mkv-to-mp4': 'video-converter',
+  'mov-to-mp4': 'video-converter',
+  'mp4-to-avi': 'video-converter',
+  'mp4-to-mov': 'video-converter',
+  'mp4-to-webm': 'video-converter',
+  'mpeg-to-mp4': 'video-converter',
+  'mts-to-mp4': 'video-converter',
+  'webm-to-mp4': 'video-converter',
+  'wmv-to-mp4': 'video-converter',
+  'mov-to-gif': 'video-gif-maker',
+  'mp4-to-gif': 'video-gif-maker',
+  'amazon-fba-calculator': 'amazon-fba-calculator',
+  'barcode-generator': 'barcode-generator',
+  'break-even-calculator': 'break-even-calculator',
+  'css-minifier': 'css-minifier',
+  'csv-to-json': 'csv-to-json',
+  'dice-roller': 'dice-roller',
+  'ebay-fee-calculator': 'ebay-fee-calculator',
+  'email-signature-generator': 'email-signature-generator',
+  'etsy-fee-calculator': 'etsy-fee-calculator',
+  'fancy-text-generator': 'fancy-text-generator',
+  'html-formatter': 'html-formatter',
+  'image-to-text': 'image-to-text',
+  'invoice-generator': 'invoice-generator',
+  'javascript-minifier': 'javascript-minifier',
+  'json-to-csv': 'json-to-csv',
+  'jwt-decoder': 'jwt-decoder',
+  'morse-code-translator': 'morse-code-translator',
+  'mp4-to-mp3': 'mp4-to-mp3',
+  'number-base-converter': 'number-base-converter',
+  'pdf-metadata-viewer': 'pdf-metadata-viewer',
+  'random-picker-wheel': 'random-picker-wheel',
+  'roas-break-even-calculator': 'roas-break-even-calculator',
+  'roas-calculator': 'roas-calculator',
+  'shipping-cost-calculator': 'shipping-cost-calculator',
+  'shopify-profit-calculator': 'shopify-profit-calculator',
+  'sign-pdf': 'sign-pdf',
+  'slug-generator': 'slug-generator',
+  'storage-calculator': 'storage-calculator',
+  'text-diff-checker': 'text-diff-checker',
+  'text-formatter': 'text-formatter',
+  'text-to-binary': 'text-to-binary',
+  'url-shortener': 'url-shortener',
+  'utm-link-builder': 'utm-link-builder',
+  'video-compressor': 'video-compressor',
+};
+/** Pages that use helper widgets of another page's component also load that page's strings (the video helpers, for example). */
+const SHARED: Record<string, string[]> = {
+  'mp4-to-mp3': ['video-converter'],
+  'video-compressor': ['video-converter'],
 };
 export const isScreenTool = (slug: string): boolean => slug in SCREEN_TOOLS;
 
@@ -101,10 +155,13 @@ async function read(locale: string, file: string): Promise<Dict> {
 /** The text for a tool: its own strings plus the shared ones. A missing translation falls back to English. */
 export async function loadScreen(locale: Locale, slug: string): Promise<Dict> {
   const file = SCREEN_TOOLS[slug];
-  const [enCommon, enTool, locCommon, locTool] = await Promise.all([
-    read('en', 'common'), file ? read('en', file) : {}, locale === 'en' ? {} : read(locale, 'common'), file && locale !== 'en' ? read(locale, file) : {},
+  const files = [...(file ? SHARED[file] ?? [] : []), ...(file ? [file] : [])];
+  const parts = await Promise.all([
+    read('en', 'common'),
+    ...files.map((f) => read('en', f)),
+    ...(locale === 'en' ? [] : [read(locale, 'common'), ...files.map((f) => read(locale, f))]),
   ]);
-  return { ...enCommon, ...enTool, ...locCommon, ...locTool };
+  return Object.assign({}, ...parts);
 }
 
 /** The translated how-to, benefits, examples and FAQ of a tool, or null to use the English text. */

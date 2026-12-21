@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Ketik dadu seperti d20, 2d6, atau 3d8+2, atau tekan tombol cepat.",
+    "Tekan Lempar untuk melihat tiap dadu dan totalnya.",
+    "Untuk melempar koin, pilih jumlahnya lalu tekan Lempar koin.",
+    "Lemparan terbaru Anda tercantum di bawah."
+  ],
+  "benefits": [
+    "Notasi standar permainan papan dengan modifier.",
+    "Hingga 100 dadu dengan 2 sampai 1000 sisi.",
+    "Hasil adil dari bilangan acak aman milik browser Anda.",
+    "Gratis, tanpa daftar akun."
+  ],
+  "examples": [
+    "2d6 melempar dua dadu enam sisi lalu menjumlahkannya.",
+    "3d8+2 melempar tiga dadu delapan sisi lalu menambah 2.",
+    "Melempar 10 koin bisa menghasilkan 6 gambar dan 4 angka."
+  ],
+  "faq": [
+    {
+      "q": "Apa arti 3d8+2?",
+      "a": "Lempar tiga dadu yang masing-masing bersisi delapan, jumlahkan, lalu tambah 2. Angka pertama adalah jumlah dadu, angka setelah d adalah jumlah sisi, dan tanda plus atau minus menambah bonus atau penalti."
+    },
+    {
+      "q": "Apakah benar-benar acak?",
+      "a": "Ya. Alat ini memakai generator bilangan acak aman bawaan browser Anda, dan menghindari bias kecil yang dimiliki cara sederhana, sehingga setiap sisi punya peluang yang sama."
+    },
+    {
+      "q": "Bisakah melempar d100?",
+      "a": "Bisa. Tekan d100, atau ketik d100. Jumlah sisi berapa pun dari 2 sampai 1000 bisa dipakai."
+    },
+    {
+      "q": "Apakah lemparan saya disimpan?",
+      "a": "Sepuluh lemparan terakhir ditampilkan di halaman sampai Anda menutupnya. Tidak ada yang dikirim atau disimpan di tempat lain."
+    }
+  ]
+}

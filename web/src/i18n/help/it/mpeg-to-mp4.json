@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Scegli o trascina un video MPEG (fino a 300 MB).",
+    "Premi Converti in MP4. La prima volta vengono scaricati circa 30 MB di codice del convertitore.",
+    "Attendi la conversione. I video lunghi possono richiedere diversi minuti.",
+    "Il file MP4 viene salvato nei download."
+  ],
+  "benefits": [
+    "Funziona con i file MPEG che i browser non riescono a riprodurre o convertire da soli.",
+    "Nessun caricamento, nessuna filigrana, nessuna registrazione.",
+    "Video H.264 e audio AAC, che si riproducono quasi ovunque.",
+    "Mostra l'avanzamento e permette di annullare."
+  ],
+  "examples": [
+    "Trasforma un vecchio file MPEG in un MP4 che si riproduce su un telefono.",
+    "Converti un file MPEG in MP4 prima di condividerlo."
+  ],
+  "faq": [
+    {
+      "q": "Il mio video viene caricato?",
+      "a": "No. La conversione avviene nel tuo browser. Non viene inviato nulla a un server."
+    },
+    {
+      "q": "Perché è lento?",
+      "a": "Esegue un convertitore video completo (FFmpeg) dentro il browser, usando un solo core del processore. Qualche minuto di video può richiedere qualche minuto di conversione, e un telefono è più lento di un computer. Tieni aperta questa scheda."
+    },
+    {
+      "q": "Perché scarica 30 MB?",
+      "a": "Il programma di conversione pesa circa 30 MB. Viene scaricato la prima volta che usi uno di questi convertitori e poi il browser lo conserva, così gli usi successivi partono subito."
+    },
+    {
+      "q": "La qualità peggiora?",
+      "a": "Il video viene convertito di nuovo, quindi c'è una piccola perdita di qualità, come in qualsiasi conversione. Le impostazioni puntano a una buona qualità con un peso del file ragionevole."
+    },
+    {
+      "q": "E i video MPEG di DVD o vecchie videocamere?",
+      "a": "I file .mpg e .mpeg standard funzionano. Il video interlacciato viene sistemato automaticamente. Le cartelle DVD (VIDEO_TS) e i dischi protetti non sono supportati."
+    },
+    {
+      "q": "Quanto può essere grande il file?",
+      "a": "Fino a 300 MB. Il video e il risultato restano entrambi nella memoria del browser, quindi i file molto grandi possono dare errore. Chiudere le altre schede aiuta."
+    },
+    {
+      "q": "Che software usa?",
+      "a": "FFmpeg, un software libero e open source con licenza GPL. Trovi licenze e codice sorgente nella pagina Open source."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "Pemformat teks",
+    "label.input": "Teks Anda",
+    "label.result": "Hasil",
+    "placeholder.input": "Tempel teks Anda di sini…",
+    "placeholder.result": "Teks yang sudah dibersihkan muncul di sini.",
+    "legend": "Langkah pembersihan",
+    "step.trimLines": "Hapus spasi di awal dan akhir setiap baris",
+    "step.collapseSpaces": "Ganti spasi dan tab berulang dengan satu spasi",
+    "step.removeEmptyLines": "Hapus baris kosong",
+    "step.removeDuplicates": "Hapus baris duplikat",
+    "step.sortLines": "Urutkan baris A sampai Z",
+    "step.joinLines": "Gabungkan semua baris menjadi satu paragraf"
+  }
+}

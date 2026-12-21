@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ingresa el precio de venta y el costo del producto.",
+    "Agrega el envío, las comisiones y otros costos por pedido.",
+    "Si quieres, ingresa el porcentaje de ganancia que buscas después de la publicidad.",
+    "Lee tu ROAS de equilibrio y el costo máximo por pedido."
+  ],
+  "benefits": [
+    "ROAS de equilibrio y costo por pedido de equilibrio.",
+    "ROAS objetivo para la ganancia que quieres.",
+    "Cuenta las comisiones y el envío, no solo el costo del producto.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Un producto de 50.00 que cuesta 15.00 con 5.00 de envío: ¿qué ROAS cubre la publicidad?",
+    "Mira el ROAS que necesitas para quedarte con un 10% de ganancia."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el ROAS de equilibrio?",
+      "a": "El retorno de la inversión publicitaria en el que los anuncios se pagan exactamente solos. Es igual al precio de venta dividido entre la ganancia por pedido antes de la publicidad."
+    },
+    {
+      "q": "¿Por qué es mayor que 1?",
+      "a": "Solo una parte de cada venta es ganancia después de los costos. Los ingresos deben ser varias veces el gasto publicitario para cubrir los costos además de los anuncios."
+    },
+    {
+      "q": "¿Qué es el ROAS objetivo?",
+      "a": "El ROAS que te deja el porcentaje de ganancia que ingresaste después de la publicidad, medido sobre los ingresos."
+    },
+    {
+      "q": "¿Qué costos debo incluir?",
+      "a": "El costo del producto, el envío, el empaque, las comisiones de pago y cualquier otra cosa que pagues por pedido, para que el resultado no sea demasiado optimista."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

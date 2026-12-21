@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "Convertisseur de base numérique",
+    "numberBase.number": "Nombre",
+    "numberBase.writtenIn": "Écrit en base",
+    "base.2": "Binaire (2)",
+    "base.8": "Octal (8)",
+    "base.10": "Décimal (10)",
+    "base.16": "Hexadécimal (16)",
+    "base.36": "Base 36",
+    "numberBase.another": "Autre base",
+    "numberBase.customAria": "Base personnalisée",
+    "numberBase.range": "Utilisez de 2 à 36.",
+    "numberBase.groups": "Binaire, par groupes",
+    "numberBase.note": "Fonctionne avec de très grands nombres entiers. Les lettres a à z représentent les chiffres 10 à 35. Les préfixes 0x, 0b et 0o et le signe moins sont acceptés."
+  }
+}

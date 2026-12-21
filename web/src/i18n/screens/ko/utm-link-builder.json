@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "UTM 링크 빌더",
+    "websiteUrl": "웹사이트 URL",
+    "campaignSource": "캠페인 소스",
+    "campaignMedium": "캠페인 매체",
+    "campaignName": "캠페인 이름",
+    "campaignId": "캠페인 ID",
+    "campaignTerm": "캠페인 검색어",
+    "campaignContent": "캠페인 콘텐츠",
+    "required": "필수",
+    "optional": "선택",
+    "optionalTerm": "선택, 유료 키워드",
+    "optionalContent": "선택, 광고 구분용",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "옵션",
+    "lowercase": "모든 값을 소문자로 변환",
+    "spacesInValues": "값 안의 공백",
+    "spaceEncode": "%20으로 인코딩",
+    "spaceUnderscore": "_로 바꾸기",
+    "spaceHyphen": "-로 바꾸기",
+    "taggedLink": "태그가 붙은 링크",
+    "utmPlaceholder": "utm 태그가 붙은 링크가 여기에 표시됩니다.",
+    "copyLink": "링크 복사",
+    "error.enterUrl": "페이지의 웹 주소(URL)를 입력하세요.",
+    "error.invalidUrl": "올바른 웹 주소가 아닙니다. https:// 또는 http://로 시작하세요.",
+    "error.urlProtocol": "주소는 https:// 또는 http://로 시작해야 합니다.",
+    "error.enterSource": "캠페인 소스를 입력하세요. 예: newsletter, google",
+    "error.enterMedium": "캠페인 매체를 입력하세요. 예: email, cpc",
+    "error.enterCampaign": "캠페인 이름을 입력하세요. 예: spring_sale"
+  }
+}

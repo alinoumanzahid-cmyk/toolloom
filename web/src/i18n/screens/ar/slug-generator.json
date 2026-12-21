@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "مولّد الروابط المختصرة (Slug)",
+    "yourText": "عنوانك أو نصك",
+    "separator": "الفاصل",
+    "dash": "شرطة (-)",
+    "underscore": "شرطة سفلية (_)",
+    "longest": "أطول Slug (بالأحرف)",
+    "optional": "اختياري",
+    "lower": "تحويله إلى أحرف صغيرة",
+    "stopWords": "حذف الكلمات القصيرة (a, the, of, and…)",
+    "yourSlug": "الـ Slug الناتج"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "JavaScript मिनिफ़ायर",
+    "jsMinifier.yourJs": "आपका JavaScript",
+    "jsMinifier.placeholder": "JavaScript यहाँ पेस्ट करें…",
+    "options": "विकल्प",
+    "jsMinifier.rename": "फ़ंक्शन के अंदर के वेरिएबल और फ़ंक्शन नाम छोटे करें",
+    "jsMinifier.module": "मेरा कोड ES मॉड्यूल है (टॉप-लेवल नाम भी छोटे होंगे)",
+    "jsMinifier.minify": "मिनिफ़ाई करें",
+    "jsMinifier.minifying": "मिनिफ़ाई हो रहा है…",
+    "jsMinifier.lineColumn": "लाइन {line}, कॉलम {column}: ",
+    "jsMinifier.line": "लाइन {line}: ",
+    "result": "नतीजा",
+    "jsMinifier.outPlaceholder": "मिनिफ़ाई किया कोड यहाँ दिखेगा।",
+    "saved": "{before} → {after}। {saved} ({percent}%) की बचत।",
+    "common.copy": "कॉपी करें",
+    "common.copied": "कॉपी हो गया",
+    "common.clear": "साफ़ करें"
+  }
+}

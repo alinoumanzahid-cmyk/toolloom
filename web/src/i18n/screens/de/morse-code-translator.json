@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "Morsecode-Übersetzer",
+    "morse.direction": "Richtung",
+    "morse.textToMorse": "Text in Morsecode",
+    "morse.morseToText": "Morsecode in Text",
+    "morse.yourText": "Ihr Text",
+    "morse.yourMorse": "Ihr Morsecode",
+    "morse.separate": "Trennen Sie Buchstaben mit einem Leerzeichen und Wörter mit / oder zwei Leerzeichen.",
+    "morse.skipped": "Übersprungen, weil es im Morsecode kein Zeichen dafür gibt: {chars}",
+    "morse.result": "Ergebnis",
+    "morse.speedBefore": "Wiedergabegeschwindigkeit: ",
+    "morse.speedAfter": " Wörter pro Minute",
+    "morse.speed": "Geschwindigkeit",
+    "morse.stop": "Stopp",
+    "morse.play": "Ton abspielen",
+    "common.clear": "Leeren"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wählen Sie Text zu Code oder Code zu Text.",
+    "Wählen Sie das Zahlensystem: binär, hexadezimal, dezimal oder oktal.",
+    "Geben Sie Ihren Text oder Code ein oder fügen Sie ihn ein. Das Ergebnis aktualisiert sich während der Eingabe.",
+    "Drücken Sie auf Kopieren, um das Ergebnis zu verwenden."
+  ],
+  "benefits": [
+    "Vier Zahlensysteme in einem Tool.",
+    "Funktioniert mit Akzenten, anderen Schriften und Emoji dank UTF-8.",
+    "Entschlüsselt Codes mit oder ohne Leerzeichen.",
+    "Kostenlos und privat."
+  ],
+  "examples": [
+    "Hi lautet binär 01001000 01101001.",
+    "Hi lautet hexadezimal 48 69 und dezimal 72 105.",
+    "Der Buchstabe é besteht in UTF-8 aus zwei Byte: hexadezimal C3 A9."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird Text zu Binärcode?",
+      "a": "Jedes Zeichen wird mit UTF-8 in ein oder mehrere Byte umgewandelt, und jedes Byte wird als acht Binärziffern geschrieben."
+    },
+    {
+      "q": "Warum ergibt ein Zeichen manchmal mehrere Codes?",
+      "a": "In UTF-8 brauchen einfache englische Buchstaben ein Byte, Buchstaben mit Akzent, andere Schriften und Emoji dagegen zwei bis vier Byte."
+    },
+    {
+      "q": "Kann ich den Binärcode ohne Leerzeichen einfügen?",
+      "a": "Ja. Binär- und Hexcode ohne Leerzeichen wird automatisch in ganze Byte geteilt, sofern die Länge ein Vielfaches von 8 beziehungsweise 2 Ziffern ist."
+    },
+    {
+      "q": "Warum sehe ich beim Entschlüsseln einen Fehler?",
+      "a": "Der Code enthält womöglich eine Ziffer, die nicht zum gewählten System gehört, einen Wert über 255 oder Byte, die kein gültiger Text sind. Prüfen Sie das gewählte Zahlensystem."
+    }
+  ]
+}

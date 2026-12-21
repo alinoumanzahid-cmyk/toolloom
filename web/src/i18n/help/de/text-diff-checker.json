@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie links den Originaltext und rechts den neuen Text ein.",
+    "Wählen Sie, ob Groß- und Kleinschreibung oder zusätzliche Leerzeichen ignoriert werden sollen.",
+    "Lesen Sie das Ergebnis ab: Rote Zeilen wurden entfernt, grüne hinzugefügt.",
+    "Prüfen Sie die Summen über dem Ergebnis."
+  ],
+  "benefits": [
+    "Zeigt hinzugefügte, entfernte und unveränderte Zeilen.",
+    "Hebt die geänderten Wörter innerhalb einer Zeile hervor.",
+    "Kann Groß- und Kleinschreibung und Leerzeichen ignorieren.",
+    "Privat: Ihre Texte verlassen nie Ihren Browser."
+  ],
+  "examples": [
+    "Vergleichen Sie zwei Fassungen eines Vertragsabsatzes, um Änderungen zu erkennen.",
+    "Prüfen Sie, was sich zwischen zwei Kopien einer Konfigurationsdatei geändert hat."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird verglichen?",
+      "a": "Zeilenweise. Es wird die größte Menge übereinstimmender Zeilen gesucht, damit möglichst wenige Zeilen als geändert angezeigt werden."
+    },
+    {
+      "q": "Was bedeuten die Farben?",
+      "a": "Rot mit Minuszeichen stand im Original, aber nicht im neuen Text. Grün mit Pluszeichen ist neu. Graue Zeilen sind gleich."
+    },
+    {
+      "q": "Gibt es eine Größenbegrenzung?",
+      "a": "Jeder Text kann bis zu 3.000 Zeilen haben."
+    },
+    {
+      "q": "Kann es kleine Unterschiede ignorieren?",
+      "a": "Ja. Mit Groß-/Kleinschreibung ignorieren und Zusätzliche Leerzeichen ignorieren gelten Zeilen, die sich nur darin unterscheiden, als gleich."
+    },
+    {
+      "q": "Wird mein Text hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

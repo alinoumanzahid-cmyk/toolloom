@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "I tuoi risultati",
+    "empty": "Compila i campi segnati nel modulo per vedere i risultati.",
+    "na": "n/d",
+    "error.number": "{label}: inserisci un numero.",
+    "error.negative": "{label} non può essere negativo.",
+    "error.max": "{label} non può essere superiore a {max}.",
+    "note": "La commissione di segnalazione di Amazon dipende dalla categoria e la commissione FBA dalle dimensioni e dal peso del prodotto: cercale nel tariffario di Amazon o in Seller Central e inseriscile. Il 15% è solo un valore di partenza.",
+    "group.product": "Il tuo prodotto",
+    "group.fees": "Commissioni Amazon",
+    "field.price": "Prezzo di vendita",
+    "field.itemCost": "Costo del prodotto (per unità)",
+    "field.inbound": "Spedizione ad Amazon (per unità)",
+    "field.storage": "Costi di stoccaggio (per unità)",
+    "field.adCost": "Pubblicità (per unità venduta)",
+    "field.other": "Altri costi (per unità)",
+    "field.referralPct": "Commissione di segnalazione (%)",
+    "field.fbaFee": "Commissione di evasione FBA (per unità)",
+    "row.referral": "Commissione di segnalazione",
+    "row.fees": "Commissioni Amazon (segnalazione + FBA)",
+    "row.profit": "Profitto per unità",
+    "row.margin": "Margine di profitto",
+    "row.roi": "ROI sul costo del prodotto",
+    "row.breakEven": "Prezzo di pareggio"
+  }
+}

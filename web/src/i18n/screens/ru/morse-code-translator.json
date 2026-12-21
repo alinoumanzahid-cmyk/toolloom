@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "Переводчик азбуки Морзе",
+    "morse.direction": "Направление",
+    "morse.textToMorse": "Текст в азбуку Морзе",
+    "morse.morseToText": "Азбука Морзе в текст",
+    "morse.yourText": "Ваш текст",
+    "morse.yourMorse": "Ваш код Морзе",
+    "morse.separate": "Разделяйте буквы пробелом, а слова символом / или двумя пробелами.",
+    "morse.skipped": "Пропущено, так как в азбуке Морзе нет кода для: {chars}",
+    "morse.result": "Результат",
+    "morse.speedBefore": "Скорость воспроизведения: ",
+    "morse.speedAfter": " слов в минуту",
+    "morse.speed": "Скорость",
+    "morse.stop": "Стоп",
+    "morse.play": "Воспроизвести звук",
+    "common.clear": "Очистить"
+  }
+}

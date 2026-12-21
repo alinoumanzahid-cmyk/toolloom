@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "ariaLabel": "Video sıkıştırıcı",
+    "shrink": "Ne kadar küçültülsün",
+    "level.light": "Hafif: iyi kalite, biraz daha küçük",
+    "level.balanced": "Dengeli: çok daha küçük, hâlâ iyi görünür",
+    "level.strong": "Güçlü: en küçük dosya, daha düşük kalite",
+    "smaller": "%{saved} daha küçük.",
+    "notSmaller": "Sonuç orijinalden küçük değil, isterseniz orijinali saklayın.",
+    "compress": "Videoyu sıkıştır",
+    "privacy": "Videonuz cihazınızda kalır. Sıkıştırma yavaştır, bu yüzden uzun videolar dakikalarca sürebilir. Bu araç ilk kullanımda yaklaşık 30 MB indirir. FFmpeg kullanır (Açık kaynak bölümüne bakın)."
+  }
+}

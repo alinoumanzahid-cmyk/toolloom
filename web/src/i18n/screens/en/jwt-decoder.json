@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "JWT decoder",
+    "pasteLabel": "Paste a JWT",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "This token has no expiry time.",
+    "state.valid": "This token has not expired.",
+    "state.expired": "This token has expired.",
+    "state.not-yet": "This token is not valid yet.",
+    "signature.pre": "The signature is",
+    "signature.bold": "not checked",
+    "signature.post": "here, so do not treat a decoded token as proof of who sent it.",
+    "header": "Header",
+    "payload": "Payload",
+    "signature": "Signature",
+    "empty": "(empty)",
+    "time.iat": "Issued at",
+    "time.nbf": "Not valid before",
+    "time.exp": "Expires",
+    "error.empty": "Paste a token to decode it.",
+    "error.parts": "A JWT has three parts separated by dots. This text does not.",
+    "error.notObject.header": "The header is not a JSON object.",
+    "error.notObject.payload": "The payload is not a JSON object.",
+    "error.decode.header": "The header could not be decoded. Check that the token is complete.",
+    "error.decode.payload": "The payload could not be decoded. Check that the token is complete.",
+    "privacy": "Decoding happens in your browser. The token is never sent anywhere."
+  }
+}

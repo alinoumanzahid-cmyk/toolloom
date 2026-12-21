@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie Ihre Fixkosten für den Zeitraum ein.",
+    "Geben Sie Ihren Verkaufspreis und die variablen Kosten pro Stück ein.",
+    "Geben Sie optional den gewünschten Gewinn ein.",
+    "Lesen Sie die benötigten Stückzahlen und den Umsatz ab."
+  ],
+  "benefits": [
+    "Break-even-Menge und -Umsatz in einem Schritt.",
+    "Optionales Gewinnziel.",
+    "Zeigt Deckungsbeitrag pro Stück und Marge.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "5.000 Fixkosten, 50 Preis, 30 variable Kosten: 250 Stück bis zum Break-even.",
+    "Fügen Sie ein Gewinnziel von 2.000 hinzu, um die nötige Stückzahl zu sehen."
+  ],
+  "faq": [
+    {
+      "q": "Was sind Fixkosten und variable Kosten?",
+      "a": "Fixkosten bleiben gleich, egal wie viel Sie verkaufen, zum Beispiel die Miete. Variable Kosten steigen mit jedem Stück, zum Beispiel Material und Versand."
+    },
+    {
+      "q": "Was ist der Deckungsbeitrag pro Stück?",
+      "a": "Der Verkaufspreis minus die variablen Kosten. Jeder Verkauf trägt diesen Betrag zu Ihren Fixkosten bei."
+    },
+    {
+      "q": "Warum wird aufgerundet?",
+      "a": "Sie können kein halbes Stück verkaufen, deshalb ist das Ergebnis die erste ganze Stückzahl, die den Break-even-Punkt erreicht oder übersteigt."
+    },
+    {
+      "q": "Was ist, wenn der Preis unter den variablen Kosten liegt?",
+      "a": "Jeder Verkauf bringt Verlust, Sie können also nie den Break-even erreichen. Das Tool rät Ihnen, den Preis zu erhöhen oder die Kosten zu senken."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 'use client';
 
 import { useId, useRef, useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { BARCODE_TYPES, QUIET, barRuns, barcodeSvg, displayText, encodeBarcode, type BarcodeType } from '@/lib/barcode';
 import { buildUtm, type UtmOptions } from '@/lib/gen/utm';
 import { FONTS, signatureHtml, type SignatureFields } from '@/lib/gen/signature';
@@ -17,6 +18,36 @@ function useCopy(value: string) {
   };
   return { copied, copy };
 }
+type S = ReturnType<typeof useScreen>['s'];
+const LIB_ERRORS: Record<string, string> = {
+  'EAN-13 needs 12 digits (the check digit is added) or 13 digits.': 'error.ean13Digits',
+  'UPC-A needs 11 digits (the check digit is added) or 12 digits.': 'error.upcaDigits',
+  'Enter some text.': 'error.enterText',
+  'Use 40 characters or fewer.': 'error.max40',
+  'Use 80 characters or fewer.': 'error.max80',
+  'Code 128 here supports letters, digits and keyboard symbols only (no accents or emoji).': 'error.code128Chars',
+  'Enter the web address (URL) of your page.': 'error.enterUrl',
+  'That is not a valid web address. Start with https:// or http://.': 'error.invalidUrl',
+  'The address must start with https:// or http://.': 'error.urlProtocol',
+  'Enter a campaign source, for example newsletter or google.': 'error.enterSource',
+  'Enter a campaign medium, for example email or cpc.': 'error.enterMedium',
+  'Enter a campaign name, for example spring_sale.': 'error.enterCampaign',
+  'Enter your name.': 'error.enterName',
+  'The email address does not look right.': 'error.emailInvalid',
+  'The website must be a web address such as example.com or https://example.com.': 'error.websiteInvalid',
+};
+// s('error.ean13Digits') s('error.upcaDigits') s('error.enterText') s('error.max40') s('error.max80') s('error.code128Chars')
+// s('error.enterUrl') s('error.invalidUrl') s('error.urlProtocol') s('error.enterSource') s('error.enterMedium') s('error.enterCampaign')
+// s('error.enterName') s('error.emailInvalid') s('error.websiteInvalid') s('error.checkDigit') s('error.code39Char')
+function libError(s: S, text: string): string {
+  const key = LIB_ERRORS[text];
+  if (key) return s(key);
+  const cd = /^The last digit should be (\d) for these numbers, not (\d)\./.exec(text);
+  if (cd) return s('error.checkDigit', { cd: cd[1], last: cd[2] });
+  const c39 = /^Code 39 cannot hold “([\s\S]*)”\. Use capital/.exec(text);
+  if (c39) return s('error.code39Char', { bad: c39[1] });
+  return text;
+}
 function TextField({ label, value, onChange, hint, type = 'text', placeholder }: { label: string; value: string; onChange: (v: string) => void; hint?: string; type?: string; placeholder?: string }) {
   return (
     <label className="field"><span>{label}{hint && <small className="muted"> {hint}</small>}</span>
@@ -27,7 +58,11 @@ function TextField({ label, value, onChange, hint, type = 'text', placeholder }:
 // ---------------- Barcode ----------------
 const EXAMPLES: Record<BarcodeType, string> = { code128: 'ToolLoom 26', ean13: '590123412345', upca: '03600029145', code39: 'SKU-0042' };
 
+const BARCODE_HINT_KEYS: Record<BarcodeType, string> = { code128: 'hint.code128', ean13: 'hint.ean13', upca: 'hint.upca', code39: 'hint.code39' };
+// s('hint.code128') s('hint.ean13') s('hint.upca') s('hint.code39')
+
 export function BarcodeGenerator() {
+  const { s } = useScreen();
   const [type, setType] = useState<BarcodeType>('code128');
   const [text, setText] = useState('');
   const [moduleWidth, setModuleWidth] = useState(3);
@@ -35,7 +70,7 @@ export function BarcodeGenerator() {
   const [showText, setShowText] = useState(true);
   const b = text.trim() === '' ? null : encodeBarcode(type, text);
   const opts = { moduleWidth, height, showText, quiet: QUIET };
-  const hint = BARCODE_TYPES.find((t) => t.v === type)!.hint;
+  const hint = s(BARCODE_HINT_KEYS[type]);
 
   const downloadSvg = () => { if (b && b.ok) download(new Blob([barcodeSvg(type, b, opts)], { type: 'image/svg+xml' }), `barcode-${type}.svg`); };
   const downloadPng = () => {
@@ -50,7 +85,7 @@ export function BarcodeGenerator() {
     if (!ctx) return;
     ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, w, h);
     ctx.fillStyle = '#000';
-    for (const [s, n] of barRuns(b.modules)) ctx.fillRect((s + QUIET) * moduleWidth, 4, n * moduleWidth, height);
+    for (const [st, n] of barRuns(b.modules)) ctx.fillRect((st + QUIET) * moduleWidth, 4, n * moduleWidth, height);
     if (showText) { ctx.font = `${fontPx}px monospace`; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillText(displayText(type, b.text), w / 2, 4 + height + textH - 3); }
     canvas.toBlob((blob) => { if (blob) download(blob, `barcode-${type}.png`); }, 'image/png');
   };
@@ -58,33 +93,33 @@ export function BarcodeGenerator() {
   const w = b && b.ok ? (b.modules.length + QUIET * 2) * moduleWidth : 0;
   const textH = showText ? Math.round(moduleWidth * 8) + 6 : 0;
   return (
-    <section className="tool-box" aria-label="Barcode generator">
+    <section className="tool-box" aria-label={s('toolLabel')}>
       <div className="controls">
-        <label className="field"><span>Barcode type</span>
+        <label className="field"><span>{s('barcodeType')}</span>
           <select value={type} onChange={(e) => setType(e.target.value as BarcodeType)}>{BARCODE_TYPES.map((t) => <option key={t.v} value={t.v}>{t.label}</option>)}</select>
         </label>
-        <TextField label="Text or number" value={text} onChange={setText} placeholder={`For example ${EXAMPLES[type]}`} />
+        <TextField label={s('textOrNumber')} value={text} onChange={setText} placeholder={s('forExample', { example: EXAMPLES[type] })} />
       </div>
       <p className="muted">{hint}</p>
       <div className="controls">
-        <label className="field"><span>Bar width: <strong>{moduleWidth}</strong></span><input type="range" min={1} max={6} value={moduleWidth} onChange={(e) => setModuleWidth(Number(e.target.value))} aria-label="Bar width" /></label>
-        <label className="field"><span>Height: <strong>{height}</strong></span><input type="range" min={40} max={240} step={10} value={height} onChange={(e) => setHeight(Number(e.target.value))} aria-label="Height" /></label>
+        <label className="field"><span>{s('barWidthColon')} <strong>{moduleWidth}</strong></span><input type="range" min={1} max={6} value={moduleWidth} onChange={(e) => setModuleWidth(Number(e.target.value))} aria-label={s('barWidth')} /></label>
+        <label className="field"><span>{s('heightColon')} <strong>{height}</strong></span><input type="range" min={40} max={240} step={10} value={height} onChange={(e) => setHeight(Number(e.target.value))} aria-label={s('height')} /></label>
       </div>
-      <label className="check"><input type="checkbox" checked={showText} onChange={(e) => setShowText(e.target.checked)} /> Show the number under the bars</label>
-      {b && !b.ok && <p className="error" role="status">{b.error}</p>}
+      <label className="check"><input type="checkbox" checked={showText} onChange={(e) => setShowText(e.target.checked)} /> {s('showNumber')}</label>
+      {b && !b.ok && <p className="error" role="status">{libError(s, b.error)}</p>}
       {b && b.ok && (
         <>
-          <p role="status" aria-live="polite" data-testid="bc-text">Encoded: <strong>{b.text}</strong></p>
+          <p role="status" aria-live="polite" data-testid="bc-text">{s('encoded')} <strong>{b.text}</strong></p>
           <div className="barcode-preview">
-            <svg role="img" aria-label={`Barcode for ${b.text}`} width={w} height={height + textH + 8} viewBox={`0 0 ${w} ${height + textH + 8}`} data-testid="bc-svg">
+            <svg role="img" aria-label={s('barcodeFor', { text: b.text })} width={w} height={height + textH + 8} viewBox={`0 0 ${w} ${height + textH + 8}`} data-testid="bc-svg">
               <rect width={w} height={height + textH + 8} fill="#fff" />
-              {barRuns(b.modules).map(([s, n]) => <rect key={s} x={(s + QUIET) * moduleWidth} y={4} width={n * moduleWidth} height={height} fill="#000" />)}
+              {barRuns(b.modules).map(([st, n]) => <rect key={st} x={(st + QUIET) * moduleWidth} y={4} width={n * moduleWidth} height={height} fill="#000" />)}
               {showText && <text x={w / 2} y={4 + height + textH - 3} fontFamily="monospace" fontSize={Math.round(moduleWidth * 8)} textAnchor="middle" fill="#000">{displayText(type, b.text)}</text>}
             </svg>
           </div>
           <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={downloadPng}>Download PNG</button>
-            <button type="button" className="btn" onClick={downloadSvg}>Download SVG</button>
+            <button type="button" className="btn btn-primary" onClick={downloadPng}>{s('downloadPng')}</button>
+            <button type="button" className="btn" onClick={downloadSvg}>{s('downloadSvg')}</button>
           </div>
         </>
       )}
@@ -94,6 +129,7 @@ export function BarcodeGenerator() {
 
 // ---------------- UTM ----------------
 export function UtmLinkBuilder() {
+  const { s } = useScreen();
   const [f, setF] = useState({ url: '', source: '', medium: '', campaign: '', id: '', term: '', content: '' });
   const [o, setO] = useState<UtmOptions>({ lowercase: false, spaces: 'encode' });
   const set = (k: keyof typeof f) => (v: string) => setF({ ...f, [k]: v });
@@ -101,33 +137,34 @@ export function UtmLinkBuilder() {
   const out = r && r.ok ? r.url : '';
   const { copied, copy } = useCopy(out);
   return (
-    <section className="tool-box" aria-label="UTM link builder">
-      <TextField label="Website URL" value={f.url} onChange={set('url')} placeholder="https://example.com/page" />
+    <section className="tool-box" aria-label={s('utmToolLabel')}>
+      <TextField label={s('websiteUrl')} value={f.url} onChange={set('url')} placeholder="https://example.com/page" />
       <div className="controls">
-        <TextField label="Campaign source" hint="required" value={f.source} onChange={set('source')} placeholder="newsletter, google" />
-        <TextField label="Campaign medium" hint="required" value={f.medium} onChange={set('medium')} placeholder="email, cpc, social" />
-        <TextField label="Campaign name" hint="required" value={f.campaign} onChange={set('campaign')} placeholder="spring_sale" />
-        <TextField label="Campaign ID" hint="optional" value={f.id} onChange={set('id')} />
-        <TextField label="Campaign term" hint="optional, paid keywords" value={f.term} onChange={set('term')} />
-        <TextField label="Campaign content" hint="optional, tells ads apart" value={f.content} onChange={set('content')} />
+        <TextField label={s('campaignSource')} hint={s('required')} value={f.source} onChange={set('source')} placeholder={s('placeholderSource')} />
+        <TextField label={s('campaignMedium')} hint={s('required')} value={f.medium} onChange={set('medium')} placeholder={s('placeholderMedium')} />
+        <TextField label={s('campaignName')} hint={s('required')} value={f.campaign} onChange={set('campaign')} placeholder="spring_sale" />
+        <TextField label={s('campaignId')} hint={s('optional')} value={f.id} onChange={set('id')} />
+        <TextField label={s('campaignTerm')} hint={s('optionalTerm')} value={f.term} onChange={set('term')} />
+        <TextField label={s('campaignContent')} hint={s('optionalContent')} value={f.content} onChange={set('content')} />
       </div>
-      <fieldset className="checks"><legend>Options</legend>
-        <label className="check"><input type="checkbox" checked={o.lowercase} onChange={(e) => setO({ ...o, lowercase: e.target.checked })} /> Make all values lower case</label>
-        <label className="field"><span>Spaces in values</span>
+      <fieldset className="checks"><legend>{s('options')}</legend>
+        <label className="check"><input type="checkbox" checked={o.lowercase} onChange={(e) => setO({ ...o, lowercase: e.target.checked })} /> {s('lowercase')}</label>
+        <label className="field"><span>{s('spacesInValues')}</span>
           <select value={o.spaces} onChange={(e) => setO({ ...o, spaces: e.target.value as UtmOptions['spaces'] })}>
-            <option value="encode">Encode as %20</option><option value="underscore">Replace with _</option><option value="hyphen">Replace with -</option>
+            <option value="encode">{s('spaceEncode')}</option><option value="underscore">{s('spaceUnderscore')}</option><option value="hyphen">{s('spaceHyphen')}</option>
           </select></label>
       </fieldset>
-      {r && !r.ok && <p className="error" role="status">{r.error}</p>}
-      <label htmlFor="utm-out" className="visually-hidden">Your tagged link</label>
-      <textarea id="utm-out" className="wc-text code" rows={4} readOnly value={out} placeholder="Your link with the utm tags appears here." data-testid="gen-out" />
-      <div className="actions"><button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? 'Copied' : 'Copy link'}</button></div>
+      {r && !r.ok && <p className="error" role="status">{libError(s, r.error)}</p>}
+      <label htmlFor="utm-out" className="visually-hidden">{s('taggedLink')}</label>
+      <textarea id="utm-out" className="wc-text code" rows={4} readOnly value={out} placeholder={s('utmPlaceholder')} data-testid="gen-out" />
+      <div className="actions"><button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? s('common.copied') : s('copyLink')}</button></div>
     </section>
   );
 }
 
 // ---------------- Email signature ----------------
 export function EmailSignatureGenerator() {
+  const { s } = useScreen();
   const [f, setF] = useState<SignatureFields>({ name: '', title: '', company: '', phone: '', email: '', website: '', address: '', color: '#0b5fff', font: 'arial' });
   const set = (k: keyof SignatureFields) => (v: string) => setF({ ...f, [k]: v });
   const r = f.name.trim() === '' && !f.email && !f.title ? null : signatureHtml(f);
@@ -142,33 +179,33 @@ export function EmailSignatureGenerator() {
     setRichDone(true); setTimeout(() => setRichDone(false), 1500);
   };
   return (
-    <section className="tool-box" aria-label="Email signature generator">
+    <section className="tool-box" aria-label={s('sigToolLabel')}>
       <div className="controls">
-        <TextField label="Full name" value={f.name} onChange={set('name')} />
-        <TextField label="Job title" value={f.title} onChange={set('title')} />
-        <TextField label="Company" value={f.company} onChange={set('company')} />
-        <TextField label="Phone" value={f.phone} onChange={set('phone')} />
-        <TextField label="Email" value={f.email} onChange={set('email')} type="email" />
-        <TextField label="Website" value={f.website} onChange={set('website')} />
-        <TextField label="Address" value={f.address} onChange={set('address')} />
-        <label className="field"><span>Accent colour</span><input type="color" value={/^#[0-9a-fA-F]{6}$/.test(f.color) ? f.color : '#0b5fff'} onChange={(e) => set('color')(e.target.value)} aria-label="Accent colour" /></label>
-        <label className="field"><span>Font</span>
+        <TextField label={s('fullName')} value={f.name} onChange={set('name')} />
+        <TextField label={s('jobTitle')} value={f.title} onChange={set('title')} />
+        <TextField label={s('company')} value={f.company} onChange={set('company')} />
+        <TextField label={s('phone')} value={f.phone} onChange={set('phone')} />
+        <TextField label={s('email')} value={f.email} onChange={set('email')} type="email" />
+        <TextField label={s('website')} value={f.website} onChange={set('website')} />
+        <TextField label={s('address')} value={f.address} onChange={set('address')} />
+        <label className="field"><span>{s('accentColour')}</span><input type="color" value={/^#[0-9a-fA-F]{6}$/.test(f.color) ? f.color : '#0b5fff'} onChange={(e) => set('color')(e.target.value)} aria-label={s('accentColour')} /></label>
+        <label className="field"><span>{s('font')}</span>
           <select value={f.font} onChange={(e) => setF({ ...f, font: e.target.value as SignatureFields['font'] })}>
             {Object.entries(FONTS).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}
           </select></label>
       </div>
-      {r && !r.ok && <p className="error" role="status">{r.error}</p>}
+      {r && !r.ok && <p className="error" role="status">{libError(s, r.error)}</p>}
       {html && (
         <>
-          <h2>Preview</h2>
+          <h2>{s('preview')}</h2>
           {/* The HTML is built by signatureHtml, which escapes every value typed above. */}
           <div className="sig-preview" data-testid="sig-preview" dangerouslySetInnerHTML={{ __html: html }} />
           <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={copyRich}>{richDone ? 'Copied' : 'Copy signature'}</button>
-            <button type="button" className="btn" onClick={code.copy}>{code.copied ? 'Copied' : 'Copy HTML code'}</button>
+            <button type="button" className="btn btn-primary" onClick={copyRich}>{richDone ? s('common.copied') : s('copySignature')}</button>
+            <button type="button" className="btn" onClick={code.copy}>{code.copied ? s('common.copied') : s('copyHtml')}</button>
           </div>
-          <p className="muted"><small>Paste the copied signature into your email program&apos;s signature settings. If it pastes as plain text, use Copy HTML code and look for an HTML option, or paste into a signature field that accepts HTML.</small></p>
-          <label htmlFor="sig-code" className="visually-hidden">HTML code</label>
+          <p className="muted"><small>{s('pasteHelp')}</small></p>
+          <label htmlFor="sig-code" className="visually-hidden">{s('htmlCode')}</label>
           <textarea id="sig-code" className="wc-text code" rows={6} readOnly value={html} data-testid="gen-out" />
         </>
       )}
@@ -186,6 +223,7 @@ const fmtDate = (s: string) => {
 const toNum = (s: string) => (s.trim() === '' ? 0 : Number(s));
 
 export function InvoiceGenerator() {
+  const { s } = useScreen();
   const uid = useId();
   const nextId = useRef(2);
   const [from, setFrom] = useState('');
@@ -210,72 +248,72 @@ export function InvoiceGenerator() {
   const items = rows.map((r) => ({ description: r.description.trim(), qty: toNum(r.qty), unit: toNum(r.unit) }));
   let error = '';
   rows.forEach((r, i) => {
-    if (r.qty.trim() !== '' && !(Number(r.qty) >= 0 && Number.isFinite(Number(r.qty)))) error ||= `Line ${i + 1}: the quantity must be zero or more.`;
-    if (r.unit.trim() !== '' && !(Number(r.unit) >= 0 && Number.isFinite(Number(r.unit)))) error ||= `Line ${i + 1}: the price must be zero or more.`;
+    if (r.qty.trim() !== '' && !(Number(r.qty) >= 0 && Number.isFinite(Number(r.qty)))) error ||= s('error.qty', { n: i + 1 });
+    if (r.unit.trim() !== '' && !(Number(r.unit) >= 0 && Number.isFinite(Number(r.unit)))) error ||= s('error.price', { n: i + 1 });
   });
   const dp = toNum(discount), tp = toNum(tax);
-  if (!error && (!(dp >= 0 && dp <= 100) || !Number.isFinite(dp))) error = 'The discount must be between 0 and 100.';
-  if (!error && (!(tp >= 0 && tp <= 100) || !Number.isFinite(tp))) error = 'The tax rate must be between 0 and 100.';
+  if (!error && (!(dp >= 0 && dp <= 100) || !Number.isFinite(dp))) error = s('error.discount');
+  if (!error && (!(tp >= 0 && tp <= 100) || !Number.isFinite(tp))) error = s('error.taxRate');
   const t = !error ? invoiceTotals(items, dp, tp) : null;
   const filled = items.filter((i) => i.description !== '' || i.unit > 0);
 
   const make = async () => {
     setMessage('');
     if (error) { setMessage(error); return; }
-    if (filled.length === 0) { setMessage('Add at least one line with a description and a price.'); return; }
-    if (number.trim() === '') { setMessage('Enter an invoice number.'); return; }
+    if (filled.length === 0) { setMessage(s('error.noLines')); return; }
+    if (number.trim() === '') { setMessage(s('error.noNumber')); return; }
     const all = [from, to, number, currency, taxLabel, notes, ...filled.map((i) => i.description)].join('\n');
-    if (all.length > 20000) { setMessage('There is too much text. Shorten it and try again.'); return; }
+    if (all.length > 20000) { setMessage(s('error.tooLong')); return; }
     const bad = await firstUnsupportedChar(all.replace(/[\r\n\t]+/g, ' '));
-    if (bad) { setMessage(`The character “${bad}” cannot be drawn in the PDF. Use letters, numbers and common symbols from Western European languages.`); return; }
+    if (bad) { setMessage(s('error.badChar', { bad })); return; }
     setBusy(true);
     try {
       const bytes = await buildInvoicePdf({ from, to, number: number.trim(), issued: fmtDate(issued), due: fmtDate(due), currency: currency.trim(), items: filled, discountPct: dp, taxPct: tp, taxLabel: taxLabel.trim(), notes, paper });
       download(new Blob([bytes as BlobPart], { type: 'application/pdf' }), `invoice-${number.trim().replace(/[^A-Za-z0-9_-]+/g, '-')}.pdf`);
     } catch (e) {
-      setMessage(e instanceof Error ? e.message : 'The invoice could not be made.');
+      setMessage(e instanceof Error ? e.message : s('error.failed'));
     } finally { setBusy(false); }
   };
 
   return (
-    <section className="tool-box" aria-label="Invoice generator">
+    <section className="tool-box" aria-label={s('invoiceToolLabel')}>
       <div className="controls">
-        <label className="field"><span>From (your details)</span><textarea rows={4} value={from} onChange={(e) => setFrom(e.target.value)} placeholder={'Your business name\nAddress\nEmail'} /></label>
-        <label className="field"><span>Bill to (client)</span><textarea rows={4} value={to} onChange={(e) => setTo(e.target.value)} placeholder={'Client name\nAddress'} /></label>
+        <label className="field"><span>{s('from')}</span><textarea rows={4} value={from} onChange={(e) => setFrom(e.target.value)} placeholder={s('fromPlaceholder')} /></label>
+        <label className="field"><span>{s('billTo')}</span><textarea rows={4} value={to} onChange={(e) => setTo(e.target.value)} placeholder={s('billToPlaceholder')} /></label>
       </div>
       <div className="controls">
-        <TextField label="Invoice number" value={number} onChange={setNumber} />
-        <TextField label="Issue date" type="date" value={issued} onChange={setIssued} />
-        <TextField label="Due date" type="date" value={due} onChange={setDue} />
-        <TextField label="Currency" hint="shown as text, e.g. USD" value={currency} onChange={setCurrency} />
+        <TextField label={s('invoiceNumber')} value={number} onChange={setNumber} />
+        <TextField label={s('issueDate')} type="date" value={issued} onChange={setIssued} />
+        <TextField label={s('dueDate')} type="date" value={due} onChange={setDue} />
+        <TextField label={s('currency')} hint={s('currencyHint')} value={currency} onChange={setCurrency} />
       </div>
-      <h2>Lines</h2>
+      <h2>{s('lines')}</h2>
       {rows.map((r, i) => (
         <div className="controls invoice-row" key={r.id}>
-          <label className="field"><span>Description {i + 1}</span><input type="text" value={r.description} onChange={(e) => setRow(r.id, 'description', e.target.value)} id={`${uid}-d${r.id}`} /></label>
-          <label className="field"><span>Qty {i + 1}</span><input type="number" step="any" inputMode="decimal" value={r.qty} onChange={(e) => setRow(r.id, 'qty', e.target.value)} /></label>
-          <label className="field"><span>Unit price {i + 1}</span><input type="number" step="any" inputMode="decimal" value={r.unit} onChange={(e) => setRow(r.id, 'unit', e.target.value)} /></label>
-          {rows.length > 1 && <button type="button" className="btn btn-quiet" onClick={() => setRows(rows.filter((x) => x.id !== r.id))} aria-label={`Remove line ${i + 1}`}>Remove</button>}
+          <label className="field"><span>{s('description', { n: i + 1 })}</span><input type="text" value={r.description} onChange={(e) => setRow(r.id, 'description', e.target.value)} id={`${uid}-d${r.id}`} /></label>
+          <label className="field"><span>{s('qty', { n: i + 1 })}</span><input type="number" step="any" inputMode="decimal" value={r.qty} onChange={(e) => setRow(r.id, 'qty', e.target.value)} /></label>
+          <label className="field"><span>{s('unitPrice', { n: i + 1 })}</span><input type="number" step="any" inputMode="decimal" value={r.unit} onChange={(e) => setRow(r.id, 'unit', e.target.value)} /></label>
+          {rows.length > 1 && <button type="button" className="btn btn-quiet" onClick={() => setRows(rows.filter((x) => x.id !== r.id))} aria-label={s('removeLine', { n: i + 1 })}>{s('common.remove')}</button>}
         </div>
       ))}
-      <div className="actions"><button type="button" className="btn" onClick={() => { if (rows.length < 100) setRows([...rows, { id: nextId.current++, description: '', qty: '1', unit: '' }]); }} disabled={rows.length >= 100}>Add a line</button></div>
+      <div className="actions"><button type="button" className="btn" onClick={() => { if (rows.length < 100) setRows([...rows, { id: nextId.current++, description: '', qty: '1', unit: '' }]); }} disabled={rows.length >= 100}>{s('addLine')}</button></div>
       <div className="controls">
-        <TextField label="Discount (%)" type="number" value={discount} onChange={setDiscount} />
-        <TextField label="Tax name" value={taxLabel} onChange={setTaxLabel} />
-        <TextField label="Tax rate (%)" type="number" value={tax} onChange={setTax} />
-        <label className="field"><span>Paper</span><select value={paper} onChange={(e) => setPaper(e.target.value as 'a4' | 'letter')}><option value="a4">A4</option><option value="letter">US Letter</option></select></label>
+        <TextField label={s('discountPct')} type="number" value={discount} onChange={setDiscount} />
+        <TextField label={s('taxName')} value={taxLabel} onChange={setTaxLabel} />
+        <TextField label={s('taxRate')} type="number" value={tax} onChange={setTax} />
+        <label className="field"><span>{s('paper')}</span><select value={paper} onChange={(e) => setPaper(e.target.value as 'a4' | 'letter')}><option value="a4">A4</option><option value="letter">{s('usLetter')}</option></select></label>
       </div>
-      <label className="field"><span>Notes or payment details</span><textarea rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} placeholder="Bank details, payment terms, thank you…" /></label>
+      <label className="field"><span>{s('notes')}</span><textarea rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} placeholder={s('notesPlaceholder')} /></label>
       {t && (
         <dl className="result-list" role="status" aria-live="polite">
-          <div><dt>Subtotal</dt><dd data-testid="inv-subtotal">{formatMoney(t.subtotal)}</dd></div>
-          {dp > 0 && <div><dt>Discount</dt><dd data-testid="inv-discount">-{formatMoney(t.discount)}</dd></div>}
-          {tp > 0 && <div><dt>{taxLabel || 'Tax'}</dt><dd data-testid="inv-tax">{formatMoney(t.tax)}</dd></div>}
-          <div><dt>Total {currency}</dt><dd data-testid="inv-total"><strong>{formatMoney(t.total)}</strong></dd></div>
+          <div><dt>{s('subtotal')}</dt><dd data-testid="inv-subtotal">{formatMoney(t.subtotal)}</dd></div>
+          {dp > 0 && <div><dt>{s('discount')}</dt><dd data-testid="inv-discount">-{formatMoney(t.discount)}</dd></div>}
+          {tp > 0 && <div><dt>{taxLabel || s('tax')}</dt><dd data-testid="inv-tax">{formatMoney(t.tax)}</dd></div>}
+          <div><dt>{s('total', { currency })}</dt><dd data-testid="inv-total"><strong>{formatMoney(t.total)}</strong></dd></div>
         </dl>
       )}
       {(error || message) && <p className="error" role="status">{error || message}</p>}
-      <div className="actions"><button type="button" className="btn btn-primary" onClick={make} disabled={busy}>{busy ? 'Making PDF…' : 'Download PDF invoice'}</button></div>
+      <div className="actions"><button type="button" className="btn btn-primary" onClick={make} disabled={busy}>{busy ? s('makingPdf') : s('downloadPdf')}</button></div>
     </section>
   );
 }

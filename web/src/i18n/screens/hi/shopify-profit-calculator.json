@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "आपके नतीजे",
+    "empty": "नतीजे देखने के लिए फ़ॉर्म में चिह्नित खाने भरें।",
+    "na": "लागू नहीं",
+    "error.number": "{label}: कोई संख्या डालें।",
+    "error.negative": "{label} नकारात्मक नहीं हो सकता।",
+    "error.max": "{label} {max} से ज़्यादा नहीं हो सकता।",
+    "note": "कार्ड दर Basic प्लान पर Shopify की US ऑनलाइन दर (2.9% + 0.30) है, जैसी दिसंबर 2026 में सूचीबद्ध थी। आपकी दर आपके प्लान और देश पर निर्भर करती है, इसलिए अपनी Shopify सेटिंग देखें और खाने बदलें। अगर आप Shopify Payments के अलावा कोई और पेमेंट प्रोवाइडर भी इस्तेमाल करते हैं, तो थर्ड-पार्टी वाला खाना भरें।",
+    "group.order": "एक ऑर्डर",
+    "group.costs": "Shopify खर्च",
+    "field.price": "प्रोडक्ट की कीमत",
+    "field.discountPct": "छूट (%)",
+    "field.shipCharged": "आपका लिया शिपिंग शुल्क",
+    "field.shipCost": "शिपिंग पर आपका खर्च",
+    "field.itemCost": "प्रोडक्ट की लागत",
+    "field.packaging": "पैकेजिंग",
+    "field.adCost": "प्रति ऑर्डर विज्ञापन खर्च",
+    "field.payPct": "कार्ड दर (%)",
+    "field.payFixed": "प्रति ऑर्डर कार्ड का तय शुल्क",
+    "field.thirdPartyPct": "थर्ड-पार्टी गेटवे शुल्क (%)",
+    "field.planMonthly": "प्लान की मासिक कीमत",
+    "field.ordersPerMonth": "महीने में ऑर्डर",
+    "row.revenue": "ग्राहक देता है",
+    "row.processing": "कार्ड प्रोसेसिंग",
+    "row.thirdParty": "थर्ड-पार्टी शुल्क",
+    "row.plan": "प्रति ऑर्डर प्लान खर्च",
+    "row.profit": "प्रति ऑर्डर मुनाफ़ा",
+    "row.margin": "मुनाफ़ा मार्जिन",
+    "row.monthly": "प्रति माह मुनाफ़ा"
+  }
+}

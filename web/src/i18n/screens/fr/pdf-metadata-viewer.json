@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "Visionneuse de métadonnées PDF",
+    "row.title": "Titre",
+    "row.author": "Auteur",
+    "row.subject": "Sujet",
+    "row.keywords": "Mots-clés",
+    "row.creator": "Créé avec",
+    "row.producer": "Producteur du PDF",
+    "row.created": "Création",
+    "row.modified": "Dernière modification",
+    "row.pages": "Pages",
+    "row.version": "Version du PDF",
+    "row.pageSize": "Taille de la première page",
+    "notSet": "Non renseigné",
+    "unknown": "Inconnu",
+    "note": "Affiche les propriétés standard du document enregistrées dans le PDF. Les dates sont affichées en UTC.",
+    "chooseAnother": "Choisir un autre PDF"
+  }
+}

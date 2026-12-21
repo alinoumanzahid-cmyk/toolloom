@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Scegli un file video o trascinalo nel riquadro.",
+    "Scegli quanto ridurlo: leggera, equilibrata o forte.",
+    "Premi Comprimi video e tieni aperta la scheda. I video lunghi richiedono tempo.",
+    "L'MP4 più piccolo viene salvato nei download e lo strumento ti dice di quanto è più leggero."
+  ],
+  "benefits": [
+    "Tre livelli chiari, senza impostazioni tecniche da imparare.",
+    "Salva un normale MP4 che si riproduce quasi ovunque.",
+    "Il tuo video non lascia mai il tuo dispositivo.",
+    "Mostra quanto spazio hai risparmiato."
+  ],
+  "examples": [
+    "Riduci un video del telefono perché stia in un'email.",
+    "Rendi una registrazione dello schermo abbastanza piccola da condividerla in una chat.",
+    "Libera spazio comprimendo vecchi clip."
+  ],
+  "faq": [
+    {
+      "q": "Di quanto diventerà più piccolo il mio video?",
+      "a": "Dipende dal video. Equilibrata spesso rende i video del telefono diverse volte più piccoli, e Forte li riduce ancora di più. Lo strumento mostra il risparmio quando ha finito."
+    },
+    {
+      "q": "La qualità peggiorerà?",
+      "a": "Comprimere toglie sempre un po' di dettaglio. Leggera mantiene la qualità alta, Equilibrata ha un bell'aspetto su telefoni e portatili, e Forte serve quando conta soprattutto il peso. Se il video è più grande, abbassa anche la risoluzione a 1080p, 720p o 480p."
+    },
+    {
+      "q": "Perché è lento?",
+      "a": "Il lavoro avviene sul tuo computer o telefono, non su un server. I video lunghi e ad alta risoluzione possono richiedere molti minuti."
+    },
+    {
+      "q": "Qual è il limite di dimensione?",
+      "a": "300 MB, perché il video resta nella memoria del browser."
+    },
+    {
+      "q": "E se il risultato è più grande?",
+      "a": "I video già compressi possono uscire della stessa dimensione o più grandi. Lo strumento te lo dice e puoi tenere l'originale."
+    }
+  ]
+}

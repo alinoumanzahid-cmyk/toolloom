@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "テキストとバイナリの変換ツール",
+    "direction": "変換の方向",
+    "textToCode": "テキストからコードへ",
+    "codeToText": "コードからテキストへ",
+    "base": "進数",
+    "baseBinary": "2進数",
+    "baseHex": "16進数",
+    "baseDecimal": "10進数",
+    "baseOctal": "8進数",
+    "yourText": "テキスト",
+    "yourCode": "コード",
+    "result": "結果",
+    "common.clear": "クリア",
+    "error.multiple": "スペースなしの場合、桁数は{size}の倍数にしてください。",
+    "error.invalid": "「{token}」は有効な{base}ではありません。",
+    "error.tooLarge": "「{token}」は1バイト（255）より大きい値です。",
+    "error.notUtf8": "このバイト列は有効なUTF-8テキストではありません。"
+  }
+}

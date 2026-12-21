@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "Générateur de texte fantaisie",
+    "fancy.yourText": "Votre texte",
+    "fancy.style.bold": "Gras",
+    "fancy.style.italic": "Italique",
+    "fancy.style.bold-italic": "Gras italique",
+    "fancy.style.script": "Cursive",
+    "fancy.style.bold-script": "Cursive grasse",
+    "fancy.style.fraktur": "Gothique",
+    "fancy.style.bold-fraktur": "Gothique gras",
+    "fancy.style.double-struck": "Double trait",
+    "fancy.style.sans": "Sans empattement",
+    "fancy.style.sans-bold": "Sans empattement gras",
+    "fancy.style.sans-italic": "Sans empattement italique",
+    "fancy.style.monospace": "Chasse fixe",
+    "fancy.style.circled": "Cerclé",
+    "fancy.style.squared": "Encadré",
+    "fancy.style.small-caps": "Petites capitales",
+    "fancy.style.upside-down": "À l'envers",
+    "fancy.style.strike": "Barré",
+    "fancy.style.underline": "Souligné",
+    "fancy.style.wide": "Large",
+    "fancy.note": "Ce sont des caractères Unicode spéciaux, pas des polices : on peut donc les coller presque partout. Les lecteurs d'écran peuvent les lire de travers, et certaines applications affichent des carrés vides pour quelques-uns. Utilisez-les pour le plaisir, pas pour des informations importantes."
+  }
+}

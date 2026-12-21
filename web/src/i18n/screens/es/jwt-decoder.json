@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "Decodificador de JWT",
+    "pasteLabel": "Pega un JWT",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "Este token no tiene fecha de vencimiento.",
+    "state.valid": "Este token no ha vencido.",
+    "state.expired": "Este token ha vencido.",
+    "state.not-yet": "Este token todavía no es válido.",
+    "signature.pre": "La firma",
+    "signature.bold": "no se comprueba",
+    "signature.post": "aquí, así que no tomes un token decodificado como prueba de quién lo envió.",
+    "header": "Encabezado",
+    "payload": "Carga útil",
+    "signature": "Firma",
+    "empty": "(vacío)",
+    "time.iat": "Emitido el",
+    "time.nbf": "No válido antes de",
+    "time.exp": "Vence el",
+    "error.empty": "Pega un token para decodificarlo.",
+    "error.parts": "Un JWT tiene tres partes separadas por puntos. Este texto no las tiene.",
+    "error.notObject.header": "El encabezado no es un objeto JSON.",
+    "error.notObject.payload": "La carga útil no es un objeto JSON.",
+    "error.decode.header": "No se pudo decodificar el encabezado. Comprueba que el token esté completo.",
+    "error.decode.payload": "No se pudo decodificar la carga útil. Comprueba que el token esté completo.",
+    "privacy": "La decodificación se hace en tu navegador. El token nunca se envía a ningún sitio."
+  }
+}

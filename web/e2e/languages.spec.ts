@@ -72,15 +72,17 @@ test.describe('browser language', () => {
 });
 
 test.describe('translated pages', () => {
-  test('tool page: name, summary, breadcrumbs, links and English help text', async ({ page }) => {
+  test('tool page: name, summary, breadcrumbs, links and translated help text', async ({ page }) => {
     await page.goto('/de/dice-roller');
     const x = tr('de', 'dice-roller');
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(x.name);
     await expect(page.locator('.lead')).toHaveText(x.summary);
     await expect(page).toHaveTitle(new RegExp(`\\| ToolLoom$`));
     await expect(page.locator('.breadcrumbs a').first()).toHaveAttribute('href', '/de');
-    await expect(page.locator('.tool-body')).toHaveAttribute('lang', 'en');
-    await expect(page.locator('.content > div[lang="en"] h2').first()).toContainText('How to use the Dice Roller');
+    // every tool now has its screen and help text translated
+    await expect(page.locator('.tool-body')).toHaveAttribute('lang', 'de');
+    await expect(page.locator('.lang-note')).toHaveCount(0);
+    await expect(page.locator('.content > div[lang="de"] h2').first()).toContainText(x.name);
     // links stay in German
     for (const a of await page.locator('.card').all()) expect(await a.getAttribute('href')).toMatch(/^\/de\//);
   });

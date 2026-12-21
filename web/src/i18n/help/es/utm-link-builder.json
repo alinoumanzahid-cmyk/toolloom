@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega la dirección web de tu página.",
+    "Completa la fuente, el medio y el nombre de la campaña.",
+    "Agrega el ID, el término o el contenido opcionales si los usas.",
+    "Copia el enlace terminado."
+  ],
+  "benefits": [
+    "Crea el enlace mientras escribes.",
+    "Conserva tus parámetros existentes y el #section.",
+    "Opciones para minúsculas y para los espacios.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Etiqueta el enlace de un boletín con la fuente newsletter, el medio email y el nombre spring_sale.",
+    "Etiqueta dos versiones de un anuncio usando el contenido de la campaña."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué son las etiquetas UTM?",
+      "a": "Etiquetas cortas que se agregan al final de un enlace, como utm_source=newsletter. Las herramientas de analítica las leen para informar de dónde llegaron los visitantes."
+    },
+    {
+      "q": "¿Qué significan fuente, medio y campaña?",
+      "a": "La fuente es dónde está el enlace, como un boletín o Google. El medio es el tipo, como email o redes sociales. La campaña es el nombre de la promoción."
+    },
+    {
+      "q": "¿Por qué usar minúsculas?",
+      "a": "Las herramientas de analítica suelen tratar Email y email como valores distintos, lo que divide tus informes. Usar un solo estilo lo evita."
+    },
+    {
+      "q": "¿Cambia mis parámetros existentes?",
+      "a": "No. Los parámetros que ya tienes se quedan donde están. Las etiquetas utm_ antiguas se reemplazan por las nuevas."
+    },
+    {
+      "q": "¿Se envía mi enlace a algún lado?",
+      "a": "No. El enlace se crea en tu navegador."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Scegli centimetri e chilogrammi, oppure pollici e libbre.",
+    "Inserisci lunghezza, larghezza, altezza e peso del pacco.",
+    "Inserisci il divisore del tuo corriere, il passo di arrotondamento e le tariffe.",
+    "Leggi il peso applicato e il costo di spedizione."
+  ],
+  "benefits": [
+    "Peso volumetrico (dimensionale) calcolato per te.",
+    "Usa il maggiore tra peso reale e peso volumetrico.",
+    "Arrotonda per eccesso come fanno i corrieri.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "Un pacco di 40 per 30 per 20 cm che pesa 3 kg viene fatturato sul suo peso volumetrico di 4,8 kg.",
+    "Confronta i costi cambiando la tariffa al chilogrammo."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è il peso volumetrico?",
+      "a": "È un modo con cui i corrieri fanno pagare i pacchi voluminosi ma leggeri: lunghezza per larghezza per altezza diviso un divisore. I corrieri fatturano il maggiore tra peso reale e peso volumetrico."
+    },
+    {
+      "q": "Quale divisore devo usare?",
+      "a": "Quello indicato nelle condizioni del tuo corriere. 5000 (cm e kg) e 139 (pollici e libbre) sono comuni, ma i corrieri differiscono."
+    },
+    {
+      "q": "Conosce le tariffe reali dei corrieri?",
+      "a": "No. Le tariffe dei corrieri dipendono da distanza, servizio e contratto, quindi inserisci tu la tariffa base e il prezzo dal tuo listino. Il calcolatore fa solo i conti."
+    },
+    {
+      "q": "A cosa serve Arrotonda il peso per eccesso a?",
+      "a": "Molti corrieri fatturano a scaglioni, per esempio di 0,5 kg. Il peso viene arrotondato per eccesso allo scaglione successivo. Usa 0 per disattivarlo."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

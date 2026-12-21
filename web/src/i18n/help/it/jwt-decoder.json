@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Incolla il token nella casella. Un eventuale \"Bearer \" iniziale viene rimosso per te.",
+    "Leggi l'intestazione (algoritmo e tipo) e il payload (i claim).",
+    "Controlla gli orari di emissione, di inizio validità e di scadenza, mostrati come date leggibili.",
+    "Guarda se il token è scaduto. Ricorda che qui la firma non viene verificata."
+  ],
+  "benefits": [
+    "Mostra intestazione, payload e firma in blocchi separati e formattati.",
+    "Trasforma iat, nbf ed exp in date leggibili e ti dice se il token è scaduto.",
+    "Sicuro da usare con token reali, perché nulla lascia il tuo browser.",
+    "Messaggi chiari quando il token è incompleto o danneggiato."
+  ],
+  "examples": [
+    "Un token con {\"alg\":\"HS256\",\"typ\":\"JWT\"} come intestazione usa il metodo di firma HS256.",
+    "Un payload con \"exp\":1516242622 scade il 18 gennaio 2018 alle 02:30:22 UTC.",
+    "Un token che termina con un punto e senza firma ha l'algoritmo \"none\" e non è firmato."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è un JWT?",
+      "a": "Un JSON Web Token è una stringa compatta in tre parti, separate da punti: un'intestazione, un payload di claim e una firma. Siti web e API lo usano per mostrare chi sei."
+    },
+    {
+      "q": "È sicuro incollare qui il mio token?",
+      "a": "Il token viene decodificato dal tuo browser e non viene inviato a nessun server. Ciononostante, tratta i token come password ed evita di incollare token di produzione attivi in strumenti di cui non ti fidi."
+    },
+    {
+      "q": "Verifica la firma?",
+      "a": "No. Per verificarla servono la chiave segreta o pubblica. Questo strumento legge solo ciò che c'è dentro, cosa che può fare chiunque, quindi un token decodificato non è la prova di chi lo ha inviato."
+    },
+    {
+      "q": "Perché posso leggere un JWT senza chiave?",
+      "a": "Intestazione e payload sono solo codificati, non cifrati. Non mettere mai segreti come le password dentro un JWT."
+    },
+    {
+      "q": "Che cosa significano iat, nbf ed exp?",
+      "a": "iat è il momento in cui il token è stato emesso, nbf è l'istante prima del quale non è valido, ed exp è quando scade. Tutti e tre sono timestamp Unix in secondi."
+    }
+  ]
+}

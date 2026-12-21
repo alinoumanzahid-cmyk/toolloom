@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie Ihren Verkaufspreis und Ihre Produktkosten ein.",
+    "Tragen Sie Versand zu Amazon, Lagerung und Werbung pro Stück ein.",
+    "Geben Sie den Provisionssatz (Referral Fee) und die FBA-Gebühr für Ihr Produkt ein.",
+    "Lesen Sie Gewinn, Marge, ROI und Break-even-Preis ab."
+  ],
+  "benefits": [
+    "Gewinn, Marge und ROI pro Stück.",
+    "Break-even-Preis inklusive aller Kosten.",
+    "Ihre eigenen Gebühren, damit das Ergebnis genau bleibt.",
+    "Privat: Es wird nichts hochgeladen."
+  ],
+  "examples": [
+    "Ein Produkt für 29,99, das Sie 8,00 kostet, mit 5,40 FBA-Gebühr: Sehen Sie den Gewinn.",
+    "Prüfen Sie, welchen Preis Sie nach Werbekosten brauchen, um profitabel zu bleiben."
+  ],
+  "faq": [
+    {
+      "q": "Wo finde ich die FBA-Gebühr?",
+      "a": "In der Gebührenübersicht von Amazon oder im Umsatzrechner in Seller Central. Sie hängt von Größe, Gewicht und Kategorie Ihres Produkts ab. Dieser Rechner schätzt sie nicht."
+    },
+    {
+      "q": "Was ist die Verkaufsprovision (Referral Fee)?",
+      "a": "Ein Prozentsatz des Verkaufspreises, den Amazon pro Verkauf berechnet. Er hängt von der Kategorie ab, tragen Sie also Ihren eigenen ein."
+    },
+    {
+      "q": "Wie wird der ROI berechnet?",
+      "a": "Gewinn geteilt durch die Produktkosten, als Prozentwert."
+    },
+    {
+      "q": "Wie wird der Break-even-Preis berechnet?",
+      "a": "Der Preis, bei dem der Gewinn nach Provisionssatz und allen Ihren Kosten null beträgt."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

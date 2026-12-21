@@ -1,0 +1,14 @@
+{
+ "strings": {
+  "aria": "Gerador de slug",
+  "yourText": "Seu título ou texto",
+  "separator": "Separador",
+  "dash": "Hífen (-)",
+  "underscore": "Sublinhado (_)",
+  "longest": "Tamanho máximo do slug (caracteres)",
+  "optional": "opcional",
+  "lower": "Deixar em minúsculas",
+  "stopWords": "Remover palavras curtas (a, o, de, e…)",
+  "yourSlug": "Seu slug"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "계산 결과",
+    "empty": "양식에서 표시된 항목을 입력하면 결과가 나옵니다.",
+    "na": "해당 없음",
+    "error.number": "{label}: 숫자를 입력하세요.",
+    "error.negative": "{label}은(는) 음수일 수 없습니다.",
+    "error.max": "{label}은(는) {max}을(를) 넘을 수 없습니다.",
+    "note": "요율은 2026년 12월에 Etsy가 공개한 미국 판매자 기준입니다. 국가마다 다르고 시간이 지나며 바뀌므로 Etsy 수수료 페이지를 확인하고 항목을 직접 수정하세요. 판매 1건당 등록 수수료 1회로 계산합니다. 참고용 추정치입니다.",
+    "group.sale": "판매 정보",
+    "group.rates": "Etsy 수수료율",
+    "field.price": "상품 가격",
+    "field.shipCharged": "구매자에게 받는 배송비",
+    "field.shipCost": "내가 내는 배송비",
+    "field.itemCost": "상품 원가 (재료비, 제작비)",
+    "field.listingFee": "등록 수수료",
+    "field.txnPct": "거래 수수료 (%)",
+    "field.procPct": "결제 처리 수수료 (%)",
+    "field.procFixed": "결제 처리 고정 수수료",
+    "field.offsitePct": "Offsite Ads 수수료 (%)",
+    "field.offsitePct.hint": "사용하지 않으면 0, Etsy는 12 또는 15 적용",
+    "field.offsiteCap": "주문당 Offsite Ads 수수료 상한",
+    "row.revenue": "구매자 결제 금액",
+    "row.listing": "등록 수수료",
+    "row.transaction": "거래 수수료",
+    "row.processing": "결제 처리 수수료",
+    "row.offsite": "Offsite Ads 수수료",
+    "row.fees": "Etsy 수수료 합계",
+    "row.profit": "내 수익",
+    "row.margin": "수익률"
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "howTo": [
+  "Para converter, digite um tamanho e escolha a unidade que você tem e a que você quer.",
+  "Para planejar o armazenamento, digite a capacidade do disco, do celular ou do cartão.",
+  "Digite o tamanho típico de um arquivo, como 5 MB para uma foto.",
+  "Veja quantos arquivos cabem."
+ ],
+ "benefits": [
+  "Lida com unidades decimais (GB, usadas pelos fabricantes de discos) e binárias (GiB, usadas por muitos sistemas operacionais).",
+  "Explica por que um disco de 512 GB aparece como cerca de 477 GiB em alguns computadores.",
+  "Calcula quantas fotos, músicas ou vídeos cabem antes de você comprar um cartão ou um disco.",
+  "Privado e instantâneo: nada sai do seu navegador."
+ ],
+ "examples": [
+  "512 GB são 476,837 GiB, e é por isso que um disco novo parece menor que o anunciado.",
+  "Um cartão de 64 GB comporta 12.800 fotos de 5 MB cada."
+ ],
+ "faq": [
+  {
+   "q": "Qual é a diferença entre GB e GiB?",
+   "a": "Um gigabyte (GB) são 1.000.000.000 de bytes. Um gibibyte (GiB) são 1.073.741.824 bytes. Os fabricantes de discos usam GB, enquanto alguns sistemas operacionais mostram GiB mas escrevem GB, e por isso o disco parece menor."
+  },
+  {
+   "q": "Por que meu disco novo mostra menos espaço do que o anunciado?",
+   "a": "O fabricante conta 1 GB como 1.000.000.000 de bytes, enquanto o seu computador pode contar em passos de 1.024. Anunciados 512 GB aparecem como cerca de 477 GiB. A formatação usa um pouco mais."
+  },
+  {
+   "q": "Quantas fotos cabem em um cartão de 64 GB?",
+   "a": "Depende do tamanho da foto. Com 5 MB cada, um cartão de 64 GB comporta cerca de 12.800 fotos. Use a segunda calculadora para testar o tamanho do seu arquivo."
+  },
+  {
+   "q": "1 KB são 1.000 ou 1.024 bytes?",
+   "a": "Os dois são usados. Pela regra, KB significa 1.000 bytes e KiB significa 1.024 bytes. Esta calculadora deixa você escolher qualquer um."
+  },
+  {
+   "q": "A contagem de arquivos reserva espaço para o sistema?",
+   "a": "Não. Ela usa toda a capacidade que você informar. Deixe um pouco de espaço livre para o sistema e para uso futuro."
+  },
+  {
+   "q": "Meus dados são guardados?",
+   "a": "Não. Tudo é calculado no seu navegador."
+  }
+ ]
+}

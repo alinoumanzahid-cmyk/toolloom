@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Elige un archivo de video o arrástralo al recuadro.",
+    "Elige la calidad del MP3. 192 kbps es un buen equilibrio.",
+    "Pulsa Extraer MP3 y espera. La primera vez se descarga un conversor de 30 MB.",
+    "El MP3 se guarda en tus descargas."
+  ],
+  "benefits": [
+    "Funciona con MP4, MOV, MKV, WebM, AVI y otros formatos de video comunes.",
+    "Cuatro niveles de calidad, de 128 a 320 kbps.",
+    "Tu video nunca sale de tu dispositivo.",
+    "Sin registro, sin marca de agua y sin límite de duración aparte del tamaño del archivo."
+  ],
+  "examples": [
+    "Guarda el audio de una clase grabada para escucharlo en cualquier lugar.",
+    "Extrae la música de un video que hiciste tú.",
+    "Convierte una entrevista grabada en un MP3 pequeño que puedas compartir."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué la primera conversión tarda un poco?",
+      "a": "El conversor (unos 30 MB) se descarga la primera vez y luego tu navegador lo guarda. Las siguientes conversiones empiezan de inmediato."
+    },
+    {
+      "q": "¿Cuál es el archivo más grande que puedo usar?",
+      "a": "300 MB. El video se guarda en la memoria de tu navegador mientras se convierte."
+    },
+    {
+      "q": "¿Qué calidad debo elegir?",
+      "a": "128 kbps está bien para voz, 192 kbps sirve para la mayoría de la música, y 256 o 320 kbps dan el mejor sonido con un tamaño mayor."
+    },
+    {
+      "q": "¿Puedo extraer el audio de un video que no es mío?",
+      "a": "Usa solo videos que hayas hecho tú o que tengas permiso para usar. La ley de derechos de autor protege la mayor parte de la música y las grabaciones."
+    },
+    {
+      "q": "¿Y si el video no tiene sonido?",
+      "a": "La herramienta te avisa de que no hay audio para extraer."
+    }
+  ]
+}

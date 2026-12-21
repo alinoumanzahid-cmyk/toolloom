@@ -1,0 +1,40 @@
+{
+ "howTo": [
+  "Cole o endereço da sua página.",
+  "Preencha a origem, o meio e o nome da campanha.",
+  "Adicione o ID, o termo ou o conteúdo opcionais, se usar.",
+  "Copie o link pronto."
+ ],
+ "benefits": [
+  "Monta o link enquanto você digita.",
+  "Mantém seus parâmetros existentes e o #section.",
+  "Opções para letras minúsculas e para espaços.",
+  "Privado: nada é enviado."
+ ],
+ "examples": [
+  "Marque um link de newsletter com origem newsletter, meio email e nome spring_sale.",
+  "Marque duas versões de um anúncio usando o conteúdo da campanha."
+ ],
+ "faq": [
+  {
+   "q": "O que são tags UTM?",
+   "a": "Rótulos curtos adicionados ao final de um link, como utm_source=newsletter. As ferramentas de análise os leem para informar de onde vieram os visitantes."
+  },
+  {
+   "q": "O que significam origem, meio e campanha?",
+   "a": "A origem é onde o link está, como uma newsletter ou o Google. O meio é o tipo, como e-mail ou redes sociais. A campanha é o nome da promoção."
+  },
+  {
+   "q": "Por que usar minúsculas?",
+   "a": "As ferramentas de análise costumam tratar Email e email como valores diferentes, o que divide seus relatórios. Usar um só estilo evita isso."
+  },
+  {
+   "q": "Ele altera meus parâmetros existentes?",
+   "a": "Não. Os parâmetros que você já tem continuam no lugar. Quaisquer tags utm_ antigas são substituídas pelas novas."
+  },
+  {
+   "q": "Meu link é enviado para algum lugar?",
+   "a": "Não. O link é montado no seu navegador."
+  }
+ ]
+}

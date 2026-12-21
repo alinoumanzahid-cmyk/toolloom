@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "计算结果",
+    "empty": "请填写表单中标出的项目，即可查看结果。",
+    "na": "不适用",
+    "error.number": "{label}：请输入数字。",
+    "error.negative": "{label}不能为负数。",
+    "error.max": "{label}不能超过 {max}。",
+    "note": "默认值为 eBay 在 2026 年 12 月公布的大多数类目的美国标准费率。费率因类目和店铺订阅而异，请查看 eBay 的费用页面并修改相应字段。广告费按商品价格计算。",
+    "group.sale": "你的销售",
+    "group.rates": "eBay 费率",
+    "field.price": "商品价格",
+    "field.shipCharged": "向买家收取的运费",
+    "field.taxPct": "买家销售税（%）",
+    "field.taxPct.hint": "eBay 按含税总额收取费用",
+    "field.itemCost": "商品成本",
+    "field.shipCost": "你支付的运费",
+    "field.fvfPct": "成交费（%）",
+    "field.tierAbove": "超过此总额后适用较低费率",
+    "field.tierPct": "超过后的费率（%）",
+    "field.perOrderLow": "每笔订单费用（订单不超过 10）",
+    "field.perOrderHigh": "每笔订单费用（订单超过 10）",
+    "field.adPct": "Promoted Listings 广告费率（%）",
+    "row.buyerTotal": "买家总额（费用计算基数）",
+    "row.finalValue": "成交费",
+    "row.perOrder": "每笔订单费用",
+    "row.ads": "广告费",
+    "row.fees": "eBay 费用合计",
+    "row.profit": "你的利润",
+    "row.margin": "利润率"
+  }
+}

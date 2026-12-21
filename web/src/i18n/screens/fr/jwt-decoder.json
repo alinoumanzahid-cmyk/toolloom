@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "Décodeur JWT",
+    "pasteLabel": "Collez un JWT",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "Ce jeton n'a pas de date d'expiration.",
+    "state.valid": "Ce jeton n'a pas expiré.",
+    "state.expired": "Ce jeton a expiré.",
+    "state.not-yet": "Ce jeton n'est pas encore valide.",
+    "signature.pre": "La signature",
+    "signature.bold": "n'est pas vérifiée",
+    "signature.post": "ici : ne considérez donc pas un jeton décodé comme une preuve de l'identité de son expéditeur.",
+    "header": "En-tête",
+    "payload": "Contenu (payload)",
+    "signature": "Signature",
+    "empty": "(vide)",
+    "time.iat": "Émis le",
+    "time.nbf": "Non valide avant",
+    "time.exp": "Expire le",
+    "error.empty": "Collez un jeton pour le décoder.",
+    "error.parts": "Un JWT comporte trois parties séparées par des points. Ce texte n'en a pas.",
+    "error.notObject.header": "L'en-tête n'est pas un objet JSON.",
+    "error.notObject.payload": "Le contenu n'est pas un objet JSON.",
+    "error.decode.header": "L'en-tête n'a pas pu être décodé. Vérifiez que le jeton est complet.",
+    "error.decode.payload": "Le contenu n'a pas pu être décodé. Vérifiez que le jeton est complet.",
+    "privacy": "Le décodage se fait dans votre navigateur. Le jeton n'est envoyé nulle part."
+  }
+}

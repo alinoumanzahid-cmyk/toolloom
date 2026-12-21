@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Tus resultados",
+    "empty": "Completa los campos marcados del formulario para ver tus resultados.",
+    "na": "n/d",
+    "error.number": "{label}: escribe un número.",
+    "error.negative": "{label} no puede ser negativo.",
+    "error.max": "{label} no puede ser mayor que {max}.",
+    "note": "La tarifa de recomendación de Amazon depende de la categoría, y la tarifa de FBA del tamaño y el peso del producto, así que búscalas en la tabla de tarifas de Amazon o en Seller Central e introdúcelas. 15% es solo un valor inicial.",
+    "group.product": "Tu producto",
+    "group.fees": "Tarifas de Amazon",
+    "field.price": "Precio de venta",
+    "field.itemCost": "Costo del producto (por unidad)",
+    "field.inbound": "Envío a Amazon (por unidad)",
+    "field.storage": "Tarifas de almacenamiento (por unidad)",
+    "field.adCost": "Publicidad (por unidad vendida)",
+    "field.other": "Otros costos (por unidad)",
+    "field.referralPct": "Tarifa de recomendación (%)",
+    "field.fbaFee": "Tarifa de gestión logística de FBA (por unidad)",
+    "row.referral": "Tarifa de recomendación",
+    "row.fees": "Tarifas de Amazon (recomendación + FBA)",
+    "row.profit": "Ganancia por unidad",
+    "row.margin": "Margen de ganancia",
+    "row.roi": "ROI sobre el costo del producto",
+    "row.breakEven": "Precio de equilibrio"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "منسّق النصوص",
+    "label.input": "نصك",
+    "label.result": "النتيجة",
+    "placeholder.input": "الصق نصك هنا…",
+    "placeholder.result": "يظهر النص المنظَّف هنا.",
+    "legend": "خطوات التنظيف",
+    "step.trimLines": "حذف المسافات من بداية كل سطر ونهايته",
+    "step.collapseSpaces": "استبدال المسافات وعلامات Tab المتكررة بمسافة واحدة",
+    "step.removeEmptyLines": "حذف الأسطر الفارغة",
+    "step.removeDuplicates": "حذف الأسطر المكررة",
+    "step.sortLines": "ترتيب الأسطر أبجديًا",
+    "step.joinLines": "دمج كل الأسطر في فقرة واحدة"
+  }
+}

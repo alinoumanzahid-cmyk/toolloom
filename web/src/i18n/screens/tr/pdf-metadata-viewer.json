@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaLabel": "PDF meta veri görüntüleyici",
+    "row.title": "Başlık",
+    "row.author": "Yazar",
+    "row.subject": "Konu",
+    "row.keywords": "Anahtar kelimeler",
+    "row.creator": "Oluşturan uygulama",
+    "row.producer": "PDF üreticisi",
+    "row.created": "Oluşturulma",
+    "row.modified": "Son değiştirilme",
+    "row.pages": "Sayfa sayısı",
+    "row.version": "PDF sürümü",
+    "row.pageSize": "İlk sayfa boyutu",
+    "notSet": "Ayarlanmamış",
+    "unknown": "Bilinmiyor",
+    "note": "PDF içinde saklanan standart belge özelliklerini gösterir. Tarihler UTC olarak gösterilir.",
+    "chooseAnother": "Başka bir PDF seç"
+  }
+}

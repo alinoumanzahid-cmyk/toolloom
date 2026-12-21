@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez centimètres et kilogrammes, ou pouces et livres.",
+    "Saisissez la longueur, la largeur, la hauteur et le poids du colis.",
+    "Saisissez le diviseur, le pas d'arrondi et les tarifs de votre transporteur.",
+    "Lisez le poids retenu et le coût d'expédition."
+  ],
+  "benefits": [
+    "Le poids volumétrique (dimensionnel) est calculé pour vous.",
+    "Utilise le plus élevé du poids réel et du poids volumétrique.",
+    "Arrondit à la hausse comme le font les transporteurs.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Un colis de 40 sur 30 sur 20 cm pesant 3 kg est facturé sur son poids volumétrique de 4.8 kg.",
+    "Comparez les coûts en changeant le tarif au kilogramme."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que le poids volumétrique ?",
+      "a": "C'est la façon dont les transporteurs facturent les colis volumineux et légers : longueur × largeur × hauteur divisé par un diviseur. Le transporteur facture le plus élevé du poids réel et du poids volumétrique."
+    },
+    {
+      "q": "Quel diviseur utiliser ?",
+      "a": "Celui indiqué dans les conditions de votre transporteur. 5000 (cm et kg) et 139 (pouces et livres) sont courants, mais les transporteurs diffèrent."
+    },
+    {
+      "q": "Connaît-il les vrais tarifs des transporteurs ?",
+      "a": "Non. Les tarifs dépendent de la distance, du service et du contrat : vous saisissez donc les frais de base et le tarif de votre grille. Le calculateur fait l'arithmétique."
+    },
+    {
+      "q": "À quoi sert Arrondir le poids à ?",
+      "a": "Beaucoup de transporteurs facturent par paliers, par exemple 0.5 kg. Le poids est arrondi au palier supérieur. Saisissez 0 pour désactiver."
+    },
+    {
+      "q": "Mes données sont-elles envoyées ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

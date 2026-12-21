@@ -1,0 +1,12 @@
+{
+  "strings": {
+    "ariaLabel": "MP4 - MP3 dönüştürücü",
+    "quality": "MP3 kalitesi",
+    "q128": "Standart, 128 kbps (en küçük)",
+    "q192": "İyi, 192 kbps",
+    "q256": "Yüksek, 256 kbps",
+    "q320": "En iyi, 320 kbps (en büyük)",
+    "extract": "MP3’ü çıkar",
+    "privacy": "Videonuz cihazınızda kalır. Bu araç ilk kullanımda yaklaşık 30 MB indirir. FFmpeg kullanır (Açık kaynak bölümüne bakın)."
+  }
+}

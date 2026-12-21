@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihr HTML in das Feld ein.",
+    "Wählen Sie 2 Leerzeichen, 4 Leerzeichen oder einen Tabulator als Einzug.",
+    "Lesen Sie das Ergebnis.",
+    "Drücken Sie auf Kopieren."
+  ],
+  "benefits": [
+    "Saubere, einheitliche Einrückung.",
+    "Text und Inline-Tags wie b und a bleiben in einer Zeile zusammen.",
+    "Der Inhalt von pre, textarea, script und style bleibt unangetastet.",
+    "Privat: Ihr Code verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "Bringen Sie HTML aus einem Seitenquelltext oder einer E-Mail-Vorlage in Ordnung.",
+    "Machen Sie ein minimiertes Snippet vor dem Bearbeiten lesbar."
+  ],
+  "faq": [
+    {
+      "q": "Verändert das Formatieren das Aussehen der Seite?",
+      "a": "Es ist so gebaut, dass es das nicht tut. Leerraum zwischen Wörtern wird zusammengefasst, wie es ein Browser tut, und der Text in pre und textarea bleibt unberührt."
+    },
+    {
+      "q": "Was ist mit fehlerhaftem HTML?",
+      "a": "Es tut sein Bestes. Nicht geschlossene Tags bleiben, wie sie sind, und ein schließendes Tag ohne öffnendes steht allein in einer Zeile. Ihr HTML wird weder repariert noch validiert."
+    },
+    {
+      "q": "Formatiert es den Inhalt von script und style?",
+      "a": "Es rückt ihn neu ein, ändert aber den Code selbst nicht."
+    },
+    {
+      "q": "Kann es HTML minimieren?",
+      "a": "Noch nicht. Nutzen Sie für Styles den CSS-Minifier."
+    },
+    {
+      "q": "Wird mein Code hochgeladen?",
+      "a": "Nein. Alles passiert in Ihrem Browser."
+    }
+  ]
+}

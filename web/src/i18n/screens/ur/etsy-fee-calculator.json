@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "آپ کے نتائج",
+    "empty": "نتائج دیکھنے کے لیے فارم میں نشان زد خانے بھریں۔",
+    "na": "دستیاب نہیں",
+    "error.number": "{label}: عدد درج کریں۔",
+    "error.negative": "{label} منفی نہیں ہو سکتا۔",
+    "error.max": "{label} {max} سے زیادہ نہیں ہو سکتا۔",
+    "note": "شرحیں امریکہ کے سیلرز کے لیے ہیں جو Etsy نے دسمبر 2026 میں درج کی تھیں۔ یہ ملک کے لحاظ سے مختلف ہوتی ہیں اور وقت کے ساتھ بدلتی ہیں، اس لیے Etsy کا فیس کا صفحہ دیکھیں اور خانے خود ایڈٹ کریں۔ یہ ہر فروخت پر ایک لسٹنگ فیس شمار کرتا ہے۔ یہ صرف اندازہ ہے۔",
+    "group.sale": "آپ کی فروخت",
+    "group.rates": "Etsy فیس کی شرحیں",
+    "field.price": "آئٹم کی قیمت",
+    "field.shipCharged": "شپنگ جو آپ خریدار سے لیتے ہیں",
+    "field.shipCost": "شپنگ جو آپ ادا کرتے ہیں",
+    "field.itemCost": "آئٹم کی لاگت (مواد، بنانے کا خرچ)",
+    "field.listingFee": "لسٹنگ فیس",
+    "field.txnPct": "ٹرانزیکشن فیس (%)",
+    "field.procPct": "ادائیگی کی پروسیسنگ (%)",
+    "field.procFixed": "ادائیگی کی پروسیسنگ کی مقررہ فیس",
+    "field.offsitePct": "Offsite Ads فیس (%)",
+    "field.offsitePct.hint": "استعمال نہ ہو تو 0؛ Etsy 12 یا 15 لیتا ہے",
+    "field.offsiteCap": "فی آرڈر Offsite Ads فیس کی حد",
+    "row.revenue": "خریدار آپ کو دیتا ہے",
+    "row.listing": "لسٹنگ فیس",
+    "row.transaction": "ٹرانزیکشن فیس",
+    "row.processing": "ادائیگی کی پروسیسنگ",
+    "row.offsite": "Offsite Ads فیس",
+    "row.fees": "Etsy کی کل فیس",
+    "row.profit": "آپ کا منافع",
+    "row.margin": "منافع کا مارجن"
+  }
+}

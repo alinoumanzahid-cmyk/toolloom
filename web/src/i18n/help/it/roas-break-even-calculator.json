@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci il prezzo di vendita e il costo del prodotto.",
+    "Aggiungi spedizione, commissioni e altri costi per ordine.",
+    "Se vuoi, inserisci la percentuale di profitto che desideri dopo la pubblicità.",
+    "Leggi il ROAS di pareggio e il costo massimo per ordine."
+  ],
+  "benefits": [
+    "ROAS di pareggio e costo per ordine di pareggio.",
+    "ROAS obiettivo per il profitto che vuoi.",
+    "Conta commissioni e spedizione, non solo il costo del prodotto.",
+    "Privato: non viene caricato nulla."
+  ],
+  "examples": [
+    "Un prodotto da 50,00 che costa 15,00, con 5,00 di spedizione: quale ROAS ripaga la pubblicità?",
+    "Scopri il ROAS che ti serve per mantenere il 10% di profitto."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è il ROAS di pareggio?",
+      "a": "È il ritorno sulla spesa pubblicitaria al quale la pubblicità si ripaga esattamente. Equivale al prezzo di vendita diviso per il profitto per ordine prima della pubblicità."
+    },
+    {
+      "q": "Perché è superiore a 1?",
+      "a": "Solo una parte di ogni vendita è profitto dopo i costi. Il fatturato deve essere diverse volte la spesa pubblicitaria per coprire sia i costi sia la pubblicità."
+    },
+    {
+      "q": "Che cos'è il ROAS obiettivo?",
+      "a": "È il ROAS che ti lascia, dopo la pubblicità, la percentuale di profitto che hai inserito, calcolata sul fatturato."
+    },
+    {
+      "q": "Quali costi devo includere?",
+      "a": "Costo del prodotto, spedizione, imballaggio, commissioni di pagamento e tutto ciò che paghi per ogni ordine, così il risultato non è troppo ottimistico."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

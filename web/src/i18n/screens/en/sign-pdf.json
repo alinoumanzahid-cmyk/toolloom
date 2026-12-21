@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "ariaLabel": "Sign PDF",
+    "error.previewFailed": "The preview failed.",
+    "error.pageNotShown": "This page could not be shown.",
+    "error.signFailed": "The signature could not be added.",
+    "result.signed": "Signed. The signed PDF was saved to your downloads.",
+    "pages.one": "{n} page",
+    "pages.other": "{n} pages",
+    "step1": "1. Make your signature",
+    "typeGroup": "Signature type",
+    "drawIt": "Draw it",
+    "typeIt": "Type it",
+    "drawAria": "Draw your signature here",
+    "yourName": "Your name",
+    "yourSignature": "Your signature:",
+    "yourSignatureAlt": "Your signature",
+    "step2": "2. Place it on the page",
+    "page": "Page",
+    "pageRange": "1 to {pages}",
+    "sizeLabel": "Signature size ({percent}% of page width)",
+    "rotated": "This page is rotated. Turn it upright with the PDF Rotator first, then come back.",
+    "placeAria": "Click where the signature should go",
+    "hint.move": "Click again to move it.",
+    "hint.place": "Click on the page where the signature should go.",
+    "hint.make": "Make your signature first.",
+    "working": "Working…",
+    "signDownload": "Sign and download",
+    "chooseAnother": "Choose another PDF",
+    "disclaimer": "This adds a picture of your signature to the PDF. It is not a certified digital signature."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Your results",
+    "empty": "Fill in the fields marked in the form to see your results.",
+    "na": "n/a",
+    "error.number": "{label}: enter a number.",
+    "error.negative": "{label} cannot be negative.",
+    "error.max": "{label} cannot be more than {max}.",
+    "note": "Amazon's referral fee depends on the category, and the FBA fee on the size and weight of the product, so look both up in Amazon's fee schedule or Seller Central and enter them. 15% is only a starting value.",
+    "group.product": "Your product",
+    "group.fees": "Amazon fees",
+    "field.price": "Selling price",
+    "field.itemCost": "Cost of the product (per unit)",
+    "field.inbound": "Shipping to Amazon (per unit)",
+    "field.storage": "Storage fees (per unit)",
+    "field.adCost": "Advertising (per unit sold)",
+    "field.other": "Other costs (per unit)",
+    "field.referralPct": "Referral fee (%)",
+    "field.fbaFee": "FBA fulfilment fee (per unit)",
+    "row.referral": "Referral fee",
+    "row.fees": "Amazon fees (referral + FBA)",
+    "row.profit": "Profit per unit",
+    "row.margin": "Profit margin",
+    "row.roi": "ROI on product cost",
+    "row.breakEven": "Break-even price"
+  }
+}

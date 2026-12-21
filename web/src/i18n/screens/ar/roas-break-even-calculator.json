@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "نتائجك",
+    "empty": "املأ الحقول المحددة في النموذج لعرض النتائج.",
+    "na": "غير متاح",
+    "error.number": "{label}: أدخل رقمًا.",
+    "error.negative": "لا يمكن أن يكون {label} سالبًا.",
+    "error.max": "لا يمكن أن يزيد {label} على {max}.",
+    "group.order": "طلب واحد",
+    "field.price": "سعر البيع (ما يدفعه العميل)",
+    "field.productCost": "تكلفة المنتج",
+    "field.shipCost": "الشحن والتغليف الذي تدفعه",
+    "field.feePct": "رسوم الدفع أو المنصة (%)",
+    "field.feeFixed": "رسوم ثابتة لكل طلب",
+    "field.otherCost": "تكاليف أخرى لكل طلب",
+    "field.targetProfitPct": "الربح الذي تريده بعد الإعلانات (%)",
+    "field.targetProfitPct.hint": "اختياري",
+    "error.impossible": "يحقق هذا المنتج {amount} لكل طلب قبل الإعلانات، لذا لن تصل الإعلانات إلى نقطة التعادل أبدًا. ارفع السعر أو اخفض التكاليف.",
+    "error.targetTooHigh": "الربح الذي تريده أعلى من الهامش قبل الإعلانات، لذا لا يمكن لأي إنفاق إعلاني أن يحققه.",
+    "row.profitBeforeAds": "الربح لكل طلب قبل الإعلانات",
+    "row.margin": "الهامش قبل الإعلانات",
+    "row.breakEvenRoas": "ROAS التعادل",
+    "row.breakEvenCpa": "تكلفة الطلب عند التعادل",
+    "row.targetRoas": "ROAS المطلوب لربح {pct}%",
+    "row.targetCpa": "أعلى تكلفة للطلب لتحقيق هذا الربح"
+  }
+}

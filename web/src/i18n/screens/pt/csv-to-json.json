@@ -1,0 +1,20 @@
+{
+ "strings": {
+  "ariaCsvToJson": "Conversor de CSV para JSON",
+  "yourCsv": "Seu CSV",
+  "json": "JSON",
+  "separator": "Separador",
+  "delim.auto": "Detectar automaticamente",
+  "delim.comma": "Vírgula",
+  "delim.semicolon": "Ponto e vírgula",
+  "delim.tab": "Tab",
+  "delim.pipe": "Barra vertical",
+  "firstRowHeader": "A primeira linha tem os nomes das colunas",
+  "convertTypes": "Transformar números, verdadeiro/falso e células vazias em valores JSON",
+  "rowsConverted.one": "{n} linha convertida.",
+  "rowsConverted.other": "{n} linhas convertidas.",
+  "downloadJson": "Baixar .json",
+  "resultPlaceholder": "O resultado aparece aqui.",
+  "pastePlaceholder": "Cole aqui…"
+ }
+}

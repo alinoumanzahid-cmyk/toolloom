@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "نتائجك",
+    "empty": "املأ الحقول المحددة في النموذج لعرض النتائج.",
+    "na": "غير متاح",
+    "error.number": "{label}: أدخل رقمًا.",
+    "error.negative": "لا يمكن أن يكون {label} سالبًا.",
+    "error.max": "لا يمكن أن يزيد {label} على {max}.",
+    "group.business": "عملك",
+    "field.fixed": "التكاليف الثابتة (إيجار، برامج، رواتب)",
+    "field.fixed.hint": "للفترة",
+    "field.price": "سعر البيع للوحدة",
+    "field.variable": "التكلفة المتغيرة للوحدة",
+    "field.variable.hint": "مواد، شحن، رسوم",
+    "field.target": "الربح الذي تريده",
+    "field.target.hint": "اختياري، لنفس الفترة",
+    "error.impossible": "يجب أن يكون سعر البيع أعلى من التكلفة المتغيرة للوحدة، وإلا فلن تصل إلى نقطة التعادل أبدًا.",
+    "row.unitsGoal": "الوحدات اللازمة لتحقيق هدف الربح",
+    "row.units": "وحدات التعادل",
+    "row.revenue": "المبيعات المطلوبة",
+    "row.contribution": "هامش المساهمة للوحدة",
+    "row.contributionPct": "نسبة هامش المساهمة"
+  }
+}

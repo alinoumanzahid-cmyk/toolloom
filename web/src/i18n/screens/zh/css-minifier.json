@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "你的输入",
+    "result": "结果",
+    "resultPlaceholder": "结果会显示在这里。",
+    "common.copy": "复制",
+    "common.copied": "已复制",
+    "common.clear": "清除",
+    "cssMinifier.label": "CSS 压缩工具",
+    "cssMinifier.placeholder": "在这里粘贴 CSS…",
+    "saved": "{before} → {after}。节省 {saved}（{percent}%）。"
+  }
+}

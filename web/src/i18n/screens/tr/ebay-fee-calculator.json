@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Sonuçlarınız",
+    "empty": "Sonuçları görmek için formdaki işaretli alanları doldurun.",
+    "na": "yok",
+    "error.number": "{label}: bir sayı girin.",
+    "error.negative": "{label} negatif olamaz.",
+    "error.max": "{label} en fazla {max} olabilir.",
+    "note": "Varsayılanlar, eBay’in Aralık 2026’da yayımladığı ve çoğu kategori için geçerli standart ABD oranıdır. Oranlar kategoriye ve Store aboneliğine göre değişir, bu yüzden eBay’in ücret sayfasına bakın ve alanları düzenleyin. Reklam ücreti ürün fiyatı üzerinden hesaplanır.",
+    "group.sale": "Satışınız",
+    "group.rates": "eBay ücret oranları",
+    "field.price": "Ürün fiyatı",
+    "field.shipCharged": "Alıcıdan aldığınız kargo ücreti",
+    "field.taxPct": "Alıcının satış vergisi (%)",
+    "field.taxPct.hint": "eBay ücretini vergi dahil toplam üzerinden alır",
+    "field.itemCost": "Ürünün size maliyeti",
+    "field.shipCost": "Ödediğiniz kargo ücreti",
+    "field.fvfPct": "Nihai değer ücreti (%)",
+    "field.tierAbove": "Bu toplamın üzerinde düşük oran geçerli",
+    "field.tierPct": "Bunun üzerindeki oran (%)",
+    "field.perOrderLow": "Sipariş başına ücret, 10’a kadar olan siparişler",
+    "field.perOrderHigh": "Sipariş başına ücret, 10’un üzerindeki siparişler",
+    "field.adPct": "Promoted Listings reklam oranı (%)",
+    "row.buyerTotal": "Alıcı toplamı (ücret tabanı)",
+    "row.finalValue": "Nihai değer ücreti",
+    "row.perOrder": "Sipariş başına ücret",
+    "row.ads": "Reklam ücreti",
+    "row.fees": "Toplam eBay ücretleri",
+    "row.profit": "Kârınız",
+    "row.margin": "Kâr marjı"
+  }
+}

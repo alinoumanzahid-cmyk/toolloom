@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Wählen Sie ein MKV-Video aus oder ziehen Sie es hierher.",
+    "Drücken Sie auf In MP4 umwandeln.",
+    "Warten Sie, bis es fertig ist. Große Videos dauern länger.",
+    "Ihre MP4-Datei wird in Ihren Downloads gespeichert."
+  ],
+  "benefits": [
+    "Kein Upload, daher privat und auch für große Dateien geeignet.",
+    "Kein Wasserzeichen, keine Anmeldung, keine Begrenzung der Anzahl.",
+    "Kopiert das Video oft ohne erneute Kodierung, sodass die Qualität erhalten bleibt.",
+    "Zeigt den Fortschritt und lässt sich abbrechen."
+  ],
+  "examples": [
+    "Wandeln Sie einen MKV-Clip um, damit er auf einem Gerät abspielbar ist, das MP4 verlangt.",
+    "Erstellen Sie eine MP4-Version eines Videos für eine Website oder eine E-Mail."
+  ],
+  "faq": [
+    {
+      "q": "Wird mein Video hochgeladen?",
+      "a": "Nein. Die Umwandlung erfolgt in Ihrem Browser. Es wird nichts an einen Server gesendet."
+    },
+    {
+      "q": "Sinkt die Qualität?",
+      "a": "Wenn Bild und Ton in Ihrer MKV-Datei bereits in einer Form vorliegen, die MP4 erlaubt, werden sie unverändert kopiert. Das geht schnell und verliert keine Qualität. Andernfalls kodiert Ihr Browser sie neu, was länger dauert."
+    },
+    {
+      "q": "Warum lässt sich mein Video nicht umwandeln?",
+      "a": "Browser können nur einige Videoformate dekodieren. Mit H.264 erstellte Videos funktionieren fast immer. Einige neuere Formate wie HEVC (H.265) funktionieren nicht in jedem Browser."
+    },
+    {
+      "q": "Was ist, wenn der Ton fehlt?",
+      "a": "Wenn Ihr Browser den Ton für diesen Dateityp nicht umwandeln kann, wird das Video ohne Ton gespeichert und die Seite weist Sie darauf hin. Versuchen Sie es mit Chrome oder Edge auf einem Computer."
+    },
+    {
+      "q": "Wie groß darf die Datei sein?",
+      "a": "Bis zu 800 MB. Große Videos brauchen viel Arbeitsspeicher, schließen Sie daher andere Tabs und lassen Sie diesen geöffnet."
+    },
+    {
+      "q": "Kann ich mehrere Dateien umwandeln?",
+      "a": "Immer nur eine. Drücken Sie auf Leeren und wählen Sie die nächste aus."
+    }
+  ]
+}

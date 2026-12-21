@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "Formateador de texto",
+    "label.input": "Tu texto",
+    "label.result": "Resultado",
+    "placeholder.input": "Pega tu texto aquí…",
+    "placeholder.result": "El texto limpio aparece aquí.",
+    "legend": "Pasos de limpieza",
+    "step.trimLines": "Quitar los espacios al principio y al final de cada línea",
+    "step.collapseSpaces": "Reemplazar espacios y tabulaciones repetidos por un solo espacio",
+    "step.removeEmptyLines": "Quitar las líneas vacías",
+    "step.removeDuplicates": "Quitar las líneas duplicadas",
+    "step.sortLines": "Ordenar las líneas de la A a la Z",
+    "step.joinLines": "Unir todas las líneas en un solo párrafo"
+  }
+}

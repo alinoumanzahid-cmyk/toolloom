@@ -1,0 +1,13 @@
+{
+  "strings": {
+    "yourInput": "Input Anda",
+    "result": "Hasil",
+    "resultPlaceholder": "Hasilnya muncul di sini.",
+    "common.copy": "Salin",
+    "common.copied": "Tersalin",
+    "common.clear": "Bersihkan",
+    "cssMinifier.label": "Minifier CSS",
+    "cssMinifier.placeholder": "Tempel CSS di sini…",
+    "saved": "{before} → {after}. Hemat {saved} ({percent}%)."
+  }
+}

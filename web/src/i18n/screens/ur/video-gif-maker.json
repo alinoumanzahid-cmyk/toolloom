@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "common.clear": "صاف کریں",
+    "error.unreadable": "یہ فائل پڑھی نہیں جا سکی۔ ہو سکتا ہے آپ کا براؤزر اس کا فارمیٹ یا کوڈیک سپورٹ نہ کرتا ہو۔",
+    "error.convert": "ویڈیو تبدیل نہیں ہو سکی۔",
+    "error.or": " یا ",
+    "error.wrongType": "براہ کرم {exts} فائل منتخب کریں۔",
+    "error.tooLarge": "یہ فائل {max} MB سے بڑی ہے۔ چھوٹی فائل آزمائیں۔",
+    "error.length": "دورانیہ 0 سے زیادہ اور زیادہ سے زیادہ {max} سیکنڈ ہونا چاہیے۔",
+    "error.start": "آغاز کا وقت 0 یا اس سے زیادہ ہونا چاہیے۔",
+    "status.progress": "پیش رفت",
+    "status.working": "کام جاری ہے…",
+    "status.cancel": "منسوخ کریں",
+    "status.done": "ہو گیا۔ {name} ({size}) آپ کے ڈاؤن لوڈز میں محفوظ ہو گئی۔",
+    "gif.label": "{kind} سے GIF کنورٹر",
+    "gif.start": "آغاز (سیکنڈ)",
+    "gif.length": "دورانیہ (سیکنڈ، زیادہ سے زیادہ {max})",
+    "gif.width": "چوڑائی",
+    "gif.pixels": "{n} پکسل",
+    "gif.fps": "فریم فی سیکنڈ",
+    "gif.loop": "ہمیشہ دہرائیں",
+    "gif.note": "{frames} فریم، {width}×{height}۔",
+    "gif.make": "GIF بنائیں",
+    "gif.tip": "GIF جلدی بڑی ہو جاتی ہے۔ کم چوڑائی، کم فریم فی سیکنڈ اور چھوٹا دورانیہ فائل کو چھوٹا رکھتے ہیں۔",
+    "video.title": "{kind} ویڈیو یہاں کھینچ کر چھوڑیں",
+    "video.reading": "ویڈیو پڑھی جا رہی ہے…",
+    "video.hint": "{kind} فائلیں {limit} MB تک۔ کچھ بھی اپ لوڈ نہیں ہوتا۔",
+    "video.button": "{kind} ویڈیو منتخب کریں",
+    "video.label": "{kind} ویڈیو منتخب کریں"
+  }
+}

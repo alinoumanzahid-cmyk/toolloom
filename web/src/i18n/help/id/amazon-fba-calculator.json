@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan harga jual dan modal produk Anda.",
+    "Tambahkan ongkos kirim ke Amazon, biaya penyimpanan, dan iklan per unit.",
+    "Masukkan persentase biaya referral dan biaya FBA untuk produk Anda.",
+    "Lihat laba, margin, ROI, dan harga titik impas Anda."
+  ],
+  "benefits": [
+    "Laba, margin, dan ROI per unit.",
+    "Harga titik impas dengan semua biaya.",
+    "Biaya diisi sendiri, jadi tetap akurat.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Produk 29,99 dengan modal 8,00 dan biaya FBA 5,40: lihat labanya.",
+    "Cek harga yang Anda perlukan agar tetap untung setelah biaya iklan."
+  ],
+  "faq": [
+    {
+      "q": "Di mana saya menemukan biaya FBA?",
+      "a": "Di daftar biaya Amazon atau kalkulator pendapatan di Seller Central. Besarnya tergantung ukuran, berat, dan kategori produk Anda. Kalkulator ini tidak menebaknya. Hasilnya hanya perkiraan, bukan nasihat akuntansi, pajak, atau hukum."
+    },
+    {
+      "q": "Apa itu biaya referral?",
+      "a": "Persentase dari harga jual yang dipotong Amazon untuk setiap penjualan. Besarnya tergantung kategori, jadi isi sesuai kategori Anda."
+    },
+    {
+      "q": "Bagaimana ROI dihitung?",
+      "a": "Laba dibagi modal produk, dalam bentuk persentase."
+    },
+    {
+      "q": "Bagaimana harga titik impas dihitung?",
+      "a": "Harga di mana laba menjadi nol setelah persentase referral dan semua biaya Anda."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

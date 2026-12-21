@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "مترجم شيفرة مورس",
+    "morse.direction": "الاتجاه",
+    "morse.textToMorse": "من نص إلى مورس",
+    "morse.morseToText": "من مورس إلى نص",
+    "morse.yourText": "نصك",
+    "morse.yourMorse": "شيفرة مورس",
+    "morse.separate": "افصل بين الحروف بمسافة وبين الكلمات بـ / أو بمسافتين.",
+    "morse.skipped": "تم التخطي لأن مورس لا يحتوي على رمز لـ: {chars}",
+    "morse.result": "النتيجة",
+    "morse.speedBefore": "سرعة التشغيل: ",
+    "morse.speedAfter": " كلمة في الدقيقة",
+    "morse.speed": "السرعة",
+    "morse.stop": "إيقاف",
+    "morse.play": "تشغيل الصوت",
+    "common.clear": "مسح"
+  }
+}

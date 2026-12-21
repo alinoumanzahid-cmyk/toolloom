@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "Pelempar dadu dan lempar koin",
+    "rollTitle": "Lempar dadu",
+    "diceLabel": "Dadu (misalnya d20, 2d6, atau 3d8+2)",
+    "quickAria": "Dadu cepat",
+    "error.notation": "Tulis dadu seperti d20, 2d6, atau 3d8+2.",
+    "error.count": "Lempar 1 sampai {max} dadu sekaligus.",
+    "error.sides": "Dadu butuh 2 sampai {max} sisi.",
+    "roll": "Lempar",
+    "flipTitle": "Lempar koin",
+    "coinsLabel": "Berapa koin (1 sampai {max})",
+    "flip": "Lempar",
+    "heads": "Angka",
+    "tails": "Gambar",
+    "coinSummary": "{heads} angka, {tails} gambar",
+    "history.coins.other": "{n} koin",
+    "recentTitle": "Lemparan terbaru",
+    "footnote": "Setiap lemparan memakai angka acak aman dari browser Anda, jadi setiap sisi punya peluang yang sama."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "howTo": [
+    "Ajoutez votre PDF.",
+    "Lisez le titre, l'auteur, les dates et les autres propriétés.",
+    "Vérifiez-les avant de partager le fichier."
+  ],
+  "benefits": [
+    "Montre ce que le fichier révèle sur vous avant de l'envoyer.",
+    "Inclut les dates de création et de modification en UTC.",
+    "Affiche le nombre de pages, la version du PDF et la taille de la première page.",
+    "Privé : votre PDF ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Vérifiez si un contrat porte encore votre nom comme auteur avant de l'envoyer par e-mail.",
+    "Voyez quel programme a produit un PDF et quand il a été modifié pour la dernière fois."
+  ],
+  "faq": [
+    {
+      "q": "Que sont les métadonnées d'un PDF ?",
+      "a": "Ce sont des informations stockées dans un PDF en plus des pages : titre, auteur, sujet, mots-clés, programme qui l'a créé et dates."
+    },
+    {
+      "q": "Pourquoi est-ce important ?",
+      "a": "Elles peuvent révéler votre nom, votre entreprise ou le logiciel que vous avez utilisé. Vérifiez-les avant de partager un fichier publiquement."
+    },
+    {
+      "q": "Pourquoi certains champs indiquent-ils Non défini ?",
+      "a": "Le programme qui a créé le PDF n'a pas enregistré de valeur pour ce champ."
+    },
+    {
+      "q": "Montre-t-il tous les détails cachés ?",
+      "a": "Il montre les propriétés standard du document. Certains programmes ajoutent d'autres détails ailleurs, que cet outil ne lit pas."
+    },
+    {
+      "q": "Puis-je modifier les métadonnées ici ?",
+      "a": "Pas encore. Cet outil ne fait que les afficher."
+    },
+    {
+      "q": "Mon PDF est-il envoyé ?",
+      "a": "Non. Il est lu dans votre navigateur et jamais envoyé à un serveur."
+    }
+  ]
+}

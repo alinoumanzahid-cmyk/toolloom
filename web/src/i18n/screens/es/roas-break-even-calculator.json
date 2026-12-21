@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Tus resultados",
+    "empty": "Completa los campos marcados del formulario para ver tus resultados.",
+    "na": "n/d",
+    "error.number": "{label}: escribe un número.",
+    "error.negative": "{label} no puede ser negativo.",
+    "error.max": "{label} no puede ser mayor que {max}.",
+    "group.order": "Un pedido",
+    "field.price": "Precio de venta (lo que paga el cliente)",
+    "field.productCost": "Costo del producto",
+    "field.shipCost": "Envío y embalaje que pagas",
+    "field.feePct": "Tarifa de pago o de marketplace (%)",
+    "field.feeFixed": "Tarifa fija por pedido",
+    "field.otherCost": "Otros costos por pedido",
+    "field.targetProfitPct": "Ganancia que quieres después de la publicidad (%)",
+    "field.targetProfitPct.hint": "opcional",
+    "error.impossible": "Este producto deja {amount} por pedido antes de la publicidad, así que los anuncios nunca llegarán al equilibrio. Sube el precio o reduce los costos.",
+    "error.targetTooHigh": "La ganancia que quieres es mayor que el margen antes de la publicidad, así que ningún gasto en anuncios puede alcanzarla.",
+    "row.profitBeforeAds": "Ganancia por pedido antes de la publicidad",
+    "row.margin": "Margen antes de la publicidad",
+    "row.breakEvenRoas": "ROAS de equilibrio",
+    "row.breakEvenCpa": "Costo por pedido de equilibrio",
+    "row.targetRoas": "ROAS necesario para una ganancia del {pct}%",
+    "row.targetCpa": "Costo por pedido máximo para esa ganancia"
+  }
+}

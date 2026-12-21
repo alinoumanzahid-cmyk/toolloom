@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel HTML Anda ke dalam kotak.",
+    "Pilih indentasi 2 spasi, 4 spasi, atau tab.",
+    "Lihat hasilnya.",
+    "Tekan Salin."
+  ],
+  "benefits": [
+    "Indentasi rapi dan konsisten.",
+    "Teks dan tag inline seperti b dan a tetap dalam satu baris.",
+    "Isi pre, textarea, script, dan style tetap aman.",
+    "Privat: kode Anda tidak pernah keluar dari browser."
+  ],
+  "examples": [
+    "Rapikan HTML yang disalin dari sumber halaman atau template email.",
+    "Buat potongan kode yang sudah diminify menjadi mudah dibaca sebelum diedit."
+  ],
+  "faq": [
+    {
+      "q": "Apakah pemformatan mengubah tampilan halaman?",
+      "a": "Dirancang agar tidak. Spasi di antara kata digabung seperti yang dilakukan browser, dan teks di dalam pre dan textarea tidak disentuh."
+    },
+    {
+      "q": "Bagaimana dengan HTML yang rusak?",
+      "a": "Alat ini berusaha sebaik mungkin. Tag yang tidak ditutup dibiarkan apa adanya, dan tag penutup tanpa tag pembuka ditaruh di barisnya sendiri. Alat ini tidak memperbaiki atau memvalidasi HTML Anda."
+    },
+    {
+      "q": "Apakah isi script dan style ikut diformat?",
+      "a": "Isinya diindentasi ulang tetapi kodenya sendiri tidak diubah."
+    },
+    {
+      "q": "Bisakah meminify HTML?",
+      "a": "Belum. Gunakan CSS Minifier untuk gaya."
+    },
+    {
+      "q": "Apakah kode saya diunggah?",
+      "a": "Tidak. Semuanya terjadi di browser Anda."
+    }
+  ]
+}

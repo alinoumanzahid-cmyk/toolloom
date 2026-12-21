@@ -1,0 +1,46 @@
+{
+  "howTo": [
+    "Seret gambar ke halaman, atau tekan Pilih gambar.",
+    "Pilih bahasa teks yang ada di gambar.",
+    "Tekan Ekstrak teks dan tunggu sampai teks terbaca. Pertama kali untuk tiap bahasa butuh waktu sedikit lebih lama karena pembacanya harus dimuat.",
+    "Periksa teksnya dan perbaiki kesalahan kecil di kotak, lalu tekan Salin atau unduh file .txt."
+  ],
+  "benefits": [
+    "Privat: gambar dibaca di perangkat Anda dan tidak pernah diunggah.",
+    "Bisa untuk foto halaman, tangkapan layar, dan hasil pindai.",
+    "Teks bisa Anda edit sebelum disalin atau diunduh.",
+    "Gratis, tanpa daftar akun, tanpa watermark."
+  ],
+  "examples": [
+    "Foto halaman cetak lalu salin teksnya ke dokumen.",
+    "Ambil teks dari tangkapan layar pesan galat atau obrolan.",
+    "Ubah struk hasil pindai menjadi teks yang bisa dicari.",
+    "Baca foto menu berbahasa Spanyol atau papan jalan berbahasa Prancis, lalu salin ke penerjemah."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu OCR?",
+      "a": "OCR adalah singkatan dari optical character recognition (pengenalan karakter optik). Ini adalah perangkat lunak yang membaca huruf pada gambar dan mengubahnya menjadi teks yang bisa disalin dan diedit."
+    },
+    {
+      "q": "Apakah gambar saya diunggah?",
+      "a": "Tidak. Pembaca berjalan di perangkat Anda, dan file-nya dimuat dari situs ini. Gambar Anda tidak pernah dikirim ke mana pun."
+    },
+    {
+      "q": "Bahasa apa saja yang bisa dibaca?",
+      "a": "Inggris, Spanyol, Prancis, Jerman, Portugis, Italia, Rusia, Turki, Arab, Urdu, Hindi, Mandarin (Sederhana), Jepang, dan Korea. Pilih bahasa teks sebelum mulai, karena pembaca bekerja paling baik jika tahu apa yang diharapkan."
+    },
+    {
+      "q": "Bagaimana mendapatkan hasil terbaik?",
+      "a": "Gunakan gambar yang tajam, terang, dan lurus dari depan dengan teks gelap di latar terang. Pangkas bagian yang bukan teks. Tulisan tangan, halaman melengkung, dan teks yang sangat kecil dibaca dengan kurang akurat."
+    },
+    {
+      "q": "Mengapa proses pertama lebih lama?",
+      "a": "Pembaca dan data untuk bahasa Anda dimuat saat pertama kali, sekitar 7 MB untuk bahasa Inggris dan 3 sampai 8 MB untuk bahasa lain. Browser Anda lalu menyimpannya, sehingga proses berikutnya mulai lebih cepat."
+    },
+    {
+      "q": "Bisakah membaca halaman dengan dua bahasa?",
+      "a": "Pilih bahasa utamanya. Kata dalam bahasa lain bisa salah terbaca, terutama jika memakai alfabet yang berbeda."
+    }
+  ]
+}

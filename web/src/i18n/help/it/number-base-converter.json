@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scrivi il tuo numero.",
+    "Scegli la base in cui è scritto.",
+    "Leggilo in binario, ottale, decimale ed esadecimale, e in un'altra base se vuoi.",
+    "Premi Copia accanto a qualsiasi risultato."
+  ],
+  "benefits": [
+    "Funziona con numeri interi molto grandi, ben oltre quelli di una calcolatrice normale.",
+    "Riconosce i prefissi 0x, 0b e 0o, spazi, trattini bassi e il segno meno.",
+    "Qualsiasi base da 2 a 36.",
+    "Gratuito e privato."
+  ],
+  "examples": [
+    "Il decimale 255 è 11111111 in binario, 377 in ottale e ff in esadecimale.",
+    "L'esadecimale 0xFF è 255 in decimale.",
+    "Il numero zz in base 36 è 1295 in decimale."
+  ],
+  "faq": [
+    {
+      "q": "Che cosa sono le basi numeriche?",
+      "a": "La base 10 è il consueto sistema decimale. La base 2 (binario) usa solo 0 e 1, la base 8 (ottale) usa da 0 a 7, e la base 16 (esadecimale) usa da 0 a 9 e da a a f."
+    },
+    {
+      "q": "Può convertire le frazioni?",
+      "a": "No. Converte numeri interi, positivi o negativi."
+    },
+    {
+      "q": "Quanto grande può essere il numero?",
+      "a": "Molto grande. Usa un calcolo esatto sugli interi, quindi senza arrotondamenti, fino a 2.000 cifre."
+    },
+    {
+      "q": "Che cosa significano le lettere?",
+      "a": "Nelle basi superiori a 10, le lettere da a a z rappresentano le cifre da 10 a 35."
+    }
+  ]
+}

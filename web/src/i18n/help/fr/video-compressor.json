@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Choisissez un fichier vidéo ou faites-le glisser dans la zone.",
+    "Choisissez le niveau de réduction : léger, équilibré ou fort.",
+    "Appuyez sur Compresser la vidéo et gardez l'onglet ouvert. Les longues vidéos prennent du temps.",
+    "Le MP4 plus léger est enregistré dans vos téléchargements et l'outil vous indique de combien il est plus petit."
+  ],
+  "benefits": [
+    "Trois niveaux clairs, sans réglages techniques à apprendre.",
+    "Enregistre un MP4 standard lisible presque partout.",
+    "Votre vidéo ne quitte jamais votre appareil.",
+    "Montre l'espace gagné."
+  ],
+  "examples": [
+    "Réduisez une vidéo de téléphone pour qu'elle passe dans un e-mail.",
+    "Rendez un enregistrement d'écran assez léger pour le partager dans une application de messagerie.",
+    "Libérez de l'espace en compressant d'anciens clips."
+  ],
+  "faq": [
+    {
+      "q": "De combien ma vidéo sera-t-elle réduite ?",
+      "a": "Cela dépend de la vidéo. Équilibré réduit souvent les vidéos de téléphone de plusieurs fois, et Fort les réduit encore plus. L'outil indique le gain à la fin."
+    },
+    {
+      "q": "La qualité va-t-elle baisser ?",
+      "a": "Compresser retire toujours un peu de détail. Léger garde une qualité élevée, Équilibré rend bien sur téléphone et ordinateur portable, et Fort sert quand la taille compte le plus. La résolution est aussi abaissée à 1080p, 720p ou 480p si la vidéo est plus grande."
+    },
+    {
+      "q": "Pourquoi est-ce lent ?",
+      "a": "Le travail se fait sur votre propre ordinateur ou téléphone, pas sur un serveur. Les vidéos longues et en haute résolution peuvent prendre plusieurs minutes."
+    },
+    {
+      "q": "Quelle est la limite de taille ?",
+      "a": "300 MB, car la vidéo est conservée dans la mémoire de votre navigateur."
+    },
+    {
+      "q": "Et si le résultat est plus gros ?",
+      "a": "Les vidéos déjà compressées peuvent sortir à la même taille ou plus grosses. L'outil vous le dit, et vous pouvez garder l'original."
+    }
+  ]
+}

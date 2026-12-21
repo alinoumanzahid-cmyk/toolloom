@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "Tus resultados",
+    "empty": "Completa los campos marcados del formulario para ver tus resultados.",
+    "na": "n/d",
+    "error.number": "{label}: escribe un número.",
+    "error.negative": "{label} no puede ser negativo.",
+    "error.max": "{label} no puede ser mayor que {max}.",
+    "group.business": "Tu negocio",
+    "field.fixed": "Costos fijos (alquiler, software, sueldos)",
+    "field.fixed.hint": "del periodo",
+    "field.price": "Precio de venta por unidad",
+    "field.variable": "Costo variable por unidad",
+    "field.variable.hint": "materiales, envío, tarifas",
+    "field.target": "Ganancia que quieres",
+    "field.target.hint": "opcional, del mismo periodo",
+    "error.impossible": "El precio de venta debe ser mayor que el costo variable por unidad; si no, nunca alcanzarás el punto de equilibrio.",
+    "row.unitsGoal": "Unidades para llegar a tu meta de ganancia",
+    "row.units": "Unidades de equilibrio",
+    "row.revenue": "Ventas necesarias",
+    "row.contribution": "Contribución por unidad",
+    "row.contributionPct": "Margen de contribución"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "计算结果",
+    "empty": "请填写表单中标出的项目，即可查看结果。",
+    "na": "不适用",
+    "error.number": "{label}：请输入数字。",
+    "error.negative": "{label}不能为负数。",
+    "error.max": "{label}不能超过 {max}。",
+    "note": "费率为 Etsy 在 2026 年 12 月公布的美国卖家费率。各国费率不同，且会随时间变化，请查看 Etsy 的费用页面并修改相应字段。每笔销售按一次上架费计算。",
+    "group.sale": "你的销售",
+    "group.rates": "Etsy 费率",
+    "field.price": "商品价格",
+    "field.shipCharged": "向买家收取的运费",
+    "field.shipCost": "你支付的运费",
+    "field.itemCost": "商品成本（材料、制作）",
+    "field.listingFee": "上架费",
+    "field.txnPct": "交易费（%）",
+    "field.procPct": "支付处理费（%）",
+    "field.procFixed": "支付处理固定费用",
+    "field.offsitePct": "站外广告费（%）",
+    "field.offsitePct.hint": "不使用请填 0；Etsy 为 12 或 15",
+    "field.offsiteCap": "每笔订单的站外广告费上限",
+    "row.revenue": "买家支付给你",
+    "row.listing": "上架费",
+    "row.transaction": "交易费",
+    "row.processing": "支付处理费",
+    "row.offsite": "站外广告费",
+    "row.fees": "Etsy 费用合计",
+    "row.profit": "你的利润",
+    "row.margin": "利润率"
+  }
+}

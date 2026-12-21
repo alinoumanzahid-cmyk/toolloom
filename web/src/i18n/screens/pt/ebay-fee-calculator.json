@@ -1,0 +1,32 @@
+{
+ "strings": {
+  "results": "Seus resultados",
+  "empty": "Preencha os campos marcados no formulário para ver os resultados.",
+  "na": "n/d",
+  "error.number": "{label}: digite um número.",
+  "error.negative": "{label} não pode ser negativo.",
+  "error.max": "{label} não pode ser maior que {max}.",
+  "note": "Os valores padrão são a taxa padrão dos EUA do eBay para a maioria das categorias, conforme divulgada em dezembro de 2026. As taxas variam por categoria e assinatura de Loja, então confira a página de taxas do eBay e edite os campos. A taxa de anúncio é calculada sobre o preço do item.",
+  "group.sale": "Sua venda",
+  "group.rates": "Taxas do eBay",
+  "field.price": "Preço do item",
+  "field.shipCharged": "Frete que você cobra do comprador",
+  "field.taxPct": "Imposto sobre a venda do comprador (%)",
+  "field.taxPct.hint": "o eBay cobra sua taxa sobre o total, incluindo o imposto",
+  "field.itemCost": "Quanto o item custou para você",
+  "field.shipCost": "Frete que você paga",
+  "field.fvfPct": "Taxa de valor final (%)",
+  "field.tierAbove": "A taxa menor vale acima deste total",
+  "field.tierPct": "Taxa acima desse valor (%)",
+  "field.perOrderLow": "Taxa por pedido, pedidos de até 10",
+  "field.perOrderHigh": "Taxa por pedido, pedidos acima de 10",
+  "field.adPct": "Taxa de anúncio do Promoted Listings (%)",
+  "row.buyerTotal": "Total do comprador (base da taxa)",
+  "row.finalValue": "Taxa de valor final",
+  "row.perOrder": "Taxa por pedido",
+  "row.ads": "Taxa de anúncio",
+  "row.fees": "Total de taxas do eBay",
+  "row.profit": "Seu lucro",
+  "row.margin": "Margem de lucro"
+ }
+}

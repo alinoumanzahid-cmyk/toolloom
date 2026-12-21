@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "I tuoi risultati",
+    "empty": "Compila i campi segnati nel modulo per vedere i risultati.",
+    "na": "n/d",
+    "error.number": "{label}: inserisci un numero.",
+    "error.negative": "{label} non può essere negativo.",
+    "error.max": "{label} non può essere superiore a {max}.",
+    "note": "I valori predefiniti sono la tariffa standard USA di eBay per la maggior parte delle categorie, come indicata a dicembre 2026. Le tariffe variano in base alla categoria e all'abbonamento Store, quindi controlla la pagina delle commissioni di eBay e modifica i campi. La commissione pubblicitaria è calcolata sul prezzo dell'articolo.",
+    "group.sale": "La tua vendita",
+    "group.rates": "Tariffe eBay",
+    "field.price": "Prezzo dell'articolo",
+    "field.shipCharged": "Spedizione che addebiti all'acquirente",
+    "field.taxPct": "Imposta sulle vendite dell'acquirente (%)",
+    "field.taxPct.hint": "eBay applica la sua commissione sul totale, imposta inclusa",
+    "field.itemCost": "Quanto ti è costato l'articolo",
+    "field.shipCost": "Spedizione che paghi tu",
+    "field.fvfPct": "Commissione sul valore finale (%)",
+    "field.tierAbove": "La tariffa più bassa si applica oltre questo totale",
+    "field.tierPct": "Tariffa oltre questo importo (%)",
+    "field.perOrderLow": "Commissione per ordine, ordini fino a 10",
+    "field.perOrderHigh": "Commissione per ordine, ordini oltre 10",
+    "field.adPct": "Tariffa pubblicitaria Promoted Listings (%)",
+    "row.buyerTotal": "Totale dell'acquirente (base della commissione)",
+    "row.finalValue": "Commissione sul valore finale",
+    "row.perOrder": "Commissione per ordine",
+    "row.ads": "Commissione pubblicitaria",
+    "row.fees": "Totale commissioni eBay",
+    "row.profit": "Il tuo profitto",
+    "row.margin": "Margine di profitto"
+  }
+}

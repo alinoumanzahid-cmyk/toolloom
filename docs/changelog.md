@@ -259,3 +259,9 @@
 - Screens and help text translated in all 14 languages for: Average, Fraction, Markup, CAGR, Pace, Hash Generator, URL Encoder/Decoder, JSON Validator, Number to Words, Roman Numerals, Time Zone Converter, Stopwatch, Remove Extra Spaces, Remove Duplicate Lines, Find and Replace, Text Sorter, Text Reverser, Countdown, Due Date, Unix Timestamp, Color Converter, Password Strength Checker, PDF to Text, PDF Page Extractor and Deleter, Add Page Numbers, PDF Watermark, Reorder PDF Pages, AVIF to JPG, SVG to PNG, Fuel Cost, Image to Base64. 79 pages in total now have translated screens.
 - The English-help e2e test now uses Dice Roller (still English).
 - AI first drafts, not native-reviewed.
+
+## 2026-12-21 - All 128 tool pages translated
+- The remaining 49 pages (13 video converters, GIF makers, MP3 and compressor, seller fee and profit calculators, barcode, invoice, email signature, UTM, HTML/CSS/JS tools, CSV/JSON, fancy text, Morse, number base, slug, binary, text diff, dice roller, OCR, JWT, PDF metadata, picker wheel, ROAS, sign PDF, storage, text formatter, URL shortener) now have translated screens and help text in all 14 languages. Every published tool is fully translated; the English-only note no longer appears.
+- `mp4-to-mp3` and `video-compressor` also load the shared video strings (`SHARED` in `i18n/screens.ts`).
+- New e2e `screen-keys.spec.ts` scans every tool page in English and Japanese for raw translation keys.
+- Still English: legal pages, and messages produced by shared lib code. All translations are AI drafts, not native-reviewed.

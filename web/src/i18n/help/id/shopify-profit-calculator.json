@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan harga produk, diskon, serta ongkos kirim yang Anda tagihkan dan bayar.",
+    "Masukkan biaya produk, kemasan, dan biaya iklan per pesanan.",
+    "Periksa tarif kartu dan harga paket, lalu masukkan jumlah pesanan per bulan.",
+    "Lihat keuntungan per pesanan, margin, dan per bulan."
+  ],
+  "benefits": [
+    "Termasuk biaya kartu, biaya paket, dan iklan.",
+    "Menangani diskon dan ongkos kirim yang ditagihkan.",
+    "Keuntungan per bulan dan per pesanan.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Produk 49,00 dengan diskon 20%: lihat berapa yang tersisa.",
+    "Periksa apakah paket yang lebih besar sepadan dengan jumlah pesanan Anda."
+  ],
+  "faq": [
+    {
+      "q": "Tarif kartu mana yang harus dipakai?",
+      "a": "Tarif untuk paket dan negara Anda, yang tertera di pengaturan Shopify dan di halaman harga Shopify. 2,9% + 0,30 hanyalah contoh untuk AS."
+    },
+    {
+      "q": "Apakah tarif biayanya terbaru?",
+      "a": "Nilai awal diperiksa dengan halaman resmi marketplace pada Desember 2026, untuk penjual di AS. Biaya bisa berubah dan berbeda menurut negara, kategori, dan akun, jadi periksa tarif Anda saat ini dan ubah kolomnya. Setiap tarif bisa diubah."
+    },
+    {
+      "q": "Mengapa biaya paket dibagi ke setiap pesanan?",
+      "a": "Harga paket bulanan adalah biaya tetap, jadi kalkulator membaginya dengan jumlah pesanan per bulan untuk menunjukkan pengaruhnya pada tiap pesanan."
+    },
+    {
+      "q": "Apa itu biaya pihak ketiga?",
+      "a": "Persentase tambahan yang bisa dikenakan Shopify jika Anda memakai penyedia pembayaran lain. Biarkan 0 jika Anda hanya memakai Shopify Payments."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

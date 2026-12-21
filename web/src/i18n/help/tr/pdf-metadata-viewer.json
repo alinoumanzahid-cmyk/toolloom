@@ -1,0 +1,43 @@
+{
+  "howTo": [
+    "PDF’inizi ekleyin.",
+    "Başlığı, yazarı, tarihleri ve diğer özellikleri okuyun.",
+    "Dosyayı paylaşmadan önce bunları kontrol edin."
+  ],
+  "benefits": [
+    "Göndermeden önce dosyanın sizin hakkınızda neler açığa çıkardığını gösterir.",
+    "Oluşturma ve değiştirme tarihlerini UTC olarak içerir.",
+    "Sayfa sayısını, PDF sürümünü ve ilk sayfanın boyutunu gösterir.",
+    "Gizli: PDF’iniz cihazınızdan hiç çıkmaz."
+  ],
+  "examples": [
+    "Bir sözleşmeyi e-postayla göndermeden önce yazar olarak hâlâ adınızın görünüp görünmediğini kontrol edin.",
+    "Bir PDF’i hangi programın ürettiğini ve en son ne zaman değiştirildiğini görün."
+  ],
+  "faq": [
+    {
+      "q": "PDF meta verisi nedir?",
+      "a": "Bir PDF’in içinde sayfaların dışında saklanan bilgilerdir: başlık, yazar, konu, anahtar kelimeler, onu oluşturan program ve tarihler."
+    },
+    {
+      "q": "Bu neden önemli?",
+      "a": "Adınızı, şirketinizi veya kullandığınız yazılımı gösterebilir. Bir dosyayı herkese açık paylaşmadan önce kontrol edin."
+    },
+    {
+      "q": "Bazı alanlarda neden Ayarlanmadı yazıyor?",
+      "a": "PDF’i oluşturan program o alan için bir değer saklamamıştır."
+    },
+    {
+      "q": "Bu, gizli ayrıntıların hepsini gösteriyor mu?",
+      "a": "Standart belge özelliklerini gösterir. Bazı programlar başka yerlere ek ayrıntılar ekler; bu araç onları okumaz."
+    },
+    {
+      "q": "Meta veriyi burada düzenleyebilir miyim?",
+      "a": "Henüz değil. Bu araç yalnızca gösterir."
+    },
+    {
+      "q": "PDF’im yükleniyor mu?",
+      "a": "Hayır. Tarayıcınızda okunur ve hiçbir zaman sunucuya gönderilmez."
+    }
+  ]
+}

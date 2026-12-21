@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez le prix de l'article, les frais de port facturés et la taxe de vente éventuelle de l'acheteur.",
+    "Saisissez ce que l'article vous a coûté et l'affranchissement que vous payez.",
+    "Vérifiez les taux de frais et modifiez-les selon votre catégorie.",
+    "Lisez le total des frais, le bénéfice et la marge."
+  ],
+  "benefits": [
+    "Frais sur la valeur finale, avec le palier pour les valeurs élevées.",
+    "Frais par commande pour les petites et les grosses commandes.",
+    "Frais Promoted Listings facultatifs.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Un article à 40.00 avec 5.00 d'affranchissement : voyez les frais et le bénéfice.",
+    "Ajoutez la taxe de vente de l'acheteur pour voir comment elle augmente la base des frais."
+  ],
+  "faq": [
+    {
+      "q": "Comment les frais sur la valeur finale sont-ils calculés ?",
+      "a": "En pourcentage du total payé par l'acheteur, qui comprend l'expédition et la taxe de vente, plus des frais par commande. Un pourcentage plus bas s'applique à la partie au-dessus d'un seuil élevé."
+    },
+    {
+      "q": "Les taux de frais sont-ils à jour ?",
+      "a": "Les valeurs de départ ont été vérifiées sur les pages de la place de marché elle-même en décembre 2026, pour les vendeurs américains. Les frais changent et varient selon le pays, la catégorie et le compte : vérifiez vos taux actuels et modifiez les champs. Chaque taux peut être modifié."
+    },
+    {
+      "q": "Pourquoi les taux diffèrent-ils selon la catégorie ?",
+      "a": "eBay applique des pourcentages différents pour certaines catégories et pour les abonnés Boutique. Cherchez le vôtre et modifiez le pourcentage."
+    },
+    {
+      "q": "Comment les frais de publicité sont-ils calculés ?",
+      "a": "En pourcentage du prix de l'article, ce qui est une approximation. Laissez 0 si vous ne promouvez pas l'annonce."
+    },
+    {
+      "q": "Mes données sont-elles envoyées quelque part ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

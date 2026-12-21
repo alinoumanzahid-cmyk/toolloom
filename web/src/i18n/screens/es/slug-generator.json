@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "aria": "Generador de slugs",
+    "yourText": "Tu título o texto",
+    "separator": "Separador",
+    "dash": "Guion (-)",
+    "underscore": "Guion bajo (_)",
+    "longest": "Slug más largo (caracteres)",
+    "optional": "opcional",
+    "lower": "Pasarlo a minúsculas",
+    "stopWords": "Quitar palabras cortas (el, la, de, y…)",
+    "yourSlug": "Tu slug"
+  }
+}

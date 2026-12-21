@@ -1,0 +1,32 @@
+{
+ "strings": {
+  "results": "Seus resultados",
+  "empty": "Preencha os campos marcados no formulário para ver os resultados.",
+  "na": "n/d",
+  "error.number": "{label}: digite um número.",
+  "error.negative": "{label} não pode ser negativo.",
+  "error.max": "{label} não pode ser maior que {max}.",
+  "note": "A taxa de cartão é a taxa online dos EUA da Shopify no plano Basic (2,9% + 0,30), conforme divulgada em dezembro de 2026. Sua taxa depende do seu plano e país, então confira as configurações da Shopify e edite os campos. Use o campo de terceiros se você também usa um provedor de pagamento que não seja o Shopify Payments.",
+  "group.order": "Um pedido",
+  "group.costs": "Custos da Shopify",
+  "field.price": "Preço do produto",
+  "field.discountPct": "Desconto (%)",
+  "field.shipCharged": "Frete que você cobra",
+  "field.shipCost": "Frete que você paga",
+  "field.itemCost": "Custo do produto",
+  "field.packaging": "Embalagem",
+  "field.adCost": "Custo de anúncio por pedido",
+  "field.payPct": "Taxa de cartão (%)",
+  "field.payFixed": "Taxa fixa de cartão por pedido",
+  "field.thirdPartyPct": "Taxa de gateway de terceiros (%)",
+  "field.planMonthly": "Preço mensal do plano",
+  "field.ordersPerMonth": "Pedidos por mês",
+  "row.revenue": "O cliente paga",
+  "row.processing": "Processamento de cartão",
+  "row.thirdParty": "Taxa de terceiros",
+  "row.plan": "Custo do plano por pedido",
+  "row.profit": "Lucro por pedido",
+  "row.margin": "Margem de lucro",
+  "row.monthly": "Lucro por mês"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "계산 결과",
+    "empty": "양식에서 표시된 항목을 입력하면 결과가 나옵니다.",
+    "na": "해당 없음",
+    "error.number": "{label}: 숫자를 입력하세요.",
+    "error.negative": "{label}은(는) 음수일 수 없습니다.",
+    "error.max": "{label}은(는) {max}을(를) 넘을 수 없습니다.",
+    "note": "기본값은 2026년 12월에 공개된 대부분의 카테고리에 적용되는 eBay 미국 표준 요율입니다. 요율은 카테고리와 스토어 구독에 따라 다르므로 eBay 수수료 페이지를 확인하고 항목을 직접 수정하세요. 광고 수수료는 상품 가격 기준으로 계산합니다. 참고용 추정치입니다.",
+    "group.sale": "판매 정보",
+    "group.rates": "eBay 수수료율",
+    "field.price": "상품 가격",
+    "field.shipCharged": "구매자에게 받는 배송비",
+    "field.taxPct": "구매자 판매세 (%)",
+    "field.taxPct.hint": "eBay는 세금을 포함한 총액에 수수료를 부과합니다",
+    "field.itemCost": "상품 원가",
+    "field.shipCost": "내가 내는 배송비",
+    "field.fvfPct": "최종 낙찰 수수료 (%)",
+    "field.tierAbove": "이 금액을 넘으면 낮은 요율 적용",
+    "field.tierPct": "초과분 요율 (%)",
+    "field.perOrderLow": "주문당 수수료, 10 이하 주문",
+    "field.perOrderHigh": "주문당 수수료, 10 초과 주문",
+    "field.adPct": "Promoted Listings 광고 요율 (%)",
+    "row.buyerTotal": "구매자 결제 총액 (수수료 기준액)",
+    "row.finalValue": "최종 낙찰 수수료",
+    "row.perOrder": "주문당 수수료",
+    "row.ads": "광고 수수료",
+    "row.fees": "eBay 수수료 합계",
+    "row.profit": "내 수익",
+    "row.margin": "수익률"
+  }
+}

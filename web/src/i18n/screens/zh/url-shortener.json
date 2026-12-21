@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "短链接生成器",
+    "linkLabel": "要缩短的链接",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "正在缩短…",
+    "shorten": "缩短链接",
+    "privacyNote": "与我们的其他工具不同，此工具会把你的链接存放在我们的服务器上，短链接才能正常使用。请不要缩短包含隐私信息的链接。详情请阅读隐私政策。",
+    "yourShortLink": "你的短链接：",
+    "goesTo": "指向 {target}",
+    "copyShort": "复制短链接",
+    "reportTitle": "举报链接",
+    "reportIntro": "发现短链接被用于垃圾信息、诈骗、恶意软件或任何违法内容？请在这里举报。被三个不同的人举报的链接会被停用。",
+    "reportLinkLabel": "要举报的短链接",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "原因",
+    "reason.spam": "垃圾信息",
+    "reason.phishing": "诈骗或钓鱼",
+    "reason.malware": "恶意软件",
+    "reason.illegal": "违法内容",
+    "reason.else": "其他",
+    "sendReport": "提交举报",
+    "error.network": "无法连接到服务，请检查网络后重试。",
+    "error.generic": "出了点问题。",
+    "report.disabled": "谢谢。此链接已被停用。",
+    "report.received": "谢谢。我们已收到你的举报。"
+  }
+}

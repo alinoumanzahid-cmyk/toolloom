@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "Leeren",
+    "error.or": " oder ",
+    "error.wrongType": "Bitte wählen Sie eine {exts}-Datei.",
+    "error.tooLarge": "Diese Datei ist größer als {max} MB. Versuchen Sie es mit einer kleineren Datei.",
+    "error.unreadable": "Diese Datei konnte nicht gelesen werden. Ihr Format oder Codec wird von Ihrem Browser möglicherweise nicht unterstützt.",
+    "error.convert": "Das Video konnte nicht umgewandelt werden.",
+    "status.progress": "Fortschritt",
+    "status.working": "Wird bearbeitet…",
+    "status.cancel": "Abbrechen",
+    "status.done": "Fertig. {name} ({size}) wurde in Ihren Downloads gespeichert.",
+    "converter.label": "{kind}-zu-{to}-Konverter",
+    "converter.convert": "In {to} umwandeln",
+    "converter.privacy": "Ihr Video bleibt auf Ihrem Gerät.",
+    "converter.slow": "Dieser Konverter ist langsamer und lädt beim ersten Mal etwa 30 MB herunter. Er nutzt FFmpeg (siehe Open Source).",
+    "converter.large": "Große Videos können eine Weile dauern und viel Arbeitsspeicher brauchen. Lassen Sie diesen Tab daher geöffnet.",
+    "video.title": "{kind}-Video hierher ziehen und ablegen",
+    "video.reading": "Video wird gelesen…",
+    "video.hint": "{kind}-Dateien bis zu {limit} MB. Es wird nichts hochgeladen.",
+    "video.button": "{kind}-Video auswählen",
+    "video.label": "{kind}-Video auswählen"
+  }
+}

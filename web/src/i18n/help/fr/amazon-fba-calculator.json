@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez votre prix de vente et ce que le produit vous coûte.",
+    "Ajoutez par unité l'expédition vers Amazon, le stockage et la publicité.",
+    "Saisissez le pourcentage de commission de vente et les frais FBA de votre produit.",
+    "Lisez votre bénéfice, votre marge, votre ROI et votre prix d'équilibre."
+  ],
+  "benefits": [
+    "Bénéfice, marge et ROI par unité.",
+    "Prix d'équilibre incluant tous les coûts.",
+    "Vos propres frais, pour des résultats justes.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Un produit à 29.99 qui coûte 8.00, avec 5.40 de frais FBA : voyez le bénéfice.",
+    "Vérifiez à quel prix vendre pour rester rentable après la publicité."
+  ],
+  "faq": [
+    {
+      "q": "Où trouver les frais FBA ?",
+      "a": "Dans la grille tarifaire d'Amazon ou dans le calculateur de revenus de Seller Central. Ils dépendent de la taille, du poids et de la catégorie de votre produit. Ce calculateur ne les devine pas."
+    },
+    {
+      "q": "Qu'est-ce que la commission de vente ?",
+      "a": "Un pourcentage du prix de vente qu'Amazon prélève à chaque vente. Il dépend de la catégorie : saisissez donc le vôtre."
+    },
+    {
+      "q": "Comment le ROI est-il calculé ?",
+      "a": "Le bénéfice divisé par le coût du produit, en pourcentage."
+    },
+    {
+      "q": "Comment le prix d'équilibre est-il calculé ?",
+      "a": "C'est le prix pour lequel le bénéfice est nul après le pourcentage de commission et tous vos coûts."
+    },
+    {
+      "q": "Mes données sont-elles envoyées quelque part ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

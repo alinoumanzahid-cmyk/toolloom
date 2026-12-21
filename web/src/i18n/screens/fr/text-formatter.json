@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "Formateur de texte",
+    "label.input": "Votre texte",
+    "label.result": "Résultat",
+    "placeholder.input": "Collez votre texte ici…",
+    "placeholder.result": "Le texte nettoyé apparaît ici.",
+    "legend": "Étapes de nettoyage",
+    "step.trimLines": "Supprimer les espaces au début et à la fin de chaque ligne",
+    "step.collapseSpaces": "Remplacer les espaces et tabulations répétés par un seul espace",
+    "step.removeEmptyLines": "Supprimer les lignes vides",
+    "step.removeDuplicates": "Supprimer les lignes en double",
+    "step.sortLines": "Trier les lignes de A à Z",
+    "step.joinLines": "Réunir toutes les lignes en un seul paragraphe"
+  }
+}

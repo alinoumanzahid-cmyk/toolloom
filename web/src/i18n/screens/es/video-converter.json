@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "Borrar",
+    "error.or": " o ",
+    "error.wrongType": "Elige un archivo {exts}.",
+    "error.tooLarge": "Este archivo supera los {max} MB. Prueba con uno más pequeño.",
+    "error.unreadable": "No se pudo leer este archivo. Es posible que tu navegador no admita su formato o códec.",
+    "error.convert": "No se pudo convertir el video.",
+    "status.progress": "Progreso",
+    "status.working": "Trabajando…",
+    "status.cancel": "Cancelar",
+    "status.done": "Listo. {name} ({size}) se guardó en tus descargas.",
+    "converter.label": "Convertidor de {kind} a {to}",
+    "converter.convert": "Convertir a {to}",
+    "converter.privacy": "Tu video se queda en tu dispositivo.",
+    "converter.slow": "Este convertidor es más lento y descarga unos 30 MB la primera vez. Usa FFmpeg (consulta Código abierto).",
+    "converter.large": "Los videos grandes pueden tardar y usan mucha memoria, así que mantén esta pestaña abierta.",
+    "video.title": "Arrastra y suelta un video {kind} aquí",
+    "video.reading": "Leyendo video…",
+    "video.hint": "Archivos {kind} de hasta {limit} MB. No se sube nada.",
+    "video.button": "Elegir un video {kind}",
+    "video.label": "Elegir un video {kind}"
+  }
+}

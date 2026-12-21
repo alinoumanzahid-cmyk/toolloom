@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "ٹیکسٹ فارمیٹر",
+    "label.input": "آپ کا متن",
+    "label.result": "نتیجہ",
+    "placeholder.input": "اپنا متن یہاں پیسٹ کریں…",
+    "placeholder.result": "صاف کیا ہوا متن یہاں نظر آئے گا۔",
+    "legend": "صفائی کے مراحل",
+    "step.trimLines": "ہر لائن کے شروع اور آخر کی اسپیس ہٹائیں",
+    "step.collapseSpaces": "بار بار آنے والی اسپیس اور ٹیب کو ایک اسپیس سے بدلیں",
+    "step.removeEmptyLines": "خالی لائنیں ہٹائیں",
+    "step.removeDuplicates": "دہرائی ہوئی لائنیں ہٹائیں",
+    "step.sortLines": "لائنیں A سے Z ترتیب میں کریں",
+    "step.joinLines": "تمام لائنیں ایک پیراگراف میں جوڑیں"
+  }
+}

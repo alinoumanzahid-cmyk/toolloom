@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "Generador de códigos de barras",
+    "barcodeType": "Tipo de código de barras",
+    "textOrNumber": "Texto o número",
+    "forExample": "Por ejemplo {example}",
+    "hint.code128": "Letras, números y símbolos. Bueno para etiquetas de envío e inventario.",
+    "hint.ean13": "12 o 13 dígitos. Se usa en productos que se venden en casi todo el mundo.",
+    "hint.upca": "11 o 12 dígitos. Se usa en productos de EE. UU. y Canadá.",
+    "hint.code39": "Letras mayúsculas, dígitos y - . $ / + % y espacio.",
+    "barWidthColon": "Grosor de las barras:",
+    "barWidth": "Grosor de las barras",
+    "heightColon": "Altura:",
+    "height": "Altura",
+    "showNumber": "Mostrar el número bajo las barras",
+    "encoded": "Codificado:",
+    "barcodeFor": "Código de barras de {text}",
+    "downloadPng": "Descargar PNG",
+    "downloadSvg": "Descargar SVG",
+    "error.ean13Digits": "EAN-13 necesita 12 dígitos (se añade el dígito de control) o 13 dígitos.",
+    "error.upcaDigits": "UPC-A necesita 11 dígitos (se añade el dígito de control) o 12 dígitos.",
+    "error.enterText": "Escribe algún texto.",
+    "error.max40": "Usa 40 caracteres o menos.",
+    "error.max80": "Usa 80 caracteres o menos.",
+    "error.code128Chars": "Aquí Code 128 solo admite letras, dígitos y símbolos del teclado (sin acentos ni emojis).",
+    "error.checkDigit": "El último dígito debería ser {cd} para estos números, no {last}. Quítalo y se añadirá automáticamente.",
+    "error.code39Char": "Code 39 no puede contener “{bad}”. Usa letras mayúsculas, dígitos, espacio y - . $ / + %."
+  }
+}

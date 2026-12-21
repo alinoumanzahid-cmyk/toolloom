@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Lanzador de dados y de monedas",
+    "rollTitle": "Lanzar dados",
+    "diceLabel": "Dados (por ejemplo d20, 2d6 o 3d8+2)",
+    "quickAria": "Dados rápidos",
+    "error.notation": "Escribe los dados como d20, 2d6 o 3d8+2.",
+    "error.count": "Lanza entre 1 y {max} dados a la vez.",
+    "error.sides": "Un dado necesita entre 2 y {max} caras.",
+    "roll": "Lanzar",
+    "flipTitle": "Lanzar monedas",
+    "coinsLabel": "Cuántas monedas (de 1 a {max})",
+    "flip": "Lanzar",
+    "heads": "Cara",
+    "tails": "Cruz",
+    "coinSummary": "{heads} caras, {tails} cruces",
+    "history.coins.one": "{n} moneda",
+    "history.coins.other": "{n} monedas",
+    "recentTitle": "Últimos lanzamientos",
+    "footnote": "Cada lanzamiento usa los números aleatorios seguros de tu navegador, así que todas las caras tienen la misma probabilidad."
+  }
+}

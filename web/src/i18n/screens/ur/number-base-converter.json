@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "نمبر بیس کنورٹر",
+    "numberBase.number": "نمبر",
+    "numberBase.writtenIn": "لکھا گیا بیس میں",
+    "base.2": "بائنری (2)",
+    "base.8": "اوکٹل (8)",
+    "base.10": "ڈیسیمل (10)",
+    "base.16": "ہیکسا ڈیسیمل (16)",
+    "base.36": "بیس 36",
+    "numberBase.another": "کوئی اور بیس",
+    "numberBase.customAria": "اپنی مرضی کا بیس",
+    "numberBase.range": "2 سے 36 تک استعمال کریں۔",
+    "numberBase.groups": "بائنری، گروپس میں",
+    "numberBase.note": "بہت بڑے پورے اعداد کے ساتھ بھی کام کرتا ہے۔ حروف a سے z ہندسہ 10 سے 35 کو ظاہر کرتے ہیں۔ پری فکس 0x، 0b اور 0o اور منفی نشان بھی چلتے ہیں۔"
+  }
+}

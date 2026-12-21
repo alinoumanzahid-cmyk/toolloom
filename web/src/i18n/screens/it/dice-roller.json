@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Lancio di dadi e testa o croce",
+    "rollTitle": "Lancia i dadi",
+    "diceLabel": "Dadi (ad esempio d20, 2d6 o 3d8+2)",
+    "quickAria": "Dadi rapidi",
+    "error.notation": "Scrivi i dadi come d20, 2d6 o 3d8+2.",
+    "error.count": "Lancia da 1 a {max} dadi alla volta.",
+    "error.sides": "Un dado deve avere da 2 a {max} facce.",
+    "roll": "Lancia",
+    "flipTitle": "Lancia le monete",
+    "coinsLabel": "Quante monete (da 1 a {max})",
+    "flip": "Lancia",
+    "heads": "Testa",
+    "tails": "Croce",
+    "coinSummary": "{heads} testa, {tails} croce",
+    "history.coins.one": "{n} moneta",
+    "history.coins.other": "{n} monete",
+    "recentTitle": "Ultimi lanci",
+    "footnote": "Ogni lancio usa i numeri casuali sicuri del tuo browser, quindi ogni faccia ha la stessa probabilità."
+  }
+}

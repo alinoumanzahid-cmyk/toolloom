@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Bir MP4 videosu seçin veya bırakın.",
+    "Başlangıç zamanını ve uzunluğu ayarlayın (en fazla 30 saniye).",
+    "Genişliği ve saniyedeki kare sayısını seçin. Küçük değerler daha küçük dosya demektir.",
+    "GIF Yap’a basın. Dosya indirilenlere kaydedilir."
+  ],
+  "benefits": [
+    "Videonun tam istediğiniz bölümünü seçin.",
+    "Boyutu genişlik ve kare hızıyla kontrol edin.",
+    "Filigran yok, kayıt yok.",
+    "Gizli: videonuz cihazınızdan hiç çıkmaz."
+  ],
+  "examples": [
+    "Bir klibin en güzel 5 saniyesini sohbet için GIF’e çevirin.",
+    "Bir ürün tanıtımının web sayfası için küçük, döngülü bir GIF’ini yapın."
+  ],
+  "faq": [
+    {
+      "q": "Videom yükleniyor mu?",
+      "a": "Hayır. GIF tarayıcınızda yapılır. Hiçbir şey sunucuya gönderilmez."
+    },
+    {
+      "q": "GIF’im neden bu kadar büyük?",
+      "a": "GIF, her kareyi video sıkıştırması olmadan saklar. Daha küçük bir genişlik, saniyede daha az kare veya daha kısa bir klip kullanın."
+    },
+    {
+      "q": "GIF’te ses olur mu?",
+      "a": "Hayır. GIF dosyaları ses taşıyamaz."
+    },
+    {
+      "q": "GIF ne kadar uzun olabilir?",
+      "a": "En fazla 30 saniye. Daha uzun GIF’ler çok büyür."
+    },
+    {
+      "q": "Videom neden açılmıyor?",
+      "a": "Tarayıcınız yalnızca bazı video biçimlerini ve codec’lerini okuyabilir. H.264 ile üretilen videolar genellikle çalışır. HEVC (H.265) gibi bazı yeni biçimler her tarayıcıda çalışmaz."
+    },
+    {
+      "q": "Renkler birebir mi?",
+      "a": "GIF dosyaları yalnızca 256 renk tutabilir, bu yüzden fotoğraflar videodan biraz daha tanecikli görünür."
+    }
+  ]
+}

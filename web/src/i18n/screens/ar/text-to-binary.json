@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria": "محوّل النص إلى ثنائي",
+    "direction": "الاتجاه",
+    "textToCode": "من نص إلى كود",
+    "codeToText": "من كود إلى نص",
+    "base": "النظام",
+    "baseBinary": "ثنائي",
+    "baseHex": "سداسي عشري",
+    "baseDecimal": "عشري",
+    "baseOctal": "ثماني",
+    "yourText": "نصك",
+    "yourCode": "الكود",
+    "result": "النتيجة",
+    "common.clear": "مسح",
+    "error.multiple": "بدون مسافات، يجب أن يكون الطول من مضاعفات {size} من الأرقام.",
+    "error.invalid": "\"{token}\" ليس {base} صالحًا.",
+    "error.tooLarge": "\"{token}\" أكبر من بايت واحد (255).",
+    "error.notUtf8": "هذه البايتات ليست نص UTF-8 صالحًا."
+  }
+}

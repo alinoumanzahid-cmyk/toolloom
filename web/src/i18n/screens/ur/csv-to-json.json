@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "ariaCsvToJson": "CSV سے JSON کنورٹر",
+    "yourCsv": "آپ کا CSV",
+    "json": "JSON",
+    "separator": "الگ کرنے والا نشان",
+    "delim.auto": "خود پہچانیں",
+    "delim.comma": "کوما",
+    "delim.semicolon": "سیمی کولن",
+    "delim.tab": "ٹیب",
+    "delim.pipe": "پائپ",
+    "firstRowHeader": "پہلی قطار کالموں کے نام ہے",
+    "convertTypes": "اعداد، true/false اور خالی خانوں کو JSON قدروں میں بدلیں",
+    "rowsConverted.one": "{n} قطار تبدیل ہوئی۔",
+    "rowsConverted.other": "{n} قطاریں تبدیل ہوئیں۔",
+    "downloadJson": ".json ڈاؤن لوڈ کریں",
+    "resultPlaceholder": "نتیجہ یہاں نظر آئے گا۔",
+    "pastePlaceholder": "یہاں پیسٹ کریں…"
+  }
+}

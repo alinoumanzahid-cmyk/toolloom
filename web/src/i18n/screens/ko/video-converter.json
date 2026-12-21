@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "common.clear": "지우기",
+    "error.or": " 또는 ",
+    "error.wrongType": "{exts} 파일을 선택하세요.",
+    "error.tooLarge": "파일이 {max} MB보다 큽니다. 더 작은 파일을 사용해 보세요.",
+    "error.unreadable": "이 파일을 읽을 수 없습니다. 브라우저가 지원하지 않는 형식이나 코덱일 수 있습니다.",
+    "error.convert": "동영상을 변환할 수 없습니다.",
+    "status.progress": "진행률",
+    "status.working": "작업 중…",
+    "status.cancel": "취소",
+    "status.done": "완료되었습니다. {name}({size}) 파일이 다운로드 폴더에 저장되었습니다.",
+    "converter.label": "{kind}을(를) {to}(으)로 변환",
+    "converter.convert": "{to}(으)로 변환",
+    "converter.privacy": "동영상은 내 기기에서만 처리됩니다.",
+    "converter.slow": "이 변환기는 속도가 느리고 처음 사용할 때 약 30 MB를 내려받습니다. FFmpeg를 사용합니다(오픈 소스 참고).",
+    "converter.large": "용량이 큰 동영상은 시간이 오래 걸리고 메모리를 많이 사용하니 이 탭을 열어 두세요.",
+    "video.title": "{kind} 동영상을 여기로 끌어다 놓으세요",
+    "video.reading": "동영상을 읽는 중…",
+    "video.hint": "{kind} 파일, 최대 {limit} MB. 업로드되지 않습니다.",
+    "video.button": "{kind} 동영상 선택",
+    "video.label": "{kind} 동영상 선택"
+  }
+}

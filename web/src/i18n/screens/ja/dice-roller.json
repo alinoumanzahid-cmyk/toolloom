@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "ariaLabel": "サイコロとコイントス",
+    "rollTitle": "サイコロを振る",
+    "diceLabel": "サイコロ（例：d20、2d6、3d8+2）",
+    "quickAria": "クイックダイス",
+    "error.notation": "サイコロはd20、2d6、3d8+2のように書いてください。",
+    "error.count": "一度に振れるサイコロは1～{max}個です。",
+    "error.sides": "サイコロの面数は2～{max}にしてください。",
+    "roll": "振る",
+    "flipTitle": "コインを投げる",
+    "coinsLabel": "コインの枚数（1～{max}）",
+    "flip": "投げる",
+    "heads": "表",
+    "tails": "裏",
+    "coinSummary": "表{heads}枚、裏{tails}枚",
+    "history.coins.other": "コイン{n}枚",
+    "recentTitle": "最近の結果",
+    "footnote": "どの結果も、ブラウザーの安全な乱数を使っているので、どの面も同じ確率で出ます。"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "ariaJsonToCsv": "Конвертер JSON в CSV",
+    "yourJson": "Ваш JSON",
+    "csv": "CSV",
+    "separator": "Разделитель",
+    "delim.comma": "Запятая",
+    "delim.semicolon": "Точка с запятой",
+    "delim.tab": "Табуляция",
+    "delim.pipe": "Вертикальная черта",
+    "rowsConverted.one": "Преобразована {n} строка.",
+    "rowsConverted.few": "Преобразовано {n} строки.",
+    "rowsConverted.many": "Преобразовано {n} строк.",
+    "rowsConverted.other": "Преобразовано {n} строки.",
+    "downloadCsv": "Скачать .csv",
+    "resultPlaceholder": "Здесь появится результат.",
+    "pastePlaceholder": "Вставьте сюда…"
+  }
+}

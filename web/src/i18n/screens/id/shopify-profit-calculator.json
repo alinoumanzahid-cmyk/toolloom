@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "Hasil Anda",
+    "empty": "Isi kolom yang ditandai pada formulir untuk melihat hasilnya.",
+    "na": "n/a",
+    "error.number": "{label}: masukkan angka.",
+    "error.negative": "{label} tidak boleh negatif.",
+    "error.max": "{label} tidak boleh lebih dari {max}.",
+    "note": "Tarif kartu adalah tarif online AS Shopify untuk paket Basic (2,9% + 0,30) seperti yang dicantumkan pada Desember 2026. Tarif Anda tergantung paket dan negara, jadi cek pengaturan Shopify Anda lalu ubah kolomnya. Gunakan kolom pihak ketiga jika Anda juga memakai penyedia pembayaran selain Shopify Payments.",
+    "group.order": "Satu pesanan",
+    "group.costs": "Biaya Shopify",
+    "field.price": "Harga produk",
+    "field.discountPct": "Diskon (%)",
+    "field.shipCharged": "Ongkos kirim yang Anda tagihkan",
+    "field.shipCost": "Ongkos kirim yang Anda bayar",
+    "field.itemCost": "Modal produk",
+    "field.packaging": "Kemasan",
+    "field.adCost": "Biaya iklan per pesanan",
+    "field.payPct": "Tarif kartu (%)",
+    "field.payFixed": "Biaya tetap kartu per pesanan",
+    "field.thirdPartyPct": "Biaya gateway pihak ketiga (%)",
+    "field.planMonthly": "Harga paket bulanan",
+    "field.ordersPerMonth": "Pesanan per bulan",
+    "row.revenue": "Pelanggan membayar",
+    "row.processing": "Pemrosesan kartu",
+    "row.thirdParty": "Biaya pihak ketiga",
+    "row.plan": "Biaya paket per pesanan",
+    "row.profit": "Laba per pesanan",
+    "row.margin": "Margin laba",
+    "row.monthly": "Laba per bulan"
+  }
+}

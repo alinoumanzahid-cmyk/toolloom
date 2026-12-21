@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "Girdiniz",
+    "result": "Sonuç",
+    "resultPlaceholder": "Sonuç burada görünür.",
+    "common.copy": "Kopyala",
+    "common.copied": "Kopyalandı",
+    "common.clear": "Temizle",
+    "htmlFormatter.label": "HTML biçimlendirici",
+    "htmlFormatter.placeholder": "HTML’i buraya yapıştırın…",
+    "indent": "Girinti",
+    "indent.2": "2 boşluk",
+    "indent.4": "4 boşluk",
+    "indent.tab": "Sekme"
+  }
+}

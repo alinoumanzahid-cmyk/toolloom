@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega tu CSS en el cuadro.",
+    "Lee el CSS minificado y el tamaño que ahorraste.",
+    "Comprueba que tu página se siga viendo bien.",
+    "Pulsa Copiar."
+  ],
+  "benefits": [
+    "Quita comentarios y espacios innecesarios.",
+    "Muestra los bytes y el porcentaje ahorrados.",
+    "Conserva intactos las cadenas, las urls y los espacios de calc().",
+    "Privado: tu código nunca sale de tu navegador."
+  ],
+  "examples": [
+    "Reduce una hoja de estilos antes de ponerla en un sitio en vivo.",
+    "Comprime un pequeño bloque de CSS para un correo HTML."
+  ],
+  "faq": [
+    {
+      "q": "¿Es seguro?",
+      "a": "Solo quita los comentarios y espacios que CSS ignora. No renombra ni combina nada. Se conservan los espacios que importan, como los de calc(1px + 2px) o los de selectores del tipo a b."
+    },
+    {
+      "q": "¿Quita el último punto y coma?",
+      "a": "Sí. El punto y coma antes de una llave de cierre no hace falta."
+    },
+    {
+      "q": "¿Conserva los comentarios importantes?",
+      "a": "No. Se quitan todos los comentarios, incluidos los de licencia. Guarda una copia del original."
+    },
+    {
+      "q": "¿Cuánto voy a ahorrar?",
+      "a": "Normalmente entre un 20 y un 40 por ciento en CSS escrito a mano, según cuántos espacios y comentarios tenga."
+    },
+    {
+      "q": "¿Se sube mi código?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

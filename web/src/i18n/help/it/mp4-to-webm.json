@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Scegli o trascina un video MP4.",
+    "Premi Converti in WebM.",
+    "Attendi il termine dell'operazione. I video grandi richiedono più tempo.",
+    "Il file WebM viene salvato nei download."
+  ],
+  "benefits": [
+    "Nessun caricamento: è privato e funziona anche con file grandi.",
+    "Nessuna filigrana, nessuna registrazione, nessun limite al numero di conversioni.",
+    "Spesso copia il video senza ricodificarlo, così la qualità resta intatta.",
+    "Mostra l'avanzamento e permette di annullare."
+  ],
+  "examples": [
+    "Converti un clip MP4 per riprodurlo su un dispositivo che richiede WebM.",
+    "Prepara una versione WebM di un video per un sito web o un'email."
+  ],
+  "faq": [
+    {
+      "q": "Il mio video viene caricato?",
+      "a": "No. La conversione avviene nel tuo browser. Non viene inviato nulla a un server."
+    },
+    {
+      "q": "La qualità peggiora?",
+      "a": "Se immagini e audio del tuo file MP4 sono già in una forma consentita da WebM, vengono copiati così come sono: è veloce e non si perde qualità. Altrimenti il browser li ricodifica, e ci vuole più tempo."
+    },
+    {
+      "q": "Perché il mio video non si converte?",
+      "a": "I browser riescono a decodificare solo alcuni formati video. I video H.264 funzionano quasi sempre. Alcuni formati più recenti, come HEVC (H.265), non funzionano in tutti i browser."
+    },
+    {
+      "q": "E se manca l'audio?",
+      "a": "Se il browser non riesce a convertire l'audio per questo tipo di file, il video viene salvato senza audio e la pagina te lo segnala. Prova con Chrome o Edge su un computer."
+    },
+    {
+      "q": "Quanto può essere grande il file?",
+      "a": "Fino a 800 MB. I video grandi usano molta memoria, quindi chiudi le altre schede e tieni aperta questa."
+    },
+    {
+      "q": "Posso convertire più file?",
+      "a": "Uno alla volta. Premi Cancella e scegli il successivo."
+    }
+  ]
+}

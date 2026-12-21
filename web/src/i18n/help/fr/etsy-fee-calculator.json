@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez le prix de l'article, l'expédition que vous facturez et celle que vous payez.",
+    "Saisissez ce que l'article vous coûte à fabriquer ou à acheter.",
+    "Vérifiez les taux de frais et modifiez-les selon votre compte.",
+    "Lisez le total des frais, votre bénéfice et votre marge."
+  ],
+  "benefits": [
+    "Affiche chaque frais Etsy séparément.",
+    "Inclut Offsite Ads avec le plafond par commande.",
+    "Chaque taux est modifiable selon votre pays.",
+    "Privé : rien n'est envoyé."
+  ],
+  "examples": [
+    "Un article à 25.00 avec 4.50 d'expédition payée et 7.00 de coût : voyez ce qui reste après les frais.",
+    "Comparez votre bénéfice avec et sans Offsite Ads."
+  ],
+  "faq": [
+    {
+      "q": "Quels frais sont inclus ?",
+      "a": "Les frais de mise en vente, les frais de transaction sur le prix de l'article plus l'expédition, le traitement du paiement (un pourcentage plus un montant fixe) et, si vous l'activez, les frais Offsite Ads jusqu'à leur plafond par commande."
+    },
+    {
+      "q": "Les taux de frais sont-ils à jour ?",
+      "a": "Les valeurs de départ ont été vérifiées sur les pages de la place de marché elle-même en décembre 2026, pour les vendeurs américains. Les frais changent et varient selon le pays, la catégorie et le compte : vérifiez vos taux actuels et modifiez les champs. Chaque taux peut être modifié."
+    },
+    {
+      "q": "Pourquoi les frais de mise en vente sont-ils comptés par vente ?",
+      "a": "Les frais de mise en vente se paient une fois par annonce, pas à chaque vente. Ce calculateur en compte un par vente pour rester simple ; mettez 0 si vous voulez les ignorer."
+    },
+    {
+      "q": "Inclut-il les taxes ou les frais de conversion de devise ?",
+      "a": "Non. Ajoutez-les comme coûts supplémentaires s'ils vous concernent."
+    },
+    {
+      "q": "Mes données sont-elles envoyées quelque part ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

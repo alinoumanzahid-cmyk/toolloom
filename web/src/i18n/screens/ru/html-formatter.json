@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "Ваш текст",
+    "result": "Результат",
+    "resultPlaceholder": "Здесь появится результат.",
+    "common.copy": "Копировать",
+    "common.copied": "Скопировано",
+    "common.clear": "Очистить",
+    "htmlFormatter.label": "Форматирование HTML",
+    "htmlFormatter.placeholder": "Вставьте HTML сюда…",
+    "indent": "Отступ",
+    "indent.2": "2 пробела",
+    "indent.4": "4 пробела",
+    "indent.tab": "Табуляция"
+  }
+}

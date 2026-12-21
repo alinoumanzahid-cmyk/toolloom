@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "ariaLabel": "Text-Formatierer",
+    "label.input": "Ihr Text",
+    "label.result": "Ergebnis",
+    "placeholder.input": "Fügen Sie hier Ihren Text ein…",
+    "placeholder.result": "Der bereinigte Text erscheint hier.",
+    "legend": "Bereinigungsschritte",
+    "step.trimLines": "Leerzeichen am Anfang und Ende jeder Zeile entfernen",
+    "step.collapseSpaces": "Mehrfache Leerzeichen und Tabulatoren durch ein Leerzeichen ersetzen",
+    "step.removeEmptyLines": "Leere Zeilen entfernen",
+    "step.removeDuplicates": "Doppelte Zeilen entfernen",
+    "step.sortLines": "Zeilen von A bis Z sortieren",
+    "step.joinLines": "Alle Zeilen zu einem Absatz verbinden"
+  }
+}

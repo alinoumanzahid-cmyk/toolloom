@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "광고비는 0보다 커야 합니다.",
+    "error.revenue": "매출은 음수일 수 없습니다.",
+    "error.margin": "수익률은 0보다 크고 100 이하여야 합니다.",
+    "yourAds": "내 광고",
+    "adSpend": "광고비",
+    "revenue": "광고 매출",
+    "margin": "광고 전 수익률 (%)",
+    "optional": "선택",
+    "yourResults": "계산 결과",
+    "roas": "ROAS",
+    "return": "수익",
+    "acos": "ACOS",
+    "breakEven": "손익분기 ROAS",
+    "profit": "광고비 차감 후 수익",
+    "empty": "광고비와 매출을 입력하세요."
+  }
+}

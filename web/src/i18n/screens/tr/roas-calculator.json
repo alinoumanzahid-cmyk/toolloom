@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "error.spend": "Reklam harcaması sıfırdan büyük olmalı.",
+    "error.revenue": "Gelir negatif olamaz.",
+    "error.margin": "Kâr marjı 0’dan büyük ve en fazla 100 olmalı.",
+    "yourAds": "Reklamlarınız",
+    "adSpend": "Reklam harcaması",
+    "revenue": "Reklamlardan gelen gelir",
+    "margin": "Reklamdan önceki kâr marjı (%)",
+    "optional": "isteğe bağlı",
+    "yourResults": "Sonuçlarınız",
+    "roas": "ROAS",
+    "return": "Getiri",
+    "acos": "ACOS",
+    "breakEven": "Başabaş ROAS",
+    "profit": "Reklam harcamasından sonra kâr",
+    "empty": "Reklam harcamanızı ve gelirinizi girin."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "Generator tanda tangan email",
+    "fullName": "Nama lengkap",
+    "jobTitle": "Jabatan",
+    "company": "Perusahaan",
+    "phone": "Telepon",
+    "email": "Email",
+    "website": "Situs web",
+    "address": "Alamat",
+    "accentColour": "Warna aksen",
+    "font": "Font",
+    "preview": "Pratinjau",
+    "copySignature": "Salin tanda tangan",
+    "copyHtml": "Salin kode HTML",
+    "pasteHelp": "Tempel tanda tangan yang disalin ke pengaturan tanda tangan di aplikasi email Anda. Jika tertempel sebagai teks biasa, gunakan Salin kode HTML dan cari opsi HTML, atau tempel ke kolom tanda tangan yang menerima HTML.",
+    "htmlCode": "Kode HTML",
+    "error.enterName": "Masukkan nama Anda.",
+    "error.emailInvalid": "Alamat email tampaknya tidak benar.",
+    "error.websiteInvalid": "Situs web harus berupa alamat web seperti example.com atau https://example.com."
+  }
+}

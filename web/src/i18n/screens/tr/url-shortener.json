@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "URL kısaltıcı",
+    "linkLabel": "Kısaltılacak bağlantı",
+    "linkPlaceholder": "https://example.com/a/very/long/page",
+    "shortening": "Kısaltılıyor…",
+    "shorten": "Bağlantıyı kısalt",
+    "privacyNote": "Diğer araçlarımızdan farklı olarak bu araç, kısa bağlantının çalışabilmesi için bağlantınızı sunucumuzda saklar. Özel bilgi içeren bağlantıları kısaltmayın. Ayrıntılar için gizlilik politikasını okuyun.",
+    "yourShortLink": "Kısa bağlantınız:",
+    "goesTo": "Şuraya gider: {target}",
+    "copyShort": "Kısa bağlantıyı kopyala",
+    "reportTitle": "Bir bağlantıyı bildir",
+    "reportIntro": "Spam, dolandırıcılık, zararlı yazılım veya yasa dışı bir amaçla kullanılan bir kısa bağlantı mı buldunuz? Buradan bildirin. Üç farklı kişi tarafından bildirilen bağlantı kapatılır.",
+    "reportLinkLabel": "Bildirilecek kısa bağlantı",
+    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reasonLabel": "Neden",
+    "reason.spam": "Spam",
+    "reason.phishing": "Dolandırıcılık veya kimlik avı",
+    "reason.malware": "Zararlı yazılım",
+    "reason.illegal": "Yasa dışı içerik",
+    "reason.else": "Başka bir şey",
+    "sendReport": "Bildirimi gönder",
+    "error.network": "Hizmete ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin.",
+    "error.generic": "Bir şeyler ters gitti.",
+    "report.disabled": "Teşekkürler. Bu bağlantı kapatıldı.",
+    "report.received": "Teşekkürler. Bildiriminiz alındı."
+  }
+}

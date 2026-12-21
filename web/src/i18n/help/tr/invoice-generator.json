@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Kendi bilgilerinizi ve müşterinizin bilgilerini girin.",
+    "Fatura numarasını, tarihleri ve para birimini ekleyin.",
+    "Satırlarınızı adet ve fiyatla ekleyin, varsa indirim ve vergiyi girin.",
+    "PDF fatura indir’e basın."
+  ],
+  "benefits": [
+    "Toplamlar, indirim ve vergi sizin için hesaplanır.",
+    "İhtiyacınız kadar satır, sayfa sonlarıyla birlikte.",
+    "A4 veya US Letter kâğıt.",
+    "Gizli: faturanız cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "Bir müşteriye yüzde 20 vergiyle üç hizmet için fatura kesin.",
+    "Tek bir iş için, ödeme bilgileri notlarda olan hızlı bir fatura hazırlayın."
+  ],
+  "faq": [
+    {
+      "q": "Bu muhasebe veya hukuki tavsiye mi?",
+      "a": "Hayır. Yazdıklarınızdan anlaşılır bir fatura belgesi hazırlar. Vergi ve fatura kuralları ülkeye ve işletmeye göre değişir; vergi numaraları veya belirli ifadeler gibi sizin için neyin gerektiğini kontrol edin."
+    },
+    {
+      "q": "Bilgilerim nerede saklanıyor?",
+      "a": "Hiçbir yerde. PDF tarayıcınızda oluşturulur; hiçbir şey sunucuya gönderilmez veya kaydedilmez. Kayıtlarınız için PDF’in bir kopyasını saklayın."
+    },
+    {
+      "q": "Bazı karakterleri neden kullanamıyorum?",
+      "a": "PDF, Batı Avrupa harflerini, rakamları ve yaygın simgeleri destekleyen standart bir yazı tipi kullanır. Arapça veya Çince gibi diğer alfabeler henüz desteklenmiyor."
+    },
+    {
+      "q": "Toplamlar nasıl hesaplanır?",
+      "a": "Her satır adet çarpı fiyattır. İndirim ara toplamdan düşülür, sonra kalan tutara vergi eklenir. Tutarlar iki ondalığa yuvarlanır."
+    },
+    {
+      "q": "Bir faturayı sonra düzenlemek için kaydedebilir miyim?",
+      "a": "Henüz değil. PDF’i indirin ve bilgilerinizi saklayın ya da çalışırken sayfayı açık tutun."
+    }
+  ]
+}

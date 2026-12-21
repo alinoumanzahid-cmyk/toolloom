@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Wählen Sie ein AVI-Video (bis 300 MB) aus oder ziehen Sie es hierher.",
+    "Drücken Sie auf In MP4 umwandeln. Beim ersten Mal werden etwa 30 MB Konverter-Code heruntergeladen.",
+    "Warten Sie, bis die Umwandlung fertig ist. Lange Videos können mehrere Minuten dauern.",
+    "Ihre MP4-Datei wird in Ihren Downloads gespeichert."
+  ],
+  "benefits": [
+    "Funktioniert mit AVI-Dateien, die Browser von sich aus nicht abspielen oder umwandeln können.",
+    "Kein Upload, kein Wasserzeichen, keine Anmeldung.",
+    "H.264-Video und AAC-Ton, die fast überall abspielbar sind.",
+    "Zeigt den Fortschritt und lässt sich abbrechen."
+  ],
+  "examples": [
+    "Wandeln Sie eine alte AVI-Datei in ein MP4 um, das auf dem Handy abspielbar ist.",
+    "Wandeln Sie eine AVI-Datei in MP4 um, bevor Sie sie teilen."
+  ],
+  "faq": [
+    {
+      "q": "Wird mein Video hochgeladen?",
+      "a": "Nein. Die Umwandlung läuft in Ihrem Browser. Es wird nichts an einen Server gesendet."
+    },
+    {
+      "q": "Warum dauert es so lange?",
+      "a": "Es läuft ein vollständiger Video-Konverter (FFmpeg) in Ihrem Browser und nutzt dabei nur einen Prozessorkern. Wenige Minuten Video können einige Minuten dauern, und ein Handy ist langsamer als ein Computer. Lassen Sie diesen Tab geöffnet."
+    },
+    {
+      "q": "Warum werden 30 MB heruntergeladen?",
+      "a": "Das Konverter-Programm ist etwa 30 MB groß. Es wird beim ersten Mal heruntergeladen, wenn Sie einen dieser Konverter nutzen, und Ihr Browser behält es danach, sodass spätere Starts schnell gehen."
+    },
+    {
+      "q": "Sinkt die Qualität?",
+      "a": "Das Video wird neu umgewandelt, daher gibt es wie bei jeder Umwandlung einen kleinen Qualitätsverlust. Die Einstellungen zielen auf gute Qualität bei angemessener Dateigröße."
+    },
+    {
+      "q": "Wie groß darf die Datei sein?",
+      "a": "Bis zu 300 MB. Das Video und das Ergebnis liegen beide im Arbeitsspeicher Ihres Browsers, daher können sehr große Dateien scheitern. Hilfreich ist es, andere Tabs zu schließen."
+    },
+    {
+      "q": "Welche Software wird dafür verwendet?",
+      "a": "FFmpeg, freie Open-Source-Software unter der GPL-Lizenz. Lizenzen und Quellcode finden Sie auf der Seite Open Source."
+    }
+  ]
+}

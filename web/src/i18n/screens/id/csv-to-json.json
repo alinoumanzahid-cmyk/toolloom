@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "ariaCsvToJson": "Konverter CSV ke JSON",
+    "yourCsv": "CSV Anda",
+    "json": "JSON",
+    "separator": "Pemisah",
+    "delim.auto": "Deteksi otomatis",
+    "delim.comma": "Koma",
+    "delim.semicolon": "Titik koma",
+    "delim.tab": "Tab",
+    "delim.pipe": "Garis tegak",
+    "firstRowHeader": "Baris pertama adalah nama kolom",
+    "convertTypes": "Ubah angka, true/false, dan sel kosong menjadi nilai JSON",
+    "rowsConverted.other": "{n} baris dikonversi.",
+    "downloadJson": "Unduh .json",
+    "resultPlaceholder": "Hasilnya muncul di sini.",
+    "pastePlaceholder": "Tempel di sini…"
+  }
+}

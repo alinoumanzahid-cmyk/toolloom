@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "Fancy text generator",
+    "fancy.yourText": "Your text",
+    "fancy.style.bold": "Bold",
+    "fancy.style.italic": "Italic",
+    "fancy.style.bold-italic": "Bold italic",
+    "fancy.style.script": "Script",
+    "fancy.style.bold-script": "Bold script",
+    "fancy.style.fraktur": "Fraktur",
+    "fancy.style.bold-fraktur": "Bold fraktur",
+    "fancy.style.double-struck": "Double-struck",
+    "fancy.style.sans": "Sans-serif",
+    "fancy.style.sans-bold": "Sans-serif bold",
+    "fancy.style.sans-italic": "Sans-serif italic",
+    "fancy.style.monospace": "Monospace",
+    "fancy.style.circled": "Circled",
+    "fancy.style.squared": "Squared",
+    "fancy.style.small-caps": "Small caps",
+    "fancy.style.upside-down": "Upside down",
+    "fancy.style.strike": "Strikethrough",
+    "fancy.style.underline": "Underline",
+    "fancy.style.wide": "Wide",
+    "fancy.note": "These are special Unicode characters, not fonts, so they can be pasted almost anywhere. Screen readers may read them badly, and some apps show empty boxes for a few of them. Use them for fun, not for important information."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "results": "Ihre Ergebnisse",
+    "empty": "Füllen Sie die markierten Felder im Formular aus, um Ihre Ergebnisse zu sehen.",
+    "na": "k. A.",
+    "error.number": "{label}: Geben Sie eine Zahl ein.",
+    "error.negative": "{label} darf nicht negativ sein.",
+    "error.max": "{label} darf nicht größer als {max} sein.",
+    "group.business": "Ihr Unternehmen",
+    "field.fixed": "Fixkosten (Miete, Software, Gehälter)",
+    "field.fixed.hint": "für den Zeitraum",
+    "field.price": "Verkaufspreis pro Stück",
+    "field.variable": "Variable Kosten pro Stück",
+    "field.variable.hint": "Material, Versand, Gebühren",
+    "field.target": "Gewünschter Gewinn",
+    "field.target.hint": "optional, für denselben Zeitraum",
+    "error.impossible": "Der Verkaufspreis muss höher sein als die variablen Kosten pro Stück, sonst erreichen Sie die Gewinnschwelle nie.",
+    "row.unitsGoal": "Stückzahl für Ihr Gewinnziel",
+    "row.units": "Stückzahl an der Gewinnschwelle",
+    "row.revenue": "Nötiger Umsatz",
+    "row.contribution": "Deckungsbeitrag pro Stück",
+    "row.contributionPct": "Deckungsbeitragsmarge"
+  }
+}

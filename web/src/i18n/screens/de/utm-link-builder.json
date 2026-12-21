@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "utmToolLabel": "UTM-Link-Builder",
+    "websiteUrl": "Website-URL",
+    "campaignSource": "Kampagnenquelle",
+    "campaignMedium": "Kampagnenmedium",
+    "campaignName": "Kampagnenname",
+    "campaignId": "Kampagnen-ID",
+    "campaignTerm": "Kampagnenbegriff",
+    "campaignContent": "Kampagneninhalt",
+    "required": "erforderlich",
+    "optional": "optional",
+    "optionalTerm": "optional, bezahlte Suchbegriffe",
+    "optionalContent": "optional, unterscheidet Anzeigen",
+    "placeholderSource": "newsletter, google",
+    "placeholderMedium": "email, cpc, social",
+    "options": "Optionen",
+    "lowercase": "Alle Werte in Kleinbuchstaben umwandeln",
+    "spacesInValues": "Leerzeichen in Werten",
+    "spaceEncode": "Als %20 kodieren",
+    "spaceUnderscore": "Durch _ ersetzen",
+    "spaceHyphen": "Durch - ersetzen",
+    "taggedLink": "Ihr Link mit Parametern",
+    "utmPlaceholder": "Ihr Link mit den UTM-Parametern erscheint hier.",
+    "copyLink": "Link kopieren",
+    "error.enterUrl": "Geben Sie die Webadresse (URL) Ihrer Seite ein.",
+    "error.invalidUrl": "Das ist keine gültige Webadresse. Beginnen Sie mit https:// oder http://.",
+    "error.urlProtocol": "Die Adresse muss mit https:// oder http:// beginnen.",
+    "error.enterSource": "Geben Sie eine Kampagnenquelle ein, zum Beispiel newsletter oder google.",
+    "error.enterMedium": "Geben Sie ein Kampagnenmedium ein, zum Beispiel email oder cpc.",
+    "error.enterCampaign": "Geben Sie einen Kampagnennamen ein, zum Beispiel spring_sale."
+  }
+}

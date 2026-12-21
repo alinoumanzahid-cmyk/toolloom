@@ -1,0 +1,19 @@
+{
+  "strings": {
+    "morse.aria": "Mors alfabesi çevirmeni",
+    "morse.direction": "Yön",
+    "morse.textToMorse": "Metinden Morsa",
+    "morse.morseToText": "Morstan metne",
+    "morse.yourText": "Metniniz",
+    "morse.yourMorse": "Mors kodunuz",
+    "morse.separate": "Harfleri bir boşlukla, kelimeleri / veya iki boşlukla ayırın.",
+    "morse.skipped": "Atlandı, çünkü Mors’ta şunlar için kod yok: {chars}",
+    "morse.result": "Sonuç",
+    "morse.speedBefore": "Oynatma hızı: ",
+    "morse.speedAfter": " dakikada kelime",
+    "morse.speed": "Hız",
+    "morse.stop": "Durdur",
+    "morse.play": "Sesi çal",
+    "common.clear": "Temizle"
+  }
+}

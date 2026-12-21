@@ -1,0 +1,19 @@
+{
+ "strings": {
+  "error.spend": "O gasto com anúncios deve ser maior que zero.",
+  "error.revenue": "A receita não pode ser negativa.",
+  "error.margin": "A margem de lucro deve ser maior que 0 e no máximo 100.",
+  "yourAds": "Seus anúncios",
+  "adSpend": "Gasto com anúncios",
+  "revenue": "Receita dos anúncios",
+  "margin": "Margem de lucro antes dos anúncios (%)",
+  "optional": "opcional",
+  "yourResults": "Seus resultados",
+  "roas": "ROAS",
+  "return": "Retorno",
+  "acos": "ACOS",
+  "breakEven": "ROAS de equilíbrio",
+  "profit": "Lucro após o gasto com anúncios",
+  "empty": "Digite o gasto com anúncios e a receita."
+ }
+}

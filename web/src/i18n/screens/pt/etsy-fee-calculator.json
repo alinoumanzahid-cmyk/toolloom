@@ -1,0 +1,32 @@
+{
+ "strings": {
+  "results": "Seus resultados",
+  "empty": "Preencha os campos marcados no formulário para ver os resultados.",
+  "na": "n/d",
+  "error.number": "{label}: digite um número.",
+  "error.negative": "{label} não pode ser negativo.",
+  "error.max": "{label} não pode ser maior que {max}.",
+  "note": "As taxas são as de vendedores dos EUA que o Etsy divulgava em dezembro de 2026. Elas variam por país e mudam com o tempo, então confira a página de taxas do Etsy e edite os campos. O cálculo considera uma taxa de listagem por venda.",
+  "group.sale": "Sua venda",
+  "group.rates": "Taxas do Etsy",
+  "field.price": "Preço do item",
+  "field.shipCharged": "Frete que você cobra do comprador",
+  "field.shipCost": "Frete que você paga",
+  "field.itemCost": "Custo do item (materiais, produção)",
+  "field.listingFee": "Taxa de listagem",
+  "field.txnPct": "Taxa de transação (%)",
+  "field.procPct": "Processamento de pagamento (%)",
+  "field.procFixed": "Taxa fixa de processamento de pagamento",
+  "field.offsitePct": "Taxa de Offsite Ads (%)",
+  "field.offsitePct.hint": "0 se não usar; o Etsy usa 12 ou 15",
+  "field.offsiteCap": "Limite da taxa de Offsite Ads por pedido",
+  "row.revenue": "O comprador paga a você",
+  "row.listing": "Taxa de listagem",
+  "row.transaction": "Taxa de transação",
+  "row.processing": "Processamento de pagamento",
+  "row.offsite": "Taxa de Offsite Ads",
+  "row.fees": "Total de taxas do Etsy",
+  "row.profit": "Seu lucro",
+  "row.margin": "Margem de lucro"
+ }
+}

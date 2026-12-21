@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "yourInput": "你的输入",
+    "result": "结果",
+    "resultPlaceholder": "结果会显示在这里。",
+    "common.copy": "复制",
+    "common.copied": "已复制",
+    "common.clear": "清除",
+    "htmlFormatter.label": "HTML 格式化工具",
+    "htmlFormatter.placeholder": "在这里粘贴 HTML…",
+    "indent": "缩进",
+    "indent.2": "2 个空格",
+    "indent.4": "4 个空格",
+    "indent.tab": "制表符"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Bir MKV videosu seçin veya sürükleyip bırakın (en fazla 300 MB).",
+    "AVI’ye dönüştür’e basın. İlk seferde yaklaşık 30 MB’lık dönüştürücü kodu indirilir.",
+    "Dönüştürme sürerken bekleyin. Uzun videolar birkaç dakika sürebilir.",
+    "AVI dosyanız indirilenler klasörünüze kaydedilir."
+  ],
+  "benefits": [
+    "Tarayıcıların kendi başına oynatamadığı veya dönüştüremediği MKV dosyalarıyla çalışır.",
+    "Yükleme yok, filigran yok, kayıt yok.",
+    "Eski oynatıcılar ve düzenleyiciler için MPEG-4 video ve MP3 sesli klasik AVI.",
+    "İlerlemeyi gösterir ve iptal etmenize izin verir."
+  ],
+  "examples": [
+    "Eski bir oynatıcı veya düzenleme programı için MKV dosyasından AVI yapın.",
+    "Bir MKV dosyasını paylaşmadan önce AVI’ye dönüştürün."
+  ],
+  "faq": [
+    {
+      "q": "Videom yükleniyor mu?",
+      "a": "Hayır. Dönüştürme tarayıcınızda çalışır. Hiçbir şey sunucuya gönderilmez."
+    },
+    {
+      "q": "Neden yavaş?",
+      "a": "Tarayıcınızın içinde, yalnızca tek işlemci çekirdeği kullanarak tam bir video dönüştürücü (FFmpeg) çalıştırır. Birkaç dakikalık bir video birkaç dakikada dönüşebilir; telefon, bilgisayardan daha yavaş olur. Bu sekmeyi açık tutun."
+    },
+    {
+      "q": "Neden 30 MB indiriyor?",
+      "a": "Dönüştürücü program yaklaşık 30 MB’tır. Bu dönüştürücülerden herhangi birini ilk kullandığınızda indirilir, sonra tarayıcınız onu saklar; sonraki kullanımlar hızlı başlar."
+    },
+    {
+      "q": "Kalite düşer mi?",
+      "a": "Video yeniden dönüştürülür, bu yüzden her dönüştürmede olduğu gibi küçük bir kalite kaybı olur. Ayarlar, makul dosya boyutunda iyi kalite hedefler."
+    },
+    {
+      "q": "Dosya en fazla ne kadar büyük olabilir?",
+      "a": "300 MB’a kadar. Video ve sonuç, ikisi de tarayıcınızın belleğinde tutulur; bu yüzden çok büyük dosyalar başarısız olabilir. Diğer sekmeleri kapatmak yardımcı olur."
+    },
+    {
+      "q": "Bu hangi yazılımı kullanıyor?",
+      "a": "FFmpeg; GPL lisanslı, ücretsiz ve açık kaynaklı bir yazılım. Lisanslar ve kaynak kodu için Açık kaynak sayfasına bakın."
+    }
+  ]
+}

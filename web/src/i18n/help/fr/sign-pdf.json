@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Choisissez un PDF ou faites-le glisser dans la zone.",
+    "Créez votre signature : dessinez-la avec la souris ou le doigt, ou saisissez votre nom.",
+    "Choisissez la page, réglez la taille, puis cliquez sur l'aperçu de la page à l'endroit où la signature doit aller.",
+    "Appuyez sur Signer et téléchargez."
+  ],
+  "benefits": [
+    "Dessinez avec une souris, un pavé tactile ou un doigt sur téléphone.",
+    "Voyez la signature sur la page avant d'enregistrer.",
+    "Votre document et votre signature ne quittent jamais votre appareil.",
+    "Sans compte, sans filigrane et sans limite d'utilisation."
+  ],
+  "examples": [
+    "Signez un formulaire de location sur la dernière page et renvoyez-le.",
+    "Ajoutez un nom saisi au clavier à un contrat court.",
+    "Placez une signature en bas à droite d'une lettre."
+  ],
+  "faq": [
+    {
+      "q": "S'agit-il d'une signature juridiquement contraignante ?",
+      "a": "Cela ajoute une image de votre signature, que beaucoup de personnes et d'organisations acceptent pour les documents courants. Ce n'est pas une signature numérique certifiée. Pour les contrats qui exigent une signature certifiée, demandez à l'autre partie ce qu'elle exige."
+    },
+    {
+      "q": "Mon document est-il envoyé ?",
+      "a": "Non. Le PDF et votre signature sont traités uniquement dans votre navigateur."
+    },
+    {
+      "q": "Puis-je signer plusieurs pages ?",
+      "a": "Signez une page, puis choisissez à nouveau le fichier signé et signez la page suivante."
+    },
+    {
+      "q": "Pourquoi ne puis-je pas signer une page pivotée ?",
+      "a": "Une page tournée placerait la signature au mauvais endroit. Remettez-la d'abord à l'endroit avec l'outil de rotation de PDF."
+    },
+    {
+      "q": "Puis-je aussi remplir des champs de texte ?",
+      "a": "Pas dans cet outil. Il ajoute uniquement une image de signature."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "Vos résultats",
+    "empty": "Remplissez les champs indiqués dans le formulaire pour voir vos résultats.",
+    "na": "n/d",
+    "error.number": "{label} : saisissez un nombre.",
+    "error.negative": "{label} ne peut pas être négatif.",
+    "error.max": "{label} ne peut pas dépasser {max}.",
+    "note": "Les frais de vente d'Amazon dépendent de la catégorie, et les frais FBA de la taille et du poids du produit : consultez les deux dans la grille tarifaire d'Amazon ou dans Seller Central et saisissez-les. 15% n'est qu'une valeur de départ.",
+    "group.product": "Votre produit",
+    "group.fees": "Frais Amazon",
+    "field.price": "Prix de vente",
+    "field.itemCost": "Coût du produit (par unité)",
+    "field.inbound": "Expédition vers Amazon (par unité)",
+    "field.storage": "Frais de stockage (par unité)",
+    "field.adCost": "Publicité (par unité vendue)",
+    "field.other": "Autres coûts (par unité)",
+    "field.referralPct": "Frais de vente (%)",
+    "field.fbaFee": "Frais d'expédition FBA (par unité)",
+    "row.referral": "Frais de vente",
+    "row.fees": "Frais Amazon (vente + FBA)",
+    "row.profit": "Bénéfice par unité",
+    "row.margin": "Marge bénéficiaire",
+    "row.roi": "ROI sur le coût du produit",
+    "row.breakEven": "Prix d'équilibre"
+  }
+}

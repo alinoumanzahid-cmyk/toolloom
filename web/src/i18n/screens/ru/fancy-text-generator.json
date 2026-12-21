@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "Генератор необычного текста",
+    "fancy.yourText": "Ваш текст",
+    "fancy.style.bold": "Жирный",
+    "fancy.style.italic": "Курсив",
+    "fancy.style.bold-italic": "Жирный курсив",
+    "fancy.style.script": "Рукописный",
+    "fancy.style.bold-script": "Рукописный жирный",
+    "fancy.style.fraktur": "Фрактур",
+    "fancy.style.bold-fraktur": "Фрактур жирный",
+    "fancy.style.double-struck": "Двойной контур",
+    "fancy.style.sans": "Без засечек",
+    "fancy.style.sans-bold": "Без засечек жирный",
+    "fancy.style.sans-italic": "Без засечек курсив",
+    "fancy.style.monospace": "Моноширинный",
+    "fancy.style.circled": "В кружках",
+    "fancy.style.squared": "В квадратах",
+    "fancy.style.small-caps": "Капитель",
+    "fancy.style.upside-down": "Вверх ногами",
+    "fancy.style.strike": "Зачёркнутый",
+    "fancy.style.underline": "Подчёркнутый",
+    "fancy.style.wide": "Широкий",
+    "fancy.note": "Это особые символы Юникода, а не шрифты, поэтому их можно вставить почти куда угодно. Программы чтения с экрана могут озвучивать их плохо, а некоторые приложения показывают вместо части символов пустые квадраты. Используйте их для забавы, а не для важной информации."
+  }
+}

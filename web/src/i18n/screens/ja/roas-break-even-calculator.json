@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "results": "計算結果",
+    "empty": "フォームの必須項目を入力すると、結果が表示されます。",
+    "na": "該当なし",
+    "error.number": "{label}：数値を入力してください。",
+    "error.negative": "{label}はマイナスにできません。",
+    "error.max": "{label}は{max}以下にしてください。",
+    "group.order": "1注文",
+    "field.price": "販売価格（お客様の支払額）",
+    "field.productCost": "商品の原価",
+    "field.shipCost": "あなたが支払う送料と梱包費",
+    "field.feePct": "決済またはマーケットプレイスの手数料（%）",
+    "field.feeFixed": "1注文あたりの固定手数料",
+    "field.otherCost": "1注文あたりのその他の費用",
+    "field.targetProfitPct": "広告費を引いた後に残したい利益（%）",
+    "field.targetProfitPct.hint": "任意",
+    "error.impossible": "この商品は広告費を引く前の時点で1注文あたり{amount}の利益のため、広告では損益分岐点に届きません。価格を上げるか、費用を減らしてください。",
+    "error.targetTooHigh": "目標の利益が広告費を引く前の利益率を上回っているため、どんな広告費でも達成できません。",
+    "row.profitBeforeAds": "広告費を引く前の1注文あたりの利益",
+    "row.margin": "広告費を引く前の利益率",
+    "row.breakEvenRoas": "損益分岐ROAS",
+    "row.breakEvenCpa": "損益分岐の注文獲得単価",
+    "row.targetRoas": "利益{pct}%に必要なROAS",
+    "row.targetCpa": "その利益を保てる注文獲得単価の上限"
+  }
+}

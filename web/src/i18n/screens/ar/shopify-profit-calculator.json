@@ -1,0 +1,32 @@
+{
+  "strings": {
+    "results": "نتائجك",
+    "empty": "املأ الحقول المحددة في النموذج لعرض النتائج.",
+    "na": "غير متاح",
+    "error.number": "{label}: أدخل رقمًا.",
+    "error.negative": "لا يمكن أن يكون {label} سالبًا.",
+    "error.max": "لا يمكن أن يزيد {label} على {max}.",
+    "note": "نسبة البطاقة هي نسبة Shopify للدفع عبر الإنترنت في الولايات المتحدة على الباقة الأساسية (2.9% + 0.30) كما أُعلنت في ديسمبر 2026. تعتمد نسبتك على باقتك وبلدك، لذا راجع إعدادات Shopify وعدّل الحقول. استخدم حقل الجهة الخارجية إذا كنت تستخدم أيضًا مزود دفع غير Shopify Payments.",
+    "group.order": "طلب واحد",
+    "group.costs": "تكاليف Shopify",
+    "field.price": "سعر المنتج",
+    "field.discountPct": "الخصم (%)",
+    "field.shipCharged": "الشحن الذي تحاسب به",
+    "field.shipCost": "الشحن الذي تدفعه",
+    "field.itemCost": "تكلفة المنتج",
+    "field.packaging": "التغليف",
+    "field.adCost": "تكلفة الإعلان لكل طلب",
+    "field.payPct": "نسبة البطاقة (%)",
+    "field.payFixed": "الرسوم الثابتة للبطاقة لكل طلب",
+    "field.thirdPartyPct": "رسوم بوابة دفع خارجية (%)",
+    "field.planMonthly": "سعر الباقة الشهري",
+    "field.ordersPerMonth": "الطلبات في الشهر",
+    "row.revenue": "ما يدفعه العميل",
+    "row.processing": "معالجة البطاقة",
+    "row.thirdParty": "رسوم الجهة الخارجية",
+    "row.plan": "تكلفة الباقة لكل طلب",
+    "row.profit": "الربح لكل طلب",
+    "row.margin": "هامش الربح",
+    "row.monthly": "الربح في الشهر"
+  }
+}

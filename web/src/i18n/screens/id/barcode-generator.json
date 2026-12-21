@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "toolLabel": "Generator barcode",
+    "barcodeType": "Jenis barcode",
+    "textOrNumber": "Teks atau angka",
+    "forExample": "Contoh: {example}",
+    "hint.code128": "Huruf, angka, dan simbol. Cocok untuk label pengiriman dan inventaris.",
+    "hint.ean13": "12 atau 13 digit. Dipakai pada produk yang dijual di sebagian besar dunia.",
+    "hint.upca": "11 atau 12 digit. Dipakai pada produk di Amerika Serikat dan Kanada.",
+    "hint.code39": "Huruf kapital, angka, dan - . $ / + % serta spasi.",
+    "barWidthColon": "Lebar garis:",
+    "barWidth": "Lebar garis",
+    "heightColon": "Tinggi:",
+    "height": "Tinggi",
+    "showNumber": "Tampilkan angka di bawah garis",
+    "encoded": "Terkode:",
+    "barcodeFor": "Barcode untuk {text}",
+    "downloadPng": "Unduh PNG",
+    "downloadSvg": "Unduh SVG",
+    "error.ean13Digits": "EAN-13 membutuhkan 12 digit (digit cek ditambahkan otomatis) atau 13 digit.",
+    "error.upcaDigits": "UPC-A membutuhkan 11 digit (digit cek ditambahkan otomatis) atau 12 digit.",
+    "error.enterText": "Masukkan teks.",
+    "error.max40": "Gunakan maksimal 40 karakter.",
+    "error.max80": "Gunakan maksimal 80 karakter.",
+    "error.code128Chars": "Code 128 di sini hanya mendukung huruf, angka, dan simbol keyboard (tanpa aksen atau emoji).",
+    "error.checkDigit": "Digit terakhir seharusnya {cd} untuk angka ini, bukan {last}. Hapus digit itu dan nanti akan ditambahkan otomatis.",
+    "error.code39Char": "Code 39 tidak dapat memuat “{bad}”. Gunakan huruf kapital, angka, spasi, dan - . $ / + %."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scrivi o incolla il tuo titolo.",
+    "Scegli trattino o trattino basso, e imposta le opzioni che vuoi.",
+    "Se vuoi, imposta la lunghezza massima dello slug.",
+    "Premi Copia per usare lo slug."
+  ],
+  "benefits": [
+    "Rimuove accenti, simboli e spazi in più.",
+    "Limite di lunghezza facoltativo che taglia alla fine di una parola intera.",
+    "Rimozione facoltativa delle parole brevi come il, la e di.",
+    "Gratuito e privato."
+  ],
+  "examples": [
+    "How to Make the Perfect Cup of Coffee diventa how-to-make-the-perfect-cup-of-coffee.",
+    "Café Münster & Co. diventa cafe-munster-and-co.",
+    "Con le parole brevi rimosse, The Art of War diventa art-war."
+  ],
+  "faq": [
+    {
+      "q": "Che cos'è uno slug?",
+      "a": "Lo slug è la parte di un indirizzo web che dà il nome a una pagina, come how-to-make-coffee in example.com/how-to-make-coffee."
+    },
+    {
+      "q": "Devo usare trattini o trattini bassi?",
+      "a": "I trattini sono la scelta abituale, e i motori di ricerca li trattano come separatori di parole."
+    },
+    {
+      "q": "Quanto deve essere lungo uno slug?",
+      "a": "Meglio breve e chiaro. Tenerlo a poche parole, sotto i 60 caratteri circa, aiuta chi legge e ha un bell'aspetto nei risultati di ricerca."
+    },
+    {
+      "q": "Che cosa succede alle lettere non latine?",
+      "a": "Le lettere di alfabeti come arabo, cinese o cirillico non vengono convertite, quindi un titolo scritto solo in quegli alfabeti dà uno slug vuoto. In quel caso scrivi a mano un breve slug con lettere latine."
+    }
+  ]
+}

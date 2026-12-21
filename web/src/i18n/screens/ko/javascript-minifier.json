@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "jsMinifier.label": "JavaScript 압축기",
+    "jsMinifier.yourJs": "JavaScript 입력",
+    "jsMinifier.placeholder": "JavaScript를 여기에 붙여넣으세요…",
+    "options": "옵션",
+    "jsMinifier.rename": "함수 안의 변수와 함수 이름 줄이기",
+    "jsMinifier.module": "내 코드는 ES 모듈입니다 (최상위 이름도 줄임)",
+    "jsMinifier.minify": "압축",
+    "jsMinifier.minifying": "압축하는 중…",
+    "jsMinifier.lineColumn": "{line}행 {column}열:  ",
+    "jsMinifier.line": "{line}행:  ",
+    "result": "결과",
+    "jsMinifier.outPlaceholder": "압축된 코드가 여기에 표시됩니다.",
+    "saved": "{before} → {after}. {saved} 절약({percent}%).",
+    "common.copy": "복사",
+    "common.copied": "복사됨",
+    "common.clear": "지우기"
+  }
+}

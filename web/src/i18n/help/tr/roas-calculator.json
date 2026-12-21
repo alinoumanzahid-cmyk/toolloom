@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Reklamlara harcadığınız tutarı girin.",
+    "Bu reklamların getirdiği geliri girin.",
+    "İsterseniz reklam maliyetlerinden önceki kâr marjınızı girin.",
+    "ROAS’ı, ACOS’u, başa baş ROAS’ı ve reklamlardan sonraki kârı okuyun."
+  ],
+  "benefits": [
+    "ROAS’ı hem kat olarak hem yüzde olarak gösterir.",
+    "Başa baş ROAS, reklamlarınızın hâlâ kendini karşıladığı en düşük ROAS’ı söyler.",
+    "Meta, Google, TikTok, Amazon ve diğer tüm reklam platformları için çalışır.",
+    "Gizli: rakamlarınız tarayıcınızda kalır."
+  ],
+  "examples": [
+    "1.000 harcayıp 4.000 kazanmak 4,00 ROAS’tır, yani %400.",
+    "%40 marjla başa baş ROAS 2,50’dir; yani 5.000 gelir için 2.000 harcamak 0 kâr bırakır."
+  ],
+  "faq": [
+    {
+      "q": "ROAS nedir?",
+      "a": "Reklam harcaması getirisi, reklamlardan gelen gelirin bu reklamların maliyetine bölünmesidir. 4 ROAS, harcanan her 1’in 4 gelir getirdiği anlamına gelir."
+    },
+    {
+      "q": "İyi bir ROAS nedir?",
+      "a": "Marjınıza bağlıdır. %50 marjlı bir işletme 2’de başa baş eder, %20 marjlı biri ise 5’e ihtiyaç duyar. Kendi reklamlarınızı değerlendirmek için başa baş rakamını kullanın."
+    },
+    {
+      "q": "ROAS ile ROI arasındaki fark nedir?",
+      "a": "ROAS yalnızca geliri reklam harcamasıyla karşılaştırır. ROI ise tüm maliyetlerden sonraki kâra bakar; bu yüzden iyi bir ROAS yine de zarar ettirebilir."
+    },
+    {
+      "q": "ACOS nedir?",
+      "a": "Satışın reklam maliyeti, reklam harcamasının gelire bölünmesidir. ROAS’ın tersidir ve yüzde olarak gösterilir."
+    },
+    {
+      "q": "Hangi marjı girmeliyim?",
+      "a": "Reklam maliyetlerinden önceki kâr marjınız: gelirden ürün, kargo ve ücretler çıkarıldıktan sonra kalan, gelirin yüzdesi olarak."
+    }
+  ]
+}

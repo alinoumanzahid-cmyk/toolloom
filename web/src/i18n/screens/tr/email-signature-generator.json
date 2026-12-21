@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "sigToolLabel": "E-posta imzası oluşturucu",
+    "fullName": "Ad soyad",
+    "jobTitle": "Unvan",
+    "company": "Şirket",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "website": "Web sitesi",
+    "address": "Adres",
+    "accentColour": "Vurgu rengi",
+    "font": "Yazı tipi",
+    "preview": "Önizleme",
+    "copySignature": "İmzayı kopyala",
+    "copyHtml": "HTML kodunu kopyala",
+    "pasteHelp": "Kopyaladığınız imzayı e-posta programınızın imza ayarlarına yapıştırın. Düz metin olarak yapışırsa HTML kodunu kopyala seçeneğini kullanın ve bir HTML seçeneği arayın ya da HTML kabul eden bir imza alanına yapıştırın.",
+    "htmlCode": "HTML kodu",
+    "error.enterName": "Adınızı girin.",
+    "error.emailInvalid": "E-posta adresi doğru görünmüyor.",
+    "error.websiteInvalid": "Web sitesi, example.com veya https://example.com gibi bir web adresi olmalı."
+  }
+}

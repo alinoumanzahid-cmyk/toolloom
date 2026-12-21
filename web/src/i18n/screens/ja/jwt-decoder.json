@@ -1,0 +1,28 @@
+{
+  "strings": {
+    "ariaLabel": "JWTデコーダー",
+    "pasteLabel": "JWTを貼り付け",
+    "placeholder": "eyJhbGciOi…",
+    "state.no-expiry": "このトークンには有効期限がありません。",
+    "state.valid": "このトークンは期限切れではありません。",
+    "state.expired": "このトークンは期限切れです。",
+    "state.not-yet": "このトークンはまだ有効ではありません。",
+    "signature.pre": "ここでは署名を",
+    "signature.bold": "検証しません",
+    "signature.post": "。デコードしたトークンを、送信者の証明として扱わないでください。",
+    "header": "ヘッダー",
+    "payload": "ペイロード",
+    "signature": "署名",
+    "empty": "（空）",
+    "time.iat": "発行日時",
+    "time.nbf": "有効開始日時",
+    "time.exp": "有効期限",
+    "error.empty": "デコードするトークンを貼り付けてください。",
+    "error.parts": "JWTはドットで区切られた3つの部分でできています。このテキストは当てはまりません。",
+    "error.notObject.header": "ヘッダーがJSONオブジェクトではありません。",
+    "error.notObject.payload": "ペイロードがJSONオブジェクトではありません。",
+    "error.decode.header": "ヘッダーをデコードできませんでした。トークンが最後まで揃っているか確認してください。",
+    "error.decode.payload": "ペイロードをデコードできませんでした。トークンが最後まで揃っているか確認してください。",
+    "privacy": "デコードはブラウザー内で行われます。トークンがどこかに送信されることはありません。"
+  }
+}

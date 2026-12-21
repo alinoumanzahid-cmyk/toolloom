@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaLabel": "Zar atıcı ve yazı tura",
+    "rollTitle": "Zar at",
+    "diceLabel": "Zarlar (örneğin d20, 2d6 veya 3d8+2)",
+    "quickAria": "Hızlı zarlar",
+    "error.notation": "Zarları d20, 2d6 veya 3d8+2 gibi yazın.",
+    "error.count": "Bir seferde 1 ile {max} arasında zar atın.",
+    "error.sides": "Bir zarın 2 ile {max} arasında yüzü olmalı.",
+    "roll": "At",
+    "flipTitle": "Yazı tura at",
+    "coinsLabel": "Kaç para (1 ile {max} arası)",
+    "flip": "At",
+    "heads": "Yazı",
+    "tails": "Tura",
+    "coinSummary": "{heads} yazı, {tails} tura",
+    "history.coins.one": "{n} para",
+    "history.coins.other": "{n} para",
+    "recentTitle": "Son atışlar",
+    "footnote": "Her atış tarayıcınızın güvenli rastgele sayılarını kullanır, bu yüzden her yüzün gelme olasılığı eşittir."
+  }
+}

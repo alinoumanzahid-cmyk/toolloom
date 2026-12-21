@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Saisissez ou collez votre titre.",
+    "Choisissez le tiret ou le tiret bas, et réglez les options voulues.",
+    "Si vous le souhaitez, définissez la longueur maximale du slug.",
+    "Appuyez sur Copier pour utiliser le slug."
+  ],
+  "benefits": [
+    "Supprime les accents, les symboles et les espaces en trop.",
+    "Limite de longueur facultative qui coupe à la fin d'un mot entier.",
+    "Suppression facultative des petits mots comme le, la et de.",
+    "Gratuit et privé."
+  ],
+  "examples": [
+    "How to Make the Perfect Cup of Coffee devient how-to-make-the-perfect-cup-of-coffee.",
+    "Café Münster & Co. devient cafe-munster-and-co.",
+    "Avec les petits mots supprimés, The Art of War devient art-war."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un slug ?",
+      "a": "Le slug est la partie d'une adresse web qui désigne une page, comme how-to-make-coffee dans example.com/how-to-make-coffee."
+    },
+    {
+      "q": "Faut-il utiliser des tirets ou des tirets bas ?",
+      "a": "Les tirets sont le choix habituel, et les moteurs de recherche les traitent comme des séparateurs de mots."
+    },
+    {
+      "q": "Quelle longueur pour un slug ?",
+      "a": "Court et clair, c'est le mieux. Quelques mots, et moins d'environ 60 caractères, aident les lecteurs et rendent l'affichage plus net dans les résultats de recherche."
+    },
+    {
+      "q": "Que deviennent les lettres non latines ?",
+      "a": "Les lettres d'alphabets comme l'arabe, le chinois ou le cyrillique ne sont pas converties : un titre écrit uniquement dans ces écritures donne donc un slug vide. Dans ce cas, écrivez à la main un court slug en lettres latines."
+    }
+  ]
+}

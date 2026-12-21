@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "numberBase.aria": "进制转换器",
+    "numberBase.number": "数字",
+    "numberBase.writtenIn": "所用进制",
+    "base.2": "二进制（2）",
+    "base.8": "八进制（8）",
+    "base.10": "十进制（10）",
+    "base.16": "十六进制（16）",
+    "base.36": "36 进制",
+    "numberBase.another": "其他进制",
+    "numberBase.customAria": "自定义进制",
+    "numberBase.range": "请填 2 到 36。",
+    "numberBase.groups": "二进制，分组显示",
+    "numberBase.note": "支持非常大的整数。字母 a 到 z 代表数字 10 到 35。可以带 0x、0b、0o 前缀和负号。"
+  }
+}

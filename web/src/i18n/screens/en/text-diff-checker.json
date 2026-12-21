@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "label": "Text diff checker",
+    "original": "Original text",
+    "new": "New text",
+    "options": "Options",
+    "ignoreCase": "Ignore capital letters",
+    "ignoreSpace": "Ignore extra spaces",
+    "error.tooManyLines": "Each text can have up to {max} lines.",
+    "summary": "{added} added, {removed} removed, {same} unchanged.",
+    "summarySame": "{added} added, {removed} removed, {same} unchanged. The texts are the same.",
+    "differences": "Differences"
+  }
+}

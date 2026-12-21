@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "ariaCsvToJson": "Конвертер CSV в JSON",
+    "yourCsv": "Ваш CSV",
+    "json": "JSON",
+    "separator": "Разделитель",
+    "delim.auto": "Определить автоматически",
+    "delim.comma": "Запятая",
+    "delim.semicolon": "Точка с запятой",
+    "delim.tab": "Табуляция",
+    "delim.pipe": "Вертикальная черта",
+    "firstRowHeader": "Первая строка — названия столбцов",
+    "convertTypes": "Превращать числа, true/false и пустые ячейки в значения JSON",
+    "rowsConverted.one": "Преобразована {n} строка.",
+    "rowsConverted.few": "Преобразовано {n} строки.",
+    "rowsConverted.many": "Преобразовано {n} строк.",
+    "rowsConverted.other": "Преобразовано {n} строки.",
+    "downloadJson": "Скачать .json",
+    "resultPlaceholder": "Здесь появится результат.",
+    "pastePlaceholder": "Вставьте сюда…"
+  }
+}

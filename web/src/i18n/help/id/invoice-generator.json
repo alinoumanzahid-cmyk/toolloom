@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan data Anda dan data klien Anda.",
+    "Tambahkan nomor invoice, tanggal, dan mata uang.",
+    "Tambahkan baris item dengan jumlah dan harga, serta diskon atau pajak jika ada.",
+    "Tekan Unduh invoice PDF."
+  ],
+  "benefits": [
+    "Total, diskon, dan pajak dihitung otomatis.",
+    "Baris sebanyak yang Anda perlukan, dengan pemisah halaman.",
+    "Kertas A4 atau US Letter.",
+    "Privat: invoice Anda tidak pernah keluar dari perangkat Anda."
+  ],
+  "examples": [
+    "Tagih klien untuk tiga layanan dengan pajak 20%.",
+    "Buat invoice cepat untuk satu pekerjaan dengan rincian pembayaran di catatan."
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini nasihat akuntansi atau hukum?",
+      "a": "Bukan. Alat ini hanya membuat dokumen invoice yang jelas dari apa yang Anda ketik. Aturan pajak dan invoice berbeda menurut negara dan jenis usaha, jadi periksa apa yang diwajibkan di tempat Anda, seperti nomor pajak atau kata-kata tertentu."
+    },
+    {
+      "q": "Di mana informasi saya disimpan?",
+      "a": "Tidak di mana pun. PDF dibuat di browser Anda dan tidak ada yang dikirim ke server atau disimpan. Simpan salinan PDF untuk arsip Anda."
+    },
+    {
+      "q": "Mengapa sebagian karakter tidak bisa dipakai?",
+      "a": "PDF memakai font standar yang mendukung huruf Eropa Barat, angka, dan simbol umum. Alfabet lain, seperti Arab atau Mandarin, belum didukung."
+    },
+    {
+      "q": "Bagaimana total dihitung?",
+      "a": "Setiap baris adalah jumlah dikali harga. Diskon dikurangkan dari subtotal, lalu pajak ditambahkan pada sisanya. Jumlah dibulatkan ke dua desimal."
+    },
+    {
+      "q": "Bisakah invoice disimpan untuk diedit nanti?",
+      "a": "Belum. Unduh PDF dan simpan data Anda, atau biarkan halaman tetap terbuka selama bekerja."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Geben Sie Ihre Zahl ein.",
+    "Wählen Sie das Zahlensystem, in dem sie geschrieben ist.",
+    "Lesen Sie sie binär, oktal, dezimal und hexadezimal ab, auf Wunsch auch in einem weiteren System.",
+    "Drücken Sie neben einem Ergebnis auf Kopieren."
+  ],
+  "benefits": [
+    "Funktioniert mit sehr großen ganzen Zahlen, weit über das hinaus, was ein normaler Taschenrechner fasst.",
+    "Versteht die Präfixe 0x, 0b und 0o, Leerzeichen, Unterstriche und ein Minuszeichen.",
+    "Jedes System von 2 bis 36.",
+    "Kostenlos und privat."
+  ],
+  "examples": [
+    "Dezimal 255 ist binär 11111111, oktal 377 und hexadezimal ff.",
+    "Hexadezimal 0xFF ist dezimal 255.",
+    "Im System 36 ist zz dezimal 1295."
+  ],
+  "faq": [
+    {
+      "q": "Was sind Zahlensysteme?",
+      "a": "Das System 10 ist das übliche Dezimalsystem. Das System 2 (binär) verwendet nur 0 und 1, das System 8 (oktal) die Ziffern 0 bis 7 und das System 16 (hexadezimal) die Ziffern 0 bis 9 und a bis f."
+    },
+    {
+      "q": "Kann es Brüche umwandeln?",
+      "a": "Nein. Es wandelt ganze Zahlen um, positiv oder negativ."
+    },
+    {
+      "q": "Wie große Zahlen kann ich verwenden?",
+      "a": "Sehr große. Es rechnet mit exakter Ganzzahl-Arithmetik, also ohne Rundung, bis zu 2.000 Stellen."
+    },
+    {
+      "q": "Was bedeuten die Buchstaben?",
+      "a": "In Systemen über 10 stehen die Buchstaben a bis z für die Ziffern 10 bis 35."
+    }
+  ]
+}

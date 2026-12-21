@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan harga barang, ongkos kirim yang Anda tagihkan, dan ongkos kirim yang Anda bayar.",
+    "Masukkan biaya untuk membuat atau membeli barang tersebut.",
+    "Periksa tarif biaya dan ubah agar sesuai dengan akun Anda.",
+    "Lihat total biaya, laba, dan margin."
+  ],
+  "benefits": [
+    "Menampilkan setiap biaya Etsy secara terpisah.",
+    "Termasuk Offsite Ads dengan batas per pesanan.",
+    "Semua tarif bisa diubah sesuai negara Anda.",
+    "Privat: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Barang 25,00 dengan ongkos kirim 4,50 yang dibayar dan modal 7,00: lihat sisa uang setelah biaya.",
+    "Bandingkan laba Anda dengan dan tanpa Offsite Ads."
+  ],
+  "faq": [
+    {
+      "q": "Biaya apa saja yang termasuk?",
+      "a": "Biaya listing, biaya transaksi atas harga barang ditambah ongkos kirim, pemrosesan pembayaran (persentase ditambah jumlah tetap), dan, jika Anda mengaturnya, biaya Offsite Ads sampai batas per pesanan."
+    },
+    {
+      "q": "Apakah tarif biayanya terbaru?",
+      "a": "Nilai awalnya diperiksa pada halaman resmi marketplace pada Desember 2026, untuk penjual di AS. Biaya bisa berubah dan berbeda menurut negara, kategori, dan akun, jadi periksa tarif terbaru Anda dan ubah isian yang ada. Semua tarif bisa diubah. Hasilnya hanya perkiraan, bukan nasihat akuntansi, pajak, atau hukum."
+    },
+    {
+      "q": "Mengapa biaya listing dihitung per penjualan?",
+      "a": "Biaya listing dibayar sekali per listing, bukan per penjualan. Kalkulator ini menghitung satu kali per penjualan agar sederhana. Isi 0 jika ingin mengabaikannya."
+    },
+    {
+      "q": "Apakah termasuk pajak atau biaya konversi mata uang?",
+      "a": "Tidak. Tambahkan sebagai biaya ekstra jika berlaku untuk Anda."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

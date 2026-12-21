@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "fancy.aria": "مولّد النصوص المزخرفة",
+    "fancy.yourText": "نصك",
+    "fancy.style.bold": "غامق",
+    "fancy.style.italic": "مائل",
+    "fancy.style.bold-italic": "غامق مائل",
+    "fancy.style.script": "خط مخطوط",
+    "fancy.style.bold-script": "خط مخطوط غامق",
+    "fancy.style.fraktur": "فراكتور",
+    "fancy.style.bold-fraktur": "فراكتور غامق",
+    "fancy.style.double-struck": "مزدوج الخط",
+    "fancy.style.sans": "بلا زوائد",
+    "fancy.style.sans-bold": "بلا زوائد غامق",
+    "fancy.style.sans-italic": "بلا زوائد مائل",
+    "fancy.style.monospace": "أحادي المسافة",
+    "fancy.style.circled": "داخل دوائر",
+    "fancy.style.squared": "داخل مربعات",
+    "fancy.style.small-caps": "أحرف كبيرة صغيرة",
+    "fancy.style.upside-down": "مقلوب",
+    "fancy.style.strike": "يتوسطه خط",
+    "fancy.style.underline": "تحته خط",
+    "fancy.style.wide": "عريض",
+    "fancy.note": "هذه رموز Unicode خاصة وليست خطوطًا، لذا يمكن لصقها في أي مكان تقريبًا. قد تقرؤها برامج قراءة الشاشة قراءة سيئة، وقد تعرض بعض التطبيقات مربعات فارغة لبعضها. استخدمها للتسلية، لا للمعلومات المهمة."
+  }
+}

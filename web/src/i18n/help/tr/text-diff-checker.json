@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Özgün metni sola, yeni metni sağa yapıştırın.",
+    "Büyük harfleri veya fazla boşlukları yok sayıp saymayacağınızı seçin.",
+    "Sonucu okuyun: kırmızı satırlar kaldırıldı, yeşil satırlar eklendi.",
+    "Sonucun üstündeki toplamlara bakın."
+  ],
+  "benefits": [
+    "Eklenen, kaldırılan ve değişmeyen satırları gösterir.",
+    "Bir satırın içinde değişen kelimeleri vurgular.",
+    "Büyük/küçük harfi ve boşlukları yok sayabilir.",
+    "Gizli: metinleriniz tarayıcınızdan hiç çıkmaz."
+  ],
+  "examples": [
+    "Değişiklikleri fark etmek için bir sözleşme paragrafının iki sürümünü karşılaştırın.",
+    "Bir yapılandırma dosyasının iki kopyası arasında neyin değiştiğini kontrol edin."
+  ],
+  "faq": [
+    {
+      "q": "Nasıl karşılaştırır?",
+      "a": "Satır satır, birbiriyle eşleşen en büyük satır kümesini bularak; böylece mümkün olduğunca az satır değişmiş görünür."
+    },
+    {
+      "q": "Renkler ne anlama geliyor?",
+      "a": "Eksi işaretli kırmızı satır özgün metinde vardı ama yeni metinde yok. Artı işaretli yeşil satır yenidir. Gri satırlar aynıdır."
+    },
+    {
+      "q": "Boyut sınırı var mı?",
+      "a": "Her metin 3.000 satıra kadar olabilir."
+    },
+    {
+      "q": "Küçük farkları yok sayabilir mi?",
+      "a": "Evet. Büyük harfleri yok say ve Fazla boşlukları yok say, yalnızca bu şekilde farklı olan satırları aynı sayar."
+    },
+    {
+      "q": "Metnim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda olur."
+    }
+  ]
+}
