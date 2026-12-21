@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "JSON’unuzu kutuya yapıştırın.",
+    "2 boşluk, 4 boşluk, sekme veya Küçült seçeneğini seçin.",
+    "Anahtarların sıralı olmasını istiyorsanız Anahtarları A’dan Z’ye sırala kutusunu işaretleyin.",
+    "Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Okunaklı girintiler veya tek satırlık küçültülmüş sürüm.",
+    "Büyük sayılar tüm basamaklarını korur.",
+    "Hata mesajları satırı ve sütunu gösterir.",
+    "Gizli: verileriniz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "Tek satırlık bir API yanıtını okunaklı, girintili JSON’a çevirin.",
+    "Bir yapılandırma dosyasını bir isteğe yapıştırmadan önce küçültün."
+  ],
+  "faq": [
+    {
+      "q": "Sayılarımı değiştirir mi?",
+      "a": "Hayır. Sayılar ve metinler yazdığınız gibi aynen kopyalanır, bu yüzden 12345678901234567890 gibi uzun bir kimlik, birçok biçimlendiricinin yaptığı gibi yuvarlanmaz."
+    },
+    {
+      "q": "Anahtarları sırala ne yapar?",
+      "a": "Her nesnenin anahtarlarını A’dan Z’ye sıraya koyar. Diziler sırasını korur."
+    },
+    {
+      "q": "JSON’um geçersizse ne olur?",
+      "a": "Satırı ve sütunu belirten bir mesaj görürsünüz. Yaygın nedenler sondaki virgül, tek tırnak veya eksik bir tırnaktır."
+    },
+    {
+      "q": "Yorumları veya sondaki virgülleri kabul eder mi?",
+      "a": "Hayır. Bunlara izin vermeyen JSON standardını katı biçimde izler."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda olur."
+    }
+  ]
+}

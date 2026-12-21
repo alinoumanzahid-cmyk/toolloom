@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scegli le unità metriche o americane.",
+    "Inserisci sesso, età, peso e altezza.",
+    "Scegli il livello di attività che meglio corrisponde a una settimana normale.",
+    "Leggi le calorie per mantenere il peso, più gli obiettivi per perdere o prendere circa 0,5 kg (1 lb) a settimana."
+  ],
+  "benefits": [
+    "Usa l'equazione di Mifflin-St Jeor, comune nella pratica nutrizionale.",
+    "Mostra il tuo fabbisogno a riposo (metabolismo basale) oltre al dato giornaliero completo.",
+    "Avvisa quando un obiettivo di perdita di peso scende sotto i minimi comunemente consigliati.",
+    "I dati del tuo corpo restano nel tuo browser."
+  ],
+  "examples": [
+    "Una donna di 30 anni, 70 kg e 170 cm, che si allena da 1 a 3 giorni a settimana, consuma circa 1.996 calorie al giorno.",
+    "Mangiare circa 500 calorie in meno al giorno (qui 1.496) porta a perdere circa 0,5 kg a settimana.",
+    "Un uomo di 40 anni, 80 kg e 180 cm, con poco esercizio ha un metabolismo a riposo di 1.730 e ha bisogno di circa 2.076 al giorno."
+  ],
+  "faq": [
+    {
+      "q": "Come funziona il calcolatore?",
+      "a": "Stima il tuo metabolismo basale con l'equazione di Mifflin-St Jeor, poi lo moltiplica per un fattore di attività per stimare il tuo consumo energetico giornaliero totale."
+    },
+    {
+      "q": "Perché perdere 0,5 kg a settimana significa 500 calorie in meno al giorno?",
+      "a": "Un chilo di grasso corporeo contiene circa 7.700 calorie, quindi un deficit di circa 500 al giorno in una settimana dà circa mezzo chilo. I risultati reali variano da persona a persona."
+    },
+    {
+      "q": "È sicuro mangiare pochissime calorie?",
+      "a": "Scendere sotto circa 1.200 al giorno per le donne o 1.500 per gli uomini in genere è sconsigliato senza controllo medico. I risultati sono contrassegnati quando un obiettivo è così basso."
+    },
+    {
+      "q": "È un consiglio medico?",
+      "a": "No. È una stima generale. Per un piano adatto alla tua salute, chiedi a un medico o a un dietista."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"strings":{
+"random.label":"Gerador de números aleatórios","random.smallest":"Menor","random.largest":"Maior","random.howMany":"Quantidade","options":"Opções","random.noRepeats":"Sem repetições",
+"random.error.whole":"Digite números inteiros para o menor e o maior valor.","random.error.limit":"Use números entre -1.000.000.000 e 1.000.000.000.","random.error.order":"O menor valor não pode ser maior que o maior valor.","random.error.count":"Peça entre 1 e {max} números.","random.error.unique":"Há apenas {total} números diferentes nesse intervalo, então {count} números únicos não são possíveis.",
+"random.range":"Números inteiros de {min} a {max}, até {count} por vez.","generate":"Gerar","random.output":"Números","pressGenerate":"Toque em Gerar.","common.copied":"Copiado","random.copyComma":"Copiar (separados por vírgula)"}}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Bir veya daha fazla görsel ekleyin.",
+    "Sola döndürmek, sağa döndürmek, 180 derece döndürmek veya çevirmek için düğmeleri kullanın.",
+    "Her görsel için gösterilen yeni boyutu kontrol edin.",
+    "Sonucu veya hepsini ZIP olarak indirin."
+  ],
+  "benefits": [
+    "Yan duran fotoğrafları saniyeler içinde düzeltir.",
+    "Döndürme ve çevirmeyi birlikte yapın, birçok görseli aynı anda işleyin.",
+    "Orijinaliyle aynı biçimde, tam boyutta kaydeder.",
+    "Gizli: görselleriniz cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "Yan duran 4000 x 3000 bir telefon fotoğrafını 90 derece sağa çevirerek 3000 x 4000 elde edin.",
+    "Bir selfie’yi aynalamak için yatay çevirin."
+  ],
+  "faq": [
+    {
+      "q": "Döndürmek kaliteyi düşürür mü?",
+      "a": "PNG aynen kalır. JPG ve WebP %92 kalitede yeniden kaydedilir, bu yüzden pratikte görünmeyen çok küçük bir değişiklik olur."
+    },
+    {
+      "q": "İstediğim açıyla döndürebilir miyim?",
+      "a": "Bu araç çeyrek adımlarla (90, 180 ve 270 derece) döndürür ve çevirir; bu da her resmi net ve tam boyutta tutar."
+    },
+    {
+      "q": "Döndürme ile çevirme arasındaki fark nedir?",
+      "a": "Döndürmek resmi saat ibresi gibi çevirir. Çevirmek ise onu soldan sağa veya yukarıdan aşağıya aynalar."
+    },
+    {
+      "q": "Telefonumdaki fotoğraflar doğru yönde görünür mü?",
+      "a": "Evet. Telefonların sakladığı fotoğraf yönü görsel açılırken uygulanır, ardından sizin döndürmeniz üstüne eklenir."
+    },
+    {
+      "q": "Görsellerim yükleniyor mu?",
+      "a": "Hayır. Tarayıcınızda değiştirilirler ve hiçbir zaman bir sunucuya gönderilmezler."
+    }
+  ]
+}

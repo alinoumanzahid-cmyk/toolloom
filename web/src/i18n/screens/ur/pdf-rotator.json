@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "ariaLabel": "PDF گھمانے والا",
+    "error.rotateFailed": "PDF گھمائی نہیں جا سکی۔",
+    "error.typePages": "صفحات لکھیں، مثلاً 1, 3-5, 8۔",
+    "error.emptyItem": "ایک خالی اندراج ہے۔ فالتو کوما ہٹائیں۔",
+    "error.notRange": "\"{item}\" نہ صفحہ ہے نہ رینج۔ 3 یا 3-5 جیسے اعداد استعمال کریں۔",
+    "error.outOfRange": "صفحات 1 اور {max} کے درمیان ہونے چاہییں۔",
+    "error.backwards": "\"{item}\" الٹی ترتیب میں ہے۔ اسے {b}-{a} لکھیں۔",
+    "result.rotated.one": "{n} صفحہ گھمایا گیا۔",
+    "result.rotated.other": "{n} صفحات گھمائے گئے۔",
+    "pages.one": "{n} صفحہ",
+    "pages.other": "{n} صفحات",
+    "howToTurn": "کیسے گھمانا ہے",
+    "turn.right": "دائیں 90° گھمائیں (گھڑی کی سمت میں)",
+    "turn.left": "بائیں 90° گھمائیں (گھڑی کی الٹی سمت میں)",
+    "turn.flip": "180° گھمائیں (الٹا)",
+    "pages": "صفحات",
+    "pagesHint": "سب کے لیے خالی چھوڑیں، یا مثلاً 1, 3-5 لکھیں",
+    "plan.all": "تمام {n} صفحات {direction} گھمائے جائیں گے۔",
+    "plan.some": "{pages}: {list} {direction} گھمائے جائیں گے۔",
+    "dir.flip": "180°",
+    "dir.right": "دائیں 90°",
+    "dir.left": "بائیں 90°",
+    "rotating": "گھمایا جا رہا ہے…",
+    "rotate": "گھمائیں اور ڈاؤن لوڈ کریں",
+    "chooseAnother": "دوسری PDF منتخب کریں"
+  }
+}

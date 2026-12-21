@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Masukkan harga rumah dan uang muka Anda dalam bentuk jumlah.",
+    "Masukkan suku bunga per tahun dan jangka waktu pinjaman dalam tahun, misalnya 30.",
+    "Jika perlu, tambahkan pajak properti dan asuransi rumah per tahun, serta iuran HOA bulanan.",
+    "Lihat total pembayaran per bulan, jumlah pinjaman, dan total bunga. Buka sisa pinjaman per tahun untuk melihat seberapa cepat pinjaman berkurang."
+  ],
+  "benefits": [
+    "Menampilkan biaya bulanan secara lengkap, bukan hanya angsuran pinjaman.",
+    "Dimulai dengan contoh yang bisa Anda ubah, jadi cara kerjanya langsung terlihat.",
+    "Menunjukkan berapa bunga yang Anda bayar selama seluruh masa pinjaman.",
+    "Bisa dipakai dengan mata uang apa pun. Apa yang Anda ketik tidak keluar dari browser Anda."
+  ],
+  "examples": [
+    "Rumah seharga 400.000 dengan uang muka 80.000, suku bunga 6,5%, dan jangka waktu 30 tahun memiliki pinjaman 320.000 dan angsuran 2.022,62 per bulan.",
+    "Menambahkan pajak properti 4.800 per tahun dan asuransi 1.500 berarti tambahan 400 dan 125 per bulan, sehingga totalnya 2.547,62.",
+    "Rumah seharga 300.000 dengan uang muka 20%, bunga 5%, dan 15 tahun diangsur 1.897,90 per bulan, tetapi bunganya jauh lebih kecil dibanding pinjaman yang sama selama 30 tahun."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana angsuran KPR dihitung?",
+      "a": "Angsuran memakai rumus standar untuk pembayaran bulanan yang sama besar: jumlah pinjaman dikali bunga bulanan, dibagi satu dikurangi (satu ditambah bunga bulanan) pangkat minus jumlah bulan. Pajak, asuransi, dan iuran HOA kemudian ditambahkan."
+    },
+    {
+      "q": "Apakah ini sudah termasuk PMI?",
+      "a": "Tidak. Asuransi KPR swasta (PMI) biasanya diwajibkan di AS jika uang muka Anda di bawah 20%. Tanyakan jumlahnya kepada pemberi pinjaman lalu tambahkan ke hasil."
+    },
+    {
+      "q": "Mengapa sebagian besar angsuran awal saya adalah bunga?",
+      "a": "Bunga dihitung dari sisa pinjaman, yang paling besar di awal. Seiring waktu sisa pinjaman turun, sehingga makin banyak bagian angsuran yang masuk ke pokok pinjaman. Tabel per tahun menunjukkan hal ini."
+    },
+    {
+      "q": "Apa yang terjadi jika uang muka saya lebih besar?",
+      "a": "Pinjaman jadi lebih kecil, sehingga angsuran dan total bunga turun. Coba naikkan uang muka dan lihat hasilnya berubah."
+    },
+    {
+      "q": "Apakah hasilnya penawaran resmi dari pemberi pinjaman?",
+      "a": "Bukan. Ini hanya perkiraan untuk perencanaan. Suku bunga, biaya, dan asuransi yang sebenarnya ditentukan oleh pemberi pinjaman Anda."
+    }
+  ]
+}

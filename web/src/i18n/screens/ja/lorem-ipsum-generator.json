@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Lorem ipsum生成ツール",
+    "amount": "数",
+    "type": "種類",
+    "unit.paragraphs": "段落",
+    "unit.sentences": "文",
+    "unit.words": "単語",
+    "options": "オプション",
+    "start": "「Lorem ipsum dolor sit amet」で始める",
+    "upTo.paragraphs": "最大{max}段落まで。",
+    "upTo.sentences": "最大{max}文まで。",
+    "upTo.words": "最大{max}単語まで。",
+    "generated": "生成されたテキスト",
+    "newText": "新しいテキスト"
+  }
+}

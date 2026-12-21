@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "Calcolatore della media (GPA)",
+    "gpa.courseLabel": "Corso {n}",
+    "gpa.courseName": "Nome del corso {n}",
+    "gpa.courseGrade": "Voto del corso {n}",
+    "gpa.courseRemove": "Rimuovi il corso {n}",
+    "gpa.grade": "Voto",
+    "gpa.credits": "Crediti",
+    "gpa.addCourse": "Aggiungi un corso",
+    "gpa.addExisting": "Aggiungi a una media che hai già",
+    "gpa.currentGpa": "Media attuale",
+    "gpa.creditsSoFar": "Crediti finora",
+    "gpa.resultSem": "Media di questi corsi",
+    "gpa.resultCredits": "Crediti conteggiati",
+    "gpa.resultOverall": "Nuova media complessiva",
+    "gpa.scaleNote": "Usa la comune scala americana a 4,0 (A = 4,0, A- = 3,7, B+ = 3,3 e così via). La tua scuola potrebbe usare una scala diversa.",
+    "final.title": "Calcolatore del voto finale",
+    "final.current": "Voto attuale (%)",
+    "final.target": "Voto che vuoi ottenere (%)",
+    "final.weight": "Peso dell'esame finale (%)",
+    "final.enterAll": "Inserisci tutti e tre i numeri. Il peso dell'esame deve essere superiore a 0 e al massimo 100.",
+    "final.outOfReach": "Ti servirebbe {need} all'esame finale. È oltre il 100%, quindi questo voto è irraggiungibile, a meno che non siano previsti crediti extra.",
+    "final.enough": "Hai già abbastanza. Anche con {zero} all'esame finale resti uguale o sopra il tuo obiettivo.",
+    "final.need": "Ti serve {need} all'esame finale."
+  }
+}

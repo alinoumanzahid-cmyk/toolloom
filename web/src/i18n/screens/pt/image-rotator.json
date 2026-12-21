@@ -1,0 +1,4 @@
+{"strings":{
+"ariaLabel":"Girador de imagens","groupLabel":"Girar e espelhar","rotateLeft":"Girar 90° à esquerda","rotateRight":"Girar 90° à direita","rotate180":"Girar 180°","flipH":"Espelhar na horizontal","flipV":"Espelhar na vertical",
+"state":"Girada {rotation}° no sentido horário{flips}.","state.flipH":", espelhada na horizontal","state.flipV":", espelhada na vertical","downloadAll":"Baixar tudo (ZIP)","clearAll":"Limpar tudo",
+"error.saveFailed":"Não foi possível salvar a imagem. Tente uma imagem menor.","note.pngFallback":"Seu navegador não consegue salvar esse formato, então foi usado PNG."}}

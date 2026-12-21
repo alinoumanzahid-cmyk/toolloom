@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "Generador de UUID",
+    "uuid.howMany": "Cuántos (1 a {max})",
+    "uuid.format": "Formato",
+    "uuid.upper": "Mayúsculas",
+    "uuid.hyphens": "Guiones",
+    "generate": "Generar",
+    "uuid.output": "UUID",
+    "pressGenerate": "Pulsa Generar.",
+    "common.copied": "Copiado",
+    "uuid.copyAll": "Copiar todo"
+  }
+}

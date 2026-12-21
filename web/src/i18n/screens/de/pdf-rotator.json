@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "ariaLabel": "PDF drehen",
+    "error.rotateFailed": "Die PDF konnte nicht gedreht werden.",
+    "error.typePages": "Geben Sie die Seiten ein, zum Beispiel 1, 3-5, 8.",
+    "error.emptyItem": "Ein Eintrag ist leer. Entfernen Sie das überzählige Komma.",
+    "error.notRange": "„{item}“ ist keine Seite und kein Bereich. Verwenden Sie Zahlen wie 3 oder 3-5.",
+    "error.outOfRange": "Die Seiten müssen zwischen 1 und {max} liegen.",
+    "error.backwards": "„{item}“ läuft rückwärts. Schreiben Sie es als {b}-{a}.",
+    "result.rotated.one": "{n} Seite gedreht.",
+    "result.rotated.other": "{n} Seiten gedreht.",
+    "pages.one": "{n} Seite",
+    "pages.other": "{n} Seiten",
+    "howToTurn": "Drehrichtung",
+    "turn.right": "90° nach rechts drehen (im Uhrzeigersinn)",
+    "turn.left": "90° nach links drehen (gegen den Uhrzeigersinn)",
+    "turn.flip": "Um 180° drehen (auf den Kopf)",
+    "pages": "Seiten",
+    "pagesHint": "leer lassen für alle oder z. B. 1, 3-5 eingeben",
+    "plan.all": "Alle {n} Seiten werden {direction} gedreht.",
+    "plan.some": "{pages}: {list} werden {direction} gedreht.",
+    "dir.flip": "um 180°",
+    "dir.right": "um 90° nach rechts",
+    "dir.left": "um 90° nach links",
+    "rotating": "Wird gedreht…",
+    "rotate": "Drehen und herunterladen",
+    "chooseAnother": "Andere PDF auswählen"
+  }
+}

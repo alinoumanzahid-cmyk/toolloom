@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "PPN",
+    "tax.name.salesTax": "pajak penjualan",
+    "tax.name.gst": "GST",
+    "tax.price": "Harga",
+    "tax.error.negative": "Jumlah tidak boleh negatif.",
+    "tax.error.rate": "Tarif {tax} harus antara 0 dan 100.",
+    "tax.card.amount": "Jumlah Anda",
+    "tax.card.results": "Hasil Anda",
+    "tax.mode.legend": "Apa yang ingin Anda lakukan?",
+    "tax.mode.add": "Tambahkan {tax} ke harga",
+    "tax.mode.remove": "Hapus {tax} dari harga",
+    "tax.amountWithout": "{label} (tanpa {tax})",
+    "tax.amountWith": "{label} (dengan {tax})",
+    "tax.rate": "Tarif {tax} (%)",
+    "tax.commonRates": "Tarif umum",
+    "tax.split": "Bagi pajak menjadi {a} dan {b}",
+    "tax.note": "Tarif pajak berbeda menurut negara, wilayah, dan produk, serta bisa berubah dari waktu ke waktu. Masukkan tarif yang berlaku untuk Anda.",
+    "tax.priceWithout": "Harga tanpa {tax}",
+    "tax.taxAmount": "Jumlah {tax}",
+    "tax.priceWith": "Harga dengan {tax}",
+    "tax.enterAmount": "Masukkan jumlah."
+  }
+}

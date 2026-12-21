@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "Tagihan tidak boleh negatif.",
+    "error.tipRange": "Tip harus antara 0% dan 100%.",
+    "error.people": "Jumlah orang harus bilangan bulat dari 1 sampai 100.",
+    "billAndTip": "Tagihan dan tip",
+    "billAmount": "Jumlah tagihan",
+    "tipPercent": "Tip (%)",
+    "numberOfPeople": "Jumlah orang",
+    "presets": "Pilihan tip cepat",
+    "percentValue": "{n}%",
+    "roundUp": "Bulatkan bagian tiap orang ke atas menjadi jumlah utuh",
+    "result": "Hasil",
+    "tip": "Tip",
+    "total": "Total",
+    "eachPays": "Tiap orang membayar",
+    "tipPerPerson": "Tip per orang",
+    "empty": "Masukkan tagihan, tip, dan jumlah orang."
+  }
+}

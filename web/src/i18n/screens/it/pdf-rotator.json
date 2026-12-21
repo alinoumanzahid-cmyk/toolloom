@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "ariaLabel": "Ruota PDF",
+    "error.rotateFailed": "Impossibile ruotare il PDF.",
+    "error.typePages": "Scrivi le pagine, ad esempio 1, 3-5, 8.",
+    "error.emptyItem": "C'è una voce vuota. Rimuovi la virgola in più.",
+    "error.notRange": "\"{item}\" non è una pagina né un intervallo. Usa numeri come 3 oppure 3-5.",
+    "error.outOfRange": "Le pagine devono essere comprese tra 1 e {max}.",
+    "error.backwards": "\"{item}\" va all'indietro. Scrivilo come {b}-{a}.",
+    "result.rotated.one": "Ruotata {n} pagina.",
+    "result.rotated.other": "Ruotate {n} pagine.",
+    "pages.one": "{n} pagina",
+    "pages.other": "{n} pagine",
+    "howToTurn": "Come ruotare",
+    "turn.right": "Ruota a destra di 90° (senso orario)",
+    "turn.left": "Ruota a sinistra di 90° (senso antiorario)",
+    "turn.flip": "Ruota di 180° (sottosopra)",
+    "pages": "Pagine",
+    "pagesHint": "lascia vuoto per tutte, oppure scrivi ad esempio 1, 3-5",
+    "plan.all": "Tutte le {n} pagine verranno ruotate: {direction}.",
+    "plan.some": "{pages}: {list} verranno ruotate: {direction}.",
+    "dir.flip": "180°",
+    "dir.right": "90° a destra",
+    "dir.left": "90° a sinistra",
+    "rotating": "Rotazione…",
+    "rotate": "Ruota e scarica",
+    "chooseAnother": "Scegli un altro PDF"
+  }
+}

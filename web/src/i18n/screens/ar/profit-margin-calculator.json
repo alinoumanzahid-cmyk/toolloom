@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "لا يمكن أن تكون التكلفة والسعر سالبين.",
+    "error.costNegative": "لا يمكن أن تكون التكلفة سالبة.",
+    "error.marginRange": "يجب أن يكون هامش الربح 0 على الأقل وأقل من 100%.",
+    "error.markupNegative": "لا يمكن أن تكون نسبة الإضافة على التكلفة سالبة.",
+    "card.profit": "الربح من التكلفة والسعر",
+    "card.target": "السعر لتحقيق هدف",
+    "cost": "التكلفة",
+    "sellingPrice": "سعر البيع",
+    "profit": "الربح",
+    "profitMargin": "هامش الربح",
+    "markup": "نسبة الإضافة على التكلفة",
+    "notDefined": "غير محدد",
+    "hint.costPrice": "أدخل التكلفة وسعر البيع.",
+    "hint.costTarget": "أدخل التكلفة والهدف.",
+    "targetBasedOn": "الهدف بحسب",
+    "targetMargin": "هامش الربح المستهدف (%)",
+    "targetMarkup": "نسبة الإضافة المستهدفة (%)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "Not ortalaması (GPA) hesaplama",
+    "gpa.courseLabel": "Ders {n}",
+    "gpa.courseName": "Ders {n} adı",
+    "gpa.courseGrade": "Ders {n} notu",
+    "gpa.courseRemove": "Ders {n}’i kaldır",
+    "gpa.grade": "Not",
+    "gpa.credits": "Kredi",
+    "gpa.addCourse": "Ders ekle",
+    "gpa.addExisting": "Mevcut bir ortalamaya ekle",
+    "gpa.currentGpa": "Mevcut GPA",
+    "gpa.creditsSoFar": "Şimdiye kadarki kredi",
+    "gpa.resultSem": "Bu derslerin GPA’si",
+    "gpa.resultCredits": "Hesaba katılan kredi",
+    "gpa.resultOverall": "Yeni genel GPA",
+    "gpa.scaleNote": "Yaygın ABD 4,0 ölçeğini kullanır (A = 4,0, A- = 3,7, B+ = 3,3 vb.). Okulunuz farklı bir ölçek kullanıyor olabilir.",
+    "final.title": "Final notu hesaplama",
+    "final.current": "Mevcut not (%)",
+    "final.target": "İstediğiniz not (%)",
+    "final.weight": "Finalin ağırlığı (%)",
+    "final.enterAll": "Üç sayıyı da girin. Sınav ağırlığı 0’dan büyük ve en fazla 100 olmalıdır.",
+    "final.outOfReach": "Finalden {need} almanız gerekir. Bu %100’ün üzerinde, bu yüzden ek puan verilmedikçe bu nota ulaşılamaz.",
+    "final.enough": "Zaten yeterli puanınız var. Finalden {zero} alsanız bile hedefinizin üstünde veya hedefinizde kalırsınız.",
+    "final.need": "Final sınavından {need} almanız gerekir."
+  }
+}

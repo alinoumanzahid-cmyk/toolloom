@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Geben Sie Stunden, Minuten und Sekunden ein oder klicken Sie auf eine Schnellzeit wie 5 Min. oder 25 Min.",
+    "Klicken Sie auf Start. Die Zeit läuft herunter und wird auch im Titel des Browser-Tabs angezeigt.",
+    "Nutzen Sie Pause und Fortsetzen, wenn Sie unterbrochen werden, oder Zurücksetzen zum Stoppen.",
+    "Bei null hören Sie einen kurzen Signalton und sehen Die Zeit ist um."
+  ],
+  "benefits": [
+    "Schnellauswahl für gängige Zeiten, auch 25 Minuten für Konzentrationsphasen.",
+    "Zeigt die Restzeit im Tab-Titel, sodass Sie in einem anderen Tab arbeiten können.",
+    "Bleibt genau, weil es die Uhr nutzt und nicht Ticks zählt.",
+    "Kostenlos, ohne Anmeldung und ohne App-Installation."
+  ],
+  "examples": [
+    "Ein Timer von 5 Minuten für gekochte Eier läuft von 05:00 bis 00:00.",
+    "Ein Timer von 25 Minuten passt zu einer Konzentrationsphase, gefolgt von 5 Minuten Pause.",
+    "1 Stunde 30 Minuten wird als 01:30:00 angezeigt und zählt Sekunde für Sekunde herunter."
+  ],
+  "faq": [
+    {
+      "q": "Funktioniert der Timer auch, wenn ich den Tab wechsle?",
+      "a": "Ja. Er misst die Zeit anhand der Uhr und endet daher pünktlich, auch wenn der Tab im Hintergrund ist. Browser können den Signalton in einem verborgenen Tab leicht verzögern, und der Tab-Titel wird weiter aktualisiert."
+    },
+    {
+      "q": "Höre ich den Alarm?",
+      "a": "Am Ende ertönt ein kurzer Signalton, schalten Sie also den Ton Ihres Geräts ein. Manche Browser verlangen, dass Sie zuvor mit der Seite interagiert haben, was mit dem Klick auf Start geschieht."
+    },
+    {
+      "q": "Wie lang darf die Zeit höchstens sein?",
+      "a": "Bis zu 99 Stunden."
+    },
+    {
+      "q": "Läuft er weiter, wenn ich den Tab schließe?",
+      "a": "Nein. Lassen Sie den Tab geöffnet, bis die Zeit um ist."
+    }
+  ]
+}

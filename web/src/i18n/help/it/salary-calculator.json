@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci la tua retribuzione e scegli se è all'ora, al giorno, alla settimana, ogni quindici giorni, al mese o all'anno.",
+    "Regola le ore a settimana, i giorni a settimana e le settimane all'anno se sono diversi da 40, 5 e 52.",
+    "Leggi la tua retribuzione per ogni periodo.",
+    "Per lo stipendio netto, inserisci la retribuzione annuale, un'aliquota fiscale e le altre eventuali trattenute."
+  ],
+  "benefits": [
+    "Converte tra retribuzione oraria, giornaliera, settimanale, quindicinale, mensile e annuale in un colpo solo.",
+    "Scegli tu l'orario di lavoro, quindi sono coperti part-time e orari insoliti.",
+    "La stima dello stipendio netto usa l'aliquota fiscale che inserisci, quindi funziona in qualsiasi paese.",
+    "Privato: la tua retribuzione non viene mai caricata."
+  ],
+  "examples": [
+    "25 all'ora per 40 ore a settimana su 52 settimane fanno 52.000 all'anno, ovvero 4.333,33 al mese.",
+    "60.000 all'anno con il 20% di imposte e il 5% di altre trattenute lasciano circa 45.000 all'anno."
+  ],
+  "faq": [
+    {
+      "q": "Calcola le mie tasse esatte?",
+      "a": "No. Le tasse reali dipendono dal tuo paese, dalle detrazioni e dagli scaglioni, e cambiano ogni anno. Questo strumento applica un'unica aliquota fissa che inserisci tu, quindi lo stipendio netto è una stima."
+    },
+    {
+      "q": "Come si trasforma la paga oraria in stipendio annuale?",
+      "a": "Paga oraria per ore a settimana per settimane all'anno. I valori predefiniti sono 40 ore e 52 settimane, e puoi cambiarli."
+    },
+    {
+      "q": "Come includo le ferie pagate?",
+      "a": "La paga per le ferie di solito è compresa nelle 52 settimane, quindi lascia 52. Se sei pagato solo per le settimane in cui lavori, riduci le settimane all'anno."
+    },
+    {
+      "q": "Cosa devo inserire come altre trattenute?",
+      "a": "Pensione, assicurazione sanitaria, contributi previdenziali e quote sindacali. Inserisci una percentuale della tua retribuzione, un importo annuo fisso, o entrambi."
+    },
+    {
+      "q": "Quale valuta usa?",
+      "a": "Qualsiasi. Lo strumento non converte valute, quindi i risultati sono nella valuta che hai inserito."
+    }
+  ]
+}

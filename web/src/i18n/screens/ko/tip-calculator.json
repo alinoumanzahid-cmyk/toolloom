@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "금액은 음수일 수 없습니다.",
+    "error.tipRange": "팁은 0%에서 100% 사이여야 합니다.",
+    "error.people": "인원은 1명에서 100명 사이의 정수여야 합니다.",
+    "billAndTip": "금액과 팁",
+    "billAmount": "결제 금액",
+    "tipPercent": "팁 (%)",
+    "numberOfPeople": "인원 수",
+    "presets": "팁 비율 선택",
+    "percentValue": "{n}%",
+    "roundUp": "1인당 금액을 정수로 올림",
+    "result": "결과",
+    "tip": "팁",
+    "total": "합계",
+    "eachPays": "1인당 금액",
+    "tipPerPerson": "1인당 팁",
+    "empty": "금액, 팁, 인원 수를 입력하세요."
+  }
+}

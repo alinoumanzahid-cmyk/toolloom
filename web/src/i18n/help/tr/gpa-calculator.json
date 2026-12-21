@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Her dersi girin, harf notunu seçin ve kredisini yazın.",
+    "Ders eklemek veya kaldırmak için düğmeleri kullanın. GPA siz yazdıkça güncellenir.",
+    "Dönemi genel kaydınıza eklemek için ek bölümü açın ve mevcut GPA’nizi ve şimdiye kadarki kredinizi girin.",
+    "Final sınavı için mevcut notunuzu, istediğiniz notu ve finalin ağırlığını girin."
+  ],
+  "benefits": [
+    "A- ve B+ gibi artılı ve eksili notları destekler.",
+    "Okulların yaptığı gibi her dersi kredisine göre ağırlıklandırır.",
+    "Bir hedefe ulaşmak için final sınavından kaç puan almanız gerektiğini gösterir.",
+    "Yazdığınız hiçbir şey saklanmaz veya bir yere gönderilmez."
+  ],
+  "examples": [
+    "3 kredilik bir derste A ve 3 kredilik başka bir derste B, 3,50 GPA verir.",
+    "%82 not, %30 ağırlıklı bir final ve %85 hedefle finalden %92 almanız gerekir.",
+    "30 krediyle 3,0 GPA’ya 3 kredilik bir dersten A eklenirse 3,09 olur."
+  ],
+  "faq": [
+    {
+      "q": "GPA nasıl hesaplanır?",
+      "a": "Her not puana çevrilir (A = 4,0, B = 3,0 vb.). Her dersin puanı kredisiyle çarpılır, toplanır ve toplam krediye bölünür."
+    },
+    {
+      "q": "Hangi not ölçeğini kullanır?",
+      "a": "Yaygın ABD 4,0 ölçeğini: A+ ve A = 4,0, A- = 3,7, B+ = 3,3, B = 3,0, B- = 2,7, C+ = 2,3, C = 2,0, C- = 1,7, D+ = 1,3, D = 1,0, D- = 0,7 ve F = 0. Bazı okullar farklıdır, kendi okulunuzu kontrol edin."
+    },
+    {
+      "q": "Onur veya AP dersleri için ağırlıklı GPA yapar mı?",
+      "a": "Hayır. Standart ağırlıksız ölçeği kullanır. Bazı okullar onur veya AP derslerine ek bir puan ekler."
+    },
+    {
+      "q": "Final notu hesaplayıcı nasıl çalışır?",
+      "a": "Finalin ağırlığına göre genel notunuzu hedefinize eşitleyen sınav puanını bulur. Formül, (hedef eksi mevcut not çarpı kalan pay) bölü finalin payıdır."
+    },
+    {
+      "q": "Sonuç %100’ün üzerindeyse ne olur?",
+      "a": "O zaman öğretmeniniz ek puan vermedikçe, yalnızca bu sınavla hedefe ulaşılamaz."
+    }
+  ]
+}

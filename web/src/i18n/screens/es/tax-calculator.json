@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "IVA",
+    "tax.name.salesTax": "impuesto sobre las ventas",
+    "tax.name.gst": "GST",
+    "tax.price": "Precio",
+    "tax.error.negative": "El monto no puede ser negativo.",
+    "tax.error.rate": "La tasa de {tax} debe estar entre 0 y 100.",
+    "tax.card.amount": "Tu monto",
+    "tax.card.results": "Tus resultados",
+    "tax.mode.legend": "¿Qué quieres hacer?",
+    "tax.mode.add": "Añadir {tax} a un precio",
+    "tax.mode.remove": "Quitar {tax} de un precio",
+    "tax.amountWithout": "{label} (sin {tax})",
+    "tax.amountWith": "{label} (con {tax})",
+    "tax.rate": "Tasa de {tax} (%)",
+    "tax.commonRates": "Tasas habituales",
+    "tax.split": "Dividir el impuesto en {a} y {b}",
+    "tax.note": "Las tasas de impuestos cambian según el país, la región y el producto, y varían con el tiempo. Introduce la tasa que te corresponde.",
+    "tax.priceWithout": "Precio sin {tax}",
+    "tax.taxAmount": "Monto de {tax}",
+    "tax.priceWith": "Precio con {tax}",
+    "tax.enterAmount": "Introduce un monto."
+  }
+}

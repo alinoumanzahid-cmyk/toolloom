@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez le nombre d'UUID dont vous avez besoin.",
+    "Choisissez majuscules ou minuscules, et tirets activés ou non.",
+    "Appuyez sur Générer.",
+    "Appuyez sur Copier pour tous les copier."
+  ],
+  "benefits": [
+    "Jusqu'à 1 000 à la fois.",
+    "Majuscules ou minuscules, avec ou sans tirets.",
+    "Créés à partir des nombres aléatoires sécurisés de votre navigateur.",
+    "Privé : rien n'est envoyé nulle part."
+  ],
+  "examples": [
+    "Créez des valeurs d'identifiant pour des données de test.",
+    "Fabriquez une clé unique pour une ligne de base de données ou un nom de fichier."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce qu'un UUID ?",
+      "a": "Un identifiant de 128 bits écrit sous la forme de 32 chiffres hexadécimaux, par exemple 3f2b8c1e-5a47-4d0e-9c6b-7e1a2b3c4d5e. Les UUID servent d'identifiants uniques. GUID désigne la même chose dans les logiciels Microsoft."
+    },
+    {
+      "q": "Deux UUID peuvent-ils être identiques ?",
+      "a": "En théorie oui, en pratique non. Un UUID version 4 contient 122 bits aléatoires, donc la probabilité d'un doublon est infime."
+    },
+    {
+      "q": "Le hasard est-il sécurisé ?",
+      "a": "Il utilise le générateur aléatoire cryptographiquement sûr de votre navigateur, pas Math.random."
+    },
+    {
+      "q": "De quelle version s'agit-il ?",
+      "a": "De la version 4, la version aléatoire. Elle ne contient aucune information de date ni d'ordinateur."
+    },
+    {
+      "q": "Sont-ils enregistrés quelque part ?",
+      "a": "Non. Ils n'existent que sur votre écran jusqu'à ce que vous les copiiez."
+    }
+  ]
+}

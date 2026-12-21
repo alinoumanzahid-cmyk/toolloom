@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez Ajouter la GST ou Retirer la GST.",
+    "Saisissez le prix et le taux de GST.",
+    "Cochez l'option de répartition si vous avez besoin de la CGST et de la SGST.",
+    "Lisez le prix hors taxe, la GST et le total."
+  ],
+  "benefits": [
+    "Fonctionne dans les deux sens.",
+    "Moitiés CGST et SGST en option.",
+    "Tous les taux, avec des boutons rapides.",
+    "Privé : rien n'est envoyé en ligne."
+  ],
+  "examples": [
+    "Ajoutez 18 % de GST à 1 000 pour obtenir 1 180.",
+    "Retirez la GST de 1 180 et répartissez la taxe en CGST et SGST."
+  ],
+  "faq": [
+    {
+      "q": "Quel taux de GST dois-je utiliser ?",
+      "a": "Celui qui s'applique à vos biens ou services dans votre pays. Les taux changent, vérifiez donc les taux en vigueur. Les boutons ne sont que des raccourcis."
+    },
+    {
+      "q": "Que sont la CGST et la SGST ?",
+      "a": "En Inde, la GST sur les ventes à l'intérieur d'un même État est divisée en une part centrale et une part d'État, normalement égales. L'option de répartition divise la taxe en deux."
+    },
+    {
+      "q": "Que se passe-t-il si la taxe donne un nombre impair de paise ou de centimes ?",
+      "a": "Les moitiés sont arrondies pour que leur somme corresponde exactement à la taxe totale."
+    },
+    {
+      "q": "Puis-je l'utiliser hors de l'Inde ?",
+      "a": "Oui. Tout pays qui applique une GST, comme l'Australie, le Canada ou la Nouvelle-Zélande, peut l'utiliser sans la répartition."
+    },
+    {
+      "q": "Mes données sont-elles envoyées en ligne ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

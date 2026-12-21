@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "रैंडम नंबर जनरेटर",
+    "random.smallest": "सबसे छोटा",
+    "random.largest": "सबसे बड़ा",
+    "random.howMany": "कितने",
+    "options": "विकल्प",
+    "random.noRepeats": "दोहराव नहीं",
+    "random.error.whole": "सबसे छोटे और सबसे बड़े मान के लिए पूर्ण संख्याएँ डालें।",
+    "random.error.limit": "-1,000,000,000 और 1,000,000,000 के बीच की संख्याएँ इस्तेमाल करें।",
+    "random.error.order": "सबसे छोटा मान सबसे बड़े मान से बड़ा नहीं होना चाहिए।",
+    "random.error.count": "1 से {max} के बीच संख्याएँ माँगें।",
+    "random.error.unique": "उस रेंज में सिर्फ़ {total} अलग संख्याएँ हैं, इसलिए {count} यूनिक संख्याएँ संभव नहीं हैं।",
+    "random.range": "{min} से {max} तक की पूर्ण संख्याएँ, एक बार में अधिकतम {count}।",
+    "generate": "बनाएँ",
+    "random.output": "संख्याएँ",
+    "pressGenerate": "“बनाएँ” दबाएँ।",
+    "common.copied": "कॉपी हो गया",
+    "random.copyComma": "कॉपी करें (कॉमा से अलग)"
+  }
+}

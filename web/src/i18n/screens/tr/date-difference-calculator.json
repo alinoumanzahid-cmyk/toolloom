@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "chooseDates": "İki tarih seçin",
+    "startDate": "Başlangıç tarihi",
+    "endDate": "Bitiş tarihi",
+    "invalidDates": "Lütfen geçerli tarihler girin.",
+    "theDifference": "Aradaki fark",
+    "result.main": "{years}, {months}, {days}",
+    "result.weeks": "{weeks}, {days}",
+    "unit.year.one": "{n} yıl",
+    "unit.year.other": "{n} yıl",
+    "unit.month.one": "{n} ay",
+    "unit.month.other": "{n} ay",
+    "unit.week.one": "{n} hafta",
+    "unit.week.other": "{n} hafta",
+    "unit.day.one": "{n} gün",
+    "unit.day.other": "{n} gün",
+    "swapped": "Bitiş tarihi başlangıç tarihinden önce olduğu için tarihler değiştirildi.",
+    "totalDays": "Toplam gün",
+    "weeksAndDays": "Hafta ve gün",
+    "totalMonths": "Toplam ay",
+    "weekdays": "Hafta içi günler (Pzt-Cum)",
+    "note": "Başlangıç tarihinden bitiş tarihine kadar sayar, bitiş tarihi dahil değildir. Resmi tatiller düşülmez.",
+    "empty": "Farkı görmek için iki tarihi de girin."
+  }
+}

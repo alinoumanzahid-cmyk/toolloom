@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "VAT",
+    "tax.name.salesTax": "sales tax",
+    "tax.name.gst": "GST",
+    "tax.price": "Price",
+    "tax.error.negative": "The amount cannot be negative.",
+    "tax.error.rate": "The {tax} rate must be between 0 and 100.",
+    "tax.card.amount": "Your amount",
+    "tax.card.results": "Your results",
+    "tax.mode.legend": "What do you want to do?",
+    "tax.mode.add": "Add {tax} to a price",
+    "tax.mode.remove": "Remove {tax} from a price",
+    "tax.amountWithout": "{label} (without {tax})",
+    "tax.amountWith": "{label} (with {tax})",
+    "tax.rate": "{tax} rate (%)",
+    "tax.commonRates": "Common rates",
+    "tax.split": "Split the tax into {a} and {b}",
+    "tax.note": "Tax rates differ by country, region and product, and change over time. Enter the rate that applies to you.",
+    "tax.priceWithout": "Price without {tax}",
+    "tax.taxAmount": "{tax} amount",
+    "tax.priceWith": "Price with {tax}",
+    "tax.enterAmount": "Enter an amount."
+  }
+}

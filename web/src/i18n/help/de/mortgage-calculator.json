@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Geben Sie den Kaufpreis der Immobilie und Ihr Eigenkapital als Betrag ein.",
+    "Geben Sie den Zinssatz pro Jahr und die Laufzeit in Jahren ein, zum Beispiel 30.",
+    "Fügen Sie optional Grundsteuer und Gebäudeversicherung für ein Jahr sowie ein monatliches Hausgeld hinzu.",
+    "Lesen Sie die gesamte monatliche Belastung, den Darlehensbetrag und die Zinsen insgesamt ab. Öffnen Sie die Restschuld je Jahr, um zu sehen, wie schnell das Darlehen schrumpft."
+  ],
+  "benefits": [
+    "Zeigt die vollen monatlichen Kosten, nicht nur die Kreditrate.",
+    "Startet mit einem Beispiel, das Sie ändern können, damit Sie sofort sehen, wie es funktioniert.",
+    "Zeigt, wie viel Zinsen Sie über die gesamte Laufzeit zahlen.",
+    "Funktioniert in jeder Währung. Nichts, was Sie eingeben, verlässt Ihren Browser."
+  ],
+  "examples": [
+    "Eine Immobilie für 400.000 mit 80.000 Eigenkapital, 6,5 % Zinsen und 30 Jahren Laufzeit ergibt ein Darlehen von 320.000 und eine Rate von 2.022,62 pro Monat.",
+    "4.800 Grundsteuer und 1.500 Versicherung pro Jahr erhöhen die Belastung um 400 und 125 pro Monat, insgesamt also 2.547,62.",
+    "Bei einer Immobilie für 300.000 mit 20 % Eigenkapital, 5 % und 15 Jahren beträgt die Rate 1.897,90 pro Monat, aber die Zinsen sind deutlich niedriger als bei demselben Kredit über 30 Jahre."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird die Rate eines Immobilienkredits berechnet?",
+      "a": "Die Rate nutzt die Standardformel für gleichbleibende Monatsraten: Darlehensbetrag mal Monatszins, geteilt durch eins minus (eins plus Monatszins) hoch minus Anzahl der Monate. Danach werden Steuer, Versicherung und Hausgeld addiert."
+    },
+    {
+      "q": "Ist die PMI enthalten?",
+      "a": "Nein. Eine private Kreditversicherung (PMI) wird in den USA meist verlangt, wenn Ihr Eigenkapital unter 20 % liegt. Fragen Sie Ihren Kreditgeber nach dem Betrag und addieren Sie ihn zum Ergebnis."
+    },
+    {
+      "q": "Warum besteht meine Rate am Anfang so stark aus Zinsen?",
+      "a": "Zinsen werden auf die Restschuld berechnet, und die ist am Anfang am höchsten. Mit der Zeit sinkt die Restschuld, sodass ein größerer Teil jeder Rate in die Tilgung fließt. Die Tabelle je Jahr zeigt das."
+    },
+    {
+      "q": "Was passiert bei mehr Eigenkapital?",
+      "a": "Das Darlehen ist kleiner, daher sinken Rate und Zinsen insgesamt. Erhöhen Sie das Eigenkapital und beobachten Sie, wie sich das Ergebnis ändert."
+    },
+    {
+      "q": "Ist das Ergebnis ein Angebot eines Kreditgebers?",
+      "a": "Nein. Es ist eine Schätzung zur Planung. Zinssatz, Gebühren und Versicherung legt Ihr Kreditgeber fest."
+    }
+  ]
+}

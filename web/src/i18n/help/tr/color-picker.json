@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Bir görsel ekleyin.",
+    "O pikselin rengini seçmek için resimde bir noktaya tıklayın veya dokunun.",
+    "HEX, RGB veya HSL kodunu kopyalayın.",
+    "Veya araç tarafından görselde bulunan ana renklerden birini seçin."
+  ],
+  "benefits": [
+    "Herhangi bir pikselin tam rengi HEX, RGB ve HSL olarak.",
+    "Hazır bir palet için görselin ana renklerini bulur.",
+    "Logolar, fotoğraflar, ekran görüntüleri ve tasarımlarla çalışır.",
+    "Gizli: görseliniz cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "Bir marka logosuna tıklayarak #2DD4BF gibi tam HEX kodunu alın.",
+    "Uyumlu bir renk şeması oluşturmak için bir fotoğraftan ana renkleri seçin."
+  ],
+  "faq": [
+    {
+      "q": "HEX, RGB ve HSL nedir?",
+      "a": "Aynı rengi yazmanın üç yoludur. HEX web tasarımında kullanılır (#FF8800). RGB, kırmızı, yeşil ve mavi miktarını 0 ile 255 arasında verir. HSL, derece olarak ton ile yüzde olarak doygunluk ve açıklığı verir."
+    },
+    {
+      "q": "Renk tam mı?",
+      "a": "Gösterilen resimde tıkladığınız pikselin tam değeridir. Büyük görseller biraz küçültülerek gösterilir, bu yüzden piksel o görünümden seçilir. JPG sıkıştırması da renkleri hafifçe kaydırabilir."
+    },
+    {
+      "q": "Ana renkler nasıl bulunur?",
+      "a": "Pikseller benzer renge göre gruplanır ve en yaygın gruplar gösterilir; neredeyse aynı görünen renkler atlanır."
+    },
+    {
+      "q": "Hangi görsel türleri çalışır?",
+      "a": "50 MB’a kadar JPG, PNG ve WebP."
+    },
+    {
+      "q": "Görselim yükleniyor mu?",
+      "a": "Hayır. Tarayıcınızda okunur ve hiçbir zaman bir sunucuya gönderilmez."
+    }
+  ]
+}

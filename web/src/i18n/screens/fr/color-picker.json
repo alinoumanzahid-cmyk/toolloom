@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "Pipette à couleurs d'image",
+    "dropTitle": "Glissez-déposez une image ici",
+    "dropButton": "Choisir une image",
+    "dropLabel": "Choisir une image",
+    "note": "Cliquez ou touchez n'importe où sur l'image pour choisir une couleur.",
+    "canvasLabel": "Votre image. Cliquez pour choisir une couleur.",
+    "copyFormat": "Copier {format}",
+    "mainColours": "Couleurs principales de cette image",
+    "useColour": "Utiliser {hex}",
+    "chooseAnother": "Choisir une autre image",
+    "error.unreadable": "L'image n'a pas pu être lue.",
+    "error.copyBlocked": "Votre navigateur a bloqué la copie. Sélectionnez le texte et copiez-le manuellement."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "Girdiniz",
+    "result": "Sonuç",
+    "resultPlaceholder": "Sonuç burada görünür.",
+    "base64.label": "Base64 kodlayıcı ve çözücü",
+    "base64.placeholderEncode": "Kodlanacak metni yazın veya yapıştırın…",
+    "base64.placeholderDecode": "Çözülecek Base64’ü yapıştırın…",
+    "mode": "Mod",
+    "encode": "Kodla",
+    "decode": "Çöz",
+    "options": "Seçenekler",
+    "base64.urlSafe": "URL uyumlu (- ve _ kullanır)",
+    "base64.padding": "= dolgusu ekle",
+    "base64Error.tooManyPadding": "Sonda çok fazla “=” var.",
+    "base64Error.length": "Bu geçerli bir Base64 değil. Uzunluk hatalı.",
+    "base64Error.paddingMismatch": "“=” dolgusu uzunlukla uyuşmuyor.",
+    "base64Error.notText": "Bu, metin olmayan verilere çözülüyor (bir dosya veya görsel olabilir).",
+    "base64Error.badChar": "Bu geçerli bir Base64 değil. “{found}” bulundu.",
+    "common.copy": "Kopyala",
+    "common.copied": "Kopyalandı",
+    "common.clear": "Temizle"
+  }
+}

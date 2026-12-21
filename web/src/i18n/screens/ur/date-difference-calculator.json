@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "chooseDates": "دو تاریخیں منتخب کریں",
+    "startDate": "ابتدائی تاریخ",
+    "endDate": "آخری تاریخ",
+    "invalidDates": "براہِ کرم درست تاریخیں درج کریں۔",
+    "theDifference": "فرق",
+    "result.main": "{years}، {months}، {days}",
+    "result.weeks": "{weeks}، {days}",
+    "unit.year.one": "{n} سال",
+    "unit.year.other": "{n} سال",
+    "unit.month.one": "{n} مہینہ",
+    "unit.month.other": "{n} مہینے",
+    "unit.week.one": "{n} ہفتہ",
+    "unit.week.other": "{n} ہفتے",
+    "unit.day.one": "{n} دن",
+    "unit.day.other": "{n} دن",
+    "swapped": "آخری تاریخ ابتدائی تاریخ سے پہلے تھی، اس لیے تاریخیں آپس میں بدل دی گئیں۔",
+    "totalDays": "کل دن",
+    "weeksAndDays": "ہفتے اور دن",
+    "totalMonths": "کل مہینے",
+    "weekdays": "کام کے دن (پیر تا جمعہ)",
+    "note": "ابتدائی تاریخ سے آخری تاریخ تک گنتی ہوتی ہے، آخری تاریخ شامل نہیں۔ سرکاری تعطیلات نہیں نکالی جاتیں۔",
+    "empty": "فرق دیکھنے کے لیے دونوں تاریخیں درج کریں۔"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Ruota immagine",
+    "groupLabel": "Ruota e rifletti",
+    "rotateLeft": "Ruota a sinistra di 90°",
+    "rotateRight": "Ruota a destra di 90°",
+    "rotate180": "Ruota di 180°",
+    "flipH": "Rifletti orizzontalmente",
+    "flipV": "Rifletti verticalmente",
+    "state": "Ruotata di {rotation}° in senso orario{flips}.",
+    "state.flipH": ", riflessa orizzontalmente",
+    "state.flipV": ", riflessa verticalmente",
+    "downloadAll": "Scarica tutto (ZIP)",
+    "clearAll": "Cancella tutto",
+    "error.saveFailed": "Impossibile salvare l'immagine. Prova con un'immagine più piccola.",
+    "note.pngFallback": "Il tuo browser non può salvare questo formato, quindi è stato usato PNG."
+  }
+}

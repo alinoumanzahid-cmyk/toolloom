@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ajoutez une image.",
+    "Cliquez ou touchez un endroit de l'image pour choisir la couleur de ce pixel.",
+    "Copiez le code HEX, RGB ou HSL.",
+    "Ou choisissez l'une des couleurs principales trouvées par l'outil dans l'image."
+  ],
+  "benefits": [
+    "Couleur exacte de n'importe quel pixel en HEX, RGB et HSL.",
+    "Trouve les couleurs principales de l'image pour obtenir une palette toute prête.",
+    "Fonctionne avec les logos, les photos, les captures d'écran et les maquettes.",
+    "Privé : votre image ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Cliquez sur le logo d'une marque pour obtenir son code HEX exact, comme #2DD4BF.",
+    "Choisissez les couleurs principales d'une photo pour créer une palette assortie."
+  ],
+  "faq": [
+    {
+      "q": "Que sont HEX, RGB et HSL ?",
+      "a": "Ce sont trois façons d'écrire la même couleur. Le HEX est utilisé en web design (#FF8800). Le RGB donne les quantités de rouge, de vert et de bleu de 0 à 255. Le HSL donne la teinte en degrés, plus la saturation et la luminosité en pourcentage."
+    },
+    {
+      "q": "La couleur est-elle exacte ?",
+      "a": "C'est la valeur exacte du pixel sur lequel vous cliquez dans l'image affichée. Les grandes images sont affichées un peu plus petites, et le pixel est donc pris dans cet affichage. La compression JPG peut aussi décaler légèrement les couleurs."
+    },
+    {
+      "q": "Comment les couleurs principales sont-elles trouvées ?",
+      "a": "Les pixels sont regroupés par couleur proche et les groupes les plus fréquents sont affichés, en ignorant les couleurs presque identiques."
+    },
+    {
+      "q": "Quels types d'images fonctionnent ?",
+      "a": "JPG, PNG et WebP, jusqu'à 50 MB."
+    },
+    {
+      "q": "Mon image est-elle envoyée en ligne ?",
+      "a": "Non. Elle est lue dans votre navigateur et jamais envoyée à un serveur."
+    }
+  ]
+}

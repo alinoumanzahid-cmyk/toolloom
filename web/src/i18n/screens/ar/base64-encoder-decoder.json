@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "المدخلات",
+    "result": "النتيجة",
+    "resultPlaceholder": "تظهر النتيجة هنا.",
+    "base64.label": "ترميز Base64 وفك ترميزه",
+    "base64.placeholderEncode": "اكتب النص أو الصقه لترميزه…",
+    "base64.placeholderDecode": "الصق Base64 لفك ترميزه…",
+    "mode": "الوضع",
+    "encode": "ترميز",
+    "decode": "فك الترميز",
+    "options": "خيارات",
+    "base64.urlSafe": "آمن للروابط (استخدام - و _)",
+    "base64.padding": "إضافة الحشو =",
+    "base64Error.tooManyPadding": "عدد علامات “=” في النهاية أكبر من اللازم.",
+    "base64Error.length": "هذا ليس Base64 صالحًا. الطول غير صحيح.",
+    "base64Error.paddingMismatch": "حشو “=” لا يتطابق مع الطول.",
+    "base64Error.notText": "ينتج عن فك الترميز بيانات ليست نصًا (قد تكون ملفًا أو صورة).",
+    "base64Error.badChar": "هذا ليس Base64 صالحًا. وُجد “{found}”.",
+    "common.copy": "نسخ",
+    "common.copied": "تم النسخ",
+    "common.clear": "مسح"
+  }
+}

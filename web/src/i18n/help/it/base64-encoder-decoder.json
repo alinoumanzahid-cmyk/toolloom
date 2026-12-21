@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Scegli Codifica o Decodifica.",
+    "Incolla il tuo testo o il Base64 nel riquadro.",
+    "Per Codifica, scegli sicuro per gli URL o senza riempimento se ti servono.",
+    "Premi Copia."
+  ],
+  "benefits": [
+    "Codifica e decodifica nello stesso posto.",
+    "Sicuro per UTF-8, quindi accenti ed emoji funzionano.",
+    "Opzione sicura per gli URL e controllo del riempimento.",
+    "La decodifica accetta gli a capo e il riempimento mancante."
+  ],
+  "examples": [
+    "Codifica una coppia nome utente e password per un'intestazione di autenticazione di base.",
+    "Decodifica un valore Base64 da un file di configurazione per leggerlo."
+  ],
+  "faq": [
+    {
+      "q": "Cos'è il Base64?",
+      "a": "Un modo di scrivere qualsiasi dato usando solo lettere, cifre, + e /, così può viaggiare in sicurezza nel testo, ad esempio nelle e-mail e negli indirizzi web."
+    },
+    {
+      "q": "Il Base64 è crittografia?",
+      "a": "No. Chiunque può decodificarlo. Non usarlo per nascondere segreti."
+    },
+    {
+      "q": "Cos'è il Base64 sicuro per gli URL?",
+      "a": "Usa - e _ al posto di + e /, così il risultato può stare in un indirizzo web. La decodifica accetta entrambi i tipi."
+    },
+    {
+      "q": "Perché la decodifica dice che non è testo?",
+      "a": "Alcuni Base64 contengono file o immagini, non testo. Per convertire un'immagine usa lo strumento Da immagine a Base64."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

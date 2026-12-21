@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "Online-Timer",
+    "hours": "Stunden",
+    "minutes": "Minuten",
+    "seconds": "Sekunden",
+    "aria.quickTimes": "Schnellauswahl",
+    "preset.1min": "1 Min.",
+    "preset.5min": "5 Min.",
+    "preset.10min": "10 Min.",
+    "preset.25min": "25 Min.",
+    "preset.1hour": "1 Std.",
+    "error.empty": "Geben Sie eine Zeit über null bis maximal 99 Stunden ein.",
+    "done": "Die Zeit ist um!",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Fortsetzen",
+    "setNew": "Neue Zeit festlegen",
+    "note": "Lassen Sie diesen Tab geöffnet. Am Ende ertönt ein kurzer Signalton, schalten Sie also den Ton ein. Browser können einen Tab im Hintergrund verlangsamen, der Timer endet aber trotzdem pünktlich."
+  }
+}

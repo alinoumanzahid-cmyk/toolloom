@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih Tambahkan GST atau Hapus GST.",
+    "Masukkan harga dan tarif GST.",
+    "Centang opsi pembagian jika Anda memerlukan CGST dan SGST.",
+    "Lihat harga bersih, GST, dan total."
+  ],
+  "benefits": [
+    "Bekerja dua arah.",
+    "Pembagian CGST dan SGST yang opsional.",
+    "Tarif apa pun, dengan tombol cepat.",
+    "Pribadi: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Tambahkan GST 18% ke 1.000 untuk mendapat 1.180.",
+    "Hapus GST dari 1.180 lalu bagi pajaknya menjadi CGST dan SGST."
+  ],
+  "faq": [
+    {
+      "q": "Tarif GST mana yang harus saya pakai?",
+      "a": "Tarif yang berlaku untuk barang atau jasa Anda di negara Anda. Tarif bisa berubah, jadi periksa tarif terbaru. Tombolnya hanyalah pintasan."
+    },
+    {
+      "q": "Apa itu CGST dan SGST?",
+      "a": "Di India, GST atas penjualan dalam satu negara bagian dibagi menjadi bagian pusat dan bagian negara bagian, yang biasanya sama besar. Opsi pembagian membagi pajak menjadi dua."
+    },
+    {
+      "q": "Bagaimana jika pajaknya berupa jumlah paise atau sen yang ganjil?",
+      "a": "Kedua bagian dibulatkan sehingga jumlahnya persis sama dengan total pajak."
+    },
+    {
+      "q": "Bisakah dipakai di luar India?",
+      "a": "Bisa. Negara mana pun yang memakai GST, seperti Australia, Kanada, atau Selandia Baru, dapat memakainya tanpa pembagian."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

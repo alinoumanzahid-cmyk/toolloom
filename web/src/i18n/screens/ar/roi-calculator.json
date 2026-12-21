@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "يجب أن يكون المبلغ المستثمر أكبر من الصفر.",
+    "error.finalNegative": "لا يمكن أن تكون القيمة النهائية سالبة.",
+    "error.yearsNegative": "لا يمكن أن يكون عدد السنوات سالبًا.",
+    "investment.title": "استثمارك",
+    "field.invested": "المبلغ المستثمر",
+    "field.finalValue": "القيمة النهائية",
+    "field.years": "سنوات الاحتفاظ",
+    "field.optional": "اختياري",
+    "return.title": "عائدك",
+    "result.profit": "صافي الربح",
+    "result.roi": "العائد على الاستثمار (ROI)",
+    "result.annual": "المتوسط في السنة",
+    "empty": "أدخل المبلغ المستثمر والقيمة النهائية."
+  }
+}

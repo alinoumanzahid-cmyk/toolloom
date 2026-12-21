@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Lorem ipsum 생성기",
+    "amount": "개수",
+    "type": "단위",
+    "unit.paragraphs": "문단",
+    "unit.sentences": "문장",
+    "unit.words": "단어",
+    "options": "옵션",
+    "start": "“Lorem ipsum dolor sit amet”으로 시작",
+    "upTo.paragraphs": "최대 {max}문단.",
+    "upTo.sentences": "최대 {max}문장.",
+    "upTo.words": "최대 {max}단어.",
+    "generated": "생성된 텍스트",
+    "newText": "새로 만들기"
+  }
+}

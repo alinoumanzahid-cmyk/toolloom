@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scrivi ore, minuti e secondi, oppure premi un tempo rapido come 5 min o 25 min.",
+    "Premi Avvia. Il tempo scorre al contrario e compare anche nel titolo della scheda del browser.",
+    "Usa Pausa e Riprendi se vieni interrotto, oppure Ripristina per fermarlo.",
+    "Quando arriva a zero senti un breve segnale acustico e vedi Tempo scaduto."
+  ],
+  "benefits": [
+    "Preimpostazioni rapide per i tempi più comuni, compresi 25 minuti per le sessioni di concentrazione.",
+    "Mostra il tempo rimanente nel titolo della scheda, così puoi lavorare in un'altra scheda.",
+    "Resta preciso perché usa l'orologio, non il conteggio dei tick.",
+    "Gratuito, senza registrazione e senza app da installare."
+  ],
+  "examples": [
+    "Un timer di 5 minuti per cuocere le uova va da 05:00 a 00:00.",
+    "Un timer di 25 minuti è adatto a una sessione di concentrazione, seguita da una pausa di 5 minuti.",
+    "1 ora e 30 minuti si vede come 01:30:00 e scorre al contrario secondo dopo secondo."
+  ],
+  "faq": [
+    {
+      "q": "Il timer funziona anche se cambio scheda?",
+      "a": "Sì. Misura il tempo in base all'orologio, quindi finisce in orario anche se la scheda è in background. I browser possono ritardare leggermente il segnale acustico in una scheda nascosta, e il titolo della scheda continua ad aggiornarsi."
+    },
+    {
+      "q": "Sentirò l'allarme?",
+      "a": "Quando il tempo scade viene riprodotto un breve segnale acustico, quindi attiva l'audio del dispositivo. Alcuni browser richiedono che tu abbia prima interagito con la pagina, cosa che premere Avvia fa."
+    },
+    {
+      "q": "Qual è il tempo massimo che posso impostare?",
+      "a": "Fino a 99 ore."
+    },
+    {
+      "q": "Continua a funzionare se chiudo la scheda?",
+      "a": "No. Tieni la scheda aperta finché il tempo non è scaduto."
+    }
+  ]
+}

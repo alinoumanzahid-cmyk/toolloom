@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez votre PDF.",
+    "Choisissez le sens : 90° à droite, 90° à gauche ou 180°.",
+    "Laissez Pages vide pour pivoter toutes les pages, ou saisissez des pages comme 2, 4-6.",
+    "Appuyez sur Pivoter et télécharger."
+  ],
+  "benefits": [
+    "Corrige les pages numérisées sorties couchées ou à l'envers.",
+    "Pivotez seulement les pages qui en ont besoin, et laissez les autres tranquilles.",
+    "Les pages déjà pivotées dans le fichier tournent à partir de leur position actuelle.",
+    "Privé : votre PDF ne quitte jamais votre appareil."
+  ],
+  "examples": [
+    "Pivotez les pages 3 et 7 d'un scan de 90° à droite et gardez les autres pages telles quelles.",
+    "Pivotez un PDF entier en paysage de 90° pour qu'il se lise à l'endroit."
+  ],
+  "faq": [
+    {
+      "q": "Pivoter change-t-il la qualité ?",
+      "a": "Non. Le contenu de la page n'est pas touché. Seul le réglage de rotation de la page change, donc le texte et les images restent exactement aussi nets qu'avant."
+    },
+    {
+      "q": "Puis-je pivoter seulement certaines pages ?",
+      "a": "Oui. Saisissez les numéros de page, par exemple 1, 3-5, et seules ces pages sont pivotées."
+    },
+    {
+      "q": "Que se passe-t-il si je pivote une page deux fois ?",
+      "a": "Relancez l'outil sur le nouveau fichier. Chaque passage pivote à partir de la position actuelle."
+    },
+    {
+      "q": "Puis-je pivoter de 45 degrés ?",
+      "a": "Non. Les pages PDF ne peuvent être pivotées que par pas de 90 degrés."
+    },
+    {
+      "q": "Mon PDF est-il envoyé en ligne ?",
+      "a": "Non. Il est modifié dans votre navigateur et jamais envoyé à un serveur."
+    },
+    {
+      "q": "Et les PDF protégés par mot de passe ?",
+      "a": "Ils ne peuvent pas être modifiés ici. Retirez d'abord le mot de passe dans le programme qui vous a servi à les protéger."
+    }
+  ]
+}

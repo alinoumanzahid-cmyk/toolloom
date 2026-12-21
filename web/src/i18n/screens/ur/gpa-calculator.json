@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "GPA کیلکولیٹر",
+    "gpa.courseLabel": "کورس {n}",
+    "gpa.courseName": "کورس {n} کا نام",
+    "gpa.courseGrade": "کورس {n} کا گریڈ",
+    "gpa.courseRemove": "کورس {n} ہٹائیں",
+    "gpa.grade": "گریڈ",
+    "gpa.credits": "کریڈٹ",
+    "gpa.addCourse": "کورس شامل کریں",
+    "gpa.addExisting": "پہلے سے موجود GPA میں شامل کریں",
+    "gpa.currentGpa": "موجودہ GPA",
+    "gpa.creditsSoFar": "اب تک کے کریڈٹ",
+    "gpa.resultSem": "ان کورسز کا GPA",
+    "gpa.resultCredits": "شمار ہونے والے کریڈٹ",
+    "gpa.resultOverall": "نیا مجموعی GPA",
+    "gpa.scaleNote": "عام امریکی 4.0 اسکیل استعمال ہوتی ہے (A = 4.0، A- = 3.7، B+ = 3.3 وغیرہ)۔ آپ کا ادارہ مختلف اسکیل استعمال کر سکتا ہے۔",
+    "final.title": "فائنل گریڈ کیلکولیٹر",
+    "final.current": "موجودہ گریڈ (%)",
+    "final.target": "مطلوبہ گریڈ (%)",
+    "final.weight": "فائنل امتحان کا وزن (%)",
+    "final.enterAll": "تینوں اعداد درج کریں۔ امتحان کا وزن 0 سے زیادہ اور زیادہ سے زیادہ 100 ہونا چاہیے۔",
+    "final.outOfReach": "فائنل میں آپ کو {need} درکار ہوں گے۔ یہ 100% سے زیادہ ہے، اس لیے یہ گریڈ حاصل کرنا ممکن نہیں، سوائے اس کے کہ اضافی کریڈٹ ملے۔",
+    "final.enough": "آپ کے پاس پہلے ہی کافی ہے۔ فائنل میں {zero} آنے پر بھی آپ ہدف پر یا اس سے اوپر رہیں گے۔",
+    "final.need": "فائنل امتحان میں آپ کو {need} درکار ہیں۔"
+  }
+}

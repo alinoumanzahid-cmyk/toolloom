@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Collez votre JSON dans la zone.",
+    "Choisissez 2 espaces, 4 espaces, une tabulation ou Minifier.",
+    "Cochez Trier les clés de A à Z si vous voulez les clés dans l'ordre.",
+    "Appuyez sur Copier."
+  ],
+  "benefits": [
+    "Indentation lisible ou version minifiée sur une seule ligne.",
+    "Les grands nombres gardent tous leurs chiffres.",
+    "Les messages d'erreur indiquent la ligne et la colonne.",
+    "Privé : vos données ne quittent jamais votre navigateur."
+  ],
+  "examples": [
+    "Transformez une réponse d'API sur une seule ligne en JSON lisible et indenté.",
+    "Minifiez un fichier de configuration avant de le coller dans une requête."
+  ],
+  "faq": [
+    {
+      "q": "Modifie-t-il mes nombres ?",
+      "a": "Non. Les nombres et les chaînes sont copiés exactement comme vous les avez saisis, donc un long identifiant comme 12345678901234567890 n'est pas arrondi, contrairement à ce que font beaucoup de formateurs."
+    },
+    {
+      "q": "À quoi sert Trier les clés ?",
+      "a": "Il range les clés de chaque objet de A à Z. Les tableaux gardent leur ordre."
+    },
+    {
+      "q": "Que se passe-t-il si mon JSON est invalide ?",
+      "a": "Vous voyez un message avec la ligne et la colonne. Les causes courantes sont une virgule en trop à la fin, des apostrophes ou un guillemet manquant."
+    },
+    {
+      "q": "Accepte-t-il les commentaires ou les virgules finales ?",
+      "a": "Non. Il suit strictement la norme JSON, qui ne les autorise pas."
+    },
+    {
+      "q": "Mes données sont-elles envoyées en ligne ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

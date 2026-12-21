@@ -1,6 +1,7 @@
 'use client';
 
 import { useId, useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { describeJson, errorContext, formatJson, parseJson, type JsonFormatOptions } from '@/lib/dev/json';
 import { decodeBase64, decodeUrl, encodeBase64, encodeUrl, type UrlScope } from '@/lib/dev/text-codec';
 import { formatHtml } from '@/lib/dev/html';
@@ -20,42 +21,84 @@ function Check({ label, checked, onChange }: { label: string; checked: boolean; 
   return <label className="check"><input type="checkbox" checked={checked} onChange={(e) => onChange(e.target.checked)} /> {label}</label>;
 }
 
-function Box({ label, text, setText, out, options, note, placeholder, code }: { label: string; text: string; setText: (v: string) => void; out: string; options?: React.ReactNode; note?: React.ReactNode; placeholder?: string; code?: boolean }) {
+function Box({ label, text, setText, out, options, note, placeholder, code, t }: { label: string; text: string; setText: (v: string) => void; out: string; options?: React.ReactNode; note?: React.ReactNode; placeholder?: string; code?: boolean; t?: { input: string; result: string; resultPlaceholder: string; copy: string; copied: string; clear: string } }) {
   const id = useId();
   const { copied, copy } = useCopy(out);
   return (
     <section className="tool-box" aria-label={label}>
-      <label htmlFor={`${id}-in`} className="visually-hidden">Your input</label>
+      <label htmlFor={`${id}-in`} className="visually-hidden">{t?.input ?? 'Your input'}</label>
       <textarea id={`${id}-in`} className={`wc-text${code ? ' code' : ''}`} rows={9} placeholder={placeholder ?? 'Paste here…'} value={text} onChange={(e) => setText(e.target.value)} spellCheck={false} />
       {options}
       {note && <div role="status" aria-live="polite" data-testid="dv-note">{note}</div>}
-      <label htmlFor={`${id}-out`} className="visually-hidden">Result</label>
-      <textarea id={`${id}-out`} className={`wc-text${code ? ' code' : ''}`} rows={9} readOnly placeholder="The result appears here." value={out} data-testid="dv-out" spellCheck={false} />
+      <label htmlFor={`${id}-out`} className="visually-hidden">{t?.result ?? 'Result'}</label>
+      <textarea id={`${id}-out`} className={`wc-text${code ? ' code' : ''}`} rows={9} readOnly placeholder={t?.resultPlaceholder ?? 'The result appears here.'} value={out} data-testid="dv-out" spellCheck={false} />
       <div className="actions">
-        <button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? 'Copied' : 'Copy'}</button>
-        <button type="button" className="btn" onClick={() => setText('')} disabled={!text}>Clear</button>
+        <button type="button" className="btn btn-primary" onClick={copy} disabled={!out}>{copied ? (t?.copied ?? 'Copied') : (t?.copy ?? 'Copy')}</button>
+        <button type="button" className="btn" onClick={() => setText('')} disabled={!text}>{t?.clear ?? 'Clear'}</button>
       </div>
     </section>
   );
 }
 
-const INDENTS: { v: JsonFormatOptions['indent']; label: string }[] = [{ v: 2, label: '2 spaces' }, { v: 4, label: '4 spaces' }, { v: 'tab', label: 'Tab' }, { v: 'minify', label: 'Minify' }];
+const INDENTS: { v: JsonFormatOptions['indent'] }[] = [{ v: 2 }, { v: 4 }, { v: 'tab' }, { v: 'minify' }];
+
+function useBoxText() {
+  const { s } = useScreen();
+  return { input: s('yourInput'), result: s('result'), resultPlaceholder: s('resultPlaceholder'), copy: s('common.copy'), copied: s('common.copied'), clear: s('common.clear') };
+}
+
+/** English messages from the JSON parser in src/lib/dev/json.ts, shown in the visitor's language when known. */
+function useJsonError() {
+  const { s } = useScreen();
+  return (m: string): string => {
+    if (m === 'There is nothing to check. Paste some JSON.') return s('jsonError.empty');
+    if (m === 'A line break or control character inside a string must be written as \\n or similar') return s('jsonError.control');
+    if (m === 'A \\u escape needs four hex digits') return s('jsonError.unicode');
+    if (m === 'This string is not closed. Add a closing quote') return s('jsonError.unclosed');
+    if (m === 'This is nested too deeply') return s('jsonError.deep');
+    if (m === 'Remove the comma before }') return s('jsonError.commaBrace');
+    if (m === 'Remove the comma before ]') return s('jsonError.commaBracket');
+    if (m === 'Keys and strings need double quotes, not single quotes') return s('jsonError.singleQuotesKeys');
+    if (m === 'Strings need double quotes, not single quotes') return s('jsonError.singleQuotes');
+    if (m === 'The JSON ends too early. Something is missing') return s('jsonError.endsEarly');
+    let g = /^Invalid escape \\(.*)$/.exec(m);
+    if (g) return s('jsonError.escape', { found: g[1] });
+    g = /^Expected a key in double quotes, found (.*)$/.exec(m);
+    if (g) return s('jsonError.expectedKey', { found: g[1] });
+    g = /^Expected “:” after the key, found (.*)$/.exec(m);
+    if (g) return s('jsonError.expectedColon', { found: g[1] });
+    g = /^Expected “,” or “}”, found (.*)$/.exec(m);
+    if (g) return s('jsonError.expectedCommaBrace', { found: g[1] });
+    g = /^Expected “,” or “]”, found (.*)$/.exec(m);
+    if (g) return s('jsonError.expectedCommaBracket', { found: g[1] });
+    g = /^Invalid number near “(.*)”$/.exec(m);
+    if (g) return s('jsonError.number', { found: g[1] });
+    g = /^Unexpected (.*) after the end of the JSON$/.exec(m);
+    if (g) return s('jsonError.afterEnd', { found: g[1] });
+    g = /^Unexpected (.*)$/.exec(m);
+    if (g) return s('jsonError.unexpected', { found: g[1] });
+    return m;
+  };
+}
 
 export function JsonFormatter() {
+  const { s } = useScreen();
+  const boxText = useBoxText();
+  const jsonError = useJsonError();
   const [text, setText] = useState('');
   const [indent, setIndent] = useState<JsonFormatOptions['indent']>(2);
   const [sortKeys, setSortKeys] = useState(false);
   const r = text.trim() === '' ? null : formatJson(text, { indent, sortKeys });
   return (
-    <Box label="JSON formatter" text={text} setText={setText} code placeholder='Paste JSON here, for example {"name":"Ali","tags":["a","b"]}'
+    <Box label={s('jsonFormatter.label')} t={boxText} text={text} setText={setText} code placeholder={s('jsonFormatter.placeholder')}
       out={r && r.ok ? r.text : ''}
-      note={r && !r.ok ? <p className="error">Line {r.error.line}, column {r.error.column}: {r.error.message}.<br /><code className="pre-line">{errorContext(text, r.error)}</code></p> : undefined}
+      note={r && !r.ok ? <p className="error">{s('jsonFormatter.errorAt', { line: r.error.line, column: r.error.column, message: jsonError(r.error.message) })}<br /><code className="pre-line">{errorContext(text, r.error)}</code></p> : undefined}
       options={<>
-        <div className="controls"><label className="field"><span>Indent</span>
+        <div className="controls"><label className="field"><span>{s('indent')}</span>
           <select value={String(indent)} onChange={(e) => { const v = e.target.value; setIndent(v === 'tab' || v === 'minify' ? v : (Number(v) as 2 | 4)); }}>
-            {INDENTS.map((x) => <option key={String(x.v)} value={String(x.v)}>{x.label}</option>)}
+            {INDENTS.map((x) => <option key={String(x.v)} value={String(x.v)}>{x.v === 2 ? s('indent.2') : x.v === 4 ? s('indent.4') : x.v === 'tab' ? s('indent.tab') : s('indent.minify')}</option>)}
           </select></label></div>
-        <fieldset className="checks"><legend>Options</legend><Check label="Sort keys A to Z" checked={sortKeys} onChange={setSortKeys} /></fieldset>
+        <fieldset className="checks"><legend>{s('options')}</legend><Check label={s('jsonFormatter.sortKeys')} checked={sortKeys} onChange={setSortKeys} /></fieldset>
       </>} />
   );
 }
@@ -77,23 +120,34 @@ export function JsonValidator() {
 }
 
 export function Base64Tool() {
+  const { s } = useScreen();
+  const boxText = useBoxText();
   const [text, setText] = useState('');
   const [mode, setMode] = useState<'encode' | 'decode'>('encode');
   const [urlSafe, setUrlSafe] = useState(false);
   const [padding, setPadding] = useState(true);
   const dec = mode === 'decode' && text ? decodeBase64(text) : null;
   const out = mode === 'encode' ? encodeBase64(text, { urlSafe, padding }) : dec && dec.ok ? dec.text : '';
+  const decError = (m: string): string => {
+    if (m === 'Too many “=” at the end.') return s('base64Error.tooManyPadding');
+    if (m === 'This is not valid Base64. The length is wrong.') return s('base64Error.length');
+    if (m === 'The “=” padding does not match the length.') return s('base64Error.paddingMismatch');
+    if (m === 'This decodes to data that is not text (it may be a file or image).') return s('base64Error.notText');
+    const g = /^This is not valid Base64\. Found “(.*)”\.$/.exec(m);
+    if (g) return s('base64Error.badChar', { found: g[1] });
+    return m;
+  };
   return (
-    <Box label="Base64 encoder and decoder" text={text} setText={setText} out={out} placeholder={mode === 'encode' ? 'Type or paste text to encode…' : 'Paste Base64 to decode…'}
-      note={dec && !dec.ok ? <p className="error">{dec.error}</p> : undefined}
+    <Box label={s('base64.label')} t={boxText} text={text} setText={setText} out={out} placeholder={mode === 'encode' ? s('base64.placeholderEncode') : s('base64.placeholderDecode')}
+      note={dec && !dec.ok ? <p className="error">{decError(dec.error)}</p> : undefined}
       options={<>
-        <fieldset className="checks"><legend>Mode</legend>
-          <label className="check"><input type="radio" name="b64-mode" checked={mode === 'encode'} onChange={() => setMode('encode')} /> Encode</label>
-          <label className="check"><input type="radio" name="b64-mode" checked={mode === 'decode'} onChange={() => setMode('decode')} /> Decode</label>
+        <fieldset className="checks"><legend>{s('mode')}</legend>
+          <label className="check"><input type="radio" name="b64-mode" checked={mode === 'encode'} onChange={() => setMode('encode')} /> {s('encode')}</label>
+          <label className="check"><input type="radio" name="b64-mode" checked={mode === 'decode'} onChange={() => setMode('decode')} /> {s('decode')}</label>
         </fieldset>
-        {mode === 'encode' && <fieldset className="checks"><legend>Options</legend>
-          <Check label="URL-safe (use - and _)" checked={urlSafe} onChange={setUrlSafe} />
-          <Check label="Add = padding" checked={padding} onChange={setPadding} />
+        {mode === 'encode' && <fieldset className="checks"><legend>{s('options')}</legend>
+          <Check label={s('base64.urlSafe')} checked={urlSafe} onChange={setUrlSafe} />
+          <Check label={s('base64.padding')} checked={padding} onChange={setPadding} />
         </fieldset>}
       </>} />
   );
@@ -146,30 +200,32 @@ export function CssMinifier() {
 }
 
 export function UuidGenerator() {
+  const { s } = useScreen();
   const [count, setCount] = useState(5);
   const [uppercase, setUppercase] = useState(false);
   const [hyphens, setHyphens] = useState(true);
   const [ids, setIds] = useState<string[]>([]);
   const n = Math.min(MAX_UUIDS, Math.max(1, Math.floor(count) || 1));
-  const shown = ids.map((u) => { let s = hyphens ? u : u.replace(/-/g, ''); if (uppercase) s = s.toUpperCase(); else s = s.toLowerCase(); return s; });
+  const shown = ids.map((u) => { let v = hyphens ? u : u.replace(/-/g, ''); if (uppercase) v = v.toUpperCase(); else v = v.toLowerCase(); return v; });
   const out = shown.join('\n');
   const { copied, copy } = useCopy(out);
   return (
-    <section className="tool-box" aria-label="UUID generator">
-      <div className="controls"><label className="field"><span>How many (1 to {MAX_UUIDS})</span><input type="number" min={1} max={MAX_UUIDS} value={count} onChange={(e) => setCount(Number(e.target.value))} /></label></div>
-      <fieldset className="checks"><legend>Format</legend>
-        <Check label="Upper case" checked={uppercase} onChange={setUppercase} />
-        <Check label="Hyphens" checked={hyphens} onChange={setHyphens} />
+    <section className="tool-box" aria-label={s('uuid.label')}>
+      <div className="controls"><label className="field"><span>{s('uuid.howMany', { max: MAX_UUIDS })}</span><input type="number" min={1} max={MAX_UUIDS} value={count} onChange={(e) => setCount(Number(e.target.value))} /></label></div>
+      <fieldset className="checks"><legend>{s('uuid.format')}</legend>
+        <Check label={s('uuid.upper')} checked={uppercase} onChange={setUppercase} />
+        <Check label={s('uuid.hyphens')} checked={hyphens} onChange={setHyphens} />
       </fieldset>
-      <div className="actions"><button type="button" className="btn btn-primary" onClick={() => setIds(generateUuids(n, { uppercase: false, hyphens: true }))}>Generate</button></div>
-      <label htmlFor="uuid-out" className="visually-hidden">UUIDs</label>
-      <textarea id="uuid-out" className="wc-text code nowrap" wrap="off" rows={Math.min(14, Math.max(4, shown.length + 1))} readOnly value={out} placeholder="Press Generate." data-testid="dv-out" />
-      <div className="actions"><button type="button" className="btn" onClick={copy} disabled={!out}>{copied ? 'Copied' : 'Copy all'}</button></div>
+      <div className="actions"><button type="button" className="btn btn-primary" onClick={() => setIds(generateUuids(n, { uppercase: false, hyphens: true }))}>{s('generate')}</button></div>
+      <label htmlFor="uuid-out" className="visually-hidden">{s('uuid.output')}</label>
+      <textarea id="uuid-out" className="wc-text code nowrap" wrap="off" rows={Math.min(14, Math.max(4, shown.length + 1))} readOnly value={out} placeholder={s('pressGenerate')} data-testid="dv-out" />
+      <div className="actions"><button type="button" className="btn" onClick={copy} disabled={!out}>{copied ? s('common.copied') : s('uuid.copyAll')}</button></div>
     </section>
   );
 }
 
 export function RandomNumberGenerator() {
+  const { s, locale } = useScreen();
   const [min, setMin] = useState('1');
   const [max, setMax] = useState('100');
   const [count, setCount] = useState('1');
@@ -178,21 +234,31 @@ export function RandomNumberGenerator() {
   const err = validateRandom(Number(min), Number(max), Number(count), unique);
   const out = result.join('\n');
   const { copied, copy } = useCopy(result.join(', '));
+  const errText = (m: string): string => {
+    if (m === 'Enter whole numbers for the smallest and largest value.') return s('random.error.whole');
+    if (m === 'Use numbers between -1,000,000,000 and 1,000,000,000.') return s('random.error.limit');
+    if (m === 'The smallest value must not be larger than the largest value.') return s('random.error.order');
+    let g = /^Ask for between 1 and (\d+) numbers\.$/.exec(m);
+    if (g) return s('random.error.count', { max: g[1] });
+    g = /^There are only (.+) different numbers in that range, so (\d+) unique numbers are not possible\.$/.exec(m);
+    if (g) return s('random.error.unique', { total: g[1], count: g[2] });
+    return m;
+  };
   return (
-    <section className="tool-box" aria-label="Random number generator">
+    <section className="tool-box" aria-label={s('random.label')}>
       <div className="controls">
-        <label className="field"><span>Smallest</span><input type="number" inputMode="numeric" value={min} onChange={(e) => setMin(e.target.value)} /></label>
-        <label className="field"><span>Largest</span><input type="number" inputMode="numeric" value={max} onChange={(e) => setMax(e.target.value)} /></label>
-        <label className="field"><span>How many</span><input type="number" inputMode="numeric" min={1} max={RANDOM_MAX_COUNT} value={count} onChange={(e) => setCount(e.target.value)} /></label>
+        <label className="field"><span>{s('random.smallest')}</span><input type="number" inputMode="numeric" value={min} onChange={(e) => setMin(e.target.value)} /></label>
+        <label className="field"><span>{s('random.largest')}</span><input type="number" inputMode="numeric" value={max} onChange={(e) => setMax(e.target.value)} /></label>
+        <label className="field"><span>{s('random.howMany')}</span><input type="number" inputMode="numeric" min={1} max={RANDOM_MAX_COUNT} value={count} onChange={(e) => setCount(e.target.value)} /></label>
       </div>
-      <fieldset className="checks"><legend>Options</legend><Check label="No repeats" checked={unique} onChange={setUnique} /></fieldset>
-      {err && <p className="error" role="status">{err}</p>}
-      <p className="muted">Whole numbers from {(-RANDOM_LIMIT).toLocaleString('en-US')} to {RANDOM_LIMIT.toLocaleString('en-US')}, up to {RANDOM_MAX_COUNT.toLocaleString('en-US')} at a time.</p>
-      <div className="actions"><button type="button" className="btn btn-primary" disabled={!!err} onClick={() => setResult(randomIntegers(Number(min), Number(max), Number(count), unique))}>Generate</button></div>
-      {result.length === 1 && <p className="big-result" data-testid="rn-big">{result[0].toLocaleString('en-US')}</p>}
-      <label htmlFor="rn-out" className="visually-hidden">Numbers</label>
-      <textarea id="rn-out" className="wc-text" rows={Math.min(12, Math.max(3, result.length + 1))} readOnly value={out} placeholder="Press Generate." data-testid="dv-out" />
-      <div className="actions"><button type="button" className="btn" onClick={copy} disabled={!result.length}>{copied ? 'Copied' : 'Copy (comma separated)'}</button></div>
+      <fieldset className="checks"><legend>{s('options')}</legend><Check label={s('random.noRepeats')} checked={unique} onChange={setUnique} /></fieldset>
+      {err && <p className="error" role="status">{errText(err)}</p>}
+      <p className="muted">{s('random.range', { min: (-RANDOM_LIMIT).toLocaleString(locale), max: RANDOM_LIMIT.toLocaleString(locale), count: RANDOM_MAX_COUNT.toLocaleString(locale) })}</p>
+      <div className="actions"><button type="button" className="btn btn-primary" disabled={!!err} onClick={() => setResult(randomIntegers(Number(min), Number(max), Number(count), unique))}>{s('generate')}</button></div>
+      {result.length === 1 && <p className="big-result" data-testid="rn-big">{result[0].toLocaleString(locale)}</p>}
+      <label htmlFor="rn-out" className="visually-hidden">{s('random.output')}</label>
+      <textarea id="rn-out" className="wc-text" rows={Math.min(12, Math.max(3, result.length + 1))} readOnly value={out} placeholder={s('pressGenerate')} data-testid="dv-out" />
+      <div className="actions"><button type="button" className="btn" onClick={copy} disabled={!result.length}>{copied ? s('common.copied') : s('random.copyComma')}</button></div>
     </section>
   );
 }

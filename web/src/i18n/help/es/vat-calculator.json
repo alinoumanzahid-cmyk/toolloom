@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Elige Añadir IVA o Quitar IVA.",
+    "Introduce el precio y la tasa de IVA.",
+    "Usa un botón de tasa rápida si alguno te sirve.",
+    "Lee los montos neto, IVA y bruto."
+  ],
+  "benefits": [
+    "Funciona en ambos sentidos.",
+    "Cualquier tasa, con botones rápidos.",
+    "Muestra neto, IVA y bruto.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Añade 20% de IVA a 100,00 para obtener 120,00.",
+    "Quita el 20% de IVA a 120,00 para encontrar el precio neto de 100,00."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo quito el IVA de un precio?",
+      "a": "Divide el precio entre 1 más la tasa. Para el 20%, divide entre 1,2. La calculadora lo hace cuando eliges Quitar IVA."
+    },
+    {
+      "q": "¿Qué tasa de IVA debo usar?",
+      "a": "La que se aplique a tu país y a tu producto, que varía y cambia. Los botones rápidos son solo atajos."
+    },
+    {
+      "q": "¿El resultado está redondeado?",
+      "a": "Sí, a dos decimales, como en una factura."
+    },
+    {
+      "q": "¿Puedo usarla para otros impuestos?",
+      "a": "Sí. Sirve para cualquier impuesto en porcentaje, pero hay páginas aparte para el impuesto sobre las ventas y el GST."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

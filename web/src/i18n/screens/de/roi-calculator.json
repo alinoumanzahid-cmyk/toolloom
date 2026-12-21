@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "Der investierte Betrag muss größer als null sein.",
+    "error.finalNegative": "Der Endwert darf nicht negativ sein.",
+    "error.yearsNegative": "Die Anzahl der Jahre darf nicht negativ sein.",
+    "investment.title": "Ihre Investition",
+    "field.invested": "Investierter Betrag",
+    "field.finalValue": "Endwert",
+    "field.years": "Haltedauer in Jahren",
+    "field.optional": "optional",
+    "return.title": "Ihre Rendite",
+    "result.profit": "Nettogewinn",
+    "result.roi": "ROI",
+    "result.annual": "Durchschnitt pro Jahr",
+    "empty": "Geben Sie den investierten Betrag und den Endwert ein."
+  }
+}

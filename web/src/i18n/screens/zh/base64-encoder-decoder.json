@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "你的输入",
+    "result": "结果",
+    "resultPlaceholder": "结果会显示在这里。",
+    "base64.label": "Base64 编码和解码",
+    "base64.placeholderEncode": "输入或粘贴要编码的文字…",
+    "base64.placeholderDecode": "粘贴要解码的 Base64…",
+    "mode": "模式",
+    "encode": "编码",
+    "decode": "解码",
+    "options": "选项",
+    "base64.urlSafe": "URL 安全（使用 - 和 _）",
+    "base64.padding": "添加 = 填充",
+    "base64Error.tooManyPadding": "末尾的“=”太多。",
+    "base64Error.length": "这不是有效的 Base64，长度不对。",
+    "base64Error.paddingMismatch": "“=”填充与长度不匹配。",
+    "base64Error.notText": "解码后不是文字数据（可能是文件或图片）。",
+    "base64Error.badChar": "这不是有效的 Base64，发现了“{found}”。",
+    "common.copy": "复制",
+    "common.copied": "已复制",
+    "common.clear": "清除"
+  }
+}

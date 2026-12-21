@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan foto JPG, PNG, atau WebP.",
+    "Pilih rasio aspek seperti 1:1 untuk foto profil, atau pertahankan bentuk aslinya.",
+    "Seret kotak pada pratinjau, atau pakai penggeser, untuk memilih area. Zoom untuk potongan yang lebih rapat.",
+    "Pilih format file lalu unduh gambar hasil potongan."
+  ],
+  "benefits": [
+    "Rasio siap pakai untuk foto profil, postingan media sosial, banner lebar, dan story.",
+    "Menampilkan ukuran tepat dalam piksel dari gambar akhir.",
+    "Kualitas tetap penuh: pemotongan hanya mengambil sebagian piksel asli tanpa mengubah ukurannya.",
+    "Pribadi: gambar tetap di perangkat Anda dan tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Foto 1200 kali 800 yang dipotong 1:1 menjadi persegi 800 kali 800.",
+    "Pada zoom 50%, potongan 1:1 dari foto itu berukuran 400 kali 400 piksel."
+  ],
+  "faq": [
+    {
+      "q": "Apakah foto saya diunggah?",
+      "a": "Tidak. Gambar dibaca dan dipotong oleh browser Anda. Tidak ada yang dikirim ke server."
+    },
+    {
+      "q": "Apakah pemotongan menurunkan kualitas?",
+      "a": "Pemotongan mempertahankan piksel asli, jadi gambar tetap setajam sebelumnya. Jika Anda menyimpan sebagai JPG atau WebP, file dikompres lagi dengan kualitas tinggi."
+    },
+    {
+      "q": "Rasio aspek mana yang sebaiknya saya pilih?",
+      "a": "Gunakan 1:1 untuk foto profil, 4:3 atau 3:2 untuk foto standar, 16:9 untuk layar lebar dan thumbnail video, dan 9:16 untuk story dan video pendek."
+    },
+    {
+      "q": "Bagaimana cara memotong area yang lebih kecil?",
+      "a": "Naikkan zoom. Pada 100% kotak mencakup bagian foto sebesar yang diizinkan rasio, dan zoom lebih rendah membuatnya lebih kecil."
+    },
+    {
+      "q": "Bisakah saya juga mengubah ukuran gambar?",
+      "a": "Gunakan Pengubah Ukuran Gambar setelah memotong untuk mengubah ukuran dalam piksel."
+    },
+    {
+      "q": "Mengapa jenis file dibatasi?",
+      "a": "JPG, PNG, dan WebP didukung karena semua browser modern bisa membaca dan menulisnya."
+    }
+  ]
+}

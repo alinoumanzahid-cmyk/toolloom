@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Aggiungi il tuo PDF. Il convertitore si carica la prima volta che aggiungi un file.",
+    "Scegli la risoluzione (150 DPI va bene per la maggior parte degli usi) e la qualità JPG.",
+    "Lascia vuoto il campo Pagine per convertirle tutte, oppure scrivi le pagine, ad esempio 1, 3-5.",
+    "Premi Converti in JPG, poi scarica ogni pagina o tutte insieme in un file ZIP."
+  ],
+  "benefits": [
+    "Crea un JPG separato per ogni pagina che scegli.",
+    "Risoluzioni da 72 DPI per gli schermi a 300 DPI per la stampa.",
+    "Mostra ogni pagina mentre viene convertita, con le dimensioni di ogni immagine.",
+    "Privato: il tuo PDF non lascia mai il tuo dispositivo."
+  ],
+  "examples": [
+    "Converti la pagina 1 di una brochure a 150 DPI per condividere un'immagine di anteprima sui social.",
+    "Trasforma una scansione di 12 pagine in 12 file JPG in un unico ZIP a 200 DPI."
+  ],
+  "faq": [
+    {
+      "q": "Quale risoluzione devo scegliere?",
+      "a": "150 DPI è un buon equilibrio per condividere e guardare sugli schermi. Usa 72 o 100 DPI per piccole anteprime e 300 DPI se vuoi stampare. Risoluzioni più alte producono file più grandi e richiedono più tempo."
+    },
+    {
+      "q": "Perché una pagina è più piccola di quanto ho scelto?",
+      "a": "Le pagine molto grandi vengono ridotte a circa 25 milioni di pixel perché il browser non esaurisca la memoria. Il risultato ti avvisa quando succede."
+    },
+    {
+      "q": "Il testo sarà nitido?",
+      "a": "Il testo viene disegnato alla risoluzione che scegli, quindi è nitido alle dimensioni di visualizzazione normali. Diventa pixel, quindi non si può più selezionare né cercare. Usa una risoluzione più alta per i caratteri piccoli."
+    },
+    {
+      "q": "Posso convertire solo alcune pagine?",
+      "a": "Sì. Scrivi le pagine, ad esempio 1, 3-5, e verranno convertite solo quelle."
+    },
+    {
+      "q": "C'è un limite di pagine?",
+      "a": "Puoi convertire fino a 200 pagine alla volta, da un PDF di al massimo 50 MB. Se ne hai di più, converti in più parti."
+    },
+    {
+      "q": "I miei file vengono caricati?",
+      "a": "No. Quando aggiungi un file, nel tuo browser viene scaricato un lettore di PDF e le pagine vengono disegnate lì. Il tuo PDF non viene mai inviato a un server."
+    },
+    {
+      "q": "E i PDF protetti da password?",
+      "a": "Qui non si possono convertire. Rimuovi prima la password nel programma con cui li hai protetti."
+    }
+  ]
+}

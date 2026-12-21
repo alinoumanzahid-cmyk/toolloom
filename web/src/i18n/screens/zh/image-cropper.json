@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "图片裁剪",
+    "message.onlyFirst": "只会使用第一张图片。请一次裁剪一张。",
+    "message.unreadable": "无法读取该图片。",
+    "message.fellBack": "你的浏览器无法保存该格式，已改用 PNG。",
+    "message.saveFailed": "无法保存裁剪结果。",
+    "preview.aria": "预览。拖动可移动裁剪框。",
+    "aspectRatio": "宽高比",
+    "ratio.original": "原始比例",
+    "ratio.square": "1:1 正方形",
+    "ratio.wide": "16:9 宽屏",
+    "ratio.story": "9:16 竖屏",
+    "ratio.portrait": "3:4 竖图",
+    "zoom": "缩放",
+    "zoomPrefix": "缩放：",
+    "horizontal": "水平位置",
+    "vertical": "垂直位置",
+    "saveAs": "保存格式",
+    "format.same": "与原图相同",
+    "croppedSizePrefix": "裁剪后尺寸：",
+    "saving": "正在保存…",
+    "download": "下载裁剪后的图片",
+    "chooseAnother": "选择其他图片"
+  }
+}

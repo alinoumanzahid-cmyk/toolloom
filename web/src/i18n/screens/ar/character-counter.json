@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "عداد الأحرف",
+    "yourText": "نصك",
+    "placeholder": "اكتب نصك أو الصقه هنا…",
+    "limit": "الحد الأقصى",
+    "customLimit": "حد مخصص",
+    "customLimitChars": "حد مخصص (بالأحرف)",
+    "preset.post": "منشور قصير (280)",
+    "preset.sms": "رسالة نصية (160)",
+    "preset.title": "عنوان الميتا (60)",
+    "preset.description": "وصف الميتا (160)",
+    "preset.caption": "تعليق الصورة (2,200)",
+    "limitInvalid": "أدخل عددًا صحيحًا أكبر من الصفر للحد الأقصى.",
+    "overLimit": "تجاوزت الحد بمقدار {n}",
+    "charsLeft": "متبقٍ {n} حرف",
+    "stat.characters": "الأحرف",
+    "stat.charactersNoSpaces": "الأحرف (بدون مسافات)",
+    "stat.letters": "الحروف",
+    "stat.digits": "الأرقام",
+    "stat.spaces": "المسافات",
+    "stat.punctuation": "علامات الترقيم",
+    "stat.lines": "الأسطر"
+  }
+}

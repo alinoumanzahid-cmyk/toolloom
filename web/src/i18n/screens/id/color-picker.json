@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "Pemilih warna dari gambar",
+    "dropTitle": "Seret dan lepas gambar di sini",
+    "dropButton": "Pilih gambar",
+    "dropLabel": "Pilih gambar",
+    "note": "Klik atau ketuk di mana saja pada gambar untuk memilih warna.",
+    "canvasLabel": "Gambar Anda. Klik untuk memilih warna.",
+    "copyFormat": "Salin {format}",
+    "mainColours": "Warna utama pada gambar ini",
+    "useColour": "Gunakan {hex}",
+    "chooseAnother": "Pilih gambar lain",
+    "error.unreadable": "Gambar tidak dapat dibaca.",
+    "error.copyBlocked": "Browser Anda memblokir penyalinan. Pilih teksnya lalu salin secara manual."
+  }
+}

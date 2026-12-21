@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Başlangıç tarihini girin.",
+    "Bitiş tarihini girin. Başlangıçtan önceyse tarihler sizin için değiştirilir.",
+    "Farkı yıl, ay ve gün olarak ve toplamları okuyun.",
+    "İş günlerini tahmin etmek için hafta içi günler rakamını kullanın, ardından resmi tatilleri düşün."
+  ],
+  "benefits": [
+    "Aradaki farkı üç şekilde gösterir: yıl, ay ve gün; toplam gün; hafta ve gün.",
+    "Hızlı iş günü tahminleri için hafta içi günleri (Pazartesi-Cuma) sayar.",
+    "Artık yılları ve ay sonlarını doğru işler, örneğin 31 Ocak artı bir ay.",
+    "Gizli ve anında: kayıt gerekmez ve hiçbir şey tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "15 Ocak 2000’den 15 Aralık 2026’ya 26 yıl, 11 ay ve 0 gündür; bu da 9.831 gün eder.",
+    "4 Mayıs 2026’dan 18 Mayıs 2026’ya 14 gündür, yani tam 2 hafta, 10 hafta içi günle."
+  ],
+  "faq": [
+    {
+      "q": "Yıl, ay ve gün nasıl hesaplanır?",
+      "a": "Hesaplayıcı, sonuç bitiş tarihini geçmediği sürece başlangıç tarihine tam aylar ekler, ardından kalan günleri sayar. Bir ay çok kısaysa tarih o ayın son gününe kayar."
+    },
+    {
+      "q": "Bitiş tarihi sayıma dahil mi?",
+      "a": "Hayır. Sonuç, başlangıç tarihinden bitiş tarihine kadar geçen süredir, bu yüzden 1 Ocak’tan 2 Ocak’a 1 gündür. İki tarihin de sayılmasını istiyorsanız bir gün ekleyin."
+    },
+    {
+      "q": "Hafta içi günler rakamı ne anlama gelir?",
+      "a": "Başlangıç tarihinden bitiş tarihine kadar, bitiş tarihi hariç, Pazartesi ile Cuma günlerinin sayısıdır. Resmi tatilleri bilmez."
+    },
+    {
+      "q": "Tarihlerin sırası neden önemli değil?",
+      "a": "Bitiş tarihi başlangıç tarihinden önceyse hesaplayıcı onları değiştirir ve size söyler, bu yüzden sonuç hiçbir zaman negatif olmaz."
+    },
+    {
+      "q": "Saat dilimlerini kullanır mı?",
+      "a": "Hayır. Düz takvim tarihleriyle çalışır, bu yüzden sonuç nerede olursanız olun aynıdır."
+    },
+    {
+      "q": "Verilerim saklanıyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

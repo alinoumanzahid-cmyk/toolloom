@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Hesap tutarını girin.",
+    "Hızlı düğmelerle (%10, %15, %18, %20, %25) bir bahşiş seçin veya kendi yüzdenizi yazın.",
+    "Hesabı kaç kişinin paylaştığını girin.",
+    "Bahşişi, toplamı ve kişi başı ödemeyi okuyun. Her payı tam tutara yuvarlamak için kutuyu işaretleyin."
+  ],
+  "benefits": [
+    "Hesabı ve bahşişi tek adımda böler.",
+    "Yaygın bahşiş oranları için hızlı düğmeler.",
+    "Herkes düzgün bir tutar ödesin diye isteğe bağlı yukarı yuvarlama.",
+    "Her para biriminde çalışır ve sayılarınızı hiçbir yere göndermez."
+  ],
+  "examples": [
+    "85 tutarında bir hesapta %18 bahşiş 15,30 bahşiş ve 100,30 toplam eder.",
+    "120 tutarında bir hesapta %20 bahşiş, 4 kişi arasında paylaşılırsa kişi başı 36 olur.",
+    "47,50 tutarında bir hesapta %15 bahşiş, yukarı yuvarlanınca 55 ödenir."
+  ],
+  "faq": [
+    {
+      "q": "Ne kadar bahşiş vermeliyim?",
+      "a": "Ülkeye göre değişir. ABD’de restoranlarda %15 ile %20 olağandır, Birleşik Krallık’ta %10 ile %12,5 yaygındır, birçok başka ülkede ise bahşiş küçüktür veya isteğe bağlıdır. Yerel adete bakın."
+    },
+    {
+      "q": "Bahşişi elle nasıl hesaplarım?",
+      "a": "Hesabı bahşiş yüzdesiyle çarpıp 100’e bölün. 85’in %18’i için 85 çarpı 18 bölü 100, yani 15,30 eder."
+    },
+    {
+      "q": "Bahşişi vergi öncesi tutar üzerinden mi, sonrası üzerinden mi vermeliyim?",
+      "a": "Birçok kişi vergi öncesi tutar üzerinden verir, ama toplam üzerinden vermek de yaygındır. Bahşişin dayanmasını istediğiniz tutarı girin."
+    },
+    {
+      "q": "Yukarı yuvarlama ne yapar?",
+      "a": "Her kişinin payını bir sonraki tam tutara yuvarlar. Böylece bahşiş biraz artar ve kimsenin para üstü almasına gerek kalmaz."
+    },
+    {
+      "q": "Hesaplayıcı servis ücretini içeriyor mu?",
+      "a": "Hayır. Hesapta zaten servis ücreti varsa ayrıca bahşiş vermeniz gerekmeyebilir."
+    }
+  ]
+}

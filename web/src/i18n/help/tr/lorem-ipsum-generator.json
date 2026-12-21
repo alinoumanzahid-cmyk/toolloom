@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Paragraf, cümle veya kelimeyi ve kaç tane istediğinizi seçin.",
+    "Klasik başlangıç için “Lorem ipsum” ile başla kutusunu işaretleyin.",
+    "Farklı bir sürüm için Yeni metin’e basın.",
+    "Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Paragraflar, cümleler veya kelimeler.",
+    "İsteğe bağlı klasik ilk cümle.",
+    "Sayfa yüklendikten sonra çevrimdışı çalışır.",
+    "Gizli: hiçbir şey bir yere gönderilmez."
+  ],
+  "examples": [
+    "Bir sayfa düzenini doldurmak için 3 paragraf.",
+    "Bir düğme veya kart açıklaması için 20 kelime."
+  ],
+  "faq": [
+    {
+      "q": "Lorem ipsum nedir?",
+      "a": "Tasarımcıların ve yayıncıların, gerçek kelimeler hazır olmadan önce bir düzenin nasıl göründüğünü göstermek için kullandığı Latince tarzı dolgu metnidir."
+    },
+    {
+      "q": "Gerçek Latince mi?",
+      "a": "Klasik Latincenin karıştırılmış bir bölümüne dayanır, bu yüzden gerçek bir anlamı yoktur."
+    },
+    {
+      "q": "Yeni metin neden farklı bir metin veriyor?",
+      "a": "Her basışta yeni bir rastgele tohum kullanılır, bu yüzden kelimeler ve cümle uzunlukları değişir."
+    },
+    {
+      "q": "Aynı anda ne kadar üretebilirim?",
+      "a": "100 paragrafa, 500 cümleye veya 5.000 kelimeye kadar."
+    },
+    {
+      "q": "Bir sunucuya bir şey gönderiliyor mu?",
+      "a": "Hayır. Metin tarayıcınızda üretilir."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "Генератор случайных чисел",
+    "random.smallest": "Наименьшее",
+    "random.largest": "Наибольшее",
+    "random.howMany": "Сколько чисел",
+    "options": "Параметры",
+    "random.noRepeats": "Без повторов",
+    "random.error.whole": "Введите целые числа для наименьшего и наибольшего значения.",
+    "random.error.limit": "Используйте числа от -1 000 000 000 до 1 000 000 000.",
+    "random.error.order": "Наименьшее значение не должно быть больше наибольшего.",
+    "random.error.count": "Запросите от 1 до {max} чисел.",
+    "random.error.unique": "В этом диапазоне всего {total} разных чисел, поэтому {count} уникальных чисел получить нельзя.",
+    "random.range": "Целые числа от {min} до {max}, до {count} за раз.",
+    "generate": "Создать",
+    "random.output": "Числа",
+    "pressGenerate": "Нажмите «Создать».",
+    "common.copied": "Скопировано",
+    "random.copyComma": "Копировать (через запятую)"
+  }
+}

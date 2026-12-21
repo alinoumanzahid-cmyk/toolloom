@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "Calculadora de promedio (GPA)",
+    "gpa.courseLabel": "Materia {n}",
+    "gpa.courseName": "Nombre de la materia {n}",
+    "gpa.courseGrade": "Nota de la materia {n}",
+    "gpa.courseRemove": "Quitar la materia {n}",
+    "gpa.grade": "Nota",
+    "gpa.credits": "Créditos",
+    "gpa.addCourse": "Añadir una materia",
+    "gpa.addExisting": "Sumar a un promedio que ya tienes",
+    "gpa.currentGpa": "Promedio actual",
+    "gpa.creditsSoFar": "Créditos hasta ahora",
+    "gpa.resultSem": "Promedio de estas materias",
+    "gpa.resultCredits": "Créditos contados",
+    "gpa.resultOverall": "Nuevo promedio general",
+    "gpa.scaleNote": "Usa la escala 4.0 habitual de EE. UU. (A = 4.0, A- = 3.7, B+ = 3.3, etc.). Tu escuela puede usar otra escala.",
+    "final.title": "Calculadora de nota del examen final",
+    "final.current": "Nota actual (%)",
+    "final.target": "Nota que quieres (%)",
+    "final.weight": "El examen final vale (%)",
+    "final.enterAll": "Introduce los tres números. El peso del examen debe ser mayor que 0 y como máximo 100.",
+    "final.outOfReach": "Necesitarías {need} en el examen final. Eso supera el 100%, así que esta nota no es alcanzable salvo que ofrezcan puntos extra.",
+    "final.enough": "Ya tienes suficiente. Incluso con {zero} en el examen final te mantienes en tu objetivo o por encima.",
+    "final.need": "Necesitas {need} en el examen final."
+  }
+}

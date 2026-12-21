@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "تصویر کراپ کرنے والا",
+    "message.onlyFirst": "صرف پہلی تصویر استعمال ہوگی۔ ایک وقت میں ایک تصویر کراپ کریں۔",
+    "message.unreadable": "تصویر پڑھی نہیں جا سکی۔",
+    "message.fellBack": "آپ کا براؤزر یہ فارمیٹ محفوظ نہیں کر سکتا، اس لیے PNG استعمال ہوا۔",
+    "message.saveFailed": "کراپ محفوظ نہیں ہو سکا۔",
+    "preview.aria": "پیش منظر۔ کراپ باکس کو کھینچ کر حرکت دیں۔",
+    "aspectRatio": "تناسب",
+    "ratio.original": "اصل شکل",
+    "ratio.square": "1:1 چوکور",
+    "ratio.wide": "16:9 چوڑی",
+    "ratio.story": "9:16 اسٹوری",
+    "ratio.portrait": "3:4 پورٹریٹ",
+    "zoom": "زوم",
+    "zoomPrefix": "زوم: ",
+    "horizontal": "افقی پوزیشن",
+    "vertical": "عمودی پوزیشن",
+    "saveAs": "اس طرح محفوظ کریں",
+    "format.same": "اصل جیسا",
+    "croppedSizePrefix": "کراپ شدہ سائز: ",
+    "saving": "محفوظ ہو رہا ہے…",
+    "download": "کراپ شدہ تصویر ڈاؤن لوڈ کریں",
+    "chooseAnother": "دوسری تصویر منتخب کریں"
+  }
+}

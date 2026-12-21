@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "입력",
+    "result": "결과",
+    "resultPlaceholder": "결과가 여기에 표시됩니다.",
+    "base64.label": "Base64 인코더/디코더",
+    "base64.placeholderEncode": "인코딩할 텍스트를 입력하거나 붙여넣으세요…",
+    "base64.placeholderDecode": "디코딩할 Base64를 붙여넣으세요…",
+    "mode": "모드",
+    "encode": "인코딩",
+    "decode": "디코딩",
+    "options": "옵션",
+    "base64.urlSafe": "URL 안전 형식 (- 와 _ 사용)",
+    "base64.padding": "= 패딩 추가",
+    "base64Error.tooManyPadding": "끝에 “=”가 너무 많습니다.",
+    "base64Error.length": "올바른 Base64가 아닙니다. 길이가 맞지 않습니다.",
+    "base64Error.paddingMismatch": "“=” 패딩이 길이와 맞지 않습니다.",
+    "base64Error.notText": "디코딩 결과가 텍스트가 아닌 데이터입니다(파일이나 이미지일 수 있습니다).",
+    "base64Error.badChar": "올바른 Base64가 아닙니다. “{found}”이(가) 있습니다.",
+    "common.copy": "복사",
+    "common.copied": "복사됨",
+    "common.clear": "지우기"
+  }
+}

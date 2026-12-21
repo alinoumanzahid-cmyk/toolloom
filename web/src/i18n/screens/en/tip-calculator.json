@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "The bill cannot be negative.",
+    "error.tipRange": "The tip must be between 0% and 100%.",
+    "error.people": "The number of people must be a whole number from 1 to 100.",
+    "billAndTip": "Bill and tip",
+    "billAmount": "Bill amount",
+    "tipPercent": "Tip (%)",
+    "numberOfPeople": "Number of people",
+    "presets": "Tip presets",
+    "percentValue": "{n}%",
+    "roundUp": "Round each person's share up to a whole amount",
+    "result": "Result",
+    "tip": "Tip",
+    "total": "Total",
+    "eachPays": "Each person pays",
+    "tipPerPerson": "Tip per person",
+    "empty": "Enter the bill, the tip and the number of people."
+  }
+}

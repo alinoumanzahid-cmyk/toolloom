@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Introduce el precio de la vivienda y tu entrada como un monto.",
+    "Introduce la tasa de interés anual y el plazo del préstamo en años, por ejemplo 30.",
+    "Si quieres, añade el impuesto a la propiedad y el seguro de la vivienda de un año, y la cuota mensual de comunidad (HOA).",
+    "Lee la cuota mensual total, el monto del préstamo y el interés total. Abre el saldo año por año para ver qué tan rápido baja la deuda."
+  ],
+  "benefits": [
+    "Muestra el costo mensual completo, no solo el pago del préstamo.",
+    "Empieza con un ejemplo que puedes cambiar, para que veas cómo funciona al instante.",
+    "Muestra cuánto interés pagas durante todo el préstamo.",
+    "Funciona con cualquier moneda. Nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "Una vivienda de 400.000 con 80.000 de entrada, una tasa del 6,5% y un plazo de 30 años tiene un préstamo de 320.000 y una cuota de 2.022,62 al mes.",
+    "Añadir 4.800 al año de impuesto a la propiedad y 1.500 de seguro suma 400 y 125 al mes, así que el total es 2.547,62.",
+    "Una vivienda de 300.000 con 20% de entrada, 5% y 15 años paga 1.897,90 al mes, pero cuesta mucho menos interés que el mismo préstamo a 30 años."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula la cuota de una hipoteca?",
+      "a": "La cuota usa la fórmula estándar de pagos mensuales iguales: el monto del préstamo por la tasa mensual, dividido entre uno menos uno más la tasa mensual elevado a menos el número de meses. Después se suman el impuesto, el seguro y la cuota de comunidad."
+    },
+    {
+      "q": "¿Incluye el PMI?",
+      "a": "No. El seguro hipotecario privado (PMI) suele exigirse en EE. UU. cuando tu entrada es menor al 20%. Pregunta el monto a tu prestamista y súmalo al resultado."
+    },
+    {
+      "q": "¿Por qué gran parte de mis primeras cuotas son intereses?",
+      "a": "El interés se cobra sobre el saldo pendiente, que es mayor al principio. Con el tiempo el saldo baja y una parte mayor de cada cuota va al préstamo en sí. La tabla año por año lo muestra."
+    },
+    {
+      "q": "¿Qué pasa si doy una entrada mayor?",
+      "a": "El préstamo es menor, así que bajan la cuota y el interés total. Prueba a subir la entrada y mira cómo cambia el resultado."
+    },
+    {
+      "q": "¿El resultado es una oferta de un prestamista?",
+      "a": "No. Es una estimación para planificar. Tu prestamista fija la tasa, las comisiones y el seguro reales."
+    }
+  ]
+}

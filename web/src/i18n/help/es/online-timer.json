@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Escribe las horas, minutos y segundos, o pulsa un tiempo rápido como 5 min o 25 min.",
+    "Pulsa Iniciar. El tiempo baja en cuenta regresiva y también se muestra en el título de la pestaña del navegador.",
+    "Usa Pausar y Reanudar si te interrumpen, o Restablecer para detenerlo.",
+    "Cuando llegue a cero oirás un pitido corto y verás ¡Se acabó el tiempo!"
+  ],
+  "benefits": [
+    "Tiempos rápidos para los tiempos más comunes, incluidos 25 minutos para sesiones de concentración.",
+    "Muestra el tiempo restante en el título de la pestaña para que puedas trabajar en otra pestaña.",
+    "Se mantiene preciso porque usa el reloj, no el conteo de ciclos.",
+    "Gratis, sin registro y sin instalar ninguna aplicación."
+  ],
+  "examples": [
+    "Un temporizador de 5 minutos para hervir huevos cuenta de 05:00 a 00:00.",
+    "Un temporizador de 25 minutos sirve para una sesión de concentración, seguida de un descanso de 5 minutos.",
+    "1 hora 30 minutos se muestra como 01:30:00 y baja segundo a segundo."
+  ],
+  "faq": [
+    {
+      "q": "¿El temporizador sigue funcionando si cambio de pestaña?",
+      "a": "Sí. Mide el tiempo con el reloj, así que termina a tiempo aunque la pestaña esté en segundo plano. Los navegadores pueden retrasar un poco el pitido en una pestaña oculta, y el título de la pestaña sigue actualizándose."
+    },
+    {
+      "q": "¿Oiré la alarma?",
+      "a": "Suena un pitido corto cuando se acaba el tiempo, así que activa el sonido de tu dispositivo. Algunos navegadores necesitan que hayas interactuado antes con la página, lo cual haces al pulsar Iniciar."
+    },
+    {
+      "q": "¿Cuál es el tiempo máximo que puedo fijar?",
+      "a": "Hasta 99 horas."
+    },
+    {
+      "q": "¿Sigue funcionando si cierro la pestaña?",
+      "a": "No. Mantén la pestaña abierta hasta que termine el tiempo."
+    }
+  ]
+}

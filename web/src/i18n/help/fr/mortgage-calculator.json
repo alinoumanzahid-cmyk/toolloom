@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Saisissez le prix du bien et votre apport en montant.",
+    "Saisissez le taux d'intérêt annuel et la durée du prêt en années, par exemple 30.",
+    "Ajoutez si vous le souhaitez la taxe foncière et l'assurance habitation annuelles, ainsi que les éventuelles charges de copropriété mensuelles.",
+    "Lisez la mensualité totale, le montant du prêt et le total des intérêts. Ouvrez le solde année par année pour voir à quelle vitesse le prêt diminue."
+  ],
+  "benefits": [
+    "Affiche le coût mensuel complet, pas seulement le remboursement du prêt.",
+    "Démarre avec un exemple que vous pouvez modifier, pour comprendre tout de suite comment ça marche.",
+    "Montre combien d'intérêts vous payez sur toute la durée du prêt.",
+    "Fonctionne dans n'importe quelle devise. Rien de ce que vous saisissez ne quitte votre navigateur."
+  ],
+  "examples": [
+    "Un bien de 400 000 avec 80 000 d'apport, un taux de 6,5 % et une durée de 30 ans correspond à un prêt de 320 000 et à un remboursement de 2 022,62 par mois.",
+    "Ajouter 4 800 par an de taxe foncière et 1 500 d'assurance ajoute 400 et 125 par mois, soit un total de 2 547,62.",
+    "Un bien de 300 000 avec 20 % d'apport, 5 % et 15 ans se rembourse 1 897,90 par mois, mais coûte bien moins d'intérêts que le même prêt sur 30 ans."
+  ],
+  "faq": [
+    {
+      "q": "Comment calcule-t-on une mensualité de prêt immobilier ?",
+      "a": "Le remboursement utilise la formule standard des mensualités constantes : le montant du prêt multiplié par le taux mensuel, divisé par un moins (un plus le taux mensuel) élevé à la puissance moins le nombre de mois. La taxe, l'assurance et les charges de copropriété sont ensuite ajoutées."
+    },
+    {
+      "q": "L'assurance de prêt (PMI) est-elle incluse ?",
+      "a": "Non. L'assurance de prêt immobilier privée est généralement exigée aux États-Unis quand l'apport est inférieur à 20 %. Demandez le montant à votre prêteur et ajoutez-le au résultat."
+    },
+    {
+      "q": "Pourquoi une si grande part de mes premières mensualités part-elle en intérêts ?",
+      "a": "Les intérêts sont calculés sur le capital restant dû, qui est le plus élevé au début. Avec le temps, le solde baisse, et une part plus grande de chaque mensualité sert à rembourser le prêt lui-même. Le tableau année par année le montre."
+    },
+    {
+      "q": "Que se passe-t-il si je verse un apport plus important ?",
+      "a": "Le prêt est plus petit, donc la mensualité et le total des intérêts baissent. Essayez d'augmenter l'apport et regardez le résultat changer."
+    },
+    {
+      "q": "Le résultat est-il une offre de prêt ?",
+      "a": "Non. C'est une estimation pour préparer votre projet. Votre prêteur fixe le taux, les frais et l'assurance réels."
+    }
+  ]
+}

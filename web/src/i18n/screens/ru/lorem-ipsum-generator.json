@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Генератор Lorem ipsum",
+    "amount": "Количество",
+    "type": "Тип",
+    "unit.paragraphs": "Абзацы",
+    "unit.sentences": "Предложения",
+    "unit.words": "Слова",
+    "options": "Параметры",
+    "start": "Начинать с «Lorem ipsum dolor sit amet»",
+    "upTo.paragraphs": "До {max} абзацев.",
+    "upTo.sentences": "До {max} предложений.",
+    "upTo.words": "До {max} слов.",
+    "generated": "Созданный текст",
+    "newText": "Новый текст"
+  }
+}

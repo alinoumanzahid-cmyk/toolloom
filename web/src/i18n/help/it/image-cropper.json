@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi una foto JPG, PNG o WebP.",
+    "Scegli le proporzioni, ad esempio 1:1 per una foto profilo, oppure mantieni la forma originale.",
+    "Trascina il riquadro sull'anteprima, o usa i cursori, per scegliere l'area. Ingrandisci per un ritaglio più stretto.",
+    "Scegli il formato del file e scarica l'immagine ritagliata."
+  ],
+  "benefits": [
+    "Proporzioni già pronte per foto profilo, post social, banner larghi e storie.",
+    "Mostra le dimensioni esatte in pixel dell'immagine finale.",
+    "Mantiene la qualità piena: il ritaglio taglia una parte dei pixel originali senza ridimensionarli.",
+    "Privato: l'immagine resta sul tuo dispositivo e nulla viene caricato."
+  ],
+  "examples": [
+    "Una foto di 1200 per 800 ritagliata in 1:1 dà un quadrato di 800 per 800.",
+    "Con zoom al 50%, un ritaglio 1:1 di quella foto è di 400 per 400 pixel."
+  ],
+  "faq": [
+    {
+      "q": "La mia foto viene caricata?",
+      "a": "No. L'immagine viene letta e ritagliata dal tuo browser. Nulla viene inviato a un server."
+    },
+    {
+      "q": "Ritagliare riduce la qualità?",
+      "a": "Il ritaglio mantiene i pixel originali, quindi l'immagine è nitida come prima. Se salvi in JPG o WebP, il file viene compresso di nuovo ad alta qualità."
+    },
+    {
+      "q": "Quali proporzioni devo scegliere?",
+      "a": "Usa 1:1 per le foto profilo, 4:3 o 3:2 per le foto standard, 16:9 per il widescreen e le miniature dei video, e 9:16 per storie e video brevi."
+    },
+    {
+      "q": "Come ritaglio un'area più piccola?",
+      "a": "Aumenta lo zoom. Al 100% il riquadro copre della foto quanto le proporzioni permettono, e uno zoom più basso lo rimpicciolisce."
+    },
+    {
+      "q": "Posso anche ridimensionare l'immagine?",
+      "a": "Dopo il ritaglio usa il Ridimensionatore di immagini per cambiare le dimensioni in pixel."
+    },
+    {
+      "q": "Perché i tipi di file sono limitati?",
+      "a": "Sono supportati JPG, PNG e WebP perché ogni browser moderno può leggerli e scriverli."
+    }
+  ]
+}

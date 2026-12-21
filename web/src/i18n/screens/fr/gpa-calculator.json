@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "Calculateur de moyenne (GPA)",
+    "gpa.courseLabel": "Matière {n}",
+    "gpa.courseName": "Nom de la matière {n}",
+    "gpa.courseGrade": "Note de la matière {n}",
+    "gpa.courseRemove": "Supprimer la matière {n}",
+    "gpa.grade": "Note",
+    "gpa.credits": "Crédits",
+    "gpa.addCourse": "Ajouter une matière",
+    "gpa.addExisting": "Ajouter à un GPA existant",
+    "gpa.currentGpa": "GPA actuel",
+    "gpa.creditsSoFar": "Crédits obtenus jusqu'ici",
+    "gpa.resultSem": "GPA de ces matières",
+    "gpa.resultCredits": "Crédits comptés",
+    "gpa.resultOverall": "Nouveau GPA global",
+    "gpa.scaleNote": "Utilise l'échelle américaine courante sur 4,0 (A = 4,0, A- = 3,7, B+ = 3,3, etc.). Votre établissement peut utiliser une autre échelle.",
+    "final.title": "Calculateur de note à l'examen final",
+    "final.current": "Note actuelle (%)",
+    "final.target": "Note souhaitée (%)",
+    "final.weight": "Poids de l'examen final (%)",
+    "final.enterAll": "Saisissez les trois nombres. Le poids de l'examen doit être supérieur à 0 et au plus 100.",
+    "final.outOfReach": "Il vous faudrait {need} à l'examen final. C'est plus de 100 %, donc cette note est hors de portée, sauf points bonus.",
+    "final.enough": "Vous en avez déjà assez. Même avec {zero} à l'examen final, vous restez au niveau de votre objectif ou au-dessus.",
+    "final.need": "Il vous faut {need} à l'examen final."
+  }
+}

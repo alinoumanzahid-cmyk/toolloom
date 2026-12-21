@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Aggiungi una o più immagini.",
+    "Usa i pulsanti per ruotare a sinistra, a destra, di 180 gradi o per riflettere.",
+    "Controlla le nuove dimensioni mostrate per ogni immagine.",
+    "Scarica il risultato, oppure tutto insieme in un file ZIP."
+  ],
+  "benefits": [
+    "Raddrizza in pochi secondi le foto girate di lato.",
+    "Ruota e rifletti insieme, e lavora su molte immagini in una volta.",
+    "Salva nello stesso formato dell'originale, a dimensione piena.",
+    "Privato: le tue immagini non lasciano mai il tuo dispositivo."
+  ],
+  "examples": [
+    "Ruota a destra di 90 gradi una foto del telefono di 4000 per 3000 girata di lato e ottieni 3000 per 4000.",
+    "Rifletti orizzontalmente un selfie per ottenere l'effetto specchio."
+  ],
+  "faq": [
+    {
+      "q": "Ruotare abbassa la qualità?",
+      "a": "Il PNG resta identico. JPG e WebP vengono salvati di nuovo al 92% di qualità, quindi c'è una variazione piccolissima che in pratica non si vede."
+    },
+    {
+      "q": "Posso ruotare di un angolo qualsiasi?",
+      "a": "Questo strumento ruota per quarti di giro (90, 180 e 270 gradi) e riflette, così ogni immagine resta nitida e a dimensione piena."
+    },
+    {
+      "q": "Che differenza c'è tra ruotare e riflettere?",
+      "a": "Ruotare gira l'immagine come la lancetta di un orologio. Riflettere la specchia, da sinistra a destra o dall'alto in basso."
+    },
+    {
+      "q": "Le foto del mio telefono si vedranno dritte?",
+      "a": "Sì. L'orientamento delle foto memorizzato dai telefoni viene applicato quando l'immagine si apre, poi la tua rotazione viene aggiunta sopra."
+    },
+    {
+      "q": "Le mie immagini vengono caricate?",
+      "a": "No. Vengono modificate nel tuo browser e non vengono mai inviate a un server."
+    }
+  ]
+}

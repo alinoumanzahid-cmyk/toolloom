@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "قص الصور",
+    "message.onlyFirst": "تُستخدم الصورة الأولى فقط. قصّ صورة واحدة في كل مرة.",
+    "message.unreadable": "تعذرت قراءة الصورة.",
+    "message.fellBack": "لا يستطيع متصفحك حفظ هذه الصيغة، لذلك تم استخدام PNG.",
+    "message.saveFailed": "تعذر حفظ الصورة المقصوصة.",
+    "preview.aria": "معاينة. اسحب لتحريك مربع القص.",
+    "aspectRatio": "نسبة العرض إلى الارتفاع",
+    "ratio.original": "الشكل الأصلي",
+    "ratio.square": "مربع 1:1",
+    "ratio.wide": "عريض 16:9",
+    "ratio.story": "ستوري 9:16",
+    "ratio.portrait": "طولي 3:4",
+    "zoom": "التكبير",
+    "zoomPrefix": "التكبير: ",
+    "horizontal": "الموضع الأفقي",
+    "vertical": "الموضع الرأسي",
+    "saveAs": "حفظ بصيغة",
+    "format.same": "مثل الأصل",
+    "croppedSizePrefix": "حجم الصورة المقصوصة: ",
+    "saving": "جارٍ الحفظ…",
+    "download": "تنزيل الصورة المقصوصة",
+    "chooseAnother": "اختيار صورة أخرى"
+  }
+}

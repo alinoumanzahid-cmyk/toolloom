@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Introduce el monto de la cuenta.",
+    "Elige una propina con los botones rápidos (10%, 15%, 18%, 20%, 25%) o escribe tu propio porcentaje.",
+    "Introduce cuántas personas dividen la cuenta.",
+    "Lee la propina, el total y lo que paga cada persona. Marca la casilla para redondear hacia arriba la parte de cada uno a un monto entero."
+  ],
+  "benefits": [
+    "Divide la cuenta y la propina en un solo paso.",
+    "Botones rápidos con los porcentajes de propina más comunes.",
+    "Redondeo opcional para que todos paguen un monto redondo.",
+    "Funciona con cualquier moneda y nunca envía tus números a ningún sitio."
+  ],
+  "examples": [
+    "Una cuenta de 85 con una propina del 18% da una propina de 15,30 y un total de 100,30.",
+    "Una cuenta de 120 con una propina del 20% entre 4 personas son 36 por persona.",
+    "Una cuenta de 47,50 con una propina del 15%, redondeada hacia arriba, son 55 por pagar."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánta propina debo dejar?",
+      "a": "Depende del país. En EE. UU. lo habitual en restaurantes es entre 15% y 20%, en el Reino Unido es común entre 10% y 12,5%, y en muchos otros países la propina es pequeña u opcional. Consulta la costumbre local."
+    },
+    {
+      "q": "¿Cómo calculo una propina a mano?",
+      "a": "Multiplica la cuenta por el porcentaje de propina y divide entre 100. Para el 18% de 85, es 85 por 18 entre 100, que da 15,30."
+    },
+    {
+      "q": "¿Debo dejar propina sobre el monto antes o después de impuestos?",
+      "a": "Mucha gente deja propina sobre el monto antes de impuestos, pero también es común hacerlo sobre el total. Introduce el monto sobre el que quieras calcular la propina."
+    },
+    {
+      "q": "¿Qué hace el redondeo hacia arriba?",
+      "a": "Redondea la parte de cada persona al siguiente monto entero, así que la propina sube un poco y nadie necesita cambio."
+    },
+    {
+      "q": "¿La calculadora incluye el cargo por servicio?",
+      "a": "No. Si la cuenta ya trae un cargo por servicio, quizá no necesites dejar propina además."
+    }
+  ]
+}

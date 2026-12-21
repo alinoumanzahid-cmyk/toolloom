@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "مولّد UUID",
+    "uuid.howMany": "العدد (من 1 إلى {max})",
+    "uuid.format": "الصيغة",
+    "uuid.upper": "أحرف كبيرة",
+    "uuid.hyphens": "الواصلات",
+    "generate": "إنشاء",
+    "uuid.output": "قيم UUID",
+    "pressGenerate": "اضغط إنشاء.",
+    "common.copied": "تم النسخ",
+    "uuid.copyAll": "نسخ الكل"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "Notendurchschnitt (GPA) berechnen",
+    "gpa.courseLabel": "Kurs {n}",
+    "gpa.courseName": "Name von Kurs {n}",
+    "gpa.courseGrade": "Note von Kurs {n}",
+    "gpa.courseRemove": "Kurs {n} entfernen",
+    "gpa.grade": "Note",
+    "gpa.credits": "Credits",
+    "gpa.addCourse": "Kurs hinzufügen",
+    "gpa.addExisting": "Zu einem bestehenden GPA hinzurechnen",
+    "gpa.currentGpa": "Aktueller GPA",
+    "gpa.creditsSoFar": "Bisherige Credits",
+    "gpa.resultSem": "GPA für diese Kurse",
+    "gpa.resultCredits": "Angerechnete Credits",
+    "gpa.resultOverall": "Neuer Gesamt-GPA",
+    "gpa.scaleNote": "Verwendet die gängige US-Skala bis 4,0 (A = 4,0, A- = 3,7, B+ = 3,3 usw.). Ihre Schule nutzt möglicherweise eine andere Skala.",
+    "final.title": "Rechner für die Abschlussprüfung",
+    "final.current": "Aktuelle Note (%)",
+    "final.target": "Gewünschte Note (%)",
+    "final.weight": "Gewicht der Abschlussprüfung (%)",
+    "final.enterAll": "Geben Sie alle drei Zahlen ein. Das Gewicht der Prüfung muss über 0 und höchstens 100 liegen.",
+    "final.outOfReach": "Sie bräuchten {need} in der Abschlussprüfung. Das liegt über 100 %, daher ist diese Note nur mit Zusatzpunkten erreichbar.",
+    "final.enough": "Sie haben bereits genug Punkte. Selbst mit {zero} in der Abschlussprüfung erreichen oder übertreffen Sie Ihr Ziel.",
+    "final.need": "Sie brauchen {need} in der Abschlussprüfung."
+  }
+}

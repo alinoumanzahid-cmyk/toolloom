@@ -1,0 +1,3 @@
+{"strings":{
+"sectionLabel":"Seletor de cores de imagem","dropTitle":"Arraste e solte uma imagem aqui","dropButton":"Escolher uma imagem","dropLabel":"Escolher uma imagem","note":"Clique ou toque em qualquer ponto da imagem para escolher uma cor.","canvasLabel":"Sua imagem. Clique para escolher uma cor.",
+"copyFormat":"Copiar {format}","mainColours":"Cores principais desta imagem","useColour":"Usar {hex}","chooseAnother":"Escolher outra imagem","error.unreadable":"Não foi possível ler a imagem.","error.copyBlocked":"Seu navegador bloqueou a cópia. Selecione o texto e copie manualmente."}}

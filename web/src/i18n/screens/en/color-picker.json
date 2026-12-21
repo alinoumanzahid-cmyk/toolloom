@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "Image color picker",
+    "dropTitle": "Drag and drop an image here",
+    "dropButton": "Choose an image",
+    "dropLabel": "Choose an image",
+    "note": "Click or tap anywhere on the image to pick a colour.",
+    "canvasLabel": "Your image. Click to pick a colour.",
+    "copyFormat": "Copy {format}",
+    "mainColours": "Main colours in this image",
+    "useColour": "Use {hex}",
+    "chooseAnother": "Choose another image",
+    "error.unreadable": "The image could not be read.",
+    "error.copyBlocked": "Your browser blocked copying. Select the text and copy it by hand."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "字数统计",
+    "yourText": "你的文字",
+    "placeholder": "在此输入或粘贴文字…",
+    "limit": "字数上限",
+    "customLimit": "自定义上限",
+    "customLimitChars": "自定义上限（字符数）",
+    "preset.post": "短帖子（280）",
+    "preset.sms": "短信（160）",
+    "preset.title": "网页标题（60）",
+    "preset.description": "网页描述（160）",
+    "preset.caption": "照片说明（2,200）",
+    "limitInvalid": "请输入大于零的整数作为上限。",
+    "overLimit": "超出上限 {n} 个",
+    "charsLeft": "还剩 {n} 个字符",
+    "stat.characters": "字符数",
+    "stat.charactersNoSpaces": "字符数（不含空格）",
+    "stat.letters": "字母",
+    "stat.digits": "数字",
+    "stat.spaces": "空格",
+    "stat.punctuation": "标点",
+    "stat.lines": "行数"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Lorem ipsum 生成器",
+    "amount": "数量",
+    "type": "类型",
+    "unit.paragraphs": "段落",
+    "unit.sentences": "句子",
+    "unit.words": "单词",
+    "options": "选项",
+    "start": "以“Lorem ipsum dolor sit amet”开头",
+    "upTo.paragraphs": "最多 {max} 段。",
+    "upTo.sentences": "最多 {max} 句。",
+    "upTo.words": "最多 {max} 个单词。",
+    "generated": "生成的文字",
+    "newText": "换一段"
+  }
+}

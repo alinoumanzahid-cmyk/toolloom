@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Satış vergisi ekle veya Satış vergisini çıkar seçeneğini seçin.",
+    "Fiyatı ve satış vergisi oranınızı girin.",
+    "Uygun bir hızlı oran düğmesi varsa onu kullanın.",
+    "Fiyatı, vergiyi ve toplamı okuyun."
+  ],
+  "benefits": [
+    "Her iki yönde de çalışır.",
+    "Eyalet ve yerel birleşik oranınızı kullanın.",
+    "Fiyatı, vergiyi ve toplamı gösterir.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "19,99 tutarındaki bir ürüne toplamı görmek için %8,25 ekleyin.",
+    "Bir fiş toplamından vergi öncesi fiyatı bulun."
+  ],
+  "faq": [
+    {
+      "q": "Hangi oranı girmeliyim?",
+      "a": "Birleşik oranınızı: varsa eyalet artı ilçe ve şehir. Yere ve ürüne göre değişir, bu yüzden yerel oranınızı kontrol edin."
+    },
+    {
+      "q": "Bir toplamdan satış vergisini nasıl çıkarırım?",
+      "a": "Toplamı 1 artı orana bölün. Satış vergisini çıkar’ı seçtiğinizde hesaplayıcı bunu yapar."
+    },
+    {
+      "q": "Birden fazla ürünü destekler mi?",
+      "a": "Ürünlerin toplam fiyatını girin. Vergi bu toplam üzerinden hesaplanır."
+    },
+    {
+      "q": "Sonuç yuvarlanıyor mu?",
+      "a": "Evet, iki ondalık basamağa."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

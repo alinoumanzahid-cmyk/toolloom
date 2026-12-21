@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pega tu JSON en el cuadro.",
+    "Elige 2 espacios, 4 espacios, tabulación o Minificar.",
+    "Marca Ordenar claves de la A a la Z si quieres las claves en orden.",
+    "Pulsa Copiar."
+  ],
+  "benefits": [
+    "Sangrías legibles o una versión minificada de una sola línea.",
+    "Los números grandes conservan todos sus dígitos.",
+    "Los mensajes de error muestran la línea y la columna.",
+    "Privado: tus datos nunca salen de tu navegador."
+  ],
+  "examples": [
+    "Convierte la respuesta de una API de una sola línea en JSON legible y con sangría.",
+    "Minifica un archivo de configuración antes de pegarlo en una solicitud."
+  ],
+  "faq": [
+    {
+      "q": "¿Cambia mis números?",
+      "a": "No. Los números y las cadenas se copian exactamente como los escribiste, así que un ID largo como 12345678901234567890 no se redondea, como hacen muchos formateadores."
+    },
+    {
+      "q": "¿Qué hace Ordenar claves?",
+      "a": "Pone las claves de cada objeto en orden de la A a la Z. Las listas (arrays) mantienen su orden."
+    },
+    {
+      "q": "¿Qué pasa si mi JSON no es válido?",
+      "a": "Verás un mensaje con la línea y la columna. Las causas comunes son una coma al final, comillas simples o unas comillas que faltan."
+    },
+    {
+      "q": "¿Acepta comentarios o comas al final?",
+      "a": "No. Sigue el estándar JSON de forma estricta, que no los permite."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

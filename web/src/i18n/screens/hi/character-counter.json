@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "अक्षर गिनने वाला टूल",
+    "yourText": "आपका टेक्स्ट",
+    "placeholder": "अपना टेक्स्ट यहाँ लिखें या पेस्ट करें…",
+    "limit": "सीमा",
+    "customLimit": "अपनी सीमा",
+    "customLimitChars": "अपनी सीमा (अक्षर)",
+    "preset.post": "छोटी पोस्ट (280)",
+    "preset.sms": "टेक्स्ट मैसेज (160)",
+    "preset.title": "मेटा टाइटल (60)",
+    "preset.description": "मेटा डिस्क्रिप्शन (160)",
+    "preset.caption": "फ़ोटो कैप्शन (2,200)",
+    "limitInvalid": "सीमा के लिए शून्य से बड़ी पूर्ण संख्या डालें।",
+    "overLimit": "सीमा से {n} ज़्यादा",
+    "charsLeft": "{n} अक्षर बाकी",
+    "stat.characters": "अक्षर",
+    "stat.charactersNoSpaces": "अक्षर (स्पेस के बिना)",
+    "stat.letters": "वर्ण",
+    "stat.digits": "अंक",
+    "stat.spaces": "स्पेस",
+    "stat.punctuation": "विराम चिह्न",
+    "stat.lines": "पंक्तियाँ"
+  }
+}

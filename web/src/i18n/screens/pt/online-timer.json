@@ -1,0 +1,4 @@
+{"strings":{
+"aria.timer":"Timer online","hours":"Horas","minutes":"Minutos","seconds":"Segundos","aria.quickTimes":"Tempos rápidos","preset.1min":"1 min","preset.5min":"5 min","preset.10min":"10 min","preset.25min":"25 min","preset.1hour":"1 hora",
+"error.empty":"Digite um tempo maior que zero, de até 99 horas.","done":"O tempo acabou!","start":"Iniciar","pause":"Pausar","resume":"Continuar","setNew":"Definir novo tempo",
+"note":"Mantenha esta aba aberta. Ele toca um bipe curto quando o tempo acaba, então ligue o som. Os navegadores podem deixar uma aba em segundo plano mais lenta, mas o timer termina na hora certa."}}

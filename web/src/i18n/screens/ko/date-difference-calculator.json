@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "chooseDates": "두 날짜 선택",
+    "startDate": "시작일",
+    "endDate": "종료일",
+    "invalidDates": "올바른 날짜를 입력하세요.",
+    "theDifference": "차이",
+    "result.main": "{years} {months} {days}",
+    "result.weeks": "{weeks} {days}",
+    "unit.year.other": "{n}년",
+    "unit.month.other": "{n}개월",
+    "unit.week.other": "{n}주",
+    "unit.day.other": "{n}일",
+    "swapped": "종료일이 시작일보다 앞서 있어 두 날짜를 서로 바꿨습니다.",
+    "totalDays": "총 일수",
+    "weeksAndDays": "주와 일",
+    "totalMonths": "총 개월 수",
+    "weekdays": "평일 (월~금)",
+    "note": "시작일부터 종료일 전날까지 셉니다. 공휴일은 제외하지 않습니다.",
+    "empty": "두 날짜를 모두 입력하면 차이가 표시됩니다."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Tambahkan PDF Anda.",
+    "Pilih cara memutar: kanan 90°, kiri 90°, atau 180°.",
+    "Kosongkan Halaman untuk memutar semua halaman, atau ketik halaman seperti 2, 4-6.",
+    "Tekan Putar dan unduh."
+  ],
+  "benefits": [
+    "Memperbaiki halaman hasil pindai yang miring atau terbalik.",
+    "Putar hanya halaman yang perlu, dan biarkan sisanya.",
+    "Halaman yang sudah diputar di dalam file diputar dari posisinya sekarang.",
+    "Pribadi: PDF Anda tidak pernah keluar dari perangkat Anda."
+  ],
+  "examples": [
+    "Putar halaman 3 dan 7 hasil pindai ke kanan 90° dan biarkan halaman lainnya apa adanya.",
+    "Putar seluruh PDF lanskap 90° agar terbaca tegak."
+  ],
+  "faq": [
+    {
+      "q": "Apakah memutar mengubah kualitas?",
+      "a": "Tidak. Isi halaman tidak disentuh. Hanya pengaturan rotasi halaman yang berubah, jadi teks dan gambar tetap setajam sebelumnya."
+    },
+    {
+      "q": "Bisakah saya memutar sebagian halaman saja?",
+      "a": "Bisa. Ketik nomor halamannya, misalnya 1, 3-5, dan hanya halaman itu yang diputar."
+    },
+    {
+      "q": "Bagaimana jika saya memutar halaman dua kali?",
+      "a": "Jalankan alat ini lagi pada file yang baru. Setiap kali dijalankan, putaran dimulai dari posisi saat ini."
+    },
+    {
+      "q": "Bisakah saya memutar 45 derajat?",
+      "a": "Tidak. Halaman PDF hanya bisa diputar dalam kelipatan 90 derajat."
+    },
+    {
+      "q": "Apakah PDF saya diunggah?",
+      "a": "Tidak. PDF diubah di browser Anda dan tidak pernah dikirim ke server."
+    },
+    {
+      "q": "Bagaimana dengan PDF yang diproteksi kata sandi?",
+      "a": "PDF seperti itu tidak bisa diubah di sini. Hapus dulu kata sandinya di program yang Anda pakai untuk memproteksinya."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Saisissez chaque matière, choisissez la note en lettre et indiquez les crédits.",
+    "Ajoutez ou supprimez des matières avec les boutons. Le GPA se met à jour pendant que vous saisissez.",
+    "Pour ajouter la période à votre dossier global, ouvrez la section supplémentaire et saisissez votre GPA actuel et vos crédits obtenus jusqu'ici.",
+    "Pour l'examen final, saisissez votre note actuelle, la note souhaitée et le poids de l'examen final."
+  ],
+  "benefits": [
+    "Gère les notes avec plus et moins comme A- et B+.",
+    "Pondère chaque matière par ses crédits, comme le font les établissements.",
+    "Montre la note qu'il vous faut à l'examen final pour atteindre un objectif.",
+    "Rien de ce que vous saisissez n'est enregistré ni envoyé nulle part."
+  ],
+  "examples": [
+    "Un A dans une matière de 3 crédits et un B dans une autre de 3 crédits donnent un GPA de 3,50.",
+    "Avec une note de 82 %, un examen final qui pèse 30 % et un objectif de 85 %, il vous faut 92 % à l'examen final.",
+    "Un GPA de 3,0 sur 30 crédits plus un A dans une matière de 3 crédits devient 3,09."
+  ],
+  "faq": [
+    {
+      "q": "Comment le GPA est-il calculé ?",
+      "a": "Chaque note est convertie en points (A = 4,0, B = 3,0, etc.). Les points de chaque matière sont multipliés par ses crédits, additionnés, puis divisés par le total des crédits."
+    },
+    {
+      "q": "Quelle échelle de notes utilise-t-il ?",
+      "a": "L'échelle américaine courante sur 4,0 : A+ et A = 4,0, A- = 3,7, B+ = 3,3, B = 3,0, B- = 2,7, C+ = 2,3, C = 2,0, C- = 1,7, D+ = 1,3, D = 1,0, D- = 0,7 et F = 0. Certains établissements diffèrent, vérifiez donc le vôtre."
+    },
+    {
+      "q": "Gère-t-il le GPA pondéré pour les cours honors ou AP ?",
+      "a": "Non. Il utilise l'échelle standard non pondérée. Certains établissements ajoutent un point supplémentaire pour les cours honors ou AP."
+    },
+    {
+      "q": "Comment fonctionne le calculateur de note finale ?",
+      "a": "Il calcule la note à l'examen qui rend votre note globale égale à votre objectif, compte tenu du poids de l'examen final. La formule est (objectif moins note actuelle multipliée par la part restante) divisé par la part de l'examen final."
+    },
+    {
+      "q": "Que faire si le résultat dépasse 100 % ?",
+      "a": "L'objectif est alors hors de portée avec cet examen seul, sauf si votre professeur propose des points bonus."
+    }
+  ]
+}

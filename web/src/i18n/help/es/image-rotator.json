@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Añade una o varias imágenes.",
+    "Usa los botones para girar a la izquierda, girar a la derecha, girar 180 grados o voltear.",
+    "Revisa el nuevo tamaño que se muestra para cada imagen.",
+    "Descarga el resultado, o todas las imágenes en un ZIP."
+  ],
+  "benefits": [
+    "Arregla en segundos las fotos que salieron de lado.",
+    "Gira y voltea a la vez, y procesa muchas imágenes juntas.",
+    "Guarda en el mismo formato que el original, a tamaño completo.",
+    "Privado: tus imágenes nunca salen de tu dispositivo."
+  ],
+  "examples": [
+    "Gira 90 grados a la derecha una foto de celular de 4000 por 3000 que salió de lado y obtendrás 3000 por 4000.",
+    "Voltea una selfi horizontalmente para verla en espejo."
+  ],
+  "faq": [
+    {
+      "q": "¿Girar reduce la calidad?",
+      "a": "El PNG se mantiene exacto. Los JPG y WebP se guardan de nuevo con calidad del 92%, así que hay un cambio muy pequeño que en la práctica no se nota."
+    },
+    {
+      "q": "¿Puedo girar en cualquier ángulo?",
+      "a": "Esta herramienta gira en cuartos de vuelta (90, 180 y 270 grados) y voltea, lo que mantiene cada imagen nítida y a tamaño completo."
+    },
+    {
+      "q": "¿Cuál es la diferencia entre girar y voltear?",
+      "a": "Girar mueve la imagen como la aguja de un reloj. Voltear la refleja como un espejo, de izquierda a derecha o de arriba abajo."
+    },
+    {
+      "q": "¿Las fotos de mi celular se verán derechas?",
+      "a": "Sí. La orientación que guardan los celulares se aplica al abrir la imagen y después se suma tu giro."
+    },
+    {
+      "q": "¿Se suben mis imágenes?",
+      "a": "No. Se modifican en tu navegador y nunca se envían a un servidor."
+    }
+  ]
+}

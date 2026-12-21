@@ -1,6 +1,7 @@
 'use client';
 
 import { useId, useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import {
   LOREM_MAX, MAX_DIFF_LINES, diffLines, diffWords, findAndReplace, generateLorem, removeDuplicateLines, removeExtraSpaces, reverseText, sortLines,
   type DiffResult, type LoremUnit, type ReverseMode, type SortBy,
@@ -145,31 +146,33 @@ export function FindAndReplace() {
 }
 
 export function LoremIpsumGenerator() {
+  const { s } = useScreen();
   const [unit, setUnit] = useState<LoremUnit>('paragraphs');
   const [count, setCount] = useState(3);
   const [start, setStart] = useState(true);
   const [seed, setSeed] = useState(1);
+  // s('upTo.paragraphs') s('upTo.sentences') s('upTo.words')
   const max = LOREM_MAX[unit];
   const n = Math.min(max, Math.max(1, Math.floor(count) || 1));
   const out = generateLorem(unit, n, start, seed);
   const { copied, copy } = useCopy(out);
   return (
-    <section className="tool-box" aria-label="Lorem ipsum generator">
+    <section className="tool-box" aria-label={s('label')}>
       <div className="controls">
-        <label className="field"><span>Amount</span><input type="number" min={1} max={max} value={count} onChange={(e) => setCount(Number(e.target.value))} /></label>
-        <label className="field"><span>Type</span>
+        <label className="field"><span>{s('amount')}</span><input type="number" min={1} max={max} value={count} onChange={(e) => setCount(Number(e.target.value))} /></label>
+        <label className="field"><span>{s('type')}</span>
           <select value={unit} onChange={(e) => setUnit(e.target.value as LoremUnit)}>
-            <option value="paragraphs">Paragraphs</option><option value="sentences">Sentences</option><option value="words">Words</option>
+            <option value="paragraphs">{s('unit.paragraphs')}</option><option value="sentences">{s('unit.sentences')}</option><option value="words">{s('unit.words')}</option>
           </select>
         </label>
       </div>
-      <fieldset className="checks"><legend>Options</legend><Check label="Start with “Lorem ipsum dolor sit amet”" checked={start} onChange={setStart} /></fieldset>
-      <p className="muted">Up to {max} {unit}.</p>
-      <label htmlFor="li-out" className="visually-hidden">Generated text</label>
+      <fieldset className="checks"><legend>{s('options')}</legend><Check label={s('start')} checked={start} onChange={setStart} /></fieldset>
+      <p className="muted">{s(`upTo.${unit}`, { max })}</p>
+      <label htmlFor="li-out" className="visually-hidden">{s('generated')}</label>
       <textarea id="li-out" className="wc-text" rows={10} readOnly value={out} data-testid="tt-out" />
       <div className="actions">
-        <button type="button" className="btn btn-primary" onClick={copy}>{copied ? 'Copied' : 'Copy'}</button>
-        <button type="button" className="btn" onClick={() => setSeed((s) => (s * 1103515245 + 12345) % 2147483647)}>New text</button>
+        <button type="button" className="btn btn-primary" onClick={copy}>{copied ? s('common.copied') : s('common.copy')}</button>
+        <button type="button" className="btn" onClick={() => setSeed((v) => (v * 1103515245 + 12345) % 2147483647)}>{s('newText')}</button>
       </div>
     </section>
   );

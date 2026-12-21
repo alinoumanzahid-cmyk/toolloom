@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Pour vérifier un prix, saisissez le coût et le prix de vente.",
+    "Lisez le bénéfice, la marge bénéficiaire et la majoration.",
+    "Pour fixer un prix, saisissez le coût et choisissez une marge visée ou une majoration visée.",
+    "Lisez le prix de vente nécessaire et le bénéfice qu'il donne."
+  ],
+  "benefits": [
+    "Affiche la marge et la majoration côte à côte, pour ne jamais confondre les deux.",
+    "Fonctionne dans les deux sens : du prix au bénéfice, ou de la marge ou majoration visée au prix.",
+    "Fonctionne dans n'importe quelle devise, avec des messages clairs quand un nombre est impossible.",
+    "Privé et instantané : rien de ce que vous saisissez ne quitte votre navigateur."
+  ],
+  "examples": [
+    "Un coût de 60 et un prix de 100 donnent un bénéfice de 40, une marge de 40 % et une majoration de 66,67 %.",
+    "Pour obtenir une marge de 40 % sur un coût de 60, vendez à 100. Une majoration de 40 % ne donnerait que 84."
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la différence entre marge et majoration ?",
+      "a": "La marge est le bénéfice exprimé en pourcentage du prix de vente. La majoration est le bénéfice exprimé en pourcentage du coût. Pour une même vente, la majoration est toujours le plus grand nombre, sauf si le bénéfice est nul."
+    },
+    {
+      "q": "Comment calculer la marge bénéficiaire ?",
+      "a": "Soustrayez le coût du prix, divisez par le prix et multipliez par 100. Pour un prix de 100 et un coût de 60, la marge est (100 - 60) / 100 = 40 %."
+    },
+    {
+      "q": "Comment trouver le prix pour une marge visée ?",
+      "a": "Divisez le coût par 1 moins la marge en décimal. Avec un coût de 60 et une marge de 40 %, le prix est 60 / 0,6 = 100."
+    },
+    {
+      "q": "Pourquoi la marge ne peut-elle pas être de 100 % ou plus ?",
+      "a": "Une marge de 100 % voudrait dire que le coût est nul, et le prix serait donc illimité. Les marges doivent être inférieures à 100 %."
+    },
+    {
+      "q": "Cela inclut-il les taxes, la livraison ou les frais ?",
+      "a": "Non. Ajoutez-les d'abord au coût si vous voulez qu'ils apparaissent, afin que le résultat montre votre vrai bénéfice."
+    },
+    {
+      "q": "Mes données sont-elles enregistrées ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

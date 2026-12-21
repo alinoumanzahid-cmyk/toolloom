@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "Generator UUID",
+    "uuid.howMany": "Jumlah (1 sampai {max})",
+    "uuid.format": "Format",
+    "uuid.upper": "Huruf besar",
+    "uuid.hyphens": "Tanda hubung",
+    "generate": "Buat",
+    "uuid.output": "UUID",
+    "pressGenerate": "Tekan Buat.",
+    "common.copied": "Tersalin",
+    "uuid.copyAll": "Salin semua"
+  }
+}

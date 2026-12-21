@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "부가세(VAT)",
+    "tax.name.salesTax": "판매세",
+    "tax.name.gst": "GST",
+    "tax.price": "가격",
+    "tax.error.negative": "금액은 음수일 수 없습니다.",
+    "tax.error.rate": "{tax} 세율은 0에서 100 사이여야 합니다.",
+    "tax.card.amount": "금액 입력",
+    "tax.card.results": "계산 결과",
+    "tax.mode.legend": "무엇을 계산할까요?",
+    "tax.mode.add": "가격에 {tax} 더하기",
+    "tax.mode.remove": "가격에서 {tax} 빼기",
+    "tax.amountWithout": "{label} ({tax} 제외)",
+    "tax.amountWith": "{label} ({tax} 포함)",
+    "tax.rate": "{tax} 세율 (%)",
+    "tax.commonRates": "자주 쓰는 세율",
+    "tax.split": "세금을 {a}와(과) {b}(으)로 나누기",
+    "tax.note": "세율은 국가, 지역, 상품에 따라 다르고 시간이 지나면 바뀝니다. 해당하는 세율을 입력하세요.",
+    "tax.priceWithout": "{tax} 제외 가격",
+    "tax.taxAmount": "{tax} 금액",
+    "tax.priceWith": "{tax} 포함 가격",
+    "tax.enterAmount": "금액을 입력하세요."
+  }
+}

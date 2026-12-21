@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "Penghitung karakter",
+    "yourText": "Teks Anda",
+    "placeholder": "Ketik atau tempel teks Anda di sini…",
+    "limit": "Batas",
+    "customLimit": "Batas kustom",
+    "customLimitChars": "Batas kustom (karakter)",
+    "preset.post": "Postingan singkat (280)",
+    "preset.sms": "Pesan teks (160)",
+    "preset.title": "Judul meta (60)",
+    "preset.description": "Deskripsi meta (160)",
+    "preset.caption": "Keterangan foto (2.200)",
+    "limitInvalid": "Masukkan bilangan bulat di atas nol untuk batasnya.",
+    "overLimit": "Lebih {n} dari batas",
+    "charsLeft": "Sisa {n} karakter",
+    "stat.characters": "Karakter",
+    "stat.charactersNoSpaces": "Karakter (tanpa spasi)",
+    "stat.letters": "Huruf",
+    "stat.digits": "Angka",
+    "stat.spaces": "Spasi",
+    "stat.punctuation": "Tanda baca",
+    "stat.lines": "Baris"
+  }
+}

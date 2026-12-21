@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Elige unidades métricas o de EE. UU.",
+    "Introduce tu sexo, edad, peso y estatura.",
+    "Elige el nivel de actividad que mejor describa una semana normal.",
+    "Lee las calorías para mantener tu peso, además de las metas para perder o ganar unos 0,5 kg (1 lb) por semana."
+  ],
+  "benefits": [
+    "Usa la ecuación de Mifflin-St Jeor, común en la práctica nutricional.",
+    "Muestra tus necesidades en reposo (TMB) además de la cifra diaria completa.",
+    "Avisa cuando una meta de pérdida de peso queda por debajo de los mínimos que se suelen recomendar.",
+    "Los datos de tu cuerpo se quedan en tu navegador."
+  ],
+  "examples": [
+    "Una mujer de 30 años, 70 kg y 170 cm, que hace ejercicio de 1 a 3 días por semana, quema unas 1.996 calorías al día.",
+    "Comer unas 500 menos al día (1.496 en este caso) lleva a perder aproximadamente 0,5 kg por semana.",
+    "Un hombre de 40 años, 80 kg y 180 cm, con poco ejercicio, tiene un gasto en reposo de 1.730 y necesita unas 2.076 al día."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo funciona la calculadora?",
+      "a": "Estima tu tasa metabólica basal (TMB) con la ecuación de Mifflin-St Jeor y luego la multiplica por un factor de actividad para estimar tu gasto energético diario total."
+    },
+    {
+      "q": "¿Por qué perder 0,5 kg por semana significa 500 calorías menos al día?",
+      "a": "Un kilogramo de grasa corporal contiene unas 7.700 calorías, así que un déficit de unas 500 al día durante una semana da cerca de medio kilo. Los resultados reales varían de una persona a otra."
+    },
+    {
+      "q": "¿Es seguro comer muy pocas calorías?",
+      "a": "Bajar de unas 1.200 al día en mujeres o 1.500 en hombres generalmente no se recomienda sin supervisión médica. Los resultados se marcan cuando una meta es tan baja."
+    },
+    {
+      "q": "¿Es un consejo médico?",
+      "a": "No. Es una estimación general. Para un plan adecuado a tu salud, consulta a un médico o a un nutricionista titulado."
+    }
+  ]
+}

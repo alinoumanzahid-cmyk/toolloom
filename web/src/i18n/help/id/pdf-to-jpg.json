@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Tambahkan PDF Anda. Pengonversi dimuat saat pertama kali Anda menambahkan file.",
+    "Pilih resolusi (150 DPI cocok untuk kebanyakan keperluan) dan kualitas JPG.",
+    "Kosongkan Halaman untuk semua halaman, atau ketik halaman seperti 1, 3-5.",
+    "Tekan Konversi ke JPG, lalu unduh tiap halaman atau semuanya sebagai ZIP."
+  ],
+  "benefits": [
+    "Membuat JPG terpisah untuk setiap halaman yang Anda pilih.",
+    "Resolusi dari 72 DPI untuk layar hingga 300 DPI untuk cetak.",
+    "Menampilkan setiap halaman saat dikonversi, lengkap dengan ukuran tiap gambar.",
+    "Pribadi: PDF Anda tidak pernah keluar dari perangkat Anda."
+  ],
+  "examples": [
+    "Konversi halaman 1 sebuah brosur pada 150 DPI untuk membagikan gambar pratinjau di media sosial.",
+    "Ubah hasil pindai 12 halaman menjadi 12 file JPG dalam satu ZIP pada 200 DPI."
+  ],
+  "faq": [
+    {
+      "q": "Resolusi mana yang sebaiknya saya pilih?",
+      "a": "150 DPI adalah keseimbangan yang baik untuk berbagi dan melihat di layar. Gunakan 72 atau 100 DPI untuk pratinjau kecil dan 300 DPI jika Anda berencana mencetak. Resolusi lebih tinggi menghasilkan file lebih besar dan butuh waktu lebih lama."
+    },
+    {
+      "q": "Mengapa halaman lebih kecil dari yang saya pilih?",
+      "a": "Halaman yang sangat besar diperkecil hingga sekitar 25 juta piksel agar memori browser Anda tidak habis. Hasilnya akan memberi tahu jika hal itu terjadi."
+    },
+    {
+      "q": "Apakah teksnya akan tajam?",
+      "a": "Teks digambar pada resolusi yang Anda pilih, jadi tajam pada ukuran tampilan normal. Teks menjadi piksel, sehingga tidak bisa lagi dipilih atau dicari. Gunakan resolusi lebih tinggi untuk tulisan kecil."
+    },
+    {
+      "q": "Bisakah saya mengonversi sebagian halaman saja?",
+      "a": "Bisa. Ketik halamannya, misalnya 1, 3-5, dan hanya halaman itu yang dikonversi."
+    },
+    {
+      "q": "Apakah ada batas halaman?",
+      "a": "Anda bisa mengonversi hingga 200 halaman sekaligus, dari PDF hingga 50 MB. Konversi secara bertahap jika lebih banyak."
+    },
+    {
+      "q": "Apakah file saya diunggah?",
+      "a": "Tidak. Pembaca PDF diunduh ke browser Anda saat Anda menambahkan file, dan halaman digambar di sana. PDF Anda tidak pernah dikirim ke server."
+    },
+    {
+      "q": "Bagaimana dengan PDF yang diproteksi kata sandi?",
+      "a": "PDF seperti itu tidak bisa dikonversi di sini. Hapus dulu kata sandinya di program yang Anda pakai untuk memproteksinya."
+    }
+  ]
+}

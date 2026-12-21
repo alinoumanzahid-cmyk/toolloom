@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "학점(GPA) 계산기",
+    "gpa.courseLabel": "과목 {n}",
+    "gpa.courseName": "과목 {n} 이름",
+    "gpa.courseGrade": "과목 {n} 성적",
+    "gpa.courseRemove": "과목 {n} 삭제",
+    "gpa.grade": "성적",
+    "gpa.credits": "학점 수",
+    "gpa.addCourse": "과목 추가",
+    "gpa.addExisting": "기존 평점에 이어서 계산",
+    "gpa.currentGpa": "현재 평점(GPA)",
+    "gpa.creditsSoFar": "지금까지 취득 학점",
+    "gpa.resultSem": "이 과목들의 평점",
+    "gpa.resultCredits": "반영된 학점",
+    "gpa.resultOverall": "새 전체 평점",
+    "gpa.scaleNote": "일반적인 미국식 4.0 만점 기준(A = 4.0, A- = 3.7, B+ = 3.3 등)을 사용합니다. 학교마다 기준이 다를 수 있습니다.",
+    "final.title": "기말고사 목표 점수 계산기",
+    "final.current": "현재 성적 (%)",
+    "final.target": "원하는 성적 (%)",
+    "final.weight": "기말고사 반영 비율 (%)",
+    "final.enterAll": "세 가지 숫자를 모두 입력하세요. 기말고사 반영 비율은 0보다 크고 100 이하여야 합니다.",
+    "final.outOfReach": "기말고사에서 {need}이(가) 필요합니다. 100%를 넘기 때문에 추가 점수가 주어지지 않는 한 이 목표는 달성할 수 없습니다.",
+    "final.enough": "이미 충분합니다. 기말고사에서 {zero}을(를) 받아도 목표 이상을 유지합니다.",
+    "final.need": "기말고사에서 {need}이(가) 필요합니다."
+  }
+}

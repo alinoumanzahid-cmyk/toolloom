@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "GPA calculator",
+    "gpa.courseLabel": "Course {n}",
+    "gpa.courseName": "Course {n} name",
+    "gpa.courseGrade": "Course {n} grade",
+    "gpa.courseRemove": "Remove course {n}",
+    "gpa.grade": "Grade",
+    "gpa.credits": "Credits",
+    "gpa.addCourse": "Add a course",
+    "gpa.addExisting": "Add to a GPA you already have",
+    "gpa.currentGpa": "Current GPA",
+    "gpa.creditsSoFar": "Credits so far",
+    "gpa.resultSem": "GPA for these courses",
+    "gpa.resultCredits": "Credits counted",
+    "gpa.resultOverall": "New overall GPA",
+    "gpa.scaleNote": "Uses the common US 4.0 scale (A = 4.0, A- = 3.7, B+ = 3.3 and so on). Your school may use a different scale.",
+    "final.title": "Final grade calculator",
+    "final.current": "Current grade (%)",
+    "final.target": "Grade you want (%)",
+    "final.weight": "Final exam is worth (%)",
+    "final.enterAll": "Enter all three numbers. The exam weight must be above 0 and at most 100.",
+    "final.outOfReach": "You would need {need} on the final. That is above 100%, so this grade is out of reach unless extra credit is offered.",
+    "final.enough": "You already have enough. Even a {zero} on the final keeps you at or above your target.",
+    "final.need": "You need {need} on the final exam."
+  }
+}

@@ -1,0 +1,4 @@
+{"strings":{
+"chooseDates":"Escolha duas datas","startDate":"Data inicial","endDate":"Data final","invalidDates":"Digite datas válidas.","theDifference":"A diferença","result.main":"{years}, {months} e {days}","result.weeks":"{weeks} e {days}",
+"unit.year.one":"{n} ano","unit.year.other":"{n} anos","unit.month.one":"{n} mês","unit.month.other":"{n} meses","unit.week.one":"{n} semana","unit.week.other":"{n} semanas","unit.day.one":"{n} dia","unit.day.other":"{n} dias",
+"swapped":"A data final é anterior à data inicial, então as datas foram trocadas.","totalDays":"Total de dias","weeksAndDays":"Semanas e dias","totalMonths":"Total de meses","weekdays":"Dias úteis (seg a sex)","note":"Conta da data inicial até a data final, sem incluí-la. Os feriados não são descontados.","empty":"Digite as duas datas para ver a diferença."}}

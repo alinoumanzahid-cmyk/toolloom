@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Generator lorem ipsum",
+    "amount": "Jumlah",
+    "type": "Jenis",
+    "unit.paragraphs": "Paragraf",
+    "unit.sentences": "Kalimat",
+    "unit.words": "Kata",
+    "options": "Opsi",
+    "start": "Mulai dengan “Lorem ipsum dolor sit amet”",
+    "upTo.paragraphs": "Maksimal {max} paragraf.",
+    "upTo.sentences": "Maksimal {max} kalimat.",
+    "upTo.words": "Maksimal {max} kata.",
+    "generated": "Teks yang dibuat",
+    "newText": "Teks baru"
+  }
+}

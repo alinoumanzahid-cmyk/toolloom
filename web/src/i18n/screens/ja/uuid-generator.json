@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "UUID生成ツール",
+    "uuid.howMany": "生成する数（1～{max}）",
+    "uuid.format": "形式",
+    "uuid.upper": "大文字",
+    "uuid.hyphens": "ハイフン",
+    "generate": "生成",
+    "uuid.output": "UUID",
+    "pressGenerate": "「生成」を押してください。",
+    "common.copied": "コピーしました",
+    "uuid.copyAll": "すべてコピー"
+  }
+}

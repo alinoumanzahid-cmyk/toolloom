@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "Votre saisie",
+    "result": "Résultat",
+    "resultPlaceholder": "Le résultat s'affiche ici.",
+    "base64.label": "Encodeur et décodeur Base64",
+    "base64.placeholderEncode": "Saisissez ou collez le texte à encoder…",
+    "base64.placeholderDecode": "Collez le Base64 à décoder…",
+    "mode": "Mode",
+    "encode": "Encoder",
+    "decode": "Décoder",
+    "options": "Options",
+    "base64.urlSafe": "Compatible URL (utilise - et _)",
+    "base64.padding": "Ajouter le remplissage =",
+    "base64Error.tooManyPadding": "Trop de « = » à la fin.",
+    "base64Error.length": "Ce Base64 n'est pas valide. La longueur est incorrecte.",
+    "base64Error.paddingMismatch": "Le remplissage « = » ne correspond pas à la longueur.",
+    "base64Error.notText": "Une fois décodé, ce ne sont pas des données textuelles (il peut s'agir d'un fichier ou d'une image).",
+    "base64Error.badChar": "Ce Base64 n'est pas valide. « {found} » trouvé.",
+    "common.copy": "Copier",
+    "common.copied": "Copié",
+    "common.clear": "Effacer"
+  }
+}

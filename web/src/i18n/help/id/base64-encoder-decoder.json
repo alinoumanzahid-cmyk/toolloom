@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih Encode atau Decode.",
+    "Tempel teks atau Base64 Anda ke dalam kotak.",
+    "Untuk Encode, pilih aman untuk URL atau tanpa padding jika diperlukan.",
+    "Tekan Salin."
+  ],
+  "benefits": [
+    "Encode dan decode di satu tempat.",
+    "Aman untuk UTF-8, jadi huruf beraksen dan emoji berfungsi.",
+    "Opsi aman untuk URL dan pengaturan padding.",
+    "Decode menerima pemisah baris dan padding yang hilang."
+  ],
+  "examples": [
+    "Encode pasangan nama pengguna dan kata sandi untuk header autentikasi dasar.",
+    "Decode nilai Base64 dari file konfigurasi untuk membacanya."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu Base64?",
+      "a": "Cara menulis data apa pun hanya dengan huruf, angka, + dan /, sehingga aman dikirim dalam bentuk teks seperti email dan alamat web."
+    },
+    {
+      "q": "Apakah Base64 itu enkripsi?",
+      "a": "Bukan. Siapa pun bisa men-decode-nya. Jangan gunakan untuk menyembunyikan rahasia."
+    },
+    {
+      "q": "Apa itu Base64 aman untuk URL?",
+      "a": "Versi ini memakai - dan _ sebagai ganti + dan /, sehingga hasilnya bisa ditaruh di alamat web. Decode menerima kedua jenis."
+    },
+    {
+      "q": "Mengapa decode mengatakan hasilnya bukan teks?",
+      "a": "Sebagian Base64 berisi file atau gambar, bukan teks. Untuk mengonversi gambar, gunakan alat Gambar ke Base64."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

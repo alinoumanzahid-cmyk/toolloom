@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "أداة التقاط الألوان من الصورة",
+    "dropTitle": "اسحب صورة وأفلتها هنا",
+    "dropButton": "اختيار صورة",
+    "dropLabel": "اختيار صورة",
+    "note": "انقر أو المس أي مكان في الصورة لالتقاط لون.",
+    "canvasLabel": "صورتك. انقر لالتقاط لون.",
+    "copyFormat": "نسخ {format}",
+    "mainColours": "الألوان الرئيسية في هذه الصورة",
+    "useColour": "استخدام {hex}",
+    "chooseAnother": "اختيار صورة أخرى",
+    "error.unreadable": "تعذرت قراءة الصورة.",
+    "error.copyBlocked": "منع متصفحك النسخ. حدّد النص وانسخه يدويًا."
+  }
+}

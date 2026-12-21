@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "MwSt.",
+    "tax.name.salesTax": "Umsatzsteuer",
+    "tax.name.gst": "GST",
+    "tax.price": "Preis",
+    "tax.error.negative": "Der Betrag darf nicht negativ sein.",
+    "tax.error.rate": "Der Satz für {tax} muss zwischen 0 und 100 liegen.",
+    "tax.card.amount": "Ihr Betrag",
+    "tax.card.results": "Ihre Ergebnisse",
+    "tax.mode.legend": "Was möchten Sie tun?",
+    "tax.mode.add": "{tax} zu einem Preis hinzurechnen",
+    "tax.mode.remove": "{tax} aus einem Preis herausrechnen",
+    "tax.amountWithout": "{label} (ohne {tax})",
+    "tax.amountWith": "{label} (mit {tax})",
+    "tax.rate": "Satz für {tax} (%)",
+    "tax.commonRates": "Gängige Sätze",
+    "tax.split": "Steuer aufteilen in {a} und {b}",
+    "tax.note": "Steuersätze unterscheiden sich nach Land, Region und Produkt und ändern sich mit der Zeit. Geben Sie den Satz ein, der für Sie gilt.",
+    "tax.priceWithout": "Preis ohne {tax}",
+    "tax.taxAmount": "Betrag der {tax}",
+    "tax.priceWith": "Preis mit {tax}",
+    "tax.enterAmount": "Geben Sie einen Betrag ein."
+  }
+}

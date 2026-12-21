@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie den investierten Betrag ein.",
+    "Geben Sie den Endwert ein, also das, was Sie zurückbekommen haben oder was es jetzt wert ist.",
+    "Geben Sie optional ein, wie viele Jahre Sie es gehalten haben.",
+    "Lesen Sie Nettogewinn, ROI und die annualisierte Rendite ab."
+  ],
+  "benefits": [
+    "Zeigt den gesamten ROI und die durchschnittliche Jahresrendite, damit Sie Anlagen mit unterschiedlicher Haltedauer vergleichen können.",
+    "Funktioniert für Aktien, Immobilien, Geschäftsprojekte, Werbeausgaben oder alles mit Kosten und Ergebnis.",
+    "Klare Meldungen bei unmöglichen Zahlen, etwa einer Investition von null.",
+    "Privat und sofort: Nichts, was Sie eingeben, verlässt Ihren Browser."
+  ],
+  "examples": [
+    "Wer 1.000 investiert und mit 1.500 endet, erzielt einen Gewinn von 500 und einen ROI von 50 %.",
+    "Derselbe Gewinn von 50 % über 3 Jahre sind etwa 14,47 % pro Jahr, nicht 16,67 %."
+  ],
+  "faq": [
+    {
+      "q": "Wie berechne ich den ROI?",
+      "a": "Ziehen Sie den investierten Betrag vom Endwert ab, teilen Sie durch den investierten Betrag und multiplizieren Sie mit 100. Wenn aus 1.000 dann 1.500 werden, ist der ROI (1.500 - 1.000) / 1.000 = 50 %."
+    },
+    {
+      "q": "Was ist der annualisierte ROI?",
+      "a": "Es ist der gleichmäßige Jahreszins, mit dem Ihre Investition über die Haltedauer auf den Endwert wachsen würde. So können Sie eine Anlage über 3 Jahre fair mit einer über 1 Jahr vergleichen."
+    },
+    {
+      "q": "Warum ist die annualisierte Rendite nicht einfach der ROI geteilt durch die Jahre?",
+      "a": "Renditen verzinsen sich, jedes Jahr baut also auf dem vorigen auf. Die Teilung durch die Jahre ignoriert das und überschätzt den Jahressatz."
+    },
+    {
+      "q": "Sind Gebühren und Steuern im ROI enthalten?",
+      "a": "Nur, wenn Sie sie berücksichtigen. Addieren Sie Gebühren zum investierten Betrag oder ziehen Sie sie vom Endwert ab, um Ihre echte Rendite zu sehen."
+    },
+    {
+      "q": "Kann der ROI negativ sein?",
+      "a": "Ja. Liegt der Endwert unter dem investierten Betrag, ist der ROI negativ und zeigt Ihren prozentualen Verlust."
+    },
+    {
+      "q": "Ist das eine Anlageberatung?",
+      "a": "Nein. Es ist ein Rechner für Ihre eigenen Zahlen. Frühere Renditen sind kein Indikator für künftige Ergebnisse."
+    }
+  ]
+}

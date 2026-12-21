@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "مولّد الأرقام العشوائية",
+    "random.smallest": "الأصغر",
+    "random.largest": "الأكبر",
+    "random.howMany": "العدد",
+    "options": "خيارات",
+    "random.noRepeats": "بدون تكرار",
+    "random.error.whole": "أدخل أعدادًا صحيحة للقيمة الصغرى والقيمة الكبرى.",
+    "random.error.limit": "استخدم أرقامًا بين -1,000,000,000 و1,000,000,000.",
+    "random.error.order": "يجب ألا تكون القيمة الصغرى أكبر من القيمة الكبرى.",
+    "random.error.count": "اطلب عددًا من الأرقام بين 1 و{max}.",
+    "random.error.unique": "لا يوجد في هذا النطاق سوى {total} أرقام مختلفة، لذا لا يمكن الحصول على {count} رقمًا فريدًا.",
+    "random.range": "أعداد صحيحة من {min} إلى {max}، حتى {count} في المرة الواحدة.",
+    "generate": "إنشاء",
+    "random.output": "الأرقام",
+    "pressGenerate": "اضغط إنشاء.",
+    "common.copied": "تم النسخ",
+    "random.copyComma": "نسخ (مفصولة بفواصل)"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "온라인 타이머",
+    "hours": "시간",
+    "minutes": "분",
+    "seconds": "초",
+    "aria.quickTimes": "빠른 시간 설정",
+    "preset.1min": "1분",
+    "preset.5min": "5분",
+    "preset.10min": "10분",
+    "preset.25min": "25분",
+    "preset.1hour": "1시간",
+    "error.empty": "0보다 크고 99시간 이하인 시간을 입력하세요.",
+    "done": "시간이 다 되었습니다!",
+    "start": "시작",
+    "pause": "일시정지",
+    "resume": "계속",
+    "setNew": "새 시간 설정",
+    "note": "이 탭을 열어 두세요. 시간이 다 되면 짧은 알림음이 울리니 소리를 켜 두세요. 브라우저가 백그라운드 탭을 느리게 만들 수 있지만 타이머는 제시간에 끝납니다."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "Счётчик символов",
+    "yourText": "Ваш текст",
+    "placeholder": "Введите или вставьте текст сюда…",
+    "limit": "Лимит",
+    "customLimit": "Свой лимит",
+    "customLimitChars": "Свой лимит (символов)",
+    "preset.post": "Короткий пост (280)",
+    "preset.sms": "SMS (160)",
+    "preset.title": "Мета-заголовок (60)",
+    "preset.description": "Мета-описание (160)",
+    "preset.caption": "Подпись к фото (2 200)",
+    "limitInvalid": "Введите для лимита целое число больше нуля.",
+    "overLimit": "Превышение лимита: {n}",
+    "charsLeft": "Осталось символов: {n}",
+    "stat.characters": "Символы",
+    "stat.charactersNoSpaces": "Символы (без пробелов)",
+    "stat.letters": "Буквы",
+    "stat.digits": "Цифры",
+    "stat.spaces": "Пробелы",
+    "stat.punctuation": "Знаки препинания",
+    "stat.lines": "Строки"
+  }
+}

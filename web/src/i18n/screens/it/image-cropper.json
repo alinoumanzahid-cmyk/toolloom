@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "Ritaglia immagine",
+    "message.onlyFirst": "Viene usata solo la prima immagine. Ritaglia un'immagine alla volta.",
+    "message.unreadable": "Impossibile leggere l'immagine.",
+    "message.fellBack": "Il tuo browser non può salvare quel formato, quindi è stato usato PNG.",
+    "message.saveFailed": "Impossibile salvare il ritaglio.",
+    "preview.aria": "Anteprima. Trascina per spostare il riquadro di ritaglio.",
+    "aspectRatio": "Proporzioni",
+    "ratio.original": "Forma originale",
+    "ratio.square": "1:1 quadrato",
+    "ratio.wide": "16:9 orizzontale",
+    "ratio.story": "9:16 storia",
+    "ratio.portrait": "3:4 verticale",
+    "zoom": "Zoom",
+    "zoomPrefix": "Zoom: ",
+    "horizontal": "Posizione orizzontale",
+    "vertical": "Posizione verticale",
+    "saveAs": "Salva come",
+    "format.same": "Come l'originale",
+    "croppedSizePrefix": "Dimensioni ritagliate: ",
+    "saving": "Salvataggio…",
+    "download": "Scarica l'immagine ritagliata",
+    "chooseAnother": "Scegli un'altra immagine"
+  }
+}

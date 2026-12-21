@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "Cost and price cannot be negative.",
+    "error.costNegative": "The cost cannot be negative.",
+    "error.marginRange": "The margin must be at least 0 and below 100%.",
+    "error.markupNegative": "The markup cannot be negative.",
+    "card.profit": "Profit from cost and price",
+    "card.target": "Price for a target",
+    "cost": "Cost",
+    "sellingPrice": "Selling price",
+    "profit": "Profit",
+    "profitMargin": "Profit margin",
+    "markup": "Markup",
+    "notDefined": "Not defined",
+    "hint.costPrice": "Enter the cost and the selling price.",
+    "hint.costTarget": "Enter the cost and a target.",
+    "targetBasedOn": "Target based on",
+    "targetMargin": "Target margin (%)",
+    "targetMarkup": "Target markup (%)"
+  }
+}

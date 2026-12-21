@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "글자 수 세기",
+    "yourText": "내 텍스트",
+    "placeholder": "여기에 텍스트를 입력하거나 붙여넣으세요…",
+    "limit": "제한",
+    "customLimit": "직접 설정",
+    "customLimitChars": "직접 설정 (글자 수)",
+    "preset.post": "짧은 게시물 (280)",
+    "preset.sms": "문자 메시지 (160)",
+    "preset.title": "메타 제목 (60)",
+    "preset.description": "메타 설명 (160)",
+    "preset.caption": "사진 캡션 (2,200)",
+    "limitInvalid": "제한에는 0보다 큰 정수를 입력하세요.",
+    "overLimit": "{n}자 초과",
+    "charsLeft": "{n}자 남음",
+    "stat.characters": "글자 수",
+    "stat.charactersNoSpaces": "글자 수 (공백 제외)",
+    "stat.letters": "문자",
+    "stat.digits": "숫자",
+    "stat.spaces": "공백",
+    "stat.punctuation": "문장 부호",
+    "stat.lines": "줄"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "Le montant investi doit être supérieur à zéro.",
+    "error.finalNegative": "La valeur finale ne peut pas être négative.",
+    "error.yearsNegative": "Le nombre d'années ne peut pas être négatif.",
+    "investment.title": "Votre investissement",
+    "field.invested": "Montant investi",
+    "field.finalValue": "Valeur finale",
+    "field.years": "Années de détention",
+    "field.optional": "facultatif",
+    "return.title": "Votre rendement",
+    "result.profit": "Bénéfice net",
+    "result.roi": "ROI",
+    "result.annual": "Moyenne par an",
+    "empty": "Saisissez le montant investi et la valeur finale."
+  }
+}

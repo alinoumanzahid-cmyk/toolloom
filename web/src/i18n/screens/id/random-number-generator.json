@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "Generator angka acak",
+    "random.smallest": "Terkecil",
+    "random.largest": "Terbesar",
+    "random.howMany": "Jumlah",
+    "options": "Opsi",
+    "random.noRepeats": "Tanpa pengulangan",
+    "random.error.whole": "Masukkan bilangan bulat untuk nilai terkecil dan terbesar.",
+    "random.error.limit": "Gunakan angka antara -1.000.000.000 dan 1.000.000.000.",
+    "random.error.order": "Nilai terkecil tidak boleh lebih besar dari nilai terbesar.",
+    "random.error.count": "Minta antara 1 dan {max} angka.",
+    "random.error.unique": "Hanya ada {total} angka berbeda dalam rentang itu, jadi {count} angka unik tidak mungkin dibuat.",
+    "random.range": "Bilangan bulat dari {min} sampai {max}, hingga {count} sekaligus.",
+    "generate": "Buat",
+    "random.output": "Angka",
+    "pressGenerate": "Tekan Buat.",
+    "common.copied": "Tersalin",
+    "random.copyComma": "Salin (dipisah koma)"
+  }
+}

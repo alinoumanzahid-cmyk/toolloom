@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "원가와 판매가는 음수일 수 없습니다.",
+    "error.costNegative": "원가는 음수일 수 없습니다.",
+    "error.marginRange": "마진율은 0 이상 100% 미만이어야 합니다.",
+    "error.markupNegative": "마크업은 음수일 수 없습니다.",
+    "card.profit": "원가와 판매가로 이익 계산",
+    "card.target": "목표에 맞는 판매가",
+    "cost": "원가",
+    "sellingPrice": "판매가",
+    "profit": "이익",
+    "profitMargin": "이익률(마진)",
+    "markup": "마크업(원가 대비 이익률)",
+    "notDefined": "정의되지 않음",
+    "hint.costPrice": "원가와 판매가를 입력하세요.",
+    "hint.costTarget": "원가와 목표를 입력하세요.",
+    "targetBasedOn": "목표 기준",
+    "targetMargin": "목표 마진율 (%)",
+    "targetMarkup": "목표 마크업 (%)"
+  }
+}

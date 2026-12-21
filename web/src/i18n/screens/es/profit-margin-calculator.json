@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "El costo y el precio no pueden ser negativos.",
+    "error.costNegative": "El costo no puede ser negativo.",
+    "error.marginRange": "El margen debe ser al menos 0 y menor que 100%.",
+    "error.markupNegative": "El margen sobre costo no puede ser negativo.",
+    "card.profit": "Ganancia a partir del costo y el precio",
+    "card.target": "Precio para un objetivo",
+    "cost": "Costo",
+    "sellingPrice": "Precio de venta",
+    "profit": "Ganancia",
+    "profitMargin": "Margen de ganancia",
+    "markup": "Margen sobre costo",
+    "notDefined": "No definido",
+    "hint.costPrice": "Introduce el costo y el precio de venta.",
+    "hint.costTarget": "Introduce el costo y un objetivo.",
+    "targetBasedOn": "Objetivo basado en",
+    "targetMargin": "Margen objetivo (%)",
+    "targetMarkup": "Margen sobre costo objetivo (%)"
+  }
+}

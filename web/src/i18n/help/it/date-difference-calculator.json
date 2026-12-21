@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Inserisci la data di inizio.",
+    "Inserisci la data di fine. Se è precedente a quella di inizio, le date vengono scambiate per te.",
+    "Leggi la differenza in anni, mesi e giorni, e i totali.",
+    "Usa il dato dei giorni feriali per stimare i giorni lavorativi, poi sottrai le eventuali festività."
+  ],
+  "benefits": [
+    "Mostra l'intervallo in tre modi: anni, mesi e giorni, giorni totali, e settimane più giorni.",
+    "Conta i giorni feriali (da lunedì a venerdì) per stime rapide dei giorni lavorativi.",
+    "Gestisce correttamente anni bisestili e fine mese, come 31 gennaio più un mese.",
+    "Privato e istantaneo: nessuna registrazione, e nulla lascia il tuo browser."
+  ],
+  "examples": [
+    "Dal 15 gennaio 2000 al 15 dicembre 2026 sono 26 anni, 11 mesi e 0 giorni, cioè 9.831 giorni.",
+    "Dal 4 maggio 2026 al 18 maggio 2026 sono 14 giorni, ovvero esattamente 2 settimane, con 10 giorni feriali."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcolano anni, mesi e giorni?",
+      "a": "Il calcolatore aggiunge mesi interi alla data di inizio finché il risultato non supera la data di fine, poi conta i giorni rimasti. Quando un mese è troppo corto, la data passa all'ultimo giorno di quel mese."
+    },
+    {
+      "q": "La data di fine è inclusa nel conteggio?",
+      "a": "No. Il risultato è il tempo dalla data di inizio fino alla data di fine, quindi dal 1° gennaio al 2 gennaio è 1 giorno. Aggiungi un giorno se vuoi contare entrambe le date."
+    },
+    {
+      "q": "Cosa significa il dato dei giorni feriali?",
+      "a": "È il numero di giorni dal lunedì al venerdì dalla data di inizio fino alla data di fine esclusa. Non conosce le festività."
+    },
+    {
+      "q": "Perché l'ordine delle date non conta?",
+      "a": "Se la data di fine è precedente a quella di inizio, il calcolatore le scambia e te lo segnala, così il risultato non è mai negativo."
+    },
+    {
+      "q": "Usa i fusi orari?",
+      "a": "No. Lavora con semplici date di calendario, quindi il risultato è lo stesso ovunque ti trovi."
+    },
+    {
+      "q": "I miei dati vengono salvati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

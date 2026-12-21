@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Scrivi o incolla il tuo testo nel riquadro.",
+    "Leggi i conteggi: caratteri con spazi, senza spazi, lettere, cifre e altro.",
+    "Scegli un limite, ad esempio 280 per un post breve o 160 per una meta description.",
+    "Il contatore mostra quanti caratteri restano, o di quanti hai superato il limite."
+  ],
+  "benefits": [
+    "Conteggi in tempo reale di caratteri con e senza spazi, lettere, cifre, spazi, punteggiatura e righe.",
+    "Limiti già pronti per post, SMS, titoli e descrizioni per i motori di ricerca, oppure imposta il tuo.",
+    "Conta le emoji e le lettere accentate come singoli caratteri, come fanno la maggior parte delle piattaforme.",
+    "Privato e istantaneo: il tuo testo non lascia mai il tuo browser."
+  ],
+  "examples": [
+    "La frase Hello, world! ha 13 caratteri, 12 senza lo spazio, e 2 di questi sono punteggiatura.",
+    "Un post di 281 caratteri supera di 1 il limite di 280 caratteri."
+  ],
+  "faq": [
+    {
+      "q": "Gli spazi contano come caratteri?",
+      "a": "Sì, gli spazi sono caratteri. Il contatore mostra il totale con gli spazi e quello senza, così puoi usare quello che serve alla tua piattaforma."
+    },
+    {
+      "q": "Come vengono contate le emoji?",
+      "a": "Qui ogni emoji conta come un carattere. Alcune piattaforme contano certe emoji come due, quindi lascia un po' di margine se sei vicino a un limite."
+    },
+    {
+      "q": "Quanto dovrebbe essere lunga una meta description?",
+      "a": "I motori di ricerca di solito mostrano circa 150-160 caratteri, e le descrizioni più lunghe vengono tagliate. Un titolo di circa 50-60 caratteri si vede per intero."
+    },
+    {
+      "q": "Qual è il limite di un SMS?",
+      "a": "Un singolo SMS contiene 160 caratteri con l'alfabeto di base. I messaggi più lunghi vengono divisi, e quelli con emoji o alcune lettere non latine hanno un limite più basso."
+    },
+    {
+      "q": "In cosa è diverso dal Contaparole?",
+      "a": "Il Contaparole si concentra su parole, frasi e tempo di lettura. Questo strumento si concentra sul conteggio esatto dei caratteri e sui limiti."
+    },
+    {
+      "q": "Il mio testo viene salvato o inviato da qualche parte?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie Ihr Gehalt ein und wählen Sie, ob es pro Stunde, Tag, Woche, zwei Wochen, Monat oder Jahr gilt.",
+    "Passen Sie Stunden pro Woche, Tage pro Woche und Wochen pro Jahr an, wenn sie von 40, 5 und 52 abweichen.",
+    "Lesen Sie Ihr Gehalt für jeden Zeitraum ab.",
+    "Für das Nettogehalt geben Sie Ihr Jahresgehalt, einen Steuersatz und sonstige Abzüge ein."
+  ],
+  "benefits": [
+    "Rechnet Stunden-, Tages-, Wochen-, Zweiwochen-, Monats- und Jahresgehalt in einem Zug um.",
+    "Sie wählen die Arbeitszeiten, daher sind auch Teilzeit und ungewöhnliche Arbeitszeitmodelle abgedeckt.",
+    "Die Nettoschätzung nutzt den von Ihnen eingegebenen Steuersatz und funktioniert daher in jedem Land.",
+    "Privat: Ihr Gehalt wird nie hochgeladen."
+  ],
+  "examples": [
+    "25 pro Stunde bei 40 Stunden pro Woche über 52 Wochen sind 52.000 pro Jahr oder 4.333,33 pro Monat.",
+    "60.000 pro Jahr mit 20 % Steuer und 5 % sonstigen Abzügen ergeben etwa 45.000 pro Jahr netto."
+  ],
+  "faq": [
+    {
+      "q": "Berechnet das meine genaue Steuer?",
+      "a": "Nein. Die tatsächliche Steuer hängt von Ihrem Land, Freibeträgen und Stufen ab und ändert sich jedes Jahr. Dieses Tool wendet einen einheitlichen Satz an, den Sie eingeben, das Nettogehalt ist also eine Schätzung."
+    },
+    {
+      "q": "Wie wird der Stundenlohn in ein Jahresgehalt umgerechnet?",
+      "a": "Stundenlohn mal Stunden pro Woche mal Wochen pro Jahr. Die Vorgaben sind 40 Stunden und 52 Wochen, Sie können sie ändern."
+    },
+    {
+      "q": "Wie berücksichtige ich bezahlten Urlaub?",
+      "a": "Bezahlter Urlaub gehört normalerweise zu den 52 Wochen, lassen Sie es also bei 52. Werden Sie nur für die Wochen bezahlt, in denen Sie arbeiten, verringern Sie die Wochen pro Jahr."
+    },
+    {
+      "q": "Was soll ich als sonstige Abzüge eingeben?",
+      "a": "Rente, Krankenversicherung, Sozialversicherung und Gewerkschaftsbeiträge. Geben Sie einen Prozentsatz Ihres Gehalts, einen festen Jahresbetrag oder beides ein."
+    },
+    {
+      "q": "Welche Währung wird verwendet?",
+      "a": "Jede. Das Tool rechnet keine Währungen um, die Ergebnisse stehen also in der Währung, die Sie eingegeben haben."
+    }
+  ]
+}

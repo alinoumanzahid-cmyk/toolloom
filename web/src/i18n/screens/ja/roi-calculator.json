@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "投資額は0より大きい値にしてください。",
+    "error.finalNegative": "最終的な価値にマイナスの値は使えません。",
+    "error.yearsNegative": "年数にマイナスの値は使えません。",
+    "investment.title": "あなたの投資",
+    "field.invested": "投資額",
+    "field.finalValue": "最終的な価値",
+    "field.years": "保有年数",
+    "field.optional": "任意",
+    "return.title": "リターン",
+    "result.profit": "純利益",
+    "result.roi": "ROI",
+    "result.annual": "年平均",
+    "empty": "投資額と最終的な価値を入力してください。"
+  }
+}

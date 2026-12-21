@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "НДС",
+    "tax.name.salesTax": "налог с продаж",
+    "tax.name.gst": "GST",
+    "tax.price": "Цена",
+    "tax.error.negative": "Сумма не может быть отрицательной.",
+    "tax.error.rate": "Ставка ({tax}) должна быть от 0 до 100.",
+    "tax.card.amount": "Ваша сумма",
+    "tax.card.results": "Результаты",
+    "tax.mode.legend": "Что вы хотите сделать?",
+    "tax.mode.add": "Добавить налог ({tax}) к цене",
+    "tax.mode.remove": "Убрать налог ({tax}) из цены",
+    "tax.amountWithout": "{label} (без налога: {tax})",
+    "tax.amountWith": "{label} (с налогом: {tax})",
+    "tax.rate": "Ставка ({tax}), %",
+    "tax.commonRates": "Распространённые ставки",
+    "tax.split": "Разделить налог на {a} и {b}",
+    "tax.note": "Налоговые ставки зависят от страны, региона и товара и со временем меняются. Введите ставку, которая действует для вас.",
+    "tax.priceWithout": "Цена без налога ({tax})",
+    "tax.taxAmount": "Сумма налога ({tax})",
+    "tax.priceWith": "Цена с налогом ({tax})",
+    "tax.enterAmount": "Введите сумму."
+  }
+}

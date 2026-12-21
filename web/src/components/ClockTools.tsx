@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { durationMs, formatCountdown, formatStopwatch, lapTimes } from '@/lib/dates/clock';
 
 function beep() {
@@ -16,16 +17,18 @@ function beep() {
   } catch { /* no sound available */ }
 }
 
-const PRESETS: [string, number, number, number][] = [['1 min', 0, 1, 0], ['5 min', 0, 5, 0], ['10 min', 0, 10, 0], ['25 min', 0, 25, 0], ['1 hour', 1, 0, 0]];
+const PRESETS: [string, number, number, number][] = [['preset.1min', 0, 1, 0], ['preset.5min', 0, 5, 0], ['preset.10min', 0, 10, 0], ['preset.25min', 0, 25, 0], ['preset.1hour', 1, 0, 0]];
+// s('preset.1min') s('preset.5min') s('preset.10min') s('preset.25min') s('preset.1hour')
 
 export function OnlineTimer() {
+  const { s } = useScreen();
   const [h, setH] = useState('0');
   const [m, setM] = useState('5');
-  const [s, setS] = useState('0');
+  const [sec, setSec] = useState('0');
   const [state, setState] = useState<'idle' | 'running' | 'paused' | 'done'>('idle');
   const [left, setLeft] = useState(0);
   const endRef = useRef(0);
-  const total = durationMs(Number(h), Number(m), Number(s));
+  const total = durationMs(Number(h), Number(m), Number(sec));
 
   useEffect(() => {
     if (state !== 'running') return;
@@ -44,34 +47,34 @@ export function OnlineTimer() {
   const pause = () => { setLeft(endRef.current - Date.now()); setState('paused'); };
   const resume = () => { endRef.current = Date.now() + left; setState('running'); };
   const reset = () => setState('idle');
-  const preset = (a: number, b: number, c: number) => { setH(String(a)); setM(String(b)); setS(String(c)); setState('idle'); };
+  const preset = (a: number, b: number, c: number) => { setH(String(a)); setM(String(b)); setSec(String(c)); setState('idle'); };
   const idle = state === 'idle';
 
   return (
-    <section className="tool-box" aria-label="Online timer">
+    <section className="tool-box" aria-label={s('aria.timer')}>
       {idle ? (
         <>
           <div className="controls">
-            <label className="field"><span>Hours</span><input type="number" min={0} max={99} value={h} onChange={(e) => setH(e.target.value)} /></label>
-            <label className="field"><span>Minutes</span><input type="number" min={0} value={m} onChange={(e) => setM(e.target.value)} /></label>
-            <label className="field"><span>Seconds</span><input type="number" min={0} value={s} onChange={(e) => setS(e.target.value)} /></label>
+            <label className="field"><span>{s('hours')}</span><input type="number" min={0} max={99} value={h} onChange={(e) => setH(e.target.value)} /></label>
+            <label className="field"><span>{s('minutes')}</span><input type="number" min={0} value={m} onChange={(e) => setM(e.target.value)} /></label>
+            <label className="field"><span>{s('seconds')}</span><input type="number" min={0} value={sec} onChange={(e) => setSec(e.target.value)} /></label>
           </div>
-          <div className="actions" role="group" aria-label="Quick times">
-            {PRESETS.map(([label, a, b, c]) => <button key={label} type="button" className="btn" onClick={() => preset(a, b, c)}>{label}</button>)}
+          <div className="actions" role="group" aria-label={s('aria.quickTimes')}>
+            {PRESETS.map(([label, a, b, c]) => <button key={label} type="button" className="btn" onClick={() => preset(a, b, c)}>{s(label)}</button>)}
           </div>
-          {!total && <p className="error" role="status">Enter a time greater than zero, up to 99 hours.</p>}
+          {!total && <p className="error" role="status">{s('error.empty')}</p>}
         </>
       ) : (
         <p className="big-result" data-testid="timer-display" role="timer" aria-live="off">{state === 'done' ? '00:00' : formatCountdown(left)}</p>
       )}
-      {state === 'done' && <p role="alert" data-testid="timer-done"><strong>Time is up!</strong></p>}
+      {state === 'done' && <p role="alert" data-testid="timer-done"><strong>{s('done')}</strong></p>}
       <div className="actions">
-        {idle && <button type="button" className="btn btn-primary" onClick={start} disabled={!total}>Start</button>}
-        {state === 'running' && <button type="button" className="btn btn-primary" onClick={pause}>Pause</button>}
-        {state === 'paused' && <button type="button" className="btn btn-primary" onClick={resume}>Resume</button>}
-        {!idle && <button type="button" className="btn" onClick={reset}>{state === 'done' ? 'Set a new time' : 'Reset'}</button>}
+        {idle && <button type="button" className="btn btn-primary" onClick={start} disabled={!total}>{s('start')}</button>}
+        {state === 'running' && <button type="button" className="btn btn-primary" onClick={pause}>{s('pause')}</button>}
+        {state === 'paused' && <button type="button" className="btn btn-primary" onClick={resume}>{s('resume')}</button>}
+        {!idle && <button type="button" className="btn" onClick={reset}>{state === 'done' ? s('setNew') : s('common.reset')}</button>}
       </div>
-      <p className="muted"><small>Keep this tab open. It plays a short beep when the time is up, so turn your sound on. Browsers can slow a tab in the background, but the timer still finishes on time.</small></p>
+      <p className="muted"><small>{s('note')}</small></p>
     </section>
   );
 }

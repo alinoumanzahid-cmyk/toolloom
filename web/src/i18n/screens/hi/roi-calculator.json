@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "निवेश की राशि शून्य से ज़्यादा होनी चाहिए।",
+    "error.finalNegative": "अंतिम मूल्य नकारात्मक नहीं हो सकता।",
+    "error.yearsNegative": "सालों की संख्या नकारात्मक नहीं हो सकती।",
+    "investment.title": "आपका निवेश",
+    "field.invested": "निवेश की राशि",
+    "field.finalValue": "अंतिम मूल्य",
+    "field.years": "कितने साल रखा",
+    "field.optional": "वैकल्पिक",
+    "return.title": "आपका रिटर्न",
+    "result.profit": "शुद्ध मुनाफ़ा",
+    "result.roi": "ROI",
+    "result.annual": "औसतन हर साल",
+    "empty": "निवेश की राशि और अंतिम मूल्य डालें।"
+  }
+}

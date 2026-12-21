@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie Ihr JSON in das Feld ein.",
+    "Wählen Sie 2 Leerzeichen, 4 Leerzeichen, Tabulator oder Minimieren.",
+    "Setzen Sie den Haken bei Schlüssel von A bis Z sortieren, wenn die Schlüssel geordnet sein sollen.",
+    "Klicken Sie auf Kopieren."
+  ],
+  "benefits": [
+    "Lesbare Einzüge oder eine minimierte Version in einer Zeile.",
+    "Große Zahlen behalten jede Ziffer.",
+    "Fehlermeldungen zeigen Zeile und Spalte.",
+    "Privat: Ihre Daten verlassen Ihren Browser nie."
+  ],
+  "examples": [
+    "Machen Sie aus einer einzeiligen API-Antwort lesbares, eingerücktes JSON.",
+    "Minimieren Sie eine Konfigurationsdatei, bevor Sie sie in eine Anfrage einfügen."
+  ],
+  "faq": [
+    {
+      "q": "Verändert es meine Zahlen?",
+      "a": "Nein. Zahlen und Zeichenfolgen werden genau so kopiert, wie Sie sie eingegeben haben. Eine lange ID wie 12345678901234567890 wird also nicht gerundet, wie es viele Formatierer tun."
+    },
+    {
+      "q": "Was bewirkt Schlüssel sortieren?",
+      "a": "Es bringt die Schlüssel jedes Objekts in die Reihenfolge A bis Z. Arrays behalten ihre Reihenfolge."
+    },
+    {
+      "q": "Was ist, wenn mein JSON ungültig ist?",
+      "a": "Sie sehen eine Meldung mit Zeile und Spalte. Häufige Ursachen sind ein überzähliges Komma am Ende, einfache Anführungszeichen oder ein fehlendes Anführungszeichen."
+    },
+    {
+      "q": "Akzeptiert es Kommentare oder überzählige Kommas?",
+      "a": "Nein. Es folgt streng dem JSON-Standard, der beides nicht erlaubt."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

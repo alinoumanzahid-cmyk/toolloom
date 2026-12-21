@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "난수 생성기",
+    "random.smallest": "최솟값",
+    "random.largest": "최댓값",
+    "random.howMany": "개수",
+    "options": "옵션",
+    "random.noRepeats": "중복 없음",
+    "random.error.whole": "최솟값과 최댓값은 정수로 입력하세요.",
+    "random.error.limit": "-1,000,000,000에서 1,000,000,000 사이의 숫자를 사용하세요.",
+    "random.error.order": "최솟값은 최댓값보다 클 수 없습니다.",
+    "random.error.count": "숫자는 1개에서 {max}개 사이로 요청하세요.",
+    "random.error.unique": "이 범위에는 서로 다른 숫자가 {total}개뿐이라 중복 없는 숫자 {count}개는 만들 수 없습니다.",
+    "random.range": "{min}부터 {max}까지의 정수, 한 번에 최대 {count}개.",
+    "generate": "생성",
+    "random.output": "숫자",
+    "pressGenerate": "생성 버튼을 누르세요.",
+    "common.copied": "복사됨",
+    "random.copyComma": "복사 (쉼표로 구분)"
+  }
+}

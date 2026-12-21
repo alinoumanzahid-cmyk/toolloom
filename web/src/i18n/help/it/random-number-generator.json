@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Inserisci il numero minimo e il massimo.",
+    "Inserisci quanti numeri vuoi.",
+    "Spunta Senza ripetizioni se ogni numero può comparire una sola volta.",
+    "Premi Genera, poi Copia."
+  ],
+  "benefits": [
+    "Qualsiasi intervallo da -1.000.000.000 a 1.000.000.000.",
+    "Fino a 1.000 numeri alla volta.",
+    "Opzione senza ripetizioni per estrazioni eque.",
+    "Senza distorsioni: usa numeri casuali sicuri."
+  ],
+  "examples": [
+    "Scegli 6 numeri diversi da 1 a 49.",
+    "Lancia un dado a 20 facce usando da 1 a 20."
+  ],
+  "faq": [
+    {
+      "q": "I numeri sono davvero casuali?",
+      "a": "Provengono dal generatore casuale sicuro del tuo browser, adatto a estrazioni e giochi. Non è un sistema di lotteria certificato."
+    },
+    {
+      "q": "Include il numero minimo e il massimo?",
+      "a": "Sì, possono uscire entrambi."
+    },
+    {
+      "q": "Cosa fa Senza ripetizioni?",
+      "a": "Ogni numero compare al massimo una volta, come pescando da un cappello. Non puoi chiedere più numeri di quanti ne contenga l'intervallo."
+    },
+    {
+      "q": "È equo, senza preferenza per i numeri piccoli?",
+      "a": "Sì. Scarta i valori che favorirebbero alcuni numeri, quindi ogni numero ha la stessa probabilità."
+    },
+    {
+      "q": "Funziona offline?",
+      "a": "Sì, una volta caricata la pagina."
+    }
+  ]
+}

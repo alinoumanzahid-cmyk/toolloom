@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "Online timer",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "aria.quickTimes": "Quick times",
+    "preset.1min": "1 min",
+    "preset.5min": "5 min",
+    "preset.10min": "10 min",
+    "preset.25min": "25 min",
+    "preset.1hour": "1 hour",
+    "error.empty": "Enter a time greater than zero, up to 99 hours.",
+    "done": "Time is up!",
+    "start": "Start",
+    "pause": "Pause",
+    "resume": "Resume",
+    "setNew": "Set a new time",
+    "note": "Keep this tab open. It plays a short beep when the time is up, so turn your sound on. Browsers can slow a tab in the background, but the timer still finishes on time."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "chooseDates": "2つの日付を選択",
+    "startDate": "開始日",
+    "endDate": "終了日",
+    "invalidDates": "正しい日付を入力してください。",
+    "theDifference": "日付の差",
+    "result.main": "{years}{months}{days}",
+    "result.weeks": "{weeks}{days}",
+    "unit.year.other": "{n}年",
+    "unit.month.other": "{n}か月",
+    "unit.week.other": "{n}週間",
+    "unit.day.other": "{n}日",
+    "swapped": "終了日が開始日より前だったため、日付を入れ替えました。",
+    "totalDays": "合計日数",
+    "weeksAndDays": "週と日",
+    "totalMonths": "合計月数",
+    "weekdays": "平日（月～金）",
+    "note": "開始日から終了日の前日まで数えます。祝日は除外されません。",
+    "empty": "両方の日付を入力すると差が表示されます。"
+  }
+}

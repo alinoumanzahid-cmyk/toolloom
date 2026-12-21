@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "Character counter",
+    "yourText": "Your text",
+    "placeholder": "Type or paste your text here…",
+    "limit": "Limit",
+    "customLimit": "Custom limit",
+    "customLimitChars": "Custom limit (characters)",
+    "preset.post": "Short post (280)",
+    "preset.sms": "Text message (160)",
+    "preset.title": "Meta title (60)",
+    "preset.description": "Meta description (160)",
+    "preset.caption": "Photo caption (2,200)",
+    "limitInvalid": "Enter a whole number above zero for the limit.",
+    "overLimit": "{n} over the limit",
+    "charsLeft": "{n} characters left",
+    "stat.characters": "Characters",
+    "stat.charactersNoSpaces": "Characters (no spaces)",
+    "stat.letters": "Letters",
+    "stat.digits": "Digits",
+    "stat.spaces": "Spaces",
+    "stat.punctuation": "Punctuation",
+    "stat.lines": "Lines"
+  }
+}

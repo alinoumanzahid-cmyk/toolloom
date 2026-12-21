@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ajoutez une ou plusieurs images.",
+    "Utilisez les boutons pour pivoter à gauche, pivoter à droite, pivoter de 180 degrés ou retourner.",
+    "Vérifiez la nouvelle taille affichée pour chaque image.",
+    "Téléchargez le résultat, ou toutes les images en ZIP."
+  ],
+  "benefits": [
+    "Redresse les photos couchées en quelques secondes.",
+    "Pivotez et retournez en même temps, et traitez plusieurs images à la fois.",
+    "Enregistre dans le même format que l'original, en taille réelle.",
+    "Privé : vos images ne quittent jamais votre appareil."
+  ],
+  "examples": [
+    "Faites pivoter de 90 degrés à droite une photo de téléphone couchée de 4000 par 3000 pour obtenir 3000 par 4000.",
+    "Retournez un selfie horizontalement pour obtenir son image miroir."
+  ],
+  "faq": [
+    {
+      "q": "Pivoter diminue-t-il la qualité ?",
+      "a": "Le PNG reste exact. Le JPG et le WebP sont enregistrés à nouveau avec une qualité de 92 %, ce qui provoque un changement minime, invisible en pratique."
+    },
+    {
+      "q": "Puis-je pivoter selon un angle quelconque ?",
+      "a": "Cet outil tourne par quarts de tour (90, 180 et 270 degrés) et retourne, ce qui garde chaque image nette et en taille réelle."
+    },
+    {
+      "q": "Quelle est la différence entre pivoter et retourner ?",
+      "a": "Pivoter fait tourner l'image comme l'aiguille d'une horloge. Retourner la renverse en miroir, de gauche à droite ou de haut en bas."
+    },
+    {
+      "q": "Les photos de mon téléphone s'afficheront-elles dans le bon sens ?",
+      "a": "Oui. L'orientation des photos enregistrée par les téléphones est appliquée à l'ouverture de l'image, puis votre rotation s'ajoute par-dessus."
+    },
+    {
+      "q": "Mes images sont-elles envoyées en ligne ?",
+      "a": "Non. Elles sont modifiées dans votre navigateur et jamais envoyées à un serveur."
+    }
+  ]
+}

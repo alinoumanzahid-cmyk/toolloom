@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Inserisci l'importo che hai investito.",
+    "Inserisci il valore finale, cioè quanto hai ricevuto indietro o quanto vale ora.",
+    "Se vuoi, inserisci per quanti anni lo hai tenuto.",
+    "Leggi il profitto netto, il ROI e il rendimento annualizzato."
+  ],
+  "benefits": [
+    "Mostra il ROI totale e il rendimento medio annuo, così puoi confrontare investimenti tenuti per periodi diversi.",
+    "Funziona per azioni, immobili, progetti aziendali, spese di marketing o qualsiasi cosa con un costo e un risultato.",
+    "Messaggi chiari per i numeri impossibili, come un investimento pari a zero.",
+    "Privato e istantaneo: nulla di ciò che scrivi lascia il tuo browser."
+  ],
+  "examples": [
+    "Investire 1.000 e finire con 1.500 è un profitto di 500 e un ROI del 50%.",
+    "Lo stesso guadagno del 50% in 3 anni è circa il 14,47% all'anno, non il 16,67%."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola il ROI?",
+      "a": "Sottrai l'importo investito dal valore finale, dividi per l'importo investito e moltiplica per 100. Per 1.000 che diventano 1.500, il ROI è (1.500 - 1.000) / 1.000 = 50%."
+    },
+    {
+      "q": "Cos'è il ROI annualizzato?",
+      "a": "È il tasso annuo costante che farebbe crescere il tuo investimento fino al valore finale negli anni in cui l'hai tenuto. Ti permette di confrontare in modo corretto un investimento di 3 anni con uno di 1 anno."
+    },
+    {
+      "q": "Perché il rendimento annualizzato non è semplicemente il ROI diviso per gli anni?",
+      "a": "I rendimenti si compongono, quindi ogni anno si basa sul precedente. Dividere per gli anni lo ignora e sovrastima il tasso annuo."
+    },
+    {
+      "q": "Il ROI include commissioni e tasse?",
+      "a": "Solo se le includi tu. Aggiungi le commissioni all'importo investito, oppure sottraile dal valore finale, per vedere il tuo rendimento reale."
+    },
+    {
+      "q": "Il ROI può essere negativo?",
+      "a": "Sì. Se il valore finale è inferiore a quanto hai investito, il ROI è negativo e mostra la tua perdita in percentuale."
+    },
+    {
+      "q": "È una consulenza finanziaria?",
+      "a": "No. È un calcolatore per i tuoi numeri. I rendimenti passati non prevedono i risultati futuri."
+    }
+  ]
+}

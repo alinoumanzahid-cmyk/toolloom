@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Yatırdığınız tutarı girin.",
+    "Son değeri girin; yani geri aldığınız veya şu an değerinin ne olduğu.",
+    "İsterseniz kaç yıl elde tuttuğunuzu girin.",
+    "Net kârı, ROI’yi ve yıllıklandırılmış getiriyi okuyun."
+  ],
+  "benefits": [
+    "Toplam ROI’yi ve ortalama yıllık getiriyi gösterir, böylece farklı sürelerle tutulan yatırımları karşılaştırabilirsiniz.",
+    "Hisse senetleri, gayrimenkul, iş projeleri, pazarlama harcaması veya maliyeti ve sonucu olan her şey için çalışır.",
+    "Sıfır yatırım gibi imkânsız sayılar için net mesajlar.",
+    "Gizli ve anında: yazdığınız hiçbir şey tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "1.000 yatırıp 1.500 ile bitirmek 500 kâr ve %50 ROI demektir.",
+    "Aynı %50 kazanç 3 yılda yıllık yaklaşık %14,47’dir, %16,67 değil."
+  ],
+  "faq": [
+    {
+      "q": "ROI nasıl hesaplanır?",
+      "a": "Son değerden yatırılan tutarı çıkarın, yatırılan tutara bölün ve 100 ile çarpın. 1.000’in 1.500 olması için ROI (1.500 - 1.000) / 1.000 = %50’dir."
+    },
+    {
+      "q": "Yıllıklandırılmış ROI nedir?",
+      "a": "Yatırımınızı elde tuttuğunuz yıllar boyunca son değere büyütecek sabit yıllık orandır. 3 yıllık bir yatırımı 1 yıllık bir yatırımla adil biçimde karşılaştırmanızı sağlar."
+    },
+    {
+      "q": "Yıllıklandırılmış getiri neden ROI’nin yıllara bölünmesi değil?",
+      "a": "Getiriler bileşik işler, yani her yıl bir öncekinin üzerine kurulur. Yıllara bölmek bunu yok sayar ve yıllık oranı olduğundan yüksek gösterir."
+    },
+    {
+      "q": "ROI ücretleri ve vergileri içerir mi?",
+      "a": "Yalnızca siz eklerseniz. Gerçek getirinizi görmek için ücretleri yatırılan tutara ekleyin veya son değerden düşün."
+    },
+    {
+      "q": "ROI negatif olabilir mi?",
+      "a": "Evet. Son değer yatırdığınızdan düşükse ROI negatiftir ve yüzde olarak zararınızı gösterir."
+    },
+    {
+      "q": "Bu finansal tavsiye mi?",
+      "a": "Hayır. Kendi sayılarınız için bir hesaplayıcıdır. Geçmiş getiriler gelecekteki sonuçları öngörmez."
+    }
+  ]
+}

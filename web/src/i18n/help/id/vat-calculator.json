@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih Tambahkan PPN atau Hapus PPN.",
+    "Masukkan harga dan tarif PPN.",
+    "Gunakan tombol tarif cepat jika ada yang cocok.",
+    "Lihat jumlah bersih, PPN, dan jumlah kotor."
+  ],
+  "benefits": [
+    "Bekerja dua arah.",
+    "Tarif apa pun, dengan tombol cepat.",
+    "Menampilkan jumlah bersih, PPN, dan jumlah kotor.",
+    "Pribadi: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Tambahkan PPN 20% ke 100,00 untuk mendapat 120,00.",
+    "Hapus PPN 20% dari 120,00 untuk menemukan harga bersih 100,00."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara menghapus PPN dari sebuah harga?",
+      "a": "Bagi harga dengan 1 ditambah tarif. Untuk 20%, bagi dengan 1,2. Kalkulator melakukan ini saat Anda memilih Hapus PPN."
+    },
+    {
+      "q": "Tarif PPN mana yang harus saya pakai?",
+      "a": "Tarif yang berlaku untuk negara dan produk Anda, yang berbeda-beda dan bisa berubah. Tombol cepat hanyalah pintasan."
+    },
+    {
+      "q": "Apakah hasilnya dibulatkan?",
+      "a": "Ya, ke dua angka desimal, seperti pada faktur."
+    },
+    {
+      "q": "Bisakah dipakai untuk pajak lain?",
+      "a": "Bisa. Alat ini berfungsi untuk pajak persentase apa pun, tetapi ada halaman terpisah untuk pajak penjualan dan GST."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

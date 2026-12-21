@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "Recortador de imágenes",
+    "message.onlyFirst": "Solo se usa la primera imagen. Recorta una imagen a la vez.",
+    "message.unreadable": "No se pudo leer la imagen.",
+    "message.fellBack": "Tu navegador no puede guardar ese formato, así que se usó PNG.",
+    "message.saveFailed": "No se pudo guardar el recorte.",
+    "preview.aria": "Vista previa. Arrastra para mover el recuadro de recorte.",
+    "aspectRatio": "Proporción",
+    "ratio.original": "Forma original",
+    "ratio.square": "1:1 cuadrada",
+    "ratio.wide": "16:9 panorámica",
+    "ratio.story": "9:16 historia",
+    "ratio.portrait": "3:4 vertical",
+    "zoom": "Zoom",
+    "zoomPrefix": "Zoom: ",
+    "horizontal": "Posición horizontal",
+    "vertical": "Posición vertical",
+    "saveAs": "Guardar como",
+    "format.same": "Igual que el original",
+    "croppedSizePrefix": "Tamaño del recorte: ",
+    "saving": "Guardando…",
+    "download": "Descargar imagen recortada",
+    "chooseAnother": "Elegir otra imagen"
+  }
+}

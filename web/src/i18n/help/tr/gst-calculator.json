@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "GST ekle veya GST’yi çıkar seçeneğini seçin.",
+    "Fiyatı ve GST oranını girin.",
+    "CGST ve SGST gerekiyorsa bölme seçeneğini işaretleyin.",
+    "Net fiyatı, GST’yi ve toplamı okuyun."
+  ],
+  "benefits": [
+    "Her iki yönde de çalışır.",
+    "İsteğe bağlı CGST ve SGST yarıları.",
+    "Hızlı düğmelerle her oran.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "1.000’e %18 GST ekleyerek 1.180 elde edin.",
+    "1.180’den GST’yi çıkarın ve vergiyi CGST ve SGST olarak bölün."
+  ],
+  "faq": [
+    {
+      "q": "Hangi GST oranını kullanmalıyım?",
+      "a": "Ülkenizde mal veya hizmetleriniz için geçerli olan oranı. Oranlar değişir, bu yüzden güncel olanlara bakın. Düğmeler yalnızca kısayoldur."
+    },
+    {
+      "q": "CGST ve SGST nedir?",
+      "a": "Hindistan’da bir eyalet içindeki satışlardaki GST, normalde eşit olan merkezi bir kısma ve bir eyalet kısmına bölünür. Bölme seçeneği vergiyi ikiye ayırır."
+    },
+    {
+      "q": "Vergi tek sayıda paise veya sent olursa ne olur?",
+      "a": "Yarılar, birlikte toplam vergiyle tam olarak eşleşecek şekilde yuvarlanır."
+    },
+    {
+      "q": "Hindistan dışında kullanabilir miyim?",
+      "a": "Evet. Avustralya, Kanada veya Yeni Zelanda gibi GST uygulayan her ülke bunu bölme olmadan kullanabilir."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

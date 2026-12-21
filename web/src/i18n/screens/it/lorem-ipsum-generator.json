@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Generatore di Lorem ipsum",
+    "amount": "Quantità",
+    "type": "Tipo",
+    "unit.paragraphs": "Paragrafi",
+    "unit.sentences": "Frasi",
+    "unit.words": "Parole",
+    "options": "Opzioni",
+    "start": "Inizia con “Lorem ipsum dolor sit amet”",
+    "upTo.paragraphs": "Fino a {max} paragrafi.",
+    "upTo.sentences": "Fino a {max} frasi.",
+    "upTo.words": "Fino a {max} parole.",
+    "generated": "Testo generato",
+    "newText": "Nuovo testo"
+  }
+}

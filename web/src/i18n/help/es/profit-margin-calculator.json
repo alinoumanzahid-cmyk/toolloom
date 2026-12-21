@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Para revisar un precio, introduce el costo y el precio de venta.",
+    "Lee la ganancia, el margen de ganancia y el margen sobre costo.",
+    "Para fijar un precio, introduce el costo y elige un margen objetivo o un margen sobre costo objetivo.",
+    "Lee el precio de venta que necesitas y la ganancia que te deja."
+  ],
+  "benefits": [
+    "Muestra el margen y el margen sobre costo lado a lado, para que nunca los confundas.",
+    "Funciona en ambos sentidos: del precio a la ganancia, o del margen objetivo al precio.",
+    "Funciona con cualquier moneda, con mensajes claros cuando un número no es posible.",
+    "Privado e instantáneo: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "Un costo de 60 y un precio de 100 dan una ganancia de 40, un margen del 40% y un margen sobre costo del 66,67%.",
+    "Para ganar un margen del 40% con un costo de 60, vende a 100. Un margen sobre costo del 40% sería solo 84."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál es la diferencia entre margen y margen sobre costo?",
+      "a": "El margen es la ganancia como porcentaje del precio de venta. El margen sobre costo (markup) es la ganancia como porcentaje del costo. Para la misma venta, el margen sobre costo siempre es el número mayor, salvo que la ganancia sea cero."
+    },
+    {
+      "q": "¿Cómo calculo el margen de ganancia?",
+      "a": "Resta el costo al precio, divide entre el precio y multiplica por 100. Para un precio de 100 y un costo de 60, el margen es (100 - 60) / 100 = 40%."
+    },
+    {
+      "q": "¿Cómo encuentro el precio para un margen objetivo?",
+      "a": "Divide el costo entre 1 menos el margen en decimal. Con un costo de 60 y un margen del 40%, el precio es 60 / 0,6 = 100."
+    },
+    {
+      "q": "¿Por qué el margen no puede ser 100% o más?",
+      "a": "Un margen del 100% significaría que el costo es cero, así que el precio sería ilimitado. Los márgenes deben ser menores que 100%."
+    },
+    {
+      "q": "¿Incluye impuestos, envío o comisiones?",
+      "a": "No. Suma esos conceptos al costo primero si quieres que se reflejen, para que el resultado muestre tu ganancia real."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

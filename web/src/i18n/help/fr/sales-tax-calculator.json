@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez Ajouter la taxe de vente ou Retirer la taxe de vente.",
+    "Saisissez le prix et votre taux de taxe de vente.",
+    "Utilisez un bouton de taux rapide si l'un convient.",
+    "Lisez le prix, la taxe et le total."
+  ],
+  "benefits": [
+    "Fonctionne dans les deux sens.",
+    "Utilisez votre taux combiné d'État et local.",
+    "Affiche le prix, la taxe et le total.",
+    "Privé : rien n'est envoyé en ligne."
+  ],
+  "examples": [
+    "Ajoutez 8,25 % à un article à 19,99 pour voir le total.",
+    "Retrouvez le prix avant taxe à partir du total d'un ticket de caisse."
+  ],
+  "faq": [
+    {
+      "q": "Quel taux dois-je saisir ?",
+      "a": "Votre taux combiné : celui de l'État plus celui du comté et de la ville, s'ils s'appliquent. Il varie selon le lieu et le produit, vérifiez donc votre taux local."
+    },
+    {
+      "q": "Comment retirer la taxe de vente d'un total ?",
+      "a": "Divisez le total par 1 plus le taux. Le calculateur le fait quand vous choisissez Retirer la taxe de vente."
+    },
+    {
+      "q": "Gère-t-il plusieurs articles ?",
+      "a": "Saisissez le prix cumulé des articles. La taxe est calculée sur ce total."
+    },
+    {
+      "q": "Le résultat est-il arrondi ?",
+      "a": "Oui, à deux décimales."
+    },
+    {
+      "q": "Mes données sont-elles envoyées en ligne ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

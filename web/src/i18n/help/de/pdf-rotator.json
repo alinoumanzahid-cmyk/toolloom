@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie Ihre PDF hinzu.",
+    "Wählen Sie die Drehung: 90° nach rechts, 90° nach links oder 180°.",
+    "Lassen Sie Seiten leer, um jede Seite zu drehen, oder geben Sie Seiten wie 2, 4-6 ein.",
+    "Klicken Sie auf Drehen und herunterladen."
+  ],
+  "benefits": [
+    "Korrigiert gescannte Seiten, die seitlich oder auf dem Kopf gelandet sind.",
+    "Drehen Sie nur die Seiten, die es brauchen, und lassen Sie den Rest unberührt.",
+    "Bereits in der Datei gedrehte Seiten werden von ihrer aktuellen Lage aus weitergedreht.",
+    "Privat: Ihre PDF verlässt Ihr Gerät nie."
+  ],
+  "examples": [
+    "Drehen Sie die Seiten 3 und 7 eines Scans um 90° nach rechts und lassen Sie die anderen Seiten, wie sie sind.",
+    "Drehen Sie eine ganze Querformat-PDF um 90°, damit sie aufrecht gelesen werden kann."
+  ],
+  "faq": [
+    {
+      "q": "Ändert das Drehen die Qualität?",
+      "a": "Nein. Der Seiteninhalt wird nicht angetastet. Nur die Drehungseinstellung der Seite ändert sich, Text und Bilder bleiben also genauso scharf wie zuvor."
+    },
+    {
+      "q": "Kann ich nur einige Seiten drehen?",
+      "a": "Ja. Geben Sie die Seitenzahlen ein, zum Beispiel 1, 3-5, und nur diese Seiten werden gedreht."
+    },
+    {
+      "q": "Was, wenn ich eine Seite zweimal drehe?",
+      "a": "Führen Sie das Tool mit der neuen Datei erneut aus. Jeder Durchlauf dreht von der aktuellen Lage aus."
+    },
+    {
+      "q": "Kann ich um 45 Grad drehen?",
+      "a": "Nein. PDF-Seiten lassen sich nur in Schritten von 90 Grad drehen."
+    },
+    {
+      "q": "Wird meine PDF hochgeladen?",
+      "a": "Nein. Sie wird in Ihrem Browser bearbeitet und nie an einen Server gesendet."
+    },
+    {
+      "q": "Was ist mit passwortgeschützten PDFs?",
+      "a": "Diese können hier nicht geändert werden. Entfernen Sie zuerst das Passwort in dem Programm, mit dem Sie sie geschützt haben."
+    }
+  ]
+}

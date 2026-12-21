@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "ariaLabel": "PDF 转 JPG 转换器",
+    "pages.other": "{n} 页",
+    "resolution": "分辨率",
+    "dpi": "{d} DPI",
+    "dpi.screen": "{d} DPI（屏幕）",
+    "dpi.default": "{d} DPI（适合大多数用途）",
+    "dpi.print": "{d} DPI（打印）",
+    "quality": "JPG 质量：",
+    "qualityAria": "JPG 质量",
+    "pagesLabel": "页码",
+    "pagesHint": "留空为全部，或输入 1, 3-5",
+    "error.tooManyPages": "一次最多选择 {max} 页。",
+    "error.noPages": "{name}：此 PDF 没有页面。",
+    "error.noSurface": "你的浏览器无法创建绘图画布。",
+    "error.pageNotSaved": "第 {n} 页无法保存。请尝试较低的分辨率。",
+    "error.convertFailed": "无法转换此 PDF。",
+    "progress": "正在转换第 {n} 页（{i}/{total}）…",
+    "plan.all.other": "将转换全部 {n} 页。",
+    "plan.other": "将转换 {n} 页。",
+    "converting": "正在转换…",
+    "convert": "转换为 JPG",
+    "chooseAnother": "选择其他 PDF",
+    "downloadAll": "下载全部 {count} 张图片（ZIP）",
+    "downloadImage": "下载图片",
+    "result.page": "第 {n} 页",
+    "result.reduced": "（已缩小以节省内存）",
+    "downloadPage": "下载第 {n} 页"
+  }
+}

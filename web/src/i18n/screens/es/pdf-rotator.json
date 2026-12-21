@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "ariaLabel": "Rotador de PDF",
+    "error.rotateFailed": "No se pudo girar el PDF.",
+    "error.typePages": "Escribe las páginas, por ejemplo 1, 3-5, 8.",
+    "error.emptyItem": "Hay un elemento vacío. Quita la coma sobrante.",
+    "error.notRange": "\"{item}\" no es una página ni un rango. Usa números como 3 o 3-5.",
+    "error.outOfRange": "Las páginas deben estar entre 1 y {max}.",
+    "error.backwards": "\"{item}\" va al revés. Escríbelo como {b}-{a}.",
+    "result.rotated.one": "Se giró {n} página.",
+    "result.rotated.other": "Se giraron {n} páginas.",
+    "pages.one": "{n} página",
+    "pages.other": "{n} páginas",
+    "howToTurn": "Cómo girar",
+    "turn.right": "Girar 90° a la derecha (sentido horario)",
+    "turn.left": "Girar 90° a la izquierda (sentido antihorario)",
+    "turn.flip": "Girar 180° (boca abajo)",
+    "pages": "Páginas",
+    "pagesHint": "déjalo vacío para todas, o escribe por ejemplo 1, 3-5",
+    "plan.all": "Las {n} páginas se girarán {direction}.",
+    "plan.some": "{pages}: {list} se girarán {direction}.",
+    "dir.flip": "180°",
+    "dir.right": "90° a la derecha",
+    "dir.left": "90° a la izquierda",
+    "rotating": "Girando…",
+    "rotate": "Girar y descargar",
+    "chooseAnother": "Elegir otro PDF"
+  }
+}

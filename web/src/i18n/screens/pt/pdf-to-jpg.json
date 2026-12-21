@@ -1,0 +1,6 @@
+{"strings":{
+"ariaLabel":"Conversor de PDF para JPG","pages.one":"{n} página","pages.other":"{n} páginas","resolution":"Resolução","dpi":"{d} DPI","dpi.screen":"{d} DPI (tela)","dpi.default":"{d} DPI (bom para a maioria dos usos)","dpi.print":"{d} DPI (impressão)",
+"quality":"Qualidade do JPG:","qualityAria":"Qualidade do JPG","pagesLabel":"Páginas","pagesHint":"deixe vazio para todas, ou digite 1, 3-5",
+"error.tooManyPages":"Escolha no máximo {max} páginas por vez.","error.noPages":"{name}: este PDF não tem páginas.","error.noSurface":"Seu navegador não conseguiu criar uma área de desenho.","error.pageNotSaved":"Não foi possível salvar a página {n}. Tente uma resolução menor.","error.convertFailed":"Não foi possível converter o PDF.",
+"progress":"Convertendo a página {n} ({i} de {total})…","plan.all.one":"Todas as {n} página serão convertidas.","plan.all.other":"Todas as {n} páginas serão convertidas.","plan.one":"{n} página será convertida.","plan.other":"{n} páginas serão convertidas.",
+"converting":"Convertendo…","convert":"Converter para JPG","chooseAnother":"Escolher outro PDF","downloadAll":"Baixar todas as {count} imagens (ZIP)","downloadImage":"Baixar imagem","result.page":"Página {n}","result.reduced":"(reduzida para caber na memória)","downloadPage":"Baixar a página {n}"}}

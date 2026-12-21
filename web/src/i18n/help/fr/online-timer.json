@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Saisissez les heures, les minutes et les secondes, ou appuyez sur une durée rapide comme 5 min ou 25 min.",
+    "Appuyez sur Démarrer. Le décompte s'affiche aussi dans le titre de l'onglet du navigateur.",
+    "Utilisez Pause et Reprendre si vous êtes interrompu, ou Réinitialiser pour arrêter.",
+    "Quand il arrive à zéro, vous entendez un court bip et voyez Le temps est écoulé."
+  ],
+  "benefits": [
+    "Durées prédéfinies pour les temps courants, dont 25 minutes pour les sessions de concentration.",
+    "Affiche le temps restant dans le titre de l'onglet pour que vous puissiez travailler dans un autre onglet.",
+    "Reste précis en se fiant à l'horloge, et non au comptage de ticks.",
+    "Gratuit, sans inscription et sans application à installer."
+  ],
+  "examples": [
+    "Un minuteur de 5 minutes pour cuire des œufs va de 05:00 à 00:00.",
+    "Un minuteur de 25 minutes convient à une session de concentration, suivie d'une pause de 5 minutes.",
+    "1 heure 30 minutes s'affiche 01:30:00 et décompte seconde par seconde."
+  ],
+  "faq": [
+    {
+      "q": "Le minuteur fonctionne-t-il encore si je change d'onglet ?",
+      "a": "Oui. Il mesure le temps d'après l'horloge, donc il se termine à l'heure même si l'onglet est en arrière-plan. Les navigateurs peuvent retarder légèrement le bip dans un onglet masqué, et le titre de l'onglet continue de se mettre à jour."
+    },
+    {
+      "q": "Vais-je entendre l'alarme ?",
+      "a": "Un court bip retentit à la fin du temps, alors activez le son de votre appareil. Certains navigateurs exigent que vous ayez d'abord interagi avec la page, ce que fait l'appui sur Démarrer."
+    },
+    {
+      "q": "Quelle est la durée maximale que je peux régler ?",
+      "a": "Jusqu'à 99 heures."
+    },
+    {
+      "q": "Continue-t-il de tourner si je ferme l'onglet ?",
+      "a": "Non. Gardez l'onglet ouvert jusqu'à la fin du temps."
+    }
+  ]
+}

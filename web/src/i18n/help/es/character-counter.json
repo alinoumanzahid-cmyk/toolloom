@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Escribe o pega tu texto en el cuadro.",
+    "Lee los conteos de caracteres: con espacios, sin espacios, letras, dígitos y más.",
+    "Elige un límite, como 280 para una publicación corta o 160 para una descripción meta.",
+    "El contador muestra cuántos caracteres te quedan, o cuántos te pasas."
+  ],
+  "benefits": [
+    "Conteos en vivo de caracteres con y sin espacios, letras, dígitos, espacios, signos de puntuación y líneas.",
+    "Límites ya preparados para publicaciones, mensajes de texto, títulos y descripciones de búsqueda, o define el tuyo.",
+    "Cuenta los emojis y las letras con tilde como un solo carácter, como hace la mayoría de las plataformas.",
+    "Privado e instantáneo: tu texto nunca sale de tu navegador."
+  ],
+  "examples": [
+    "La frase Hola, mundo! tiene 12 caracteres, 11 sin el espacio, y 2 de ellos son signos de puntuación.",
+    "Una publicación de 281 caracteres se pasa 1 de un límite de 280 caracteres."
+  ],
+  "faq": [
+    {
+      "q": "¿Los espacios cuentan como caracteres?",
+      "a": "Sí, los espacios son caracteres. El contador muestra el total con espacios y el total sin ellos, para que uses el que necesite tu plataforma."
+    },
+    {
+      "q": "¿Cómo se cuentan los emojis?",
+      "a": "Aquí cada emoji cuenta como un carácter. Algunas plataformas cuentan ciertos emojis como dos, así que deja un pequeño margen si estás cerca de un límite."
+    },
+    {
+      "q": "¿Qué longitud es buena para una descripción meta?",
+      "a": "Los buscadores suelen mostrar unos 150 a 160 caracteres, y las descripciones más largas se cortan. Un título de unos 50 a 60 caracteres se muestra completo."
+    },
+    {
+      "q": "¿Cuál es el límite de un mensaje de texto?",
+      "a": "Un solo SMS admite 160 caracteres con el alfabeto básico. Los mensajes más largos se dividen, y los que llevan emojis o algunas letras no latinas tienen un límite menor."
+    },
+    {
+      "q": "¿En qué se diferencia del Contador de palabras?",
+      "a": "El Contador de palabras se centra en palabras, oraciones y tiempo de lectura. Esta herramienta se centra en el conteo exacto de caracteres y en los límites."
+    },
+    {
+      "q": "¿Mi texto se guarda o se envía a algún lugar?",
+      "a": "No. Todo ocurre en tu navegador."
+    }
+  ]
+}

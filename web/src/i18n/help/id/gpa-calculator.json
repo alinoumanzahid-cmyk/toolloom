@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Masukkan setiap mata kuliah, pilih nilai huruf, dan ketik SKS-nya.",
+    "Tambah atau hapus mata kuliah dengan tombolnya. IPK diperbarui saat Anda mengetik.",
+    "Untuk menambahkan semester ini ke catatan keseluruhan Anda, buka bagian tambahan lalu masukkan IPK saat ini dan SKS sejauh ini.",
+    "Untuk ujian akhir, masukkan nilai Anda saat ini, nilai yang Anda inginkan, dan bobot ujian akhir."
+  ],
+  "benefits": [
+    "Mendukung nilai plus dan minus seperti A- dan B+.",
+    "Membobot setiap mata kuliah menurut SKS-nya, seperti yang dilakukan sekolah dan kampus.",
+    "Menunjukkan nilai yang Anda perlukan pada ujian akhir untuk mencapai target.",
+    "Apa yang Anda ketik tidak disimpan atau dikirim ke mana pun."
+  ],
+  "examples": [
+    "Nilai A di mata kuliah 3 SKS dan B di mata kuliah 3 SKS lainnya menghasilkan IPK 3,50.",
+    "Dengan nilai 82%, ujian akhir berbobot 30%, dan target 85%, Anda perlu 92% pada ujian akhir.",
+    "IPK 3,0 dari 30 SKS ditambah nilai A di mata kuliah 3 SKS menjadi 3,09."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana IPK dihitung?",
+      "a": "Setiap nilai diubah menjadi poin (A = 4,0, B = 3,0, dan seterusnya). Poin tiap mata kuliah dikalikan SKS-nya, dijumlahkan, lalu dibagi total SKS."
+    },
+    {
+      "q": "Skala nilai apa yang dipakai?",
+      "a": "Skala 4,0 umum di AS: A+ dan A = 4,0, A- = 3,7, B+ = 3,3, B = 3,0, B- = 2,7, C+ = 2,3, C = 2,0, C- = 1,7, D+ = 1,3, D = 1,0, D- = 0,7, dan F = 0. Beberapa sekolah berbeda, jadi periksa skala di tempat Anda."
+    },
+    {
+      "q": "Apakah bisa menghitung IPK berbobot untuk kelas honors atau AP?",
+      "a": "Tidak. Alat ini memakai skala standar tanpa bobot. Beberapa sekolah menambah satu poin untuk kelas honors atau AP."
+    },
+    {
+      "q": "Bagaimana kalkulator nilai ujian akhir bekerja?",
+      "a": "Alat ini mencari nilai ujian yang membuat nilai keseluruhan Anda sama dengan target, berdasarkan bobot ujian akhir. Rumusnya (target dikurangi nilai saat ini dikali bagian yang tersisa) dibagi bobot ujian akhir."
+    },
+    {
+      "q": "Bagaimana jika hasilnya di atas 100%?",
+      "a": "Berarti target tidak terjangkau hanya dengan ujian ini, kecuali guru atau dosen Anda memberi nilai tambahan."
+    }
+  ]
+}

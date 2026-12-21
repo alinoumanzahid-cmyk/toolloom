@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "ویٹ (VAT)",
+    "tax.name.salesTax": "سیلز ٹیکس",
+    "tax.name.gst": "جی ایس ٹی (GST)",
+    "tax.price": "قیمت",
+    "tax.error.negative": "رقم منفی نہیں ہو سکتی۔",
+    "tax.error.rate": "{tax} کی شرح 0 اور 100 کے درمیان ہونی چاہیے۔",
+    "tax.card.amount": "آپ کی رقم",
+    "tax.card.results": "آپ کے نتائج",
+    "tax.mode.legend": "آپ کیا کرنا چاہتے ہیں؟",
+    "tax.mode.add": "قیمت میں {tax} شامل کریں",
+    "tax.mode.remove": "قیمت سے {tax} نکالیں",
+    "tax.amountWithout": "{label} ({tax} کے بغیر)",
+    "tax.amountWith": "{label} ({tax} کے ساتھ)",
+    "tax.rate": "{tax} کی شرح (%)",
+    "tax.commonRates": "عام شرحیں",
+    "tax.split": "ٹیکس کو {a} اور {b} میں تقسیم کریں",
+    "tax.note": "ٹیکس کی شرحیں ملک، علاقے اور مصنوعات کے لحاظ سے مختلف ہوتی ہیں اور وقت کے ساتھ بدلتی رہتی ہیں۔ اپنے لیے لاگو شرح درج کریں۔",
+    "tax.priceWithout": "{tax} کے بغیر قیمت",
+    "tax.taxAmount": "{tax} کی رقم",
+    "tax.priceWith": "{tax} کے ساتھ قیمت",
+    "tax.enterAmount": "رقم درج کریں۔"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "مولّد نص Lorem ipsum",
+    "amount": "الكمية",
+    "type": "النوع",
+    "unit.paragraphs": "فقرات",
+    "unit.sentences": "جمل",
+    "unit.words": "كلمات",
+    "options": "خيارات",
+    "start": "البدء بعبارة “Lorem ipsum dolor sit amet”",
+    "upTo.paragraphs": "حتى {max} فقرة.",
+    "upTo.sentences": "حتى {max} جملة.",
+    "upTo.words": "حتى {max} كلمة.",
+    "generated": "النص المُنشأ",
+    "newText": "نص جديد"
+  }
+}

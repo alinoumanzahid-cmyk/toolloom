@@ -1,0 +1,6 @@
+{"strings":{
+"gpa.title":"Calculadora de média (GPA)","gpa.courseLabel":"Disciplina {n}","gpa.courseName":"Nome da disciplina {n}","gpa.courseGrade":"Nota da disciplina {n}","gpa.courseRemove":"Remover a disciplina {n}","gpa.grade":"Nota","gpa.credits":"Créditos","gpa.addCourse":"Adicionar disciplina","gpa.addExisting":"Somar a um GPA que você já tem",
+"gpa.currentGpa":"GPA atual","gpa.creditsSoFar":"Créditos até agora","gpa.resultSem":"GPA destas disciplinas","gpa.resultCredits":"Créditos contados","gpa.resultOverall":"Novo GPA geral",
+"gpa.scaleNote":"Usa a escala americana comum de 4,0 (A = 4,0, A- = 3,7, B+ = 3,3 e assim por diante). Sua escola pode usar outra escala.",
+"final.title":"Calculadora de nota da prova final","final.current":"Nota atual (%)","final.target":"Nota desejada (%)","final.weight":"Peso da prova final (%)","final.enterAll":"Digite os três números. O peso da prova deve ser maior que 0 e no máximo 100.",
+"final.outOfReach":"Você precisaria de {need} na prova final. Isso é mais de 100%, então essa nota é inalcançável, a menos que haja pontos extras.","final.enough":"Você já tem o suficiente. Mesmo com {zero} na prova final, você continua igual ou acima da meta.","final.need":"Você precisa de {need} na prova final."}}

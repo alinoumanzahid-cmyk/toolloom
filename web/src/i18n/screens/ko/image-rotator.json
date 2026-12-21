@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "이미지 회전",
+    "groupLabel": "회전 및 뒤집기",
+    "rotateLeft": "왼쪽으로 90° 회전",
+    "rotateRight": "오른쪽으로 90° 회전",
+    "rotate180": "180° 회전",
+    "flipH": "좌우 반전",
+    "flipV": "상하 반전",
+    "state": "시계 방향으로 {rotation}° 회전{flips}.",
+    "state.flipH": ", 좌우 반전됨",
+    "state.flipV": ", 상하 반전됨",
+    "downloadAll": "모두 다운로드 (ZIP)",
+    "clearAll": "모두 지우기",
+    "error.saveFailed": "이미지를 저장할 수 없습니다. 더 작은 이미지로 시도해 보세요.",
+    "note.pngFallback": "브라우저에서 이 형식으로 저장할 수 없어 PNG로 저장했습니다."
+  }
+}

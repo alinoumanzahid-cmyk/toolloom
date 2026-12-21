@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "入力",
+    "result": "結果",
+    "resultPlaceholder": "ここに結果が表示されます。",
+    "base64.label": "Base64エンコード・デコード",
+    "base64.placeholderEncode": "エンコードするテキストを入力または貼り付けてください…",
+    "base64.placeholderDecode": "デコードするBase64を貼り付けてください…",
+    "mode": "モード",
+    "encode": "エンコード",
+    "decode": "デコード",
+    "options": "オプション",
+    "base64.urlSafe": "URLセーフ（- と _ を使用）",
+    "base64.padding": "= のパディングを付ける",
+    "base64Error.tooManyPadding": "末尾の「=」が多すぎます。",
+    "base64Error.length": "正しいBase64ではありません。長さが合っていません。",
+    "base64Error.paddingMismatch": "「=」のパディングが長さと合っていません。",
+    "base64Error.notText": "デコード結果がテキストではないデータです（ファイルや画像の可能性があります）。",
+    "base64Error.badChar": "正しいBase64ではありません。「{found}」が含まれています。",
+    "common.copy": "コピー",
+    "common.copied": "コピーしました",
+    "common.clear": "クリア"
+  }
+}

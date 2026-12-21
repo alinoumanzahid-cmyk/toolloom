@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "Karakter sayacı",
+    "yourText": "Metniniz",
+    "placeholder": "Metninizi buraya yazın veya yapıştırın…",
+    "limit": "Sınır",
+    "customLimit": "Özel sınır",
+    "customLimitChars": "Özel sınır (karakter)",
+    "preset.post": "Kısa gönderi (280)",
+    "preset.sms": "Kısa mesaj (160)",
+    "preset.title": "Meta başlık (60)",
+    "preset.description": "Meta açıklama (160)",
+    "preset.caption": "Fotoğraf açıklaması (2.200)",
+    "limitInvalid": "Sınır için sıfırdan büyük bir tam sayı girin.",
+    "overLimit": "Sınırı {n} aştınız",
+    "charsLeft": "{n} karakter kaldı",
+    "stat.characters": "Karakter",
+    "stat.charactersNoSpaces": "Karakter (boşluksuz)",
+    "stat.letters": "Harf",
+    "stat.digits": "Rakam",
+    "stat.spaces": "Boşluk",
+    "stat.punctuation": "Noktalama",
+    "stat.lines": "Satır"
+  }
+}

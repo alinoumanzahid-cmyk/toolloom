@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Masukkan jumlah tagihan.",
+    "Pilih tip dengan tombol cepat (10%, 15%, 18%, 20%, 25%) atau ketik persentase Anda sendiri.",
+    "Masukkan jumlah orang yang patungan membayar tagihan.",
+    "Lihat tip, total, dan jumlah yang dibayar tiap orang. Centang kotaknya untuk membulatkan bagian tiap orang ke atas menjadi jumlah utuh."
+  ],
+  "benefits": [
+    "Membagi tagihan dan tip dalam satu langkah.",
+    "Tombol cepat untuk persentase tip yang umum.",
+    "Pembulatan ke atas opsional agar semua orang membayar jumlah yang pas.",
+    "Bisa dipakai dengan mata uang apa pun dan tidak pernah mengirim angka Anda ke mana pun."
+  ],
+  "examples": [
+    "Tagihan 85 dengan tip 18% berarti tip 15,30 dan total 100,30.",
+    "Tagihan 120 dengan tip 20% yang dibagi 4 orang berarti 36 per orang.",
+    "Tagihan 47,50 dengan tip 15%, dibulatkan ke atas, berarti 55 yang harus dibayar."
+  ],
+  "faq": [
+    {
+      "q": "Berapa tip yang sebaiknya saya berikan?",
+      "a": "Tergantung negaranya. Di AS 15% sampai 20% lazim di restoran, di Inggris 10% sampai 12,5% umum, dan di banyak negara lain tip kecil atau bersifat opsional. Sesuaikan dengan kebiasaan setempat."
+    },
+    {
+      "q": "Bagaimana menghitung tip secara manual?",
+      "a": "Kalikan tagihan dengan persentase tip lalu bagi 100. Untuk 18% dari 85, hitungannya 85 dikali 18 dibagi 100, yaitu 15,30."
+    },
+    {
+      "q": "Apakah tip dihitung dari jumlah sebelum atau sesudah pajak?",
+      "a": "Banyak orang memberi tip dari jumlah sebelum pajak, tetapi memberi tip dari total juga umum. Masukkan jumlah yang ingin Anda jadikan dasar tip."
+    },
+    {
+      "q": "Apa fungsi pembulatan ke atas?",
+      "a": "Bagian tiap orang dibulatkan ke atas ke jumlah utuh berikutnya, sehingga tip menjadi sedikit lebih besar dan tidak ada yang perlu uang kembalian."
+    },
+    {
+      "q": "Apakah kalkulator ini memperhitungkan biaya layanan?",
+      "a": "Tidak. Jika biaya layanan sudah ada di tagihan, Anda mungkin tidak perlu memberi tip lagi."
+    }
+  ]
+}

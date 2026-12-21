@@ -1,14 +1,15 @@
 'use client';
 
 import { useState } from 'react';
+import { useScreen } from '@/i18n/Screen';
 import { parseDate } from '@/lib/dates/age';
 import { dateDifference } from '@/lib/dates/diff';
 import { Card, Field } from './CalcParts';
 
 const n = (x: number) => x.toLocaleString('en-US');
-const plural = (x: number, w: string) => `${n(x)} ${w}${x === 1 ? '' : 's'}`;
 
 export function DateDifference() {
+  const { s, p } = useScreen();
   const [from, setFrom] = useState('');
   const [to, setTo] = useState('');
   const a = parseDate(from), b = parseDate(to);
@@ -17,28 +18,28 @@ export function DateDifference() {
 
   return (
     <div className="calc-grid">
-      <Card title="Choose two dates">
+      <Card title={s('chooseDates')}>
         <div className="controls">
-          <Field label="Start date" type="date" value={from} onChange={setFrom} />
-          <Field label="End date" type="date" value={to} onChange={setTo} />
+          <Field label={s('startDate')} type="date" value={from} onChange={setFrom} />
+          <Field label={s('endDate')} type="date" value={to} onChange={setTo} />
         </div>
-        {bad && <p className="error" role="status">Please enter valid dates.</p>}
+        {bad && <p className="error" role="status">{s('invalidDates')}</p>}
       </Card>
-      <Card title="The difference">
+      <Card title={s('theDifference')}>
         {r ? (
           <div role="status" aria-live="polite">
-            <p className="calc-result" data-testid="dd-main">{plural(r.years, 'year')}, {plural(r.months, 'month')}, {plural(r.days, 'day')}</p>
-            {r.swapped && <p className="muted note">The end date is before the start date, so the dates were swapped.</p>}
+            <p className="calc-result" data-testid="dd-main">{s('result.main', { years: p('unit.year', r.years, { n: n(r.years) }), months: p('unit.month', r.months, { n: n(r.months) }), days: p('unit.day', r.days, { n: n(r.days) }) })}</p>
+            {r.swapped && <p className="muted note">{s('swapped')}</p>}
             <dl className="result-list">
-              <div><dt>Total days</dt><dd data-testid="dd-days">{n(r.totalDays)}</dd></div>
-              <div><dt>Weeks and days</dt><dd data-testid="dd-weeks">{plural(r.totalWeeks, 'week')}, {plural(r.remainderDays, 'day')}</dd></div>
-              <div><dt>Total months</dt><dd data-testid="dd-months">{n(r.totalMonths)}</dd></div>
-              <div><dt>Weekdays (Mon to Fri)</dt><dd data-testid="dd-weekdays">{n(r.weekdays)}</dd></div>
+              <div><dt>{s('totalDays')}</dt><dd data-testid="dd-days">{n(r.totalDays)}</dd></div>
+              <div><dt>{s('weeksAndDays')}</dt><dd data-testid="dd-weeks">{s('result.weeks', { weeks: p('unit.week', r.totalWeeks, { n: n(r.totalWeeks) }), days: p('unit.day', r.remainderDays, { n: n(r.remainderDays) }) })}</dd></div>
+              <div><dt>{s('totalMonths')}</dt><dd data-testid="dd-months">{n(r.totalMonths)}</dd></div>
+              <div><dt>{s('weekdays')}</dt><dd data-testid="dd-weekdays">{n(r.weekdays)}</dd></div>
             </dl>
-            <p className="muted note">Counts from the start date up to, but not including, the end date. Public holidays are not removed.</p>
+            <p className="muted note">{s('note')}</p>
           </div>
         ) : (
-          <p className="muted">Enter both dates to see the difference.</p>
+          <p className="muted">{s('empty')}</p>
         )}
       </Card>
     </div>

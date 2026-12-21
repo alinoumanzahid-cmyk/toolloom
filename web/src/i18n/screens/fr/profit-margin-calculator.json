@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "Le coût et le prix ne peuvent pas être négatifs.",
+    "error.costNegative": "Le coût ne peut pas être négatif.",
+    "error.marginRange": "La marge doit être d'au moins 0 et inférieure à 100 %.",
+    "error.markupNegative": "Le taux de marque ne peut pas être négatif.",
+    "card.profit": "Bénéfice à partir du coût et du prix",
+    "card.target": "Prix pour un objectif",
+    "cost": "Coût",
+    "sellingPrice": "Prix de vente",
+    "profit": "Bénéfice",
+    "profitMargin": "Marge bénéficiaire",
+    "markup": "Coefficient de majoration",
+    "notDefined": "Non défini",
+    "hint.costPrice": "Saisissez le coût et le prix de vente.",
+    "hint.costTarget": "Saisissez le coût et un objectif.",
+    "targetBasedOn": "Objectif basé sur",
+    "targetMargin": "Marge visée (%)",
+    "targetMarkup": "Majoration visée (%)"
+  }
+}

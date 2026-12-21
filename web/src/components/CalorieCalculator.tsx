@@ -3,8 +3,17 @@
 import { useState } from 'react';
 import { ACTIVITY, calories, checkCalories, type Activity, type Sex } from '@/lib/calc/calories';
 import { Card, Field, num } from './CalcParts';
+import { useScreen } from '@/i18n/Screen';
+
+const ERROR_KEYS: Record<string, string> = {
+  'This calculator is for adults aged 15 to 100.': 'error.age',
+  'Enter a weight between 30 and 400 kg (66 to 880 lb).': 'error.weight',
+  'Enter a height between 120 and 250 cm (4 ft to 8 ft 2 in).': 'error.height',
+};
+// s('error.age') s('error.weight') s('error.height') s('activity.sedentary') s('activity.light') s('activity.moderate') s('activity.active') s('activity.extra')
 
 export function CalorieCalculator() {
+  const { s } = useScreen();
   const [units, setUnits] = useState<'metric' | 'imperial'>('metric');
   const [sex, setSex] = useState<Sex>('female');
   const [age, setAge] = useState('30');
@@ -24,36 +33,36 @@ export function CalorieCalculator() {
 
   return (
     <div className="calc-grid">
-      <Card title="About you">
-        <div className="tabs" role="tablist" aria-label="Units">
-          {(['metric', 'imperial'] as const).map((u) => <button key={u} role="tab" aria-selected={units === u} className={`tab${units === u ? ' tab-active' : ''}`} onClick={() => setUnits(u)}>{u === 'metric' ? 'Metric (kg, cm)' : 'US (lb, ft, in)'}</button>)}
+      <Card title={s('aboutYou')}>
+        <div className="tabs" role="tablist" aria-label={s('units')}>
+          {(['metric', 'imperial'] as const).map((u) => <button key={u} role="tab" aria-selected={units === u} className={`tab${units === u ? ' tab-active' : ''}`} onClick={() => setUnits(u)}>{u === 'metric' ? s('unitsMetric') : s('unitsUs')}</button>)}
         </div>
         <div className="controls">
-          <label className="field"><span>Sex</span>
-            <select value={sex} onChange={(e) => setSex(e.target.value as Sex)}><option value="female">Female</option><option value="male">Male</option></select>
+          <label className="field"><span>{s('sex')}</span>
+            <select value={sex} onChange={(e) => setSex(e.target.value as Sex)}><option value="female">{s('female')}</option><option value="male">{s('male')}</option></select>
           </label>
-          <Field label="Age (years)" value={age} onChange={setAge} />
-          <Field label={units === 'metric' ? 'Weight (kg)' : 'Weight (lb)'} value={weight} onChange={setWeight} />
-          {units === 'metric' ? <Field label="Height (cm)" value={height} onChange={setHeight} /> : (<><Field label="Height (feet)" value={feet} onChange={setFeet} /><Field label="Height (inches)" value={inches} onChange={setInches} /></>)}
-          <label className="field"><span>Activity level</span>
-            <select value={activity} onChange={(e) => setActivity(e.target.value as Activity)}>{ACTIVITY.map((x) => <option key={x.key} value={x.key}>{x.label}</option>)}</select>
+          <Field label={s('age')} value={age} onChange={setAge} />
+          <Field label={units === 'metric' ? s('weightKg') : s('weightLb')} value={weight} onChange={setWeight} />
+          {units === 'metric' ? <Field label={s('heightCm')} value={height} onChange={setHeight} /> : (<><Field label={s('heightFeet')} value={feet} onChange={setFeet} /><Field label={s('heightInches')} value={inches} onChange={setInches} /></>)}
+          <label className="field"><span>{s('activityLevel')}</span>
+            <select value={activity} onChange={(e) => setActivity(e.target.value as Activity)}>{ACTIVITY.map((x) => <option key={x.key} value={x.key}>{s(`activity.${x.key}`)}</option>)}</select>
           </label>
         </div>
       </Card>
-      <Card title="Your daily calories">
-        {error ? <p className="error" role="status">{error}</p> : r ? (
+      <Card title={s('yourDaily')}>
+        {error ? <p className="error" role="status">{ERROR_KEYS[error] ? s(ERROR_KEYS[error]) : error}</p> : r ? (
           <div role="status" aria-live="polite">
-            <p className="muted">To keep your weight</p>
-            <p className="big-result"><span data-testid="cal-maintain">{r.maintain.toLocaleString('en-US')}</span> <small>calories a day</small></p>
+            <p className="muted">{s('keepWeight')}</p>
+            <p className="big-result"><span data-testid="cal-maintain">{r.maintain.toLocaleString('en-US')}</span> <small>{s('caloriesADay')}</small></p>
             <dl className="result-list">
-              <div><dt>At rest (BMR)</dt><dd data-testid="cal-bmr">{r.bmr.toLocaleString('en-US')}</dd></div>
-              <div><dt>Lose about 0.25 kg (0.5 lb) a week</dt><dd>{r.loseSlow.toLocaleString('en-US')}</dd></div>
-              <div><dt>Lose about 0.5 kg (1 lb) a week</dt><dd data-testid="cal-lose">{r.lose.toLocaleString('en-US')}{below(r.lose) && ' *'}</dd></div>
-              <div><dt>Lose about 1 kg (2 lb) a week</dt><dd>{r.loseFast.toLocaleString('en-US')}{below(r.loseFast) && ' *'}</dd></div>
-              <div><dt>Gain about 0.5 kg (1 lb) a week</dt><dd>{r.gain.toLocaleString('en-US')}</dd></div>
+              <div><dt>{s('bmr')}</dt><dd data-testid="cal-bmr">{r.bmr.toLocaleString('en-US')}</dd></div>
+              <div><dt>{s('loseSlow')}</dt><dd>{r.loseSlow.toLocaleString('en-US')}</dd></div>
+              <div><dt>{s('lose')}</dt><dd data-testid="cal-lose">{r.lose.toLocaleString('en-US')}{below(r.lose) && ' *'}</dd></div>
+              <div><dt>{s('loseFast')}</dt><dd>{r.loseFast.toLocaleString('en-US')}{below(r.loseFast) && ' *'}</dd></div>
+              <div><dt>{s('gain')}</dt><dd>{r.gain.toLocaleString('en-US')}</dd></div>
             </dl>
-            {(below(r.lose) || below(r.loseFast)) && <p className="muted"><small>* Under {r.floor.toLocaleString('en-US')} calories a day is generally not advised without a doctor or dietitian.</small></p>}
-            <p className="muted"><small>An estimate using the Mifflin-St Jeor equation. Real needs vary by body and lifestyle. Not medical advice.</small></p>
+            {(below(r.lose) || below(r.loseFast)) && <p className="muted"><small>{s('floorNote', { n: r.floor.toLocaleString('en-US') })}</small></p>}
+            <p className="muted"><small>{s('disclaimer')}</small></p>
           </div>
         ) : null}
       </Card>

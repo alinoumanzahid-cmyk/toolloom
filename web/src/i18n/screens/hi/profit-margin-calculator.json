@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "लागत और कीमत नकारात्मक नहीं हो सकती।",
+    "error.costNegative": "लागत नकारात्मक नहीं हो सकती।",
+    "error.marginRange": "मार्जिन कम से कम 0 और 100% से कम होना चाहिए।",
+    "error.markupNegative": "मार्कअप नकारात्मक नहीं हो सकता।",
+    "card.profit": "लागत और कीमत से मुनाफ़ा",
+    "card.target": "लक्ष्य के लिए कीमत",
+    "cost": "लागत",
+    "sellingPrice": "बिक्री कीमत",
+    "profit": "मुनाफ़ा",
+    "profitMargin": "मुनाफ़ा मार्जिन",
+    "markup": "मार्कअप",
+    "notDefined": "तय नहीं",
+    "hint.costPrice": "लागत और बिक्री कीमत डालें।",
+    "hint.costTarget": "लागत और लक्ष्य डालें।",
+    "targetBasedOn": "लक्ष्य किस पर आधारित",
+    "targetMargin": "लक्ष्य मार्जिन (%)",
+    "targetMarkup": "लक्ष्य मार्कअप (%)"
+  }
+}

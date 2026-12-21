@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "Minuteur en ligne",
+    "hours": "Heures",
+    "minutes": "Minutes",
+    "seconds": "Secondes",
+    "aria.quickTimes": "Durées rapides",
+    "preset.1min": "1 min",
+    "preset.5min": "5 min",
+    "preset.10min": "10 min",
+    "preset.25min": "25 min",
+    "preset.1hour": "1 heure",
+    "error.empty": "Saisissez une durée supérieure à zéro, jusqu'à 99 heures.",
+    "done": "Le temps est écoulé !",
+    "start": "Démarrer",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "setNew": "Définir une nouvelle durée",
+    "note": "Gardez cet onglet ouvert. Un court bip retentit à la fin du temps, alors activez le son. Les navigateurs peuvent ralentir un onglet en arrière-plan, mais le minuteur se termine quand même à l'heure."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "会計金額にマイナスの値は使えません。",
+    "error.tipRange": "チップは0～100%の間で入力してください。",
+    "error.people": "人数は1～100の整数で入力してください。",
+    "billAndTip": "会計金額とチップ",
+    "billAmount": "会計金額",
+    "tipPercent": "チップ（%）",
+    "numberOfPeople": "人数",
+    "presets": "チップの目安",
+    "percentValue": "{n}%",
+    "roundUp": "1人あたりの金額を切り上げて端数をなくす",
+    "result": "結果",
+    "tip": "チップ",
+    "total": "合計",
+    "eachPays": "1人あたりの支払い",
+    "tipPerPerson": "1人あたりのチップ",
+    "empty": "会計金額、チップ、人数を入力してください。"
+  }
+}

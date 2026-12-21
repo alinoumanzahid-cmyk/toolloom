@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "Generatore di UUID",
+    "uuid.howMany": "Quanti (da 1 a {max})",
+    "uuid.format": "Formato",
+    "uuid.upper": "Maiuscolo",
+    "uuid.hyphens": "Trattini",
+    "generate": "Genera",
+    "uuid.output": "UUID",
+    "pressGenerate": "Premi Genera.",
+    "common.copied": "Copiato",
+    "uuid.copyAll": "Copia tutto"
+  }
+}

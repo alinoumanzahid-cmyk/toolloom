@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Um einen Preis zu prüfen, geben Sie die Kosten und den Verkaufspreis ein.",
+    "Lesen Sie Gewinn, Gewinnmarge und Aufschlag ab.",
+    "Um einen Preis festzulegen, geben Sie die Kosten ein und wählen eine Zielmarge oder einen Zielaufschlag.",
+    "Lesen Sie den benötigten Verkaufspreis und den damit erzielten Gewinn ab."
+  ],
+  "benefits": [
+    "Zeigt Marge und Aufschlag nebeneinander, damit Sie die beiden nie verwechseln.",
+    "Funktioniert in beide Richtungen: vom Preis zum Gewinn oder von der Zielmarge bzw. dem Zielaufschlag zum Preis.",
+    "Funktioniert in jeder Währung, mit klaren Meldungen, wenn eine Zahl nicht möglich ist.",
+    "Privat und sofort: Nichts, was Sie eingeben, verlässt Ihren Browser."
+  ],
+  "examples": [
+    "Kosten 60 und Preis 100 ergeben einen Gewinn von 40, eine Marge von 40 % und einen Aufschlag von 66,67 %.",
+    "Für eine Marge von 40 % bei Kosten von 60 verkaufen Sie für 100. Ein Aufschlag von 40 % ergäbe nur 84."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Marge und Aufschlag?",
+      "a": "Die Marge ist der Gewinn in Prozent des Verkaufspreises. Der Aufschlag ist der Gewinn in Prozent der Kosten. Beim selben Verkauf ist der Aufschlag immer die größere Zahl, außer wenn der Gewinn null ist."
+    },
+    {
+      "q": "Wie berechne ich die Gewinnmarge?",
+      "a": "Ziehen Sie die Kosten vom Preis ab, teilen Sie durch den Preis und multiplizieren Sie mit 100. Bei einem Preis von 100 und Kosten von 60 beträgt die Marge (100 - 60) / 100 = 40 %."
+    },
+    {
+      "q": "Wie finde ich den Preis für eine Zielmarge?",
+      "a": "Teilen Sie die Kosten durch 1 minus die Marge als Dezimalzahl. Bei Kosten von 60 und einer Marge von 40 % ist der Preis 60 / 0,6 = 100."
+    },
+    {
+      "q": "Warum kann die Marge nicht 100 % oder mehr betragen?",
+      "a": "Eine Marge von 100 % hieße, dass die Kosten null sind, der Preis wäre also unbegrenzt. Margen müssen unter 100 % liegen."
+    },
+    {
+      "q": "Sind Steuern, Versand oder Gebühren enthalten?",
+      "a": "Nein. Addieren Sie diese zuerst zu den Kosten, wenn sie berücksichtigt werden sollen, damit das Ergebnis Ihren tatsächlichen Gewinn zeigt."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

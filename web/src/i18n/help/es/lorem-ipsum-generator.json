@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Elige párrafos, oraciones o palabras y cuántos.",
+    "Marca Empezar con “Lorem ipsum” para el comienzo clásico.",
+    "Pulsa Texto nuevo para obtener una versión distinta.",
+    "Pulsa Copiar."
+  ],
+  "benefits": [
+    "Párrafos, oraciones o palabras.",
+    "Primera oración clásica opcional.",
+    "Funciona sin conexión una vez que la página se ha cargado.",
+    "Privado: no se envía nada a ningún sitio."
+  ],
+  "examples": [
+    "3 párrafos para rellenar el diseño de una página.",
+    "20 palabras para un botón o el pie de una tarjeta."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el lorem ipsum?",
+      "a": "Un texto de relleno de estilo latino que usan diseñadores y editores para mostrar cómo se ve un diseño antes de tener las palabras definitivas."
+    },
+    {
+      "q": "¿Es latín de verdad?",
+      "a": "Se basa en un pasaje desordenado del latín clásico, así que no tiene un significado real."
+    },
+    {
+      "q": "¿Por qué Texto nuevo da un texto diferente?",
+      "a": "Cada vez que lo pulsas usa una semilla aleatoria nueva, así que cambian las palabras y la longitud de las oraciones."
+    },
+    {
+      "q": "¿Cuánto puedo generar a la vez?",
+      "a": "Hasta 100 párrafos, 500 oraciones o 5.000 palabras."
+    },
+    {
+      "q": "¿Se envía algo a un servidor?",
+      "a": "No. El texto se crea en tu navegador."
+    }
+  ]
+}

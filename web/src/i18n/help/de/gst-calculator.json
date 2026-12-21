@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie GST hinzurechnen oder GST herausrechnen.",
+    "Geben Sie den Preis und den GST-Satz ein.",
+    "Setzen Sie den Haken bei der Aufteilung, wenn Sie CGST und SGST brauchen.",
+    "Lesen Sie Nettopreis, GST und Gesamtbetrag ab."
+  ],
+  "benefits": [
+    "Funktioniert in beide Richtungen.",
+    "Optionale CGST- und SGST-Hälften.",
+    "Jeder Satz, mit Schnellschaltflächen.",
+    "Privat: Nichts wird hochgeladen."
+  ],
+  "examples": [
+    "Rechnen Sie 18 % GST auf 1.000 hinzu und erhalten Sie 1.180.",
+    "Rechnen Sie die GST aus 1.180 heraus und teilen Sie die Steuer in CGST und SGST auf."
+  ],
+  "faq": [
+    {
+      "q": "Welchen GST-Satz soll ich verwenden?",
+      "a": "Den Satz, der in Ihrem Land für Ihre Waren oder Dienstleistungen gilt. Sätze ändern sich, prüfen Sie also die aktuellen. Die Schaltflächen sind nur Abkürzungen."
+    },
+    {
+      "q": "Was sind CGST und SGST?",
+      "a": "In Indien wird die GST auf Verkäufe innerhalb eines Bundesstaats in einen zentralen und einen staatlichen Teil aufgeteilt, die normalerweise gleich hoch sind. Die Aufteilungsoption teilt die Steuer in zwei Hälften."
+    },
+    {
+      "q": "Was, wenn die Steuer eine ungerade Zahl von Paise oder Cent ergibt?",
+      "a": "Die Hälften werden so gerundet, dass sie zusammen genau der gesamten Steuer entsprechen."
+    },
+    {
+      "q": "Kann ich es außerhalb Indiens nutzen?",
+      "a": "Ja. Jedes Land mit GST, etwa Australien, Kanada oder Neuseeland, kann es ohne Aufteilung nutzen."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

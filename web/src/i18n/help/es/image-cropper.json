@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade una foto JPG, PNG o WebP.",
+    "Elige una proporción, como 1:1 para una foto de perfil, o mantén la forma original.",
+    "Arrastra el recuadro en la vista previa, o usa los controles deslizantes, para elegir el área. Acércate con el zoom para un recorte más ajustado.",
+    "Elige el formato del archivo y descarga la imagen recortada."
+  ],
+  "benefits": [
+    "Proporciones ya preparadas para fotos de perfil, publicaciones en redes, banners panorámicos e historias.",
+    "Muestra el tamaño exacto en píxeles de la imagen final.",
+    "Mantiene la calidad completa: el recorte quita parte de los píxeles originales sin cambiar su tamaño.",
+    "Privado: la imagen se queda en tu dispositivo y no se sube nada."
+  ],
+  "examples": [
+    "Una foto de 1200 por 800 recortada a 1:1 da un cuadrado de 800 por 800.",
+    "Con un zoom del 50%, un recorte 1:1 de esa foto es de 400 por 400 píxeles."
+  ],
+  "faq": [
+    {
+      "q": "¿Se sube mi foto?",
+      "a": "No. Tu navegador lee y recorta la imagen. No se envía nada a un servidor."
+    },
+    {
+      "q": "¿Recortar reduce la calidad?",
+      "a": "El recorte conserva los píxeles originales, así que la imagen es tan nítida como antes. Si guardas como JPG o WebP, el archivo se comprime de nuevo con calidad alta."
+    },
+    {
+      "q": "¿Qué proporción debo elegir?",
+      "a": "Usa 1:1 para fotos de perfil, 4:3 o 3:2 para fotos normales, 16:9 para pantalla panorámica y miniaturas de video, y 9:16 para historias y videos cortos."
+    },
+    {
+      "q": "¿Cómo recorto un área más pequeña?",
+      "a": "Aumenta el zoom. Al 100% el recuadro cubre tanto de la foto como permite la proporción, y un zoom menor lo hace más pequeño."
+    },
+    {
+      "q": "¿También puedo cambiar el tamaño de la imagen?",
+      "a": "Usa el Cambiador de tamaño de imagen después de recortar para cambiar el tamaño en píxeles."
+    },
+    {
+      "q": "¿Por qué se limita el tipo de archivo?",
+      "a": "Se admiten JPG, PNG y WebP porque todos los navegadores modernos pueden leerlos y escribirlos."
+    }
+  ]
+}

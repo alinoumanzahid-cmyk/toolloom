@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Scegli Aggiungi imposta sulle vendite oppure Scorpora imposta sulle vendite.",
+    "Inserisci il prezzo e la tua aliquota dell'imposta sulle vendite.",
+    "Usa un pulsante rapido per l'aliquota, se ce n'è uno adatto.",
+    "Leggi il prezzo, l'imposta e il totale."
+  ],
+  "benefits": [
+    "Funziona in entrambe le direzioni.",
+    "Usa l'aliquota combinata di stato e locale.",
+    "Mostra prezzo, imposta e totale.",
+    "Privato: nulla viene caricato."
+  ],
+  "examples": [
+    "Aggiungi l'8,25% a un articolo da 19,99 per vedere il totale.",
+    "Trova il prezzo prima dell'imposta dal totale di uno scontrino."
+  ],
+  "faq": [
+    {
+      "q": "Quale aliquota devo inserire?",
+      "a": "La tua aliquota combinata: stato più contea e città, se si applicano. Varia da luogo a luogo e da prodotto a prodotto, quindi controlla l'aliquota locale."
+    },
+    {
+      "q": "Come tolgo l'imposta sulle vendite da un totale?",
+      "a": "Dividi il totale per 1 più l'aliquota. Il calcolatore lo fa quando scegli Scorpora imposta sulle vendite."
+    },
+    {
+      "q": "Gestisce più articoli?",
+      "a": "Inserisci il prezzo combinato degli articoli. L'imposta viene calcolata su quel totale."
+    },
+    {
+      "q": "Il risultato è arrotondato?",
+      "a": "Sì, a due cifre decimali."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

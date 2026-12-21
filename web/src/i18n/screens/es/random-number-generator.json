@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "Generador de números aleatorios",
+    "random.smallest": "Mínimo",
+    "random.largest": "Máximo",
+    "random.howMany": "Cuántos",
+    "options": "Opciones",
+    "random.noRepeats": "Sin repetidos",
+    "random.error.whole": "Introduce números enteros para el valor mínimo y el máximo.",
+    "random.error.limit": "Usa números entre -1.000.000.000 y 1.000.000.000.",
+    "random.error.order": "El valor mínimo no puede ser mayor que el máximo.",
+    "random.error.count": "Pide entre 1 y {max} números.",
+    "random.error.unique": "Solo hay {total} números distintos en ese rango, así que no es posible obtener {count} números únicos.",
+    "random.range": "Números enteros de {min} a {max}, hasta {count} a la vez.",
+    "generate": "Generar",
+    "random.output": "Números",
+    "pressGenerate": "Pulsa Generar.",
+    "common.copied": "Copiado",
+    "random.copyComma": "Copiar (separados por comas)"
+  }
+}

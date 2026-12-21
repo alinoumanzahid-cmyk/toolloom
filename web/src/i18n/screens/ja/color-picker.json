@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "画像からカラーを選択",
+    "dropTitle": "ここに画像をドラッグ＆ドロップ",
+    "dropButton": "画像を選択",
+    "dropLabel": "画像を選択",
+    "note": "画像の好きな場所をクリックまたはタップして色を選びます。",
+    "canvasLabel": "あなたの画像。クリックして色を選びます。",
+    "copyFormat": "{format}をコピー",
+    "mainColours": "この画像の主な色",
+    "useColour": "{hex}を使う",
+    "chooseAnother": "別の画像を選択",
+    "error.unreadable": "画像を読み込めませんでした。",
+    "error.copyBlocked": "ブラウザによってコピーがブロックされました。テキストを選択して手動でコピーしてください。"
+  }
+}

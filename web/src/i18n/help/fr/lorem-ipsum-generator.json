@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez paragraphes, phrases ou mots, et la quantité.",
+    "Cochez Commencer par « Lorem ipsum » pour le début classique.",
+    "Appuyez sur Nouveau texte pour obtenir une autre version.",
+    "Appuyez sur Copier."
+  ],
+  "benefits": [
+    "Paragraphes, phrases ou mots.",
+    "Première phrase classique en option.",
+    "Fonctionne hors ligne une fois la page chargée.",
+    "Privé : rien n'est envoyé nulle part."
+  ],
+  "examples": [
+    "3 paragraphes pour remplir une mise en page.",
+    "20 mots pour un bouton ou la légende d'une carte."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que le lorem ipsum ?",
+      "a": "Un texte de remplissage d'allure latine, utilisé par les designers et les éditeurs pour montrer l'aspect d'une mise en page avant que les vrais mots soient prêts."
+    },
+    {
+      "q": "Est-ce du vrai latin ?",
+      "a": "Il s'appuie sur un passage mélangé de latin classique, il n'a donc aucun sens réel."
+    },
+    {
+      "q": "Pourquoi Nouveau texte donne-t-il un texte différent ?",
+      "a": "Chaque appui utilise une nouvelle graine aléatoire, donc les mots et la longueur des phrases changent."
+    },
+    {
+      "q": "Combien puis-je en générer à la fois ?",
+      "a": "Jusqu'à 100 paragraphes, 500 phrases ou 5 000 mots."
+    },
+    {
+      "q": "Quelque chose est-il envoyé à un serveur ?",
+      "a": "Non. Le texte est créé dans votre navigateur."
+    }
+  ]
+}

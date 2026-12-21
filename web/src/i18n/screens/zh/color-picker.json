@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "图片取色器",
+    "dropTitle": "将图片拖放到这里",
+    "dropButton": "选择图片",
+    "dropLabel": "选择图片",
+    "note": "点击或轻触图片上的任意位置即可取色。",
+    "canvasLabel": "你的图片。点击取色。",
+    "copyFormat": "复制 {format}",
+    "mainColours": "这张图片的主要颜色",
+    "useColour": "使用 {hex}",
+    "chooseAnother": "选择其他图片",
+    "error.unreadable": "无法读取该图片。",
+    "error.copyBlocked": "你的浏览器阻止了复制。请选中文字后手动复制。"
+  }
+}

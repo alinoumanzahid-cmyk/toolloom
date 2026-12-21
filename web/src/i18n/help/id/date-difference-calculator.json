@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Masukkan tanggal mulai.",
+    "Masukkan tanggal akhir. Jika lebih awal dari tanggal mulai, kedua tanggal ditukar untuk Anda.",
+    "Lihat selisih dalam tahun, bulan, dan hari, beserta totalnya.",
+    "Gunakan angka hari kerja untuk memperkirakan hari kerja, lalu kurangi hari libur nasional."
+  ],
+  "benefits": [
+    "Menampilkan selisih dalam tiga cara: tahun, bulan, dan hari, total hari, serta minggu ditambah hari.",
+    "Menghitung hari kerja (Senin sampai Jumat) untuk perkiraan cepat hari kerja.",
+    "Menangani tahun kabisat dan akhir bulan dengan benar, seperti 31 Januari ditambah satu bulan.",
+    "Pribadi dan instan: tanpa daftar, dan tidak ada yang keluar dari browser Anda."
+  ],
+  "examples": [
+    "Dari 15 Januari 2000 sampai 15 Desember 2026 adalah 26 tahun, 11 bulan, dan 0 hari, yaitu 9.831 hari.",
+    "Dari 4 Mei 2026 sampai 18 Mei 2026 adalah 14 hari, atau tepat 2 minggu, dengan 10 hari kerja."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana tahun, bulan, dan hari dihitung?",
+      "a": "Kalkulator menambahkan bulan penuh ke tanggal mulai selama hasilnya tidak melewati tanggal akhir, lalu menghitung sisa harinya. Jika sebuah bulan terlalu pendek, tanggal pindah ke hari terakhir bulan itu."
+    },
+    {
+      "q": "Apakah tanggal akhir ikut dihitung?",
+      "a": "Tidak. Hasilnya adalah waktu dari tanggal mulai sampai tanggal akhir, jadi 1 Januari sampai 2 Januari adalah 1 hari. Tambahkan satu hari jika Anda ingin kedua tanggal dihitung."
+    },
+    {
+      "q": "Apa arti angka hari kerja?",
+      "a": "Itu adalah jumlah hari Senin sampai Jumat dari tanggal mulai sampai sebelum tanggal akhir. Alat ini tidak mengetahui hari libur nasional."
+    },
+    {
+      "q": "Mengapa urutan tanggal tidak berpengaruh?",
+      "a": "Jika tanggal akhir lebih awal dari tanggal mulai, kalkulator menukarnya dan memberi tahu Anda, sehingga hasilnya tidak pernah negatif."
+    },
+    {
+      "q": "Apakah zona waktu dipakai?",
+      "a": "Tidak. Alat ini bekerja dengan tanggal kalender biasa, jadi hasilnya sama di mana pun Anda berada."
+    },
+    {
+      "q": "Apakah data saya disimpan?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

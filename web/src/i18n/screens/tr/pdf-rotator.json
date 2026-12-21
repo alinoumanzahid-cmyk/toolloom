@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "ariaLabel": "PDF döndürücü",
+    "error.rotateFailed": "PDF döndürülemedi.",
+    "error.typePages": "Sayfaları yazın, örneğin 1, 3-5, 8.",
+    "error.emptyItem": "Boş bir öğe var. Fazla virgülü kaldırın.",
+    "error.notRange": "\"{item}\" bir sayfa veya aralık değil. 3 veya 3-5 gibi sayılar kullanın.",
+    "error.outOfRange": "Sayfalar 1 ile {max} arasında olmalıdır.",
+    "error.backwards": "\"{item}\" geriye gidiyor. Şöyle yazın: {b}-{a}.",
+    "result.rotated.one": "{n} sayfa döndürüldü.",
+    "result.rotated.other": "{n} sayfa döndürüldü.",
+    "pages.one": "{n} sayfa",
+    "pages.other": "{n} sayfa",
+    "howToTurn": "Nasıl döndürülsün",
+    "turn.right": "90° sağa çevir (saat yönünde)",
+    "turn.left": "90° sola çevir (saat yönünün tersine)",
+    "turn.flip": "180° çevir (baş aşağı)",
+    "pages": "Sayfalar",
+    "pagesHint": "tümü için boş bırakın veya örneğin 1, 3-5 yazın",
+    "plan.all": "Tüm {n} sayfa {direction} döndürülecek.",
+    "plan.some": "{pages}: {list}, {direction} döndürülecek.",
+    "dir.flip": "180°",
+    "dir.right": "90° sağa",
+    "dir.left": "90° sola",
+    "rotating": "Döndürülüyor…",
+    "rotate": "Döndür ve indir",
+    "chooseAnother": "Başka bir PDF seç"
+  }
+}

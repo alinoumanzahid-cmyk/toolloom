@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ajoutez une photo JPG, PNG ou WebP.",
+    "Choisissez un format comme 1:1 pour une photo de profil, ou gardez la forme d'origine.",
+    "Faites glisser le cadre sur l'aperçu, ou utilisez les curseurs, pour choisir la zone. Zoomez pour un recadrage plus serré.",
+    "Choisissez le format de fichier et téléchargez l'image recadrée."
+  ],
+  "benefits": [
+    "Formats prêts à l'emploi pour les photos de profil, les posts de réseaux sociaux, les bannières larges et les stories.",
+    "Affiche la taille exacte en pixels de l'image finale.",
+    "Conserve toute la qualité : le recadrage découpe une partie des pixels d'origine sans les redimensionner.",
+    "Privé : l'image reste sur votre appareil et rien n'est envoyé en ligne."
+  ],
+  "examples": [
+    "Une photo de 1200 par 800 recadrée en 1:1 donne un carré de 800 par 800.",
+    "Avec un zoom de 50 %, un recadrage 1:1 de cette photo fait 400 par 400 pixels."
+  ],
+  "faq": [
+    {
+      "q": "Ma photo est-elle envoyée en ligne ?",
+      "a": "Non. L'image est lue et recadrée par votre navigateur. Rien n'est envoyé à un serveur."
+    },
+    {
+      "q": "Recadrer diminue-t-il la qualité ?",
+      "a": "Le recadrage conserve les pixels d'origine, l'image est donc aussi nette qu'avant. Si vous enregistrez en JPG ou en WebP, le fichier est compressé à nouveau en haute qualité."
+    },
+    {
+      "q": "Quel format choisir ?",
+      "a": "Utilisez 1:1 pour les photos de profil, 4:3 ou 3:2 pour les photos classiques, 16:9 pour le grand écran et les miniatures de vidéo, et 9:16 pour les stories et les vidéos courtes."
+    },
+    {
+      "q": "Comment recadrer une zone plus petite ?",
+      "a": "Augmentez le zoom. À 100 %, le cadre couvre autant de la photo que le format le permet, et un zoom plus faible le rend plus petit."
+    },
+    {
+      "q": "Puis-je aussi redimensionner l'image ?",
+      "a": "Utilisez le redimensionneur d'image après le recadrage pour changer la taille en pixels."
+    },
+    {
+      "q": "Pourquoi les types de fichiers sont-ils limités ?",
+      "a": "Le JPG, le PNG et le WebP sont pris en charge parce que tous les navigateurs modernes savent les lire et les écrire."
+    }
+  ]
+}

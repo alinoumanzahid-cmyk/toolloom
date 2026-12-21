@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "VAT",
+    "tax.name.salesTax": "売上税",
+    "tax.name.gst": "GST",
+    "tax.price": "価格",
+    "tax.error.negative": "金額にマイナスの値は使えません。",
+    "tax.error.rate": "{tax}の税率は0～100の間で入力してください。",
+    "tax.card.amount": "金額",
+    "tax.card.results": "計算結果",
+    "tax.mode.legend": "何を計算しますか？",
+    "tax.mode.add": "価格に{tax}を加える",
+    "tax.mode.remove": "価格から{tax}を除く",
+    "tax.amountWithout": "{label}（{tax}なし）",
+    "tax.amountWith": "{label}（{tax}込み）",
+    "tax.rate": "{tax}の税率（%）",
+    "tax.commonRates": "よく使われる税率",
+    "tax.split": "税額を{a}と{b}に分ける",
+    "tax.note": "税率は国、地域、商品によって異なり、時間とともに変わります。お住まいの地域に適用される税率を入力してください。",
+    "tax.priceWithout": "{tax}なしの価格",
+    "tax.taxAmount": "{tax}の額",
+    "tax.priceWith": "{tax}込みの価格",
+    "tax.enterAmount": "金額を入力してください。"
+  }
+}

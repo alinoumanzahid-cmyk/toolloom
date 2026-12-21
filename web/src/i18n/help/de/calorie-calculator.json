@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wählen Sie metrische oder US-Einheiten.",
+    "Geben Sie Geschlecht, Alter, Gewicht und Größe ein.",
+    "Wählen Sie das Aktivitätsniveau, das am besten zu einer normalen Woche passt.",
+    "Lesen Sie die Kalorien zum Gewichthalten ab, dazu Ziele zum Abnehmen oder Zunehmen von etwa 0,5 kg (1 lb) pro Woche."
+  ],
+  "benefits": [
+    "Nutzt die Mifflin-St-Jeor-Formel, die in der Ernährungspraxis verbreitet ist.",
+    "Zeigt Ihren Ruhebedarf (Grundumsatz) und den vollen Tagesbedarf.",
+    "Warnt, wenn ein Abnehmziel unter allgemein empfohlenen Mindestwerten liegt.",
+    "Ihre Körperdaten bleiben in Ihrem Browser."
+  ],
+  "examples": [
+    "Eine 30-jährige Frau mit 70 kg und 170 cm, die an 1 bis 3 Tagen pro Woche Sport treibt, verbraucht etwa 1.996 Kalorien pro Tag.",
+    "Etwa 500 Kalorien weniger pro Tag (hier 1.496) führen zu rund 0,5 kg Gewichtsverlust pro Woche.",
+    "Ein 40-jähriger Mann mit 80 kg und 180 cm und wenig Bewegung hat einen Grundumsatz von 1.730 und braucht etwa 2.076 pro Tag."
+  ],
+  "faq": [
+    {
+      "q": "Wie funktioniert der Rechner?",
+      "a": "Er schätzt Ihren Grundumsatz mit der Mifflin-St-Jeor-Formel und multipliziert ihn dann mit einem Aktivitätsfaktor, um Ihren gesamten täglichen Energieverbrauch zu schätzen."
+    },
+    {
+      "q": "Warum bedeuten 0,5 kg Abnahme pro Woche 500 Kalorien weniger pro Tag?",
+      "a": "Ein Kilogramm Körperfett enthält etwa 7.700 Kalorien, ein Defizit von rund 500 pro Tag ergibt also über eine Woche etwa ein halbes Kilogramm. Die tatsächlichen Ergebnisse sind von Person zu Person verschieden."
+    },
+    {
+      "q": "Ist es sicher, sehr wenige Kalorien zu essen?",
+      "a": "Unter etwa 1.200 pro Tag für Frauen oder 1.500 für Männer wird ohne ärztliche Aufsicht allgemein abgeraten. Die Ergebnisse werden markiert, wenn ein Ziel so niedrig ist."
+    },
+    {
+      "q": "Ist das eine medizinische Beratung?",
+      "a": "Nein. Es ist eine allgemeine Schätzung. Für einen Plan, der zu Ihrer Gesundheit passt, fragen Sie eine Ärztin, einen Arzt oder eine Ernährungsberatung."
+    }
+  ]
+}

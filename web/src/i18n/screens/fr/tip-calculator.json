@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "L'addition ne peut pas être négative.",
+    "error.tipRange": "Le pourboire doit être compris entre 0 et 100 %.",
+    "error.people": "Le nombre de personnes doit être un nombre entier de 1 à 100.",
+    "billAndTip": "Addition et pourboire",
+    "billAmount": "Montant de l'addition",
+    "tipPercent": "Pourboire (%)",
+    "numberOfPeople": "Nombre de personnes",
+    "presets": "Pourboires rapides",
+    "percentValue": "{n} %",
+    "roundUp": "Arrondir la part de chacun à l'entier supérieur",
+    "result": "Résultat",
+    "tip": "Pourboire",
+    "total": "Total",
+    "eachPays": "Chaque personne paie",
+    "tipPerPerson": "Pourboire par personne",
+    "empty": "Saisissez l'addition, le pourboire et le nombre de personnes."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "原価と販売価格にマイナスの値は使えません。",
+    "error.costNegative": "原価にマイナスの値は使えません。",
+    "error.marginRange": "利益率は0以上100%未満にしてください。",
+    "error.markupNegative": "マークアップ率にマイナスの値は使えません。",
+    "card.profit": "原価と販売価格から利益を計算",
+    "card.target": "目標から販売価格を計算",
+    "cost": "原価",
+    "sellingPrice": "販売価格",
+    "profit": "利益",
+    "profitMargin": "利益率",
+    "markup": "マークアップ率",
+    "notDefined": "計算できません",
+    "hint.costPrice": "原価と販売価格を入力してください。",
+    "hint.costTarget": "原価と目標を入力してください。",
+    "targetBasedOn": "目標の基準",
+    "targetMargin": "目標利益率（%）",
+    "targetMarkup": "目標マークアップ率（%）"
+  }
+}

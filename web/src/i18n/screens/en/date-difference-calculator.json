@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "chooseDates": "Choose two dates",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "invalidDates": "Please enter valid dates.",
+    "theDifference": "The difference",
+    "result.main": "{years}, {months}, {days}",
+    "result.weeks": "{weeks}, {days}",
+    "unit.year.one": "{n} year",
+    "unit.year.other": "{n} years",
+    "unit.month.one": "{n} month",
+    "unit.month.other": "{n} months",
+    "unit.week.one": "{n} week",
+    "unit.week.other": "{n} weeks",
+    "unit.day.one": "{n} day",
+    "unit.day.other": "{n} days",
+    "swapped": "The end date is before the start date, so the dates were swapped.",
+    "totalDays": "Total days",
+    "weeksAndDays": "Weeks and days",
+    "totalMonths": "Total months",
+    "weekdays": "Weekdays (Mon to Fri)",
+    "note": "Counts from the start date up to, but not including, the end date. Public holidays are not removed.",
+    "empty": "Enter both dates to see the difference."
+  }
+}

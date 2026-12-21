@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "Hesap negatif olamaz.",
+    "error.tipRange": "Bahşiş %0 ile %100 arasında olmalıdır.",
+    "error.people": "Kişi sayısı 1 ile 100 arasında bir tam sayı olmalıdır.",
+    "billAndTip": "Hesap ve bahşiş",
+    "billAmount": "Hesap tutarı",
+    "tipPercent": "Bahşiş (%)",
+    "numberOfPeople": "Kişi sayısı",
+    "presets": "Hazır bahşiş oranları",
+    "percentValue": "%{n}",
+    "roundUp": "Kişi başı payı yukarı yuvarla",
+    "result": "Sonuç",
+    "tip": "Bahşiş",
+    "total": "Toplam",
+    "eachPays": "Kişi başı ödeme",
+    "tipPerPerson": "Kişi başı bahşiş",
+    "empty": "Hesabı, bahşişi ve kişi sayısını girin."
+  }
+}

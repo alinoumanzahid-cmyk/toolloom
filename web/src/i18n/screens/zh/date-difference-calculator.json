@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "chooseDates": "选择两个日期",
+    "startDate": "开始日期",
+    "endDate": "结束日期",
+    "invalidDates": "请输入有效的日期。",
+    "theDifference": "相差时间",
+    "result.main": "{years} {months} {days}",
+    "result.weeks": "{weeks} {days}",
+    "unit.year.other": "{n} 年",
+    "unit.month.other": "{n} 个月",
+    "unit.week.other": "{n} 周",
+    "unit.day.other": "{n} 天",
+    "swapped": "结束日期早于开始日期，已为你对调两个日期。",
+    "totalDays": "总天数",
+    "weeksAndDays": "周数和天数",
+    "totalMonths": "总月数",
+    "weekdays": "工作日（周一到周五）",
+    "note": "从开始日期算起，到结束日期之前为止（不含结束日期）。不会扣除法定节假日。",
+    "empty": "请输入两个日期，查看相差时间。"
+  }
+}

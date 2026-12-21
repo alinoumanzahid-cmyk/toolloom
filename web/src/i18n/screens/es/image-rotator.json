@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Rotador de imágenes",
+    "groupLabel": "Girar y voltear",
+    "rotateLeft": "Girar 90° a la izquierda",
+    "rotateRight": "Girar 90° a la derecha",
+    "rotate180": "Girar 180°",
+    "flipH": "Voltear horizontalmente",
+    "flipV": "Voltear verticalmente",
+    "state": "Girada {rotation}° en sentido horario{flips}.",
+    "state.flipH": ", volteada horizontalmente",
+    "state.flipV": ", volteada verticalmente",
+    "downloadAll": "Descargar todo (ZIP)",
+    "clearAll": "Borrar todo",
+    "error.saveFailed": "No se pudo guardar la imagen. Prueba con una imagen más pequeña.",
+    "note.pngFallback": "Tu navegador no puede guardar este formato, así que se usó PNG."
+  }
+}

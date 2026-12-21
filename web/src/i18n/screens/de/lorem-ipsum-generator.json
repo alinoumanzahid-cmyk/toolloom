@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Lorem-ipsum-Generator",
+    "amount": "Menge",
+    "type": "Art",
+    "unit.paragraphs": "Absätze",
+    "unit.sentences": "Sätze",
+    "unit.words": "Wörter",
+    "options": "Optionen",
+    "start": "Mit „Lorem ipsum dolor sit amet“ beginnen",
+    "upTo.paragraphs": "Bis zu {max} Absätze.",
+    "upTo.sentences": "Bis zu {max} Sätze.",
+    "upTo.words": "Bis zu {max} Wörter.",
+    "generated": "Erzeugter Text",
+    "newText": "Neuer Text"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "Temporizador en línea",
+    "hours": "Horas",
+    "minutes": "Minutos",
+    "seconds": "Segundos",
+    "aria.quickTimes": "Tiempos rápidos",
+    "preset.1min": "1 min",
+    "preset.5min": "5 min",
+    "preset.10min": "10 min",
+    "preset.25min": "25 min",
+    "preset.1hour": "1 hora",
+    "error.empty": "Introduce un tiempo mayor que cero, de hasta 99 horas.",
+    "done": "¡Se acabó el tiempo!",
+    "start": "Iniciar",
+    "pause": "Pausar",
+    "resume": "Reanudar",
+    "setNew": "Fijar un tiempo nuevo",
+    "note": "Mantén esta pestaña abierta. Suena un pitido corto cuando termina el tiempo, así que activa el sonido. Los navegadores pueden ralentizar una pestaña en segundo plano, pero el temporizador termina a tiempo igualmente."
+  }
+}

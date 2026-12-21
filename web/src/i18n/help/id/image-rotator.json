@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tambahkan satu gambar atau lebih.",
+    "Gunakan tombol untuk memutar ke kiri, memutar ke kanan, memutar 180 derajat, atau membalik.",
+    "Periksa ukuran baru yang ditampilkan untuk tiap gambar.",
+    "Unduh hasilnya, atau semuanya sebagai ZIP."
+  ],
+  "benefits": [
+    "Memperbaiki foto yang miring ke samping dalam hitungan detik.",
+    "Putar dan balik sekaligus, dan proses banyak gambar bersamaan.",
+    "Disimpan dalam format yang sama dengan aslinya, dengan ukuran penuh.",
+    "Pribadi: gambar Anda tidak pernah keluar dari perangkat Anda."
+  ],
+  "examples": [
+    "Putar foto ponsel 4000 kali 3000 yang miring ke kanan 90 derajat untuk mendapatkan 3000 kali 4000.",
+    "Balik foto selfie secara horizontal untuk membuatnya seperti cermin."
+  ],
+  "faq": [
+    {
+      "q": "Apakah memutar menurunkan kualitas?",
+      "a": "PNG tetap persis sama. JPG dan WebP disimpan ulang pada kualitas 92%, sehingga ada perubahan yang sangat kecil dan tidak terlihat dalam praktik."
+    },
+    {
+      "q": "Bisakah saya memutar dengan sudut apa pun?",
+      "a": "Alat ini memutar dalam kelipatan seperempat putaran (90, 180, dan 270 derajat) dan membalik, sehingga setiap gambar tetap tajam dan berukuran penuh."
+    },
+    {
+      "q": "Apa bedanya memutar dan membalik?",
+      "a": "Memutar mengubah arah gambar seperti jarum jam. Membalik membuat gambar seperti cermin, kiri ke kanan atau atas ke bawah."
+    },
+    {
+      "q": "Apakah foto dari ponsel saya akan tampil tegak?",
+      "a": "Ya. Orientasi foto yang disimpan oleh ponsel diterapkan saat gambar dibuka, lalu putaran Anda ditambahkan di atasnya."
+    },
+    {
+      "q": "Apakah gambar saya diunggah?",
+      "a": "Tidak. Gambar diubah di browser Anda dan tidak pernah dikirim ke server."
+    }
+  ]
+}

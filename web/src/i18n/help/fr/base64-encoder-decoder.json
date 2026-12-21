@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez Encoder ou Décoder.",
+    "Collez votre texte ou votre Base64 dans la zone.",
+    "Pour Encoder, choisissez compatible URL ou sans remplissage si vous en avez besoin.",
+    "Appuyez sur Copier."
+  ],
+  "benefits": [
+    "Encodez et décodez au même endroit.",
+    "Compatible UTF-8, donc les accents et les emoji fonctionnent.",
+    "Option compatible URL et contrôle du remplissage.",
+    "Le décodage accepte les sauts de ligne et le remplissage manquant."
+  ],
+  "examples": [
+    "Encodez une paire identifiant et mot de passe pour un en-tête d'authentification basique.",
+    "Décodez une valeur Base64 d'un fichier de configuration pour la lire."
+  ],
+  "faq": [
+    {
+      "q": "Qu'est-ce que le Base64 ?",
+      "a": "Une façon d'écrire n'importe quelles données avec seulement des lettres, des chiffres, + et /, pour qu'elles puissent circuler sans risque dans du texte comme les e-mails et les adresses web."
+    },
+    {
+      "q": "Le Base64 est-il un chiffrement ?",
+      "a": "Non. N'importe qui peut le décoder. Ne l'utilisez pas pour cacher des secrets."
+    },
+    {
+      "q": "Qu'est-ce que le Base64 compatible URL ?",
+      "a": "Il utilise - et _ au lieu de + et /, pour que le résultat puisse figurer dans une adresse web. Le décodage accepte les deux types."
+    },
+    {
+      "q": "Pourquoi le décodage indique-t-il que ce n'est pas du texte ?",
+      "a": "Certains Base64 contiennent des fichiers ou des images, pas du texte. Pour convertir une image, utilisez l'outil Image en Base64."
+    },
+    {
+      "q": "Mes données sont-elles envoyées en ligne ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "Görselden renk seçici",
+    "dropTitle": "Bir görseli buraya sürükleyip bırakın",
+    "dropButton": "Görsel seç",
+    "dropLabel": "Görsel seç",
+    "note": "Rengi seçmek için görselin herhangi bir yerine tıklayın veya dokunun.",
+    "canvasLabel": "Görseliniz. Renk seçmek için tıklayın.",
+    "copyFormat": "{format} kopyala",
+    "mainColours": "Bu görseldeki ana renkler",
+    "useColour": "{hex} kullan",
+    "chooseAnother": "Başka bir görsel seç",
+    "error.unreadable": "Görsel okunamadı.",
+    "error.copyBlocked": "Tarayıcınız kopyalamayı engelledi. Metni seçip elle kopyalayın."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tambahkan gambar.",
+    "Klik atau ketuk satu titik pada gambar untuk memilih warna piksel itu.",
+    "Salin kode HEX, RGB, atau HSL.",
+    "Atau pilih salah satu warna utama yang ditemukan alat ini pada gambar."
+  ],
+  "benefits": [
+    "Warna persis dari piksel mana pun dalam HEX, RGB, dan HSL.",
+    "Menemukan warna utama gambar untuk palet siap pakai.",
+    "Bisa dipakai untuk logo, foto, tangkapan layar, dan desain.",
+    "Pribadi: gambar Anda tidak pernah keluar dari perangkat Anda."
+  ],
+  "examples": [
+    "Klik logo merek untuk mendapatkan kode HEX persisnya, seperti #2DD4BF.",
+    "Pilih warna utama dari sebuah foto untuk membuat skema warna yang serasi."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu HEX, RGB, dan HSL?",
+      "a": "Ketiganya adalah tiga cara menulis warna yang sama. HEX dipakai dalam desain web (#FF8800). RGB memberi jumlah merah, hijau, dan biru dari 0 sampai 255. HSL memberi rona dalam derajat ditambah saturasi dan kecerahan dalam persen."
+    },
+    {
+      "q": "Apakah warnanya persis?",
+      "a": "Itu adalah nilai persis dari piksel yang Anda klik pada gambar yang ditampilkan. Gambar besar ditampilkan sedikit lebih kecil, jadi piksel diambil dari tampilan itu. Kompresi JPG juga bisa menggeser warna sedikit."
+    },
+    {
+      "q": "Bagaimana warna utama ditemukan?",
+      "a": "Piksel dikelompokkan menurut warna yang mirip lalu kelompok yang paling umum ditampilkan, dengan melewati warna yang tampak hampir sama."
+    },
+    {
+      "q": "Jenis gambar apa yang bisa dipakai?",
+      "a": "JPG, PNG, dan WebP, hingga 50 MB."
+    },
+    {
+      "q": "Apakah gambar saya diunggah?",
+      "a": "Tidak. Gambar dibaca di browser Anda dan tidak pernah dikirim ke server."
+    }
+  ]
+}

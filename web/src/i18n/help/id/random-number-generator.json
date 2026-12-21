@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan angka terkecil dan terbesar.",
+    "Masukkan berapa banyak angka yang Anda inginkan.",
+    "Centang Tanpa pengulangan jika setiap angka hanya boleh muncul sekali.",
+    "Tekan Buat, lalu Salin."
+  ],
+  "benefits": [
+    "Rentang apa pun dari -1.000.000.000 sampai 1.000.000.000.",
+    "Hingga 1.000 angka sekaligus.",
+    "Opsi tanpa pengulangan untuk undian yang adil.",
+    "Tidak bias: memakai angka acak yang aman."
+  ],
+  "examples": [
+    "Pilih 6 angka berbeda dari 1 sampai 49.",
+    "Lempar dadu 20 sisi dengan memakai 1 sampai 20."
+  ],
+  "faq": [
+    {
+      "q": "Apakah angkanya benar-benar acak?",
+      "a": "Angkanya berasal dari generator acak aman milik browser Anda, yang cocok untuk undian dan permainan. Ini bukan sistem lotere yang bersertifikat."
+    },
+    {
+      "q": "Apakah angka terkecil dan terbesar ikut disertakan?",
+      "a": "Ya, keduanya bisa muncul."
+    },
+    {
+      "q": "Apa fungsi Tanpa pengulangan?",
+      "a": "Setiap angka muncul paling banyak satu kali, seperti mengundi dari dalam topi. Anda tidak bisa meminta angka lebih banyak dari isi rentangnya."
+    },
+    {
+      "q": "Apakah adil, tanpa kecenderungan ke angka kecil?",
+      "a": "Ya. Alat ini membuang nilai yang akan menguntungkan angka tertentu, jadi setiap angka punya peluang yang sama."
+    },
+    {
+      "q": "Apakah bisa dipakai offline?",
+      "a": "Bisa, setelah halaman selesai dimuat."
+    }
+  ]
+}

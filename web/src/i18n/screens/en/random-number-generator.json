@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "Random number generator",
+    "random.smallest": "Smallest",
+    "random.largest": "Largest",
+    "random.howMany": "How many",
+    "options": "Options",
+    "random.noRepeats": "No repeats",
+    "random.error.whole": "Enter whole numbers for the smallest and largest value.",
+    "random.error.limit": "Use numbers between -1,000,000,000 and 1,000,000,000.",
+    "random.error.order": "The smallest value must not be larger than the largest value.",
+    "random.error.count": "Ask for between 1 and {max} numbers.",
+    "random.error.unique": "There are only {total} different numbers in that range, so {count} unique numbers are not possible.",
+    "random.range": "Whole numbers from {min} to {max}, up to {count} at a time.",
+    "generate": "Generate",
+    "random.output": "Numbers",
+    "pressGenerate": "Press Generate.",
+    "common.copied": "Copied",
+    "random.copyComma": "Copy (comma separated)"
+  }
+}

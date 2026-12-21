@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez le montant que vous avez investi.",
+    "Saisissez la valeur finale, c'est-à-dire ce que vous avez récupéré ou ce que cela vaut aujourd'hui.",
+    "Saisissez si vous le souhaitez le nombre d'années de détention.",
+    "Lisez le bénéfice net, le ROI et le rendement annualisé."
+  ],
+  "benefits": [
+    "Affiche le ROI total et le rendement annuel moyen, pour comparer des investissements détenus pendant des durées différentes.",
+    "Fonctionne pour les actions, l'immobilier, les projets d'entreprise, les dépenses marketing ou tout ce qui a un coût et un résultat.",
+    "Messages clairs pour les nombres impossibles, comme un investissement nul.",
+    "Privé et instantané : rien de ce que vous saisissez ne quitte votre navigateur."
+  ],
+  "examples": [
+    "Investir 1 000 et finir avec 1 500, c'est un bénéfice de 500 et un ROI de 50 %.",
+    "Le même gain de 50 % sur 3 ans représente environ 14,47 % par an, et non 16,67 %."
+  ],
+  "faq": [
+    {
+      "q": "Comment calculer le ROI ?",
+      "a": "Soustrayez le montant investi de la valeur finale, divisez par le montant investi et multipliez par 100. Pour 1 000 devenus 1 500, le ROI est (1 500 - 1 000) / 1 000 = 50 %."
+    },
+    {
+      "q": "Qu'est-ce que le ROI annualisé ?",
+      "a": "C'est le taux annuel constant qui ferait croître votre investissement jusqu'à la valeur finale sur les années de détention. Il permet de comparer équitablement un investissement de 3 ans avec un de 1 an."
+    },
+    {
+      "q": "Pourquoi le rendement annualisé n'est-il pas simplement le ROI divisé par les années ?",
+      "a": "Les rendements se cumulent : chaque année s'appuie sur la précédente. Diviser par les années l'ignore et surestime le taux annuel."
+    },
+    {
+      "q": "Le ROI inclut-il les frais et les impôts ?",
+      "a": "Seulement si vous les incluez. Ajoutez les frais au montant investi, ou retirez-les de la valeur finale, pour voir votre rendement réel."
+    },
+    {
+      "q": "Le ROI peut-il être négatif ?",
+      "a": "Oui. Si la valeur finale est inférieure à ce que vous avez investi, le ROI est négatif et indique votre perte en pourcentage."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C'est un calculateur pour vos propres chiffres. Les rendements passés ne prédisent pas les résultats futurs."
+    }
+  ]
+}

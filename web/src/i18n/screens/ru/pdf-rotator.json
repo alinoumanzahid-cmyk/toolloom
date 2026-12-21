@@ -1,0 +1,33 @@
+{
+  "strings": {
+    "ariaLabel": "Поворот PDF",
+    "error.rotateFailed": "Не удалось повернуть PDF.",
+    "error.typePages": "Введите страницы, например 1, 3-5, 8.",
+    "error.emptyItem": "Есть пустой элемент. Уберите лишнюю запятую.",
+    "error.notRange": "«{item}» — не страница и не диапазон. Используйте числа вроде 3 или 3-5.",
+    "error.outOfRange": "Номера страниц должны быть от 1 до {max}.",
+    "error.backwards": "«{item}» идёт в обратном порядке. Запишите так: {b}-{a}.",
+    "result.rotated.one": "Повёрнута {n} страница.",
+    "result.rotated.few": "Повёрнуто {n} страницы.",
+    "result.rotated.many": "Повёрнуто {n} страниц.",
+    "result.rotated.other": "Повёрнуто {n} страницы.",
+    "pages.one": "{n} страница",
+    "pages.few": "{n} страницы",
+    "pages.many": "{n} страниц",
+    "pages.other": "{n} страницы",
+    "howToTurn": "Как повернуть",
+    "turn.right": "Вправо на 90° (по часовой стрелке)",
+    "turn.left": "Влево на 90° (против часовой стрелки)",
+    "turn.flip": "На 180° (вверх ногами)",
+    "pages": "Страницы",
+    "pagesHint": "пусто — все, или например 1, 3-5",
+    "plan.all": "Все страницы ({n}) будут повёрнуты: {direction}.",
+    "plan.some": "{pages}: {list} будут повёрнуты: {direction}.",
+    "dir.flip": "на 180°",
+    "dir.right": "на 90° вправо",
+    "dir.left": "на 90° влево",
+    "rotating": "Поворот…",
+    "rotate": "Повернуть и скачать",
+    "chooseAnother": "Выбрать другой PDF"
+  }
+}

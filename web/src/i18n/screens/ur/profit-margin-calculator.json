@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "لاگت اور قیمت منفی نہیں ہو سکتی۔",
+    "error.costNegative": "لاگت منفی نہیں ہو سکتی۔",
+    "error.marginRange": "مارجن کم از کم 0 اور 100% سے کم ہونا چاہیے۔",
+    "error.markupNegative": "مارک اپ منفی نہیں ہو سکتا۔",
+    "card.profit": "لاگت اور قیمت سے منافع",
+    "card.target": "ہدف کے مطابق قیمت",
+    "cost": "لاگت",
+    "sellingPrice": "فروخت کی قیمت",
+    "profit": "منافع",
+    "profitMargin": "منافع کا مارجن",
+    "markup": "مارک اپ",
+    "notDefined": "طے نہیں",
+    "hint.costPrice": "لاگت اور فروخت کی قیمت درج کریں۔",
+    "hint.costTarget": "لاگت اور ہدف درج کریں۔",
+    "targetBasedOn": "ہدف کی بنیاد",
+    "targetMargin": "ہدف مارجن (%)",
+    "targetMarkup": "ہدف مارک اپ (%)"
+  }
+}

@@ -1,0 +1,4 @@
+{"strings":{
+"toolLabel":"Cortador de imagens","message.onlyFirst":"Apenas a primeira imagem é usada. Corte uma imagem por vez.","message.unreadable":"Não foi possível ler a imagem.","message.fellBack":"Seu navegador não consegue salvar esse formato, então foi usado PNG.","message.saveFailed":"Não foi possível salvar o corte.",
+"preview.aria":"Pré-visualização. Arraste para mover a área de corte.","aspectRatio":"Proporção","ratio.original":"Formato original","ratio.square":"Quadrado 1:1","ratio.wide":"Horizontal 16:9","ratio.story":"Stories 9:16","ratio.portrait":"Retrato 3:4",
+"zoom":"Zoom","zoomPrefix":"Zoom: ","horizontal":"Posição horizontal","vertical":"Posição vertical","saveAs":"Salvar como","format.same":"Igual ao original","croppedSizePrefix":"Tamanho do corte: ","saving":"Salvando…","download":"Baixar imagem cortada","chooseAnother":"Escolher outra imagem"}}

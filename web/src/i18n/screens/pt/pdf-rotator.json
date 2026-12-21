@@ -1,0 +1,5 @@
+{"strings":{
+"ariaLabel":"Girador de PDF","error.rotateFailed":"Não foi possível girar o PDF.","error.typePages":"Digite as páginas, por exemplo 1, 3-5, 8.","error.emptyItem":"Há um item vazio. Remova a vírgula extra.","error.notRange":"\"{item}\" não é uma página nem um intervalo. Use números como 3 ou 3-5.",
+"error.outOfRange":"As páginas devem estar entre 1 e {max}.","error.backwards":"\"{item}\" está invertido. Escreva {b}-{a}.","result.rotated.one":"{n} página girada.","result.rotated.other":"{n} páginas giradas.","pages.one":"{n} página","pages.other":"{n} páginas",
+"howToTurn":"Como girar","turn.right":"Girar 90° à direita (sentido horário)","turn.left":"Girar 90° à esquerda (sentido anti-horário)","turn.flip":"Girar 180° (de cabeça para baixo)","pages":"Páginas","pagesHint":"deixe vazio para todas, ou digite, por exemplo, 1, 3-5",
+"plan.all":"Todas as {n} páginas serão giradas {direction}.","plan.some":"{pages}: {list} serão giradas {direction}.","dir.flip":"180°","dir.right":"90° à direita","dir.left":"90° à esquerda","rotating":"Girando…","rotate":"Girar e baixar","chooseAnother":"Escolher outro PDF"}}

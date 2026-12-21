@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Bir JPG, PNG veya WebP fotoğraf ekleyin.",
+    "Profil fotoğrafı için 1:1 gibi bir en-boy oranı seçin veya orijinal şekli koruyun.",
+    "Alanı seçmek için önizlemedeki kutuyu sürükleyin veya kaydırıcıları kullanın. Daha sıkı bir kırpma için yakınlaştırın.",
+    "Dosya biçimini seçin ve kırpılan görseli indirin."
+  ],
+  "benefits": [
+    "Profil fotoğrafları, sosyal medya gönderileri, geniş bannerlar ve hikayeler için hazır oranlar.",
+    "Bitmiş görselin tam boyutunu piksel olarak gösterir.",
+    "Tam kaliteyi korur: kırpma, orijinal piksellerin bir kısmını yeniden boyutlandırmadan keser.",
+    "Gizli: görsel cihazınızda kalır ve hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "1200 x 800 bir fotoğrafı 1:1 kırpmak 800 x 800 bir kare verir.",
+    "%50 yakınlaştırmada, aynı fotoğrafın 1:1 kırpması 400 x 400 piksel olur."
+  ],
+  "faq": [
+    {
+      "q": "Fotoğrafım yükleniyor mu?",
+      "a": "Hayır. Görsel tarayıcınız tarafından okunur ve kırpılır. Hiçbir şey bir sunucuya gönderilmez."
+    },
+    {
+      "q": "Kırpmak kaliteyi düşürür mü?",
+      "a": "Kırpma orijinal pikselleri korur, bu yüzden resim eskisi kadar nettir. JPG veya WebP olarak kaydederseniz dosya yüksek kalitede yeniden sıkıştırılır."
+    },
+    {
+      "q": "Hangi en-boy oranını seçmeliyim?",
+      "a": "Profil fotoğrafları için 1:1, standart fotoğraflar için 4:3 veya 3:2, geniş ekran ve video küçük resimleri için 16:9, hikayeler ve kısa videolar için 9:16 kullanın."
+    },
+    {
+      "q": "Daha küçük bir alanı nasıl keserim?",
+      "a": "Yakınlaştırmayı artırın. %100’de kutu, oranın izin verdiği kadar fotoğrafı kaplar; daha düşük yakınlaştırma onu küçültür."
+    },
+    {
+      "q": "Görseli yeniden boyutlandırabilir miyim?",
+      "a": "Kırptıktan sonra piksel boyutunu değiştirmek için Görsel Boyutlandırıcı’yı kullanın."
+    },
+    {
+      "q": "Dosya türü neden sınırlı?",
+      "a": "JPG, PNG ve WebP desteklenir, çünkü her modern tarayıcı bunları okuyup yazabilir."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Image rotator",
+    "groupLabel": "Rotate and flip",
+    "rotateLeft": "Rotate left 90°",
+    "rotateRight": "Rotate right 90°",
+    "rotate180": "Rotate 180°",
+    "flipH": "Flip horizontally",
+    "flipV": "Flip vertically",
+    "state": "Turned {rotation}° clockwise{flips}.",
+    "state.flipH": ", flipped horizontally",
+    "state.flipV": ", flipped vertically",
+    "downloadAll": "Download all (ZIP)",
+    "clearAll": "Clear all",
+    "error.saveFailed": "The image could not be saved. Try a smaller image.",
+    "note.pngFallback": "Your browser cannot save this format, so PNG was used."
+  }
+}

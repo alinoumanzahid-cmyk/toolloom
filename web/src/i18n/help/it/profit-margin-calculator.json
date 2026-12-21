@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Per controllare un prezzo, inserisci il costo e il prezzo di vendita.",
+    "Leggi il profitto, il margine di profitto e il ricarico.",
+    "Per fissare un prezzo, inserisci il costo e scegli un margine obiettivo o un ricarico obiettivo.",
+    "Leggi il prezzo di vendita che ti serve e il profitto che ne ricavi."
+  ],
+  "benefits": [
+    "Mostra margine e ricarico affiancati, così non li confondi mai.",
+    "Funziona nei due sensi: dal prezzo al profitto, oppure dal margine o ricarico obiettivo al prezzo.",
+    "Funziona con qualsiasi valuta, con messaggi chiari quando un numero non è possibile.",
+    "Privato e istantaneo: nulla di ciò che scrivi lascia il tuo browser."
+  ],
+  "examples": [
+    "Costo 60 e prezzo 100 dà un profitto di 40, un margine del 40% e un ricarico del 66,67%.",
+    "Per ottenere un margine del 40% su un costo di 60, vendi a 100. Un ricarico del 40% porterebbe solo a 84."
+  ],
+  "faq": [
+    {
+      "q": "Che differenza c'è tra margine e ricarico?",
+      "a": "Il margine è il profitto in percentuale del prezzo di vendita. Il ricarico è il profitto in percentuale del costo. Per la stessa vendita il ricarico è sempre il numero più grande, a meno che il profitto sia zero."
+    },
+    {
+      "q": "Come si calcola il margine di profitto?",
+      "a": "Sottrai il costo dal prezzo, dividi per il prezzo e moltiplica per 100. Con un prezzo di 100 e un costo di 60, il margine è (100 - 60) / 100 = 40%."
+    },
+    {
+      "q": "Come trovo il prezzo per un margine obiettivo?",
+      "a": "Dividi il costo per 1 meno il margine in forma decimale. Con un costo di 60 e un margine del 40%, il prezzo è 60 / 0,6 = 100."
+    },
+    {
+      "q": "Perché il margine non può essere 100% o più?",
+      "a": "Un margine del 100% significherebbe che il costo è zero, quindi il prezzo sarebbe illimitato. I margini devono essere inferiori al 100%."
+    },
+    {
+      "q": "Include tasse, spedizione o commissioni?",
+      "a": "No. Se vuoi che siano considerate, aggiungile prima al costo, così il risultato mostra il tuo vero profitto."
+    },
+    {
+      "q": "I miei dati vengono salvati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

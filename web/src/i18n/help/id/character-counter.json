@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Ketik atau tempel teks Anda ke dalam kotak.",
+    "Lihat jumlah karakter: dengan spasi, tanpa spasi, huruf, angka, dan lainnya.",
+    "Pilih batas, misalnya 280 untuk postingan singkat atau 160 untuk deskripsi meta.",
+    "Penghitung menunjukkan sisa karakter, atau berapa banyak yang melebihi batas."
+  ],
+  "benefits": [
+    "Hitungan langsung untuk karakter dengan dan tanpa spasi, huruf, angka, spasi, tanda baca, dan baris.",
+    "Batas siap pakai untuk postingan, pesan teks, judul dan deskripsi pencarian, atau tentukan sendiri.",
+    "Emoji dan huruf beraksen dihitung sebagai satu karakter, seperti di kebanyakan platform.",
+    "Pribadi dan instan: teks Anda tidak pernah keluar dari browser Anda."
+  ],
+  "examples": [
+    "Kalimat Hello, world! memiliki 13 karakter, 12 tanpa spasi, dan 2 di antaranya adalah tanda baca.",
+    "Postingan 281 karakter lebih 1 dari batas 280 karakter."
+  ],
+  "faq": [
+    {
+      "q": "Apakah spasi dihitung sebagai karakter?",
+      "a": "Ya, spasi adalah karakter. Penghitung menampilkan total dengan spasi dan tanpa spasi, jadi Anda bisa memakai yang dibutuhkan platform Anda."
+    },
+    {
+      "q": "Bagaimana emoji dihitung?",
+      "a": "Di sini setiap emoji dihitung sebagai satu karakter. Beberapa platform menghitung emoji tertentu sebagai dua, jadi sisakan sedikit ruang jika Anda sudah dekat dengan batas."
+    },
+    {
+      "q": "Berapa panjang deskripsi meta yang baik?",
+      "a": "Mesin pencari biasanya menampilkan sekitar 150 sampai 160 karakter, dan deskripsi yang lebih panjang dipotong. Judul sekitar 50 sampai 60 karakter tampil utuh."
+    },
+    {
+      "q": "Berapa batas karakter pesan teks?",
+      "a": "Satu SMS memuat 160 karakter dengan alfabet dasar. Pesan yang lebih panjang dipecah, dan pesan dengan emoji atau beberapa huruf non-Latin memiliki batas yang lebih pendek."
+    },
+    {
+      "q": "Apa bedanya dengan Penghitung Kata?",
+      "a": "Penghitung Kata berfokus pada kata, kalimat, dan waktu baca. Alat ini berfokus pada jumlah karakter yang tepat dan batasnya."
+    },
+    {
+      "q": "Apakah teks saya disimpan atau dikirim ke mana pun?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

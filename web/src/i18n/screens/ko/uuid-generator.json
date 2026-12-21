@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "UUID 생성기",
+    "uuid.howMany": "개수 (1~{max})",
+    "uuid.format": "형식",
+    "uuid.upper": "대문자",
+    "uuid.hyphens": "하이픈",
+    "generate": "생성",
+    "uuid.output": "UUID",
+    "pressGenerate": "생성 버튼을 누르세요.",
+    "common.copied": "복사됨",
+    "uuid.copyAll": "모두 복사"
+  }
+}

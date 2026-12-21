@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "Selettore di colori da immagine",
+    "dropTitle": "Trascina qui un'immagine",
+    "dropButton": "Scegli un'immagine",
+    "dropLabel": "Scegli un'immagine",
+    "note": "Clicca o tocca un punto qualsiasi dell'immagine per scegliere un colore.",
+    "canvasLabel": "La tua immagine. Clicca per scegliere un colore.",
+    "copyFormat": "Copia {format}",
+    "mainColours": "Colori principali di questa immagine",
+    "useColour": "Usa {hex}",
+    "chooseAnother": "Scegli un'altra immagine",
+    "error.unreadable": "Impossibile leggere l'immagine.",
+    "error.copyBlocked": "Il tuo browser ha bloccato la copia. Seleziona il testo e copialo a mano."
+  }
+}

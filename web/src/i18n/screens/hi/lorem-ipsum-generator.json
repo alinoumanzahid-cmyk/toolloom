@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Lorem ipsum जनरेटर",
+    "amount": "मात्रा",
+    "type": "प्रकार",
+    "unit.paragraphs": "पैराग्राफ़",
+    "unit.sentences": "वाक्य",
+    "unit.words": "शब्द",
+    "options": "विकल्प",
+    "start": "“Lorem ipsum dolor sit amet” से शुरू करें",
+    "upTo.paragraphs": "अधिकतम {max} पैराग्राफ़।",
+    "upTo.sentences": "अधिकतम {max} वाक्य।",
+    "upTo.words": "अधिकतम {max} शब्द।",
+    "generated": "बना हुआ टेक्स्ट",
+    "newText": "नया टेक्स्ट"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "La cuenta no puede ser negativa.",
+    "error.tipRange": "La propina debe estar entre 0% y 100%.",
+    "error.people": "El número de personas debe ser un entero entre 1 y 100.",
+    "billAndTip": "Cuenta y propina",
+    "billAmount": "Monto de la cuenta",
+    "tipPercent": "Propina (%)",
+    "numberOfPeople": "Número de personas",
+    "presets": "Propinas rápidas",
+    "percentValue": "{n}%",
+    "roundUp": "Redondear hacia arriba la parte de cada persona a un monto entero",
+    "result": "Resultado",
+    "tip": "Propina",
+    "total": "Total",
+    "eachPays": "Cada persona paga",
+    "tipPerPerson": "Propina por persona",
+    "empty": "Introduce la cuenta, la propina y el número de personas."
+  }
+}

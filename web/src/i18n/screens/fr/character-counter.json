@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "Compteur de caractères",
+    "yourText": "Votre texte",
+    "placeholder": "Saisissez ou collez votre texte ici…",
+    "limit": "Limite",
+    "customLimit": "Limite personnalisée",
+    "customLimitChars": "Limite personnalisée (caractères)",
+    "preset.post": "Post court (280)",
+    "preset.sms": "SMS (160)",
+    "preset.title": "Balise title (60)",
+    "preset.description": "Meta description (160)",
+    "preset.caption": "Légende de photo (2 200)",
+    "limitInvalid": "Saisissez un nombre entier supérieur à zéro pour la limite.",
+    "overLimit": "{n} de trop",
+    "charsLeft": "{n} caractères restants",
+    "stat.characters": "Caractères",
+    "stat.charactersNoSpaces": "Caractères (sans espaces)",
+    "stat.letters": "Lettres",
+    "stat.digits": "Chiffres",
+    "stat.spaces": "Espaces",
+    "stat.punctuation": "Ponctuation",
+    "stat.lines": "Lignes"
+  }
+}

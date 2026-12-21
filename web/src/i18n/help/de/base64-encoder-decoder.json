@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie Kodieren oder Dekodieren.",
+    "Fügen Sie Ihren Text oder Ihr Base64 in das Feld ein.",
+    "Wählen Sie beim Kodieren bei Bedarf URL-sicher oder ohne Auffüllzeichen.",
+    "Klicken Sie auf Kopieren."
+  ],
+  "benefits": [
+    "Kodieren und Dekodieren an einem Ort.",
+    "UTF-8-sicher, daher funktionieren Umlaute, Akzente und Emojis.",
+    "URL-sichere Option und Steuerung der Auffüllzeichen.",
+    "Beim Dekodieren sind Zeilenumbrüche und fehlende Auffüllzeichen erlaubt."
+  ],
+  "examples": [
+    "Kodieren Sie ein Paar aus Benutzername und Passwort für einen Header der Basisauthentifizierung.",
+    "Dekodieren Sie einen Base64-Wert aus einer Konfigurationsdatei, um ihn zu lesen."
+  ],
+  "faq": [
+    {
+      "q": "Was ist Base64?",
+      "a": "Eine Möglichkeit, beliebige Daten nur mit Buchstaben, Ziffern, + und / zu schreiben, damit sie sicher in Text wie E-Mails und Webadressen übertragen werden können."
+    },
+    {
+      "q": "Ist Base64 eine Verschlüsselung?",
+      "a": "Nein. Jeder kann es dekodieren. Verwenden Sie es nicht, um Geheimnisse zu verbergen."
+    },
+    {
+      "q": "Was ist URL-sicheres Base64?",
+      "a": "Es nutzt - und _ statt + und /, damit das Ergebnis in einer Webadresse stehen kann. Beim Dekodieren werden beide Arten akzeptiert."
+    },
+    {
+      "q": "Warum steht beim Dekodieren, dass es kein Text ist?",
+      "a": "Manches Base64 enthält Dateien oder Bilder statt Text. Um ein Bild umzuwandeln, nutzen Sie das Tool Bild zu Base64."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "आपका इनपुट",
+    "result": "नतीजा",
+    "resultPlaceholder": "नतीजा यहाँ दिखेगा।",
+    "base64.label": "Base64 एनकोडर और डिकोडर",
+    "base64.placeholderEncode": "एनकोड करने के लिए टेक्स्ट लिखें या पेस्ट करें…",
+    "base64.placeholderDecode": "डिकोड करने के लिए Base64 पेस्ट करें…",
+    "mode": "मोड",
+    "encode": "एनकोड करें",
+    "decode": "डिकोड करें",
+    "options": "विकल्प",
+    "base64.urlSafe": "URL-सेफ़ (- और _ इस्तेमाल करें)",
+    "base64.padding": "= पैडिंग जोड़ें",
+    "base64Error.tooManyPadding": "अंत में “=” बहुत ज़्यादा हैं।",
+    "base64Error.length": "यह मान्य Base64 नहीं है। लंबाई गलत है।",
+    "base64Error.paddingMismatch": "“=” पैडिंग लंबाई से मेल नहीं खाती।",
+    "base64Error.notText": "यह डिकोड होकर ऐसा डेटा बना जो टेक्स्ट नहीं है (यह फ़ाइल या इमेज हो सकती है)।",
+    "base64Error.badChar": "यह मान्य Base64 नहीं है। “{found}” मिला।",
+    "common.copy": "कॉपी करें",
+    "common.copied": "कॉपी हो गया",
+    "common.clear": "साफ़ करें"
+  }
+}

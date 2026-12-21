@@ -249,3 +249,8 @@
 - Messages produced inside shared code (some file errors, currency names, strength words) are still English.
 - How it works: `useScreen()` in each component; text in `web/src/i18n/screens/<code>/` and `help/<code>/`; list of translated pages in `i18n/screens.ts`. `node scripts/check-screens.mjs --locale <code>` validates a language. Other tools still show English screens with a note.
 - AI first drafts, not yet reviewed by native speakers.
+
+## 2026-12-21 - Translated tool screens (next 23 pages)
+- Screens and help text now translated in all 14 languages for: Mortgage, Tip, Character Counter, PDF to JPG, Image Cropper, Image Rotator, JSON Formatter, Base64, UUID Generator, Random Number Generator, GPA, Sales Tax, VAT, GST, Calorie, Lorem Ipsum, Color Picker, Online Timer, PDF Rotator, Profit Margin, ROI, Salary, Date Difference. 47 pages in total now have translated screens.
+- The shared tax calculator takes a `kind` prop (vat, salesTax, gst) instead of English labels.
+- AI first drafts, not yet native-reviewed. Terms to check first: mortgage, sales tax, GST, GPA, markup.

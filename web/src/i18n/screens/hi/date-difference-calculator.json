@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "chooseDates": "दो तारीख़ें चुनें",
+    "startDate": "शुरू की तारीख़",
+    "endDate": "अंत की तारीख़",
+    "invalidDates": "कृपया सही तारीख़ें डालें।",
+    "theDifference": "अंतर",
+    "result.main": "{years}, {months}, {days}",
+    "result.weeks": "{weeks}, {days}",
+    "unit.year.one": "{n} साल",
+    "unit.year.other": "{n} साल",
+    "unit.month.one": "{n} महीना",
+    "unit.month.other": "{n} महीने",
+    "unit.week.one": "{n} हफ़्ता",
+    "unit.week.other": "{n} हफ़्ते",
+    "unit.day.one": "{n} दिन",
+    "unit.day.other": "{n} दिन",
+    "swapped": "अंत की तारीख़ शुरू की तारीख़ से पहले थी, इसलिए तारीख़ें आपस में बदल दी गईं।",
+    "totalDays": "कुल दिन",
+    "weeksAndDays": "हफ़्ते और दिन",
+    "totalMonths": "कुल महीने",
+    "weekdays": "कार्यदिवस (सोम से शुक्र)",
+    "note": "शुरू की तारीख़ से अंत की तारीख़ तक गिनता है, अंत की तारीख़ शामिल नहीं। सार्वजनिक छुट्टियाँ हटाई नहीं जातीं।",
+    "empty": "अंतर देखने के लिए दोनों तारीख़ें डालें।"
+  }
+}

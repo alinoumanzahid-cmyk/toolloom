@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Introduce la fecha de inicio.",
+    "Introduce la fecha de fin. Si es anterior a la de inicio, las fechas se intercambian por ti.",
+    "Lee la diferencia en años, meses y días, y los totales.",
+    "Usa la cifra de días laborables para estimar los días de trabajo, y luego resta los días festivos."
+  ],
+  "benefits": [
+    "Muestra la diferencia de tres maneras: años, meses y días, el total de días, y semanas más días.",
+    "Cuenta los días laborables (de lunes a viernes) para estimar rápido los días de trabajo.",
+    "Maneja bien los años bisiestos y los finales de mes, como 31 de enero más un mes.",
+    "Privado e instantáneo: sin registro y nada sale de tu navegador."
+  ],
+  "examples": [
+    "Del 15 de enero de 2000 al 15 de diciembre de 2026 hay 26 años, 11 meses y 0 días, que son 9.831 días.",
+    "Del 4 de mayo de 2026 al 18 de mayo de 2026 hay 14 días, o exactamente 2 semanas, con 10 días laborables."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calculan los años, meses y días?",
+      "a": "La calculadora suma meses completos a la fecha de inicio mientras el resultado no pase de la fecha de fin, y luego cuenta los días que sobran. Cuando un mes es demasiado corto, la fecha pasa al último día de ese mes."
+    },
+    {
+      "q": "¿Se incluye la fecha de fin en el conteo?",
+      "a": "No. El resultado es el tiempo desde la fecha de inicio hasta la fecha de fin, así que del 1 al 2 de enero hay 1 día. Suma un día si quieres contar ambas fechas."
+    },
+    {
+      "q": "¿Qué significa la cifra de días laborables?",
+      "a": "Es el número de lunes a viernes desde la fecha de inicio hasta la de fin, sin incluir esta última. No conoce los días festivos."
+    },
+    {
+      "q": "¿Por qué no importa el orden de las fechas?",
+      "a": "Si la fecha de fin es anterior a la de inicio, la calculadora las intercambia y te avisa, así que el resultado nunca es negativo."
+    },
+    {
+      "q": "¿Usa zonas horarias?",
+      "a": "No. Trabaja con fechas de calendario simples, así que el resultado es el mismo donde sea que estés."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

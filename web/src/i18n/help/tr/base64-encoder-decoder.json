@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Kodla veya Çöz’ü seçin.",
+    "Metninizi veya Base64’ü kutuya yapıştırın.",
+    "Kodlarken gerekirse URL uyumlu veya dolgusuz seçeneğini seçin.",
+    "Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Kodlama ve çözme tek yerde.",
+    "UTF-8 uyumlu, bu yüzden aksanlı harfler ve emojiler çalışır.",
+    "URL uyumlu seçenek ve dolgu denetimi.",
+    "Çözme, satır sonlarını ve eksik dolguyu kabul eder."
+  ],
+  "examples": [
+    "Temel kimlik doğrulama başlığı için bir kullanıcı adı ve parola çiftini kodlayın.",
+    "Okumak için bir yapılandırma dosyasındaki Base64 değerini çözün."
+  ],
+  "faq": [
+    {
+      "q": "Base64 nedir?",
+      "a": "Herhangi bir veriyi yalnızca harfler, rakamlar, + ve / kullanarak yazmanın bir yoludur; böylece e-posta ve web adresleri gibi metinlerde güvenle taşınabilir."
+    },
+    {
+      "q": "Base64 şifreleme midir?",
+      "a": "Hayır. Herkes çözebilir. Sırları gizlemek için kullanmayın."
+    },
+    {
+      "q": "URL uyumlu Base64 nedir?",
+      "a": "+ ve / yerine - ve _ kullanır, böylece sonuç bir web adresinde yer alabilir. Çözme her iki türü de kabul eder."
+    },
+    {
+      "q": "Çözme neden metin olmadığını söylüyor?",
+      "a": "Bazı Base64’ler metin değil, dosya veya görsel içerir. Bir görseli dönüştürmek için Görselden Base64’e aracını kullanın."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda olur."
+    }
+  ]
+}

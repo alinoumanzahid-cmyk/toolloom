@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "Генератор UUID",
+    "uuid.howMany": "Сколько (от 1 до {max})",
+    "uuid.format": "Формат",
+    "uuid.upper": "Заглавные буквы",
+    "uuid.hyphens": "Дефисы",
+    "generate": "Создать",
+    "uuid.output": "UUID",
+    "pressGenerate": "Нажмите «Создать».",
+    "common.copied": "Скопировано",
+    "uuid.copyAll": "Копировать все"
+  }
+}

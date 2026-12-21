@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie Ihren Text in das Feld ein oder fügen Sie ihn ein.",
+    "Lesen Sie die Zählwerte ab: Zeichen mit und ohne Leerzeichen, Buchstaben, Ziffern und mehr.",
+    "Wählen Sie ein Limit, zum Beispiel 280 für einen kurzen Beitrag oder 160 für eine Meta-Beschreibung.",
+    "Der Zähler zeigt, wie viele Zeichen noch frei sind oder wie viele Sie darüber liegen."
+  ],
+  "benefits": [
+    "Live-Zählung der Zeichen mit und ohne Leerzeichen, Buchstaben, Ziffern, Leerzeichen, Satzzeichen und Zeilen.",
+    "Vorgegebene Limits für Beiträge, SMS, Suchtitel und -beschreibungen, oder legen Sie ein eigenes fest.",
+    "Zählt Emojis und Buchstaben mit Akzent als einzelne Zeichen, so wie es die meisten Plattformen tun.",
+    "Privat und sofort: Ihr Text verlässt Ihren Browser nie."
+  ],
+  "examples": [
+    "Der Satz Hello, world! hat 13 Zeichen, 12 ohne das Leerzeichen, und 2 davon sind Satzzeichen.",
+    "Ein Beitrag mit 281 Zeichen liegt 1 Zeichen über dem Limit von 280."
+  ],
+  "faq": [
+    {
+      "q": "Zählen Leerzeichen als Zeichen?",
+      "a": "Ja, Leerzeichen sind Zeichen. Der Zähler zeigt die Summe mit und ohne Leerzeichen, sodass Sie den Wert nehmen können, den Ihre Plattform braucht."
+    },
+    {
+      "q": "Wie werden Emojis gezählt?",
+      "a": "Jedes Emoji zählt hier als ein Zeichen. Manche Plattformen zählen bestimmte Emojis als zwei, lassen Sie also etwas Spielraum, wenn Sie nah am Limit sind."
+    },
+    {
+      "q": "Wie lang sollte eine Meta-Beschreibung sein?",
+      "a": "Suchmaschinen zeigen meist etwa 150 bis 160 Zeichen an, längere Beschreibungen werden abgeschnitten. Ein Titel mit etwa 50 bis 60 Zeichen wird vollständig angezeigt."
+    },
+    {
+      "q": "Wie lang darf eine SMS sein?",
+      "a": "Eine einzelne SMS fasst 160 Zeichen im Basisalphabet. Längere Nachrichten werden geteilt, und Nachrichten mit Emojis oder manchen nichtlateinischen Buchstaben haben ein kürzeres Limit."
+    },
+    {
+      "q": "Wie unterscheidet sich das vom Wortzähler?",
+      "a": "Der Wortzähler konzentriert sich auf Wörter, Sätze und Lesezeit. Dieses Tool konzentriert sich auf genaue Zeichenzahlen und Limits."
+    },
+    {
+      "q": "Wird mein Text gespeichert oder irgendwohin gesendet?",
+      "a": "Nein. Alles geschieht in Ihrem Browser."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "UUID جنریٹر",
+    "uuid.howMany": "کتنے (1 سے {max})",
+    "uuid.format": "فارمیٹ",
+    "uuid.upper": "بڑے حروف",
+    "uuid.hyphens": "ہائفن",
+    "generate": "بنائیں",
+    "uuid.output": "UUID",
+    "pressGenerate": "“بنائیں” دبائیں۔",
+    "common.copied": "کاپی ہو گیا",
+    "uuid.copyAll": "سب کاپی کریں"
+  }
+}

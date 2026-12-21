@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "Bild zuschneiden",
+    "message.onlyFirst": "Es wird nur das erste Bild verwendet. Schneiden Sie ein Bild nach dem anderen zu.",
+    "message.unreadable": "Das Bild konnte nicht gelesen werden.",
+    "message.fellBack": "Ihr Browser kann dieses Format nicht speichern, deshalb wurde PNG verwendet.",
+    "message.saveFailed": "Der Zuschnitt konnte nicht gespeichert werden.",
+    "preview.aria": "Vorschau. Ziehen Sie, um den Ausschnitt zu verschieben.",
+    "aspectRatio": "Seitenverhältnis",
+    "ratio.original": "Originalform",
+    "ratio.square": "1:1 quadratisch",
+    "ratio.wide": "16:9 breit",
+    "ratio.story": "9:16 Story",
+    "ratio.portrait": "3:4 Hochformat",
+    "zoom": "Zoom",
+    "zoomPrefix": "Zoom: ",
+    "horizontal": "Horizontale Position",
+    "vertical": "Vertikale Position",
+    "saveAs": "Speichern als",
+    "format.same": "Wie das Original",
+    "croppedSizePrefix": "Größe nach dem Zuschnitt: ",
+    "saving": "Wird gespeichert…",
+    "download": "Zugeschnittenes Bild herunterladen",
+    "chooseAnother": "Anderes Bild auswählen"
+  }
+}

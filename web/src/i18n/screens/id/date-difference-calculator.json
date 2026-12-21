@@ -1,0 +1,22 @@
+{
+  "strings": {
+    "chooseDates": "Pilih dua tanggal",
+    "startDate": "Tanggal mulai",
+    "endDate": "Tanggal akhir",
+    "invalidDates": "Masukkan tanggal yang valid.",
+    "theDifference": "Selisihnya",
+    "result.main": "{years}, {months}, {days}",
+    "result.weeks": "{weeks}, {days}",
+    "unit.year.other": "{n} tahun",
+    "unit.month.other": "{n} bulan",
+    "unit.week.other": "{n} minggu",
+    "unit.day.other": "{n} hari",
+    "swapped": "Tanggal akhir lebih awal dari tanggal mulai, jadi kedua tanggal ditukar.",
+    "totalDays": "Total hari",
+    "weeksAndDays": "Minggu dan hari",
+    "totalMonths": "Total bulan",
+    "weekdays": "Hari kerja (Sen sampai Jum)",
+    "note": "Dihitung dari tanggal mulai sampai sebelum tanggal akhir. Hari libur nasional tidak dikurangi.",
+    "empty": "Masukkan kedua tanggal untuk melihat selisihnya."
+  }
+}

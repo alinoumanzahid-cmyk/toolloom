@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie Umsatzsteuer hinzurechnen oder Umsatzsteuer herausrechnen.",
+    "Geben Sie den Preis und Ihren Umsatzsteuersatz ein.",
+    "Nutzen Sie eine Schnellschaltfläche für den Satz, wenn eine passt.",
+    "Lesen Sie Preis, Steuer und Gesamtbetrag ab."
+  ],
+  "benefits": [
+    "Funktioniert in beide Richtungen.",
+    "Nutzen Sie Ihren kombinierten Satz aus Bundesstaat und Kommune.",
+    "Zeigt Preis, Steuer und Gesamtbetrag.",
+    "Privat: Nichts wird hochgeladen."
+  ],
+  "examples": [
+    "Rechnen Sie 8,25 % auf einen Artikel für 19,99 hinzu, um den Gesamtbetrag zu sehen.",
+    "Ermitteln Sie aus dem Gesamtbetrag auf einem Beleg den Preis vor Steuern."
+  ],
+  "faq": [
+    {
+      "q": "Welchen Satz soll ich eingeben?",
+      "a": "Ihren kombinierten Satz: Bundesstaat plus Landkreis und Stadt, falls zutreffend. Er unterscheidet sich je nach Ort und Produkt, prüfen Sie also Ihren örtlichen Satz."
+    },
+    {
+      "q": "Wie rechne ich Umsatzsteuer aus einem Gesamtbetrag heraus?",
+      "a": "Teilen Sie den Gesamtbetrag durch 1 plus den Satz. Der Rechner macht das, wenn Sie Umsatzsteuer herausrechnen wählen."
+    },
+    {
+      "q": "Kann ich mehrere Artikel berechnen?",
+      "a": "Geben Sie den gemeinsamen Preis der Artikel ein. Die Steuer wird auf diese Summe berechnet."
+    },
+    {
+      "q": "Wird das Ergebnis gerundet?",
+      "a": "Ja, auf zwei Dezimalstellen."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

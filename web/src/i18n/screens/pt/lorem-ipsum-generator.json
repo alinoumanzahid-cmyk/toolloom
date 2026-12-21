@@ -1,0 +1,3 @@
+{"strings":{
+"label":"Gerador de Lorem Ipsum","amount":"Quantidade","type":"Tipo","unit.paragraphs":"Parágrafos","unit.sentences":"Frases","unit.words":"Palavras","options":"Opções","start":"Começar com “Lorem ipsum dolor sit amet”",
+"upTo.paragraphs":"Até {max} parágrafos.","upTo.sentences":"Até {max} frases.","upTo.words":"Até {max} palavras.","generated":"Texto gerado","newText":"Novo texto"}}

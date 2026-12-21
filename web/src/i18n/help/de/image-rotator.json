@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie ein oder mehrere Bilder hinzu.",
+    "Nutzen Sie die Schaltflächen zum Drehen nach links, nach rechts, um 180 Grad oder zum Spiegeln.",
+    "Prüfen Sie die neue Größe, die für jedes Bild angezeigt wird.",
+    "Laden Sie das Ergebnis herunter, oder alle zusammen als ZIP."
+  ],
+  "benefits": [
+    "Korrigiert seitlich liegende Fotos in Sekunden.",
+    "Drehen und spiegeln zugleich, und viele Bilder auf einmal.",
+    "Speichert im selben Format wie das Original, in voller Größe.",
+    "Privat: Ihre Bilder verlassen Ihr Gerät nie."
+  ],
+  "examples": [
+    "Drehen Sie ein seitliches Handyfoto mit 4000 mal 3000 um 90 Grad nach rechts, um 3000 mal 4000 zu erhalten.",
+    "Spiegeln Sie ein Selfie horizontal, um es seitenverkehrt zu zeigen."
+  ],
+  "faq": [
+    {
+      "q": "Verringert das Drehen die Qualität?",
+      "a": "PNG bleibt exakt. JPG und WebP werden erneut mit 92 % Qualität gespeichert, es gibt also eine sehr kleine Änderung, die in der Praxis nicht sichtbar ist."
+    },
+    {
+      "q": "Kann ich um einen beliebigen Winkel drehen?",
+      "a": "Dieses Tool dreht in Vierteln (90, 180 und 270 Grad) und spiegelt, wodurch jedes Bild scharf und in voller Größe bleibt."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Drehen und Spiegeln?",
+      "a": "Beim Drehen wird das Bild wie ein Uhrzeiger gedreht. Beim Spiegeln wird es gespiegelt, von links nach rechts oder von oben nach unten."
+    },
+    {
+      "q": "Werden Fotos von meinem Handy richtig herum angezeigt?",
+      "a": "Ja. Die vom Handy gespeicherte Ausrichtung wird beim Öffnen des Bildes angewendet, danach kommt Ihre Drehung obendrauf."
+    },
+    {
+      "q": "Werden meine Bilder hochgeladen?",
+      "a": "Nein. Sie werden in Ihrem Browser bearbeitet und nie an einen Server gesendet."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "Die Rechnung darf nicht negativ sein.",
+    "error.tipRange": "Das Trinkgeld muss zwischen 0 und 100 % liegen.",
+    "error.people": "Die Personenzahl muss eine ganze Zahl von 1 bis 100 sein.",
+    "billAndTip": "Rechnung und Trinkgeld",
+    "billAmount": "Rechnungsbetrag",
+    "tipPercent": "Trinkgeld (%)",
+    "numberOfPeople": "Anzahl der Personen",
+    "presets": "Trinkgeld-Vorgaben",
+    "percentValue": "{n} %",
+    "roundUp": "Anteil pro Person auf einen glatten Betrag aufrunden",
+    "result": "Ergebnis",
+    "tip": "Trinkgeld",
+    "total": "Gesamt",
+    "eachPays": "Jede Person zahlt",
+    "tipPerPerson": "Trinkgeld pro Person",
+    "empty": "Geben Sie Rechnung, Trinkgeld und Personenzahl ein."
+  }
+}

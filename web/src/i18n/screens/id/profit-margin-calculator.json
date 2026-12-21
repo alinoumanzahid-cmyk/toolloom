@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "Modal dan harga tidak boleh negatif.",
+    "error.costNegative": "Modal tidak boleh negatif.",
+    "error.marginRange": "Margin harus minimal 0 dan di bawah 100%.",
+    "error.markupNegative": "Markup tidak boleh negatif.",
+    "card.profit": "Laba dari modal dan harga",
+    "card.target": "Harga untuk target",
+    "cost": "Modal",
+    "sellingPrice": "Harga jual",
+    "profit": "Laba",
+    "profitMargin": "Margin laba",
+    "markup": "Markup",
+    "notDefined": "Tidak terdefinisi",
+    "hint.costPrice": "Masukkan modal dan harga jual.",
+    "hint.costTarget": "Masukkan modal dan target.",
+    "targetBasedOn": "Target berdasarkan",
+    "targetMargin": "Target margin (%)",
+    "targetMarkup": "Target markup (%)"
+  }
+}

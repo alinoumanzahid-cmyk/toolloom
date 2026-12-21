@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Scegli Aggiungi IVA oppure Scorpora IVA.",
+    "Inserisci il prezzo e l'aliquota IVA.",
+    "Usa un pulsante rapido per l'aliquota, se ce n'è uno adatto.",
+    "Leggi gli importi netto, IVA e lordo."
+  ],
+  "benefits": [
+    "Funziona in entrambe le direzioni.",
+    "Qualsiasi aliquota, con pulsanti rapidi.",
+    "Mostra netto, IVA e lordo.",
+    "Privato: nulla viene caricato."
+  ],
+  "examples": [
+    "Aggiungi il 20% di IVA a 100,00 per ottenere 120,00.",
+    "Scorpora il 20% di IVA da 120,00 per trovare il prezzo netto di 100,00."
+  ],
+  "faq": [
+    {
+      "q": "Come tolgo l'IVA da un prezzo?",
+      "a": "Dividi il prezzo per 1 più l'aliquota. Per il 20%, dividi per 1,2. Il calcolatore lo fa quando scegli Scorpora IVA."
+    },
+    {
+      "q": "Quale aliquota IVA devo usare?",
+      "a": "Quella che si applica al tuo paese e al tuo prodotto, che varia e cambia nel tempo. I pulsanti rapidi sono solo scorciatoie."
+    },
+    {
+      "q": "Il risultato è arrotondato?",
+      "a": "Sì, a due cifre decimali, come in una fattura."
+    },
+    {
+      "q": "Posso usarlo per altre imposte?",
+      "a": "Sì. Funziona con qualsiasi imposta in percentuale, ma ci sono pagine separate per l'imposta sulle vendite e per il GST."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "图片旋转",
+    "groupLabel": "旋转和翻转",
+    "rotateLeft": "向左旋转 90°",
+    "rotateRight": "向右旋转 90°",
+    "rotate180": "旋转 180°",
+    "flipH": "水平翻转",
+    "flipV": "垂直翻转",
+    "state": "已顺时针旋转 {rotation}°{flips}。",
+    "state.flipH": "，已水平翻转",
+    "state.flipV": "，已垂直翻转",
+    "downloadAll": "全部下载（ZIP）",
+    "clearAll": "全部清除",
+    "error.saveFailed": "无法保存该图片。请尝试较小的图片。",
+    "note.pngFallback": "你的浏览器无法保存此格式，已改用 PNG。"
+  }
+}

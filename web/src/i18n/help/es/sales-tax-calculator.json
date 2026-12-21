@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Elige Añadir impuesto sobre las ventas o Quitar impuesto sobre las ventas.",
+    "Introduce el precio y tu tasa del impuesto sobre las ventas.",
+    "Usa un botón de tasa rápida si alguno te sirve.",
+    "Lee el precio, el impuesto y el total."
+  ],
+  "benefits": [
+    "Funciona en ambos sentidos.",
+    "Usa tu tasa combinada estatal y local.",
+    "Muestra precio, impuesto y total.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Añade 8,25% a un artículo de 19,99 para ver el total.",
+    "Encuentra el precio antes de impuestos a partir del total de un recibo."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tasa debo introducir?",
+      "a": "Tu tasa combinada: estatal más la del condado y la ciudad, si aplican. Varía según el lugar y el producto, así que revisa tu tasa local."
+    },
+    {
+      "q": "¿Cómo quito el impuesto sobre las ventas de un total?",
+      "a": "Divide el total entre 1 más la tasa. La calculadora lo hace cuando eliges Quitar impuesto sobre las ventas."
+    },
+    {
+      "q": "¿Sirve para varios artículos?",
+      "a": "Introduce el precio combinado de los artículos. El impuesto se calcula sobre ese total."
+    },
+    {
+      "q": "¿El resultado está redondeado?",
+      "a": "Sí, a dos decimales."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

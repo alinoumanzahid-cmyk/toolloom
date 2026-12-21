@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "Input Anda",
+    "result": "Hasil",
+    "resultPlaceholder": "Hasil muncul di sini.",
+    "base64.label": "Enkoder dan dekoder Base64",
+    "base64.placeholderEncode": "Ketik atau tempel teks untuk di-encode…",
+    "base64.placeholderDecode": "Tempel Base64 untuk di-decode…",
+    "mode": "Mode",
+    "encode": "Encode",
+    "decode": "Decode",
+    "options": "Opsi",
+    "base64.urlSafe": "Aman untuk URL (pakai - dan _)",
+    "base64.padding": "Tambahkan padding =",
+    "base64Error.tooManyPadding": "Terlalu banyak “=” di bagian akhir.",
+    "base64Error.length": "Ini bukan Base64 yang valid. Panjangnya salah.",
+    "base64Error.paddingMismatch": "Padding “=” tidak sesuai dengan panjangnya.",
+    "base64Error.notText": "Hasil decode berupa data yang bukan teks (mungkin file atau gambar).",
+    "base64Error.badChar": "Ini bukan Base64 yang valid. Ditemukan “{found}”.",
+    "common.copy": "Salin",
+    "common.copied": "Tersalin",
+    "common.clear": "Bersihkan"
+  }
+}

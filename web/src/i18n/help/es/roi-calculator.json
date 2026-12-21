@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Introduce el monto que invertiste.",
+    "Introduce el valor final, que es lo que recibiste de vuelta o lo que vale ahora.",
+    "Si quieres, introduce cuántos años la mantuviste.",
+    "Lee la ganancia neta, el ROI y el rendimiento anualizado."
+  ],
+  "benefits": [
+    "Muestra el ROI total y el rendimiento anual promedio, para que puedas comparar inversiones mantenidas durante tiempos distintos.",
+    "Sirve para acciones, propiedades, proyectos de negocio, gasto en publicidad o cualquier cosa con un costo y un resultado.",
+    "Mensajes claros para números imposibles, como una inversión de cero.",
+    "Privado e instantáneo: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "Invertir 1.000 y terminar con 1.500 es una ganancia de 500 y un ROI del 50%.",
+    "La misma ganancia del 50% en 3 años es de aproximadamente 14,47% al año, no 16,67%."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo calculo el ROI?",
+      "a": "Resta el monto invertido al valor final, divide entre el monto invertido y multiplica por 100. Si 1.000 se convierten en 1.500, el ROI es (1.500 - 1.000) / 1.000 = 50%."
+    },
+    {
+      "q": "¿Qué es el ROI anualizado?",
+      "a": "Es la tasa anual constante que haría crecer tu inversión hasta el valor final durante los años que la mantuviste. Permite comparar de forma justa una inversión de 3 años con una de 1 año."
+    },
+    {
+      "q": "¿Por qué el rendimiento anualizado no es simplemente el ROI dividido entre los años?",
+      "a": "Los rendimientos se componen, así que cada año se apoya en el anterior. Dividir entre los años lo ignora y sobrestima la tasa anual."
+    },
+    {
+      "q": "¿El ROI incluye comisiones e impuestos?",
+      "a": "Solo si tú los incluyes. Suma las comisiones al monto invertido, o réstalas del valor final, para ver tu rendimiento real."
+    },
+    {
+      "q": "¿El ROI puede ser negativo?",
+      "a": "Sí. Si el valor final es menor que lo que invertiste, el ROI es negativo y muestra tu pérdida en porcentaje."
+    },
+    {
+      "q": "¿Es asesoría financiera?",
+      "a": "No. Es una calculadora para tus propios números. Los rendimientos pasados no predicen resultados futuros."
+    }
+  ]
+}

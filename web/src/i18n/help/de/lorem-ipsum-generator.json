@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie Absätze, Sätze oder Wörter und die Anzahl.",
+    "Setzen Sie den Haken bei Mit „Lorem ipsum“ beginnen für den klassischen Anfang.",
+    "Klicken Sie auf Neuer Text für eine andere Version.",
+    "Klicken Sie auf Kopieren."
+  ],
+  "benefits": [
+    "Absätze, Sätze oder Wörter.",
+    "Optionaler klassischer erster Satz.",
+    "Funktioniert offline, sobald die Seite geladen ist.",
+    "Privat: Nichts wird irgendwohin gesendet."
+  ],
+  "examples": [
+    "3 Absätze, um ein Seitenlayout zu füllen.",
+    "20 Wörter für eine Schaltfläche oder eine Kartenbeschriftung."
+  ],
+  "faq": [
+    {
+      "q": "Was ist Lorem ipsum?",
+      "a": "Ein lateinisch wirkender Fülltext, den Designer und Verlage nutzen, um zu zeigen, wie ein Layout aussieht, bevor die echten Wörter fertig sind."
+    },
+    {
+      "q": "Ist es echtes Latein?",
+      "a": "Es basiert auf einer durcheinandergewürfelten Passage aus klassischem Latein und hat daher keine echte Bedeutung."
+    },
+    {
+      "q": "Warum erzeugt Neuer Text jedes Mal anderen Text?",
+      "a": "Jeder Klick nutzt einen neuen Zufallswert, sodass sich Wörter und Satzlängen ändern."
+    },
+    {
+      "q": "Wie viel kann ich auf einmal erzeugen?",
+      "a": "Bis zu 100 Absätze, 500 Sätze oder 5.000 Wörter."
+    },
+    {
+      "q": "Wird etwas an einen Server gesendet?",
+      "a": "Nein. Der Text wird in Ihrem Browser erzeugt."
+    }
+  ]
+}

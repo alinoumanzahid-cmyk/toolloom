@@ -1,0 +1,5 @@
+{"strings":{
+"tax.name.vat":"IVA","tax.name.salesTax":"imposto sobre vendas","tax.name.gst":"GST","tax.price":"Preço","tax.error.negative":"O valor não pode ser negativo.","tax.error.rate":"A alíquota de {tax} deve estar entre 0 e 100.",
+"tax.card.amount":"Seu valor","tax.card.results":"Seus resultados","tax.mode.legend":"O que você quer fazer?","tax.mode.add":"Adicionar {tax} a um preço","tax.mode.remove":"Remover {tax} de um preço","tax.amountWithout":"{label} (sem {tax})","tax.amountWith":"{label} (com {tax})",
+"tax.rate":"Alíquota de {tax} (%)","tax.commonRates":"Alíquotas comuns","tax.split":"Dividir o imposto em {a} e {b}","tax.note":"As alíquotas variam conforme o país, a região e o produto, e mudam com o tempo. Digite a alíquota que vale para você.",
+"tax.priceWithout":"Preço sem {tax}","tax.taxAmount":"Valor de {tax}","tax.priceWith":"Preço com {tax}","tax.enterAmount":"Digite um valor."}}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "GPA कैलकुलेटर",
+    "gpa.courseLabel": "कोर्स {n}",
+    "gpa.courseName": "कोर्स {n} का नाम",
+    "gpa.courseGrade": "कोर्स {n} का ग्रेड",
+    "gpa.courseRemove": "कोर्स {n} हटाएँ",
+    "gpa.grade": "ग्रेड",
+    "gpa.credits": "क्रेडिट",
+    "gpa.addCourse": "कोर्स जोड़ें",
+    "gpa.addExisting": "पहले से मौजूद GPA में जोड़ें",
+    "gpa.currentGpa": "मौजूदा GPA",
+    "gpa.creditsSoFar": "अब तक के क्रेडिट",
+    "gpa.resultSem": "इन कोर्स का GPA",
+    "gpa.resultCredits": "गिने गए क्रेडिट",
+    "gpa.resultOverall": "नया कुल GPA",
+    "gpa.scaleNote": "आम US 4.0 स्केल इस्तेमाल होता है (A = 4.0, A- = 3.7, B+ = 3.3 और इसी तरह)। आपका स्कूल अलग स्केल इस्तेमाल कर सकता है।",
+    "final.title": "फ़ाइनल ग्रेड कैलकुलेटर",
+    "final.current": "मौजूदा ग्रेड (%)",
+    "final.target": "चाहा गया ग्रेड (%)",
+    "final.weight": "फ़ाइनल परीक्षा का वज़न (%)",
+    "final.enterAll": "तीनों संख्याएँ डालें। परीक्षा का वज़न 0 से ज़्यादा और अधिकतम 100 होना चाहिए।",
+    "final.outOfReach": "फ़ाइनल में आपको {need} चाहिए होंगे। यह 100% से ऊपर है, इसलिए एक्स्ट्रा क्रेडिट न मिले तो यह ग्रेड पहुँच से बाहर है।",
+    "final.enough": "आपके पास पहले से काफ़ी है। फ़ाइनल में {zero} आने पर भी आप अपने लक्ष्य पर या उससे ऊपर रहेंगे।",
+    "final.need": "फ़ाइनल परीक्षा में आपको {need} चाहिए।"
+  }
+}

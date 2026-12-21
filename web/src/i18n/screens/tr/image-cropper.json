@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "Görsel kırpıcı",
+    "message.onlyFirst": "Yalnızca ilk görsel kullanılır. Görselleri tek tek kırpın.",
+    "message.unreadable": "Görsel okunamadı.",
+    "message.fellBack": "Tarayıcınız bu biçimde kaydedemiyor, bu yüzden PNG kullanıldı.",
+    "message.saveFailed": "Kırpılan görsel kaydedilemedi.",
+    "preview.aria": "Önizleme. Kırpma kutusunu taşımak için sürükleyin.",
+    "aspectRatio": "En-boy oranı",
+    "ratio.original": "Orijinal şekil",
+    "ratio.square": "1:1 kare",
+    "ratio.wide": "16:9 geniş",
+    "ratio.story": "9:16 hikaye",
+    "ratio.portrait": "3:4 dikey",
+    "zoom": "Yakınlaştırma",
+    "zoomPrefix": "Yakınlaştırma: ",
+    "horizontal": "Yatay konum",
+    "vertical": "Dikey konum",
+    "saveAs": "Şu biçimde kaydet",
+    "format.same": "Orijinalle aynı",
+    "croppedSizePrefix": "Kırpılmış boyut: ",
+    "saving": "Kaydediliyor…",
+    "download": "Kırpılan görseli indir",
+    "chooseAnother": "Başka bir görsel seç"
+  }
+}

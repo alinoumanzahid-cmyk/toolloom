@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "El monto invertido debe ser mayor que cero.",
+    "error.finalNegative": "El valor final no puede ser negativo.",
+    "error.yearsNegative": "El número de años no puede ser negativo.",
+    "investment.title": "Tu inversión",
+    "field.invested": "Monto invertido",
+    "field.finalValue": "Valor final",
+    "field.years": "Años que la mantuviste",
+    "field.optional": "opcional",
+    "return.title": "Tu rendimiento",
+    "result.profit": "Ganancia neta",
+    "result.roi": "ROI",
+    "result.annual": "Promedio por año",
+    "empty": "Introduce el monto invertido y el valor final."
+  }
+}

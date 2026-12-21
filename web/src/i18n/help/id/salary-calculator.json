@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Masukkan gaji Anda dan pilih apakah per jam, hari, minggu, dua minggu, bulan, atau tahun.",
+    "Sesuaikan jam per minggu, hari per minggu, dan minggu per tahun jika berbeda dari 40, 5, dan 52.",
+    "Lihat gaji Anda untuk setiap periode.",
+    "Untuk gaji bersih, masukkan gaji tahunan, tarif pajak, dan potongan lain."
+  ],
+  "benefits": [
+    "Mengonversi gaji per jam, hari, minggu, dua minggu, bulan, dan tahun sekaligus.",
+    "Anda menentukan jam kerjanya, jadi paruh waktu dan jadwal tidak biasa pun tercakup.",
+    "Perkiraan gaji bersih memakai tarif pajak yang Anda masukkan, jadi bisa dipakai di negara mana pun.",
+    "Pribadi: gaji Anda tidak pernah diunggah."
+  ],
+  "examples": [
+    "25 per jam selama 40 jam seminggu dalam 52 minggu adalah 52.000 per tahun, atau 4.333,33 per bulan.",
+    "60.000 per tahun dengan pajak 20% dan potongan lain 5% menyisakan sekitar 45.000 per tahun."
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini menghitung pajak saya secara tepat?",
+      "a": "Tidak. Pajak sebenarnya bergantung pada negara, tunjangan, dan lapisan tarif Anda, serta berubah setiap tahun. Alat ini memakai satu tarif tetap yang Anda masukkan, jadi angka gaji bersih hanyalah perkiraan."
+    },
+    {
+      "q": "Bagaimana gaji per jam diubah menjadi gaji tahunan?",
+      "a": "Gaji per jam dikali jam per minggu dikali minggu per tahun. Nilai bawaannya 40 jam dan 52 minggu, dan Anda bisa mengubahnya."
+    },
+    {
+      "q": "Bagaimana memasukkan hari libur berbayar?",
+      "a": "Gaji untuk hari libur biasanya sudah termasuk dalam 52 minggu, jadi biarkan di 52. Jika Anda hanya dibayar untuk minggu yang Anda kerjakan, kurangi minggu per tahun."
+    },
+    {
+      "q": "Apa yang harus saya masukkan sebagai potongan lain?",
+      "a": "Pensiun, asuransi kesehatan, jaminan sosial, dan iuran serikat pekerja. Masukkan persentase dari gaji Anda, jumlah tetap per tahun, atau keduanya."
+    },
+    {
+      "q": "Mata uang apa yang dipakai?",
+      "a": "Mata uang apa pun. Alat ini tidak melakukan konversi mata uang, jadi hasilnya dalam mata uang yang Anda masukkan."
+    }
+  ]
+}

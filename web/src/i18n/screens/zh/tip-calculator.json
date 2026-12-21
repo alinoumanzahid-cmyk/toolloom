@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "账单金额不能为负数。",
+    "error.tipRange": "小费比例必须在 0% 到 100% 之间。",
+    "error.people": "人数必须是 1 到 100 之间的整数。",
+    "billAndTip": "账单和小费",
+    "billAmount": "账单金额",
+    "tipPercent": "小费（%）",
+    "numberOfPeople": "人数",
+    "presets": "常用小费比例",
+    "percentValue": "{n}%",
+    "roundUp": "每人分摊金额向上取整",
+    "result": "结果",
+    "tip": "小费",
+    "total": "总计",
+    "eachPays": "每人支付",
+    "tipPerPerson": "每人小费",
+    "empty": "请输入账单金额、小费和人数。"
+  }
+}

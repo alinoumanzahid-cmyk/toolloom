@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Lorem ipsum generator",
+    "amount": "Amount",
+    "type": "Type",
+    "unit.paragraphs": "Paragraphs",
+    "unit.sentences": "Sentences",
+    "unit.words": "Words",
+    "options": "Options",
+    "start": "Start with “Lorem ipsum dolor sit amet”",
+    "upTo.paragraphs": "Up to {max} paragraphs.",
+    "upTo.sentences": "Up to {max} sentences.",
+    "upTo.words": "Up to {max} words.",
+    "generated": "Generated text",
+    "newText": "New text"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Metninizi kutuya yazın veya yapıştırın.",
+    "Karakter sayılarını okuyun: boşluklu, boşluksuz, harf, rakam ve daha fazlası.",
+    "Kısa bir gönderi için 280 veya meta açıklama için 160 gibi bir sınır seçin.",
+    "Sayaç kaç karakter kaldığını veya sınırı ne kadar aştığınızı gösterir."
+  ],
+  "benefits": [
+    "Boşluklu ve boşluksuz karakter, harf, rakam, boşluk, noktalama ve satırlar için canlı sayımlar.",
+    "Gönderiler, kısa mesajlar, arama başlıkları ve açıklamaları için hazır sınırlar veya kendi sınırınız.",
+    "Emojileri ve aksanlı harfleri çoğu platformun yaptığı gibi tek karakter sayar.",
+    "Gizli ve anında: metniniz tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "Hello, world! cümlesi 13 karakterdir, boşluksuz 12’dir ve 2’si noktalama işaretidir.",
+    "281 karakterlik bir gönderi, 280 karakter sınırını 1 aşar."
+  ],
+  "faq": [
+    {
+      "q": "Boşluklar karakter sayılır mı?",
+      "a": "Evet, boşluklar karakterdir. Sayaç boşluklu toplamı ve boşluksuz toplamı gösterir, böylece platformunuzun ihtiyacına göre birini kullanabilirsiniz."
+    },
+    {
+      "q": "Emojiler nasıl sayılır?",
+      "a": "Burada her emoji bir karakter sayılır. Bazı platformlar belirli emojileri iki sayar, bu yüzden sınıra yakınsanız biraz pay bırakın."
+    },
+    {
+      "q": "Meta açıklama için iyi bir uzunluk nedir?",
+      "a": "Arama motorları genellikle yaklaşık 150 ile 160 karakter gösterir, daha uzun açıklamalar kesilir. Yaklaşık 50 ile 60 karakterlik bir başlık tam görünür."
+    },
+    {
+      "q": "Kısa mesaj sınırı nedir?",
+      "a": "Tek bir SMS temel alfabeyle 160 karakter alır. Daha uzun mesajlar bölünür; emoji veya bazı Latin dışı harfler içeren mesajlarda sınır daha kısadır."
+    },
+    {
+      "q": "Bu, Kelime Sayacı’ndan nasıl farklı?",
+      "a": "Kelime Sayacı kelimelere, cümlelere ve okuma süresine odaklanır. Bu araç tam karakter sayılarına ve sınırlara odaklanır."
+    },
+    {
+      "q": "Metnim kaydediliyor veya bir yere gönderiliyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda olur."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "Your input",
+    "result": "Result",
+    "resultPlaceholder": "The result appears here.",
+    "base64.label": "Base64 encoder and decoder",
+    "base64.placeholderEncode": "Type or paste text to encode…",
+    "base64.placeholderDecode": "Paste Base64 to decode…",
+    "mode": "Mode",
+    "encode": "Encode",
+    "decode": "Decode",
+    "options": "Options",
+    "base64.urlSafe": "URL-safe (use - and _)",
+    "base64.padding": "Add = padding",
+    "base64Error.tooManyPadding": "Too many “=” at the end.",
+    "base64Error.length": "This is not valid Base64. The length is wrong.",
+    "base64Error.paddingMismatch": "The “=” padding does not match the length.",
+    "base64Error.notText": "This decodes to data that is not text (it may be a file or image).",
+    "base64Error.badChar": "This is not valid Base64. Found “{found}”.",
+    "common.copy": "Copy",
+    "common.copied": "Copied",
+    "common.clear": "Clear"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Bir fiyatı kontrol etmek için maliyeti ve satış fiyatını girin.",
+    "Kârı, kâr marjını ve markup’ı okuyun.",
+    "Bir fiyat belirlemek için maliyeti girin ve hedef marj veya hedef markup seçin.",
+    "Gereken satış fiyatını ve sağladığı kârı okuyun."
+  ],
+  "benefits": [
+    "Marj ve markup’ı yan yana gösterir, böylece ikisini asla karıştırmazsınız.",
+    "İki yönlü çalışır: fiyattan kâra veya hedef marj ya da markup’tan fiyata.",
+    "Her para biriminde çalışır ve bir sayı mümkün olmadığında net mesajlar verir.",
+    "Gizli ve anında: yazdığınız hiçbir şey tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "60 maliyet ve 100 fiyat, 40 kâr, %40 marj ve %66,67 markup verir.",
+    "60 maliyette %40 marj kazanmak için 100’den satın. %40 markup ise yalnızca 84 eder."
+  ],
+  "faq": [
+    {
+      "q": "Marj ile markup arasındaki fark nedir?",
+      "a": "Marj, kârın satış fiyatına oranıdır. Markup ise kârın maliyete oranıdır. Aynı satış için, kâr sıfır olmadıkça markup her zaman daha büyük sayıdır."
+    },
+    {
+      "q": "Kâr marjını nasıl hesaplarım?",
+      "a": "Fiyattan maliyeti çıkarın, fiyata bölün ve 100 ile çarpın. 100 fiyat ve 60 maliyet için marj (100 - 60) / 100 = %40’tır."
+    },
+    {
+      "q": "Hedef marja göre fiyatı nasıl bulurum?",
+      "a": "Maliyeti, bir eksi ondalık marj değerine bölün. 60 maliyet ve %40 marjla fiyat 60 / 0,6 = 100’dür."
+    },
+    {
+      "q": "Marj neden %100 veya daha fazla olamaz?",
+      "a": "%100 marj, maliyetin sıfır olması anlamına gelir ve fiyat sınırsız olurdu. Marjlar %100’ün altında olmalıdır."
+    },
+    {
+      "q": "Buna vergiler, kargo veya ücretler dahil mi?",
+      "a": "Hayır. Sonuca yansımasını istiyorsanız bunları önce maliyete ekleyin, böylece sonuç gerçek kârınızı gösterir."
+    },
+    {
+      "q": "Verilerim saklanıyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

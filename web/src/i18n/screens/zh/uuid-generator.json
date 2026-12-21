@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "UUID 生成器",
+    "uuid.howMany": "数量（1 到 {max}）",
+    "uuid.format": "格式",
+    "uuid.upper": "大写",
+    "uuid.hyphens": "连字符",
+    "generate": "生成",
+    "uuid.output": "UUID",
+    "pressGenerate": "请点击“生成”。",
+    "common.copied": "已复制",
+    "uuid.copyAll": "全部复制"
+  }
+}

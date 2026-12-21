@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Choisissez Ajouter la TVA ou Retirer la TVA.",
+    "Saisissez le prix et le taux de TVA.",
+    "Utilisez un bouton de taux rapide si l'un convient.",
+    "Lisez le montant hors taxe (HT), la TVA et le montant toutes taxes comprises (TTC)."
+  ],
+  "benefits": [
+    "Fonctionne dans les deux sens.",
+    "Tous les taux, avec des boutons rapides.",
+    "Affiche le HT, la TVA et le TTC.",
+    "Privé : rien n'est envoyé en ligne."
+  ],
+  "examples": [
+    "Ajoutez 20 % de TVA à 100,00 pour obtenir 120,00.",
+    "Retirez 20 % de TVA de 120,00 pour retrouver le prix HT de 100,00."
+  ],
+  "faq": [
+    {
+      "q": "Comment retirer la TVA d'un prix ?",
+      "a": "Divisez le prix par 1 plus le taux. Pour 20 %, divisez par 1,2. Le calculateur le fait quand vous choisissez Retirer la TVA."
+    },
+    {
+      "q": "Quel taux de TVA dois-je utiliser ?",
+      "a": "Celui qui s'applique à votre pays et à votre produit, qui varie et change. Les boutons rapides ne sont que des raccourcis."
+    },
+    {
+      "q": "Le résultat est-il arrondi ?",
+      "a": "Oui, à deux décimales, comme sur une facture."
+    },
+    {
+      "q": "Puis-je l'utiliser pour d'autres taxes ?",
+      "a": "Oui. Il fonctionne pour toute taxe en pourcentage, mais il existe des pages distinctes pour la taxe de vente et la GST."
+    },
+    {
+      "q": "Mes données sont-elles envoyées en ligne ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

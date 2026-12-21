@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "PDF’inizi ekleyin.",
+    "Nasıl döndüreceğinizi seçin: 90° sağa, 90° sola veya 180°.",
+    "Her sayfayı döndürmek için Sayfalar alanını boş bırakın veya 2, 4-6 gibi sayfalar yazın.",
+    "Döndür ve indir’e basın."
+  ],
+  "benefits": [
+    "Yan veya baş aşağı çıkan taranmış sayfaları düzeltir.",
+    "Yalnızca gereken sayfaları döndürün, gerisine dokunmayın.",
+    "Dosyada zaten döndürülmüş sayfalar şu anki konumlarından döndürülür.",
+    "Gizli: PDF’iniz cihazınızdan çıkmaz."
+  ],
+  "examples": [
+    "Bir taramanın 3. ve 7. sayfalarını 90° sağa döndürün, diğer sayfaları olduğu gibi bırakın.",
+    "Yatay bir PDF’in tamamını dik okunacak şekilde 90° döndürün."
+  ],
+  "faq": [
+    {
+      "q": "Döndürmek kaliteyi değiştirir mi?",
+      "a": "Hayır. Sayfa içeriğine dokunulmaz. Yalnızca sayfanın döndürme ayarı değişir, bu yüzden metin ve görseller eskisi kadar net kalır."
+    },
+    {
+      "q": "Yalnızca bazı sayfaları döndürebilir miyim?",
+      "a": "Evet. Sayfa numaralarını yazın, örneğin 1, 3-5, yalnızca o sayfalar döndürülür."
+    },
+    {
+      "q": "Bir sayfayı iki kez döndürürsem ne olur?",
+      "a": "Aracı yeni dosyada tekrar çalıştırın. Her çalıştırma mevcut konumdan döndürür."
+    },
+    {
+      "q": "45 derece döndürebilir miyim?",
+      "a": "Hayır. PDF sayfaları yalnızca 90 derecelik adımlarla döndürülebilir."
+    },
+    {
+      "q": "PDF’im yükleniyor mu?",
+      "a": "Hayır. Tarayıcınızda değiştirilir ve hiçbir zaman bir sunucuya gönderilmez."
+    },
+    {
+      "q": "Parola korumalı PDF’lere ne olur?",
+      "a": "Burada değiştirilemezler. Önce korumayı eklediğiniz programda parolayı kaldırın."
+    }
+  ]
+}

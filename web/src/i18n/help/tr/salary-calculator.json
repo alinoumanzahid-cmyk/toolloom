@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Ücretinizi girin ve saatlik, günlük, haftalık, iki haftalık, aylık veya yıllık olduğunu seçin.",
+    "40, 5 ve 52’den farklıysa haftalık saatinizi, haftalık gün sayınızı ve yıllık hafta sayınızı ayarlayın.",
+    "Her dönem için ücretinizi okuyun.",
+    "Net ele geçen ücret için yıllık ücretinizi, bir vergi oranını ve varsa diğer kesintileri girin."
+  ],
+  "benefits": [
+    "Saatlik, günlük, haftalık, iki haftalık, aylık ve yıllık ücret arasında tek seferde dönüştürür.",
+    "Çalışma saatlerini siz seçersiniz, bu yüzden yarı zamanlı ve alışılmadık programlar da kapsanır.",
+    "Net ele geçen tahmini, girdiğiniz vergi oranını kullanır, bu yüzden her ülkede çalışır.",
+    "Gizli: ücretiniz hiçbir zaman yüklenmez."
+  ],
+  "examples": [
+    "52 hafta boyunca haftada 40 saat, saatlik 25 yılda 52.000, yani ayda 4.333,33 eder.",
+    "Yılda 60.000, %20 vergi ve %5 diğer kesintiyle yılda yaklaşık 45.000 kalır."
+  ],
+  "faq": [
+    {
+      "q": "Bu, kesin vergimi hesaplar mı?",
+      "a": "Hayır. Gerçek vergi ülkenize, muafiyetlerinize ve dilimlere bağlıdır ve her yıl değişir. Bu araç sizin girdiğiniz tek bir sabit oranı uygular, bu yüzden net ele geçen rakam bir tahmindir."
+    },
+    {
+      "q": "Saatlik ücret yıllık maaşa nasıl çevrilir?",
+      "a": "Saatlik ücret çarpı haftalık saat çarpı yıllık hafta. Varsayılanlar 40 saat ve 52 haftadır, bunları değiştirebilirsiniz."
+    },
+    {
+      "q": "Ücretli tatilleri nasıl dahil ederim?",
+      "a": "Tatil ücreti normalde 52 haftanın parçasıdır, bu yüzden 52’de bırakın. Yalnızca çalıştığınız haftalar için ödeniyorsanız yıllık hafta sayısını düşürün."
+    },
+    {
+      "q": "Diğer kesintiler olarak ne girmeliyim?",
+      "a": "Emeklilik, sağlık sigortası, sosyal güvenlik ve sendika aidatları. Ücretinizin bir yüzdesini, sabit bir yıllık tutarı veya ikisini birden girin."
+    },
+    {
+      "q": "Hangi para birimini kullanır?",
+      "a": "Herhangi birini. Araç para birimi dönüşümü yapmaz, bu yüzden sonuçlar girdiğiniz para biriminde olur."
+    }
+  ]
+}

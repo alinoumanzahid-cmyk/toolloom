@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Inserisci ogni corso, scegli il voto in lettere e scrivi i crediti.",
+    "Aggiungi o rimuovi corsi con i pulsanti. La media si aggiorna mentre scrivi.",
+    "Per aggiungere il periodo al tuo storico complessivo, apri la sezione extra e inserisci la tua media attuale e i crediti finora.",
+    "Per l'esame finale, inserisci il tuo voto attuale, il voto che vuoi e quanto pesa l'esame finale."
+  ],
+  "benefits": [
+    "Gestisce i voti con più e meno, come A- e B+.",
+    "Pesa ogni corso in base ai suoi crediti, come fanno le scuole.",
+    "Mostra quale punteggio ti serve all'esame finale per raggiungere un obiettivo.",
+    "Nulla di ciò che scrivi viene salvato o inviato da nessuna parte."
+  ],
+  "examples": [
+    "Una A in un corso da 3 crediti e una B in un altro corso da 3 crediti dà una media di 3,50.",
+    "Con un voto dell'82%, un esame finale che pesa il 30% e un obiettivo dell'85%, ti serve il 92% all'esame finale.",
+    "Una media di 3,0 su 30 crediti più una A in un corso da 3 crediti diventa 3,09."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola la media (GPA)?",
+      "a": "Ogni voto viene trasformato in punti (A = 4,0, B = 3,0 e così via). I punti di ogni corso vengono moltiplicati per i suoi crediti, sommati e divisi per i crediti totali."
+    },
+    {
+      "q": "Quale scala di voti usa?",
+      "a": "La comune scala americana a 4,0: A+ e A = 4,0, A- = 3,7, B+ = 3,3, B = 3,0, B- = 2,7, C+ = 2,3, C = 2,0, C- = 1,7, D+ = 1,3, D = 1,0, D- = 0,7 e F = 0. Alcune scuole sono diverse, quindi controlla la tua."
+    },
+    {
+      "q": "Calcola la media ponderata per i corsi honors o AP?",
+      "a": "No. Usa la scala standard non ponderata. Alcune scuole aggiungono un punto extra per i corsi honors o AP."
+    },
+    {
+      "q": "Come funziona il calcolatore del voto finale?",
+      "a": "Ricava il punteggio d'esame che rende il tuo voto complessivo uguale al tuo obiettivo, dato il peso dell'esame finale. La formula è (obiettivo meno voto attuale per la quota restante) diviso la quota dell'esame finale."
+    },
+    {
+      "q": "E se la risposta è oltre il 100%?",
+      "a": "Allora l'obiettivo è irraggiungibile con questo solo esame, a meno che il docente non offra crediti extra."
+    }
+  ]
+}

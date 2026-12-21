@@ -1,0 +1,16 @@
+{
+  "strings": {
+    "sectionLabel": "이미지 색상 추출",
+    "dropTitle": "이미지를 여기로 끌어다 놓으세요",
+    "dropButton": "이미지 선택",
+    "dropLabel": "이미지 선택",
+    "note": "이미지의 원하는 곳을 클릭하거나 탭하면 색상을 추출합니다.",
+    "canvasLabel": "내 이미지. 클릭하여 색상을 추출하세요.",
+    "copyFormat": "{format} 복사",
+    "mainColours": "이미지의 주요 색상",
+    "useColour": "{hex} 사용",
+    "chooseAnother": "다른 이미지 선택",
+    "error.unreadable": "이미지를 읽을 수 없습니다.",
+    "error.copyBlocked": "브라우저에서 복사를 막았습니다. 텍스트를 선택해서 직접 복사하세요."
+  }
+}

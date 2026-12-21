@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Introduce tu sueldo y elige si es por hora, día, semana, quincena, mes o año.",
+    "Ajusta tus horas por semana, días por semana y semanas por año si son distintos de 40, 5 y 52.",
+    "Lee tu sueldo para cada periodo.",
+    "Para el sueldo neto, introduce tu sueldo anual, una tasa de impuestos y otras deducciones si las hay."
+  ],
+  "benefits": [
+    "Convierte entre sueldo por hora, diario, semanal, quincenal, mensual y anual de una sola vez.",
+    "Tú eliges el horario de trabajo, así que se cubren los empleos de medio tiempo y los horarios poco comunes.",
+    "La estimación del sueldo neto usa la tasa de impuestos que introduces, así que sirve en cualquier país.",
+    "Privado: tu sueldo nunca se sube."
+  ],
+  "examples": [
+    "25 por hora durante 40 horas a la semana a lo largo de 52 semanas son 52.000 al año, o 4.333,33 al mes.",
+    "60.000 al año con 20% de impuestos y 5% de otras deducciones dejan unos 45.000 al año."
+  ],
+  "faq": [
+    {
+      "q": "¿Calcula mis impuestos exactos?",
+      "a": "No. El impuesto real depende de tu país, tus deducciones y tus tramos, y cambia cada año. Esta herramienta aplica una sola tasa fija que tú introduces, así que la cifra neta es una estimación."
+    },
+    {
+      "q": "¿Cómo se convierte el sueldo por hora en un sueldo anual?",
+      "a": "Sueldo por hora por horas por semana por semanas por año. Los valores por defecto son 40 horas y 52 semanas, y puedes cambiarlos."
+    },
+    {
+      "q": "¿Cómo incluyo los días festivos pagados?",
+      "a": "El pago de los días festivos normalmente forma parte de las 52 semanas, así que déjalo en 52. Si solo te pagan las semanas que trabajas, baja las semanas por año."
+    },
+    {
+      "q": "¿Qué debo introducir como otras deducciones?",
+      "a": "Pensión, seguro médico, seguridad social y cuotas sindicales. Introduce un porcentaje de tu sueldo, un monto fijo anual, o ambos."
+    },
+    {
+      "q": "¿Qué moneda usa?",
+      "a": "Cualquiera. La herramienta no convierte monedas, así que los resultados están en la moneda que hayas introducido."
+    }
+  ]
+}

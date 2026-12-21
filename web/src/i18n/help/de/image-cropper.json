@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Fügen Sie ein JPG-, PNG- oder WebP-Foto hinzu.",
+    "Wählen Sie ein Seitenverhältnis wie 1:1 für ein Profilbild oder behalten Sie die Originalform.",
+    "Ziehen Sie den Rahmen in der Vorschau oder nutzen Sie die Regler, um den Bereich zu wählen. Zoomen Sie hinein für einen engeren Ausschnitt.",
+    "Wählen Sie das Dateiformat und laden Sie das zugeschnittene Bild herunter."
+  ],
+  "benefits": [
+    "Vorgegebene Verhältnisse für Profilbilder, Social-Media-Beiträge, breite Banner und Stories.",
+    "Zeigt die genaue Größe des fertigen Bildes in Pixeln.",
+    "Behält die volle Qualität: Der Zuschnitt schneidet einen Teil der Originalpixel aus, ohne sie zu skalieren.",
+    "Privat: Das Bild bleibt auf Ihrem Gerät, nichts wird hochgeladen."
+  ],
+  "examples": [
+    "Ein Foto mit 1200 mal 800, auf 1:1 zugeschnitten, ergibt ein Quadrat mit 800 mal 800.",
+    "Bei 50 % Zoom ist ein 1:1-Zuschnitt dieses Fotos 400 mal 400 Pixel groß."
+  ],
+  "faq": [
+    {
+      "q": "Wird mein Foto hochgeladen?",
+      "a": "Nein. Das Bild wird von Ihrem Browser gelesen und zugeschnitten. Nichts wird an einen Server gesendet."
+    },
+    {
+      "q": "Verringert das Zuschneiden die Qualität?",
+      "a": "Der Zuschnitt behält die Originalpixel, das Bild ist also so scharf wie vorher. Speichern Sie als JPG oder WebP, wird die Datei in hoher Qualität neu komprimiert."
+    },
+    {
+      "q": "Welches Seitenverhältnis soll ich wählen?",
+      "a": "Nehmen Sie 1:1 für Profilbilder, 4:3 oder 3:2 für normale Fotos, 16:9 für Breitbild und Video-Vorschaubilder und 9:16 für Stories und Kurzvideos."
+    },
+    {
+      "q": "Wie schneide ich einen kleineren Bereich zu?",
+      "a": "Erhöhen Sie den Zoom. Bei 100 % deckt der Rahmen so viel vom Foto ab, wie das Verhältnis zulässt, und ein niedrigerer Zoom macht ihn kleiner."
+    },
+    {
+      "q": "Kann ich die Bildgröße auch ändern?",
+      "a": "Nutzen Sie nach dem Zuschneiden das Tool Bildgröße ändern, um die Größe in Pixeln zu ändern."
+    },
+    {
+      "q": "Warum sind die Dateitypen begrenzt?",
+      "a": "JPG, PNG und WebP werden unterstützt, weil jeder moderne Browser sie lesen und schreiben kann."
+    }
+  ]
+}

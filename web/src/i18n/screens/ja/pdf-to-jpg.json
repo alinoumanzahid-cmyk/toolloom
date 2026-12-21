@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "ariaLabel": "PDFからJPGへの変換",
+    "pages.other": "{n}ページ",
+    "resolution": "解像度",
+    "dpi": "{d} DPI",
+    "dpi.screen": "{d} DPI（画面表示向け）",
+    "dpi.default": "{d} DPI（ほとんどの用途に最適）",
+    "dpi.print": "{d} DPI（印刷向け）",
+    "quality": "JPGの画質：",
+    "qualityAria": "JPGの画質",
+    "pagesLabel": "ページ",
+    "pagesHint": "空欄ですべて、または 1, 3-5 のように入力",
+    "error.tooManyPages": "一度に変換できるのは{max}ページまでです。",
+    "error.noPages": "{name}：このPDFにはページがありません。",
+    "error.noSurface": "ブラウザで描画用の領域を作成できませんでした。",
+    "error.pageNotSaved": "{n}ページ目を保存できませんでした。解像度を下げてお試しください。",
+    "error.convertFailed": "PDFを変換できませんでした。",
+    "progress": "{n}ページ目を変換中…（{i}/{total}）",
+    "plan.all.other": "全{n}ページを変換します。",
+    "plan.other": "{n}ページを変換します。",
+    "converting": "変換中…",
+    "convert": "JPGに変換",
+    "chooseAnother": "別のPDFを選択",
+    "downloadAll": "{count}枚の画像をすべてダウンロード（ZIP）",
+    "downloadImage": "画像をダウンロード",
+    "result.page": "{n}ページ目",
+    "result.reduced": "（メモリに収まるよう縮小しました）",
+    "downloadPage": "{n}ページ目をダウンロード"
+  }
+}

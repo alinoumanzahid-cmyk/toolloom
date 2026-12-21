@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "Ваши данные",
+    "result": "Результат",
+    "resultPlaceholder": "Здесь появится результат.",
+    "base64.label": "Кодирование и декодирование Base64",
+    "base64.placeholderEncode": "Введите или вставьте текст для кодирования…",
+    "base64.placeholderDecode": "Вставьте Base64 для декодирования…",
+    "mode": "Режим",
+    "encode": "Кодировать",
+    "decode": "Декодировать",
+    "options": "Параметры",
+    "base64.urlSafe": "Для URL (с - и _)",
+    "base64.padding": "Добавлять заполнение =",
+    "base64Error.tooManyPadding": "Слишком много символов «=» в конце.",
+    "base64Error.length": "Это не Base64: неверная длина.",
+    "base64Error.paddingMismatch": "Заполнение «=» не соответствует длине.",
+    "base64Error.notText": "Результат декодирования — не текст (возможно, это файл или изображение).",
+    "base64Error.badChar": "Это не Base64. Найден символ «{found}».",
+    "common.copy": "Копировать",
+    "common.copied": "Скопировано",
+    "common.clear": "Очистить"
+  }
+}

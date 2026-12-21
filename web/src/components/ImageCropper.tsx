@@ -5,11 +5,15 @@ import { decodeImage, download, encodeImage, type Decoded } from '@/lib/image/co
 import { RATIOS, cropRect } from '@/lib/image/crop';
 import { formatBytes, outputName } from '@/lib/image/format';
 import { checkFile } from '@/lib/image/validate';
+import { useScreen } from '@/i18n/Screen';
 import { Dropzone } from './image/Dropzone';
 
-const FORMATS: [string, string][] = [['same', 'Same as original'], ['image/png', 'PNG'], ['image/jpeg', 'JPG'], ['image/webp', 'WebP']];
+const FORMATS: [string, string][] = [['same', ''], ['image/png', 'PNG'], ['image/jpeg', 'JPG'], ['image/webp', 'WebP']];
+const RATIO_KEYS: Record<string, string> = { original: 'ratio.original', '1:1': 'ratio.square', '16:9': 'ratio.wide', '9:16': 'ratio.story', '3:4': 'ratio.portrait' };
+// s('ratio.original') s('ratio.square') s('ratio.wide') s('ratio.story') s('ratio.portrait')
 
 export function ImageCropper() {
+  const { s } = useScreen();
   const [file, setFile] = useState<File | null>(null);
   const [img, setImg] = useState<Decoded | null>(null);
   const [message, setMessage] = useState('');
@@ -38,9 +42,9 @@ export function ImageCropper() {
       bitmapRef.current = d.bitmap;
       setImg(d);
       setFile(f);
-      setMessage(files.length > 1 ? 'Only the first image is used. Crop one image at a time.' : '');
+      setMessage(files.length > 1 ? s('message.onlyFirst') : '');
     } catch (e) {
-      setMessage(e instanceof Error ? e.message : 'The image could not be read.');
+      setMessage(e instanceof Error ? e.message : s('message.unreadable'));
     } finally {
       setLoading(false);
     }
@@ -93,52 +97,52 @@ export function ImageCropper() {
       const enc = await encodeImage(part, rect.width, rect.height, mime, 0.92);
       part.close();
       download(enc.blob, outputName(file.name, enc.mime, '-cropped'));
-      setMessage(enc.fellBack ? 'Your browser cannot save that format, so PNG was used.' : '');
+      setMessage(enc.fellBack ? s('message.fellBack') : '');
     } catch (e) {
-      setMessage(e instanceof Error ? e.message : 'The crop could not be saved.');
+      setMessage(e instanceof Error ? e.message : s('message.saveFailed'));
     } finally {
       setBusy(false);
     }
   };
 
   return (
-    <section className="tool-box" aria-label="Image cropper">
+    <section className="tool-box" aria-label={s('toolLabel')}>
       {!img && <Dropzone onFiles={onFiles} loading={loading} />}
       {message && <p className="error" role="alert">{message}</p>}
       {img && rect && file && (
         <>
           <p className="muted"><strong>{file.name}</strong> · {img.width} × {img.height} px · {formatBytes(file.size)}</p>
-          <canvas ref={canvas} className="crop-canvas" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} aria-label="Preview. Drag to move the crop box." data-testid="crop-canvas" />
+          <canvas ref={canvas} className="crop-canvas" onPointerDown={onDown} onPointerMove={onMove} onPointerUp={onUp} onPointerCancel={onUp} aria-label={s('preview.aria')} data-testid="crop-canvas" />
           <div className="controls">
             <label className="field">
-              <span>Aspect ratio</span>
+              <span>{s('aspectRatio')}</span>
               <select value={ratioId} onChange={(e) => setRatioId(e.target.value)}>
-                {RATIOS.map((r) => <option key={r.id} value={r.id}>{r.label}</option>)}
+                {RATIOS.map((r) => <option key={r.id} value={r.id}>{RATIO_KEYS[r.id] ? s(RATIO_KEYS[r.id]) : r.label}</option>)}
               </select>
             </label>
             <label className="field">
-              <span>Zoom: <strong>{zoom}%</strong></span>
-              <input type="range" min={10} max={100} value={zoom} onChange={(e) => setZoom(Number(e.target.value))} aria-label="Zoom" />
+              <span>{s('zoomPrefix')}<strong>{zoom}%</strong></span>
+              <input type="range" min={10} max={100} value={zoom} onChange={(e) => setZoom(Number(e.target.value))} aria-label={s('zoom')} />
             </label>
             <label className="field">
-              <span>Horizontal position</span>
-              <input type="range" min={0} max={100} value={Math.round(posX)} onChange={(e) => setPosX(Number(e.target.value))} aria-label="Horizontal position" />
+              <span>{s('horizontal')}</span>
+              <input type="range" min={0} max={100} value={Math.round(posX)} onChange={(e) => setPosX(Number(e.target.value))} aria-label={s('horizontal')} />
             </label>
             <label className="field">
-              <span>Vertical position</span>
-              <input type="range" min={0} max={100} value={Math.round(posY)} onChange={(e) => setPosY(Number(e.target.value))} aria-label="Vertical position" />
+              <span>{s('vertical')}</span>
+              <input type="range" min={0} max={100} value={Math.round(posY)} onChange={(e) => setPosY(Number(e.target.value))} aria-label={s('vertical')} />
             </label>
             <label className="field">
-              <span>Save as</span>
+              <span>{s('saveAs')}</span>
               <select value={format} onChange={(e) => setFormat(e.target.value)}>
-                {FORMATS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+                {FORMATS.map(([v, l]) => <option key={v} value={v}>{v === 'same' ? s('format.same') : l}</option>)}
               </select>
             </label>
           </div>
-          <p role="status" aria-live="polite" data-testid="crop-size">Cropped size: <strong>{rect.width} × {rect.height} px</strong></p>
+          <p role="status" aria-live="polite" data-testid="crop-size">{s('croppedSizePrefix')}<strong>{rect.width} × {rect.height} px</strong></p>
           <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={save} disabled={busy}>{busy ? 'Saving…' : 'Download cropped image'}</button>
-            <button type="button" className="btn" onClick={() => { bitmapRef.current?.close(); bitmapRef.current = null; setImg(null); setFile(null); setMessage(''); }}>Choose another image</button>
+            <button type="button" className="btn btn-primary" onClick={save} disabled={busy}>{busy ? s('saving') : s('download')}</button>
+            <button type="button" className="btn" onClick={() => { bitmapRef.current?.close(); bitmapRef.current = null; setImg(null); setFile(null); setMessage(''); }}>{s('chooseAnother')}</button>
           </div>
         </>
       )}

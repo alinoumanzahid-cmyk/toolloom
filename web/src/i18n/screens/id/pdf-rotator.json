@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "ariaLabel": "Pemutar PDF",
+    "error.rotateFailed": "PDF tidak dapat diputar.",
+    "error.typePages": "Ketik halamannya, misalnya 1, 3-5, 8.",
+    "error.emptyItem": "Ada item kosong. Hapus koma yang berlebih.",
+    "error.notRange": "\"{item}\" bukan halaman atau rentang. Gunakan angka seperti 3 atau 3-5.",
+    "error.outOfRange": "Halaman harus antara 1 dan {max}.",
+    "error.backwards": "\"{item}\" terbalik urutannya. Tulis sebagai {b}-{a}.",
+    "result.rotated.other": "{n} halaman diputar.",
+    "pages.other": "{n} halaman",
+    "howToTurn": "Cara memutar",
+    "turn.right": "Putar kanan 90° (searah jarum jam)",
+    "turn.left": "Putar kiri 90° (berlawanan arah jarum jam)",
+    "turn.flip": "Putar 180° (terbalik)",
+    "pages": "Halaman",
+    "pagesHint": "kosongkan untuk semua, atau ketik misalnya 1, 3-5",
+    "plan.all": "Semua {n} halaman akan diputar {direction}.",
+    "plan.some": "{pages}: {list} akan diputar {direction}.",
+    "dir.flip": "180°",
+    "dir.right": "90° ke kanan",
+    "dir.left": "90° ke kiri",
+    "rotating": "Memutar…",
+    "rotate": "Putar dan unduh",
+    "chooseAnother": "Pilih PDF lain"
+  }
+}

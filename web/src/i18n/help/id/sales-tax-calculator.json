@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih Tambahkan pajak penjualan atau Hapus pajak penjualan.",
+    "Masukkan harga dan tarif pajak penjualan Anda.",
+    "Gunakan tombol tarif cepat jika ada yang cocok.",
+    "Lihat harga, pajak, dan total."
+  ],
+  "benefits": [
+    "Bekerja dua arah.",
+    "Gunakan tarif gabungan negara bagian dan lokal Anda.",
+    "Menampilkan harga, pajak, dan total.",
+    "Pribadi: tidak ada yang diunggah."
+  ],
+  "examples": [
+    "Tambahkan 8,25% ke barang seharga 19,99 untuk melihat totalnya.",
+    "Cari harga sebelum pajak dari total di struk."
+  ],
+  "faq": [
+    {
+      "q": "Tarif mana yang harus saya masukkan?",
+      "a": "Tarif gabungan Anda: negara bagian ditambah kabupaten dan kota, jika berlaku. Tarif berbeda menurut tempat dan produk, jadi periksa tarif setempat Anda."
+    },
+    {
+      "q": "Bagaimana cara menghapus pajak penjualan dari total?",
+      "a": "Bagi total dengan 1 ditambah tarif. Kalkulator melakukan ini saat Anda memilih Hapus pajak penjualan."
+    },
+    {
+      "q": "Apakah bisa untuk beberapa barang sekaligus?",
+      "a": "Masukkan gabungan harga barang-barang itu. Pajak dihitung dari total tersebut."
+    },
+    {
+      "q": "Apakah hasilnya dibulatkan?",
+      "a": "Ya, ke dua angka desimal."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

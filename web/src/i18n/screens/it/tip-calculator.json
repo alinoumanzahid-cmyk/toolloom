@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "Il conto non può essere negativo.",
+    "error.tipRange": "La mancia deve essere compresa tra 0 e 100%.",
+    "error.people": "Il numero di persone deve essere un numero intero da 1 a 100.",
+    "billAndTip": "Conto e mancia",
+    "billAmount": "Importo del conto",
+    "tipPercent": "Mancia (%)",
+    "numberOfPeople": "Numero di persone",
+    "presets": "Mance predefinite",
+    "percentValue": "{n}%",
+    "roundUp": "Arrotonda per eccesso la quota di ciascuno a un importo intero",
+    "result": "Risultato",
+    "tip": "Mancia",
+    "total": "Totale",
+    "eachPays": "Ognuno paga",
+    "tipPerPerson": "Mancia a persona",
+    "empty": "Inserisci il conto, la mancia e il numero di persone."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "Вложенная сумма должна быть больше нуля.",
+    "error.finalNegative": "Итоговая стоимость не может быть отрицательной.",
+    "error.yearsNegative": "Количество лет не может быть отрицательным.",
+    "investment.title": "Ваша инвестиция",
+    "field.invested": "Вложенная сумма",
+    "field.finalValue": "Итоговая стоимость",
+    "field.years": "Срок владения (лет)",
+    "field.optional": "необязательно",
+    "return.title": "Ваша доходность",
+    "result.profit": "Чистая прибыль",
+    "result.roi": "ROI",
+    "result.annual": "В среднем в год",
+    "empty": "Введите вложенную сумму и итоговую стоимость."
+  }
+}

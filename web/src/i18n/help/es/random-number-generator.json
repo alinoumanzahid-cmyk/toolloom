@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Introduce el número mínimo y el máximo.",
+    "Introduce cuántos números quieres.",
+    "Marca Sin repetidos si cada número solo puede aparecer una vez.",
+    "Pulsa Generar y luego Copiar."
+  ],
+  "benefits": [
+    "Cualquier rango de -1.000.000.000 a 1.000.000.000.",
+    "Hasta 1.000 números a la vez.",
+    "Opción sin repetidos para sorteos justos.",
+    "Sin sesgo: usa números aleatorios seguros."
+  ],
+  "examples": [
+    "Elige 6 números distintos del 1 al 49.",
+    "Lanza un dado de 20 caras usando de 1 a 20."
+  ],
+  "faq": [
+    {
+      "q": "¿Los números son realmente aleatorios?",
+      "a": "Vienen del generador aleatorio seguro de tu navegador, que sirve para sorteos y juegos. No es un sistema de lotería certificado."
+    },
+    {
+      "q": "¿Incluye el número mínimo y el máximo?",
+      "a": "Sí, ambos pueden salir."
+    },
+    {
+      "q": "¿Qué hace Sin repetidos?",
+      "a": "Cada número aparece como máximo una vez, como sacar papelitos de un sombrero. No puedes pedir más números de los que tiene el rango."
+    },
+    {
+      "q": "¿Es justo, sin favorecer a los números pequeños?",
+      "a": "Sí. Descarta los valores que favorecerían a algunos números, así que todos tienen la misma probabilidad."
+    },
+    {
+      "q": "¿Funciona sin conexión?",
+      "a": "Sí, una vez que la página se ha cargado."
+    }
+  ]
+}

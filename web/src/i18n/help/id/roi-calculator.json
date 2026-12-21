@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Masukkan jumlah yang Anda investasikan.",
+    "Masukkan nilai akhir, yaitu yang Anda terima kembali atau nilainya sekarang.",
+    "Jika mau, masukkan berapa tahun Anda memegangnya.",
+    "Lihat laba bersih, ROI, dan imbal hasil tahunan."
+  ],
+  "benefits": [
+    "Menampilkan ROI total dan rata-rata imbal hasil per tahun, sehingga Anda bisa membandingkan investasi dengan lama kepemilikan yang berbeda.",
+    "Cocok untuk saham, properti, proyek bisnis, biaya pemasaran, atau apa pun yang punya biaya dan hasil.",
+    "Pesan yang jelas untuk angka yang tidak mungkin, seperti investasi nol.",
+    "Pribadi dan instan: apa yang Anda ketik tidak keluar dari browser Anda."
+  ],
+  "examples": [
+    "Berinvestasi 1.000 dan berakhir dengan 1.500 berarti laba 500 dan ROI 50%.",
+    "Keuntungan 50% yang sama selama 3 tahun adalah sekitar 14,47% per tahun, bukan 16,67%."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana cara menghitung ROI?",
+      "a": "Kurangi nilai akhir dengan jumlah investasi, bagi dengan jumlah investasi, lalu kalikan 100. Untuk 1.000 yang menjadi 1.500, ROI-nya (1.500 - 1.000) / 1.000 = 50%."
+    },
+    {
+      "q": "Apa itu ROI tahunan?",
+      "a": "Itu adalah tingkat tahunan yang stabil yang akan menumbuhkan investasi Anda menjadi nilai akhir selama tahun-tahun Anda memegangnya. Dengan ini Anda bisa membandingkan investasi 3 tahun dengan investasi 1 tahun secara adil."
+    },
+    {
+      "q": "Mengapa imbal hasil tahunan bukan sekadar ROI dibagi jumlah tahun?",
+      "a": "Imbal hasil berbunga majemuk, jadi setiap tahun dibangun di atas tahun sebelumnya. Membagi dengan jumlah tahun mengabaikan hal itu dan melebihkan tingkat tahunannya."
+    },
+    {
+      "q": "Apakah ROI sudah termasuk biaya dan pajak?",
+      "a": "Hanya jika Anda memasukkannya. Tambahkan biaya ke jumlah investasi, atau kurangkan dari nilai akhir, untuk melihat imbal hasil sebenarnya."
+    },
+    {
+      "q": "Bisakah ROI negatif?",
+      "a": "Bisa. Jika nilai akhir lebih rendah dari yang Anda investasikan, ROI negatif dan menunjukkan persentase kerugian Anda."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Bukan. Ini kalkulator untuk angka Anda sendiri. Imbal hasil masa lalu tidak memprediksi hasil di masa depan."
+    }
+  ]
+}

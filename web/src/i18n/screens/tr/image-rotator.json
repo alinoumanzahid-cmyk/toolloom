@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Görsel döndürücü",
+    "groupLabel": "Döndür ve çevir",
+    "rotateLeft": "90° sola döndür",
+    "rotateRight": "90° sağa döndür",
+    "rotate180": "180° döndür",
+    "flipH": "Yatay çevir",
+    "flipV": "Dikey çevir",
+    "state": "Saat yönünde {rotation}° döndürüldü{flips}.",
+    "state.flipH": ", yatay çevrildi",
+    "state.flipV": ", dikey çevrildi",
+    "downloadAll": "Tümünü indir (ZIP)",
+    "clearAll": "Tümünü temizle",
+    "error.saveFailed": "Görsel kaydedilemedi. Daha küçük bir görsel deneyin.",
+    "note.pngFallback": "Tarayıcınız bu biçimde kaydedemiyor, bu yüzden PNG kullanıldı."
+  }
+}

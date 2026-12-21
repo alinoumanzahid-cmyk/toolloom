@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Saisissez le montant de l'addition.",
+    "Choisissez un pourboire avec les boutons rapides (10 %, 15 %, 18 %, 20 %, 25 %) ou saisissez votre propre pourcentage.",
+    "Saisissez le nombre de personnes qui partagent l'addition.",
+    "Lisez le pourboire, le total et ce que paie chaque personne. Cochez la case pour arrondir chaque part à l'entier supérieur."
+  ],
+  "benefits": [
+    "Partage l'addition et le pourboire en une seule étape.",
+    "Boutons rapides pour les pourcentages de pourboire usuels.",
+    "Arrondi supérieur facultatif pour que chacun paie un montant rond.",
+    "Fonctionne dans n'importe quelle devise et n'envoie jamais vos chiffres nulle part."
+  ],
+  "examples": [
+    "Une addition de 85 avec un pourboire de 18 % donne un pourboire de 15,30 et un total de 100,30.",
+    "Une addition de 120 avec un pourboire de 20 % partagée entre 4 personnes fait 36 chacune.",
+    "Une addition de 47,50 avec un pourboire de 15 %, arrondie à l'entier supérieur, fait 55 à payer."
+  ],
+  "faq": [
+    {
+      "q": "Combien dois-je laisser de pourboire ?",
+      "a": "Cela dépend du pays. Aux États-Unis, 15 % à 20 % est habituel au restaurant, au Royaume-Uni 10 % à 12,5 % est courant, et dans beaucoup d'autres pays le pourboire est modeste ou facultatif. Renseignez-vous sur l'usage local."
+    },
+    {
+      "q": "Comment calculer un pourboire à la main ?",
+      "a": "Multipliez l'addition par le pourcentage du pourboire et divisez par 100. Pour 18 % de 85, cela donne 85 fois 18 divisé par 100, soit 15,30."
+    },
+    {
+      "q": "Faut-il calculer le pourboire avant ou après les taxes ?",
+      "a": "Beaucoup de gens calculent le pourboire sur le montant avant taxes, mais le calculer sur le total est aussi courant. Saisissez le montant sur lequel vous voulez baser le pourboire."
+    },
+    {
+      "q": "À quoi sert l'arrondi supérieur ?",
+      "a": "Il arrondit la part de chaque personne au montant entier suivant, ce qui augmente légèrement le pourboire et évite de rendre la monnaie."
+    },
+    {
+      "q": "Le calculateur inclut-il le service ?",
+      "a": "Non. Si le service est déjà compris dans l'addition, vous n'avez peut-être pas besoin de laisser un pourboire en plus."
+    }
+  ]
+}

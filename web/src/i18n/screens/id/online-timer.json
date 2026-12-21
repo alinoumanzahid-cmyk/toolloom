@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "Timer online",
+    "hours": "Jam",
+    "minutes": "Menit",
+    "seconds": "Detik",
+    "aria.quickTimes": "Waktu cepat",
+    "preset.1min": "1 mnt",
+    "preset.5min": "5 mnt",
+    "preset.10min": "10 mnt",
+    "preset.25min": "25 mnt",
+    "preset.1hour": "1 jam",
+    "error.empty": "Masukkan waktu lebih dari nol, maksimal 99 jam.",
+    "done": "Waktu habis!",
+    "start": "Mulai",
+    "pause": "Jeda",
+    "resume": "Lanjutkan",
+    "setNew": "Atur waktu baru",
+    "note": "Biarkan tab ini tetap terbuka. Timer memutar bunyi bip singkat saat waktu habis, jadi nyalakan suara Anda. Browser bisa memperlambat tab di latar belakang, tetapi timer tetap selesai tepat waktu."
+  }
+}

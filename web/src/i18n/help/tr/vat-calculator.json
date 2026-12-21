@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "KDV ekle veya KDV’yi çıkar seçeneğini seçin.",
+    "Fiyatı ve KDV oranını girin.",
+    "Uygun bir hızlı oran düğmesi varsa onu kullanın.",
+    "Net, KDV ve brüt tutarları okuyun."
+  ],
+  "benefits": [
+    "Her iki yönde de çalışır.",
+    "Hızlı düğmelerle her oran.",
+    "Net, KDV ve brüt tutarı gösterir.",
+    "Gizli: hiçbir şey yüklenmez."
+  ],
+  "examples": [
+    "100,00’e %20 KDV ekleyerek 120,00 elde edin.",
+    "120,00’dan %20 KDV’yi çıkararak 100,00 net fiyatı bulun."
+  ],
+  "faq": [
+    {
+      "q": "Bir fiyattan KDV’yi nasıl çıkarırım?",
+      "a": "Fiyatı 1 artı orana bölün. %20 için 1,2’ye bölün. KDV’yi çıkar’ı seçtiğinizde hesaplayıcı bunu yapar."
+    },
+    {
+      "q": "Hangi KDV oranını kullanmalıyım?",
+      "a": "Ülkeniz ve ürününüz için geçerli olan oranı; bu oran değişir ve zamanla değişir. Hızlı düğmeler yalnızca kısayoldur."
+    },
+    {
+      "q": "Sonuç yuvarlanıyor mu?",
+      "a": "Evet, bir faturada olduğu gibi iki ondalık basamağa."
+    },
+    {
+      "q": "Başka vergiler için kullanabilir miyim?",
+      "a": "Evet. Her yüzdelik vergi için çalışır, ama satış vergisi ve GST için ayrı sayfalar var."
+    },
+    {
+      "q": "Verilerim yükleniyor mu?",
+      "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie MwSt. hinzurechnen oder MwSt. herausrechnen.",
+    "Geben Sie den Preis und den MwSt.-Satz ein.",
+    "Nutzen Sie eine Schnellschaltfläche für den Satz, wenn eine passt.",
+    "Lesen Sie Netto-, MwSt.- und Bruttobetrag ab."
+  ],
+  "benefits": [
+    "Funktioniert in beide Richtungen.",
+    "Jeder Satz, mit Schnellschaltflächen.",
+    "Zeigt Netto, MwSt. und Brutto.",
+    "Privat: Nichts wird hochgeladen."
+  ],
+  "examples": [
+    "Rechnen Sie 20 % MwSt. auf 100,00 hinzu und erhalten Sie 120,00.",
+    "Rechnen Sie 20 % MwSt. aus 120,00 heraus, um den Nettopreis von 100,00 zu finden."
+  ],
+  "faq": [
+    {
+      "q": "Wie rechne ich die MwSt. aus einem Preis heraus?",
+      "a": "Teilen Sie den Preis durch 1 plus den Satz. Bei 20 % teilen Sie durch 1,2. Der Rechner macht das, wenn Sie MwSt. herausrechnen wählen."
+    },
+    {
+      "q": "Welchen MwSt.-Satz soll ich verwenden?",
+      "a": "Den Satz, der für Ihr Land und Ihr Produkt gilt. Er ist unterschiedlich und ändert sich. Die Schnellschaltflächen sind nur Abkürzungen."
+    },
+    {
+      "q": "Wird das Ergebnis gerundet?",
+      "a": "Ja, auf zwei Dezimalstellen, wie auf einer Rechnung."
+    },
+    {
+      "q": "Kann ich es für andere Steuern nutzen?",
+      "a": "Ja. Es funktioniert für jede prozentuale Steuer, aber es gibt eigene Seiten für Umsatzsteuer und GST."
+    },
+    {
+      "q": "Werden meine Daten hochgeladen?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

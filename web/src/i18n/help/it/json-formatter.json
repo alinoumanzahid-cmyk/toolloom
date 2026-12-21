@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Incolla il tuo JSON nel riquadro.",
+    "Scegli 2 spazi, 4 spazi, una tabulazione o Comprimi.",
+    "Spunta Ordina le chiavi dalla A alla Z se vuoi le chiavi in ordine.",
+    "Premi Copia."
+  ],
+  "benefits": [
+    "Rientri leggibili oppure una versione compressa su una riga.",
+    "I numeri grandi mantengono tutte le cifre.",
+    "I messaggi di errore indicano riga e colonna.",
+    "Privato: i tuoi dati non lasciano mai il tuo browser."
+  ],
+  "examples": [
+    "Trasforma la risposta di un'API su una riga in JSON leggibile e rientrato.",
+    "Comprimi un file di configurazione prima di incollarlo in una richiesta."
+  ],
+  "faq": [
+    {
+      "q": "Cambia i miei numeri?",
+      "a": "No. Numeri e stringhe vengono copiati esattamente come li hai scritti, quindi un ID lungo come 12345678901234567890 non viene arrotondato, come fanno molti formattatori."
+    },
+    {
+      "q": "Cosa fa Ordina le chiavi?",
+      "a": "Mette le chiavi di ogni oggetto in ordine dalla A alla Z. Gli array mantengono il loro ordine."
+    },
+    {
+      "q": "E se il mio JSON non è valido?",
+      "a": "Vedi un messaggio con la riga e la colonna. Le cause comuni sono una virgola finale, le virgolette singole o delle virgolette mancanti."
+    },
+    {
+      "q": "Accetta commenti o virgole finali?",
+      "a": "No. Segue rigorosamente lo standard JSON, che non li ammette."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto avviene nel tuo browser."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "Image cropper",
+    "message.onlyFirst": "Only the first image is used. Crop one image at a time.",
+    "message.unreadable": "The image could not be read.",
+    "message.fellBack": "Your browser cannot save that format, so PNG was used.",
+    "message.saveFailed": "The crop could not be saved.",
+    "preview.aria": "Preview. Drag to move the crop box.",
+    "aspectRatio": "Aspect ratio",
+    "ratio.original": "Original shape",
+    "ratio.square": "1:1 square",
+    "ratio.wide": "16:9 wide",
+    "ratio.story": "9:16 story",
+    "ratio.portrait": "3:4 portrait",
+    "zoom": "Zoom",
+    "zoomPrefix": "Zoom: ",
+    "horizontal": "Horizontal position",
+    "vertical": "Vertical position",
+    "saveAs": "Save as",
+    "format.same": "Same as original",
+    "croppedSizePrefix": "Cropped size: ",
+    "saving": "Saving…",
+    "download": "Download cropped image",
+    "chooseAnother": "Choose another image"
+  }
+}

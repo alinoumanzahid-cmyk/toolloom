@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Scegli Aggiungi GST oppure Scorpora GST.",
+    "Inserisci il prezzo e l'aliquota GST.",
+    "Spunta l'opzione di suddivisione se ti servono CGST e SGST.",
+    "Leggi il prezzo netto, il GST e il totale."
+  ],
+  "benefits": [
+    "Funziona in entrambe le direzioni.",
+    "Metà CGST e metà SGST facoltative.",
+    "Qualsiasi aliquota, con pulsanti rapidi.",
+    "Privato: nulla viene caricato."
+  ],
+  "examples": [
+    "Aggiungi il 18% di GST a 1.000 per ottenere 1.180.",
+    "Scorpora il GST da 1.180 e suddividi l'imposta in CGST e SGST."
+  ],
+  "faq": [
+    {
+      "q": "Quale aliquota GST devo usare?",
+      "a": "Quella che si applica ai tuoi beni o servizi nel tuo paese. Le aliquote cambiano, quindi controlla quelle in vigore. I pulsanti sono solo scorciatoie."
+    },
+    {
+      "q": "Cosa sono CGST e SGST?",
+      "a": "In India il GST sulle vendite all'interno di uno stato è diviso in una parte centrale e una parte statale, normalmente uguali. L'opzione di suddivisione divide l'imposta in due."
+    },
+    {
+      "q": "E se l'imposta è un numero dispari di paise o centesimi?",
+      "a": "Le metà vengono arrotondate in modo che insieme corrispondano esattamente all'imposta totale."
+    },
+    {
+      "q": "Posso usarlo fuori dall'India?",
+      "a": "Sì. Qualsiasi paese con il GST, come Australia, Canada o Nuova Zelanda, può usarlo senza la suddivisione."
+    },
+    {
+      "q": "I miei dati vengono caricati?",
+      "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ]
+}

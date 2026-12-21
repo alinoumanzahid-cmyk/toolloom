@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Geben Sie die kleinste und die größte Zahl ein.",
+    "Geben Sie ein, wie viele Zahlen Sie möchten.",
+    "Setzen Sie den Haken bei Ohne Wiederholungen, wenn jede Zahl nur einmal vorkommen darf.",
+    "Klicken Sie auf Erzeugen und dann auf Kopieren."
+  ],
+  "benefits": [
+    "Jeder Bereich von -1.000.000.000 bis 1.000.000.000.",
+    "Bis zu 1.000 Zahlen auf einmal.",
+    "Option ohne Wiederholungen für faire Ziehungen.",
+    "Unverzerrt: nutzt sichere Zufallszahlen."
+  ],
+  "examples": [
+    "Ziehen Sie 6 verschiedene Zahlen von 1 bis 49.",
+    "Würfeln Sie mit einem 20-seitigen Würfel, indem Sie 1 bis 20 einstellen."
+  ],
+  "faq": [
+    {
+      "q": "Sind die Zahlen wirklich zufällig?",
+      "a": "Sie stammen vom sicheren Zufallsgenerator Ihres Browsers, der für Ziehungen und Spiele geeignet ist. Es ist kein zertifiziertes Lotteriesystem."
+    },
+    {
+      "q": "Sind die kleinste und die größte Zahl eingeschlossen?",
+      "a": "Ja, beide können vorkommen."
+    },
+    {
+      "q": "Was bewirkt Ohne Wiederholungen?",
+      "a": "Jede Zahl kommt höchstens einmal vor, wie beim Ziehen aus einem Hut. Sie können nicht mehr Zahlen anfordern, als der Bereich enthält."
+    },
+    {
+      "q": "Ist es fair, ohne Bevorzugung kleiner Zahlen?",
+      "a": "Ja. Werte, die manche Zahlen begünstigen würden, werden verworfen, sodass jede Zahl gleich wahrscheinlich ist."
+    },
+    {
+      "q": "Funktioniert es offline?",
+      "a": "Ja, sobald die Seite geladen ist."
+    }
+  ]
+}

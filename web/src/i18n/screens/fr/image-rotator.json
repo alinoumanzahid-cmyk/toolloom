@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Rotation d'image",
+    "groupLabel": "Pivoter et retourner",
+    "rotateLeft": "Pivoter de 90° à gauche",
+    "rotateRight": "Pivoter de 90° à droite",
+    "rotate180": "Pivoter de 180°",
+    "flipH": "Retourner horizontalement",
+    "flipV": "Retourner verticalement",
+    "state": "Pivotée de {rotation}° dans le sens horaire{flips}.",
+    "state.flipH": ", retournée horizontalement",
+    "state.flipV": ", retournée verticalement",
+    "downloadAll": "Tout télécharger (ZIP)",
+    "clearAll": "Tout effacer",
+    "error.saveFailed": "L'image n'a pas pu être enregistrée. Essayez une image plus petite.",
+    "note.pngFallback": "Votre navigateur ne peut pas enregistrer ce format, le PNG a donc été utilisé."
+  }
+}

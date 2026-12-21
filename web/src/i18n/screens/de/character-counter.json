@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "Zeichenzähler",
+    "yourText": "Ihr Text",
+    "placeholder": "Text hier eingeben oder einfügen…",
+    "limit": "Limit",
+    "customLimit": "Eigenes Limit",
+    "customLimitChars": "Eigenes Limit (Zeichen)",
+    "preset.post": "Kurzer Beitrag (280)",
+    "preset.sms": "SMS (160)",
+    "preset.title": "Meta-Titel (60)",
+    "preset.description": "Meta-Beschreibung (160)",
+    "preset.caption": "Bildunterschrift (2.200)",
+    "limitInvalid": "Geben Sie für das Limit eine ganze Zahl über null ein.",
+    "overLimit": "{n} über dem Limit",
+    "charsLeft": "Noch {n} Zeichen",
+    "stat.characters": "Zeichen",
+    "stat.charactersNoSpaces": "Zeichen (ohne Leerzeichen)",
+    "stat.letters": "Buchstaben",
+    "stat.digits": "Ziffern",
+    "stat.spaces": "Leerzeichen",
+    "stat.punctuation": "Satzzeichen",
+    "stat.lines": "Zeilen"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "strings": {
+    "yourInput": "آپ کا ان پٹ",
+    "result": "نتیجہ",
+    "resultPlaceholder": "نتیجہ یہاں نظر آئے گا۔",
+    "base64.label": "Base64 انکوڈر اور ڈیکوڈر",
+    "base64.placeholderEncode": "انکوڈ کرنے کے لیے متن لکھیں یا پیسٹ کریں…",
+    "base64.placeholderDecode": "ڈیکوڈ کرنے کے لیے Base64 پیسٹ کریں…",
+    "mode": "موڈ",
+    "encode": "انکوڈ",
+    "decode": "ڈیکوڈ",
+    "options": "اختیارات",
+    "base64.urlSafe": "URL کے لیے محفوظ (- اور _ استعمال کریں)",
+    "base64.padding": "= پیڈنگ شامل کریں",
+    "base64Error.tooManyPadding": "آخر میں “=” بہت زیادہ ہیں۔",
+    "base64Error.length": "یہ درست Base64 نہیں ہے۔ لمبائی غلط ہے۔",
+    "base64Error.paddingMismatch": "“=” پیڈنگ لمبائی سے میل نہیں کھاتی۔",
+    "base64Error.notText": "یہ ایسے ڈیٹا میں ڈیکوڈ ہوتا ہے جو متن نہیں ہے (یہ فائل یا تصویر ہو سکتی ہے)۔",
+    "base64Error.badChar": "یہ درست Base64 نہیں ہے۔ “{found}” ملا۔",
+    "common.copy": "کاپی",
+    "common.copied": "کاپی ہو گیا",
+    "common.clear": "صاف کریں"
+  }
+}

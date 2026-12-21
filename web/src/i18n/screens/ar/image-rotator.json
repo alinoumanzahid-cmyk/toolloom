@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "تدوير الصور",
+    "groupLabel": "التدوير والقلب",
+    "rotateLeft": "تدوير 90° لليسار",
+    "rotateRight": "تدوير 90° لليمين",
+    "rotate180": "تدوير 180°",
+    "flipH": "قلب أفقي",
+    "flipV": "قلب رأسي",
+    "state": "تم التدوير {rotation}° باتجاه عقارب الساعة{flips}.",
+    "state.flipH": "، مع قلب أفقي",
+    "state.flipV": "، مع قلب رأسي",
+    "downloadAll": "تنزيل الكل (ZIP)",
+    "clearAll": "مسح الكل",
+    "error.saveFailed": "تعذر حفظ الصورة. جرّب صورة أصغر.",
+    "note.pngFallback": "لا يستطيع متصفحك حفظ هذه الصيغة، لذلك تم استخدام PNG."
+  }
+}

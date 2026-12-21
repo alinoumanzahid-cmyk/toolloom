@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Fügen Sie ein Bild hinzu.",
+    "Klicken oder tippen Sie auf eine Stelle im Bild, um die Farbe dieses Pixels auszuwählen.",
+    "Kopieren Sie den HEX-, RGB- oder HSL-Code.",
+    "Oder wählen Sie eine der Hauptfarben, die das Tool im Bild gefunden hat."
+  ],
+  "benefits": [
+    "Exakte Farbe jedes Pixels in HEX, RGB und HSL.",
+    "Findet die Hauptfarben des Bildes für eine fertige Palette.",
+    "Funktioniert mit Logos, Fotos, Screenshots und Entwürfen.",
+    "Privat: Ihr Bild verlässt Ihr Gerät nie."
+  ],
+  "examples": [
+    "Klicken Sie auf ein Markenlogo, um den genauen HEX-Code zu erhalten, etwa #2DD4BF.",
+    "Wählen Sie die Hauptfarben eines Fotos, um ein passendes Farbschema zu erstellen."
+  ],
+  "faq": [
+    {
+      "q": "Was sind HEX, RGB und HSL?",
+      "a": "Es sind drei Schreibweisen für dieselbe Farbe. HEX wird im Webdesign verwendet (#FF8800). RGB gibt die Anteile von Rot, Grün und Blau von 0 bis 255 an. HSL gibt den Farbton in Grad sowie Sättigung und Helligkeit in Prozent an."
+    },
+    {
+      "q": "Ist die Farbe exakt?",
+      "a": "Es ist der exakte Wert des Pixels, auf das Sie im angezeigten Bild klicken. Große Bilder werden etwas verkleinert dargestellt, das Pixel stammt also aus dieser Ansicht. Auch die JPG-Komprimierung kann Farben leicht verschieben."
+    },
+    {
+      "q": "Wie werden die Hauptfarben gefunden?",
+      "a": "Pixel werden nach ähnlicher Farbe gruppiert, und die häufigsten Gruppen werden angezeigt, wobei fast gleich aussehende Farben übersprungen werden."
+    },
+    {
+      "q": "Welche Bildtypen funktionieren?",
+      "a": "JPG, PNG und WebP, bis zu 50 MB."
+    },
+    {
+      "q": "Wird mein Bild hochgeladen?",
+      "a": "Nein. Es wird in Ihrem Browser gelesen und nie an einen Server gesendet."
+    }
+  ]
+}

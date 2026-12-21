@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "画像のトリミング",
+    "message.onlyFirst": "最初の画像だけを使用します。トリミングは1枚ずつ行ってください。",
+    "message.unreadable": "画像を読み込めませんでした。",
+    "message.fellBack": "お使いのブラウザではその形式で保存できないため、PNGで保存しました。",
+    "message.saveFailed": "トリミングした画像を保存できませんでした。",
+    "preview.aria": "プレビュー。ドラッグしてトリミング枠を動かします。",
+    "aspectRatio": "縦横比",
+    "ratio.original": "元の形のまま",
+    "ratio.square": "1:1 正方形",
+    "ratio.wide": "16:9 横長",
+    "ratio.story": "9:16 ストーリーズ",
+    "ratio.portrait": "3:4 縦長",
+    "zoom": "ズーム",
+    "zoomPrefix": "ズーム：",
+    "horizontal": "左右の位置",
+    "vertical": "上下の位置",
+    "saveAs": "保存形式",
+    "format.same": "元の形式と同じ",
+    "croppedSizePrefix": "トリミング後のサイズ：",
+    "saving": "保存中…",
+    "download": "トリミングした画像をダウンロード",
+    "chooseAnother": "別の画像を選択"
+  }
+}

@@ -1,0 +1,5 @@
+{"strings":{
+"ariaLabel":"Contador de caracteres","yourText":"Seu texto","placeholder":"Digite ou cole seu texto aqui…","limit":"Limite","customLimit":"Limite personalizado","customLimitChars":"Limite personalizado (caracteres)",
+"preset.post":"Post curto (280)","preset.sms":"Mensagem de texto (160)","preset.title":"Título meta (60)","preset.description":"Descrição meta (160)","preset.caption":"Legenda de foto (2.200)",
+"limitInvalid":"Digite um número inteiro maior que zero para o limite.","overLimit":"{n} acima do limite","charsLeft":"{n} caracteres restantes",
+"stat.characters":"Caracteres","stat.charactersNoSpaces":"Caracteres (sem espaços)","stat.letters":"Letras","stat.digits":"Dígitos","stat.spaces":"Espaços","stat.punctuation":"Pontuação","stat.lines":"Linhas"}}

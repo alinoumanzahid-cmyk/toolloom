@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "इमेज क्रॉपर",
+    "message.onlyFirst": "सिर्फ़ पहली इमेज इस्तेमाल होगी। एक बार में एक इमेज क्रॉप करें।",
+    "message.unreadable": "इमेज पढ़ी नहीं जा सकी।",
+    "message.fellBack": "आपका ब्राउज़र वह फ़ॉर्मैट सेव नहीं कर सकता, इसलिए PNG इस्तेमाल हुआ।",
+    "message.saveFailed": "क्रॉप की गई इमेज सेव नहीं हो सकी।",
+    "preview.aria": "प्रीव्यू। क्रॉप बॉक्स को हिलाने के लिए खींचें।",
+    "aspectRatio": "आस्पेक्ट रेशियो",
+    "ratio.original": "मूल आकार",
+    "ratio.square": "1:1 चौकोर",
+    "ratio.wide": "16:9 चौड़ा",
+    "ratio.story": "9:16 स्टोरी",
+    "ratio.portrait": "3:4 पोर्ट्रेट",
+    "zoom": "ज़ूम",
+    "zoomPrefix": "ज़ूम: ",
+    "horizontal": "क्षैतिज स्थिति",
+    "vertical": "ऊर्ध्वाधर स्थिति",
+    "saveAs": "इस रूप में सेव करें",
+    "format.same": "मूल जैसा",
+    "croppedSizePrefix": "क्रॉप का साइज़: ",
+    "saving": "सेव हो रहा है…",
+    "download": "क्रॉप की गई इमेज डाउनलोड करें",
+    "chooseAnother": "दूसरी इमेज चुनें"
+  }
+}

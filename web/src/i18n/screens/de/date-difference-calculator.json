@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "chooseDates": "Zwei Daten auswählen",
+    "startDate": "Startdatum",
+    "endDate": "Enddatum",
+    "invalidDates": "Bitte geben Sie gültige Daten ein.",
+    "theDifference": "Der Unterschied",
+    "result.main": "{years}, {months}, {days}",
+    "result.weeks": "{weeks}, {days}",
+    "unit.year.one": "{n} Jahr",
+    "unit.year.other": "{n} Jahre",
+    "unit.month.one": "{n} Monat",
+    "unit.month.other": "{n} Monate",
+    "unit.week.one": "{n} Woche",
+    "unit.week.other": "{n} Wochen",
+    "unit.day.one": "{n} Tag",
+    "unit.day.other": "{n} Tage",
+    "swapped": "Das Enddatum liegt vor dem Startdatum, deshalb wurden die Daten vertauscht.",
+    "totalDays": "Tage insgesamt",
+    "weeksAndDays": "Wochen und Tage",
+    "totalMonths": "Monate insgesamt",
+    "weekdays": "Werktage (Mo bis Fr)",
+    "note": "Gezählt wird ab dem Startdatum bis zum Enddatum, das Enddatum selbst nicht eingerechnet. Feiertage werden nicht abgezogen.",
+    "empty": "Geben Sie beide Daten ein, um den Unterschied zu sehen."
+  }
+}

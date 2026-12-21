@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "文字数カウンター",
+    "yourText": "テキスト",
+    "placeholder": "ここにテキストを入力または貼り付けてください…",
+    "limit": "文字数の上限",
+    "customLimit": "上限を自分で設定",
+    "customLimitChars": "上限を自分で設定（文字数）",
+    "preset.post": "短い投稿（280）",
+    "preset.sms": "SMS（160）",
+    "preset.title": "メタタイトル（60）",
+    "preset.description": "メタディスクリプション（160）",
+    "preset.caption": "写真のキャプション（2,200）",
+    "limitInvalid": "上限には0より大きい整数を入力してください。",
+    "overLimit": "上限を{n}文字超えています",
+    "charsLeft": "残り{n}文字",
+    "stat.characters": "文字数",
+    "stat.charactersNoSpaces": "文字数（スペースなし）",
+    "stat.letters": "文字",
+    "stat.digits": "数字",
+    "stat.spaces": "スペース",
+    "stat.punctuation": "句読点・記号",
+    "stat.lines": "行数"
+  }
+}

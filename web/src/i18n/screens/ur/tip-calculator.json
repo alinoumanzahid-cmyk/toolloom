@@ -1,0 +1,20 @@
+{
+  "strings": {
+    "error.billNegative": "بل منفی نہیں ہو سکتا۔",
+    "error.tipRange": "ٹپ 0% اور 100% کے درمیان ہونی چاہیے۔",
+    "error.people": "افراد کی تعداد 1 سے 100 کے درمیان پورا عدد ہونی چاہیے۔",
+    "billAndTip": "بل اور ٹپ",
+    "billAmount": "بل کی رقم",
+    "tipPercent": "ٹپ (%)",
+    "numberOfPeople": "افراد کی تعداد",
+    "presets": "ٹپ کے فوری انتخاب",
+    "percentValue": "{n}%",
+    "roundUp": "ہر شخص کا حصہ پورے عدد تک بڑھا دیں",
+    "result": "نتیجہ",
+    "tip": "ٹپ",
+    "total": "کل",
+    "eachPays": "ہر شخص ادا کرے گا",
+    "tipPerPerson": "فی کس ٹپ",
+    "empty": "بل، ٹپ اور افراد کی تعداد درج کریں۔"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "GPA 计算器",
+    "gpa.courseLabel": "课程 {n}",
+    "gpa.courseName": "课程 {n} 名称",
+    "gpa.courseGrade": "课程 {n} 成绩",
+    "gpa.courseRemove": "移除课程 {n}",
+    "gpa.grade": "成绩",
+    "gpa.credits": "学分",
+    "gpa.addCourse": "添加课程",
+    "gpa.addExisting": "加到已有的 GPA 上",
+    "gpa.currentGpa": "当前 GPA",
+    "gpa.creditsSoFar": "已修学分",
+    "gpa.resultSem": "这些课程的 GPA",
+    "gpa.resultCredits": "计入的学分",
+    "gpa.resultOverall": "新的总 GPA",
+    "gpa.scaleNote": "采用常见的美国 4.0 分制（A = 4.0，A- = 3.7，B+ = 3.3，依此类推）。你的学校可能使用不同的分制。",
+    "final.title": "期末成绩计算器",
+    "final.current": "当前成绩（%）",
+    "final.target": "目标成绩（%）",
+    "final.weight": "期末考试占比（%）",
+    "final.enterAll": "请填写全部三个数字。考试占比必须大于 0 且不超过 100。",
+    "final.outOfReach": "你需要在期末考试中拿到 {need}。这超过了 100%，除非有加分机会，否则无法达到这个目标。",
+    "final.enough": "你已经够了。即使期末考试得 {zero}，也能保持在目标成绩或以上。",
+    "final.need": "你需要在期末考试中拿到 {need}。"
+  }
+}

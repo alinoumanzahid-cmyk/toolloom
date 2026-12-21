@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "لگائی گئی رقم صفر سے زیادہ ہونی چاہیے۔",
+    "error.finalNegative": "حتمی قدر منفی نہیں ہو سکتی۔",
+    "error.yearsNegative": "سالوں کی تعداد منفی نہیں ہو سکتی۔",
+    "investment.title": "آپ کی سرمایہ کاری",
+    "field.invested": "لگائی گئی رقم",
+    "field.finalValue": "حتمی قدر",
+    "field.years": "رکھنے کے سال",
+    "field.optional": "اختیاری",
+    "return.title": "آپ کا منافع",
+    "result.profit": "خالص منافع",
+    "result.roi": "ROI",
+    "result.annual": "سالانہ اوسط",
+    "empty": "لگائی گئی رقم اور حتمی قدر درج کریں۔"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "Pemotong gambar",
+    "message.onlyFirst": "Hanya gambar pertama yang digunakan. Potong satu gambar dalam satu waktu.",
+    "message.unreadable": "Gambar tidak dapat dibaca.",
+    "message.fellBack": "Browser Anda tidak dapat menyimpan format itu, jadi PNG yang digunakan.",
+    "message.saveFailed": "Hasil potongan tidak dapat disimpan.",
+    "preview.aria": "Pratinjau. Seret untuk memindahkan kotak potong.",
+    "aspectRatio": "Rasio aspek",
+    "ratio.original": "Bentuk asli",
+    "ratio.square": "Persegi 1:1",
+    "ratio.wide": "Lebar 16:9",
+    "ratio.story": "Story 9:16",
+    "ratio.portrait": "Potret 3:4",
+    "zoom": "Zoom",
+    "zoomPrefix": "Zoom: ",
+    "horizontal": "Posisi horizontal",
+    "vertical": "Posisi vertikal",
+    "saveAs": "Simpan sebagai",
+    "format.same": "Sama seperti aslinya",
+    "croppedSizePrefix": "Ukuran hasil potongan: ",
+    "saving": "Menyimpan…",
+    "download": "Unduh gambar hasil potongan",
+    "chooseAnother": "Pilih gambar lain"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "VAT",
+    "tax.name.salesTax": "सेल्स टैक्स",
+    "tax.name.gst": "GST",
+    "tax.price": "कीमत",
+    "tax.error.negative": "राशि नकारात्मक नहीं हो सकती।",
+    "tax.error.rate": "{tax} दर 0 से 100 के बीच होनी चाहिए।",
+    "tax.card.amount": "आपकी राशि",
+    "tax.card.results": "आपके नतीजे",
+    "tax.mode.legend": "आप क्या करना चाहते हैं?",
+    "tax.mode.add": "कीमत में {tax} जोड़ें",
+    "tax.mode.remove": "कीमत से {tax} हटाएँ",
+    "tax.amountWithout": "{label} ({tax} के बिना)",
+    "tax.amountWith": "{label} ({tax} सहित)",
+    "tax.rate": "{tax} दर (%)",
+    "tax.commonRates": "आम दरें",
+    "tax.split": "टैक्स को {a} और {b} में बाँटें",
+    "tax.note": "टैक्स की दरें देश, क्षेत्र और उत्पाद के हिसाब से अलग होती हैं और समय के साथ बदलती हैं। अपने ऊपर लागू दर डालें।",
+    "tax.priceWithout": "{tax} के बिना कीमत",
+    "tax.taxAmount": "{tax} की राशि",
+    "tax.priceWith": "{tax} सहित कीमत",
+    "tax.enterAmount": "राशि डालें।"
+  }
+}

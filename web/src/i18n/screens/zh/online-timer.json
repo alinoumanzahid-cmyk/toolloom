@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "在线计时器",
+    "hours": "小时",
+    "minutes": "分钟",
+    "seconds": "秒",
+    "aria.quickTimes": "快捷时间",
+    "preset.1min": "1 分钟",
+    "preset.5min": "5 分钟",
+    "preset.10min": "10 分钟",
+    "preset.25min": "25 分钟",
+    "preset.1hour": "1 小时",
+    "error.empty": "请输入大于零、不超过 99 小时的时间。",
+    "done": "时间到！",
+    "start": "开始",
+    "pause": "暂停",
+    "resume": "继续",
+    "setNew": "设置新的时间",
+    "note": "请保持此标签页打开。时间到时会播放一声短促的提示音，请打开声音。浏览器可能会让后台标签页变慢，但计时器仍会准时结束。"
+  }
+}

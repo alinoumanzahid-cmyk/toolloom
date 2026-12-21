@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "增值税",
+    "tax.name.salesTax": "销售税",
+    "tax.name.gst": "GST",
+    "tax.price": "价格",
+    "tax.error.negative": "金额不能为负数。",
+    "tax.error.rate": "{tax}税率必须在 0 到 100 之间。",
+    "tax.card.amount": "你的金额",
+    "tax.card.results": "你的结果",
+    "tax.mode.legend": "你想做什么？",
+    "tax.mode.add": "给价格加上{tax}",
+    "tax.mode.remove": "从价格中去掉{tax}",
+    "tax.amountWithout": "{label}（不含{tax}）",
+    "tax.amountWith": "{label}（含{tax}）",
+    "tax.rate": "{tax}税率（%）",
+    "tax.commonRates": "常用税率",
+    "tax.split": "将税额拆分为 {a} 和 {b}",
+    "tax.note": "税率因国家、地区和商品而异，也会随时间变化。请输入适用于你的税率。",
+    "tax.priceWithout": "不含{tax}的价格",
+    "tax.taxAmount": "{tax}金额",
+    "tax.priceWith": "含{tax}的价格",
+    "tax.enterAmount": "请输入金额。"
+  }
+}

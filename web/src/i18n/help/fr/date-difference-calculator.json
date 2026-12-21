@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez la date de début.",
+    "Saisissez la date de fin. Si elle précède la date de début, les dates sont inversées pour vous.",
+    "Lisez la différence en années, mois et jours, ainsi que les totaux.",
+    "Utilisez le chiffre des jours ouvrables pour estimer les jours travaillés, puis retirez les jours fériés."
+  ],
+  "benefits": [
+    "Affiche l'écart de trois façons : années, mois et jours, total en jours, et semaines plus jours.",
+    "Compte les jours ouvrables (du lundi au vendredi) pour des estimations rapides de jours travaillés.",
+    "Gère correctement les années bissextiles et les fins de mois, comme le 31 janvier plus un mois.",
+    "Privé et instantané : sans inscription, et rien ne quitte votre navigateur."
+  ],
+  "examples": [
+    "Du 15 janvier 2000 au 15 décembre 2026, il y a 26 ans, 11 mois et 0 jour, soit 9 831 jours.",
+    "Du 4 mai 2026 au 18 mai 2026, il y a 14 jours, soit exactement 2 semaines, avec 10 jours ouvrables."
+  ],
+  "faq": [
+    {
+      "q": "Comment les années, mois et jours sont-ils calculés ?",
+      "a": "Le calculateur ajoute des mois entiers à la date de début tant que le résultat ne dépasse pas la date de fin, puis compte les jours restants. Quand un mois est trop court, la date passe au dernier jour de ce mois."
+    },
+    {
+      "q": "La date de fin est-elle comprise dans le décompte ?",
+      "a": "Non. Le résultat est le temps écoulé de la date de début jusqu'à la date de fin, donc du 1er janvier au 2 janvier il y a 1 jour. Ajoutez un jour si vous voulez compter les deux dates."
+    },
+    {
+      "q": "Que signifie le chiffre des jours ouvrables ?",
+      "a": "C'est le nombre de lundis à vendredis depuis la date de début jusqu'à la date de fin non incluse. Il ne connaît pas les jours fériés."
+    },
+    {
+      "q": "Pourquoi l'ordre des dates n'a-t-il pas d'importance ?",
+      "a": "Si la date de fin précède la date de début, le calculateur les inverse et vous le signale, donc le résultat n'est jamais négatif."
+    },
+    {
+      "q": "Utilise-t-il les fuseaux horaires ?",
+      "a": "Non. Il travaille avec de simples dates du calendrier, donc le résultat est le même où que vous soyez."
+    },
+    {
+      "q": "Mes données sont-elles enregistrées ?",
+      "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "howTo": [
+    "Añade tu PDF. El convertidor se carga la primera vez que añades un archivo.",
+    "Elige la resolución (150 DPI sirve para la mayoría de usos) y la calidad del JPG.",
+    "Deja Páginas vacío para convertir todas, o escribe páginas como 1, 3-5.",
+    "Pulsa Convertir a JPG y luego descarga cada página o todas en un ZIP."
+  ],
+  "benefits": [
+    "Crea un JPG por separado para cada página que elijas.",
+    "Resoluciones desde 72 DPI para pantallas hasta 300 DPI para imprimir.",
+    "Muestra cada página a medida que se convierte, con el tamaño de cada imagen.",
+    "Privado: tu PDF nunca sale de tu dispositivo."
+  ],
+  "examples": [
+    "Convierte la página 1 de un folleto a 150 DPI para compartir una imagen de vista previa en redes sociales.",
+    "Convierte un escaneo de 12 páginas en 12 archivos JPG dentro de un ZIP a 200 DPI."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué resolución debo elegir?",
+      "a": "150 DPI es un buen equilibrio para compartir y ver en pantalla. Usa 72 o 100 DPI para vistas previas pequeñas y 300 DPI si vas a imprimir. Las resoluciones altas generan archivos más grandes y tardan más."
+    },
+    {
+      "q": "¿Por qué una página sale más pequeña de lo que elegí?",
+      "a": "Las páginas muy grandes se reducen a unos 25 millones de píxeles para que tu navegador no se quede sin memoria. El resultado te avisa cuando eso ocurre."
+    },
+    {
+      "q": "¿El texto se verá nítido?",
+      "a": "El texto se dibuja a la resolución que elijas, así que se ve nítido a tamaños de visualización normales. Se convierte en píxeles, por lo que ya no se puede seleccionar ni buscar. Usa una resolución mayor para letra pequeña."
+    },
+    {
+      "q": "¿Puedo convertir solo algunas páginas?",
+      "a": "Sí. Escribe las páginas, por ejemplo 1, 3-5, y solo se convertirán esas."
+    },
+    {
+      "q": "¿Hay un límite de páginas?",
+      "a": "Puedes convertir hasta 200 páginas a la vez, de un PDF de hasta 50 MB. Si tienes más, conviértelo por partes."
+    },
+    {
+      "q": "¿Se suben mis archivos?",
+      "a": "No. Al añadir un archivo se descarga un lector de PDF en tu navegador y las páginas se dibujan ahí. Tu PDF nunca se envía a un servidor."
+    },
+    {
+      "q": "¿Y los PDF protegidos con contraseña?",
+      "a": "No se pueden convertir aquí. Primero quita la contraseña en el programa con el que los protegiste."
+    }
+  ]
+}

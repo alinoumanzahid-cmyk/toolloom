@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "Rastgele sayı üretici",
+    "random.smallest": "En küçük",
+    "random.largest": "En büyük",
+    "random.howMany": "Kaç tane",
+    "options": "Seçenekler",
+    "random.noRepeats": "Tekrarsız",
+    "random.error.whole": "En küçük ve en büyük değer için tam sayı girin.",
+    "random.error.limit": "-1.000.000.000 ile 1.000.000.000 arasında sayılar kullanın.",
+    "random.error.order": "En küçük değer en büyük değerden büyük olmamalıdır.",
+    "random.error.count": "1 ile {max} arasında sayı isteyin.",
+    "random.error.unique": "Bu aralıkta yalnızca {total} farklı sayı var, bu yüzden {count} benzersiz sayı mümkün değil.",
+    "random.range": "{min} ile {max} arasında tam sayılar, aynı anda en fazla {count} tane.",
+    "generate": "Üret",
+    "random.output": "Sayılar",
+    "pressGenerate": "Üret’e basın.",
+    "common.copied": "Kopyalandı",
+    "random.copyComma": "Kopyala (virgülle ayrılmış)"
+  }
+}

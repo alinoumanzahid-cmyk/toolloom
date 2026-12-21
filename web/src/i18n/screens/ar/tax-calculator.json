@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "ضريبة القيمة المضافة",
+    "tax.name.salesTax": "ضريبة المبيعات",
+    "tax.name.gst": "ضريبة السلع والخدمات (GST)",
+    "tax.price": "السعر",
+    "tax.error.negative": "لا يمكن أن يكون المبلغ سالبًا.",
+    "tax.error.rate": "يجب أن تكون نسبة {tax} بين 0 و100.",
+    "tax.card.amount": "المبلغ",
+    "tax.card.results": "النتائج",
+    "tax.mode.legend": "ماذا تريد أن تفعل؟",
+    "tax.mode.add": "إضافة {tax} إلى سعر",
+    "tax.mode.remove": "استبعاد {tax} من سعر",
+    "tax.amountWithout": "{label} (بدون {tax})",
+    "tax.amountWith": "{label} (مع {tax})",
+    "tax.rate": "نسبة {tax} (%)",
+    "tax.commonRates": "النسب الشائعة",
+    "tax.split": "تقسيم الضريبة إلى {a} و{b}",
+    "tax.note": "تختلف نسب الضرائب حسب الدولة والمنطقة والمنتج، وتتغير مع الوقت. أدخل النسبة التي تنطبق عليك.",
+    "tax.priceWithout": "السعر بدون {tax}",
+    "tax.taxAmount": "مبلغ {tax}",
+    "tax.priceWith": "السعر مع {tax}",
+    "tax.enterAmount": "أدخل مبلغًا."
+  }
+}

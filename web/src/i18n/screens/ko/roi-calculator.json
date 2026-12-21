@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "투자 금액은 0보다 커야 합니다.",
+    "error.finalNegative": "최종 가치는 음수일 수 없습니다.",
+    "error.yearsNegative": "기간(년)은 음수일 수 없습니다.",
+    "investment.title": "내 투자",
+    "field.invested": "투자 금액",
+    "field.finalValue": "최종 가치",
+    "field.years": "보유 기간 (년)",
+    "field.optional": "선택",
+    "return.title": "수익",
+    "result.profit": "순이익",
+    "result.roi": "ROI(투자수익률)",
+    "result.annual": "연평균",
+    "empty": "투자 금액과 최종 가치를 입력하세요."
+  }
+}

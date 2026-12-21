@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Inserisci il prezzo della casa e il tuo anticipo come importo.",
+    "Inserisci il tasso di interesse annuo e la durata del mutuo in anni, ad esempio 30.",
+    "Se vuoi, aggiungi l'imposta sulla casa e l'assicurazione annue, e le eventuali spese condominiali mensili.",
+    "Leggi la rata mensile totale, l'importo del mutuo e gli interessi totali. Apri il saldo anno per anno per vedere quanto in fretta il debito si riduce."
+  ],
+  "benefits": [
+    "Mostra il costo mensile completo, non solo il rimborso del mutuo.",
+    "Parte da un esempio che puoi modificare, così vedi subito come funziona.",
+    "Mostra quanti interessi paghi in tutta la durata del mutuo.",
+    "Funziona con qualsiasi valuta. Quello che scrivi non lascia mai il tuo browser."
+  ],
+  "examples": [
+    "Una casa da 400.000 con 80.000 di anticipo, un tasso del 6,5% e una durata di 30 anni ha un mutuo di 320.000 e una rata di 2.022,62 al mese.",
+    "Aggiungendo 4.800 l'anno di imposta sulla casa e 1.500 di assicurazione si aggiungono 400 e 125 al mese, quindi il totale è 2.547,62.",
+    "Una casa da 300.000 con il 20% di anticipo, al 5% e per 15 anni, costa 1.897,90 al mese, ma comporta molti meno interessi dello stesso mutuo su 30 anni."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola la rata di un mutuo?",
+      "a": "La rata usa la formula standard per rate mensili costanti: l'importo del mutuo per il tasso mensile, diviso per uno meno la quantità uno più il tasso mensile elevata a meno il numero di mesi. Poi si aggiungono imposte, assicurazione e spese condominiali."
+    },
+    {
+      "q": "Include la PMI?",
+      "a": "No. L'assicurazione privata sul mutuo (PMI) di solito è richiesta negli Stati Uniti quando l'anticipo è inferiore al 20%. Chiedi l'importo alla tua banca e aggiungilo al risultato."
+    },
+    {
+      "q": "Perché all'inizio gran parte della rata è interesse?",
+      "a": "Gli interessi si calcolano sul debito residuo, che all'inizio è il più alto. Col tempo il debito scende, quindi una parte maggiore di ogni rata va al capitale. La tabella anno per anno lo mostra."
+    },
+    {
+      "q": "Cosa succede se verso un anticipo più alto?",
+      "a": "Il mutuo è più piccolo, quindi la rata e gli interessi totali scendono. Prova ad alzare l'anticipo e guarda come cambia il risultato."
+    },
+    {
+      "q": "Il risultato è un preventivo della banca?",
+      "a": "No. È una stima per fare i tuoi piani. Tasso, spese e assicurazione reali li stabilisce la tua banca."
+    }
+  ]
+}

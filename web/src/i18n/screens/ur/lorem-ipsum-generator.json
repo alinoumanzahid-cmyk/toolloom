@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "لوریم اِپسم جنریٹر",
+    "amount": "مقدار",
+    "type": "قسم",
+    "unit.paragraphs": "پیراگراف",
+    "unit.sentences": "جملے",
+    "unit.words": "الفاظ",
+    "options": "اختیارات",
+    "start": "“Lorem ipsum dolor sit amet” سے شروع کریں",
+    "upTo.paragraphs": "زیادہ سے زیادہ {max} پیراگراف۔",
+    "upTo.sentences": "زیادہ سے زیادہ {max} جملے۔",
+    "upTo.words": "زیادہ سے زیادہ {max} الفاظ۔",
+    "generated": "تیار شدہ متن",
+    "newText": "نیا متن"
+  }
+}

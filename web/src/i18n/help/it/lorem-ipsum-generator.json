@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Scegli paragrafi, frasi o parole e quanti.",
+    "Spunta Inizia con “Lorem ipsum” per l'apertura classica.",
+    "Premi Nuovo testo per una versione diversa.",
+    "Premi Copia."
+  ],
+  "benefits": [
+    "Paragrafi, frasi o parole.",
+    "Prima frase classica facoltativa.",
+    "Funziona offline una volta caricata la pagina.",
+    "Privato: nulla viene inviato da nessuna parte."
+  ],
+  "examples": [
+    "3 paragrafi per riempire l'impaginazione di una pagina.",
+    "20 parole per un pulsante o la didascalia di una scheda."
+  ],
+  "faq": [
+    {
+      "q": "Cos'è il lorem ipsum?",
+      "a": "Un testo segnaposto in stile latino usato da designer ed editori per mostrare l'aspetto di un'impaginazione prima che le parole vere siano pronte."
+    },
+    {
+      "q": "È vero latino?",
+      "a": "Si basa su un brano di latino classico rimescolato, quindi non ha un significato reale."
+    },
+    {
+      "q": "Perché Nuovo testo dà un testo diverso?",
+      "a": "Ogni pressione usa un nuovo seme casuale, quindi le parole e la lunghezza delle frasi cambiano."
+    },
+    {
+      "q": "Quanto posso crearne in una volta?",
+      "a": "Fino a 100 paragrafi, 500 frasi o 5.000 parole."
+    },
+    {
+      "q": "Viene inviato qualcosa a un server?",
+      "a": "No. Il testo viene creato nel tuo browser."
+    }
+  ]
+}

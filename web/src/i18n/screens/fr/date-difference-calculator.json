@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "chooseDates": "Choisissez deux dates",
+    "startDate": "Date de début",
+    "endDate": "Date de fin",
+    "invalidDates": "Veuillez saisir des dates valides.",
+    "theDifference": "La différence",
+    "result.main": "{years}, {months}, {days}",
+    "result.weeks": "{weeks}, {days}",
+    "unit.year.one": "{n} an",
+    "unit.year.other": "{n} ans",
+    "unit.month.one": "{n} mois",
+    "unit.month.other": "{n} mois",
+    "unit.week.one": "{n} semaine",
+    "unit.week.other": "{n} semaines",
+    "unit.day.one": "{n} jour",
+    "unit.day.other": "{n} jours",
+    "swapped": "La date de fin précède la date de début, les dates ont donc été inversées.",
+    "totalDays": "Total en jours",
+    "weeksAndDays": "Semaines et jours",
+    "totalMonths": "Total en mois",
+    "weekdays": "Jours ouvrables (lun. au ven.)",
+    "note": "Compte à partir de la date de début jusqu'à la date de fin non incluse. Les jours fériés ne sont pas retirés.",
+    "empty": "Saisissez les deux dates pour voir la différence."
+  }
+}

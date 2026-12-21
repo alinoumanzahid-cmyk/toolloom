@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Pemutar gambar",
+    "groupLabel": "Putar dan balik",
+    "rotateLeft": "Putar kiri 90°",
+    "rotateRight": "Putar kanan 90°",
+    "rotate180": "Putar 180°",
+    "flipH": "Balik horizontal",
+    "flipV": "Balik vertikal",
+    "state": "Diputar {rotation}° searah jarum jam{flips}.",
+    "state.flipH": ", dibalik horizontal",
+    "state.flipV": ", dibalik vertikal",
+    "downloadAll": "Unduh semua (ZIP)",
+    "clearAll": "Bersihkan semua",
+    "error.saveFailed": "Gambar tidak dapat disimpan. Coba gambar yang lebih kecil.",
+    "note.pngFallback": "Browser Anda tidak dapat menyimpan format ini, jadi PNG yang digunakan."
+  }
+}

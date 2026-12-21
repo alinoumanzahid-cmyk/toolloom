@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Geben Sie jeden Kurs ein, wählen Sie die Buchstabennote und tragen Sie die Credits ein.",
+    "Fügen Sie Kurse mit den Schaltflächen hinzu oder entfernen Sie sie. Der GPA wird beim Tippen aktualisiert.",
+    "Um das Semester zu Ihrem Gesamtstand hinzuzurechnen, öffnen Sie den Zusatzbereich und geben Ihren aktuellen GPA und die bisherigen Credits ein.",
+    "Für die Abschlussprüfung geben Sie Ihre aktuelle Note, die gewünschte Note und das Gewicht der Prüfung ein."
+  ],
+  "benefits": [
+    "Verarbeitet Plus- und Minusnoten wie A- und B+.",
+    "Gewichtet jeden Kurs nach seinen Credits, wie es Schulen tun.",
+    "Zeigt, welches Ergebnis Sie in der Abschlussprüfung für ein Ziel brauchen.",
+    "Nichts, was Sie eingeben, wird gespeichert oder irgendwohin gesendet."
+  ],
+  "examples": [
+    "Ein A in einem Kurs mit 3 Credits und ein B in einem weiteren Kurs mit 3 Credits ergeben einen GPA von 3,50.",
+    "Bei einer Note von 82 %, einer Prüfung mit 30 % Gewicht und einem Ziel von 85 % brauchen Sie 92 % in der Prüfung.",
+    "Ein GPA von 3,0 über 30 Credits plus ein A in einem Kurs mit 3 Credits ergibt 3,09."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird der GPA berechnet?",
+      "a": "Jede Note wird in Punkte umgerechnet (A = 4,0, B = 3,0 usw.). Die Punkte jedes Kurses werden mit seinen Credits multipliziert, addiert und durch die Gesamtzahl der Credits geteilt."
+    },
+    {
+      "q": "Welche Notenskala wird verwendet?",
+      "a": "Die gängige US-Skala bis 4,0: A+ und A = 4,0, A- = 3,7, B+ = 3,3, B = 3,0, B- = 2,7, C+ = 2,3, C = 2,0, C- = 1,7, D+ = 1,3, D = 1,0, D- = 0,7 und F = 0. Manche Schulen weichen ab, prüfen Sie also Ihre."
+    },
+    {
+      "q": "Berechnet es einen gewichteten GPA für Honors- oder AP-Kurse?",
+      "a": "Nein. Es nutzt die ungewichtete Standardskala. Manche Schulen vergeben für Honors- oder AP-Kurse einen Extrapunkt."
+    },
+    {
+      "q": "Wie funktioniert der Rechner für die Abschlussprüfung?",
+      "a": "Er löst nach dem Prüfungsergebnis auf, das Ihre Gesamtnote auf Ihr Ziel bringt, abhängig vom Gewicht der Prüfung. Die Formel lautet (Ziel minus aktuelle Note mal Restanteil) geteilt durch den Anteil der Prüfung."
+    },
+    {
+      "q": "Was, wenn die Antwort über 100 % liegt?",
+      "a": "Dann ist das Ziel mit dieser Prüfung allein nicht erreichbar, es sei denn, Ihre Lehrkraft bietet Zusatzpunkte an."
+    }
+  ]
+}

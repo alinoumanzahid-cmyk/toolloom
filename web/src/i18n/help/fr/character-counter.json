@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Saisissez ou collez votre texte dans la zone.",
+    "Lisez le nombre de caractères : avec espaces, sans espaces, lettres, chiffres et plus encore.",
+    "Choisissez une limite, par exemple 280 pour un post court ou 160 pour une meta description.",
+    "Le compteur indique combien de caractères il vous reste, ou de combien vous dépassez."
+  ],
+  "benefits": [
+    "Compteurs en direct pour les caractères avec et sans espaces, les lettres, les chiffres, les espaces, la ponctuation et les lignes.",
+    "Limites prêtes à l'emploi pour les posts, les SMS, les titres et descriptions de moteurs de recherche, ou définissez la vôtre.",
+    "Compte les emoji et les lettres accentuées comme un seul caractère, comme le font la plupart des plateformes.",
+    "Privé et instantané : votre texte ne quitte jamais votre navigateur."
+  ],
+  "examples": [
+    "La phrase Hello, world! compte 13 caractères, 12 sans l'espace, dont 2 de ponctuation.",
+    "Un post de 281 caractères dépasse de 1 une limite de 280 caractères."
+  ],
+  "faq": [
+    {
+      "q": "Les espaces comptent-ils comme des caractères ?",
+      "a": "Oui, les espaces sont des caractères. Le compteur affiche le total avec espaces et le total sans, pour que vous utilisiez celui dont votre plateforme a besoin."
+    },
+    {
+      "q": "Comment sont comptés les emoji ?",
+      "a": "Chaque emoji compte pour un caractère ici. Certaines plateformes en comptent certains pour deux, gardez donc une petite marge si vous êtes proche d'une limite."
+    },
+    {
+      "q": "Quelle longueur choisir pour une meta description ?",
+      "a": "Les moteurs de recherche affichent en général environ 150 à 160 caractères, et les descriptions plus longues sont coupées. Un titre d'environ 50 à 60 caractères s'affiche en entier."
+    },
+    {
+      "q": "Quelle est la limite d'un SMS ?",
+      "a": "Un seul SMS contient 160 caractères avec l'alphabet de base. Les messages plus longs sont découpés, et ceux qui contiennent des emoji ou certaines lettres non latines ont une limite plus courte."
+    },
+    {
+      "q": "En quoi est-ce différent du compteur de mots ?",
+      "a": "Le compteur de mots se concentre sur les mots, les phrases et le temps de lecture. Cet outil se concentre sur le nombre exact de caractères et les limites."
+    },
+    {
+      "q": "Mon texte est-il enregistré ou envoyé quelque part ?",
+      "a": "Non. Tout se passe dans votre navigateur."
+    }
+  ]
+}

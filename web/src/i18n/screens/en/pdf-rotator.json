@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "ariaLabel": "PDF rotator",
+    "error.rotateFailed": "The PDF could not be rotated.",
+    "error.typePages": "Type the pages, for example 1, 3-5, 8.",
+    "error.emptyItem": "There is an empty item. Remove the extra comma.",
+    "error.notRange": "\"{item}\" is not a page or a range. Use numbers like 3 or 3-5.",
+    "error.outOfRange": "Pages must be between 1 and {max}.",
+    "error.backwards": "\"{item}\" goes backwards. Write it as {b}-{a}.",
+    "result.rotated.one": "Rotated {n} page.",
+    "result.rotated.other": "Rotated {n} pages.",
+    "pages.one": "{n} page",
+    "pages.other": "{n} pages",
+    "howToTurn": "How to turn",
+    "turn.right": "Turn right 90° (clockwise)",
+    "turn.left": "Turn left 90° (anticlockwise)",
+    "turn.flip": "Turn 180° (upside down)",
+    "pages": "Pages",
+    "pagesHint": "leave empty for all, or type for example 1, 3-5",
+    "plan.all": "All {n} pages will be turned {direction}.",
+    "plan.some": "{pages}: {list} will be turned {direction}.",
+    "dir.flip": "180°",
+    "dir.right": "90° right",
+    "dir.left": "90° left",
+    "rotating": "Rotating…",
+    "rotate": "Rotate and download",
+    "chooseAnother": "Choose another PDF"
+  }
+}

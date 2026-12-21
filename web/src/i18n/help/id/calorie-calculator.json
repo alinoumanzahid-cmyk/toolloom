@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih satuan metrik atau AS.",
+    "Masukkan jenis kelamin, usia, berat badan, dan tinggi badan Anda.",
+    "Pilih tingkat aktivitas yang paling sesuai dengan minggu biasa Anda.",
+    "Lihat kalori untuk menjaga berat badan, serta target untuk menurunkan atau menaikkan sekitar 0,5 kg (1 lb) per minggu."
+  ],
+  "benefits": [
+    "Memakai persamaan Mifflin-St Jeor, yang umum dalam praktik gizi.",
+    "Menampilkan kebutuhan saat istirahat (BMR) maupun angka harian lengkapnya.",
+    "Memberi peringatan jika target penurunan berat badan di bawah batas minimum yang umum dianjurkan.",
+    "Data tubuh Anda tetap berada di browser Anda."
+  ],
+  "examples": [
+    "Perempuan 30 tahun, 70 kg dan 170 cm, berolahraga 1 sampai 3 hari seminggu, membakar sekitar 1.996 kalori per hari.",
+    "Makan sekitar 500 kalori lebih sedikit per hari (1.496 di sini) menurunkan berat badan sekitar 0,5 kg per minggu.",
+    "Laki-laki 40 tahun, 80 kg dan 180 cm, dengan sedikit olahraga memiliki laju istirahat 1.730 dan membutuhkan sekitar 2.076 per hari."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana kalkulator ini bekerja?",
+      "a": "Alat ini memperkirakan laju metabolisme basal (BMR) Anda dengan persamaan Mifflin-St Jeor, lalu mengalikannya dengan faktor aktivitas untuk memperkirakan total energi harian Anda."
+    },
+    {
+      "q": "Mengapa turun 0,5 kg per minggu berarti 500 kalori lebih sedikit per hari?",
+      "a": "Satu kilogram lemak tubuh mengandung sekitar 7.700 kalori, jadi defisit sekitar 500 per hari selama seminggu menghasilkan sekitar setengah kilogram. Hasil nyata berbeda-beda pada tiap orang."
+    },
+    {
+      "q": "Apakah aman makan dengan kalori sangat sedikit?",
+      "a": "Di bawah sekitar 1.200 per hari untuk perempuan atau 1.500 untuk laki-laki umumnya tidak dianjurkan tanpa pengawasan medis. Hasilnya diberi tanda jika targetnya serendah itu."
+    },
+    {
+      "q": "Apakah ini nasihat medis?",
+      "a": "Bukan. Ini perkiraan umum. Untuk rencana yang sesuai dengan kesehatan Anda, tanyakan kepada dokter atau ahli gizi terdaftar."
+    }
+  ]
+}

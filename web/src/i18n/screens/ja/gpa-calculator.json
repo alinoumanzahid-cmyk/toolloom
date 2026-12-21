@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "GPA計算",
+    "gpa.courseLabel": "科目{n}",
+    "gpa.courseName": "科目{n}の名前",
+    "gpa.courseGrade": "科目{n}の成績",
+    "gpa.courseRemove": "科目{n}を削除",
+    "gpa.grade": "成績",
+    "gpa.credits": "単位数",
+    "gpa.addCourse": "科目を追加",
+    "gpa.addExisting": "すでにあるGPAに加算する",
+    "gpa.currentGpa": "現在のGPA",
+    "gpa.creditsSoFar": "これまでの単位数",
+    "gpa.resultSem": "これらの科目のGPA",
+    "gpa.resultCredits": "計算に含めた単位数",
+    "gpa.resultOverall": "新しい通算GPA",
+    "gpa.scaleNote": "一般的な米国の4.0スケール（A = 4.0、A- = 3.7、B+ = 3.3 など）を使用しています。学校によってスケールが異なる場合があります。",
+    "final.title": "期末試験の必要点数計算",
+    "final.current": "現在の成績（%）",
+    "final.target": "目標の成績（%）",
+    "final.weight": "期末試験の配点（%）",
+    "final.enterAll": "3つの数値をすべて入力してください。試験の配点は0より大きく100以下にしてください。",
+    "final.outOfReach": "期末試験で{need}が必要です。100%を超えるため、追加点がない限りこの成績は達成できません。",
+    "final.enough": "すでに十分です。期末試験が{zero}でも、目標の成績以上を保てます。",
+    "final.need": "期末試験で{need}が必要です。"
+  }
+}

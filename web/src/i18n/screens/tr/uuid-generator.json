@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "UUID oluşturucu",
+    "uuid.howMany": "Kaç tane (1 ile {max} arası)",
+    "uuid.format": "Biçim",
+    "uuid.upper": "Büyük harf",
+    "uuid.hyphens": "Tireler",
+    "generate": "Oluştur",
+    "uuid.output": "UUID’ler",
+    "pressGenerate": "Oluştur’a basın.",
+    "common.copied": "Kopyalandı",
+    "uuid.copyAll": "Tümünü kopyala"
+  }
+}

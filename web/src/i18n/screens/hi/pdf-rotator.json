@@ -1,0 +1,29 @@
+{
+  "strings": {
+    "ariaLabel": "PDF रोटेटर",
+    "error.rotateFailed": "PDF घुमाई नहीं जा सकी।",
+    "error.typePages": "पेज लिखें, जैसे 1, 3-5, 8।",
+    "error.emptyItem": "एक खाली हिस्सा है। फ़ालतू कॉमा हटाएँ।",
+    "error.notRange": "\"{item}\" कोई पेज या रेंज नहीं है। 3 या 3-5 जैसी संख्याएँ इस्तेमाल करें।",
+    "error.outOfRange": "पेज 1 से {max} के बीच होने चाहिए।",
+    "error.backwards": "\"{item}\" उल्टा है। इसे {b}-{a} लिखें।",
+    "result.rotated.one": "{n} पेज घुमाया गया।",
+    "result.rotated.other": "{n} पेज घुमाए गए।",
+    "pages.one": "{n} पेज",
+    "pages.other": "{n} पेज",
+    "howToTurn": "कैसे घुमाएँ",
+    "turn.right": "दाएँ 90° घुमाएँ (घड़ी की दिशा में)",
+    "turn.left": "बाएँ 90° घुमाएँ (घड़ी की उल्टी दिशा में)",
+    "turn.flip": "180° घुमाएँ (उलटा)",
+    "pages": "पेज",
+    "pagesHint": "सभी के लिए खाली छोड़ें, या जैसे 1, 3-5 लिखें",
+    "plan.all": "सभी {n} पेज {direction} घुमाए जाएँगे।",
+    "plan.some": "{pages}: {list} {direction} घुमाए जाएँगे।",
+    "dir.flip": "180°",
+    "dir.right": "दाएँ 90°",
+    "dir.left": "बाएँ 90°",
+    "rotating": "घुमाया जा रहा है…",
+    "rotate": "घुमाएँ और डाउनलोड करें",
+    "chooseAnother": "दूसरी PDF चुनें"
+  }
+}

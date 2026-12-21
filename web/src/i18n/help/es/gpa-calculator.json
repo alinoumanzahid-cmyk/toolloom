@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Introduce cada materia, elige la nota en letra y escribe los créditos.",
+    "Añade o quita materias con los botones. El promedio se actualiza mientras escribes.",
+    "Para sumar el periodo a tu historial general, abre la sección adicional e introduce tu promedio actual y los créditos hasta ahora.",
+    "Para el examen final, introduce tu nota actual, la nota que quieres y cuánto vale el examen final."
+  ],
+  "benefits": [
+    "Maneja notas con más y menos, como A- y B+.",
+    "Pondera cada materia por sus créditos, como hacen las escuelas.",
+    "Muestra qué puntaje necesitas en el examen final para alcanzar una meta.",
+    "Nada de lo que escribes se guarda ni se envía a ningún sitio."
+  ],
+  "examples": [
+    "Una A en una materia de 3 créditos y una B en otra de 3 créditos dan un promedio de 3,50.",
+    "Con una nota del 82%, un examen final que vale el 30% y una meta del 85%, necesitas un 92% en el final.",
+    "Un promedio de 3,0 con 30 créditos más una A en una materia de 3 créditos pasa a ser 3,09."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula el GPA?",
+      "a": "Cada nota se convierte en puntos (A = 4,0, B = 3,0, etc.). Los puntos de cada materia se multiplican por sus créditos, se suman y se dividen entre el total de créditos."
+    },
+    {
+      "q": "¿Qué escala de notas usa?",
+      "a": "La escala 4.0 habitual de EE. UU.: A+ y A = 4,0, A- = 3,7, B+ = 3,3, B = 3,0, B- = 2,7, C+ = 2,3, C = 2,0, C- = 1,7, D+ = 1,3, D = 1,0, D- = 0,7 y F = 0. Algunas escuelas son distintas, así que revisa la tuya."
+    },
+    {
+      "q": "¿Calcula el promedio ponderado para clases honors o AP?",
+      "a": "No. Usa la escala estándar sin ponderar. Algunas escuelas suman un punto extra por las materias honors o AP."
+    },
+    {
+      "q": "¿Cómo funciona la calculadora de nota final?",
+      "a": "Despeja el puntaje del examen que hace que tu nota general sea igual a tu meta, según cuánto vale el final. La fórmula es (meta menos nota actual por la parte restante) dividido entre el peso del final."
+    },
+    {
+      "q": "¿Y si la respuesta es más de 100%?",
+      "a": "Entonces la meta no se alcanza solo con este examen, a menos que tu profesor ofrezca puntos extra."
+    }
+  ]
+}

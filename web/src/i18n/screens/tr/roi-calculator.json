@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "Yatırılan tutar sıfırdan büyük olmalıdır.",
+    "error.finalNegative": "Son değer negatif olamaz.",
+    "error.yearsNegative": "Yıl sayısı negatif olamaz.",
+    "investment.title": "Yatırımınız",
+    "field.invested": "Yatırılan tutar",
+    "field.finalValue": "Son değer",
+    "field.years": "Elde tutma süresi (yıl)",
+    "field.optional": "isteğe bağlı",
+    "return.title": "Getiriniz",
+    "result.profit": "Net kâr",
+    "result.roi": "ROI (yatırım getirisi)",
+    "result.annual": "Yıllık ortalama",
+    "empty": "Yatırılan tutarı ve son değeri girin."
+  }
+}

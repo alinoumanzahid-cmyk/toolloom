@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Metrik veya ABD birimlerini seçin.",
+    "Cinsiyetinizi, yaşınızı, kilonuzu ve boyunuzu girin.",
+    "Normal bir haftanıza en uygun aktivite düzeyini seçin.",
+    "Kilonuzu korumak için gereken kaloriyi ve haftada yaklaşık 0,5 kg (1 lb) vermek veya almak için hedefleri okuyun."
+  ],
+  "benefits": [
+    "Beslenme uygulamasında yaygın olan Mifflin-St Jeor denklemini kullanır.",
+    "Hem dinlenme ihtiyacınızı (BMR) hem de tam günlük rakamı gösterir.",
+    "Kilo verme hedefi yaygın olarak önerilen asgari değerlerin altına düştüğünde uyarır.",
+    "Vücut bilgileriniz tarayıcınızda kalır."
+  ],
+  "examples": [
+    "Haftada 1 ile 3 gün egzersiz yapan, 70 kg ve 170 cm boyunda 30 yaşındaki bir kadın günde yaklaşık 1.996 kalori yakar.",
+    "Günde yaklaşık 500 kalori daha az yemek (burada 1.496) haftada yaklaşık 0,5 kg kayba yol açar.",
+    "Az egzersiz yapan, 80 kg ve 180 cm boyunda 40 yaşındaki bir erkeğin dinlenme hızı 1.730’dur ve günde yaklaşık 2.076 kaloriye ihtiyaç duyar."
+  ],
+  "faq": [
+    {
+      "q": "Hesaplayıcı nasıl çalışır?",
+      "a": "Bazal metabolizma hızınızı (BMR) Mifflin-St Jeor denklemiyle tahmin eder, ardından toplam günlük enerji kullanımınızı tahmin etmek için bir aktivite çarpanıyla çarpar."
+    },
+    {
+      "q": "Haftada 0,5 kg vermek neden günde 500 kalori daha az demek?",
+      "a": "Bir kilogram vücut yağı yaklaşık 7.700 kalori içerir, bu yüzden bir hafta boyunca günde yaklaşık 500 açık, yaklaşık yarım kilo verir. Gerçek sonuçlar kişiden kişiye değişir."
+    },
+    {
+      "q": "Çok az kalori yemek güvenli mi?",
+      "a": "Tıbbi gözetim olmadan kadınlar için günde yaklaşık 1.200, erkekler için 1.500 kalorinin altına inmek genellikle önerilmez. Hedef bu kadar düşükse sonuçlar işaretlenir."
+    },
+    {
+      "q": "Bu tıbbi tavsiye mi?",
+      "a": "Hayır. Genel bir tahmindir. Sağlığınıza uygun bir plan için bir doktora veya diyetisyene danışın."
+    }
+  ]
+}

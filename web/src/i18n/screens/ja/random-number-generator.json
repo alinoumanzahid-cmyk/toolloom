@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "乱数生成ツール",
+    "random.smallest": "最小値",
+    "random.largest": "最大値",
+    "random.howMany": "生成する個数",
+    "options": "オプション",
+    "random.noRepeats": "重複なし",
+    "random.error.whole": "最小値と最大値には整数を入力してください。",
+    "random.error.limit": "-1,000,000,000～1,000,000,000の範囲の数値を使ってください。",
+    "random.error.order": "最小値は最大値以下にしてください。",
+    "random.error.count": "個数は1～{max}の間で指定してください。",
+    "random.error.unique": "その範囲には{total}個の異なる数しかないため、重複なしで{count}個を選ぶことはできません。",
+    "random.range": "{min}～{max}の整数を、一度に最大{count}個生成します。",
+    "generate": "生成",
+    "random.output": "数値",
+    "pressGenerate": "「生成」を押してください。",
+    "common.copied": "コピーしました",
+    "random.copyComma": "コピー（カンマ区切り）"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih paragraf, kalimat, atau kata dan jumlahnya.",
+    "Centang Mulai dengan 'Lorem ipsum' untuk pembuka klasik.",
+    "Tekan Teks baru untuk versi yang berbeda.",
+    "Tekan Salin."
+  ],
+  "benefits": [
+    "Paragraf, kalimat, atau kata.",
+    "Kalimat pertama klasik yang opsional.",
+    "Bisa dipakai offline setelah halaman dimuat.",
+    "Pribadi: tidak ada yang dikirim ke mana pun."
+  ],
+  "examples": [
+    "3 paragraf untuk mengisi tata letak halaman.",
+    "20 kata untuk keterangan tombol atau kartu."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu lorem ipsum?",
+      "a": "Teks pengisi bergaya Latin yang dipakai desainer dan penerbit untuk menunjukkan tampilan tata letak sebelum kata-kata sebenarnya siap."
+    },
+    {
+      "q": "Apakah ini bahasa Latin asli?",
+      "a": "Teks ini berdasarkan kutipan Latin klasik yang diacak, jadi tidak memiliki arti sebenarnya."
+    },
+    {
+      "q": "Mengapa Teks baru menghasilkan teks yang berbeda?",
+      "a": "Setiap kali ditekan, alat ini memakai seed acak baru, sehingga kata dan panjang kalimatnya berubah."
+    },
+    {
+      "q": "Berapa banyak yang bisa dibuat sekaligus?",
+      "a": "Hingga 100 paragraf, 500 kalimat, atau 5.000 kata."
+    },
+    {
+      "q": "Apakah ada yang dikirim ke server?",
+      "a": "Tidak. Teks dibuat di browser Anda."
+    }
+  ]
+}

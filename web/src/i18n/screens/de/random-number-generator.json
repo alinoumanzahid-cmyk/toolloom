@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "Zufallszahlengenerator",
+    "random.smallest": "Kleinste Zahl",
+    "random.largest": "Größte Zahl",
+    "random.howMany": "Anzahl",
+    "options": "Optionen",
+    "random.noRepeats": "Ohne Wiederholungen",
+    "random.error.whole": "Geben Sie für die kleinste und die größte Zahl ganze Zahlen ein.",
+    "random.error.limit": "Verwenden Sie Zahlen zwischen -1.000.000.000 und 1.000.000.000.",
+    "random.error.order": "Die kleinste Zahl darf nicht größer als die größte Zahl sein.",
+    "random.error.count": "Fordern Sie zwischen 1 und {max} Zahlen an.",
+    "random.error.unique": "In diesem Bereich gibt es nur {total} verschiedene Zahlen, daher sind {count} verschiedene Zahlen nicht möglich.",
+    "random.range": "Ganze Zahlen von {min} bis {max}, bis zu {count} auf einmal.",
+    "generate": "Erzeugen",
+    "random.output": "Zahlen",
+    "pressGenerate": "Klicken Sie auf Erzeugen.",
+    "common.copied": "Kopiert",
+    "random.copyComma": "Kopieren (durch Komma getrennt)"
+  }
+}

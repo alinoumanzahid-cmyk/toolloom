@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "En küçük ve en büyük sayıyı girin.",
+    "Kaç sayı istediğinizi girin.",
+    "Her sayı yalnızca bir kez çıkabilsin istiyorsanız Tekrarsız kutusunu işaretleyin.",
+    "Üret’e, ardından Kopyala’ya basın."
+  ],
+  "benefits": [
+    "-1.000.000.000 ile 1.000.000.000 arasında herhangi bir aralık.",
+    "Aynı anda 1.000 sayıya kadar.",
+    "Adil çekilişler için tekrarsız seçeneği.",
+    "Yansız: güvenli rastgele sayılar kullanır."
+  ],
+  "examples": [
+    "1 ile 49 arasından 6 farklı sayı seçin.",
+    "1 ile 20 aralığını kullanarak 20 yüzlü bir zar atın."
+  ],
+  "faq": [
+    {
+      "q": "Sayılar gerçekten rastgele mi?",
+      "a": "Çekilişler ve oyunlar için uygun olan tarayıcınızın güvenli rastgele üretecinden gelirler. Sertifikalı bir piyango sistemi değildir."
+    },
+    {
+      "q": "En küçük ve en büyük sayıyı da içerir mi?",
+      "a": "Evet, ikisi de çıkabilir."
+    },
+    {
+      "q": "Tekrarsız ne yapar?",
+      "a": "Her sayı en fazla bir kez çıkar, şapkadan çekiliş gibi. Aralığın içerdiğinden fazla sayı isteyemezsiniz."
+    },
+    {
+      "q": "Adil mi, küçük sayılara kayırma var mı?",
+      "a": "Adil. Bazı sayıları kayıracak değerleri eler, bu yüzden her sayının çıkma olasılığı eşittir."
+    },
+    {
+      "q": "Çevrimdışı çalışır mı?",
+      "a": "Evet, sayfa bir kez yüklendikten sonra."
+    }
+  ]
+}

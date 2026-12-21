@@ -1,0 +1,14 @@
+{
+  "strings": {
+    "uuid.label": "UUID जनरेटर",
+    "uuid.howMany": "कितने (1 से {max})",
+    "uuid.format": "फ़ॉर्मैट",
+    "uuid.upper": "बड़े अक्षर",
+    "uuid.hyphens": "हाइफ़न",
+    "generate": "बनाएँ",
+    "uuid.output": "UUID",
+    "pressGenerate": "“बनाएँ” दबाएँ।",
+    "common.copied": "कॉपी हो गया",
+    "uuid.copyAll": "सभी कॉपी करें"
+  }
+}

@@ -5,6 +5,7 @@ import { dominantColors, hexToRgb, rgbToHex, rgbToHsl, type Rgb } from '@/lib/im
 import { decodeImage } from '@/lib/image/codec';
 import { checkFile } from '@/lib/image/validate';
 import { Dropzone } from './Dropzone';
+import { useScreen } from '@/i18n/Screen';
 
 const MAX_SIDE = 900;
 const fmt = (c: Rgb) => {
@@ -13,6 +14,7 @@ const fmt = (c: Rgb) => {
 };
 
 export function ColorPicker() {
+  const { s } = useScreen();
   const canvas = useRef<HTMLCanvasElement>(null);
   const [loaded, setLoaded] = useState(false);
   const [message, setMessage] = useState('');
@@ -35,7 +37,7 @@ export function ColorPicker() {
       setPicked(null);
       setLoaded(true);
     } catch (e) {
-      setMessage(e instanceof Error ? e.message : 'The image could not be read.');
+      setMessage(e instanceof Error ? e.message : s('error.unreadable'));
     } finally {
       setBusy(false);
     }
@@ -64,8 +66,8 @@ export function ColorPicker() {
     const rect = el.getBoundingClientRect();
     const x = Math.min(el.width - 1, Math.max(0, Math.floor(((clientX - rect.left) / rect.width) * el.width)));
     const y = Math.min(el.height - 1, Math.max(0, Math.floor(((clientY - rect.top) / rect.height) * el.height)));
-    const p = ctx.getImageData(x, y, 1, 1).data;
-    setPicked({ r: p[0], g: p[1], b: p[2] });
+    const px = ctx.getImageData(x, y, 1, 1).data;
+    setPicked({ r: px[0], g: px[1], b: px[2] });
   };
 
   const copy = async (value: string) => {
@@ -74,7 +76,7 @@ export function ColorPicker() {
       setCopied(value);
       setTimeout(() => setCopied(''), 2000);
     } catch {
-      setMessage('Your browser blocked copying. Select the text and copy it by hand.');
+      setMessage(s('error.copyBlocked'));
     }
   };
 
@@ -82,17 +84,17 @@ export function ColorPicker() {
   const f = picked ? fmt(picked) : null;
 
   return (
-    <section className="tool-box" aria-label="Image color picker">
-      {!loaded && <Dropzone onFiles={onFiles} loading={busy} text={{ title: 'Drag and drop an image here', button: 'Choose an image', multiple: false, label: 'Choose an image' }} />}
+    <section className="tool-box" aria-label={s('sectionLabel')}>
+      {!loaded && <Dropzone onFiles={onFiles} loading={busy} text={{ title: s('dropTitle'), button: s('dropButton'), multiple: false, label: s('dropLabel') }} />}
       {message && <p className="error" role="alert">{message}</p>}
       {loaded && (
         <>
-          <p className="muted note">Click or tap anywhere on the image to pick a colour.</p>
+          <p className="muted note">{s('note')}</p>
           <canvas
             ref={canvas}
             className="crop-canvas picker-canvas"
             role="img"
-            aria-label="Your image. Click to pick a colour."
+            aria-label={s('canvasLabel')}
             data-testid="picker-canvas"
             style={{ cursor: 'crosshair' }}
             onClick={(e) => pick(e.clientX, e.clientY)}
@@ -104,7 +106,7 @@ export function ColorPicker() {
                 {(['hex', 'rgb', 'hsl'] as const).map((k) => (
                   <div key={k}>
                     <dt>{k.toUpperCase()}</dt>
-                    <dd><code data-testid={`picked-${k}`}>{f[k]}</code> <button type="button" className="btn btn-quiet" onClick={() => copy(f[k])}>{copied === f[k] ? 'Copied' : `Copy ${k.toUpperCase()}`}</button></dd>
+                    <dd><code data-testid={`picked-${k}`}>{f[k]}</code> <button type="button" className="btn btn-quiet" onClick={() => copy(f[k])}>{copied === f[k] ? s('common.copied') : s('copyFormat', { format: k.toUpperCase() })}</button></dd>
                   </div>
                 ))}
               </dl>
@@ -112,13 +114,13 @@ export function ColorPicker() {
           )}
           {palette.length > 0 && (
             <>
-              <h2 className="picker-h">Main colours in this image</h2>
+              <h2 className="picker-h">{s('mainColours')}</h2>
               <ul className="palette" data-testid="palette">
                 {palette.map((c) => {
                   const hex = rgbToHex(c);
                   return (
                     <li key={hex}>
-                      <button type="button" className="palette-chip" onClick={() => setPicked(hexToRgb(hex))} aria-label={`Use ${hex}`}>
+                      <button type="button" className="palette-chip" onClick={() => setPicked(hexToRgb(hex))} aria-label={s('useColour', { hex })}>
                         <span className="swatch" style={{ background: hex }} aria-hidden="true" />
                         <code>{hex}</code>
                       </button>
@@ -128,7 +130,7 @@ export function ColorPicker() {
               </ul>
             </>
           )}
-          <div className="actions"><button type="button" className="btn" onClick={reset}>Choose another image</button></div>
+          <div className="actions"><button type="button" className="btn" onClick={reset}>{s('chooseAnother')}</button></div>
         </>
       )}
     </section>

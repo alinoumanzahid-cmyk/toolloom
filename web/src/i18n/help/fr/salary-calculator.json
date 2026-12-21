@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez votre rémunération et choisissez si elle est par heure, jour, semaine, quinzaine, mois ou an.",
+    "Ajustez vos heures par semaine, vos jours par semaine et vos semaines par an si elles diffèrent de 40, 5 et 52.",
+    "Lisez votre rémunération pour chaque période.",
+    "Pour le salaire net, saisissez votre rémunération annuelle, un taux d'imposition et les autres retenues éventuelles."
+  ],
+  "benefits": [
+    "Convertit en une fois entre rémunération horaire, quotidienne, hebdomadaire, par quinzaine, mensuelle et annuelle.",
+    "Vous choisissez les heures de travail, donc le temps partiel et les horaires atypiques sont couverts.",
+    "L'estimation du net utilise le taux d'imposition que vous saisissez, elle fonctionne donc dans n'importe quel pays.",
+    "Privé : votre rémunération n'est jamais envoyée en ligne."
+  ],
+  "examples": [
+    "25 par heure pour 40 heures par semaine sur 52 semaines font 52 000 par an, soit 4 333,33 par mois.",
+    "60 000 par an avec 20 % d'impôt et 5 % d'autres retenues laissent environ 45 000 par an."
+  ],
+  "faq": [
+    {
+      "q": "Calcule-t-il mon impôt exact ?",
+      "a": "Non. L'impôt réel dépend de votre pays, de vos abattements et de vos tranches, et change chaque année. Cet outil applique un taux unique que vous saisissez, le chiffre du net est donc une estimation."
+    },
+    {
+      "q": "Comment passer d'un taux horaire à un salaire annuel ?",
+      "a": "Rémunération horaire fois heures par semaine fois semaines par an. Les valeurs par défaut sont 40 heures et 52 semaines, et vous pouvez les modifier."
+    },
+    {
+      "q": "Comment prendre en compte les congés payés ?",
+      "a": "La paie des congés fait normalement partie des 52 semaines, laissez donc 52. Si vous n'êtes payé que pour les semaines travaillées, diminuez les semaines par an."
+    },
+    {
+      "q": "Que dois-je saisir comme autres retenues ?",
+      "a": "Retraite, assurance santé, sécurité sociale et cotisations syndicales. Saisissez un pourcentage de votre rémunération, un montant annuel fixe, ou les deux."
+    },
+    {
+      "q": "Quelle devise utilise-t-il ?",
+      "a": "N'importe laquelle. L'outil ne fait aucune conversion de devise, donc les résultats sont dans la devise que vous avez saisie."
+    }
+  ]
+}

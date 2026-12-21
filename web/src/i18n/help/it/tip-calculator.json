@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Inserisci l'importo del conto.",
+    "Scegli la mancia con i pulsanti rapidi (10%, 15%, 18%, 20%, 25%) oppure scrivi la tua percentuale.",
+    "Inserisci in quante persone dividete il conto.",
+    "Leggi la mancia, il totale e quanto paga ognuno. Spunta la casella per arrotondare per eccesso la quota di ciascuno a un importo intero."
+  ],
+  "benefits": [
+    "Divide il conto e la mancia in un solo passaggio.",
+    "Pulsanti rapidi per le percentuali di mancia più comuni.",
+    "Arrotondamento facoltativo, così ognuno paga una cifra tonda.",
+    "Funziona con qualsiasi valuta e non invia mai i tuoi numeri da nessuna parte."
+  ],
+  "examples": [
+    "Un conto di 85 con una mancia del 18% dà una mancia di 15,30 e un totale di 100,30.",
+    "Un conto di 120 con una mancia del 20% diviso tra 4 persone fa 36 a testa.",
+    "Un conto di 47,50 con una mancia del 15%, arrotondato per eccesso, fa 55 da pagare."
+  ],
+  "faq": [
+    {
+      "q": "Quanta mancia devo lasciare?",
+      "a": "Dipende dal paese. Negli Stati Uniti nei ristoranti è normale dal 15% al 20%, nel Regno Unito è comune dal 10% al 12,5%, e in molti altri paesi la mancia è piccola o facoltativa. Informati sull'usanza locale."
+    },
+    {
+      "q": "Come si calcola una mancia a mano?",
+      "a": "Moltiplica il conto per la percentuale di mancia e dividi per 100. Per il 18% di 85, fai 85 per 18 diviso 100, che dà 15,30."
+    },
+    {
+      "q": "La mancia va calcolata prima o dopo le tasse?",
+      "a": "Molti la calcolano sull'importo prima delle tasse, ma è comune anche calcolarla sul totale. Inserisci l'importo su cui vuoi basare la mancia."
+    },
+    {
+      "q": "Cosa fa l'arrotondamento per eccesso?",
+      "a": "Arrotonda la quota di ciascuno all'importo intero successivo, così la mancia diventa un po' più alta e nessuno ha bisogno del resto."
+    },
+    {
+      "q": "Il calcolatore include il servizio?",
+      "a": "No. Se nel conto è già compreso il servizio, forse non serve lasciare anche la mancia."
+    }
+  ]
+}

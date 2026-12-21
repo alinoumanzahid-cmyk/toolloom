@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "label": "Lorem ipsum oluşturucu",
+    "amount": "Miktar",
+    "type": "Tür",
+    "unit.paragraphs": "Paragraf",
+    "unit.sentences": "Cümle",
+    "unit.words": "Kelime",
+    "options": "Seçenekler",
+    "start": "“Lorem ipsum dolor sit amet” ile başla",
+    "upTo.paragraphs": "En fazla {max} paragraf.",
+    "upTo.sentences": "En fazla {max} cümle.",
+    "upTo.words": "En fazla {max} kelime.",
+    "generated": "Oluşturulan metin",
+    "newText": "Yeni metin"
+  }
+}

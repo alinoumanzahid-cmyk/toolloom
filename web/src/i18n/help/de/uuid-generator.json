@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Wählen Sie, wie viele UUIDs Sie brauchen.",
+    "Wählen Sie Groß- oder Kleinbuchstaben und Bindestriche an oder aus.",
+    "Klicken Sie auf Erzeugen.",
+    "Klicken Sie auf Kopieren, um alle zu kopieren."
+  ],
+  "benefits": [
+    "Bis zu 1.000 auf einmal.",
+    "Groß- oder Kleinbuchstaben, mit oder ohne Bindestriche.",
+    "Erzeugt aus den sicheren Zufallszahlen Ihres Browsers.",
+    "Privat: Nichts wird irgendwohin gesendet."
+  ],
+  "examples": [
+    "Erstellen Sie ID-Werte für Testdaten.",
+    "Erzeugen Sie einen eindeutigen Schlüssel für eine Datenbankzeile oder einen Dateinamen."
+  ],
+  "faq": [
+    {
+      "q": "Was ist eine UUID?",
+      "a": "Eine 128-Bit-Kennung, geschrieben als 32 Hexadezimalziffern, zum Beispiel 3f2b8c1e-5a47-4d0e-9c6b-7e1a2b3c4d5e. UUIDs dienen als eindeutige IDs. GUID ist dasselbe in Microsoft-Software."
+    },
+    {
+      "q": "Können zwei gleich sein?",
+      "a": "Theoretisch ja, praktisch nein. Eine UUID der Version 4 hat 122 Zufallsbits, die Wahrscheinlichkeit einer Wiederholung ist daher astronomisch klein."
+    },
+    {
+      "q": "Ist es sicherer Zufall?",
+      "a": "Es nutzt den kryptografisch sicheren Zufallsgenerator Ihres Browsers, nicht Math.random."
+    },
+    {
+      "q": "Welche Version ist das?",
+      "a": "Version 4, die zufällige Art. Sie enthält keine Zeit- oder Computerinformationen."
+    },
+    {
+      "q": "Werden sie irgendwo gespeichert?",
+      "a": "Nein. Sie existieren nur auf Ihrem Bildschirm, bis Sie sie kopieren."
+    }
+  ]
+}

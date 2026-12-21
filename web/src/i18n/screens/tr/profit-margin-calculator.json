@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "Maliyet ve fiyat negatif olamaz.",
+    "error.costNegative": "Maliyet negatif olamaz.",
+    "error.marginRange": "Kâr marjı en az 0 ve %100’ün altında olmalıdır.",
+    "error.markupNegative": "Kâr oranı (markup) negatif olamaz.",
+    "card.profit": "Maliyet ve fiyattan kâr",
+    "card.target": "Hedefe göre fiyat",
+    "cost": "Maliyet",
+    "sellingPrice": "Satış fiyatı",
+    "profit": "Kâr",
+    "profitMargin": "Kâr marjı",
+    "markup": "Maliyet üzerine kâr (markup)",
+    "notDefined": "Tanımsız",
+    "hint.costPrice": "Maliyeti ve satış fiyatını girin.",
+    "hint.costTarget": "Maliyeti ve bir hedef girin.",
+    "targetBasedOn": "Hedef şuna dayanır",
+    "targetMargin": "Hedef kâr marjı (%)",
+    "targetMarkup": "Hedef markup (%)"
+  }
+}

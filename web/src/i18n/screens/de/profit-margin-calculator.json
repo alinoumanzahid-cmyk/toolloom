@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "Kosten und Preis dürfen nicht negativ sein.",
+    "error.costNegative": "Die Kosten dürfen nicht negativ sein.",
+    "error.marginRange": "Die Marge muss mindestens 0 und unter 100 % liegen.",
+    "error.markupNegative": "Der Aufschlag darf nicht negativ sein.",
+    "card.profit": "Gewinn aus Kosten und Preis",
+    "card.target": "Preis für ein Ziel",
+    "cost": "Kosten",
+    "sellingPrice": "Verkaufspreis",
+    "profit": "Gewinn",
+    "profitMargin": "Gewinnmarge",
+    "markup": "Aufschlag",
+    "notDefined": "Nicht definiert",
+    "hint.costPrice": "Geben Sie Kosten und Verkaufspreis ein.",
+    "hint.costTarget": "Geben Sie die Kosten und ein Ziel ein.",
+    "targetBasedOn": "Ziel basiert auf",
+    "targetMargin": "Zielmarge (%)",
+    "targetMarkup": "Zielaufschlag (%)"
+  }
+}

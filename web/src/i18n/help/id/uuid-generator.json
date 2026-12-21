@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Pilih berapa banyak UUID yang Anda butuhkan.",
+    "Pilih huruf besar atau huruf kecil, dan tanda hubung aktif atau tidak.",
+    "Tekan Buat.",
+    "Tekan Salin untuk menyalin semuanya."
+  ],
+  "benefits": [
+    "Hingga 1.000 sekaligus.",
+    "Huruf besar atau kecil, dengan atau tanpa tanda hubung.",
+    "Dibuat dari angka acak aman milik browser Anda.",
+    "Pribadi: tidak ada yang dikirim ke mana pun."
+  ],
+  "examples": [
+    "Buat nilai ID untuk data uji.",
+    "Buat kunci unik untuk baris database atau nama file."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu UUID?",
+      "a": "Label 128 bit yang ditulis sebagai 32 digit heksadesimal, misalnya 3f2b8c1e-5a47-4d0e-9c6b-7e1a2b3c4d5e. UUID dipakai sebagai ID unik. GUID adalah hal yang sama di perangkat lunak Microsoft."
+    },
+    {
+      "q": "Bisakah dua UUID sama?",
+      "a": "Secara teori bisa, dalam praktik tidak. UUID versi 4 memiliki 122 bit acak, sehingga peluang terjadinya duplikat sangat kecil."
+    },
+    {
+      "q": "Apakah acaknya aman?",
+      "a": "Alat ini memakai generator acak aman secara kriptografi milik browser Anda, bukan Math.random."
+    },
+    {
+      "q": "Ini versi yang mana?",
+      "a": "Versi 4, jenis acak. Tidak ada informasi waktu atau komputer di dalamnya."
+    },
+    {
+      "q": "Apakah UUID disimpan di suatu tempat?",
+      "a": "Tidak. UUID hanya ada di layar Anda sampai Anda menyalinnya."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "رینڈم نمبر جنریٹر",
+    "random.smallest": "سب سے چھوٹا",
+    "random.largest": "سب سے بڑا",
+    "random.howMany": "کتنے",
+    "options": "اختیارات",
+    "random.noRepeats": "تکرار نہیں",
+    "random.error.whole": "سب سے چھوٹی اور سب سے بڑی قدر کے لیے پورے اعداد درج کریں۔",
+    "random.error.limit": "-1,000,000,000 اور 1,000,000,000 کے درمیان اعداد استعمال کریں۔",
+    "random.error.order": "سب سے چھوٹی قدر سب سے بڑی قدر سے بڑی نہیں ہونی چاہیے۔",
+    "random.error.count": "1 سے {max} کے درمیان اعداد مانگیں۔",
+    "random.error.unique": "اس رینج میں صرف {total} مختلف اعداد ہیں، اس لیے {count} منفرد اعداد ممکن نہیں۔",
+    "random.range": "{min} سے {max} تک پورے اعداد، ایک وقت میں {count} تک۔",
+    "generate": "بنائیں",
+    "random.output": "اعداد",
+    "pressGenerate": "“بنائیں” دبائیں۔",
+    "common.copied": "کاپی ہو گیا",
+    "random.copyComma": "کاپی کریں (کوما سے الگ)"
+  }
+}

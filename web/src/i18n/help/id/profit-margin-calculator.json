@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Untuk memeriksa harga, masukkan modal dan harga jual.",
+    "Lihat laba, margin laba, dan markup.",
+    "Untuk menentukan harga, masukkan modal lalu pilih target margin atau target markup.",
+    "Lihat harga jual yang Anda butuhkan dan laba yang dihasilkannya."
+  ],
+  "benefits": [
+    "Menampilkan margin dan markup berdampingan, sehingga Anda tidak akan tertukar.",
+    "Bekerja dua arah: dari harga ke laba, atau dari target margin atau markup ke harga.",
+    "Bisa dipakai dengan mata uang apa pun, dengan pesan yang jelas saat angka tidak mungkin.",
+    "Pribadi dan instan: apa yang Anda ketik tidak keluar dari browser Anda."
+  ],
+  "examples": [
+    "Modal 60 dan harga 100 menghasilkan laba 40, margin 40%, dan markup 66,67%.",
+    "Untuk mendapat margin 40% dari modal 60, jual seharga 100. Markup 40% hanya akan menjadi 84."
+  ],
+  "faq": [
+    {
+      "q": "Apa bedanya margin dan markup?",
+      "a": "Margin adalah laba sebagai persentase dari harga jual. Markup adalah laba sebagai persentase dari modal. Untuk penjualan yang sama, markup selalu angka yang lebih besar, kecuali labanya nol."
+    },
+    {
+      "q": "Bagaimana cara menghitung margin laba?",
+      "a": "Kurangi harga dengan modal, bagi dengan harga, lalu kalikan 100. Untuk harga 100 dan modal 60, marginnya (100 - 60) / 100 = 40%."
+    },
+    {
+      "q": "Bagaimana menemukan harga untuk target margin?",
+      "a": "Bagi modal dengan 1 dikurangi margin dalam bentuk desimal. Dengan modal 60 dan margin 40%, harganya 60 / 0,6 = 100."
+    },
+    {
+      "q": "Mengapa margin tidak bisa 100% atau lebih?",
+      "a": "Margin 100% berarti modalnya nol, sehingga harganya tidak terbatas. Margin harus di bawah 100%."
+    },
+    {
+      "q": "Apakah ini sudah termasuk pajak, ongkos kirim, atau biaya?",
+      "a": "Tidak. Tambahkan semuanya ke modal terlebih dahulu jika ingin diperhitungkan, agar hasilnya menunjukkan laba sebenarnya."
+    },
+    {
+      "q": "Apakah data saya disimpan?",
+      "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ]
+}

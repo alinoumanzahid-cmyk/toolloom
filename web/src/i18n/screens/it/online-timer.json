@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "Timer online",
+    "hours": "Ore",
+    "minutes": "Minuti",
+    "seconds": "Secondi",
+    "aria.quickTimes": "Tempi rapidi",
+    "preset.1min": "1 min",
+    "preset.5min": "5 min",
+    "preset.10min": "10 min",
+    "preset.25min": "25 min",
+    "preset.1hour": "1 ora",
+    "error.empty": "Inserisci un tempo maggiore di zero, fino a 99 ore.",
+    "done": "Tempo scaduto!",
+    "start": "Avvia",
+    "pause": "Pausa",
+    "resume": "Riprendi",
+    "setNew": "Imposta un nuovo tempo",
+    "note": "Tieni aperta questa scheda. Quando il tempo scade riproduce un breve segnale acustico, quindi attiva l'audio. I browser possono rallentare una scheda in background, ma il timer termina comunque in orario."
+  }
+}

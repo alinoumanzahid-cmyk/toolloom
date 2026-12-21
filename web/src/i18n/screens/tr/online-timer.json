@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "aria.timer": "Online zamanlayıcı",
+    "hours": "Saat",
+    "minutes": "Dakika",
+    "seconds": "Saniye",
+    "aria.quickTimes": "Hızlı süreler",
+    "preset.1min": "1 dk",
+    "preset.5min": "5 dk",
+    "preset.10min": "10 dk",
+    "preset.25min": "25 dk",
+    "preset.1hour": "1 saat",
+    "error.empty": "Sıfırdan büyük, en fazla 99 saatlik bir süre girin.",
+    "done": "Süre doldu!",
+    "start": "Başlat",
+    "pause": "Duraklat",
+    "resume": "Devam et",
+    "setNew": "Yeni süre ayarla",
+    "note": "Bu sekmeyi açık tutun. Süre dolunca kısa bir bip sesi çalar, bu yüzden sesinizi açın. Tarayıcılar arka plandaki sekmeyi yavaşlatabilir, ama zamanlayıcı yine de zamanında biter."
+  }
+}

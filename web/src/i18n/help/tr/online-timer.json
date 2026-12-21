@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Saat, dakika ve saniyeyi yazın veya 5 dk ya da 25 dk gibi bir hızlı süreye basın.",
+    "Başlat’a basın. Süre geriye sayar ve tarayıcı sekmesi başlığında da görünür.",
+    "Kesintiye uğrarsanız Duraklat ve Devam et’i kullanın, durdurmak için Sıfırla’yı.",
+    "Sıfıra ulaştığında kısa bir bip sesi duyar ve Süre doldu mesajını görürsünüz."
+  ],
+  "benefits": [
+    "Odaklanma oturumları için 25 dakika dahil, yaygın süreler için hızlı hazır ayarlar.",
+    "Başka bir sekmede çalışabilmeniz için kalan süreyi sekme başlığında gösterir.",
+    "Vuruşları saymak yerine saati kullandığı için doğru kalır.",
+    "Ücretsiz, kayıt gerektirmez ve yüklenecek uygulama yoktur."
+  ],
+  "examples": [
+    "Yumurta haşlamak için 5 dakikalık bir zamanlayıcı 05:00’dan 00:00’a kadar sayar.",
+    "25 dakikalık bir zamanlayıcı bir odaklanma oturumuna uygundur, ardından 5 dakikalık bir mola gelir.",
+    "1 saat 30 dakika 01:30:00 olarak görünür ve saniye saniye geriye sayar."
+  ],
+  "faq": [
+    {
+      "q": "Sekme değiştirirsem zamanlayıcı yine çalışır mı?",
+      "a": "Evet. Zamanı saate göre ölçer, bu yüzden sekme arka planda olsa bile zamanında biter. Tarayıcılar gizli bir sekmede bip sesini biraz geciktirebilir; sekme başlığı güncellenmeye devam eder."
+    },
+    {
+      "q": "Alarmı duyar mıyım?",
+      "a": "Süre dolunca kısa bir bip sesi çalar, bu yüzden cihazınızın sesini açın. Bazı tarayıcılar sayfayla önceden etkileşim kurmanızı ister; Başlat’a basmak bunu sağlar."
+    },
+    {
+      "q": "Ayarlayabileceğim en uzun süre nedir?",
+      "a": "99 saate kadar."
+    },
+    {
+      "q": "Sekmeyi kapatırsam çalışmaya devam eder mi?",
+      "a": "Hayır. Süre dolana kadar sekmeyi açık tutun."
+    }
+  ]
+}

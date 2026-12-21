@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Tempel JSON Anda ke dalam kotak.",
+    "Pilih 2 spasi, 4 spasi, tab, atau Minify.",
+    "Centang Urutkan key A sampai Z jika Anda ingin key-nya berurutan.",
+    "Tekan Salin."
+  ],
+  "benefits": [
+    "Indentasi yang mudah dibaca atau versi minify satu baris.",
+    "Angka besar tetap mempertahankan setiap digit.",
+    "Pesan kesalahan menunjukkan baris dan kolom.",
+    "Pribadi: data Anda tidak pernah keluar dari browser Anda."
+  ],
+  "examples": [
+    "Ubah respons API satu baris menjadi JSON berindentasi yang mudah dibaca.",
+    "Minify file konfigurasi sebelum menempelkannya ke sebuah permintaan."
+  ],
+  "faq": [
+    {
+      "q": "Apakah angka saya diubah?",
+      "a": "Tidak. Angka dan string disalin persis seperti yang Anda ketik, jadi ID panjang seperti 12345678901234567890 tidak dibulatkan, seperti yang dilakukan banyak formatter."
+    },
+    {
+      "q": "Apa fungsi Urutkan key?",
+      "a": "Alat ini menyusun key setiap objek dalam urutan A sampai Z. Urutan array tetap sama."
+    },
+    {
+      "q": "Bagaimana jika JSON saya tidak valid?",
+      "a": "Anda akan melihat pesan dengan baris dan kolomnya. Penyebab umum adalah koma di akhir, tanda kutip tunggal, atau tanda kutip yang hilang."
+    },
+    {
+      "q": "Apakah komentar atau koma di akhir diterima?",
+      "a": "Tidak. Alat ini mengikuti standar JSON dengan ketat, yang tidak mengizinkannya."
+    },
+    {
+      "q": "Apakah data saya diunggah?",
+      "a": "Tidak. Semuanya berjalan di browser Anda."
+    }
+  ]
+}

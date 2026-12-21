@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "Jumlah investasi harus di atas nol.",
+    "error.finalNegative": "Nilai akhir tidak boleh negatif.",
+    "error.yearsNegative": "Jumlah tahun tidak boleh negatif.",
+    "investment.title": "Investasi Anda",
+    "field.invested": "Jumlah investasi",
+    "field.finalValue": "Nilai akhir",
+    "field.years": "Lama dimiliki (tahun)",
+    "field.optional": "opsional",
+    "return.title": "Imbal hasil Anda",
+    "result.profit": "Laba bersih",
+    "result.roi": "ROI",
+    "result.annual": "Rata-rata per tahun",
+    "empty": "Masukkan jumlah investasi dan nilai akhir."
+  }
+}

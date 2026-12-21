@@ -1,0 +1,27 @@
+{
+  "strings": {
+    "gpa.title": "Kalkulator IPK",
+    "gpa.courseLabel": "Mata kuliah {n}",
+    "gpa.courseName": "Nama mata kuliah {n}",
+    "gpa.courseGrade": "Nilai mata kuliah {n}",
+    "gpa.courseRemove": "Hapus mata kuliah {n}",
+    "gpa.grade": "Nilai",
+    "gpa.credits": "SKS",
+    "gpa.addCourse": "Tambah mata kuliah",
+    "gpa.addExisting": "Tambahkan ke IPK yang sudah Anda punya",
+    "gpa.currentGpa": "IPK saat ini",
+    "gpa.creditsSoFar": "SKS sejauh ini",
+    "gpa.resultSem": "IPK untuk mata kuliah ini",
+    "gpa.resultCredits": "SKS yang dihitung",
+    "gpa.resultOverall": "IPK keseluruhan yang baru",
+    "gpa.scaleNote": "Memakai skala 4,0 umum di AS (A = 4,0, A- = 3,7, B+ = 3,3, dan seterusnya). Sekolah atau kampus Anda mungkin memakai skala yang berbeda.",
+    "final.title": "Kalkulator nilai ujian akhir",
+    "final.current": "Nilai saat ini (%)",
+    "final.target": "Nilai yang diinginkan (%)",
+    "final.weight": "Bobot ujian akhir (%)",
+    "final.enterAll": "Masukkan ketiga angka. Bobot ujian harus di atas 0 dan paling banyak 100.",
+    "final.outOfReach": "Anda memerlukan {need} pada ujian akhir. Itu di atas 100%, jadi nilai ini tidak terjangkau kecuali ada nilai tambahan.",
+    "final.enough": "Nilai Anda sudah cukup. Bahkan dengan {zero} pada ujian akhir, Anda tetap mencapai target atau lebih.",
+    "final.need": "Anda memerlukan {need} pada ujian akhir."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "strings": {
+    "ariaLabel": "Pengonversi PDF ke JPG",
+    "pages.other": "{n} halaman",
+    "resolution": "Resolusi",
+    "dpi": "{d} DPI",
+    "dpi.screen": "{d} DPI (layar)",
+    "dpi.default": "{d} DPI (cocok untuk kebanyakan keperluan)",
+    "dpi.print": "{d} DPI (cetak)",
+    "quality": "Kualitas JPG:",
+    "qualityAria": "Kualitas JPG",
+    "pagesLabel": "Halaman",
+    "pagesHint": "kosongkan untuk semua, atau isi 1, 3-5",
+    "error.tooManyPages": "Pilih maksimal {max} halaman sekaligus.",
+    "error.noPages": "{name}: PDF ini tidak memiliki halaman.",
+    "error.noSurface": "Browser Anda tidak dapat membuat area gambar.",
+    "error.pageNotSaved": "Halaman {n} tidak dapat disimpan. Coba resolusi yang lebih rendah.",
+    "error.convertFailed": "PDF tidak dapat dikonversi.",
+    "progress": "Mengonversi halaman {n} ({i} dari {total})…",
+    "plan.all.other": "Semua {n} halaman akan dikonversi.",
+    "plan.other": "{n} halaman akan dikonversi.",
+    "converting": "Mengonversi…",
+    "convert": "Konversi ke JPG",
+    "chooseAnother": "Pilih PDF lain",
+    "downloadAll": "Unduh semua {count} gambar (ZIP)",
+    "downloadImage": "Unduh gambar",
+    "result.page": "Halaman {n}",
+    "result.reduced": "(diperkecil agar muat di memori)",
+    "downloadPage": "Unduh halaman {n}"
+  }
+}

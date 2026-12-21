@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Geben Sie den Rechnungsbetrag ein.",
+    "Wählen Sie das Trinkgeld mit den Schnellschaltflächen (10 %, 15 %, 18 %, 20 %, 25 %) oder geben Sie einen eigenen Prozentsatz ein.",
+    "Geben Sie ein, wie viele Personen sich die Rechnung teilen.",
+    "Lesen Sie Trinkgeld, Gesamtbetrag und den Anteil pro Person ab. Setzen Sie den Haken, um jeden Anteil auf einen glatten Betrag aufzurunden."
+  ],
+  "benefits": [
+    "Teilt Rechnung und Trinkgeld in einem Schritt.",
+    "Schnellschaltflächen für die üblichen Trinkgeld-Prozentsätze.",
+    "Optionales Aufrunden, damit alle einen glatten Betrag zahlen.",
+    "Funktioniert in jeder Währung und sendet Ihre Zahlen nirgendwohin."
+  ],
+  "examples": [
+    "Eine Rechnung über 85 mit 18 % Trinkgeld ergibt 15,30 Trinkgeld und 100,30 insgesamt.",
+    "Eine Rechnung über 120 mit 20 % Trinkgeld, geteilt durch 4 Personen, ergibt 36 pro Person.",
+    "Eine Rechnung über 47,50 mit 15 % Trinkgeld, aufgerundet, ergibt 55 zu zahlen."
+  ],
+  "faq": [
+    {
+      "q": "Wie viel Trinkgeld ist angemessen?",
+      "a": "Das hängt vom Land ab. In den USA sind in Restaurants 15 % bis 20 % üblich, in Großbritannien 10 % bis 12,5 %, und in vielen anderen Ländern ist Trinkgeld klein oder freiwillig. Erkundigen Sie sich nach den örtlichen Gepflogenheiten."
+    },
+    {
+      "q": "Wie berechne ich Trinkgeld von Hand?",
+      "a": "Multiplizieren Sie die Rechnung mit dem Prozentsatz und teilen Sie durch 100. Für 18 % von 85 ist das 85 mal 18 geteilt durch 100, also 15,30."
+    },
+    {
+      "q": "Gebe ich Trinkgeld auf den Betrag vor oder nach Steuern?",
+      "a": "Viele geben Trinkgeld auf den Betrag vor Steuern, es ist aber auch üblich, vom Gesamtbetrag auszugehen. Geben Sie den Betrag ein, auf dem das Trinkgeld basieren soll."
+    },
+    {
+      "q": "Was bewirkt das Aufrunden?",
+      "a": "Es rundet den Anteil jeder Person auf den nächsten glatten Betrag auf, sodass das Trinkgeld etwas größer wird und niemand Wechselgeld braucht."
+    },
+    {
+      "q": "Ist eine Servicegebühr enthalten?",
+      "a": "Nein. Steht bereits eine Servicegebühr auf der Rechnung, müssen Sie womöglich kein zusätzliches Trinkgeld geben."
+    }
+  ]
+}

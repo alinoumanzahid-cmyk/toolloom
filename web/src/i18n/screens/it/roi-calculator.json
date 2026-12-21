@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "L'importo investito deve essere maggiore di zero.",
+    "error.finalNegative": "Il valore finale non può essere negativo.",
+    "error.yearsNegative": "Il numero di anni non può essere negativo.",
+    "investment.title": "Il tuo investimento",
+    "field.invested": "Importo investito",
+    "field.finalValue": "Valore finale",
+    "field.years": "Anni di detenzione",
+    "field.optional": "facoltativo",
+    "return.title": "Il tuo rendimento",
+    "result.profit": "Profitto netto",
+    "result.roi": "ROI",
+    "result.annual": "Media annua",
+    "empty": "Inserisci l'importo investito e il valore finale."
+  }
+}

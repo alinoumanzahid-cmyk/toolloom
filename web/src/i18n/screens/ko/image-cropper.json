@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "이미지 자르기",
+    "message.onlyFirst": "첫 번째 이미지만 사용됩니다. 한 번에 이미지 하나씩 자르세요.",
+    "message.unreadable": "이미지를 읽을 수 없습니다.",
+    "message.fellBack": "브라우저에서 해당 형식으로 저장할 수 없어 PNG로 저장했습니다.",
+    "message.saveFailed": "자른 이미지를 저장할 수 없습니다.",
+    "preview.aria": "미리보기. 드래그하여 자르기 영역을 옮기세요.",
+    "aspectRatio": "가로세로 비율",
+    "ratio.original": "원본 비율",
+    "ratio.square": "1:1 정사각형",
+    "ratio.wide": "16:9 와이드",
+    "ratio.story": "9:16 스토리",
+    "ratio.portrait": "3:4 세로",
+    "zoom": "확대",
+    "zoomPrefix": "확대: ",
+    "horizontal": "가로 위치",
+    "vertical": "세로 위치",
+    "saveAs": "저장 형식",
+    "format.same": "원본과 동일",
+    "croppedSizePrefix": "자른 크기: ",
+    "saving": "저장 중…",
+    "download": "자른 이미지 다운로드",
+    "chooseAnother": "다른 이미지 선택"
+  }
+}

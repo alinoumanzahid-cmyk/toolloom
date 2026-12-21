@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Añade tu PDF.",
+    "Elige cómo girar: 90° a la derecha, 90° a la izquierda o 180°.",
+    "Deja Páginas vacío para girar todas las páginas, o escribe páginas como 2, 4-6.",
+    "Pulsa Girar y descargar."
+  ],
+  "benefits": [
+    "Arregla las páginas escaneadas que salieron de lado o al revés.",
+    "Gira solo las páginas que lo necesitan y deja el resto como están.",
+    "Las páginas que ya estaban giradas en el archivo se giran desde su posición actual.",
+    "Privado: tu PDF nunca sale de tu dispositivo."
+  ],
+  "examples": [
+    "Gira las páginas 3 y 7 de un escaneo 90° a la derecha y deja las demás como están.",
+    "Gira 90° un PDF completo en horizontal para que se lea derecho."
+  ],
+  "faq": [
+    {
+      "q": "¿Girar cambia la calidad?",
+      "a": "No. El contenido de la página no se toca. Solo cambia el ajuste de rotación de la página, así que el texto y las imágenes quedan tan nítidos como antes."
+    },
+    {
+      "q": "¿Puedo girar solo algunas páginas?",
+      "a": "Sí. Escribe los números de página, por ejemplo 1, 3-5, y solo se giran esas."
+    },
+    {
+      "q": "¿Qué pasa si giro una página dos veces?",
+      "a": "Vuelve a usar la herramienta con el archivo nuevo. Cada vez se gira desde la posición actual."
+    },
+    {
+      "q": "¿Puedo girar 45 grados?",
+      "a": "No. Las páginas de un PDF solo se pueden girar en pasos de 90 grados."
+    },
+    {
+      "q": "¿Se sube mi PDF?",
+      "a": "No. Se modifica en tu navegador y nunca se envía a un servidor."
+    },
+    {
+      "q": "¿Y los PDF protegidos con contraseña?",
+      "a": "No se pueden modificar aquí. Primero quita la contraseña en el programa con el que los protegiste."
+    }
+  ]
+}

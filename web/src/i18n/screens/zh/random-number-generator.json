@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "random.label": "随机数生成器",
+    "random.smallest": "最小值",
+    "random.largest": "最大值",
+    "random.howMany": "数量",
+    "options": "选项",
+    "random.noRepeats": "不重复",
+    "random.error.whole": "最小值和最大值请输入整数。",
+    "random.error.limit": "请使用 -1,000,000,000 到 1,000,000,000 之间的数字。",
+    "random.error.order": "最小值不能大于最大值。",
+    "random.error.count": "数量请填 1 到 {max} 个。",
+    "random.error.unique": "该范围内只有 {total} 个不同的数字，无法生成 {count} 个不重复的数字。",
+    "random.range": "从 {min} 到 {max} 的整数，一次最多 {count} 个。",
+    "generate": "生成",
+    "random.output": "数字",
+    "pressGenerate": "请点击“生成”。",
+    "common.copied": "已复制",
+    "random.copyComma": "复制（逗号分隔）"
+  }
+}

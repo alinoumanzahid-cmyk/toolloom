@@ -1,0 +1,3 @@
+{"strings":{
+"error.amountPositive":"O valor investido deve ser maior que zero.","error.finalNegative":"O valor final não pode ser negativo.","error.yearsNegative":"O número de anos não pode ser negativo.",
+"investment.title":"Seu investimento","field.invested":"Valor investido","field.finalValue":"Valor final","field.years":"Anos de aplicação","field.optional":"opcional","return.title":"Seu retorno","result.profit":"Lucro líquido","result.roi":"ROI","result.annual":"Média por ano","empty":"Digite o valor investido e o valor final."}}

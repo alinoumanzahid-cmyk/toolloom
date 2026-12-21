@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Elige Añadir GST o Quitar GST.",
+    "Introduce el precio y la tasa de GST.",
+    "Marca la opción de dividir si necesitas CGST y SGST.",
+    "Lee el precio neto, el GST y el total."
+  ],
+  "benefits": [
+    "Funciona en ambos sentidos.",
+    "Mitades opcionales de CGST y SGST.",
+    "Cualquier tasa, con botones rápidos.",
+    "Privado: no se sube nada."
+  ],
+  "examples": [
+    "Añade 18% de GST a 1.000 para obtener 1.180.",
+    "Quita el GST a 1.180 y divide el impuesto en CGST y SGST."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué tasa de GST debo usar?",
+      "a": "La que se aplique a tus bienes o servicios en tu país. Las tasas cambian, así que revisa las vigentes. Los botones son solo atajos."
+    },
+    {
+      "q": "¿Qué son CGST y SGST?",
+      "a": "En India, el GST de las ventas dentro de un mismo estado se divide en una parte central y una parte estatal, que normalmente son iguales. La opción de dividir reparte el impuesto en dos."
+    },
+    {
+      "q": "¿Qué pasa si el impuesto es un número impar de paise o centavos?",
+      "a": "Las mitades se redondean para que juntas coincidan exactamente con el impuesto total."
+    },
+    {
+      "q": "¿Puedo usarla fuera de India?",
+      "a": "Sí. Cualquier país con GST, como Australia, Canadá o Nueva Zelanda, puede usarla sin la división."
+    },
+    {
+      "q": "¿Se suben mis datos?",
+      "a": "No. Todo se calcula en tu navegador."
+    }
+  ]
+}

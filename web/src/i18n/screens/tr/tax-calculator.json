@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "KDV",
+    "tax.name.salesTax": "satış vergisi",
+    "tax.name.gst": "GST",
+    "tax.price": "Fiyat",
+    "tax.error.negative": "Tutar negatif olamaz.",
+    "tax.error.rate": "{tax} oranı 0 ile 100 arasında olmalıdır.",
+    "tax.card.amount": "Tutarınız",
+    "tax.card.results": "Sonuçlar",
+    "tax.mode.legend": "Ne yapmak istiyorsunuz?",
+    "tax.mode.add": "Fiyata {tax} ekle",
+    "tax.mode.remove": "Fiyattan {tax} çıkar",
+    "tax.amountWithout": "{label} ({tax} hariç)",
+    "tax.amountWith": "{label} ({tax} dahil)",
+    "tax.rate": "{tax} oranı (%)",
+    "tax.commonRates": "Yaygın oranlar",
+    "tax.split": "Vergiyi {a} ve {b} olarak böl",
+    "tax.note": "Vergi oranları ülkeye, bölgeye ve ürüne göre değişir ve zamanla değişir. Sizin için geçerli oranı girin.",
+    "tax.priceWithout": "{tax} hariç fiyat",
+    "tax.taxAmount": "{tax} tutarı",
+    "tax.priceWith": "{tax} dahil fiyat",
+    "tax.enterAmount": "Bir tutar girin."
+  }
+}

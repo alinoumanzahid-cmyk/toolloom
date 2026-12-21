@@ -1,0 +1,18 @@
+{
+  "strings": {
+    "ariaLabel": "Bild drehen",
+    "groupLabel": "Drehen und spiegeln",
+    "rotateLeft": "90° nach links drehen",
+    "rotateRight": "90° nach rechts drehen",
+    "rotate180": "Um 180° drehen",
+    "flipH": "Horizontal spiegeln",
+    "flipV": "Vertikal spiegeln",
+    "state": "{rotation}° im Uhrzeigersinn gedreht{flips}.",
+    "state.flipH": ", horizontal gespiegelt",
+    "state.flipV": ", vertikal gespiegelt",
+    "downloadAll": "Alle herunterladen (ZIP)",
+    "clearAll": "Alle entfernen",
+    "error.saveFailed": "Das Bild konnte nicht gespeichert werden. Versuchen Sie ein kleineres Bild.",
+    "note.pngFallback": "Ihr Browser kann dieses Format nicht speichern, deshalb wurde PNG verwendet."
+  }
+}

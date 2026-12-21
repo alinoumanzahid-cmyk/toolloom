@@ -1,0 +1,26 @@
+{
+  "strings": {
+    "toolLabel": "Recadrage d'image",
+    "message.onlyFirst": "Seule la première image est utilisée. Recadrez une image à la fois.",
+    "message.unreadable": "L'image n'a pas pu être lue.",
+    "message.fellBack": "Votre navigateur ne peut pas enregistrer ce format, le PNG a donc été utilisé.",
+    "message.saveFailed": "Le recadrage n'a pas pu être enregistré.",
+    "preview.aria": "Aperçu. Faites glisser pour déplacer le cadre de recadrage.",
+    "aspectRatio": "Format",
+    "ratio.original": "Forme d'origine",
+    "ratio.square": "1:1 carré",
+    "ratio.wide": "16:9 large",
+    "ratio.story": "9:16 story",
+    "ratio.portrait": "3:4 portrait",
+    "zoom": "Zoom",
+    "zoomPrefix": "Zoom : ",
+    "horizontal": "Position horizontale",
+    "vertical": "Position verticale",
+    "saveAs": "Enregistrer en",
+    "format.same": "Identique à l'original",
+    "croppedSizePrefix": "Taille recadrée : ",
+    "saving": "Enregistrement…",
+    "download": "Télécharger l'image recadrée",
+    "chooseAnother": "Choisir une autre image"
+  }
+}

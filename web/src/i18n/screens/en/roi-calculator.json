@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "error.amountPositive": "The amount invested must be above zero.",
+    "error.finalNegative": "The final value cannot be negative.",
+    "error.yearsNegative": "The number of years cannot be negative.",
+    "investment.title": "Your investment",
+    "field.invested": "Amount invested",
+    "field.finalValue": "Final value",
+    "field.years": "Years held",
+    "field.optional": "optional",
+    "return.title": "Your return",
+    "result.profit": "Net profit",
+    "result.roi": "ROI",
+    "result.annual": "Average per year",
+    "empty": "Enter the amount invested and the final value."
+  }
+}

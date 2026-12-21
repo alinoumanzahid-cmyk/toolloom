@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "IVA",
+    "tax.name.salesTax": "imposta sulle vendite",
+    "tax.name.gst": "GST",
+    "tax.price": "Prezzo",
+    "tax.error.negative": "L'importo non può essere negativo.",
+    "tax.error.rate": "L'aliquota ({tax}) deve essere compresa tra 0 e 100.",
+    "tax.card.amount": "Il tuo importo",
+    "tax.card.results": "I tuoi risultati",
+    "tax.mode.legend": "Cosa vuoi fare?",
+    "tax.mode.add": "Aggiungi {tax} a un prezzo",
+    "tax.mode.remove": "Scorpora {tax} da un prezzo",
+    "tax.amountWithout": "{label} (senza {tax})",
+    "tax.amountWith": "{label} (con {tax})",
+    "tax.rate": "Aliquota {tax} (%)",
+    "tax.commonRates": "Aliquote comuni",
+    "tax.split": "Suddividi l'imposta in {a} e {b}",
+    "tax.note": "Le aliquote variano in base a paese, regione e prodotto, e cambiano nel tempo. Inserisci quella che si applica a te.",
+    "tax.priceWithout": "Prezzo senza {tax}",
+    "tax.taxAmount": "Importo {tax}",
+    "tax.priceWith": "Prezzo con {tax}",
+    "tax.enterAmount": "Inserisci un importo."
+  }
+}

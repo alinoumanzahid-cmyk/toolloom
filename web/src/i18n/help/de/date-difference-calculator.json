@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Geben Sie das Startdatum ein.",
+    "Geben Sie das Enddatum ein. Liegt es vor dem Start, werden die Daten für Sie vertauscht.",
+    "Lesen Sie den Unterschied in Jahren, Monaten und Tagen sowie die Summen ab.",
+    "Nutzen Sie die Werktage, um Arbeitstage zu schätzen, und ziehen Sie dann Feiertage ab."
+  ],
+  "benefits": [
+    "Zeigt den Abstand auf drei Arten: Jahre, Monate und Tage, Tage insgesamt sowie Wochen plus Tage.",
+    "Zählt Werktage (Montag bis Freitag) für schnelle Schätzungen der Arbeitstage.",
+    "Berücksichtigt Schaltjahre und Monatsenden korrekt, etwa 31. Januar plus ein Monat.",
+    "Privat und sofort: ohne Anmeldung, und nichts verlässt Ihren Browser."
+  ],
+  "examples": [
+    "Vom 15. Januar 2000 bis zum 15. Dezember 2026 sind es 26 Jahre, 11 Monate und 0 Tage, also 9.831 Tage.",
+    "Vom 4. Mai 2026 bis zum 18. Mai 2026 sind es 14 Tage, genau 2 Wochen, mit 10 Werktagen."
+  ],
+  "faq": [
+    {
+      "q": "Wie werden Jahre, Monate und Tage berechnet?",
+      "a": "Der Rechner addiert ganze Monate zum Startdatum, solange das Ergebnis das Enddatum nicht überschreitet, und zählt dann die übrigen Tage. Ist ein Monat zu kurz, rückt das Datum auf den letzten Tag dieses Monats."
+    },
+    {
+      "q": "Wird das Enddatum mitgezählt?",
+      "a": "Nein. Das Ergebnis ist die Zeit vom Startdatum bis zum Enddatum, vom 1. Januar bis zum 2. Januar ist es also 1 Tag. Addieren Sie einen Tag, wenn beide Daten gezählt werden sollen."
+    },
+    {
+      "q": "Was bedeuten die Werktage?",
+      "a": "Das ist die Anzahl der Montage bis Freitage vom Startdatum bis zum Enddatum, dieses nicht eingerechnet. Feiertage berücksichtigt es nicht."
+    },
+    {
+      "q": "Warum spielt die Reihenfolge der Daten keine Rolle?",
+      "a": "Liegt das Enddatum vor dem Startdatum, vertauscht der Rechner sie und sagt es Ihnen, sodass das Ergebnis nie negativ ist."
+    },
+    {
+      "q": "Werden Zeitzonen verwendet?",
+      "a": "Nein. Es arbeitet mit reinen Kalenderdaten, das Ergebnis ist also überall gleich."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Alles wird in Ihrem Browser berechnet."
+    }
+  ]
+}

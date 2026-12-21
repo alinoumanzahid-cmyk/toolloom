@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Kaç UUID gerektiğini seçin.",
+    "Büyük veya küçük harfi, tireleri açık veya kapalı olarak seçin.",
+    "Oluştur’a basın.",
+    "Hepsini kopyalamak için Kopyala’ya basın."
+  ],
+  "benefits": [
+    "Aynı anda 1.000’e kadar.",
+    "Büyük veya küçük harf, tireli veya tiresiz.",
+    "Tarayıcınızın güvenli rastgele sayılarından üretilir.",
+    "Gizli: hiçbir şey bir yere gönderilmez."
+  ],
+  "examples": [
+    "Test verileri için kimlik değerleri oluşturun.",
+    "Bir veritabanı satırı veya dosya adı için benzersiz bir anahtar üretin."
+  ],
+  "faq": [
+    {
+      "q": "UUID nedir?",
+      "a": "32 onaltılık rakamla yazılan 128 bitlik bir etikettir, örneğin 3f2b8c1e-5a47-4d0e-9c6b-7e1a2b3c4d5e. UUID’ler benzersiz kimlik olarak kullanılır. GUID, Microsoft yazılımlarında aynı şeydir."
+    },
+    {
+      "q": "İki tanesi aynı olabilir mi?",
+      "a": "Kuramsal olarak evet, pratikte hayır. Sürüm 4 UUID’nin 122 rastgele biti vardır, bu yüzden tekrar olma olasılığı astronomik derecede küçüktür."
+    },
+    {
+      "q": "Güvenli rastgele mi?",
+      "a": "Math.random’u değil, tarayıcınızın kriptografik olarak güvenli rastgele üretecini kullanır."
+    },
+    {
+      "q": "Bu hangi sürüm?",
+      "a": "Sürüm 4, yani rastgele olanı. İçinde zaman veya bilgisayar bilgisi yoktur."
+    },
+    {
+      "q": "Bir yerde saklanıyorlar mı?",
+      "a": "Hayır. Siz kopyalayana kadar yalnızca ekranınızda bulunurlar."
+    }
+  ]
+}

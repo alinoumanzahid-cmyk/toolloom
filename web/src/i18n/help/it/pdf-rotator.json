@@ -1,0 +1,44 @@
+{
+  "howTo": [
+    "Aggiungi il tuo PDF.",
+    "Scegli come ruotare: a destra di 90°, a sinistra di 90° o di 180°.",
+    "Lascia vuoto il campo Pagine per ruotare tutte le pagine, oppure scrivi le pagine, ad esempio 2, 4-6.",
+    "Premi Ruota e scarica."
+  ],
+  "benefits": [
+    "Raddrizza le pagine scansionate uscite di lato o capovolte.",
+    "Ruota solo le pagine che ne hanno bisogno e lascia stare le altre.",
+    "Le pagine già ruotate nel file vengono girate a partire da dove sono ora.",
+    "Privato: il tuo PDF non lascia mai il tuo dispositivo."
+  ],
+  "examples": [
+    "Ruota a destra di 90° le pagine 3 e 7 di una scansione e lascia le altre pagine come sono.",
+    "Ruota di 90° un intero PDF orizzontale in modo che si legga dritto."
+  ],
+  "faq": [
+    {
+      "q": "Ruotare cambia la qualità?",
+      "a": "No. Il contenuto della pagina non viene toccato. Cambia solo l'impostazione di rotazione della pagina, quindi testo e immagini restano nitidi come prima."
+    },
+    {
+      "q": "Posso ruotare solo alcune pagine?",
+      "a": "Sì. Scrivi i numeri di pagina, ad esempio 1, 3-5, e verranno ruotate solo quelle."
+    },
+    {
+      "q": "E se ruoto una pagina due volte?",
+      "a": "Esegui di nuovo lo strumento sul nuovo file. Ogni esecuzione ruota a partire dalla posizione attuale."
+    },
+    {
+      "q": "Posso ruotare di 45 gradi?",
+      "a": "No. Le pagine PDF si possono ruotare solo a passi di 90 gradi."
+    },
+    {
+      "q": "Il mio PDF viene caricato?",
+      "a": "No. Viene modificato nel tuo browser e non viene mai inviato a un server."
+    },
+    {
+      "q": "E i PDF protetti da password?",
+      "a": "Qui non si possono modificare. Rimuovi prima la password nel programma con cui li hai protetti."
+    }
+  ]
+}

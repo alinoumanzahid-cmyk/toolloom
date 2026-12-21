@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "Contacaratteri",
+    "yourText": "Il tuo testo",
+    "placeholder": "Scrivi o incolla qui il tuo testo…",
+    "limit": "Limite",
+    "customLimit": "Limite personalizzato",
+    "customLimitChars": "Limite personalizzato (caratteri)",
+    "preset.post": "Post breve (280)",
+    "preset.sms": "SMS (160)",
+    "preset.title": "Meta title (60)",
+    "preset.description": "Meta description (160)",
+    "preset.caption": "Didascalia foto (2.200)",
+    "limitInvalid": "Inserisci un numero intero maggiore di zero per il limite.",
+    "overLimit": "{n} oltre il limite",
+    "charsLeft": "{n} caratteri rimasti",
+    "stat.characters": "Caratteri",
+    "stat.charactersNoSpaces": "Caratteri (spazi esclusi)",
+    "stat.letters": "Lettere",
+    "stat.digits": "Cifre",
+    "stat.spaces": "Spazi",
+    "stat.punctuation": "Punteggiatura",
+    "stat.lines": "Righe"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "howTo": [
+    "Saisissez le plus petit et le plus grand nombre.",
+    "Saisissez combien de nombres vous voulez.",
+    "Cochez Sans doublons si chaque nombre ne doit apparaître qu'une fois.",
+    "Appuyez sur Générer, puis sur Copier."
+  ],
+  "benefits": [
+    "Tout intervalle de -1 000 000 000 à 1 000 000 000.",
+    "Jusqu'à 1 000 nombres à la fois.",
+    "Option sans doublons pour des tirages équitables.",
+    "Sans biais : utilise des nombres aléatoires sécurisés."
+  ],
+  "examples": [
+    "Tirez 6 nombres différents entre 1 et 49.",
+    "Lancez un dé à 20 faces en utilisant 1 à 20."
+  ],
+  "faq": [
+    {
+      "q": "Les nombres sont-ils vraiment aléatoires ?",
+      "a": "Ils proviennent du générateur aléatoire sécurisé de votre navigateur, adapté aux tirages et aux jeux. Ce n'est pas un système de loterie certifié."
+    },
+    {
+      "q": "Le minimum et le maximum sont-ils inclus ?",
+      "a": "Oui, les deux peuvent apparaître."
+    },
+    {
+      "q": "À quoi sert Sans doublons ?",
+      "a": "Chaque nombre apparaît au plus une fois, comme un tirage dans un chapeau. Vous ne pouvez pas demander plus de nombres que l'intervalle n'en contient."
+    },
+    {
+      "q": "Est-ce équitable, sans préférence pour les petits nombres ?",
+      "a": "Oui. Il écarte les valeurs qui favoriseraient certains nombres, donc chaque nombre a la même probabilité."
+    },
+    {
+      "q": "Fonctionne-t-il hors ligne ?",
+      "a": "Oui, une fois la page chargée."
+    }
+  ]
+}

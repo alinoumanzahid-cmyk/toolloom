@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "Contador de caracteres",
+    "yourText": "Tu texto",
+    "placeholder": "Escribe o pega tu texto aquí…",
+    "limit": "Límite",
+    "customLimit": "Límite personalizado",
+    "customLimitChars": "Límite personalizado (caracteres)",
+    "preset.post": "Publicación corta (280)",
+    "preset.sms": "Mensaje de texto (160)",
+    "preset.title": "Título meta (60)",
+    "preset.description": "Descripción meta (160)",
+    "preset.caption": "Pie de foto (2.200)",
+    "limitInvalid": "Introduce un número entero mayor que cero para el límite.",
+    "overLimit": "{n} por encima del límite",
+    "charsLeft": "Quedan {n} caracteres",
+    "stat.characters": "Caracteres",
+    "stat.charactersNoSpaces": "Caracteres (sin espacios)",
+    "stat.letters": "Letras",
+    "stat.digits": "Dígitos",
+    "stat.spaces": "Espacios",
+    "stat.punctuation": "Signos de puntuación",
+    "stat.lines": "Líneas"
+  }
+}

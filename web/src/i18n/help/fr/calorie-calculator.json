@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez les unités métriques ou américaines.",
+    "Saisissez votre sexe, votre âge, votre poids et votre taille.",
+    "Choisissez le niveau d'activité qui correspond le mieux à une semaine normale.",
+    "Lisez les calories pour maintenir votre poids, ainsi que les objectifs pour perdre ou prendre environ 0,5 kg (1 lb) par semaine."
+  ],
+  "benefits": [
+    "Utilise l'équation de Mifflin-St Jeor, courante en pratique nutritionnelle.",
+    "Affiche vos besoins au repos (métabolisme de base) en plus du chiffre quotidien total.",
+    "Prévient quand un objectif de perte de poids passe sous les minimums couramment conseillés.",
+    "Vos données corporelles restent dans votre navigateur."
+  ],
+  "examples": [
+    "Une femme de 30 ans, 70 kg et 170 cm, qui fait de l'exercice 1 à 3 jours par semaine, brûle environ 1 996 calories par jour.",
+    "Manger environ 500 calories de moins par jour (1 496 ici) mène à une perte d'environ 0,5 kg par semaine.",
+    "Un homme de 40 ans, 80 kg et 180 cm, qui fait peu d'exercice, a un métabolisme au repos de 1 730 et a besoin d'environ 2 076 par jour."
+  ],
+  "faq": [
+    {
+      "q": "Comment fonctionne le calculateur ?",
+      "a": "Il estime votre métabolisme de base avec l'équation de Mifflin-St Jeor, puis le multiplie par un facteur d'activité pour estimer votre dépense énergétique quotidienne totale."
+    },
+    {
+      "q": "Pourquoi perdre 0,5 kg par semaine revient-il à manger 500 calories de moins par jour ?",
+      "a": "Un kilogramme de graisse corporelle contient environ 7 700 calories, donc un déficit d'environ 500 par jour sur une semaine donne environ un demi-kilo. Les résultats réels varient d'une personne à l'autre."
+    },
+    {
+      "q": "Est-il sans danger de manger très peu de calories ?",
+      "a": "Descendre sous environ 1 200 par jour pour les femmes ou 1 500 pour les hommes n'est généralement pas conseillé sans suivi médical. Les résultats sont signalés quand un objectif est aussi bas."
+    },
+    {
+      "q": "Est-ce un avis médical ?",
+      "a": "Non. C'est une estimation générale. Pour un plan adapté à votre santé, demandez conseil à un médecin ou à un diététicien diplômé."
+    }
+  ]
+}

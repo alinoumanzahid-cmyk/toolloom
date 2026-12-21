@@ -1,0 +1,41 @@
+{
+  "howTo": [
+    "Konut fiyatını ve peşinatınızı tutar olarak girin.",
+    "Yıllık faiz oranını ve yıl olarak kredi vadesini girin, örneğin 30.",
+    "İsterseniz yıllık emlak vergisini, konut sigortasını ve varsa aylık site aidatını (HOA) ekleyin.",
+    "Toplam aylık ödemeyi, kredi tutarını ve toplam faizi okuyun. Borcun ne kadar hızlı azaldığını görmek için yıl yıl kalan borç tablosunu açın."
+  ],
+  "benefits": [
+    "Yalnızca kredi taksitini değil, aylık toplam maliyeti gösterir.",
+    "Değiştirebileceğiniz hazır bir örnekle başlar, böylece nasıl çalıştığını hemen görürsünüz.",
+    "Kredi boyunca ödeyeceğiniz toplam faizi gösterir.",
+    "Her para biriminde çalışır. Yazdığınız hiçbir şey tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "400.000 değerindeki bir konutta 80.000 peşinat, %6,5 faiz ve 30 yıl vadeyle kredi 320.000 olur ve aylık taksit 2.022,62 tutar.",
+    "Yıllık 4.800 emlak vergisi ve 1.500 sigorta eklemek aylık 400 ve 125 ekler, toplam 2.547,62 olur.",
+    "300.000 değerindeki bir konutta %20 peşinat, %5 faiz ve 15 yılda aylık taksit 1.897,90 olur, ama aynı kredinin 30 yıla yayılmasına göre çok daha az faiz ödenir."
+  ],
+  "faq": [
+    {
+      "q": "Konut kredisi taksidi nasıl hesaplanır?",
+      "a": "Taksit, eşit aylık ödemeler için standart formülle hesaplanır: kredi tutarı çarpı aylık faiz oranı, bölü bir eksi (bir artı aylık faiz oranı) üzeri eksi ay sayısı. Ardından vergi, sigorta ve site aidatı eklenir."
+    },
+    {
+      "q": "PMI dahil mi?",
+      "a": "Hayır. Özel ipotek sigortası, ABD’de peşinatınız %20’nin altındaysa genellikle istenir. Tutarı kredi verenden öğrenin ve sonuca ekleyin."
+    },
+    {
+      "q": "İlk taksitlerimin bu kadar büyük kısmı neden faiz?",
+      "a": "Faiz, başlangıçta en yüksek olan kalan borç üzerinden hesaplanır. Zamanla borç azalır ve her taksitin daha büyük kısmı krediye gider. Yıl yıl tablo bunu gösterir."
+    },
+    {
+      "q": "Peşinatı artırırsam ne olur?",
+      "a": "Kredi küçülür, bu yüzden taksit ve toplam faiz düşer. Peşinatı artırıp sonucun nasıl değiştiğine bakabilirsiniz."
+    },
+    {
+      "q": "Sonuç bir kredi teklifi mi?",
+      "a": "Hayır. Planlama için bir tahmindir. Gerçek faiz oranını, masrafları ve sigortayı kredi veren belirler."
+    }
+  ]
+}

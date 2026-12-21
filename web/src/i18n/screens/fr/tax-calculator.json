@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "tax.name.vat": "TVA",
+    "tax.name.salesTax": "taxe de vente",
+    "tax.name.gst": "GST",
+    "tax.price": "Prix",
+    "tax.error.negative": "Le montant ne peut pas être négatif.",
+    "tax.error.rate": "Le taux de {tax} doit être compris entre 0 et 100.",
+    "tax.card.amount": "Votre montant",
+    "tax.card.results": "Vos résultats",
+    "tax.mode.legend": "Que voulez-vous faire ?",
+    "tax.mode.add": "Ajouter {tax} à un prix",
+    "tax.mode.remove": "Retirer {tax} d'un prix",
+    "tax.amountWithout": "{label} (hors {tax})",
+    "tax.amountWith": "{label} (avec {tax})",
+    "tax.rate": "Taux de {tax} (%)",
+    "tax.commonRates": "Taux courants",
+    "tax.split": "Répartir la taxe en {a} et {b}",
+    "tax.note": "Les taux de taxe varient selon le pays, la région et le produit, et changent avec le temps. Saisissez le taux qui vous concerne.",
+    "tax.priceWithout": "Prix hors {tax}",
+    "tax.taxAmount": "Montant de {tax}",
+    "tax.priceWith": "Prix avec {tax}",
+    "tax.enterAmount": "Saisissez un montant."
+  }
+}

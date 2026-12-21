@@ -1,0 +1,25 @@
+{
+  "strings": {
+    "ariaLabel": "حروف شمار کنندہ",
+    "yourText": "آپ کا متن",
+    "placeholder": "اپنا متن یہاں لکھیں یا پیسٹ کریں…",
+    "limit": "حد",
+    "customLimit": "اپنی حد",
+    "customLimitChars": "اپنی حد (حروف)",
+    "preset.post": "مختصر پوسٹ (280)",
+    "preset.sms": "ٹیکسٹ میسج (160)",
+    "preset.title": "میٹا ٹائٹل (60)",
+    "preset.description": "میٹا ڈسکرپشن (160)",
+    "preset.caption": "تصویر کا کیپشن (2,200)",
+    "limitInvalid": "حد کے لیے صفر سے بڑا پورا عدد درج کریں۔",
+    "overLimit": "حد سے {n} زیادہ",
+    "charsLeft": "{n} حروف باقی",
+    "stat.characters": "حروف",
+    "stat.charactersNoSpaces": "حروف (خالی جگہ کے بغیر)",
+    "stat.letters": "حروفِ تہجی",
+    "stat.digits": "ہندسے",
+    "stat.spaces": "خالی جگہیں",
+    "stat.punctuation": "اوقاف",
+    "stat.lines": "سطریں"
+  }
+}

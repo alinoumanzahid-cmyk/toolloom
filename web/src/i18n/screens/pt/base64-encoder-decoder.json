@@ -1,0 +1,5 @@
+{"strings":{
+"yourInput":"Sua entrada","result":"Resultado","resultPlaceholder":"O resultado aparece aqui.","base64.label":"Codificador e decodificador de Base64","base64.placeholderEncode":"Digite ou cole o texto a codificar…","base64.placeholderDecode":"Cole o Base64 a decodificar…",
+"mode":"Modo","encode":"Codificar","decode":"Decodificar","options":"Opções","base64.urlSafe":"Seguro para URL (usa - e _)","base64.padding":"Adicionar preenchimento =",
+"base64Error.tooManyPadding":"Há “=” demais no final.","base64Error.length":"Este Base64 não é válido. O tamanho está errado.","base64Error.paddingMismatch":"O preenchimento “=” não corresponde ao tamanho.","base64Error.notText":"Isto resulta em dados que não são texto (pode ser um arquivo ou uma imagem).","base64Error.badChar":"Este Base64 não é válido. Foi encontrado “{found}”.",
+"common.copy":"Copiar","common.copied":"Copiado","common.clear":"Limpar"}}

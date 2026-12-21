@@ -1,0 +1,21 @@
+{
+  "strings": {
+    "error.negative": "Costo e prezzo non possono essere negativi.",
+    "error.costNegative": "Il costo non può essere negativo.",
+    "error.marginRange": "Il margine deve essere almeno 0 e inferiore a 100%.",
+    "error.markupNegative": "Il ricarico non può essere negativo.",
+    "card.profit": "Profitto da costo e prezzo",
+    "card.target": "Prezzo per un obiettivo",
+    "cost": "Costo",
+    "sellingPrice": "Prezzo di vendita",
+    "profit": "Profitto",
+    "profitMargin": "Margine di profitto",
+    "markup": "Ricarico",
+    "notDefined": "Non definito",
+    "hint.costPrice": "Inserisci il costo e il prezzo di vendita.",
+    "hint.costTarget": "Inserisci il costo e un obiettivo.",
+    "targetBasedOn": "Obiettivo basato su",
+    "targetMargin": "Margine obiettivo (%)",
+    "targetMarkup": "Ricarico obiettivo (%)"
+  }
+}

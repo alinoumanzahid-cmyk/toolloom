@@ -6,6 +6,7 @@ import {
   amazonProfit, breakEven, ebayProfit, etsyProfit, roasBreakEven, shippingCost, shopifyProfit, splitTax, taxCalc, type TaxMode,
 } from '@/lib/finance/seller';
 import { Card, Field, num } from './CalcParts';
+import { useScreen } from '@/i18n/Screen';
 
 type FieldDef = { key: string; label: string; hint?: string; def?: string; required?: boolean; max?: number };
 type Group = { title: string; fields: FieldDef[] };
@@ -265,51 +266,55 @@ export function RoasBreakEvenCalculator() {
 }
 
 /** Used by the VAT, sales tax and GST pages: add tax to a price, or take it out of a price that already includes it. */
-function TaxCalculator({ taxName, amountLabel, presets, splitLabels, defaultRate }: { taxName: string; amountLabel: string; presets: number[]; splitLabels?: [string, string]; defaultRate: string }) {
+function TaxCalculator({ kind, presets, splitLabels, defaultRate }: { kind: 'vat' | 'salesTax' | 'gst'; presets: number[]; splitLabels?: [string, string]; defaultRate: string }) {
+  const { s } = useScreen();
+  // s('tax.name.vat') s('tax.name.salesTax') s('tax.name.gst')
+  const taxName = s(`tax.name.${kind}`);
+  const amountLabel = s('tax.price');
   const [mode, setMode] = useState<TaxMode>('add');
   const [amount, setAmount] = useState('100');
   const [rate, setRate] = useState(defaultRate);
   const [split, setSplit] = useState(false);
   const a = num(amount), r = num(rate);
   let error = '';
-  if (a !== null && a < 0) error = 'The amount cannot be negative.';
-  else if (rate.trim() !== '' && (r === null || r < 0 || r > 100)) error = `The ${taxName} rate must be between 0 and 100.`;
+  if (a !== null && a < 0) error = s('tax.error.negative');
+  else if (rate.trim() !== '' && (r === null || r < 0 || r > 100)) error = s('tax.error.rate', { tax: taxName });
   const res = a !== null && r !== null && !error ? taxCalc(a, r, mode) : null;
   const halves = res && splitLabels && split ? splitTax(res.tax) : null;
   return (
     <div className="calc-grid">
-      <Card title="Your amount">
-        <fieldset className="checks"><legend>What do you want to do?</legend>
-          <label className="check"><input type="radio" name="tax-mode" checked={mode === 'add'} onChange={() => setMode('add')} /> Add {taxName} to a price</label>
-          <label className="check"><input type="radio" name="tax-mode" checked={mode === 'remove'} onChange={() => setMode('remove')} /> Remove {taxName} from a price</label>
+      <Card title={s('tax.card.amount')}>
+        <fieldset className="checks"><legend>{s('tax.mode.legend')}</legend>
+          <label className="check"><input type="radio" name="tax-mode" checked={mode === 'add'} onChange={() => setMode('add')} /> {s('tax.mode.add', { tax: taxName })}</label>
+          <label className="check"><input type="radio" name="tax-mode" checked={mode === 'remove'} onChange={() => setMode('remove')} /> {s('tax.mode.remove', { tax: taxName })}</label>
         </fieldset>
         <div className="controls">
-          <Field label={mode === 'add' ? `${amountLabel} (without ${taxName})` : `${amountLabel} (with ${taxName})`} value={amount} onChange={setAmount} />
-          <Field label={`${taxName} rate (%)`} value={rate} onChange={setRate} />
+          <Field label={mode === 'add' ? s('tax.amountWithout', { label: amountLabel, tax: taxName }) : s('tax.amountWith', { label: amountLabel, tax: taxName })} value={amount} onChange={setAmount} />
+          <Field label={s('tax.rate', { tax: taxName })} value={rate} onChange={setRate} />
         </div>
-        <div className="actions" aria-label="Common rates">
+        <div className="actions" aria-label={s('tax.commonRates')}>
           {presets.map((x) => <button key={x} type="button" className="btn btn-quiet" onClick={() => setRate(String(x))}>{x}%</button>)}
         </div>
-        {splitLabels && <label className="check"><input type="checkbox" checked={split} onChange={(e) => setSplit(e.target.checked)} /> Split the tax into {splitLabels[0]} and {splitLabels[1]}</label>}
+        {splitLabels && <label className="check"><input type="checkbox" checked={split} onChange={(e) => setSplit(e.target.checked)} /> {s('tax.split', { a: splitLabels[0], b: splitLabels[1] })}</label>}
         {error && <p className="error" role="status">{error}</p>}
-        <p className="muted"><small>Tax rates differ by country, region and product, and change over time. Enter the rate that applies to you.</small></p>
+        <p className="muted"><small>{s('tax.note')}</small></p>
       </Card>
-      <Card title="Your results">
+      <Card title={s('tax.card.results')}>
         {res ? (
           <dl className="result-list" role="status" aria-live="polite">
-            <div><dt>Price without {taxName}</dt><dd data-testid="r-net">{m(res.net)}</dd></div>
-            <div><dt>{taxName} amount</dt><dd data-testid="r-tax">{m(res.tax)}</dd></div>
+            <div><dt>{s('tax.priceWithout', { tax: taxName })}</dt><dd data-testid="r-net">{m(res.net)}</dd></div>
+            <div><dt>{s('tax.taxAmount', { tax: taxName })}</dt><dd data-testid="r-tax">{m(res.tax)}</dd></div>
             {halves && splitLabels && <><div><dt>{splitLabels[0]}</dt><dd data-testid="r-half1">{m(halves.half1)}</dd></div><div><dt>{splitLabels[1]}</dt><dd data-testid="r-half2">{m(halves.half2)}</dd></div></>}
-            <div><dt>Price with {taxName}</dt><dd data-testid="r-gross"><strong>{m(res.gross)}</strong></dd></div>
+            <div><dt>{s('tax.priceWith', { tax: taxName })}</dt><dd data-testid="r-gross"><strong>{m(res.gross)}</strong></dd></div>
           </dl>
-        ) : <p className="muted">Enter an amount.</p>}
+        ) : <p className="muted">{s('tax.enterAmount')}</p>}
       </Card>
     </div>
   );
 }
-export const VatCalculator = () => <TaxCalculator taxName="VAT" amountLabel="Price" presets={[5, 10, 20, 23]} defaultRate="20" />;
-export const SalesTaxCalculator = () => <TaxCalculator taxName="sales tax" amountLabel="Price" presets={[4, 6, 7, 8.25, 10]} defaultRate="7" />;
-export const GstCalculator = () => <TaxCalculator taxName="GST" amountLabel="Price" presets={[5, 10, 15, 18]} splitLabels={['CGST', 'SGST']} defaultRate="18" />;
+export const VatCalculator = () => <TaxCalculator kind="vat" presets={[5, 10, 20, 23]} defaultRate="20" />;
+export const SalesTaxCalculator = () => <TaxCalculator kind="salesTax" presets={[4, 6, 7, 8.25, 10]} defaultRate="7" />;
+export const GstCalculator = () => <TaxCalculator kind="gst" presets={[5, 10, 15, 18]} splitLabels={['CGST', 'SGST']} defaultRate="18" />;
 
 export function ShippingCostCalculator() {
   const [system, setSystem] = useState<'metric' | 'imperial'>('metric');
