@@ -97,8 +97,8 @@ test.describe('image rotator', () => {
 });
 
 test.describe('image to base64', () => {
-  test('shows each format and the character count', async ({ page, context }) => {
-    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  test('shows each format and the character count', async ({ page, context, browserName }) => {
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {}); // Firefox and Safari have no such permissions
     await page.goto('/image-to-base64');
     const png = await makeImage(page, 'image/png', 8, 8);
     await page.getByTestId('file-input').setInputFiles({ name: 'dot.png', mimeType: 'image/png', buffer: png });
@@ -114,7 +114,7 @@ test.describe('image to base64', () => {
     await expect(box).toHaveValue(/^background-image: url\("data:image/);
     await page.getByRole('button', { name: 'Copy', exact: true }).click();
     await expect(page.getByRole('button', { name: 'Copied' })).toBeVisible();
-    expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/^background-image/);
+    if (browserName === 'chromium') expect(await page.evaluate(() => navigator.clipboard.readText())).toMatch(/^background-image/);
   });
   test('rejects a non-image', async ({ page }) => {
     await page.goto('/image-to-base64');

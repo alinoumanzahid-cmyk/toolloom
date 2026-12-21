@@ -6,7 +6,8 @@ test.beforeEach(({ page }) => {
 });
 
 test.describe('image converter', () => {
-  test('PNG to JPG and WebP, with the right file names and notes', async ({ page }) => {
+  test('PNG to JPG and WebP, with the right file names and notes', async ({ page, browserName }) => {
+    test.skip(browserName !== 'chromium', 'WebP output is checked in Chrome (Safari cannot encode WebP, Firefox opens the saved file)');
     await page.goto('/image-converter');
     const buf = await makeImage(page, 'image/png', 600, 400);
     await page.getByTestId('file-input').setInputFiles({ name: 'shot.png', mimeType: 'image/png', buffer: buf });

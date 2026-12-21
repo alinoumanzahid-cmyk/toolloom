@@ -265,3 +265,8 @@
 - `mp4-to-mp3` and `video-compressor` also load the shared video strings (`SHARED` in `i18n/screens.ts`).
 - New e2e `screen-keys.spec.ts` scans every tool page in English and Japanese for raw translation keys.
 - Still English: legal pages, and messages produced by shared lib code. All translations are AI drafts, not native-reviewed.
+
+## 2026-12-21 - Cross-browser check
+- New `web/playwright.cross.config.ts` runs the suite in Firefox, Safari's engine (WebKit) and an iPhone 14 profile: `npx playwright test -c playwright.cross.config.ts`. Needs `npx playwright install firefox webkit` once.
+- Result: 1,375 passed; the failures were test assumptions, not site bugs (clipboard permission, WebP output, sidebar test keyed to a project name). Tests are now browser-aware. FFmpeg video conversion also verified in Firefox and WebKit.
+- Safari cannot encode WebP: the tools say so and save PNG (already handled). Not tested: real iPhone/Android hardware.

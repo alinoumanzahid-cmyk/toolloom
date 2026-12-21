@@ -31,7 +31,9 @@ test('lower quality gives a smaller file', async ({ page }) => {
   await expect.poll(read).toBeGreaterThan(at75);
 });
 
-test('converts PNG to WebP and keeps lossless PNG honest', async ({ page }) => {
+test('converts PNG to WebP and keeps lossless PNG honest', async ({ page, browserName }) => {
+  // Safari cannot encode WebP (the page says so and saves PNG), and Firefox opens a saved WebP instead of reporting a download.
+  test.skip(browserName !== 'chromium', 'WebP output is checked in Chrome');
   await page.goto('/image-compressor');
   const buf = await makeImage(page, 'image/png');
   await page.getByTestId('file-input').setInputFiles({ name: 'shot.png', mimeType: 'image/png', buffer: buf });
