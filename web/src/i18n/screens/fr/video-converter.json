@@ -19,6 +19,10 @@
     "video.reading": "Lecture de la vidéo…",
     "video.hint": "Fichiers {kind} jusqu'à {limit} MB. Rien n'est envoyé.",
     "video.button": "Choisir une vidéo {kind}",
-    "video.label": "Choisir une vidéo {kind}"
+    "video.label": "Choisir une vidéo {kind}",
+    "video.titleAny": "Glissez-déposez une vidéo ici",
+    "video.hintAny": "Fichiers vidéo jusqu'à {limit} Mo. Rien n'est envoyé.",
+    "video.buttonAny": "Choisir une vidéo",
+    "video.labelAny": "Choisir une vidéo"
   }
 }

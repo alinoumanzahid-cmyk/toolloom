@@ -19,6 +19,10 @@
     "video.reading": "Video okunuyor…",
     "video.hint": "{kind} dosyaları en fazla {limit} MB. Hiçbir şey yüklenmez.",
     "video.button": "Bir {kind} videosu seç",
-    "video.label": "Bir {kind} videosu seç"
+    "video.label": "Bir {kind} videosu seç",
+    "video.titleAny": "Bir videoyu buraya sürükleyip bırakın",
+    "video.hintAny": "{limit} MB'a kadar video dosyaları. Hiçbir şey yüklenmez.",
+    "video.buttonAny": "Video seç",
+    "video.labelAny": "Video seç"
   }
 }

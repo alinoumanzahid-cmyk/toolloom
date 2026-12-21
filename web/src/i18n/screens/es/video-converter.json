@@ -19,6 +19,10 @@
     "video.reading": "Leyendo video…",
     "video.hint": "Archivos {kind} de hasta {limit} MB. No se sube nada.",
     "video.button": "Elegir un video {kind}",
-    "video.label": "Elegir un video {kind}"
+    "video.label": "Elegir un video {kind}",
+    "video.titleAny": "Arrastra y suelta un vídeo aquí",
+    "video.hintAny": "Archivos de vídeo de hasta {limit} MB. No se sube nada.",
+    "video.buttonAny": "Elegir un vídeo",
+    "video.labelAny": "Elegir un vídeo"
   }
 }

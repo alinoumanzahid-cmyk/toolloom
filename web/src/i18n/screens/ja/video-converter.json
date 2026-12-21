@@ -19,6 +19,10 @@
     "converter.convert": "{to}に変換",
     "converter.privacy": "動画はお使いの端末から外に出ません。",
     "converter.slow": "この変換ツールは処理が遅く、初回は約30 MBをダウンロードします。FFmpegを使用しています（オープンソースの項目を参照）。",
-    "converter.large": "大きな動画は時間がかかり、メモリも多く使います。このタブを開いたままにしてください。"
+    "converter.large": "大きな動画は時間がかかり、メモリも多く使います。このタブを開いたままにしてください。",
+    "video.titleAny": "動画をここにドラッグ＆ドロップ",
+    "video.hintAny": "最大{limit} MBの動画ファイル。アップロードはされません。",
+    "video.buttonAny": "動画を選択",
+    "video.labelAny": "動画を選択"
   }
 }

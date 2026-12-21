@@ -19,6 +19,10 @@
     "video.reading": "Lettura del video…",
     "video.hint": "File {kind} fino a {limit} MB. Nulla viene caricato.",
     "video.button": "Scegli un video {kind}",
-    "video.label": "Scegli un video {kind}"
+    "video.label": "Scegli un video {kind}",
+    "video.titleAny": "Trascina qui un video",
+    "video.hintAny": "File video fino a {limit} MB. Non viene caricato nulla.",
+    "video.buttonAny": "Scegli un video",
+    "video.labelAny": "Scegli un video"
   }
 }

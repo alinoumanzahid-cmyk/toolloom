@@ -19,6 +19,10 @@
     "video.reading": "वीडियो पढ़ा जा रहा है…",
     "video.hint": "{kind} फ़ाइलें {limit} MB तक। कुछ भी अपलोड नहीं होता।",
     "video.button": "{kind} वीडियो चुनें",
-    "video.label": "{kind} वीडियो चुनें"
+    "video.label": "{kind} वीडियो चुनें",
+    "video.titleAny": "वीडियो को यहाँ खींचकर छोड़ें",
+    "video.hintAny": "{limit} MB तक की वीडियो फ़ाइलें। कुछ भी अपलोड नहीं होता।",
+    "video.buttonAny": "वीडियो चुनें",
+    "video.labelAny": "वीडियो चुनें"
   }
 }

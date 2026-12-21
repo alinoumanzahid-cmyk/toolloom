@@ -19,6 +19,10 @@
     "video.reading": "Video wird gelesen…",
     "video.hint": "{kind}-Dateien bis zu {limit} MB. Es wird nichts hochgeladen.",
     "video.button": "{kind}-Video auswählen",
-    "video.label": "{kind}-Video auswählen"
+    "video.label": "{kind}-Video auswählen",
+    "video.titleAny": "Ziehen Sie ein Video hierher",
+    "video.hintAny": "Videodateien bis {limit} MB. Es wird nichts hochgeladen.",
+    "video.buttonAny": "Video auswählen",
+    "video.labelAny": "Video auswählen"
   }
 }

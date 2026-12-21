@@ -19,6 +19,10 @@
     "video.reading": "동영상을 읽는 중…",
     "video.hint": "{kind} 파일, 최대 {limit} MB. 업로드되지 않습니다.",
     "video.button": "{kind} 동영상 선택",
-    "video.label": "{kind} 동영상 선택"
+    "video.label": "{kind} 동영상 선택",
+    "video.titleAny": "동영상을 여기로 끌어다 놓으세요",
+    "video.hintAny": "동영상 파일, 최대 {limit} MB. 업로드되지 않습니다.",
+    "video.buttonAny": "동영상 선택",
+    "video.labelAny": "동영상 선택"
   }
 }

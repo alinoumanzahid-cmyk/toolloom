@@ -19,6 +19,10 @@
     "video.reading": "Membaca video…",
     "video.hint": "File {kind} hingga {limit} MB. Tidak ada yang diunggah.",
     "video.button": "Pilih video {kind}",
-    "video.label": "Pilih video {kind}"
+    "video.label": "Pilih video {kind}",
+    "video.titleAny": "Seret dan lepas video ke sini",
+    "video.hintAny": "File video hingga {limit} MB. Tidak ada yang diunggah.",
+    "video.buttonAny": "Pilih video",
+    "video.labelAny": "Pilih video"
   }
 }

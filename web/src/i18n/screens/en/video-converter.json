@@ -19,6 +19,10 @@
     "video.reading": "Reading video…",
     "video.hint": "{kind} files up to {limit} MB. Nothing is uploaded.",
     "video.button": "Choose a {kind} video",
-    "video.label": "Choose a {kind} video"
+    "video.label": "Choose a {kind} video",
+    "video.titleAny": "Drag and drop a video here",
+    "video.hintAny": "Video files up to {limit} MB. Nothing is uploaded.",
+    "video.buttonAny": "Choose a video",
+    "video.labelAny": "Choose a video"
   }
 }

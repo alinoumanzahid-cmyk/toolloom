@@ -19,6 +19,10 @@
     "video.reading": "正在读取视频…",
     "video.hint": "{kind} 文件最大 {limit} MB。不会上传任何内容。",
     "video.button": "选择 {kind} 视频",
-    "video.label": "选择 {kind} 视频"
+    "video.label": "选择 {kind} 视频",
+    "video.titleAny": "将视频拖放到此处",
+    "video.hintAny": "视频文件最大 {limit} MB。不会上传任何内容。",
+    "video.buttonAny": "选择视频",
+    "video.labelAny": "选择视频"
   }
 }

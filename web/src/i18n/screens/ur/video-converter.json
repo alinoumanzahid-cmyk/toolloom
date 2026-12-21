@@ -19,6 +19,10 @@
     "video.reading": "ویڈیو پڑھی جا رہی ہے…",
     "video.hint": "{kind} فائلیں {limit} MB تک۔ کچھ بھی اپ لوڈ نہیں ہوتا۔",
     "video.button": "{kind} ویڈیو منتخب کریں",
-    "video.label": "{kind} ویڈیو منتخب کریں"
+    "video.label": "{kind} ویڈیو منتخب کریں",
+    "video.titleAny": "ویڈیو کو یہاں گھسیٹ کر چھوڑیں",
+    "video.hintAny": "{limit} MB تک کی ویڈیو فائلیں۔ کچھ بھی اپ لوڈ نہیں ہوتا۔",
+    "video.buttonAny": "ویڈیو منتخب کریں",
+    "video.labelAny": "ویڈیو منتخب کریں"
   }
 }
