@@ -1,0 +1,676 @@
+{
+ "privacy": [
+  "本工具会将你缩短的链接保存在我们的服务器上，以便短链接能够正常访问。除此之外，我们不会存储关于你的任何其他信息。请参阅隐私政策。",
+  "🔒 所有计算都在你的浏览器中完成，不会上传任何内容。",
+  "🔒 所有计算都在你的浏览器中完成，不会上传任何内容。结果仅为估算，不构成财务建议。",
+  "🔒 所有计算都在你的浏览器中完成，不会上传任何内容。税额为根据你输入的税率得出的估算值。",
+  "🔒 所有内容都在你的浏览器中生成，不会发送到任何地方。",
+  "🔒 所有内容都在你的浏览器中生成，不会上传任何内容。",
+  "🔒 所有操作都在你的浏览器中运行，不会上传任何内容。",
+  "🔒 哈希计算在你的浏览器中完成，你的文本和文件绝不会被上传。",
+  "🔒 密码在你的浏览器中生成，绝不会被发送或保存。",
+  "🔒 PDF 在你的设备上生成，你的图片绝不会被上传。",
+  "🔒 你的 PDF 文件在你的设备上处理，绝不会被上传。",
+  "🔒 你的 PDF 在你的设备上处理，绝不会被上传。",
+  "🔒 你的 SVG 在你的设备上绘制，不会上传任何内容。",
+  "🔒 你输入的金额只保存在你的浏览器中，只会从 ExchangeRate-API 下载每日汇率表。",
+  "🔒 你的代码只保留在你的浏览器中，不会上传任何内容。",
+  "🔒 你的数据在你的浏览器中转换，不会上传任何内容。",
+  "🔒 你的文件只保留在你的设备上，不会上传任何内容。",
+  "🔒 你的图片在你的设备上裁剪，绝不会被上传。",
+  "🔒 你的图片只保留在你的设备上，不会上传任何内容。",
+  "🔒 你的列表只保留在你的浏览器中，不会上传任何内容。",
+  "🔒 你的数字只保留在你的浏览器中，不会上传任何内容。",
+  "🔒 你的密码在你的浏览器中检测，绝不会被发送或保存。",
+  "🔒 你的照片只保留在你的设备上，不会上传任何内容。",
+  "🔒 你的图片在你的设备上读取，绝不会被上传。",
+  "🔒 你的文本在你的浏览器中转换，不会上传任何内容。",
+  "🔒 你的文本在你的浏览器中生成二维码，不会上传或保存任何内容。",
+  "🔒 你的文本只保留在你的浏览器中，不会上传任何内容。",
+  "🔒 你的令牌在你的浏览器中解码，不会上传任何内容。",
+  "🔒 你的视频只保留在你的设备上，不会上传任何内容。",
+  "🔒 你的视频只保留在你的设备上，不会上传任何内容。首次使用时会下载约 30 MB 的转换器代码，之后由浏览器保存。"
+ ],
+ "tools": {
+  "3gp-to-mp4": {
+   "name": "3GP 转 MP4",
+   "title": "3GP 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 3GP 视频，即可得到 MP4 文件。转换在你的设备上完成，视频不会被上传。"
+  },
+  "add-page-numbers-to-pdf": {
+   "name": "PDF 添加页码",
+   "title": "PDF 添加页码 - 免费且私密",
+   "summary": "在浏览器中为 PDF 的页面编号。选择样式和位置，可从任意页开始，然后下载结果。"
+  },
+  "age-calculator": {
+   "name": "年龄计算器",
+   "title": "年龄计算器 - 精确计算年龄和天数",
+   "summary": "输入出生日期，即可查看精确年龄、已经生活的天数以及下一个生日是什么时候。"
+  },
+  "amazon-fba-calculator": {
+   "name": "亚马逊 FBA 计算器",
+   "title": "亚马逊 FBA 计算器 - 利润与盈亏平衡价",
+   "summary": "输入售价、产品成本和亚马逊费用，查看单件利润、利润率、ROI 以及刚好保本的最低价格。"
+  },
+  "average-calculator": {
+   "name": "平均数计算器",
+   "title": "平均数计算器 - 平均数、中位数、众数和极差",
+   "summary": "粘贴一组数字，即可得到平均数、中位数、众数、极差、总和、方差和标准差。"
+  },
+  "avi-to-mp4": {
+   "name": "AVI 转 MP4",
+   "title": "AVI 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 AVI 视频，即可得到 MP4 文件。FFmpeg 在浏览器中运行，视频不会被上传。"
+  },
+  "avif-to-jpg": {
+   "name": "AVIF 转 JPG",
+   "title": "AVIF 转 JPG 转换器 - 免费，在设备上完成",
+   "summary": "将 AVIF 图片转换为随处可开的 JPG 或 PNG 文件，无需上传到任何地方。"
+  },
+  "barcode-generator": {
+   "name": "条形码生成器",
+   "title": "条形码生成器 - 制作 Code 128、EAN-13、UPC-A、Code 39",
+   "summary": "输入数字或文本，选择条形码类型，并将条形码下载为 PNG 或 SVG 图片。"
+  },
+  "base64-encoder-decoder": {
+   "name": "Base64 编码解码",
+   "title": "Base64 编码解码器 - 在线转换文本",
+   "summary": "将文本转换为 Base64，或将 Base64 还原为文本。支持重音字符、非拉丁字母和表情符号。"
+  },
+  "bmi-calculator": {
+   "name": "BMI 计算器",
+   "title": "BMI 计算器 - 身体质量指数（公斤或磅）",
+   "summary": "输入体重和身高，即可查看你的 BMI、成人 BMI 分类，以及你的身高对应的正常体重范围。"
+  },
+  "break-even-calculator": {
+   "name": "盈亏平衡计算器",
+   "title": "盈亏平衡计算器 - 覆盖成本所需的销量和销售额",
+   "summary": "输入固定成本、售价和单位变动成本，查看覆盖成本需要售出多少件，以及达到利润目标需要多少件。"
+  },
+  "cagr-calculator": {
+   "name": "CAGR 计算器",
+   "title": "CAGR 计算器 - 复合年增长率",
+   "summary": "求出让投资从起始值增长到终值所需的稳定年增长率。"
+  },
+  "calorie-calculator": {
+   "name": "卡路里计算器",
+   "title": "卡路里计算器 - 减重或增重的每日热量",
+   "summary": "根据年龄、性别、身高、体重和活动水平，计算你每天所需的热量，并给出减重或增重的目标。"
+  },
+  "case-converter": {
+   "name": "大小写转换",
+   "title": "大小写转换 - 大写、小写、标题和驼峰命名",
+   "summary": "粘贴文本，即可在大写、小写、标题式大小写、句首大写以及 camelCase 等编程风格之间切换。"
+  },
+  "character-counter": {
+   "name": "字符计数器",
+   "title": "字符计数器 - 统计字符数并检查字数限制",
+   "summary": "统计文本的字符数，并查看距离常见限制还剩多少，例如帖子、短信或搜索结果描述。"
+  },
+  "color-converter": {
+   "name": "颜色转换器",
+   "title": "颜色转换器 - HEX、RGB、HSL 和 CMYK",
+   "summary": "输入或选取一种颜色，即可同时得到它的 HEX、RGB、HSL 和 CMYK 值，可直接复制。"
+  },
+  "color-picker": {
+   "name": "图片取色器",
+   "title": "图片取色器 - 获取 HEX、RGB 和 HSL 色值",
+   "summary": "添加一张图片，点击任意位置即可得到准确的 HEX、RGB 和 HSL 颜色，并查看图片中的主要颜色。"
+  },
+  "compound-interest-calculator": {
+   "name": "复利计算器",
+   "title": "复利计算器 - 支持每月存入",
+   "summary": "输入初始金额、利率和年数，还可加入每月存款，查看最终余额以及其中有多少是利息。"
+  },
+  "countdown-calculator": {
+   "name": "倒计时计算器",
+   "title": "日期倒计时 - 剩余天数、小时和分钟",
+   "summary": "选择日期和时间，即可看到以天、小时、分钟和秒显示的实时倒计时。时间过后，会显示已经过去了多久。"
+  },
+  "css-minifier": {
+   "name": "CSS 压缩",
+   "title": "CSS 压缩工具 - 在线压缩 CSS",
+   "summary": "粘贴 CSS，去掉注释、换行和多余空格，让文件更小、加载更快。"
+  },
+  "csv-to-json": {
+   "name": "CSV 转 JSON",
+   "title": "CSV 转 JSON 转换器 - 免费且私密",
+   "summary": "粘贴 CSV 或任何表格导出内容，即可得到整齐的 JSON。转换在你的设备上完成。"
+  },
+  "currency-converter": {
+   "name": "货币换算器",
+   "title": "货币换算器 - 160 多种货币实时汇率",
+   "summary": "输入金额，选择两种货币，即可按最新的每日汇率查看换算后的金额。"
+  },
+  "date-difference-calculator": {
+   "name": "日期差计算器",
+   "title": "日期差计算器 - 计算两个日期之间的天数",
+   "summary": "选择两个日期，查看它们相隔的年、月、日，总天数和总周数，以及其中有多少个工作日。"
+  },
+  "dice-roller": {
+   "name": "掷骰子和抛硬币",
+   "title": "掷骰子和抛硬币 - 掷 d20、2d6 等",
+   "summary": "按标准记法掷骰子，或抛硬币。每个结果都是真正随机的，并显示总和。"
+  },
+  "discount-calculator": {
+   "name": "折扣计算器",
+   "title": "折扣计算器 - 折后价和节省金额",
+   "summary": "查看商品打折后的价格，可叠加第二次折扣和销售税，也可以根据两个价格反推折扣。"
+  },
+  "due-date-calculator": {
+   "name": "预产期计算器",
+   "title": "预产期计算器 - 预产期和孕周",
+   "summary": "根据末次月经估算预产期，查看你已怀孕几周、处于哪个孕期阶段以及还剩多少天。"
+  },
+  "ebay-fee-calculator": {
+   "name": "eBay 费用计算器",
+   "title": "eBay 费用计算器 - 成交费和利润",
+   "summary": "输入售价、运费和成本，查看 eBay 的费用和你的利润。费率可根据你的类目修改。"
+  },
+  "email-signature-generator": {
+   "name": "邮件签名生成器",
+   "title": "邮件签名生成器 - 免费 HTML 签名制作",
+   "summary": "填写你的信息，查看预览，然后复制一份专业的邮件签名。"
+  },
+  "etsy-fee-calculator": {
+   "name": "Etsy 费用计算器",
+   "title": "Etsy 费用计算器 - 计算每笔销售的利润",
+   "summary": "输入售价、运费和成本，查看 Etsy 的每一项费用以及你最终的收入。所有费率均可修改。"
+  },
+  "fancy-text-generator": {
+   "name": "花式文字生成器",
+   "title": "花式文字生成器 - 可复制粘贴的酷炫字体",
+   "summary": "输入一次文字，即可看到 19 种样式的效果，每种都有复制按钮。"
+  },
+  "find-and-replace": {
+   "name": "查找和替换",
+   "title": "在线查找和替换文本 - 免费文本替换工具",
+   "summary": "粘贴文本，输入要查找的内容和替换成的内容，立即查看结果和替换次数。"
+  },
+  "flv-to-mp4": {
+   "name": "FLV 转 MP4",
+   "title": "FLV 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 FLV 视频，即可得到 MP4 文件。FFmpeg 在浏览器中运行，视频不会被上传。"
+  },
+  "fraction-calculator": {
+   "name": "分数计算器",
+   "title": "分数计算器 - 加、减、乘、除",
+   "summary": "可计算分数、带分数、整数和小数，并给出化简后的答案。"
+  },
+  "fuel-cost-calculator": {
+   "name": "油费计算器",
+   "title": "油费计算器 - 行程费用、MPG 和百公里油耗",
+   "summary": "输入行程距离、油耗和油价，查看需要多少燃油以及这趟行程的花费。"
+  },
+  "gpa-calculator": {
+   "name": "GPA 和成绩计算器",
+   "title": "GPA 计算器和期末成绩计算器",
+   "summary": "根据成绩和学分计算 GPA，把新学期加入总 GPA，并查看期末考试需要考多少分才能达到你想要的成绩。"
+  },
+  "gst-calculator": {
+   "name": "GST 计算器",
+   "title": "GST 计算器 - 加上或去掉 GST，含 CGST 和 SGST",
+   "summary": "为不含税价加上 GST，或从含税价中去掉 GST，还可以把税额拆分为 CGST 和 SGST。"
+  },
+  "hash-generator": {
+   "name": "哈希生成器",
+   "title": "哈希生成器 - 在线生成 SHA-256、SHA-1、SHA-512",
+   "summary": "为文本或任何文件生成 SHA-1、SHA-256、SHA-384 和 SHA-512 哈希，并用你拿到的校验和核对下载文件。"
+  },
+  "heic-to-jpg": {
+   "name": "HEIC 转 JPG",
+   "title": "HEIC 转 JPG 转换器 - iPhone 照片，无需上传",
+   "summary": "添加 iPhone 上的 HEIC 照片，即可得到能在任何设备上打开的 JPG 文件。不会上传任何内容。"
+  },
+  "html-formatter": {
+   "name": "HTML 格式化",
+   "title": "HTML 格式化工具 - 在线美化和缩进 HTML",
+   "summary": "粘贴 HTML，返回的结果中每个标签独占一行，缩进保持一致。"
+  },
+  "image-compressor": {
+   "name": "图片压缩",
+   "title": "图片压缩工具 - 缩小 JPG、PNG 和 WebP 体积",
+   "summary": "让照片和图形变得更小，无需上传到任何地方。一切都在你的浏览器中运行。"
+  },
+  "image-converter": {
+   "name": "图片格式转换",
+   "title": "图片格式转换器 - 转换 JPG、PNG 和 WebP",
+   "summary": "几秒钟内将图片从一种格式转换为另一种。转换在你的浏览器中私密运行。"
+  },
+  "image-cropper": {
+   "name": "图片裁剪",
+   "title": "图片裁剪工具 - 按任意尺寸或比例裁剪照片",
+   "summary": "选择照片，选定宽高比，移动并缩放裁剪框，然后下载裁剪后的图片。"
+  },
+  "image-resizer": {
+   "name": "图片尺寸调整",
+   "title": "图片尺寸调整 - 修改图片宽度和高度",
+   "summary": "设置精确尺寸、按百分比缩放，或选择预设。调整大小在你的浏览器中私密完成。"
+  },
+  "image-rotator": {
+   "name": "图片旋转",
+   "title": "在线旋转图片 - 免费旋转和翻转照片",
+   "summary": "把照片转正或做镜像。可向左或向右旋转、翻转，并以相同格式下载。"
+  },
+  "image-to-base64": {
+   "name": "图片转 Base64",
+   "title": "图片转 Base64 转换器 - Data URI 生成器",
+   "summary": "添加图片，并将其复制为 Base64 文本、data URI、HTML img 标签或 CSS 背景。"
+  },
+  "image-to-pdf": {
+   "name": "图片转 PDF",
+   "title": "图片转 PDF - 将 JPG 和 PNG 合并为一个 PDF",
+   "summary": "添加 JPG、PNG 或 WebP 图片，调整顺序，选择页面尺寸，然后下载一个 PDF。"
+  },
+  "image-to-text": {
+   "name": "图片转文字",
+   "title": "图片转文字 - 在设备上运行的免费 OCR",
+   "summary": "把文字图片变成可复制、可编辑的文本，支持 14 种语言。识别在你的设备上完成，不会上传任何内容。"
+  },
+  "invoice-generator": {
+   "name": "发票生成器",
+   "title": "发票生成器 - 免费 PDF 发票制作，无需注册",
+   "summary": "填写开票方和收票方，添加明细行，然后下载已算好合计的 PDF 发票。"
+  },
+  "javascript-minifier": {
+   "name": "JavaScript 压缩",
+   "title": "JavaScript 压缩工具 - 在线压缩 JS",
+   "summary": "粘贴 JavaScript，让它更小、加载更快。去掉注释和空格并缩短局部变量名，不会改变代码的功能。"
+  },
+  "jpg-to-pdf": {
+   "name": "JPG 转 PDF",
+   "title": "JPG 转 PDF 转换器 - 照片转 PDF，无需上传",
+   "summary": "添加 JPG 照片，调整顺序，并下载为一个 PDF。不会上传任何内容。"
+  },
+  "jpg-to-png": {
+   "name": "JPG 转 PNG",
+   "title": "JPG 转 PNG 转换器 - 免费、私密、无需上传",
+   "summary": "添加 JPG 照片，即可得到 PNG 文件。不会上传任何内容，因此处理个人照片也很安全。"
+  },
+  "json-formatter": {
+   "name": "JSON 格式化",
+   "title": "JSON 格式化工具 - 格式化、美化和压缩 JSON",
+   "summary": "粘贴 JSON，用缩进让它更易读，压缩成一行，或按键排序。出错时会显示行号和列号。"
+  },
+  "json-to-csv": {
+   "name": "JSON 转 CSV",
+   "title": "JSON 转 CSV 转换器 - 免费且私密",
+   "summary": "直接在浏览器中，把由对象组成的 JSON 数组转换为可在电子表格中打开的 CSV。"
+  },
+  "json-validator": {
+   "name": "JSON 校验",
+   "title": "JSON 校验工具 - 在线检查 JSON 并查找错误",
+   "summary": "粘贴 JSON，立即知道它是否有效；如果无效，还会指出第一处错误的位置。"
+  },
+  "jwt-decoder": {
+   "name": "JWT 解码",
+   "title": "JWT 解码器 - 在线读取 JSON Web Token",
+   "summary": "解码 JWT，查看它的头部、声明和过期时间。你的令牌只保留在浏览器中。"
+  },
+  "loan-emi-calculator": {
+   "name": "贷款月供计算器",
+   "title": "贷款 EMI 计算器 - 月供和利息",
+   "summary": "输入贷款金额、利率和期限，查看月供、总利息以及逐期还款计划表。"
+  },
+  "lorem-ipsum-generator": {
+   "name": "Lorem Ipsum 生成器",
+   "title": "Lorem Ipsum 生成器 - 设计用占位文本",
+   "summary": "为设计稿和样机生成占位文本：选择段落、句子或单词的数量，然后复制结果。"
+  },
+  "markup-calculator": {
+   "name": "加价率计算器",
+   "title": "加价率计算器 - 价格、利润和利润率",
+   "summary": "用加价率把成本换算成售价，或从价格和利润率反推，并同时查看利润、加价率和利润率。"
+  },
+  "mkv-to-avi": {
+   "name": "MKV 转 AVI",
+   "title": "MKV 转 AVI 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MKV 视频，即可得到 AVI 文件。FFmpeg 在浏览器中运行，视频不会被上传。"
+  },
+  "mkv-to-mp4": {
+   "name": "MKV 转 MP4",
+   "title": "MKV 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MKV 视频，即可得到 MP4 文件。转换在你的设备上完成，视频不会被上传。"
+  },
+  "morse-code-translator": {
+   "name": "摩尔斯电码翻译",
+   "title": "摩尔斯电码翻译器 - 文本与摩尔斯电码互转",
+   "summary": "将文字转换为点和划，或解码摩尔斯电码，并能以蜂鸣声播放出来。"
+  },
+  "mortgage-calculator": {
+   "name": "房贷计算器",
+   "title": "房贷计算器 - 含税的月供",
+   "summary": "根据房价、首付、利率和期限查看每月房贷还款额，并计入房产税、保险和 HOA 费用。"
+  },
+  "mov-to-gif": {
+   "name": "MOV 转 GIF",
+   "title": "MOV 转 GIF 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MOV 视频，制作一段简短的 GIF 动图。你可以设置起点、时长、宽度和流畅度。"
+  },
+  "mov-to-mp4": {
+   "name": "MOV 转 MP4",
+   "title": "MOV 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MOV 视频，即可得到 MP4 文件。转换在你的设备上完成，视频不会被上传。"
+  },
+  "mp4-to-avi": {
+   "name": "MP4 转 AVI",
+   "title": "MP4 转 AVI 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MP4 视频，即可得到 AVI 文件。FFmpeg 在浏览器中运行，视频不会被上传。"
+  },
+  "mp4-to-gif": {
+   "name": "MP4 转 GIF",
+   "title": "MP4 转 GIF 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MP4 视频，制作一段简短的 GIF 动图。你可以设置起点、时长、宽度和流畅度。"
+  },
+  "mp4-to-mov": {
+   "name": "MP4 转 MOV",
+   "title": "MP4 转 MOV 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MP4 视频，即可得到 MOV 文件。转换在你的设备上完成，视频不会被上传。"
+  },
+  "mp4-to-mp3": {
+   "name": "MP4 转 MP3",
+   "title": "MP4 转 MP3 转换器 - 免费提取音频",
+   "summary": "把视频中的音频变成 MP3 文件。选择音质后下载，无需上传视频。"
+  },
+  "mp4-to-webm": {
+   "name": "MP4 转 WebM",
+   "title": "MP4 转 WebM 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MP4 视频，即可得到 WebM 文件。转换在你的设备上完成，视频不会被上传。"
+  },
+  "mpeg-to-mp4": {
+   "name": "MPEG 转 MP4",
+   "title": "MPEG 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MPEG 视频，即可得到 MP4 文件。FFmpeg 在浏览器中运行，视频不会被上传。"
+  },
+  "mts-to-mp4": {
+   "name": "MTS 转 MP4",
+   "title": "MTS 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 MTS 视频，即可得到 MP4 文件。转换在你的设备上完成，视频不会被上传。"
+  },
+  "number-base-converter": {
+   "name": "进制转换器",
+   "title": "进制转换器 - 二进制、十进制、十六进制、八进制",
+   "summary": "输入某一进制的数字，即可看到它的二进制、八进制、十进制和十六进制形式，以及最高 36 进制的其他进制。"
+  },
+  "number-to-words": {
+   "name": "数字转文字",
+   "title": "数字转文字转换器 - 数字和支票金额",
+   "summary": "把数字转换为文字，支持负数、小数，以及美元、英镑或欧元的支票金额。"
+  },
+  "online-timer": {
+   "name": "在线计时器",
+   "title": "在线计时器 - 带闹铃的免费倒计时",
+   "summary": "一个简单的倒计时器，带有快捷预设、暂停和继续功能，时间到时会发出提示音。"
+  },
+  "pace-calculator": {
+   "name": "配速计算器",
+   "title": "跑步配速计算器 - 配速、速度和比赛用时",
+   "summary": "输入距离和用时，得到你的配速和速度，并看看这对其他比赛距离意味着什么。"
+  },
+  "password-generator": {
+   "name": "密码生成器",
+   "title": "密码生成器 - 创建高强度随机密码",
+   "summary": "一键生成高强度随机密码。可选择长度和要包含的字符类型。"
+  },
+  "password-strength-checker": {
+   "name": "密码强度检测",
+   "title": "密码强度检测 - 你的密码有多强？",
+   "summary": "了解你的密码有多强，以及如何让它更强。所有检测都在你的设备上完成。"
+  },
+  "pdf-compressor": {
+   "name": "PDF 压缩",
+   "title": "PDF 压缩工具 - 在线缩小 PDF 文件",
+   "summary": "选择 PDF，选定压缩级别，然后下载更小的文件。对由照片和扫描件制成的 PDF 效果最好。"
+  },
+  "pdf-merger": {
+   "name": "PDF 合并",
+   "title": "PDF 合并工具 - 把多个 PDF 合并为一个",
+   "summary": "添加两个或更多 PDF 文件，调整顺序，然后下载合并后的一个 PDF。"
+  },
+  "pdf-metadata-viewer": {
+   "name": "PDF 元数据查看",
+   "title": "PDF 元数据查看器 - 查看作者、日期和生成程序",
+   "summary": "添加 PDF，查看它的文档属性：谁制作的、用什么程序、什么时候，以及共有多少页。"
+  },
+  "pdf-page-deleter": {
+   "name": "PDF 删除页面",
+   "title": "在线删除 PDF 页面 - 免费移除页面",
+   "summary": "输入不需要的页码，例如 2, 5-7，即可得到去掉这些页面的新 PDF。"
+  },
+  "pdf-page-extractor": {
+   "name": "PDF 提取页面",
+   "title": "PDF 页面提取 - 提取或删除 PDF 页面",
+   "summary": "选择 PDF，输入要保留或删除的页码，然后下载新的 PDF。"
+  },
+  "pdf-rotator": {
+   "name": "PDF 旋转",
+   "title": "在线旋转 PDF - 免费旋转 PDF 页面",
+   "summary": "修正横着或倒置的页面。可旋转所有页面，或只旋转你选择的页面，然后下载新的 PDF。"
+  },
+  "pdf-splitter": {
+   "name": "PDF 拆分",
+   "title": "PDF 拆分工具 - 按页或页码范围拆分 PDF",
+   "summary": "选择 PDF，按每页、每几页或自定义页码范围拆分。多个文件会一起打包保存为 ZIP。"
+  },
+  "pdf-to-jpg": {
+   "name": "PDF 转 JPG",
+   "title": "PDF 转 JPG 转换器 - 把 PDF 页面变成图片",
+   "summary": "把 PDF 的每一页转换为 JPG 图片。选择分辨率和质量，然后下载单张图片或 ZIP。"
+  },
+  "pdf-to-text": {
+   "name": "PDF 转文本",
+   "title": "PDF 转文本 - 提取 PDF 中的文字",
+   "summary": "逐页提取 PDF 中的全部文字，然后复制，或下载为纯文本文件。"
+  },
+  "pdf-watermark": {
+   "name": "PDF 水印工具",
+   "title": "在线给 PDF 添加水印 - 免费文字水印",
+   "summary": "在 PDF 的页面上加盖文字。可选择文字内容、大小、颜色、方向以及淡化程度。"
+  },
+  "percentage-calculator": {
+   "name": "百分比计算器",
+   "title": "百分比计算器 - 求百分比、变化率等",
+   "summary": "四种常见的百分比计算集于一处，输入时即可立即得出答案。"
+  },
+  "png-to-jpg": {
+   "name": "PNG 转 JPG",
+   "title": "PNG 转 JPG 转换器 - 免费获得更小的文件",
+   "summary": "添加 PNG 图片，即可得到更小的 JPG 文件，并带有质量滑块。不会上传任何内容。"
+  },
+  "profit-margin-calculator": {
+   "name": "利润率计算器",
+   "title": "利润率计算器 - 利润率、加价率和价格",
+   "summary": "输入成本和售价，查看利润、利润率和加价率；也可设定目标利润率或加价率来求出价格。"
+  },
+  "qr-code-generator": {
+   "name": "二维码生成器",
+   "title": "二维码生成器 - 免费，无需注册，PNG 和 SVG",
+   "summary": "输入或粘贴链接或任意文本，即可得到可下载为 PNG 或 SVG 的二维码。二维码在你的浏览器中生成。"
+  },
+  "random-number-generator": {
+   "name": "随机数生成器",
+   "title": "随机数生成器 - 快速抽取随机数字",
+   "summary": "设定最小值、最大值和需要的数量。开启“不重复”可用于抽签，例如彩票或抽奖号码。"
+  },
+  "random-picker-wheel": {
+   "name": "随机转盘",
+   "title": "随机转盘 - 转一转选出名字",
+   "summary": "输入名字或选项，转动转盘，让运气来决定。移除中奖者后再转一次，即可抽出多位。"
+  },
+  "remove-duplicate-lines": {
+   "name": "删除重复行",
+   "title": "删除重复行 - 免费在线行去重工具",
+   "summary": "粘贴列表，即可得到去掉所有重复行的结果。每行保留第一次出现的那份，并保持原来的顺序。"
+  },
+  "remove-extra-spaces": {
+   "name": "删除多余空格",
+   "title": "删除多余空格 - 在线清理文本中的空格",
+   "summary": "粘贴文本，去掉连续空格、行尾空格、从网页复制来的怪异空格，以及过多的空行。"
+  },
+  "reorder-pdf-pages": {
+   "name": "PDF 页面排序",
+   "title": "PDF 页面重新排序 - 移动和删除页面",
+   "summary": "以小图查看 PDF 的每一页，把页面移到新的顺序，删除不需要的页面，然后保存结果。"
+  },
+  "roas-break-even-calculator": {
+   "name": "保本 ROAS 计算器",
+   "title": "保本 ROAS 计算器 - 盈利所需的 ROAS",
+   "summary": "输入一笔订单的价格和成本，求出广告刚好保本的 ROAS，以及达成利润目标所需的 ROAS。"
+  },
+  "roas-calculator": {
+   "name": "ROAS 计算器",
+   "title": "ROAS 计算器 - 广告支出回报率和保本点",
+   "summary": "输入广告支出和它带来的收入，即可得到 ROAS。再加上你的利润率，可查看保本 ROAS 和扣除广告支出后的利润。"
+  },
+  "roi-calculator": {
+   "name": "ROI 计算器",
+   "title": "ROI 计算器 - 投资回报率和年化收益率",
+   "summary": "输入你的投入和它现在的价值，查看利润、投资回报率；如果加上年数，还能得到平均年回报率。"
+  },
+  "roman-numeral-converter": {
+   "name": "罗马数字转换器",
+   "title": "罗马数字转换器 - 数字与罗马数字互转",
+   "summary": "输入数字或罗马数字，立即得到另一种写法。"
+  },
+  "salary-calculator": {
+   "name": "工资计算器",
+   "title": "工资计算器 - 时薪、月薪和年薪",
+   "summary": "输入任意周期的薪酬，即可看到对应的时薪、日薪、周薪、双周薪、月薪和年薪，然后估算你的税后到手工资。"
+  },
+  "sales-tax-calculator": {
+   "name": "销售税计算器",
+   "title": "销售税计算器 - 加上或去掉销售税",
+   "summary": "使用你自己的综合税率，为价格加上销售税，或从总额中去掉销售税。"
+  },
+  "shipping-cost-calculator": {
+   "name": "运费计算器",
+   "title": "运费计算器 - 体积重量和计费重量",
+   "summary": "输入包裹尺寸、重量和承运商的费率，查看体积重量、计费重量和运费。"
+  },
+  "shopify-profit-calculator": {
+   "name": "Shopify 利润计算器",
+   "title": "Shopify 利润计算器 - 每单和每月利润",
+   "summary": "输入一笔典型订单，查看扣除 Shopify 费用和你的成本后，每单利润、利润率和每月利润。"
+  },
+  "sign-pdf": {
+   "name": "PDF 签名",
+   "title": "在线签署 PDF - 手写或输入你的签名",
+   "summary": "手写或输入你的签名，放到 PDF 的任意页面上，并保存已签名的副本，全部在浏览器中完成。"
+  },
+  "slug-generator": {
+   "name": "Slug 生成器",
+   "title": "Slug 生成器 - 把任意标题变成 URL Slug",
+   "summary": "根据页面标题或任何文本，生成整洁、利于搜索的 URL Slug。"
+  },
+  "stopwatch": {
+   "name": "秒表",
+   "title": "在线秒表 - 带分段计时的免费秒表",
+   "summary": "用精确的秒表为任何事情计时。记录分段，并一眼看出最快和最慢的一段。"
+  },
+  "storage-calculator": {
+   "name": "存储容量计算器",
+   "title": "存储容量计算器 - GB、MB、TB 和可存放的文件数",
+   "summary": "在十进制和二进制单位之间转换数据大小，并算出给定容量能放下多少个指定大小的文件。"
+  },
+  "svg-to-png": {
+   "name": "SVG 转 PNG",
+   "title": "SVG 转 PNG 转换器 - 免费，在设备上完成",
+   "summary": "按你选择的尺寸，把 SVG 变成清晰的 PNG、JPG 或 WebP 图片，无需上传。"
+  },
+  "text-diff-checker": {
+   "name": "文本对比",
+   "title": "文本对比工具 - 并排比较两段文本",
+   "summary": "粘贴原文和修改后的版本，查看哪些行被添加、删除或保留，并高亮显示改动的词。"
+  },
+  "text-formatter": {
+   "name": "文本格式化",
+   "title": "文本格式化工具 - 删除多余空格和换行",
+   "summary": "粘贴文本，勾选需要的清理步骤，例如删除多余空格、空行和重复行，或对行排序。"
+  },
+  "text-reverser": {
+   "name": "文本反转",
+   "title": "文本反转工具 - 在线反转文字、词语和行",
+   "summary": "用四种方式反转文本：每个字符、词语顺序、每个词内部的字母，或行的顺序。"
+  },
+  "text-sorter": {
+   "name": "文本排序",
+   "title": "文本排序工具 - 在线按字母顺序排序行",
+   "summary": "粘贴列表，按字母顺序、自然顺序、数字、长度或随机方式对行排序。"
+  },
+  "text-to-binary": {
+   "name": "文本转二进制",
+   "title": "文本转二进制转换器 - 二进制、十六进制和十进制",
+   "summary": "把文本转换为二进制、十六进制、十进制或八进制编码，也可以转换回来。"
+  },
+  "time-zone-converter": {
+   "name": "时区转换器",
+   "title": "时区转换器 - 对比世界各地的时间",
+   "summary": "输入某个时区的日期和时间，查看全球主要城市的当地时间，如果日期不同也会一并显示。"
+  },
+  "tip-calculator": {
+   "name": "小费计算器",
+   "title": "小费计算器 - 分摊账单和小费",
+   "summary": "为账单加上小费，选择百分比，并在同桌所有人之间公平分摊总额。"
+  },
+  "unit-converter": {
+   "name": "单位换算器",
+   "title": "单位换算器 - 长度、重量、温度等",
+   "summary": "选择类别，输入数值，输入时即可看到公制、美制和英制单位之间的换算结果。"
+  },
+  "unix-timestamp-converter": {
+   "name": "Unix 时间戳转换",
+   "title": "Unix 时间戳转换器 - 时间戳转日期",
+   "summary": "把 Unix 时间戳（秒或毫秒）转换为日期，也可把日期转换为时间戳。并可实时查看当前时间。"
+  },
+  "url-encoder-decoder": {
+   "name": "URL 编码解码",
+   "title": "URL 编码解码器 - 在线百分号编码",
+   "summary": "把 URL 中的特殊字符编码为 %XX，或把 URL 解码还原为可读文本。"
+  },
+  "url-shortener": {
+   "name": "短链接生成",
+   "title": "短链接生成器 - 免费制作短链接，无需注册",
+   "summary": "粘贴长链接，得到一个指向同一页面的短链接。复制后即可随处分享。"
+  },
+  "utm-link-builder": {
+   "name": "UTM 链接生成器",
+   "title": "UTM 链接生成器 - 为链接添加活动追踪",
+   "summary": "为任何网址添加活动追踪标签，让你的统计分析显示每位访客来自哪个链接、邮件或广告。"
+  },
+  "uuid-generator": {
+   "name": "UUID 生成器",
+   "title": "UUID 生成器 - 在线生成随机 v4 UUID",
+   "summary": "一次生成一个或最多 1,000 个随机 UUID（也叫 GUID），并全部复制。"
+  },
+  "vat-calculator": {
+   "name": "VAT 计算器",
+   "title": "VAT 计算器 - 为价格加上或去掉 VAT",
+   "summary": "为不含税价加上 VAT，或从含税价中去掉 VAT，并查看不含税金额、VAT 和总额。"
+  },
+  "video-compressor": {
+   "name": "视频压缩",
+   "title": "视频压缩工具 - 缩小视频文件",
+   "summary": "用从轻度到强力的三个简单级别缩小视频体积。视频不会被上传。"
+  },
+  "webm-to-mp4": {
+   "name": "WebM 转 MP4",
+   "title": "WebM 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 WebM 视频，即可得到 MP4 文件。转换在你的设备上完成，视频不会被上传。"
+  },
+  "webp-converter": {
+   "name": "WebP 转换器",
+   "title": "WebP 转换器 - 图片与 WebP 互相转换",
+   "summary": "把图片转换为 WebP 让网站更快，或把 WebP 文件转换为随处可开的 JPG 或 PNG。"
+  },
+  "wmv-to-mp4": {
+   "name": "WMV 转 MP4",
+   "title": "WMV 转 MP4 转换器 - 免费、私密、无需上传",
+   "summary": "选择 WMV 视频，即可得到 MP4 文件。FFmpeg 在浏览器中运行，视频不会被上传。"
+  },
+  "word-counter": {
+   "name": "字数统计",
+   "title": "字数统计 - 统计字数、字符和句子",
+   "summary": "粘贴或输入文本，查看字数、字符数、句子数和段落数，以及阅读时间。"
+  }
+ }
+}

@@ -1,7 +1,9 @@
 'use client';
 
+import Link from 'next/link';
 import Script from 'next/script';
 import { useEffect, useState } from 'react';
+import { useI18n } from '@/i18n/I18n';
 import { CONSENT_EVENT, CONSENT_KEY, GA_ID, parseConsent, type Consent } from '@/lib/analytics';
 
 function readConsent(): Consent | null {
@@ -18,16 +20,18 @@ function writeConsent(value: Consent | null) {
 
 /** Footer button that lets a visitor open the consent banner again. Shown only when analytics is configured. */
 export function PrivacySettingsButton() {
+  const { tr } = useI18n();
   if (!GA_ID) return null;
   return (
     <button type="button" className="link-button" onClick={() => writeConsent(null)}>
-      Privacy settings
+      {tr('footer.privacySettings')}
     </button>
   );
 }
 
 /** Consent banner plus Google Analytics. Analytics loads only after the visitor accepts. */
 export function Analytics() {
+  const { tr } = useI18n();
   const [ready, setReady] = useState(false);
   const [consent, setConsent] = useState<Consent | null>(null);
 
@@ -50,14 +54,14 @@ export function Analytics() {
         </>
       )}
       {consent === null && (
-        <div className="consent-banner" role="region" aria-label="Cookie consent">
+        <div className="consent-banner" role="region" aria-label={tr('consent.label')}>
           <p>
-            We would like to use Google Analytics to count visits and see which tools people use. It sets cookies. Your files and text never leave your device either way.{' '}
-            <a href="/privacy#cookies">Privacy Policy</a>
+            {tr('consent.text')}{' '}
+            <Link href="/privacy#cookies" lang="en">{tr('consent.privacy')}</Link>
           </p>
           <div className="consent-actions">
-            <button type="button" className="btn" onClick={() => writeConsent('denied')}>Decline</button>
-            <button type="button" className="btn btn-primary" onClick={() => writeConsent('granted')}>Accept</button>
+            <button type="button" className="btn" onClick={() => writeConsent('denied')}>{tr('consent.decline')}</button>
+            <button type="button" className="btn btn-primary" onClick={() => writeConsent('granted')}>{tr('consent.accept')}</button>
           </div>
         </div>
       )}

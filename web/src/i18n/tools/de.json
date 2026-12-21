@@ -1,0 +1,676 @@
+{
+ "privacy": [
+  "Dieses Tool speichert den gekürzten Link auf unserem Server, damit der Kurzlink funktioniert. Sonst wird nichts über Sie gespeichert. Siehe Datenschutzerklärung.",
+  "🔒 Alles wird in Ihrem Browser berechnet. Nichts wird hochgeladen.",
+  "🔒 Alles wird in Ihrem Browser berechnet. Nichts wird hochgeladen. Die Ergebnisse sind Schätzungen und keine Finanzberatung.",
+  "🔒 Alles wird in Ihrem Browser berechnet. Nichts wird hochgeladen. Steuerbeträge sind Schätzungen auf Basis der von Ihnen eingegebenen Sätze.",
+  "🔒 Alles wird in Ihrem Browser erstellt. Nichts wird irgendwohin gesendet.",
+  "🔒 Alles wird in Ihrem Browser erstellt. Nichts wird hochgeladen.",
+  "🔒 Alles läuft in Ihrem Browser. Nichts wird hochgeladen.",
+  "🔒 Das Hashing erfolgt in Ihrem Browser. Ihre Texte und Dateien werden nie hochgeladen.",
+  "🔒 Passwörter werden in Ihrem Browser erzeugt und nie gesendet oder gespeichert.",
+  "🔒 Das PDF wird auf Ihrem Gerät erstellt. Ihre Bilder werden nie hochgeladen.",
+  "🔒 Ihre PDF-Dateien werden auf Ihrem Gerät verarbeitet. Sie werden nie hochgeladen.",
+  "🔒 Ihr PDF wird auf Ihrem Gerät verarbeitet. Es wird nie hochgeladen.",
+  "🔒 Ihre SVG-Datei wird auf Ihrem Gerät gezeichnet. Nichts wird hochgeladen.",
+  "🔒 Ihre Beträge bleiben in Ihrem Browser. Nur die tägliche Kurstabelle wird von ExchangeRate-API heruntergeladen.",
+  "🔒 Ihr Code bleibt in Ihrem Browser. Nichts wird hochgeladen.",
+  "🔒 Ihre Daten werden in Ihrem Browser konvertiert. Nichts wird hochgeladen.",
+  "🔒 Ihre Dateien bleiben auf Ihrem Gerät. Nichts wird hochgeladen.",
+  "🔒 Ihr Bild wird auf Ihrem Gerät zugeschnitten. Es wird nie hochgeladen.",
+  "🔒 Ihre Bilder bleiben auf Ihrem Gerät. Nichts wird hochgeladen.",
+  "🔒 Ihre Liste bleibt in Ihrem Browser. Nichts wird hochgeladen.",
+  "🔒 Ihre Zahlen bleiben in Ihrem Browser. Nichts wird hochgeladen.",
+  "🔒 Ihr Passwort wird in Ihrem Browser geprüft. Es wird nie gesendet oder gespeichert.",
+  "🔒 Ihre Fotos bleiben auf Ihrem Gerät. Nichts wird hochgeladen.",
+  "🔒 Ihr Bild wird auf Ihrem Gerät gelesen. Es wird nie hochgeladen.",
+  "🔒 Ihr Text wird in Ihrem Browser konvertiert. Nichts wird hochgeladen.",
+  "🔒 Ihr Text wird in Ihrem Browser in einen QR-Code umgewandelt. Nichts wird hochgeladen oder gespeichert.",
+  "🔒 Ihr Text bleibt in Ihrem Browser. Nichts wird hochgeladen.",
+  "🔒 Ihr Token wird in Ihrem Browser dekodiert. Nichts wird hochgeladen.",
+  "🔒 Ihr Video bleibt auf Ihrem Gerät. Nichts wird hochgeladen.",
+  "🔒 Ihr Video bleibt auf Ihrem Gerät. Nichts wird hochgeladen. Bei der ersten Nutzung werden etwa 30 MB Konverter-Code heruntergeladen, die Ihr Browser danach speichert."
+ ],
+ "tools": {
+  "3gp-to-mp4": {
+   "name": "3GP in MP4 umwandeln",
+   "title": "3GP in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein 3GP-Video und erhalten Sie eine MP4-Datei. Die Umwandlung läuft auf Ihrem Gerät, Ihr Video wird also nie hochgeladen."
+  },
+  "add-page-numbers-to-pdf": {
+   "name": "Seitenzahlen in PDF einfügen",
+   "title": "Seitenzahlen in PDF einfügen - Kostenlos und privat",
+   "summary": "Nummerieren Sie die Seiten eines PDFs in Ihrem Browser. Wählen Sie Stil und Position, beginnen Sie auf beliebiger Seite und laden Sie das Ergebnis herunter."
+  },
+  "age-calculator": {
+   "name": "Altersrechner",
+   "title": "Altersrechner - Ihr genaues Alter in Jahren und Tagen",
+   "summary": "Geben Sie ein Geburtsdatum ein und sehen Sie das genaue Alter, wie viele Tage Sie gelebt haben und wann der nächste Geburtstag ist."
+  },
+  "amazon-fba-calculator": {
+   "name": "Amazon-FBA-Rechner",
+   "title": "Amazon-FBA-Rechner - Gewinn und Break-even-Preis",
+   "summary": "Geben Sie Preis, Produktkosten und Amazon-Gebühren ein und sehen Sie den Gewinn pro Stück, die Marge, den ROI und den niedrigsten Preis, bei dem Sie kostendeckend arbeiten."
+  },
+  "average-calculator": {
+   "name": "Durchschnittsrechner",
+   "title": "Durchschnittsrechner - Mittelwert, Median, Modus",
+   "summary": "Fügen Sie eine Zahlenliste ein und erhalten Sie Mittelwert, Median, Modus, Spannweite, Summe, Varianz und Standardabweichung."
+  },
+  "avi-to-mp4": {
+   "name": "AVI in MP4 umwandeln",
+   "title": "AVI in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein AVI-Video und erhalten Sie eine MP4-Datei. FFmpeg läuft direkt in Ihrem Browser, Ihr Video wird also nie hochgeladen."
+  },
+  "avif-to-jpg": {
+   "name": "AVIF in JPG umwandeln",
+   "title": "AVIF in JPG umwandeln - Kostenlos, auf Ihrem Gerät",
+   "summary": "Wandeln Sie AVIF-Bilder in JPG- oder PNG-Dateien um, die überall geöffnet werden können, ohne sie irgendwohin hochzuladen."
+  },
+  "barcode-generator": {
+   "name": "Barcode-Generator",
+   "title": "Barcode-Generator - Code 128, EAN-13, UPC-A, Code 39",
+   "summary": "Geben Sie eine Zahl oder einen Text ein, wählen Sie einen Barcode-Typ und laden Sie den Barcode als PNG- oder SVG-Bild herunter."
+  },
+  "base64-encoder-decoder": {
+   "name": "Base64 kodieren / dekodieren",
+   "title": "Base64 kodieren und dekodieren - Text online umwandeln",
+   "summary": "Wandeln Sie Text in Base64 um oder Base64 zurück in Text. Funktioniert mit Umlauten, nicht-lateinischen Schriften und Emoji."
+  },
+  "bmi-calculator": {
+   "name": "BMI-Rechner",
+   "title": "BMI-Rechner - Body-Mass-Index in kg oder lb",
+   "summary": "Geben Sie Gewicht und Größe ein und sehen Sie Ihren BMI, Ihre BMI-Kategorie für Erwachsene und den Gewichtsbereich, der für Ihre Größe als normal gilt."
+  },
+  "break-even-calculator": {
+   "name": "Break-even-Rechner",
+   "title": "Break-even-Rechner - Gewinnschwelle und Absatzmenge",
+   "summary": "Geben Sie Fixkosten, Preis und variable Kosten pro Stück ein und sehen Sie, wie viele Stück Ihre Kosten decken und wie viele ein Gewinnziel erreichen."
+  },
+  "cagr-calculator": {
+   "name": "CAGR-Rechner",
+   "title": "CAGR-Rechner - Jährliche Wachstumsrate berechnen",
+   "summary": "Ermitteln Sie die gleichmäßige jährliche Wachstumsrate, die eine Investition vom Anfangswert zum Endwert führt."
+  },
+  "calorie-calculator": {
+   "name": "Kalorienrechner",
+   "title": "Kalorienrechner - Tagesbedarf zum Ab- oder Zunehmen",
+   "summary": "Berechnen Sie Ihren täglichen Kalorienbedarf aus Alter, Geschlecht, Größe, Gewicht und Aktivität, mit Zielwerten zum Abnehmen oder Zunehmen."
+  },
+  "case-converter": {
+   "name": "Groß- und Kleinschreibung ändern",
+   "title": "Groß- und Kleinschreibung ändern - GROSS, klein, camelCase",
+   "summary": "Fügen Sie Ihren Text ein und wechseln Sie zwischen Großbuchstaben, Kleinbuchstaben, Titelschreibung, Satzschreibung und Programmierstilen wie camelCase."
+  },
+  "character-counter": {
+   "name": "Zeichenzähler",
+   "title": "Zeichenzähler - Zeichen zählen und Limits prüfen",
+   "summary": "Zählen Sie die Zeichen Ihres Textes und sehen Sie, wie viele für gängige Limits übrig bleiben, etwa für einen Beitrag, eine SMS oder eine Suchergebnis-Beschreibung."
+  },
+  "color-converter": {
+   "name": "Farbkonverter",
+   "title": "Farbkonverter - HEX, RGB, HSL und CMYK",
+   "summary": "Geben Sie eine Farbe ein oder wählen Sie eine aus und erhalten Sie HEX-, RGB-, HSL- und CMYK-Werte auf einmal, bereit zum Kopieren."
+  },
+  "color-picker": {
+   "name": "Farbpipette für Bilder",
+   "title": "Farbpipette für Bilder - HEX-, RGB- und HSL-Codes",
+   "summary": "Fügen Sie ein Bild hinzu, klicken Sie auf eine beliebige Stelle, um die genaue Farbe als HEX, RGB und HSL zu erhalten, und sehen Sie die Hauptfarben des Bildes."
+  },
+  "compound-interest-calculator": {
+   "name": "Zinseszinsrechner",
+   "title": "Zinseszinsrechner mit monatlichen Einzahlungen",
+   "summary": "Geben Sie Startbetrag, Zinssatz und Laufzeit in Jahren ein, optional mit monatlichen Einzahlungen, und sehen Sie das Endkapital und den Zinsanteil."
+  },
+  "countdown-calculator": {
+   "name": "Countdown-Rechner",
+   "title": "Countdown bis zu einem Datum - Tage, Stunden, Minuten",
+   "summary": "Wählen Sie Datum und Uhrzeit und sehen Sie einen Live-Countdown in Tagen, Stunden, Minuten und Sekunden. Nach Ablauf wird angezeigt, wie lange es her ist."
+  },
+  "css-minifier": {
+   "name": "CSS minimieren",
+   "title": "CSS minimieren - CSS online komprimieren",
+   "summary": "Fügen Sie CSS ein, um Kommentare, Zeilenumbrüche und überflüssige Leerzeichen zu entfernen, damit die Datei kleiner ist und schneller lädt."
+  },
+  "csv-to-json": {
+   "name": "CSV in JSON umwandeln",
+   "title": "CSV in JSON umwandeln - Kostenlos und privat",
+   "summary": "Fügen Sie eine CSV oder einen beliebigen Tabellenexport ein und erhalten Sie sauberes JSON. Die Umwandlung erfolgt auf Ihrem Gerät."
+  },
+  "currency-converter": {
+   "name": "Währungsrechner",
+   "title": "Währungsrechner - Aktuelle Kurse für über 160 Währungen",
+   "summary": "Geben Sie einen Betrag ein, wählen Sie zwei Währungen und sehen Sie den umgerechneten Betrag zum neuesten Tageskurs."
+  },
+  "date-difference-calculator": {
+   "name": "Datumsrechner",
+   "title": "Datumsrechner - Tage zwischen zwei Daten",
+   "summary": "Wählen Sie zwei Daten und sehen Sie die Zeitspanne in Jahren, Monaten und Tagen, die Gesamtzahl der Tage und Wochen und wie viele davon Werktage sind."
+  },
+  "dice-roller": {
+   "name": "Würfel und Münzwurf",
+   "title": "Würfel und Münzwurf - W20, 2W6 und mehr online",
+   "summary": "Würfeln Sie in Standardnotation oder werfen Sie Münzen. Jedes Ergebnis ist echt zufällig und wird mit der Summe angezeigt."
+  },
+  "discount-calculator": {
+   "name": "Rabattrechner",
+   "title": "Rabattrechner - Verkaufspreis und Ersparnis",
+   "summary": "Sehen Sie, was ein Artikel nach Rabatt kostet, auch mit zweitem Rabatt und Umsatzsteuer, oder berechnen Sie den Rabatt aus zwei Preisen."
+  },
+  "due-date-calculator": {
+   "name": "Geburtstermin-Rechner",
+   "title": "Geburtstermin-Rechner - Entbindungstermin und SSW",
+   "summary": "Schätzen Sie Ihren Geburtstermin anhand der letzten Periode, sehen Sie, in welcher Woche und welchem Trimester Sie sind und wie viele Tage noch bleiben."
+  },
+  "ebay-fee-calculator": {
+   "name": "eBay-Gebührenrechner",
+   "title": "eBay-Gebührenrechner - Verkaufsprovision und Gewinn",
+   "summary": "Geben Sie Preis, Versand und Kosten ein und sehen Sie die eBay-Gebühren und Ihren Gewinn. Die Sätze lassen sich für Ihre Kategorie anpassen."
+  },
+  "email-signature-generator": {
+   "name": "E-Mail-Signatur-Generator",
+   "title": "E-Mail-Signatur-Generator - HTML-Signatur erstellen",
+   "summary": "Tragen Sie Ihre Daten ein, prüfen Sie die Vorschau und kopieren Sie eine professionelle E-Mail-Signatur."
+  },
+  "etsy-fee-calculator": {
+   "name": "Etsy-Gebührenrechner",
+   "title": "Etsy-Gebührenrechner - Gewinn pro Verkauf berechnen",
+   "summary": "Geben Sie Preis, Versand und Kosten ein und sehen Sie alle Etsy-Gebühren und was Ihnen bleibt. Alle Sätze lassen sich anpassen."
+  },
+  "fancy-text-generator": {
+   "name": "Textgenerator für ausgefallene Schrift",
+   "title": "Ausgefallene Schriften - Coole Texte kopieren und einfügen",
+   "summary": "Einmal tippen und Ihren Text in 19 Stilen sehen, jeweils mit einer Kopieren-Schaltfläche."
+  },
+  "find-and-replace": {
+   "name": "Suchen und Ersetzen",
+   "title": "Text suchen und ersetzen - Kostenlos online",
+   "summary": "Fügen Sie Ihren Text ein, geben Sie ein, was gesucht und was stattdessen eingesetzt werden soll, und sehen Sie sofort das Ergebnis und die Anzahl der Ersetzungen."
+  },
+  "flv-to-mp4": {
+   "name": "FLV in MP4 umwandeln",
+   "title": "FLV in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein FLV-Video und erhalten Sie eine MP4-Datei. FFmpeg läuft direkt in Ihrem Browser, Ihr Video wird also nie hochgeladen."
+  },
+  "fraction-calculator": {
+   "name": "Bruchrechner",
+   "title": "Bruchrechner - Addieren, Subtrahieren, Multiplizieren",
+   "summary": "Rechnen Sie mit Brüchen, gemischten Zahlen, ganzen Zahlen und Dezimalzahlen und erhalten Sie das Ergebnis gekürzt."
+  },
+  "fuel-cost-calculator": {
+   "name": "Spritkostenrechner",
+   "title": "Spritkostenrechner - Fahrtkosten und Verbrauch l/100 km",
+   "summary": "Geben Sie Fahrstrecke, Verbrauch und Kraftstoffpreis ein und sehen Sie, wie viel Kraftstoff Sie brauchen und was die Fahrt kostet."
+  },
+  "gpa-calculator": {
+   "name": "Notendurchschnitt-Rechner (GPA)",
+   "title": "GPA-Rechner und Abschlussnoten-Rechner",
+   "summary": "Berechnen Sie Ihren GPA aus Noten und Credits, fügen Sie ein neues Semester zum Gesamt-GPA hinzu und sehen Sie, was Sie in der Abschlussprüfung für Ihre Wunschnote brauchen."
+  },
+  "gst-calculator": {
+   "name": "GST-Rechner",
+   "title": "GST-Rechner - GST addieren oder abziehen, mit CGST und SGST",
+   "summary": "Schlagen Sie GST auf einen Nettopreis auf oder ziehen Sie sie von einem Bruttopreis ab und teilen Sie die Steuer optional in CGST und SGST auf."
+  },
+  "hash-generator": {
+   "name": "Hash-Generator",
+   "title": "Hash-Generator - SHA-256, SHA-1, SHA-512 online",
+   "summary": "Erstellen Sie SHA-1-, SHA-256-, SHA-384- und SHA-512-Hashes von Text oder beliebigen Dateien und prüfen Sie einen Download anhand der angegebenen Prüfsumme."
+  },
+  "heic-to-jpg": {
+   "name": "HEIC in JPG umwandeln",
+   "title": "HEIC in JPG umwandeln - iPhone-Fotos, ohne Upload",
+   "summary": "Fügen Sie HEIC-Fotos von Ihrem iPhone hinzu und erhalten Sie JPG-Dateien, die auf jedem Gerät geöffnet werden. Nichts wird hochgeladen."
+  },
+  "html-formatter": {
+   "name": "HTML formatieren",
+   "title": "HTML formatieren - HTML online verschönern und einrücken",
+   "summary": "Fügen Sie HTML ein und erhalten Sie es zurück, jedes Tag in einer eigenen Zeile und einheitlich eingerückt."
+  },
+  "image-compressor": {
+   "name": "Bilder komprimieren",
+   "title": "Bilder komprimieren - JPG, PNG und WebP verkleinern",
+   "summary": "Machen Sie Fotos und Grafiken kleiner, ohne sie irgendwohin hochzuladen. Alles läuft in Ihrem Browser."
+  },
+  "image-converter": {
+   "name": "Bildkonverter",
+   "title": "Bildkonverter - JPG, PNG und WebP umwandeln",
+   "summary": "Wandeln Sie ein Bild in Sekunden von einem Format in ein anderes um. Die Umwandlung läuft privat in Ihrem Browser."
+  },
+  "image-cropper": {
+   "name": "Bild zuschneiden",
+   "title": "Bild zuschneiden - Fotos auf jede Größe oder jedes Format",
+   "summary": "Wählen Sie ein Foto, legen Sie ein Seitenverhältnis fest, verschieben und zoomen Sie den Zuschneiderahmen und laden Sie das zugeschnittene Bild herunter."
+  },
+  "image-resizer": {
+   "name": "Bildgröße ändern",
+   "title": "Bildgröße ändern - Breite und Höhe anpassen",
+   "summary": "Legen Sie eine exakte Größe fest, skalieren Sie in Prozent oder wählen Sie eine Vorgabe. Die Größenänderung erfolgt privat in Ihrem Browser."
+  },
+  "image-rotator": {
+   "name": "Bild drehen",
+   "title": "Bild online drehen - Fotos kostenlos drehen und spiegeln",
+   "summary": "Drehen Sie Fotos richtig herum oder spiegeln Sie sie. Nach links oder rechts drehen, spiegeln und im gleichen Format herunterladen."
+  },
+  "image-to-base64": {
+   "name": "Bild in Base64 umwandeln",
+   "title": "Bild in Base64 umwandeln - Data-URI-Generator",
+   "summary": "Fügen Sie ein Bild hinzu und kopieren Sie es als Base64-Text, Data-URI, HTML-img-Tag oder CSS-Hintergrund."
+  },
+  "image-to-pdf": {
+   "name": "Bild in PDF umwandeln",
+   "title": "Bild in PDF - JPG und PNG in einem PDF vereinen",
+   "summary": "Fügen Sie JPG-, PNG- oder WebP-Bilder hinzu, ordnen Sie sie, wählen Sie das Seitenformat und laden Sie ein einzelnes PDF herunter."
+  },
+  "image-to-text": {
+   "name": "Bild in Text umwandeln",
+   "title": "Bild in Text - Kostenlose OCR auf Ihrem Gerät",
+   "summary": "Wandeln Sie ein Bild mit Text in kopier- und bearbeitbaren Text um, in 14 Sprachen. Die Erkennung läuft auf Ihrem Gerät, nichts wird hochgeladen."
+  },
+  "invoice-generator": {
+   "name": "Rechnungsgenerator",
+   "title": "Rechnungsgenerator - PDF-Rechnung ohne Anmeldung",
+   "summary": "Tragen Sie ein, wer wem Rechnung stellt, fügen Sie Ihre Positionen hinzu und laden Sie eine PDF-Rechnung mit berechneten Summen herunter."
+  },
+  "javascript-minifier": {
+   "name": "JavaScript minimieren",
+   "title": "JavaScript minimieren - JS online komprimieren",
+   "summary": "Fügen Sie JavaScript ein, damit es kleiner ist und schneller lädt. Kommentare und Leerzeichen entfallen und lokale Namen werden gekürzt, ohne die Funktion des Codes zu ändern."
+  },
+  "jpg-to-pdf": {
+   "name": "JPG in PDF umwandeln",
+   "title": "JPG in PDF umwandeln - Fotos als PDF, ohne Upload",
+   "summary": "Fügen Sie JPG-Fotos hinzu, ordnen Sie sie und laden Sie sie als einzelnes PDF herunter. Nichts wird hochgeladen."
+  },
+  "jpg-to-png": {
+   "name": "JPG in PNG umwandeln",
+   "title": "JPG in PNG umwandeln - Kostenlos, ohne Upload",
+   "summary": "Fügen Sie JPG-Fotos hinzu und erhalten Sie PNG-Dateien zurück. Nichts wird hochgeladen, daher ist es auch für private Bilder sicher."
+  },
+  "json-formatter": {
+   "name": "JSON formatieren",
+   "title": "JSON formatieren - Verschönern und minimieren",
+   "summary": "Fügen Sie JSON ein, um es mit Einrückungen lesbar zu machen, in eine Zeile zu verkleinern oder die Schlüssel zu sortieren. Fehler zeigen Zeile und Spalte."
+  },
+  "json-to-csv": {
+   "name": "JSON in CSV umwandeln",
+   "title": "JSON in CSV umwandeln - Kostenlos und privat",
+   "summary": "Wandeln Sie ein JSON-Array aus Objekten direkt in Ihrem Browser in eine CSV um, die Sie in einer Tabellenkalkulation öffnen können."
+  },
+  "json-validator": {
+   "name": "JSON validieren",
+   "title": "JSON validieren - JSON online prüfen und Fehler finden",
+   "summary": "Fügen Sie JSON ein und erfahren Sie sofort, ob es gültig ist, und wo der erste Fehler liegt, falls nicht."
+  },
+  "jwt-decoder": {
+   "name": "JWT-Decoder",
+   "title": "JWT-Decoder - JSON Web Token online lesen",
+   "summary": "Dekodieren Sie ein JWT, um Header, Claims und Ablaufzeit zu sehen. Ihr Token bleibt in Ihrem Browser."
+  },
+  "loan-emi-calculator": {
+   "name": "Kreditrechner (EMI)",
+   "title": "Kreditrechner - Monatsrate und Zinsen berechnen",
+   "summary": "Geben Sie Kreditbetrag, Zinssatz und Laufzeit ein und sehen Sie die monatliche Rate, die gesamten Zinsen und einen Tilgungsplan Rate für Rate."
+  },
+  "lorem-ipsum-generator": {
+   "name": "Lorem-Ipsum-Generator",
+   "title": "Lorem-Ipsum-Generator - Platzhaltertext für Entwürfe",
+   "summary": "Erstellen Sie Platzhaltertext für Entwürfe und Mock-ups: Wählen Sie Absätze, Sätze oder Wörter und kopieren Sie das Ergebnis."
+  },
+  "markup-calculator": {
+   "name": "Aufschlagsrechner",
+   "title": "Aufschlagsrechner - Preis, Gewinn und Marge",
+   "summary": "Machen Sie aus Kosten einen Verkaufspreis mit Aufschlag oder rechnen Sie rückwärts aus Preis und Marge und sehen Sie Gewinn, Aufschlag und Marge zusammen."
+  },
+  "mkv-to-avi": {
+   "name": "MKV in AVI umwandeln",
+   "title": "MKV in AVI umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MKV-Video und erhalten Sie eine AVI-Datei. FFmpeg läuft direkt in Ihrem Browser, Ihr Video wird also nie hochgeladen."
+  },
+  "mkv-to-mp4": {
+   "name": "MKV in MP4 umwandeln",
+   "title": "MKV in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MKV-Video und erhalten Sie eine MP4-Datei. Die Umwandlung läuft auf Ihrem Gerät, Ihr Video wird also nie hochgeladen."
+  },
+  "morse-code-translator": {
+   "name": "Morsecode-Übersetzer",
+   "title": "Morsecode-Übersetzer - Text in Morsecode und zurück",
+   "summary": "Wandeln Sie Wörter in Punkte und Striche um oder dekodieren Sie Morsecode und hören Sie ihn als Pieptöne."
+  },
+  "mortgage-calculator": {
+   "name": "Baufinanzierungsrechner",
+   "title": "Baufinanzierungsrechner - Monatsrate mit Nebenkosten",
+   "summary": "Sehen Sie Ihre monatliche Rate aus Kaufpreis, Anzahlung, Zinssatz und Laufzeit, inklusive Grundsteuer, Versicherung und Hausgeld."
+  },
+  "mov-to-gif": {
+   "name": "MOV in GIF umwandeln",
+   "title": "MOV in GIF umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MOV-Video und erstellen Sie daraus ein kurzes animiertes GIF. Sie bestimmen Start, Länge, Breite und Flüssigkeit."
+  },
+  "mov-to-mp4": {
+   "name": "MOV in MP4 umwandeln",
+   "title": "MOV in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MOV-Video und erhalten Sie eine MP4-Datei. Die Umwandlung läuft auf Ihrem Gerät, Ihr Video wird also nie hochgeladen."
+  },
+  "mp4-to-avi": {
+   "name": "MP4 in AVI umwandeln",
+   "title": "MP4 in AVI umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MP4-Video und erhalten Sie eine AVI-Datei. FFmpeg läuft direkt in Ihrem Browser, Ihr Video wird also nie hochgeladen."
+  },
+  "mp4-to-gif": {
+   "name": "MP4 in GIF umwandeln",
+   "title": "MP4 in GIF umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MP4-Video und erstellen Sie daraus ein kurzes animiertes GIF. Sie bestimmen Start, Länge, Breite und Flüssigkeit."
+  },
+  "mp4-to-mov": {
+   "name": "MP4 in MOV umwandeln",
+   "title": "MP4 in MOV umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MP4-Video und erhalten Sie eine MOV-Datei. Die Umwandlung läuft auf Ihrem Gerät, Ihr Video wird also nie hochgeladen."
+  },
+  "mp4-to-mp3": {
+   "name": "MP4 in MP3 umwandeln",
+   "title": "MP4 in MP3 umwandeln - Audio kostenlos extrahieren",
+   "summary": "Wandeln Sie den Ton eines Videos in eine MP3-Datei um. Wählen Sie die Qualität und laden Sie sie herunter, ohne Ihr Video hochzuladen."
+  },
+  "mp4-to-webm": {
+   "name": "MP4 in WebM umwandeln",
+   "title": "MP4 in WebM umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MP4-Video und erhalten Sie eine WebM-Datei. Die Umwandlung läuft auf Ihrem Gerät, Ihr Video wird also nie hochgeladen."
+  },
+  "mpeg-to-mp4": {
+   "name": "MPEG in MP4 umwandeln",
+   "title": "MPEG in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MPEG-Video und erhalten Sie eine MP4-Datei. FFmpeg läuft direkt in Ihrem Browser, Ihr Video wird also nie hochgeladen."
+  },
+  "mts-to-mp4": {
+   "name": "MTS in MP4 umwandeln",
+   "title": "MTS in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein MTS-Video und erhalten Sie eine MP4-Datei. Die Umwandlung läuft auf Ihrem Gerät, Ihr Video wird also nie hochgeladen."
+  },
+  "number-base-converter": {
+   "name": "Zahlensystem-Umrechner",
+   "title": "Zahlensystem-Umrechner - Binär, Dezimal, Hex, Oktal",
+   "summary": "Geben Sie eine Zahl in einem Zahlensystem ein und sehen Sie sie binär, oktal, dezimal und hexadezimal, dazu in jeder anderen Basis bis 36."
+  },
+  "number-to-words": {
+   "name": "Zahl in Worte umwandeln",
+   "title": "Zahl in Worte umwandeln - Zahlen und Scheckbeträge",
+   "summary": "Schreiben Sie Zahlen in Worten aus, auch negative Zahlen, Dezimalzahlen und Scheckbeträge in Dollar, Pfund oder Euro."
+  },
+  "online-timer": {
+   "name": "Online-Timer",
+   "title": "Online-Timer - Kostenloser Countdown-Timer mit Alarm",
+   "summary": "Ein einfacher Countdown-Timer mit Schnellvorgaben, Pause und Fortsetzen sowie einem Ton, wenn die Zeit abgelaufen ist."
+  },
+  "pace-calculator": {
+   "name": "Pace-Rechner",
+   "title": "Pace-Rechner - Lauftempo, Geschwindigkeit und Zielzeiten",
+   "summary": "Geben Sie Strecke und Zeit ein, um Pace und Geschwindigkeit zu erhalten, und sehen Sie, was das auf anderen Wettkampfdistanzen bedeuten könnte."
+  },
+  "password-generator": {
+   "name": "Passwort-Generator",
+   "title": "Passwort-Generator - Sichere Zufallspasswörter erstellen",
+   "summary": "Erstellen Sie mit einem Klick ein sicheres Zufallspasswort. Wählen Sie die Länge und die enthaltenen Zeichenarten."
+  },
+  "password-strength-checker": {
+   "name": "Passwort-Stärke prüfen",
+   "title": "Passwort-Stärke prüfen - Wie sicher ist Ihr Passwort?",
+   "summary": "Finden Sie heraus, wie stark Ihr Passwort ist und wie Sie es verbessern können. Alles wird auf Ihrem Gerät geprüft."
+  },
+  "pdf-compressor": {
+   "name": "PDF komprimieren",
+   "title": "PDF komprimieren - PDF-Dateien online verkleinern",
+   "summary": "Wählen Sie ein PDF, legen Sie die Komprimierungsstufe fest und laden Sie eine kleinere Datei herunter. Am besten bei PDFs aus Fotos und Scans."
+  },
+  "pdf-merger": {
+   "name": "PDF zusammenfügen",
+   "title": "PDF zusammenfügen - PDF-Dateien zu einer vereinen",
+   "summary": "Fügen Sie zwei oder mehr PDF-Dateien hinzu, ordnen Sie sie und laden Sie ein zusammengefügtes PDF herunter."
+  },
+  "pdf-metadata-viewer": {
+   "name": "PDF-Metadaten anzeigen",
+   "title": "PDF-Metadaten anzeigen - Autor, Datum und Ersteller",
+   "summary": "Fügen Sie ein PDF hinzu und sehen Sie die Dokumenteigenschaften: wer es erstellt hat, mit welchem Programm, wann und wie viele Seiten es hat."
+  },
+  "pdf-page-deleter": {
+   "name": "PDF-Seiten löschen",
+   "title": "PDF-Seiten löschen - Seiten online kostenlos entfernen",
+   "summary": "Geben Sie die unerwünschten Seiten ein, zum Beispiel 2, 5-7, und erhalten Sie ein neues PDF ohne sie."
+  },
+  "pdf-page-extractor": {
+   "name": "PDF-Seiten extrahieren",
+   "title": "PDF-Seiten extrahieren - Seiten behalten oder löschen",
+   "summary": "Wählen Sie ein PDF, geben Sie die Seiten ein, die Sie behalten oder löschen möchten, und laden Sie das neue PDF herunter."
+  },
+  "pdf-rotator": {
+   "name": "PDF drehen",
+   "title": "PDF online drehen - PDF-Seiten kostenlos drehen",
+   "summary": "Korrigieren Sie seitlich oder kopfüber stehende Seiten. Drehen Sie alle oder nur ausgewählte Seiten und laden Sie das neue PDF herunter."
+  },
+  "pdf-splitter": {
+   "name": "PDF teilen",
+   "title": "PDF teilen - Nach Seite oder Bereich aufteilen",
+   "summary": "Wählen Sie ein PDF und teilen Sie es in einzelne Seiten, in Gruppen von Seiten oder in eigene Seitenbereiche. Mehrere Dateien werden gemeinsam in einer ZIP-Datei gespeichert."
+  },
+  "pdf-to-jpg": {
+   "name": "PDF in JPG umwandeln",
+   "title": "PDF in JPG umwandeln - PDF-Seiten als Bilder",
+   "summary": "Wandeln Sie jede PDF-Seite in ein JPG-Bild um. Wählen Sie Auflösung und Qualität und laden Sie ein Bild oder eine ZIP-Datei herunter."
+  },
+  "pdf-to-text": {
+   "name": "PDF in Text umwandeln",
+   "title": "PDF in Text umwandeln - Text aus PDF extrahieren",
+   "summary": "Extrahieren Sie den gesamten Text eines PDFs Seite für Seite, kopieren Sie ihn oder laden Sie ihn als einfache Textdatei herunter."
+  },
+  "pdf-watermark": {
+   "name": "PDF-Wasserzeichen",
+   "title": "PDF-Wasserzeichen hinzufügen - Textwasserzeichen kostenlos",
+   "summary": "Stempeln Sie Text auf die Seiten eines PDFs. Wählen Sie Wörter, Größe, Farbe, Richtung und wie blass es sein soll."
+  },
+  "percentage-calculator": {
+   "name": "Prozentrechner",
+   "title": "Prozentrechner - Prozentwert, Veränderung und mehr",
+   "summary": "Vier gängige Prozentberechnungen an einem Ort, mit sofortigen Antworten während Sie tippen."
+  },
+  "png-to-jpg": {
+   "name": "PNG in JPG umwandeln",
+   "title": "PNG in JPG umwandeln - Kleinere Dateien kostenlos",
+   "summary": "Fügen Sie PNG-Bilder hinzu und erhalten Sie kleinere JPG-Dateien zurück, mit Qualitätsregler. Nichts wird hochgeladen."
+  },
+  "profit-margin-calculator": {
+   "name": "Gewinnmargenrechner",
+   "title": "Gewinnmargenrechner - Marge, Aufschlag und Preis",
+   "summary": "Geben Sie Kosten und Verkaufspreis ein und sehen Sie Gewinn, Marge und Aufschlag, oder legen Sie eine Zielmarge oder einen Zielaufschlag fest, um den Preis zu finden."
+  },
+  "qr-code-generator": {
+   "name": "QR-Code-Generator",
+   "title": "QR-Code-Generator - Kostenlos, ohne Anmeldung, PNG und SVG",
+   "summary": "Geben Sie einen Link oder beliebigen Text ein oder fügen Sie ihn ein und erhalten Sie einen QR-Code zum Download als PNG oder SVG. Der Code wird in Ihrem Browser erstellt."
+  },
+  "random-number-generator": {
+   "name": "Zufallszahlengenerator",
+   "title": "Zufallszahlengenerator - Zufallszahlen schnell ziehen",
+   "summary": "Wählen Sie die kleinste und größte Zahl und wie viele Sie möchten. Aktivieren Sie „Keine Wiederholungen“ für eine Ziehung, etwa Lotto- oder Tombolazahlen."
+  },
+  "random-picker-wheel": {
+   "name": "Glücksrad",
+   "title": "Glücksrad - Drehen und einen Namen auslosen",
+   "summary": "Geben Sie Namen oder Optionen ein, drehen Sie das Rad und lassen Sie den Zufall entscheiden. Entfernen Sie den Gewinner und drehen Sie erneut, um mehrere zu ziehen."
+  },
+  "remove-duplicate-lines": {
+   "name": "Doppelte Zeilen entfernen",
+   "title": "Doppelte Zeilen entfernen - Kostenlos online",
+   "summary": "Fügen Sie eine Liste ein und erhalten Sie sie ohne wiederholte Zeilen zurück. Die erste Kopie jeder Zeile bleibt in ursprünglicher Reihenfolge erhalten."
+  },
+  "remove-extra-spaces": {
+   "name": "Überflüssige Leerzeichen entfernen",
+   "title": "Überflüssige Leerzeichen entfernen - Text online bereinigen",
+   "summary": "Fügen Sie Text ein und entfernen Sie doppelte Leerzeichen, Leerzeichen am Zeilenende, seltsame aus dem Web kopierte Leerzeichen und zu viele Leerzeilen."
+  },
+  "reorder-pdf-pages": {
+   "name": "PDF-Seiten neu anordnen",
+   "title": "PDF-Seiten neu anordnen - Verschieben und löschen",
+   "summary": "Sehen Sie jede Seite Ihres PDFs als kleines Bild, verschieben Sie Seiten in eine neue Reihenfolge, entfernen Sie nicht benötigte und speichern Sie das Ergebnis."
+  },
+  "roas-break-even-calculator": {
+   "name": "Break-even-ROAS-Rechner",
+   "title": "Break-even-ROAS-Rechner - Der ROAS für Ihren Gewinn",
+   "summary": "Geben Sie Preis und Kosten einer Bestellung ein, um den ROAS zu finden, bei dem Werbung kostendeckend ist, und den ROAS für ein Gewinnziel."
+  },
+  "roas-calculator": {
+   "name": "ROAS-Rechner",
+   "title": "ROAS-Rechner - Werbeertrag und Break-even",
+   "summary": "Geben Sie Ihre Werbeausgaben und den damit erzielten Umsatz ein, um den ROAS zu erhalten. Fügen Sie Ihre Gewinnmarge hinzu, um den Break-even-ROAS und den Gewinn nach Werbeausgaben zu sehen."
+  },
+  "roi-calculator": {
+   "name": "ROI-Rechner",
+   "title": "ROI-Rechner - Kapitalrendite und jährliche Rate",
+   "summary": "Geben Sie ein, was Sie investiert haben und was es jetzt wert ist, um Gewinn, Kapitalrendite und, mit Angabe der Jahre, die durchschnittliche Jahresrendite zu sehen."
+  },
+  "roman-numeral-converter": {
+   "name": "Römische Zahlen umrechnen",
+   "title": "Römische Zahlen umrechnen - Zahlen in Römisch und zurück",
+   "summary": "Geben Sie eine Zahl oder eine römische Zahl ein und erhalten Sie sofort die jeweils andere."
+  },
+  "salary-calculator": {
+   "name": "Gehaltsrechner",
+   "title": "Gehaltsrechner - Stunden-, Monats- und Jahresgehalt",
+   "summary": "Geben Sie Ihr Gehalt für einen beliebigen Zeitraum ein und sehen Sie es als Stunden-, Tages-, Wochen-, Zweiwochen-, Monats- und Jahresgehalt. Schätzen Sie dann Ihr Nettogehalt."
+  },
+  "sales-tax-calculator": {
+   "name": "Umsatzsteuerrechner",
+   "title": "Umsatzsteuerrechner - Steuer aufschlagen oder abziehen",
+   "summary": "Schlagen Sie Umsatzsteuer auf einen Preis auf oder ziehen Sie sie von einem Gesamtbetrag ab, mit Ihrem eigenen kombinierten Satz."
+  },
+  "shipping-cost-calculator": {
+   "name": "Versandkostenrechner",
+   "title": "Versandkostenrechner - Volumen- und Abrechnungsgewicht",
+   "summary": "Geben Sie Paketmaße, Gewicht und die Tarife Ihres Versanddienstleisters ein und sehen Sie Volumengewicht, Abrechnungsgewicht und Versandkosten."
+  },
+  "shopify-profit-calculator": {
+   "name": "Shopify-Gewinnrechner",
+   "title": "Shopify-Gewinnrechner - Gewinn pro Bestellung und Monat",
+   "summary": "Geben Sie eine typische Bestellung ein und sehen Sie Gewinn pro Bestellung, Marge und Monatsgewinn nach Shopify-Gebühren und Ihren Kosten."
+  },
+  "sign-pdf": {
+   "name": "PDF signieren",
+   "title": "PDF online signieren - Unterschrift zeichnen oder tippen",
+   "summary": "Zeichnen oder tippen Sie Ihre Unterschrift, platzieren Sie sie auf einer beliebigen Seite Ihres PDFs und speichern Sie die signierte Kopie, alles in Ihrem Browser."
+  },
+  "slug-generator": {
+   "name": "Slug-Generator",
+   "title": "Slug-Generator - URL-Slug aus jedem Titel erstellen",
+   "summary": "Erstellen Sie aus einem Seitentitel oder beliebigem Text einen sauberen, suchmaschinenfreundlichen URL-Slug."
+  },
+  "stopwatch": {
+   "name": "Stoppuhr",
+   "title": "Online-Stoppuhr - Kostenlos mit Rundenzeiten",
+   "summary": "Messen Sie alles mit einer präzisen Stoppuhr. Erfassen Sie Runden und sehen Sie die schnellste und langsamste auf einen Blick."
+  },
+  "storage-calculator": {
+   "name": "Speicherplatz-Rechner",
+   "title": "Speicherplatz-Rechner - GB, MB, TB und Dateianzahl",
+   "summary": "Rechnen Sie Datengrößen zwischen dezimalen und binären Einheiten um und berechnen Sie, wie viele Dateien einer bestimmten Größe in einen bestimmten Speicher passen."
+  },
+  "svg-to-png": {
+   "name": "SVG in PNG umwandeln",
+   "title": "SVG in PNG umwandeln - Kostenlos, auf Ihrem Gerät",
+   "summary": "Wandeln Sie eine SVG in ein scharfes PNG-, JPG- oder WebP-Bild in der gewünschten Größe um, ohne sie hochzuladen."
+  },
+  "text-diff-checker": {
+   "name": "Textvergleich",
+   "title": "Textvergleich - Zwei Texte nebeneinander vergleichen",
+   "summary": "Fügen Sie ein Original und eine geänderte Version ein und sehen Sie, welche Zeilen hinzugefügt, entfernt oder beibehalten wurden, mit hervorgehobenen geänderten Wörtern."
+  },
+  "text-formatter": {
+   "name": "Text formatieren",
+   "title": "Text formatieren - Leerzeichen und Zeilenumbrüche entfernen",
+   "summary": "Fügen Sie Ihren Text ein und haken Sie die gewünschten Bereinigungsschritte an, etwa überflüssige Leerzeichen, leere Zeilen und doppelte Zeilen entfernen oder die Zeilen sortieren."
+  },
+  "text-reverser": {
+   "name": "Text umkehren",
+   "title": "Text umkehren - Text, Wörter und Zeilen online spiegeln",
+   "summary": "Kehren Sie Ihren Text auf vier Arten um: jedes Zeichen, die Reihenfolge der Wörter, die Buchstaben in jedem Wort oder die Reihenfolge der Zeilen."
+  },
+  "text-sorter": {
+   "name": "Text sortieren",
+   "title": "Text sortieren - Zeilen online alphabetisch ordnen",
+   "summary": "Fügen Sie eine Liste ein und sortieren Sie die Zeilen alphabetisch, in natürlicher Reihenfolge, nach Zahl, nach Länge oder zufällig."
+  },
+  "text-to-binary": {
+   "name": "Text in Binär umwandeln",
+   "title": "Text in Binär umwandeln - Binär, Hex und Dezimal",
+   "summary": "Wandeln Sie Text in Binär-, Hexadezimal-, Dezimal- oder Oktalcodes um und wieder zurück."
+  },
+  "time-zone-converter": {
+   "name": "Zeitzonenrechner",
+   "title": "Zeitzonenrechner - Uhrzeiten weltweit vergleichen",
+   "summary": "Geben Sie Datum und Uhrzeit in einer Zeitzone ein und sehen Sie die Uhrzeit in großen Städten weltweit, einschließlich des Tages, falls er abweicht."
+  },
+  "tip-calculator": {
+   "name": "Trinkgeldrechner",
+   "title": "Trinkgeldrechner - Rechnung und Trinkgeld aufteilen",
+   "summary": "Schlagen Sie Trinkgeld auf Ihre Rechnung auf, wählen Sie einen Prozentsatz und teilen Sie die Summe fair unter allen am Tisch auf."
+  },
+  "unit-converter": {
+   "name": "Einheitenumrechner",
+   "title": "Einheitenumrechner - Länge, Gewicht, Temperatur und mehr",
+   "summary": "Wählen Sie eine Kategorie, geben Sie einen Wert ein und sehen Sie ihn beim Tippen zwischen metrischen, US- und UK-Einheiten umgerechnet."
+  },
+  "unix-timestamp-converter": {
+   "name": "Unix-Timestamp-Konverter",
+   "title": "Unix-Timestamp-Konverter - Epoch in Datum umwandeln",
+   "summary": "Wandeln Sie Unix-Epoch-Sekunden oder -Millisekunden in ein Datum um und ein Datum in einen Timestamp. Sehen Sie die aktuelle Zeit live."
+  },
+  "url-encoder-decoder": {
+   "name": "URL kodieren / dekodieren",
+   "title": "URL kodieren und dekodieren - Prozentkodierung online",
+   "summary": "Kodieren Sie Sonderzeichen in einer URL als %XX-Codes oder dekodieren Sie eine URL zurück in lesbaren Text."
+  },
+  "url-shortener": {
+   "name": "URL-Kürzer",
+   "title": "URL-Kürzer - Kurzlinks kostenlos, ohne Anmeldung",
+   "summary": "Fügen Sie einen langen Link ein und erhalten Sie einen kurzen, der zur selben Seite führt. Kopieren Sie ihn und teilen Sie ihn überall."
+  },
+  "utm-link-builder": {
+   "name": "UTM-Link-Generator",
+   "title": "UTM-Link-Generator - Kampagnen-Tracking für Links",
+   "summary": "Fügen Sie einer beliebigen Webadresse Kampagnen-Tracking-Parameter hinzu, damit Ihre Analyse zeigt, welcher Link, welche E-Mail oder Anzeige jeden Besucher gebracht hat."
+  },
+  "uuid-generator": {
+   "name": "UUID-Generator",
+   "title": "UUID-Generator - Zufällige v4-UUIDs online",
+   "summary": "Erstellen Sie eine oder bis zu 1.000 zufällige UUIDs (auch GUIDs genannt) auf einmal und kopieren Sie sie alle."
+  },
+  "vat-calculator": {
+   "name": "MwSt.-Rechner",
+   "title": "MwSt.-Rechner - Mehrwertsteuer addieren oder abziehen",
+   "summary": "Schlagen Sie die Mehrwertsteuer auf einen Nettopreis auf oder ziehen Sie sie von einem Bruttopreis ab und sehen Sie Netto-, Steuer- und Gesamtbetrag."
+  },
+  "video-compressor": {
+   "name": "Video komprimieren",
+   "title": "Video komprimieren - Videodatei verkleinern",
+   "summary": "Verkleinern Sie ein Video mit drei einfachen Stufen von leicht bis stark. Ihr Video wird nie hochgeladen."
+  },
+  "webm-to-mp4": {
+   "name": "WebM in MP4 umwandeln",
+   "title": "WebM in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein WebM-Video und erhalten Sie eine MP4-Datei. Die Umwandlung läuft auf Ihrem Gerät, Ihr Video wird also nie hochgeladen."
+  },
+  "webp-converter": {
+   "name": "WebP-Konverter",
+   "title": "WebP-Konverter - Bilder in WebP und aus WebP umwandeln",
+   "summary": "Wandeln Sie Bilder in WebP für schnellere Websites um oder WebP-Dateien in JPG oder PNG, die überall geöffnet werden."
+  },
+  "wmv-to-mp4": {
+   "name": "WMV in MP4 umwandeln",
+   "title": "WMV in MP4 umwandeln - Kostenlos, ohne Upload",
+   "summary": "Wählen Sie ein WMV-Video und erhalten Sie eine MP4-Datei. FFmpeg läuft direkt in Ihrem Browser, Ihr Video wird also nie hochgeladen."
+  },
+  "word-counter": {
+   "name": "Wörter zählen",
+   "title": "Wörter zählen - Wörter, Zeichen und Sätze zählen",
+   "summary": "Fügen Sie Ihren Text ein oder tippen Sie ihn, um die Anzahl von Wörtern, Zeichen, Sätzen und Absätzen mit Lesezeit zu sehen."
+  }
+ }
+}

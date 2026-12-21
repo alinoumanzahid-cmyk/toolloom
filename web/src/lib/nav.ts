@@ -1,17 +1,24 @@
-import { CATEGORY_LABELS, publishedTools, toolsByCategory } from './tools';
+import { DEFAULT_LOCALE, type Locale } from '@/i18n/config';
+import { getUi, localizeTool, t } from '@/i18n';
+import { CATEGORY_LABELS, publishedTools, toolsByCategory, type Tool } from './tools';
 
 /** The few fields the navigation needs, so pages do not send every tool's full text to the browser. */
-export type NavTool = { slug: string; name: string; summary: string; category: string };
+export type NavTool = { slug: string; name: string; summary: string; category: string; alt?: string };
 export type NavGroup = { category: string; label: string; tools: NavTool[] };
 
-const slim = ({ slug, name, summary, category }: NavTool): NavTool => ({ slug, name, summary, category });
+/** `alt` keeps the English name so a visitor can still search in English on a translated page. */
+const slim = (tool: Tool, locale: Locale): NavTool => {
+  const l = localizeTool(tool, locale);
+  return { slug: l.slug, name: l.name, summary: l.summary, category: l.category, ...(locale === DEFAULT_LOCALE ? {} : { alt: tool.name }) };
+};
 
-export const categoryLabel = (c: string) => CATEGORY_LABELS[c] ?? c;
-export const navTools = (): NavTool[] => publishedTools().map(slim);
-export const navGroups = (): NavGroup[] =>
+export const categoryLabel = (c: string, locale: Locale = DEFAULT_LOCALE) => (locale === DEFAULT_LOCALE ? CATEGORY_LABELS[c] : t(getUi(locale), `cat.${c}`)) ?? c;
+export const categoryIntro = (c: string, locale: Locale = DEFAULT_LOCALE) => t(getUi(locale), `intro.${c}`);
+export const navTools = (locale: Locale = DEFAULT_LOCALE): NavTool[] => publishedTools().map((x) => slim(x, locale));
+export const navGroups = (locale: Locale = DEFAULT_LOCALE): NavGroup[] =>
   toolsByCategory()
-    .map(([category, tools]) => ({ category, label: categoryLabel(category), tools: tools.map(slim).sort((a, b) => a.name.localeCompare(b.name)) }))
-    .sort((a, b) => a.label.localeCompare(b.label));
+    .map(([category, tools]) => ({ category, label: categoryLabel(category, locale), tools: tools.map((x) => slim(x, locale)).sort((a, b) => a.name.localeCompare(b.name, locale)) }))
+    .sort((a, b) => a.label.localeCompare(b.label, locale));
 
 export const CATEGORY_INTROS: Record<string, string> = {
   calculators: 'Work out money, health, selling fees and everyday sums.',

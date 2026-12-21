@@ -3,16 +3,18 @@
 import Link from 'next/link';
 import { useState } from 'react';
 import { CategoryIcon } from './CategoryIcon';
+import { useI18n } from '@/i18n/I18n';
 import type { NavGroup } from '@/lib/nav';
 
 /** Every tool, grouped by category. All links are in the page from the start; the categories only fold them away. */
 export function CategorySidebar({ groups }: { groups: NavGroup[] }) {
+  const { tr, href } = useI18n();
   const [open, setOpen] = useState(false); // only matters on small screens, where the list starts closed
   return (
     <nav className="sidebar" aria-labelledby="sidebar-heading">
-      <h2 id="sidebar-heading" className="sidebar-title">Tools by category</h2>
+      <h2 id="sidebar-heading" className="sidebar-title">{tr('sidebar.title')}</h2>
       <button type="button" className="btn sidebar-toggle" aria-expanded={open} aria-controls="sidebar-list" onClick={() => setOpen(!open)}>
-        Browse tools by category <span aria-hidden="true">{open ? '▴' : '▾'}</span>
+        {tr('sidebar.toggle')} <span aria-hidden="true">{open ? '▴' : '▾'}</span>
       </button>
       <div id="sidebar-list" className={open ? 'sidebar-list is-open' : 'sidebar-list'}>
         {groups.map(({ category: cat, label, tools }) => (
@@ -27,7 +29,7 @@ export function CategorySidebar({ groups }: { groups: NavGroup[] }) {
             </summary>
             <ul>
               {tools.map((t) => (
-                <li key={t.slug}><Link href={`/${t.slug}`}>{t.name}</Link></li>
+                <li key={t.slug}><Link href={href(`/${t.slug}`)}>{t.name}</Link></li>
               ))}
             </ul>
           </details>

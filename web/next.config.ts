@@ -35,6 +35,8 @@ const csp = [
 ].join('; ');
 
 const nextConfig: NextConfig = {
+  // The site's root layout depends on the language in the address, so unmatched addresses need their own 404 page.
+  experimental: { globalNotFound: true },
   poweredByHeader: false,
   reactStrictMode: true,
   async headers() {

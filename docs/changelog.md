@@ -236,3 +236,10 @@
 - Converters: Number Base Converter (bases 2 to 36, exact big numbers), Morse Code Translator (both ways, sound playback).
 - Text: Fancy Text Generator (19 Unicode styles). Generators: Dice Roller and Coin Flip (secure random). Images: SVG to PNG (PNG, JPG, WebP, 1x to 4x).
 - No new libraries. All run on the device. About 187 vector cases plus browser tests for every tool.
+
+## 2026-12-21 - 15 languages
+- The site now has 14 more languages: Spanish, Portuguese, French, German, Italian, Turkish, Russian, Indonesian, Hindi, Arabic, Urdu, Japanese, Korean, Chinese (Arabic and Urdu right to left).
+- Visible language menu in the header. First-time visitors are sent to their browser's language once; a choice made in the menu is remembered.
+- Translated: interface, home and category pages, and every tool's name, title, summary and privacy line. Tool screens and help text stay English for now. About, contact and legal pages are English only.
+- SEO: `/es/...` style addresses, hreflang on every page, sitemap with all languages (about 2,000 addresses).
+- Tests: unit tests for every language's completeness, browser tests for the menu, detection, RTL, 404 and hreflang. ADR 0012.

@@ -18,7 +18,7 @@ for (const [path, h1] of pages) {
 
 test('footer links reach every legal page and the sitemap lists them', async ({ page, request }) => {
   await page.goto('/');
-  const nav = page.getByRole('navigation', { name: 'Company and legal' });
+  const nav = page.getByRole('navigation', { name: 'Company' });
   for (const name of ['About', 'Contact', 'Privacy Policy', 'Terms']) await expect(nav.getByRole('link', { name })).toBeVisible();
   const sitemap = await (await request.get('/sitemap.xml')).text();
   for (const [path] of pages) expect(sitemap).toContain(path);

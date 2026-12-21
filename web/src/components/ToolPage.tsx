@@ -1,7 +1,10 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { asLocale, getUi, localizeTool, t } from '@/i18n';
+import { DEFAULT_LOCALE, localeHref } from '@/i18n/config';
+import { categoryLabel } from '@/lib/nav';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
-import { CATEGORY_LABELS, getTool, relatedTools } from '@/lib/tools';
+import { getTool, relatedTools } from '@/lib/tools';
 import { AdSlot } from './AdSlot';
 import { Breadcrumbs } from './Breadcrumbs';
 import { navGroups } from '@/lib/nav';
@@ -11,14 +14,19 @@ function jsonLd(data: unknown) {
   return JSON.stringify(data).replace(/</g, '\\u003c');
 }
 
-export function ToolPage({ slug, children }: { slug: string; children: ReactNode }) {
-  const tool = getTool(slug);
-  if (!tool) throw new Error(`Unknown tool: ${slug}`);
-  const url = `${SITE_URL}/${tool.slug}`;
-  const category = CATEGORY_LABELS[tool.category] ?? tool.category;
-  const related = relatedTools(tool);
+export function ToolPage({ slug, locale: rawLocale = 'en', children }: { slug: string; locale?: string; children: ReactNode }) {
+  const locale = asLocale(rawLocale);
+  const ui = getUi(locale);
+  const english = getTool(slug);
+  if (!english) throw new Error(`Unknown tool: ${slug}`);
+  const tool = localizeTool(english, locale);
+  const href = (path: string) => localeHref(locale, path);
+  const url = `${SITE_URL}${href(`/${tool.slug}`)}`;
+  const category = categoryLabel(tool.category, locale);
+  const related = relatedTools(english).map((x) => localizeTool(x, locale));
+  const translated = locale !== DEFAULT_LOCALE;
   // Start after the current tool and wrap round, so every tool in a long category gets linked from somewhere.
-  const siblings = navGroups().find((g) => g.category === tool.category)?.tools ?? [];
+  const siblings = navGroups(locale).find((g) => g.category === tool.category)?.tools ?? [];
   const at = siblings.findIndex((t) => t.slug === tool.slug);
   const more = [...siblings.slice(at + 1), ...siblings.slice(0, at)].slice(0, 8);
 
@@ -27,6 +35,7 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
       '@context': 'https://schema.org',
       '@type': 'WebApplication',
       name: tool.name,
+      inLanguage: locale,
       url,
       description: tool.description,
       applicationCategory: tool.category === 'images' ? 'MultimediaApplication' : 'UtilitiesApplication',
@@ -38,14 +47,15 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-        { '@type': 'ListItem', position: 2, name: category, item: `${SITE_URL}/tools/${tool.category}` },
+        { '@type': 'ListItem', position: 1, name: t(ui, 'crumb.home'), item: `${SITE_URL}${href('/')}` },
+        { '@type': 'ListItem', position: 2, name: category, item: `${SITE_URL}${href(`/tools/${tool.category}`)}` },
         { '@type': 'ListItem', position: 3, name: tool.name, item: url },
       ],
     },
     {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
+      inLanguage: 'en',
       mainEntity: tool.faq.map((f) => ({
         '@type': 'Question',
         name: f.q,
@@ -57,42 +67,45 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
   return (
     <div className="container tool-page">
       <div className="tool-main">
-      <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: category, href: `/tools/${tool.category}` }, { name: tool.name }]} />
+      <Breadcrumbs label={t(ui, 'crumb.label')} items={[{ name: t(ui, 'crumb.home'), href: href('/') }, { name: category, href: href(`/tools/${tool.category}`) }, { name: tool.name }]} />
       <h1>{tool.name}</h1>
       <p className="lead">{tool.summary}</p>
       <p className="privacy-note">{tool.privacy ?? '🔒 Your files stay on your device. Nothing is uploaded.'}</p>
+      {translated && <p className="muted lang-note">{t(ui, 'tool.englishNote')}</p>}
 
-      {children}
+      <div lang="en" dir="ltr" className="tool-body">{children}</div>
 
       <AdSlot />
 
       <article className="content">
-        <h2>How to use the {tool.name}</h2>
-        <ol>{tool.howTo.map((s) => <li key={s}>{s}</li>)}</ol>
+        <div lang="en" dir="ltr">
+        <h2>How to use the {english.name}</h2>
+        <ol>{english.howTo.map((s) => <li key={s}>{s}</li>)}</ol>
 
         <h2>Why use this tool</h2>
-        <ul>{tool.benefits.map((s) => <li key={s}>{s}</li>)}</ul>
+        <ul>{english.benefits.map((s) => <li key={s}>{s}</li>)}</ul>
 
         <h2>Examples</h2>
-        <ul>{tool.examples.map((s) => <li key={s}>{s}</li>)}</ul>
+        <ul>{english.examples.map((s) => <li key={s}>{s}</li>)}</ul>
 
         <h2>Frequently asked questions</h2>
-        {tool.faq.map((f) => (
+        {english.faq.map((f) => (
           <details key={f.q}>
             <summary>{f.q}</summary>
             <p>{f.a}</p>
           </details>
         ))}
+        </div>
 
         {related.length > 0 && (
           <>
-            <h2>Related tools</h2>
+            <h2>{t(ui, 'tool.related')}</h2>
             <ul className="card-grid">
-              {related.map((t) => (
-                <li key={t.slug}>
-                  <Link href={`/${t.slug}`} className="card" data-cat={t.category}>
-                    <strong>{t.name}</strong>
-                    <span className="muted">{t.summary}</span>
+              {related.map((r) => (
+                <li key={r.slug}>
+                  <Link href={href(`/${r.slug}`)} className="card" data-cat={r.category}>
+                    <strong>{r.name}</strong>
+                    <span className="muted">{r.summary}</span>
                   </Link>
                 </li>
               ))}
@@ -103,9 +116,9 @@ export function ToolPage({ slug, children }: { slug: string; children: ReactNode
       </div>
       {more.length > 0 && (
         <aside className="tool-aside" aria-labelledby="more-heading">
-          <h2 id="more-heading">More {category.toLowerCase().replace('pdf', 'PDF')}</h2>
-          <ul>{more.map((t) => <li key={t.slug}><Link href={`/${t.slug}`}>{t.name}</Link></li>)}</ul>
-          <p><Link href={`/tools/${tool.category}`}>See all {siblings.length}</Link></p>
+          <h2 id="more-heading">{t(ui, 'tool.more', { category })}</h2>
+          <ul>{more.map((m) => <li key={m.slug}><Link href={href(`/${m.slug}`)}>{m.name}</Link></li>)}</ul>
+          <p><Link href={href(`/tools/${tool.category}`)}>{t(ui, 'tool.seeAll', { n: siblings.length })}</Link></p>
         </aside>
       )}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(graph) }} />
