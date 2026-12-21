@@ -1,0 +1,174 @@
+{
+  "tool": "svg-to-png",
+  "cases": [
+    {
+      "name": "width and height",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg width=\"100\" height=\"50\"></svg>"
+      },
+      "expected": {
+        "ok": true,
+        "width": 100,
+        "height": 50
+      }
+    },
+    {
+      "name": "viewBox only",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg viewBox=\"0 0 200 100\" xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+      },
+      "expected": {
+        "width": 200,
+        "height": 100
+      }
+    },
+    {
+      "name": "px units",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg width=\"64px\" height=\"32px\"></svg>"
+      },
+      "expected": {
+        "width": 64,
+        "height": 32
+      }
+    },
+    {
+      "name": "inches",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg width=\"1in\" height=\"2in\"></svg>"
+      },
+      "expected": {
+        "width": 96,
+        "height": 192
+      }
+    },
+    {
+      "name": "percent falls back to viewBox",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 40 20\"></svg>"
+      },
+      "expected": {
+        "width": 40,
+        "height": 20
+      }
+    },
+    {
+      "name": "only width uses the viewBox ratio",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg width=\"100\" viewBox=\"0 0 50 25\"></svg>"
+      },
+      "expected": {
+        "width": 100,
+        "height": 50
+      }
+    },
+    {
+      "name": "only height uses the viewBox ratio",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg height=\"100\" viewBox=\"0 0 50 25\"></svg>"
+      },
+      "expected": {
+        "width": 200,
+        "height": 100
+      }
+    },
+    {
+      "name": "nothing at all is 300 by 150",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg></svg>"
+      },
+      "expected": {
+        "width": 300,
+        "height": 150
+      }
+    },
+    {
+      "name": "comma separated viewBox",
+      "input": {
+        "fn": "svgSize",
+        "text": "<svg viewBox=\"0,0,24,24\"></svg>"
+      },
+      "expected": {
+        "width": 24,
+        "height": 24
+      }
+    },
+    {
+      "name": "not svg",
+      "input": {
+        "fn": "svgSize",
+        "text": "<html></html>"
+      },
+      "expected": {
+        "ok": false,
+        "error": "This does not look like SVG code. It should start with <svg."
+      }
+    },
+    {
+      "name": "output size scales",
+      "input": {
+        "fn": "outputSize",
+        "w": 200,
+        "h": 100,
+        "scale": 2
+      },
+      "expected": {
+        "width": 400,
+        "height": 200
+      }
+    },
+    {
+      "name": "output size rounds",
+      "input": {
+        "fn": "outputSize",
+        "w": 33.3,
+        "h": 10,
+        "scale": 3
+      },
+      "expected": {
+        "width": 100,
+        "height": 30
+      }
+    },
+    {
+      "name": "output too big",
+      "input": {
+        "fn": "outputSize",
+        "w": 10000,
+        "h": 10000,
+        "scale": 4
+      },
+      "expected": {
+        "result": null
+      }
+    },
+    {
+      "name": "namespace added when missing",
+      "input": {
+        "fn": "namespace",
+        "text": "<svg width=\"1\"></svg>"
+      },
+      "expected": {
+        "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1\"></svg>"
+      }
+    },
+    {
+      "name": "namespace kept when present",
+      "input": {
+        "fn": "namespace",
+        "text": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+      },
+      "expected": {
+        "text": "<svg xmlns=\"http://www.w3.org/2000/svg\"></svg>"
+      }
+    }
+  ]
+}

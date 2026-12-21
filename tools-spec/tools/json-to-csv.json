@@ -1,0 +1,54 @@
+{
+  "slug": "json-to-csv",
+  "name": "JSON to CSV Converter",
+  "category": "developer",
+  "title": "JSON to CSV Converter - Free and Private",
+  "description": "Convert a JSON array to CSV for Excel or Google Sheets. It collects every key as a column and quotes values correctly. Nothing is uploaded.",
+  "summary": "Turn a JSON array of objects into CSV you can open in a spreadsheet, right in your browser.",
+  "privacy": "🔒 Your data is converted in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your JSON, an array of objects, into the first box.",
+    "Choose the separator you want.",
+    "Copy the CSV, or download it as a .csv file that opens in Excel."
+  ],
+  "benefits": [
+    "Builds the columns from every key it finds, so no data is dropped.",
+    "Quotes values that contain commas, quotes or line breaks.",
+    "The downloaded file opens correctly in Excel, including accents.",
+    "Your data never leaves your device."
+  ],
+  "examples": [
+    "[{\"a\":1},{\"a\":2}] becomes a header row a followed by 1 and 2.",
+    "Objects with different keys get a column for each key, and gaps are left empty.",
+    "Nested objects and lists are written as JSON text inside the cell."
+  ],
+  "faq": [
+    {
+      "q": "What JSON can I convert?",
+      "a": "An array of objects, which is the usual shape of API data, or an array of arrays. A single object is treated as one row."
+    },
+    {
+      "q": "What happens to nested data?",
+      "a": "Lists and objects inside a value are written as JSON text in that cell, since a spreadsheet cell holds only one value."
+    },
+    {
+      "q": "Why does the download start with a hidden mark?",
+      "a": "It is a byte order mark that tells Excel the file is UTF-8, so accents and other languages display properly."
+    },
+    {
+      "q": "Can I change the separator?",
+      "a": "Yes. Choose comma, semicolon, tab or pipe. Some regions use semicolons for spreadsheets."
+    }
+  ],
+  "related": [
+    "csv-to-json",
+    "json-formatter",
+    "json-validator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

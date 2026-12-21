@@ -1,0 +1,146 @@
+{
+  "tool": "pace-calculator",
+  "cases": [
+    {
+      "name": "10 km in 50 minutes",
+      "input": {
+        "fn": "pace",
+        "km": 10,
+        "seconds": 3000
+      },
+      "expected": {
+        "perKm": 300,
+        "perMile": 482.80320000000006,
+        "kmh": 12,
+        "mph": 7.456454306848007,
+        "perKmText": "5:00",
+        "perMileText": "8:03"
+      }
+    },
+    {
+      "name": "5 km in 25 minutes",
+      "input": {
+        "fn": "pace",
+        "km": 5,
+        "seconds": 1500
+      },
+      "expected": {
+        "perKmText": "5:00",
+        "kmh": 12
+      }
+    },
+    {
+      "name": "marathon in 4 hours",
+      "input": {
+        "fn": "pace",
+        "km": 42.195,
+        "seconds": 14400
+      },
+      "expected": {
+        "perKmText": "5:41",
+        "perMileText": "9:09"
+      }
+    },
+    {
+      "name": "Riegel 5K to marathon",
+      "input": {
+        "fn": "predict",
+        "seconds": 1500,
+        "from": 5,
+        "to": 42.195
+      },
+      "expected": {
+        "time": 14386.650893892438,
+        "text": "3:59:47"
+      }
+    },
+    {
+      "name": "Riegel same distance",
+      "input": {
+        "fn": "predict",
+        "seconds": 3000,
+        "from": 10,
+        "to": 10
+      },
+      "expected": {
+        "time": 3000
+      }
+    },
+    {
+      "name": "Riegel 10K to 5K",
+      "input": {
+        "fn": "predict",
+        "seconds": 3000,
+        "from": 10,
+        "to": 5
+      },
+      "expected": {
+        "text": "23:59"
+      }
+    },
+    {
+      "name": "format under an hour",
+      "input": {
+        "fn": "format",
+        "seconds": 299.6
+      },
+      "expected": {
+        "text": "5:00"
+      }
+    },
+    {
+      "name": "format over an hour",
+      "input": {
+        "fn": "format",
+        "seconds": 3725
+      },
+      "expected": {
+        "text": "1:02:05"
+      }
+    },
+    {
+      "name": "check: ok",
+      "input": {
+        "fn": "check",
+        "distance": 5,
+        "seconds": 1500
+      },
+      "expected": {
+        "error": ""
+      }
+    },
+    {
+      "name": "check: zero distance",
+      "input": {
+        "fn": "check",
+        "distance": 0,
+        "seconds": 1500
+      },
+      "expected": {
+        "error": "Enter a distance greater than 0."
+      }
+    },
+    {
+      "name": "check: zero time",
+      "input": {
+        "fn": "check",
+        "distance": 5,
+        "seconds": 0
+      },
+      "expected": {
+        "error": "Enter a time greater than 0."
+      }
+    },
+    {
+      "name": "check: far too long",
+      "input": {
+        "fn": "check",
+        "distance": 5000,
+        "seconds": 100
+      },
+      "expected": {
+        "error": "Enter a distance of 1,000 or less."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "cagr-calculator",
+  "name": "CAGR Calculator",
+  "category": "calculators",
+  "title": "CAGR Calculator - Compound Annual Growth Rate",
+  "description": "Calculate the compound annual growth rate of an investment from its starting value, ending value and number of years. Free, with no sign-up.",
+  "summary": "Find the steady yearly growth rate that takes an investment from its start value to its end value.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Enter the starting value of the investment.",
+    "Enter the ending value and the number of years between them.",
+    "Read the compound annual growth rate and the total growth."
+  ],
+  "benefits": [
+    "Turns a total gain into a yearly rate you can compare.",
+    "Shows the total growth and a check that the rate reproduces your end value.",
+    "Accepts part years such as 2.5.",
+    "Free, with nothing sent anywhere."
+  ],
+  "examples": [
+    "10,000 growing to 15,000 over 3 years is a CAGR of 14.47%.",
+    "1,000 doubling to 2,000 in 5 years is a CAGR of 14.87%.",
+    "10,000 growing to 18,000 over 5 years is about 12.47% a year."
+  ],
+  "faq": [
+    {
+      "q": "What does CAGR mean?",
+      "a": "It stands for compound annual growth rate. It is the steady rate per year that would take a value from where it started to where it ended, with growth added on growth each year."
+    },
+    {
+      "q": "What is the formula?",
+      "a": "CAGR = (ending value ÷ starting value) to the power of one over the number of years, minus one."
+    },
+    {
+      "q": "Is CAGR the same as average return?",
+      "a": "No. An average of yearly returns ignores compounding and can look higher. CAGR is what you actually earned per year, smoothed out."
+    },
+    {
+      "q": "Does it predict future returns?",
+      "a": "No. Real investments rise and fall from year to year. CAGR only describes the past path between two points."
+    }
+  ],
+  "related": [
+    "compound-interest-calculator",
+    "roi-calculator",
+    "percentage-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

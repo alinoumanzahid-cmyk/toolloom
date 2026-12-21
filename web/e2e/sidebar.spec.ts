@@ -4,7 +4,7 @@ test('home sidebar lists every tool under its category', async ({ page }, info) 
   page.on('pageerror', (e) => { throw e; });
   await page.goto('/');
   const nav = page.getByRole('navigation', { name: 'Tools by category' });
-  await expect(nav.locator('a')).toHaveCount(116);
+  await expect(nav.locator('a')).toHaveCount(128);
   const toggle = nav.getByRole('button', { name: /Browse tools by category/ });
   if (info.project.name === 'mobile') {
     await expect(nav.getByText('PDF tools')).toBeHidden();

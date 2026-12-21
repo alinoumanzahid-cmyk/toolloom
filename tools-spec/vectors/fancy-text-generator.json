@@ -1,0 +1,213 @@
+{
+  "tool": "fancy-text-generator",
+  "cases": [
+    {
+      "name": "bold",
+      "input": {
+        "fn": "fancy",
+        "text": "Hello",
+        "style": "bold"
+      },
+      "expected": {
+        "out": "𝐇𝐞𝐥𝐥𝐨"
+      }
+    },
+    {
+      "name": "bold digits",
+      "input": {
+        "fn": "fancy",
+        "text": "a1",
+        "style": "bold"
+      },
+      "expected": {
+        "out": "𝐚𝟏"
+      }
+    },
+    {
+      "name": "italic h is the special letter",
+      "input": {
+        "fn": "fancy",
+        "text": "h",
+        "style": "italic"
+      },
+      "expected": {
+        "out": "ℎ"
+      }
+    },
+    {
+      "name": "italic",
+      "input": {
+        "fn": "fancy",
+        "text": "Hi",
+        "style": "italic"
+      },
+      "expected": {
+        "out": "𝐻𝑖"
+      }
+    },
+    {
+      "name": "script holes",
+      "input": {
+        "fn": "fancy",
+        "text": "Be",
+        "style": "script"
+      },
+      "expected": {
+        "out": "ℬℯ"
+      }
+    },
+    {
+      "name": "fraktur holes",
+      "input": {
+        "fn": "fancy",
+        "text": "CH",
+        "style": "fraktur"
+      },
+      "expected": {
+        "out": "ℭℌ"
+      }
+    },
+    {
+      "name": "double-struck",
+      "input": {
+        "fn": "fancy",
+        "text": "RN1",
+        "style": "double-struck"
+      },
+      "expected": {
+        "out": "ℝℕ𝟙"
+      }
+    },
+    {
+      "name": "monospace",
+      "input": {
+        "fn": "fancy",
+        "text": "ab",
+        "style": "monospace"
+      },
+      "expected": {
+        "out": "𝚊𝚋"
+      }
+    },
+    {
+      "name": "sans bold",
+      "input": {
+        "fn": "fancy",
+        "text": "Z",
+        "style": "sans-bold"
+      },
+      "expected": {
+        "out": "𝗭"
+      }
+    },
+    {
+      "name": "circled",
+      "input": {
+        "fn": "fancy",
+        "text": "aB1 0",
+        "style": "circled"
+      },
+      "expected": {
+        "out": "ⓐⒷ① ⓪"
+      }
+    },
+    {
+      "name": "squared",
+      "input": {
+        "fn": "fancy",
+        "text": "ab",
+        "style": "squared"
+      },
+      "expected": {
+        "out": "🄰🄱"
+      }
+    },
+    {
+      "name": "small caps",
+      "input": {
+        "fn": "fancy",
+        "text": "Hello",
+        "style": "small-caps"
+      },
+      "expected": {
+        "out": "ʜᴇʟʟᴏ"
+      }
+    },
+    {
+      "name": "upside down reverses",
+      "input": {
+        "fn": "fancy",
+        "text": "hello",
+        "style": "upside-down"
+      },
+      "expected": {
+        "out": "ollǝɥ"
+      }
+    },
+    {
+      "name": "strikethrough",
+      "input": {
+        "fn": "fancy",
+        "text": "ab c",
+        "style": "strike"
+      },
+      "expected": {
+        "out": "a̶b̶ c̶"
+      }
+    },
+    {
+      "name": "underline",
+      "input": {
+        "fn": "fancy",
+        "text": "ab",
+        "style": "underline"
+      },
+      "expected": {
+        "out": "a̲b̲"
+      }
+    },
+    {
+      "name": "wide",
+      "input": {
+        "fn": "fancy",
+        "text": "Hi 1",
+        "style": "wide"
+      },
+      "expected": {
+        "out": "Ｈｉ　１"
+      }
+    },
+    {
+      "name": "other characters are unchanged",
+      "input": {
+        "fn": "fancy",
+        "text": "é, 日本!",
+        "style": "bold"
+      },
+      "expected": {
+        "out": "é, 日本!"
+      }
+    },
+    {
+      "name": "unknown style leaves the text alone",
+      "input": {
+        "fn": "fancy",
+        "text": "abc",
+        "style": "nope"
+      },
+      "expected": {
+        "out": "abc"
+      }
+    },
+    {
+      "name": "styles are unique and numerous",
+      "input": {
+        "fn": "styles"
+      },
+      "expected": {
+        "unique": true,
+        "atLeast": 19
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "svg-to-png",
+  "name": "SVG to PNG Converter",
+  "category": "images",
+  "title": "SVG to PNG Converter - Free, on Your Device",
+  "description": "Convert SVG files or code to PNG, JPG or WebP at up to 4 times the size, with a transparent or solid background. Nothing is uploaded.",
+  "summary": "Turn an SVG into a sharp PNG, JPG or WebP picture, at the size you choose, without uploading it.",
+  "privacy": "🔒 Your SVG is drawn on your device. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose an SVG file, or paste the SVG code.",
+    "Pick PNG, JPG or WebP, the size multiplier and the background.",
+    "Check the preview and the output size.",
+    "Press Download."
+  ],
+  "benefits": [
+    "Sharp results at 1x to 4x the SVG's own size.",
+    "Keeps a transparent background in PNG and WebP.",
+    "Preview before you download.",
+    "Scripts inside an SVG never run, and nothing is uploaded."
+  ],
+  "examples": [
+    "A 200 × 100 SVG at 2x becomes a 400 × 200 PNG.",
+    "Choose a white background when saving a logo as a JPG.",
+    "Paste code copied from a design tool and download it as a PNG for a website that does not accept SVG."
+  ],
+  "faq": [
+    {
+      "q": "Why convert SVG to PNG?",
+      "a": "Some sites, email programs and apps do not accept SVG. PNG works almost everywhere."
+    },
+    {
+      "q": "How do I get a bigger picture?",
+      "a": "SVG is made of shapes, so it can be drawn at any size without getting blurry. Choose 2x, 3x or 4x to get more pixels."
+    },
+    {
+      "q": "Will the background be transparent?",
+      "a": "For PNG and WebP, yes by default. JPG cannot be transparent, so it uses white unless you pick black."
+    },
+    {
+      "q": "Why does my SVG look different or fail?",
+      "a": "SVGs that use fonts you have installed, or load images from other websites, may not draw the same. Convert text to outlines in your design tool, and embed images inside the SVG."
+    }
+  ],
+  "related": [
+    "image-converter",
+    "png-to-jpg",
+    "image-to-base64"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "morse-code-translator",
+  "name": "Morse Code Translator",
+  "category": "converters",
+  "title": "Morse Code Translator - Text to Morse and Back",
+  "description": "Translate text to Morse code and Morse code back to text, then play it as sound at the speed you choose. Free, private and works in your browser.",
+  "summary": "Convert words to dots and dashes or decode Morse, and hear it played as beeps.",
+  "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Text to Morse or Morse to text.",
+    "Type or paste your message. For Morse, separate letters with a space and words with /.",
+    "Read the result and press Copy.",
+    "Press Play sound to hear Morse at your chosen speed."
+  ],
+  "benefits": [
+    "Translates both ways.",
+    "Includes digits and common punctuation.",
+    "Plays the code as sound at 5 to 30 words a minute.",
+    "Free and private."
+  ],
+  "examples": [
+    "SOS is ... --- ...",
+    "HELLO WORLD is .... . .-.. .-.. --- / .-- --- .-. .-.. -..",
+    "The numbers 123 are .---- ..--- ...--"
+  ],
+  "faq": [
+    {
+      "q": "How do I write Morse code?",
+      "a": "Use a dot for a short signal and a dash for a long one. Leave a space between letters and a slash between words."
+    },
+    {
+      "q": "What about accents and other languages?",
+      "a": "Accents are removed, so é becomes e. Characters that Morse has no code for, such as emoji, are skipped, and the page lists them."
+    },
+    {
+      "q": "How is the sound timed?",
+      "a": "A dash is three times as long as a dot. There is one dot of silence between signals, three between letters and seven between words, as in the standard."
+    },
+    {
+      "q": "Why is there no sound?",
+      "a": "Turn your device volume up. Browsers only play sound after you press a button, and Play sound is such a button."
+    }
+  ],
+  "related": [
+    "text-to-binary",
+    "number-base-converter",
+    "case-converter"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

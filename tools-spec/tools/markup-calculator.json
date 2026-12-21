@@ -1,0 +1,54 @@
+{
+  "slug": "markup-calculator",
+  "name": "Markup Calculator",
+  "category": "calculators",
+  "title": "Markup Calculator - Price, Profit and Margin",
+  "description": "Work out a selling price from cost and markup, find the markup from cost and price, or the most a product can cost for the margin you want.",
+  "summary": "Turn cost into a selling price with markup, or work backwards from price and margin, and see profit, markup and margin together.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose what you know: cost and markup, cost and price, or price and the margin you want.",
+    "Enter the two numbers.",
+    "Read the selling price, cost, profit, markup and margin."
+  ],
+  "benefits": [
+    "Shows markup and margin side by side so they are never confused.",
+    "Works forwards and backwards.",
+    "Useful for shop pricing, resale and quoting jobs.",
+    "Free and private, in any currency."
+  ],
+  "examples": [
+    "A cost of 50 with a 40% markup gives a selling price of 70, a profit of 20 and a margin of 28.57%.",
+    "Buying at 80 and selling at 100 is a 25% markup and a 20% margin.",
+    "To keep a 30% margin on a 100 price, the product can cost at most 70."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between markup and margin?",
+      "a": "Markup is profit as a percentage of cost. Margin is profit as a percentage of the selling price. The same sale has a lower margin than markup, so a 25% markup is only a 20% margin."
+    },
+    {
+      "q": "How do I calculate a selling price from markup?",
+      "a": "Multiply the cost by one plus the markup. For a cost of 50 and a 40% markup, 50 × 1.4 = 70."
+    },
+    {
+      "q": "Which should I use to set prices?",
+      "a": "Many shops quote markup because it starts from the cost they know. Margin is what is left of each sale, so it is the better measure of how much of your takings you keep."
+    },
+    {
+      "q": "Does this include tax, fees or shipping?",
+      "a": "No. Add those costs to the cost figure if you want them counted in the profit."
+    }
+  ],
+  "related": [
+    "profit-margin-calculator",
+    "discount-calculator",
+    "roi-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

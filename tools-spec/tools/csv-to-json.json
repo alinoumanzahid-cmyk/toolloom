@@ -1,0 +1,55 @@
+{
+  "slug": "csv-to-json",
+  "name": "CSV to JSON Converter",
+  "category": "developer",
+  "title": "CSV to JSON Converter - Free and Private",
+  "description": "Convert CSV to JSON in your browser. It handles quotes, commas inside values, any separator and numbers, with nothing uploaded. Copy or download the result.",
+  "summary": "Paste a CSV, or any spreadsheet export, and get tidy JSON. The conversion is done on your device.",
+  "privacy": "🔒 Your data is converted in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Paste your CSV into the first box.",
+    "Leave the separator on automatic, or choose comma, semicolon, tab or pipe.",
+    "Choose whether the first row holds the column names, and whether numbers should become real JSON numbers.",
+    "Copy the JSON or download it as a file."
+  ],
+  "benefits": [
+    "Follows the CSV standard for quotes and line breaks inside values.",
+    "Detects comma, semicolon, tab and pipe separators.",
+    "Optionally turns numbers, true/false and empty cells into JSON values.",
+    "Your data is never uploaded."
+  ],
+  "examples": [
+    "name,age on one row and Ada,36 on the next becomes [{\"name\":\"Ada\",\"age\":36}].",
+    "A value like \"New York, NY\" in quotes stays as one value.",
+    "With the first row turned off, each row becomes an array."
+  ],
+  "faq": [
+    {
+      "q": "How are quotes handled?",
+      "a": "A value in double quotes can hold commas and line breaks, and two quote marks in a row stand for one. This follows the common CSV standard."
+    },
+    {
+      "q": "What happens to empty cells?",
+      "a": "With value conversion on they become null. With it off they stay as empty text."
+    },
+    {
+      "q": "Why do some of my numbers stay as text?",
+      "a": "Values such as 007 or 1e5 are kept as text on purpose, because turning them into numbers would change them. Only plain numbers are converted."
+    },
+    {
+      "q": "What if two columns have the same name?",
+      "a": "The second one gets an underscore added, so no data is lost."
+    }
+  ],
+  "related": [
+    "json-to-csv",
+    "json-formatter",
+    "json-validator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

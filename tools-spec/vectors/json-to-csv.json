@@ -1,0 +1,152 @@
+{
+  "tool": "json-to-csv",
+  "cases": [
+    {
+      "name": "basic",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[{\"a\":1,\"b\":\"x\"},{\"a\":2,\"b\":\"y\"}]"
+      },
+      "expected": {
+        "ok": true,
+        "csv": "a,b\n1,x\n2,y",
+        "count": 2
+      }
+    },
+    {
+      "name": "union of keys",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[{\"a\":1},{\"b\":2},{\"a\":3,\"b\":4}]"
+      },
+      "expected": {
+        "csv": "a,b\n1,\n,2\n3,4"
+      }
+    },
+    {
+      "name": "quotes commas, quotes and line breaks",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[{\"t\":\"a,b\",\"q\":\"say \\\"hi\\\"\",\"n\":\"x\\ny\"}]"
+      },
+      "expected": {
+        "csv": "t,q,n\n\"a,b\",\"say \"\"hi\"\"\",\"x\ny\""
+      }
+    },
+    {
+      "name": "null and booleans",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[{\"a\":null,\"b\":true,\"c\":false}]"
+      },
+      "expected": {
+        "csv": "a,b,c\n,true,false"
+      }
+    },
+    {
+      "name": "nested values become JSON text",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[{\"tags\":[\"x\",\"y\"],\"o\":{\"k\":1}}]"
+      },
+      "expected": {
+        "csv": "tags,o\n\"[\"\"x\"\",\"\"y\"\"]\",\"{\"\"k\"\":1}\""
+      }
+    },
+    {
+      "name": "array of arrays",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[[1,2],[3,4]]"
+      },
+      "expected": {
+        "csv": "1,2\n3,4"
+      }
+    },
+    {
+      "name": "a single object is one row",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "{\"a\":1,\"b\":2}"
+      },
+      "expected": {
+        "csv": "a,b\n1,2",
+        "count": 1
+      }
+    },
+    {
+      "name": "semicolon separator",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[{\"a\":\"x;y\",\"b\":2}]",
+        "delimiter": ";"
+      },
+      "expected": {
+        "csv": "a;b\n\"x;y\";2"
+      }
+    },
+    {
+      "name": "spaces around a value are kept by quoting",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[{\"a\":\" pad \"}]"
+      },
+      "expected": {
+        "csv": "a\n\" pad \""
+      }
+    },
+    {
+      "name": "mixed items",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[{\"a\":1},[2]]"
+      },
+      "expected": {
+        "ok": false,
+        "error": "Every item must be an object, or every item must be an array."
+      }
+    },
+    {
+      "name": "empty array",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": "[]"
+      },
+      "expected": {
+        "ok": false,
+        "error": "The JSON must be an array of objects, such as [{\"a\": 1}, {\"a\": 2}]."
+      }
+    },
+    {
+      "name": "empty input",
+      "input": {
+        "fn": "jsonToCsv",
+        "text": " "
+      },
+      "expected": {
+        "ok": false,
+        "error": "Paste some JSON to convert."
+      }
+    },
+    {
+      "name": "bad JSON",
+      "input": {
+        "fn": "jsonToCsvStarts",
+        "text": "[{\"a\":"
+      },
+      "expected": {
+        "starts": "This is not valid JSON:"
+      }
+    },
+    {
+      "name": "round trip through CSV to JSON",
+      "input": {
+        "fn": "roundTrip",
+        "text": "[{\"a\":\"1\",\"b\":\"x, y\"},{\"a\":\"2\",\"b\":\"say \\\"hi\\\"\"}]"
+      },
+      "expected": {
+        "same": true
+      }
+    }
+  ]
+}

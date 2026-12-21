@@ -1,0 +1,54 @@
+{
+  "slug": "average-calculator",
+  "name": "Average Calculator",
+  "category": "calculators",
+  "title": "Average Calculator - Mean, Median, Mode and Range",
+  "description": "Find the mean, median, mode, range and standard deviation of any list of numbers. Paste your numbers and see every result at once, free and private.",
+  "summary": "Paste a list of numbers and get the mean, median, mode, range, sum, variance and standard deviation.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type or paste your numbers, separated by commas, spaces or new lines.",
+    "Read the mean, median, mode and range straight away.",
+    "Scroll down for the standard deviation and variance, shown for a whole population and for a sample."
+  ],
+  "benefits": [
+    "Shows every common statistic in one place.",
+    "Accepts numbers pasted from a spreadsheet, one per line.",
+    "Gives both population and sample standard deviation.",
+    "Handles up to 10,000 numbers and never sends them anywhere."
+  ],
+  "examples": [
+    "For 12, 15, 15, 18, 22, 30 the mean is 18.666667, the median is 16.5 and the mode is 15.",
+    "The numbers 1, 2, 3, 4, 5 have a range of 4 and a sample standard deviation of 1.581139.",
+    "For 1, 1, 2, 2, 3 there are two modes, 1 and 2."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between mean, median and mode?",
+      "a": "The mean is the sum divided by how many numbers there are. The median is the middle number once they are sorted. The mode is the number that appears most often."
+    },
+    {
+      "q": "What if no number repeats?",
+      "a": "Then there is no mode, and the calculator says so. If two or more numbers tie for most often, all of them are shown."
+    },
+    {
+      "q": "Which standard deviation should I use?",
+      "a": "Use the population figure when your numbers are the whole group you care about. Use the sample figure when they are a sample taken from a larger group. The sample figure divides by one less than the count."
+    },
+    {
+      "q": "How is the median found for an even number of values?",
+      "a": "It is the mean of the two middle numbers once the list is sorted."
+    }
+  ],
+  "related": [
+    "percentage-calculator",
+    "random-number-generator",
+    "gpa-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

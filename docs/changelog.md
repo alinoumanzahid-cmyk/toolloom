@@ -229,3 +229,10 @@
 ## 2026-12-21 - Image to Text: even out shadows
 - New option "Even out shadows and uneven light": turns the picture black and white by comparing each pixel with its surroundings (adaptive threshold, integral image), so a shadow no longer hides text. Off by default. A hint suggests it when confidence is under 75%. Unit tests on a synthetic shadowed page and a real-OCR browser test.
 - Shadow option, refined after live tests: on a diagonal shadow it lifts accuracy from 24-45% to 100%. The first version hurt grainy pictures (down to 69%), so the comparison now uses a lightly smoothed pixel on larger pictures; grainy pictures read at 100% again. Tiny pictures (under 600 px) are not smoothed.
+
+## 2026-12-21 - Batch 17: 12 more tools (128 published)
+- Calculators: Average (mean, median, mode, range, standard deviation), Fraction, Markup (markup, margin and price both ways), CAGR, Running Pace (pace, speed, Riegel race predictions).
+- Developer: CSV to JSON and JSON to CSV (RFC 4180 quoting, separator detection, typed values, Excel-friendly download).
+- Converters: Number Base Converter (bases 2 to 36, exact big numbers), Morse Code Translator (both ways, sound playback).
+- Text: Fancy Text Generator (19 Unicode styles). Generators: Dice Roller and Coin Flip (secure random). Images: SVG to PNG (PNG, JPG, WebP, 1x to 4x).
+- No new libraries. All run on the device. About 187 vector cases plus browser tests for every tool.

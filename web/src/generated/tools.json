@@ -239,6 +239,60 @@
     ]
   },
   {
+    "slug": "average-calculator",
+    "name": "Average Calculator",
+    "category": "calculators",
+    "title": "Average Calculator - Mean, Median, Mode and Range",
+    "description": "Find the mean, median, mode, range and standard deviation of any list of numbers. Paste your numbers and see every result at once, free and private.",
+    "summary": "Paste a list of numbers and get the mean, median, mode, range, sum, variance and standard deviation.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type or paste your numbers, separated by commas, spaces or new lines.",
+      "Read the mean, median, mode and range straight away.",
+      "Scroll down for the standard deviation and variance, shown for a whole population and for a sample."
+    ],
+    "benefits": [
+      "Shows every common statistic in one place.",
+      "Accepts numbers pasted from a spreadsheet, one per line.",
+      "Gives both population and sample standard deviation.",
+      "Handles up to 10,000 numbers and never sends them anywhere."
+    ],
+    "examples": [
+      "For 12, 15, 15, 18, 22, 30 the mean is 18.666667, the median is 16.5 and the mode is 15.",
+      "The numbers 1, 2, 3, 4, 5 have a range of 4 and a sample standard deviation of 1.581139.",
+      "For 1, 1, 2, 2, 3 there are two modes, 1 and 2."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between mean, median and mode?",
+        "a": "The mean is the sum divided by how many numbers there are. The median is the middle number once they are sorted. The mode is the number that appears most often."
+      },
+      {
+        "q": "What if no number repeats?",
+        "a": "Then there is no mode, and the calculator says so. If two or more numbers tie for most often, all of them are shown."
+      },
+      {
+        "q": "Which standard deviation should I use?",
+        "a": "Use the population figure when your numbers are the whole group you care about. Use the sample figure when they are a sample taken from a larger group. The sample figure divides by one less than the count."
+      },
+      {
+        "q": "How is the median found for an even number of values?",
+        "a": "It is the mean of the two middle numbers once the list is sorted."
+      }
+    ],
+    "related": [
+      "percentage-calculator",
+      "random-number-generator",
+      "gpa-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "avi-to-mp4",
     "name": "AVI to MP4 Converter",
     "category": "converters",
@@ -639,6 +693,60 @@
       "roas-break-even-calculator",
       "profit-margin-calculator",
       "roi-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "cagr-calculator",
+    "name": "CAGR Calculator",
+    "category": "calculators",
+    "title": "CAGR Calculator - Compound Annual Growth Rate",
+    "description": "Calculate the compound annual growth rate of an investment from its starting value, ending value and number of years. Free, with no sign-up.",
+    "summary": "Find the steady yearly growth rate that takes an investment from its start value to its end value.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter the starting value of the investment.",
+      "Enter the ending value and the number of years between them.",
+      "Read the compound annual growth rate and the total growth."
+    ],
+    "benefits": [
+      "Turns a total gain into a yearly rate you can compare.",
+      "Shows the total growth and a check that the rate reproduces your end value.",
+      "Accepts part years such as 2.5.",
+      "Free, with nothing sent anywhere."
+    ],
+    "examples": [
+      "10,000 growing to 15,000 over 3 years is a CAGR of 14.47%.",
+      "1,000 doubling to 2,000 in 5 years is a CAGR of 14.87%.",
+      "10,000 growing to 18,000 over 5 years is about 12.47% a year."
+    ],
+    "faq": [
+      {
+        "q": "What does CAGR mean?",
+        "a": "It stands for compound annual growth rate. It is the steady rate per year that would take a value from where it started to where it ended, with growth added on growth each year."
+      },
+      {
+        "q": "What is the formula?",
+        "a": "CAGR = (ending value ÷ starting value) to the power of one over the number of years, minus one."
+      },
+      {
+        "q": "Is CAGR the same as average return?",
+        "a": "No. An average of yearly returns ignores compounding and can look higher. CAGR is what you actually earned per year, smoothed out."
+      },
+      {
+        "q": "Does it predict future returns?",
+        "a": "No. Real investments rise and fall from year to year. CAGR only describes the past path between two points."
+      }
+    ],
+    "related": [
+      "compound-interest-calculator",
+      "roi-calculator",
+      "percentage-calculator"
     ],
     "platforms": [
       "web",
@@ -1110,6 +1218,61 @@
     ]
   },
   {
+    "slug": "csv-to-json",
+    "name": "CSV to JSON Converter",
+    "category": "developer",
+    "title": "CSV to JSON Converter - Free and Private",
+    "description": "Convert CSV to JSON in your browser. It handles quotes, commas inside values, any separator and numbers, with nothing uploaded. Copy or download the result.",
+    "summary": "Paste a CSV, or any spreadsheet export, and get tidy JSON. The conversion is done on your device.",
+    "privacy": "🔒 Your data is converted in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your CSV into the first box.",
+      "Leave the separator on automatic, or choose comma, semicolon, tab or pipe.",
+      "Choose whether the first row holds the column names, and whether numbers should become real JSON numbers.",
+      "Copy the JSON or download it as a file."
+    ],
+    "benefits": [
+      "Follows the CSV standard for quotes and line breaks inside values.",
+      "Detects comma, semicolon, tab and pipe separators.",
+      "Optionally turns numbers, true/false and empty cells into JSON values.",
+      "Your data is never uploaded."
+    ],
+    "examples": [
+      "name,age on one row and Ada,36 on the next becomes [{\"name\":\"Ada\",\"age\":36}].",
+      "A value like \"New York, NY\" in quotes stays as one value.",
+      "With the first row turned off, each row becomes an array."
+    ],
+    "faq": [
+      {
+        "q": "How are quotes handled?",
+        "a": "A value in double quotes can hold commas and line breaks, and two quote marks in a row stand for one. This follows the common CSV standard."
+      },
+      {
+        "q": "What happens to empty cells?",
+        "a": "With value conversion on they become null. With it off they stay as empty text."
+      },
+      {
+        "q": "Why do some of my numbers stay as text?",
+        "a": "Values such as 007 or 1e5 are kept as text on purpose, because turning them into numbers would change them. Only plain numbers are converted."
+      },
+      {
+        "q": "What if two columns have the same name?",
+        "a": "The second one gets an underscore added, so no data is lost."
+      }
+    ],
+    "related": [
+      "json-to-csv",
+      "json-formatter",
+      "json-validator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "currency-converter",
     "name": "Currency Converter",
     "category": "converters",
@@ -1223,6 +1386,61 @@
     ],
     "related": [
       "age-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "dice-roller",
+    "name": "Dice Roller and Coin Flip",
+    "category": "generators",
+    "title": "Dice Roller and Coin Flip - Roll d20, 2d6 and More",
+    "description": "Roll any dice with a click, from a d4 to a d100 or your own notation like 3d8+2, and flip one or many coins. Fair, secure random results.",
+    "summary": "Roll dice in standard notation or flip coins. Every result is truly random and shown with the total.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type dice such as d20, 2d6 or 3d8+2, or press a quick button.",
+      "Press Roll to see each die and the total.",
+      "To flip coins, choose how many and press Flip.",
+      "Your recent rolls are listed below."
+    ],
+    "benefits": [
+      "Standard tabletop notation with a modifier.",
+      "Up to 100 dice with 2 to 1000 sides.",
+      "Fair results from your browser's secure random numbers.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "2d6 rolls two six-sided dice and adds them.",
+      "3d8+2 rolls three eight-sided dice and adds 2.",
+      "Flipping 10 coins might give 6 heads and 4 tails."
+    ],
+    "faq": [
+      {
+        "q": "What does 3d8+2 mean?",
+        "a": "Roll three dice that each have eight sides, add them up and add 2. The first number is how many dice, the number after d is how many sides, and a plus or minus adds a bonus or penalty."
+      },
+      {
+        "q": "Is it really random?",
+        "a": "Yes. It uses the secure random number generator built into your browser, and avoids the small bias that simple methods have, so every side is equally likely."
+      },
+      {
+        "q": "Can I roll a d100?",
+        "a": "Yes. Press d100, or type d100. Any number of sides from 2 to 1000 works."
+      },
+      {
+        "q": "Are my rolls saved?",
+        "a": "The last ten are listed on the page until you close it. Nothing is sent or stored anywhere else."
+      }
+    ],
+    "related": [
+      "random-number-generator",
+      "random-picker-wheel",
+      "uuid-generator"
     ],
     "platforms": [
       "web",
@@ -1519,6 +1737,60 @@
     ]
   },
   {
+    "slug": "fancy-text-generator",
+    "name": "Fancy Text Generator",
+    "category": "text",
+    "title": "Fancy Text Generator - Cool Fonts to Copy and Paste",
+    "description": "Turn plain text into bold, italic, script, gothic, bubble, upside-down and other fancy styles you can copy and paste into bios, posts and chats.",
+    "summary": "Type once and see your text in 19 styles, each with a Copy button.",
+    "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type your text in the box.",
+      "Look through the styles below. They all update as you type.",
+      "Press Copy beside the one you like and paste it anywhere."
+    ],
+    "benefits": [
+      "19 styles including bold, script, gothic, double-struck, bubble and upside down.",
+      "Works in most places, because the characters are plain Unicode text.",
+      "Updates as you type.",
+      "Free and private."
+    ],
+    "examples": [
+      "Hello becomes 𝐇𝐞𝐥𝐥𝐨 in bold and ℍ𝕖𝕝𝕝𝕠 in double-struck.",
+      "In bubble style, abc becomes ⓐⓑⓒ.",
+      "Upside down, hello reads ollǝɥ."
+    ],
+    "faq": [
+      {
+        "q": "Are these real fonts?",
+        "a": "No. They are special letters from the Unicode standard that look like different fonts. That is why they can be pasted into apps that do not let you choose a font."
+      },
+      {
+        "q": "Why do some characters show as boxes?",
+        "a": "A few styles use rare symbols, and some apps or older devices do not have a font that shows them. Try another style if that happens."
+      },
+      {
+        "q": "Are they good for accessibility or SEO?",
+        "a": "Not really. Screen readers may read them letter by letter or skip them, and search engines may not match them to normal words. Use them for decoration, not for important text."
+      },
+      {
+        "q": "Why are numbers or capitals unchanged in some styles?",
+        "a": "Some alphabets have no digits or no capitals in Unicode, so those characters stay as they are."
+      }
+    ],
+    "related": [
+      "case-converter",
+      "text-to-binary",
+      "slug-generator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "find-and-replace",
     "name": "Find & Replace",
     "category": "text",
@@ -1634,6 +1906,61 @@
     ],
     "platforms": [
       "web"
+    ]
+  },
+  {
+    "slug": "fraction-calculator",
+    "name": "Fraction Calculator",
+    "category": "calculators",
+    "title": "Fraction Calculator - Add, Subtract, Multiply, Divide",
+    "description": "Add, subtract, multiply and divide fractions and mixed numbers. See the simplified fraction, the mixed number and the decimal in one step.",
+    "summary": "Work with fractions, mixed numbers, whole numbers and decimals, and get the answer simplified.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type the first number, for example 1 1/2, 3/4 or 0.75.",
+      "Choose plus, minus, times or divide.",
+      "Type the second number.",
+      "Read the answer as a simplified fraction, a mixed number and a decimal."
+    ],
+    "benefits": [
+      "Understands fractions, mixed numbers, whole numbers and decimals.",
+      "Always simplifies the answer.",
+      "Shows the mixed number and decimal as well.",
+      "Explains clearly when something cannot be done, such as dividing by zero."
+    ],
+    "examples": [
+      "1/2 + 1/3 = 5/6.",
+      "1 1/2 + 2 1/4 = 15/4, which is the mixed number 3 3/4 or 3.75.",
+      "1/2 ÷ 1/4 = 2."
+    ],
+    "faq": [
+      {
+        "q": "How do I add fractions with different bottoms?",
+        "a": "Rewrite them over a common bottom number, add the top numbers, then simplify. The calculator does this for you."
+      },
+      {
+        "q": "How do I type a mixed number?",
+        "a": "Write the whole number, a space, then the fraction: 2 1/4. A negative mixed number starts with a minus sign: -2 1/4."
+      },
+      {
+        "q": "How do I divide by a fraction?",
+        "a": "Flip the second fraction upside down and multiply. So 1/2 ÷ 1/4 is 1/2 × 4/1, which is 2."
+      },
+      {
+        "q": "What if the numbers get very big?",
+        "a": "The calculator works with whole numbers up to about nine quadrillion and tells you when a result is too large."
+      }
+    ],
+    "related": [
+      "percentage-calculator",
+      "average-calculator",
+      "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
     ]
   },
   {
@@ -2766,6 +3093,60 @@
     ]
   },
   {
+    "slug": "json-to-csv",
+    "name": "JSON to CSV Converter",
+    "category": "developer",
+    "title": "JSON to CSV Converter - Free and Private",
+    "description": "Convert a JSON array to CSV for Excel or Google Sheets. It collects every key as a column and quotes values correctly. Nothing is uploaded.",
+    "summary": "Turn a JSON array of objects into CSV you can open in a spreadsheet, right in your browser.",
+    "privacy": "🔒 Your data is converted in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Paste your JSON, an array of objects, into the first box.",
+      "Choose the separator you want.",
+      "Copy the CSV, or download it as a .csv file that opens in Excel."
+    ],
+    "benefits": [
+      "Builds the columns from every key it finds, so no data is dropped.",
+      "Quotes values that contain commas, quotes or line breaks.",
+      "The downloaded file opens correctly in Excel, including accents.",
+      "Your data never leaves your device."
+    ],
+    "examples": [
+      "[{\"a\":1},{\"a\":2}] becomes a header row a followed by 1 and 2.",
+      "Objects with different keys get a column for each key, and gaps are left empty.",
+      "Nested objects and lists are written as JSON text inside the cell."
+    ],
+    "faq": [
+      {
+        "q": "What JSON can I convert?",
+        "a": "An array of objects, which is the usual shape of API data, or an array of arrays. A single object is treated as one row."
+      },
+      {
+        "q": "What happens to nested data?",
+        "a": "Lists and objects inside a value are written as JSON text in that cell, since a spreadsheet cell holds only one value."
+      },
+      {
+        "q": "Why does the download start with a hidden mark?",
+        "a": "It is a byte order mark that tells Excel the file is UTF-8, so accents and other languages display properly."
+      },
+      {
+        "q": "Can I change the separator?",
+        "a": "Yes. Choose comma, semicolon, tab or pipe. Some regions use semicolons for spreadsheets."
+      }
+    ],
+    "related": [
+      "csv-to-json",
+      "json-formatter",
+      "json-validator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "json-validator",
     "name": "JSON Validator",
     "category": "developer",
@@ -2999,6 +3380,60 @@
     ]
   },
   {
+    "slug": "markup-calculator",
+    "name": "Markup Calculator",
+    "category": "calculators",
+    "title": "Markup Calculator - Price, Profit and Margin",
+    "description": "Work out a selling price from cost and markup, find the markup from cost and price, or the most a product can cost for the margin you want.",
+    "summary": "Turn cost into a selling price with markup, or work backwards from price and margin, and see profit, markup and margin together.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose what you know: cost and markup, cost and price, or price and the margin you want.",
+      "Enter the two numbers.",
+      "Read the selling price, cost, profit, markup and margin."
+    ],
+    "benefits": [
+      "Shows markup and margin side by side so they are never confused.",
+      "Works forwards and backwards.",
+      "Useful for shop pricing, resale and quoting jobs.",
+      "Free and private, in any currency."
+    ],
+    "examples": [
+      "A cost of 50 with a 40% markup gives a selling price of 70, a profit of 20 and a margin of 28.57%.",
+      "Buying at 80 and selling at 100 is a 25% markup and a 20% margin.",
+      "To keep a 30% margin on a 100 price, the product can cost at most 70."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between markup and margin?",
+        "a": "Markup is profit as a percentage of cost. Margin is profit as a percentage of the selling price. The same sale has a lower margin than markup, so a 25% markup is only a 20% margin."
+      },
+      {
+        "q": "How do I calculate a selling price from markup?",
+        "a": "Multiply the cost by one plus the markup. For a cost of 50 and a 40% markup, 50 × 1.4 = 70."
+      },
+      {
+        "q": "Which should I use to set prices?",
+        "a": "Many shops quote markup because it starts from the cost they know. Margin is what is left of each sale, so it is the better measure of how much of your takings you keep."
+      },
+      {
+        "q": "Does this include tax, fees or shipping?",
+        "a": "No. Add those costs to the cost figure if you want them counted in the profit."
+      }
+    ],
+    "related": [
+      "profit-margin-calculator",
+      "discount-calculator",
+      "roi-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "mkv-to-avi",
     "name": "MKV to AVI Converter",
     "category": "converters",
@@ -3116,6 +3551,61 @@
     ],
     "platforms": [
       "web"
+    ]
+  },
+  {
+    "slug": "morse-code-translator",
+    "name": "Morse Code Translator",
+    "category": "converters",
+    "title": "Morse Code Translator - Text to Morse and Back",
+    "description": "Translate text to Morse code and Morse code back to text, then play it as sound at the speed you choose. Free, private and works in your browser.",
+    "summary": "Convert words to dots and dashes or decode Morse, and hear it played as beeps.",
+    "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose Text to Morse or Morse to text.",
+      "Type or paste your message. For Morse, separate letters with a space and words with /.",
+      "Read the result and press Copy.",
+      "Press Play sound to hear Morse at your chosen speed."
+    ],
+    "benefits": [
+      "Translates both ways.",
+      "Includes digits and common punctuation.",
+      "Plays the code as sound at 5 to 30 words a minute.",
+      "Free and private."
+    ],
+    "examples": [
+      "SOS is ... --- ...",
+      "HELLO WORLD is .... . .-.. .-.. --- / .-- --- .-. .-.. -..",
+      "The numbers 123 are .---- ..--- ...--"
+    ],
+    "faq": [
+      {
+        "q": "How do I write Morse code?",
+        "a": "Use a dot for a short signal and a dash for a long one. Leave a space between letters and a slash between words."
+      },
+      {
+        "q": "What about accents and other languages?",
+        "a": "Accents are removed, so é becomes e. Characters that Morse has no code for, such as emoji, are skipped, and the page lists them."
+      },
+      {
+        "q": "How is the sound timed?",
+        "a": "A dash is three times as long as a dot. There is one dot of silence between signals, three between letters and seven between words, as in the standard."
+      },
+      {
+        "q": "Why is there no sound?",
+        "a": "Turn your device volume up. Browsers only play sound after you press a button, and Play sound is such a button."
+      }
+    ],
+    "related": [
+      "text-to-binary",
+      "number-base-converter",
+      "case-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
     ]
   },
   {
@@ -3725,6 +4215,61 @@
     ]
   },
   {
+    "slug": "number-base-converter",
+    "name": "Number Base Converter",
+    "category": "converters",
+    "title": "Number Base Converter - Binary, Decimal, Hex, Octal",
+    "description": "Convert numbers between binary, octal, decimal, hexadecimal and any base from 2 to 36. It handles very large numbers and prefixes like 0x.",
+    "summary": "Type a number in one base and see it in binary, octal, decimal and hexadecimal, plus any other base up to 36.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Type your number.",
+      "Choose the base it is written in.",
+      "Read it in binary, octal, decimal and hexadecimal, and in another base if you wish.",
+      "Press Copy next to any result."
+    ],
+    "benefits": [
+      "Works with very large whole numbers, well past what a normal calculator holds.",
+      "Understands 0x, 0b and 0o prefixes, spaces, underscores and a minus sign.",
+      "Any base from 2 to 36.",
+      "Free and private."
+    ],
+    "examples": [
+      "Decimal 255 is binary 11111111, octal 377 and hexadecimal ff.",
+      "Hexadecimal 0xFF is decimal 255.",
+      "Base 36 zz is decimal 1295."
+    ],
+    "faq": [
+      {
+        "q": "What are the number bases?",
+        "a": "Base 10 is the usual decimal system. Base 2 (binary) uses only 0 and 1, base 8 (octal) uses 0 to 7, and base 16 (hexadecimal) uses 0 to 9 and a to f."
+      },
+      {
+        "q": "Can it convert fractions?",
+        "a": "No. It converts whole numbers, positive or negative."
+      },
+      {
+        "q": "How big a number can I use?",
+        "a": "Very large ones. It uses exact whole-number arithmetic, so there is no rounding, up to 2,000 digits."
+      },
+      {
+        "q": "What do the letters mean?",
+        "a": "In bases above 10, the letters a to z stand for digits 10 to 35."
+      }
+    ],
+    "related": [
+      "text-to-binary",
+      "roman-numeral-converter",
+      "number-to-words"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "number-to-words",
     "name": "Number to Words Converter",
     "category": "converters",
@@ -3827,6 +4372,61 @@
       "stopwatch",
       "countdown-calculator",
       "time-zone-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "pace-calculator",
+    "name": "Pace Calculator",
+    "category": "calculators",
+    "title": "Running Pace Calculator - Pace, Speed and Race Times",
+    "description": "Find your running pace per kilometre and per mile and your speed from a distance and time, plus estimated 5K, 10K, half and full marathon times.",
+    "summary": "Enter a distance and a time to get your pace and speed, and see what that could mean over other race distances.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose kilometres or miles and enter the distance, or press a quick race button such as 10K.",
+      "Enter your time in hours, minutes and seconds.",
+      "Read your pace per kilometre and per mile, and your speed.",
+      "See the estimated times for other race distances."
+    ],
+    "benefits": [
+      "Shows pace in minutes per km and per mile together.",
+      "Gives speed in km/h and mph.",
+      "Estimates times for 5K, 10K, half marathon and marathon.",
+      "Free, private, and no account needed."
+    ],
+    "examples": [
+      "Running 10 km in 50 minutes is a pace of 5:00 per km, 8:03 per mile and a speed of 12 km/h.",
+      "A 25-minute 5K predicts about 3:59:47 for a marathon, with the right training.",
+      "A 1 hour 45 minute half marathon is about 4:59 per km."
+    ],
+    "faq": [
+      {
+        "q": "What is pace?",
+        "a": "Pace is how long it takes you to cover one distance unit, usually written as minutes and seconds per kilometre or per mile. A lower number is faster."
+      },
+      {
+        "q": "How are the race predictions worked out?",
+        "a": "They use Riegel's formula, which makes your pace slow a little as the distance grows. They are estimates. They assume you are trained for the longer distance, and real results depend on training, course and weather."
+      },
+      {
+        "q": "How do I convert min/km to min/mile?",
+        "a": "Multiply the pace per kilometre by 1.609. A 5:00 per km pace is 8:03 per mile."
+      },
+      {
+        "q": "Can I use it for walking or cycling?",
+        "a": "Yes. The pace and speed work for any steady movement. The race predictions are meant for running."
+      }
+    ],
+    "related": [
+      "unit-converter",
+      "stopwatch",
+      "bmi-calculator"
     ],
     "platforms": [
       "web",
@@ -5773,6 +6373,61 @@
     ],
     "related": [
       "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "svg-to-png",
+    "name": "SVG to PNG Converter",
+    "category": "images",
+    "title": "SVG to PNG Converter - Free, on Your Device",
+    "description": "Convert SVG files or code to PNG, JPG or WebP at up to 4 times the size, with a transparent or solid background. Nothing is uploaded.",
+    "summary": "Turn an SVG into a sharp PNG, JPG or WebP picture, at the size you choose, without uploading it.",
+    "privacy": "🔒 Your SVG is drawn on your device. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Choose an SVG file, or paste the SVG code.",
+      "Pick PNG, JPG or WebP, the size multiplier and the background.",
+      "Check the preview and the output size.",
+      "Press Download."
+    ],
+    "benefits": [
+      "Sharp results at 1x to 4x the SVG's own size.",
+      "Keeps a transparent background in PNG and WebP.",
+      "Preview before you download.",
+      "Scripts inside an SVG never run, and nothing is uploaded."
+    ],
+    "examples": [
+      "A 200 × 100 SVG at 2x becomes a 400 × 200 PNG.",
+      "Choose a white background when saving a logo as a JPG.",
+      "Paste code copied from a design tool and download it as a PNG for a website that does not accept SVG."
+    ],
+    "faq": [
+      {
+        "q": "Why convert SVG to PNG?",
+        "a": "Some sites, email programs and apps do not accept SVG. PNG works almost everywhere."
+      },
+      {
+        "q": "How do I get a bigger picture?",
+        "a": "SVG is made of shapes, so it can be drawn at any size without getting blurry. Choose 2x, 3x or 4x to get more pixels."
+      },
+      {
+        "q": "Will the background be transparent?",
+        "a": "For PNG and WebP, yes by default. JPG cannot be transparent, so it uses white unless you pick black."
+      },
+      {
+        "q": "Why does my SVG look different or fail?",
+        "a": "SVGs that use fonts you have installed, or load images from other websites, may not draw the same. Convert text to outlines in your design tool, and embed images inside the SVG."
+      }
+    ],
+    "related": [
+      "image-converter",
+      "png-to-jpg",
+      "image-to-base64"
     ],
     "platforms": [
       "web",

@@ -1,0 +1,55 @@
+{
+  "slug": "number-base-converter",
+  "name": "Number Base Converter",
+  "category": "converters",
+  "title": "Number Base Converter - Binary, Decimal, Hex, Octal",
+  "description": "Convert numbers between binary, octal, decimal, hexadecimal and any base from 2 to 36. It handles very large numbers and prefixes like 0x.",
+  "summary": "Type a number in one base and see it in binary, octal, decimal and hexadecimal, plus any other base up to 36.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type your number.",
+    "Choose the base it is written in.",
+    "Read it in binary, octal, decimal and hexadecimal, and in another base if you wish.",
+    "Press Copy next to any result."
+  ],
+  "benefits": [
+    "Works with very large whole numbers, well past what a normal calculator holds.",
+    "Understands 0x, 0b and 0o prefixes, spaces, underscores and a minus sign.",
+    "Any base from 2 to 36.",
+    "Free and private."
+  ],
+  "examples": [
+    "Decimal 255 is binary 11111111, octal 377 and hexadecimal ff.",
+    "Hexadecimal 0xFF is decimal 255.",
+    "Base 36 zz is decimal 1295."
+  ],
+  "faq": [
+    {
+      "q": "What are the number bases?",
+      "a": "Base 10 is the usual decimal system. Base 2 (binary) uses only 0 and 1, base 8 (octal) uses 0 to 7, and base 16 (hexadecimal) uses 0 to 9 and a to f."
+    },
+    {
+      "q": "Can it convert fractions?",
+      "a": "No. It converts whole numbers, positive or negative."
+    },
+    {
+      "q": "How big a number can I use?",
+      "a": "Very large ones. It uses exact whole-number arithmetic, so there is no rounding, up to 2,000 digits."
+    },
+    {
+      "q": "What do the letters mean?",
+      "a": "In bases above 10, the letters a to z stand for digits 10 to 35."
+    }
+  ],
+  "related": [
+    "text-to-binary",
+    "roman-numeral-converter",
+    "number-to-words"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

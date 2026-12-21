@@ -1,0 +1,55 @@
+{
+  "slug": "pace-calculator",
+  "name": "Pace Calculator",
+  "category": "calculators",
+  "title": "Running Pace Calculator - Pace, Speed and Race Times",
+  "description": "Find your running pace per kilometre and per mile and your speed from a distance and time, plus estimated 5K, 10K, half and full marathon times.",
+  "summary": "Enter a distance and a time to get your pace and speed, and see what that could mean over other race distances.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose kilometres or miles and enter the distance, or press a quick race button such as 10K.",
+    "Enter your time in hours, minutes and seconds.",
+    "Read your pace per kilometre and per mile, and your speed.",
+    "See the estimated times for other race distances."
+  ],
+  "benefits": [
+    "Shows pace in minutes per km and per mile together.",
+    "Gives speed in km/h and mph.",
+    "Estimates times for 5K, 10K, half marathon and marathon.",
+    "Free, private, and no account needed."
+  ],
+  "examples": [
+    "Running 10 km in 50 minutes is a pace of 5:00 per km, 8:03 per mile and a speed of 12 km/h.",
+    "A 25-minute 5K predicts about 3:59:47 for a marathon, with the right training.",
+    "A 1 hour 45 minute half marathon is about 4:59 per km."
+  ],
+  "faq": [
+    {
+      "q": "What is pace?",
+      "a": "Pace is how long it takes you to cover one distance unit, usually written as minutes and seconds per kilometre or per mile. A lower number is faster."
+    },
+    {
+      "q": "How are the race predictions worked out?",
+      "a": "They use Riegel's formula, which makes your pace slow a little as the distance grows. They are estimates. They assume you are trained for the longer distance, and real results depend on training, course and weather."
+    },
+    {
+      "q": "How do I convert min/km to min/mile?",
+      "a": "Multiply the pace per kilometre by 1.609. A 5:00 per km pace is 8:03 per mile."
+    },
+    {
+      "q": "Can I use it for walking or cycling?",
+      "a": "Yes. The pace and speed work for any steady movement. The race predictions are meant for running."
+    }
+  ],
+  "related": [
+    "unit-converter",
+    "stopwatch",
+    "bmi-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

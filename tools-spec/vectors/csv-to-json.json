@@ -1,0 +1,154 @@
+{
+  "tool": "csv-to-json",
+  "cases": [
+    {
+      "name": "basic with header",
+      "input": {
+        "fn": "csvToJson",
+        "text": "a,b\n1,2\n3,4"
+      },
+      "expected": {
+        "ok": true,
+        "json": "[\n  {\n    \"a\": \"1\",\n    \"b\": \"2\"\n  },\n  {\n    \"a\": \"3\",\n    \"b\": \"4\"\n  }\n]",
+        "count": 2
+      }
+    },
+    {
+      "name": "typed values",
+      "input": {
+        "fn": "csvToJson",
+        "text": "a,b,c\n1,true,\n2.5,false,x",
+        "types": true
+      },
+      "expected": {
+        "json": "[\n  {\n    \"a\": 1,\n    \"b\": true,\n    \"c\": null\n  },\n  {\n    \"a\": 2.5,\n    \"b\": false,\n    \"c\": \"x\"\n  }\n]"
+      }
+    },
+    {
+      "name": "leading zeros stay text",
+      "input": {
+        "fn": "csvToJson",
+        "text": "zip\n00123\n1e5",
+        "types": true
+      },
+      "expected": {
+        "json": "[\n  {\n    \"zip\": \"00123\"\n  },\n  {\n    \"zip\": \"1e5\"\n  }\n]"
+      }
+    },
+    {
+      "name": "quoted comma, quotes and line break",
+      "input": {
+        "fn": "csvToJson",
+        "text": "name,note\n\"Smith, J\",\"He said \"\"hi\"\"\nthen left\""
+      },
+      "expected": {
+        "json": "[\n  {\n    \"name\": \"Smith, J\",\n    \"note\": \"He said \\\"hi\\\"\\nthen left\"\n  }\n]"
+      }
+    },
+    {
+      "name": "semicolons are detected",
+      "input": {
+        "fn": "csvToJson",
+        "text": "a;b\n1;2"
+      },
+      "expected": {
+        "json": "[\n  {\n    \"a\": \"1\",\n    \"b\": \"2\"\n  }\n]"
+      }
+    },
+    {
+      "name": "tabs are detected",
+      "input": {
+        "fn": "csvToJson",
+        "text": "a\tb\n1\t2"
+      },
+      "expected": {
+        "json": "[\n  {\n    \"a\": \"1\",\n    \"b\": \"2\"\n  }\n]"
+      }
+    },
+    {
+      "name": "no header gives arrays",
+      "input": {
+        "fn": "csvToJson",
+        "text": "1,2\n3,4",
+        "header": false,
+        "types": true
+      },
+      "expected": {
+        "json": "[\n  [\n    1,\n    2\n  ],\n  [\n    3,\n    4\n  ]\n]"
+      }
+    },
+    {
+      "name": "windows line endings and BOM",
+      "input": {
+        "fn": "csvToJson",
+        "text": "﻿a,b\r\n1,2\r\n"
+      },
+      "expected": {
+        "json": "[\n  {\n    \"a\": \"1\",\n    \"b\": \"2\"\n  }\n]",
+        "count": 1
+      }
+    },
+    {
+      "name": "short rows are padded",
+      "input": {
+        "fn": "csvToJson",
+        "text": "a,b,c\n1"
+      },
+      "expected": {
+        "json": "[\n  {\n    \"a\": \"1\",\n    \"b\": \"\",\n    \"c\": \"\"\n  }\n]"
+      }
+    },
+    {
+      "name": "duplicate and blank headers",
+      "input": {
+        "fn": "csvToJson",
+        "text": "a,a,\n1,2,3"
+      },
+      "expected": {
+        "json": "[\n  {\n    \"a\": \"1\",\n    \"a_\": \"2\",\n    \"column3\": \"3\"\n  }\n]"
+      }
+    },
+    {
+      "name": "unclosed quote",
+      "input": {
+        "fn": "csvToJson",
+        "text": "a,b\n\"1,2"
+      },
+      "expected": {
+        "ok": false,
+        "error": "A quoted value is never closed. Check for a missing quote mark."
+      }
+    },
+    {
+      "name": "empty",
+      "input": {
+        "fn": "csvToJson",
+        "text": ""
+      },
+      "expected": {
+        "ok": false,
+        "error": "Paste some CSV to convert."
+      }
+    },
+    {
+      "name": "detects the delimiter",
+      "input": {
+        "fn": "detect",
+        "text": "a|b|c\n1|2|3"
+      },
+      "expected": {
+        "delimiter": "|"
+      }
+    },
+    {
+      "name": "ignores separators inside quotes when detecting",
+      "input": {
+        "fn": "detect",
+        "text": "\"a,b,c\";d\n1;2"
+      },
+      "expected": {
+        "delimiter": ";"
+      }
+    }
+  ]
+}

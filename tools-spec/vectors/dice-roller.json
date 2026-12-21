@@ -1,0 +1,212 @@
+{
+  "tool": "dice-roller",
+  "cases": [
+    {
+      "name": "d20",
+      "input": {
+        "fn": "parse",
+        "text": "d20"
+      },
+      "expected": {
+        "ok": true,
+        "count": 1,
+        "sides": 20,
+        "modifier": 0
+      }
+    },
+    {
+      "name": "2d6",
+      "input": {
+        "fn": "parse",
+        "text": "2d6"
+      },
+      "expected": {
+        "ok": true,
+        "count": 2,
+        "sides": 6,
+        "modifier": 0
+      }
+    },
+    {
+      "name": "3d8+2",
+      "input": {
+        "fn": "parse",
+        "text": "3d8+2"
+      },
+      "expected": {
+        "ok": true,
+        "count": 3,
+        "sides": 8,
+        "modifier": 2
+      }
+    },
+    {
+      "name": "minus with spaces and capital D",
+      "input": {
+        "fn": "parse",
+        "text": " 4 D 10 - 3 "
+      },
+      "expected": {
+        "ok": true,
+        "count": 4,
+        "sides": 10,
+        "modifier": -3
+      }
+    },
+    {
+      "name": "not dice",
+      "input": {
+        "fn": "parse",
+        "text": "hello"
+      },
+      "expected": {
+        "ok": false,
+        "error": "Write dice like d20, 2d6 or 3d8+2."
+      }
+    },
+    {
+      "name": "too many dice",
+      "input": {
+        "fn": "parse",
+        "text": "101d6"
+      },
+      "expected": {
+        "ok": false,
+        "error": "Roll between 1 and 100 dice at a time."
+      }
+    },
+    {
+      "name": "zero dice",
+      "input": {
+        "fn": "parse",
+        "text": "0d6"
+      },
+      "expected": {
+        "ok": false,
+        "error": "Roll between 1 and 100 dice at a time."
+      }
+    },
+    {
+      "name": "one-sided die",
+      "input": {
+        "fn": "parse",
+        "text": "d1"
+      },
+      "expected": {
+        "ok": false,
+        "error": "A die needs between 2 and 1000 sides."
+      }
+    },
+    {
+      "name": "too many sides",
+      "input": {
+        "fn": "parse",
+        "text": "d1001"
+      },
+      "expected": {
+        "ok": false,
+        "error": "A die needs between 2 and 1000 sides."
+      }
+    },
+    {
+      "name": "highest roll",
+      "input": {
+        "fn": "roll",
+        "count": 3,
+        "sides": 6,
+        "modifier": 2,
+        "mode": "max"
+      },
+      "expected": {
+        "rolls": [
+          6,
+          6,
+          6
+        ],
+        "sum": 18,
+        "total": 20
+      }
+    },
+    {
+      "name": "lowest roll",
+      "input": {
+        "fn": "roll",
+        "count": 3,
+        "sides": 6,
+        "modifier": -2,
+        "mode": "min"
+      },
+      "expected": {
+        "rolls": [
+          1,
+          1,
+          1
+        ],
+        "sum": 3,
+        "total": 1
+      }
+    },
+    {
+      "name": "real rolls stay in range",
+      "input": {
+        "fn": "rollMany"
+      },
+      "expected": {
+        "inRange": true,
+        "sawEveryFace": true
+      }
+    },
+    {
+      "name": "describe",
+      "input": {
+        "fn": "describe",
+        "count": 3,
+        "sides": 8,
+        "modifier": 2
+      },
+      "expected": {
+        "text": "3d8+2"
+      }
+    },
+    {
+      "name": "describe negative",
+      "input": {
+        "fn": "describe",
+        "count": 1,
+        "sides": 20,
+        "modifier": -1
+      },
+      "expected": {
+        "text": "1d20-1"
+      }
+    },
+    {
+      "name": "coins heads",
+      "input": {
+        "fn": "coins",
+        "mode": "heads"
+      },
+      "expected": {
+        "list": [
+          "Heads",
+          "Heads",
+          "Heads"
+        ]
+      }
+    },
+    {
+      "name": "coins tails",
+      "input": {
+        "fn": "coins",
+        "mode": "tails"
+      },
+      "expected": {
+        "list": [
+          "Tails",
+          "Tails",
+          "Tails"
+        ]
+      }
+    }
+  ]
+}

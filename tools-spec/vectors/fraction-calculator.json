@@ -1,0 +1,217 @@
+{
+  "tool": "fraction-calculator",
+  "cases": [
+    {
+      "name": "1/2 + 1/3",
+      "input": {
+        "fn": "calc",
+        "a": "1/2",
+        "op": "+",
+        "b": "1/3"
+      },
+      "expected": {
+        "ok": true,
+        "fraction": "5/6",
+        "mixed": null
+      }
+    },
+    {
+      "name": "3/4 - 1/4",
+      "input": {
+        "fn": "calc",
+        "a": "3/4",
+        "op": "-",
+        "b": "1/4"
+      },
+      "expected": {
+        "fraction": "1/2"
+      }
+    },
+    {
+      "name": "2/3 x 3/4",
+      "input": {
+        "fn": "calc",
+        "a": "2/3",
+        "op": "×",
+        "b": "3/4"
+      },
+      "expected": {
+        "fraction": "1/2"
+      }
+    },
+    {
+      "name": "1/2 / 1/4",
+      "input": {
+        "fn": "calc",
+        "a": "1/2",
+        "op": "÷",
+        "b": "1/4"
+      },
+      "expected": {
+        "fraction": "2",
+        "mixed": null,
+        "decimal": 2
+      }
+    },
+    {
+      "name": "mixed numbers",
+      "input": {
+        "fn": "calc",
+        "a": "1 1/2",
+        "op": "+",
+        "b": "2 1/4"
+      },
+      "expected": {
+        "fraction": "15/4",
+        "mixed": "3 3/4",
+        "decimal": 3.75
+      }
+    },
+    {
+      "name": "decimals",
+      "input": {
+        "fn": "calc",
+        "a": "0.75",
+        "op": "+",
+        "b": "0.25"
+      },
+      "expected": {
+        "fraction": "1",
+        "mixed": null
+      }
+    },
+    {
+      "name": "negative result",
+      "input": {
+        "fn": "calc",
+        "a": "1/3",
+        "op": "-",
+        "b": "8/3"
+      },
+      "expected": {
+        "fraction": "-7/3",
+        "mixed": "-2 1/3"
+      }
+    },
+    {
+      "name": "negative half has no whole part",
+      "input": {
+        "fn": "calc",
+        "a": "1/4",
+        "op": "-",
+        "b": "3/4"
+      },
+      "expected": {
+        "fraction": "-1/2",
+        "mixed": null
+      }
+    },
+    {
+      "name": "whole numbers",
+      "input": {
+        "fn": "calc",
+        "a": "7",
+        "op": "÷",
+        "b": "2"
+      },
+      "expected": {
+        "fraction": "7/2",
+        "mixed": "3 1/2"
+      }
+    },
+    {
+      "name": "divide by zero",
+      "input": {
+        "fn": "calc",
+        "a": "1/2",
+        "op": "÷",
+        "b": "0"
+      },
+      "expected": {
+        "ok": false,
+        "error": "You cannot divide by zero."
+      }
+    },
+    {
+      "name": "zero on the bottom",
+      "input": {
+        "fn": "parse",
+        "text": "1/0"
+      },
+      "expected": {
+        "ok": false,
+        "error": "A fraction cannot have 0 on the bottom."
+      }
+    },
+    {
+      "name": "parse simplifies",
+      "input": {
+        "fn": "parse",
+        "text": "2/4"
+      },
+      "expected": {
+        "ok": true,
+        "n": 1,
+        "d": 2
+      }
+    },
+    {
+      "name": "parse negative",
+      "input": {
+        "fn": "parse",
+        "text": "-3/6"
+      },
+      "expected": {
+        "ok": true,
+        "n": -1,
+        "d": 2
+      }
+    },
+    {
+      "name": "parse negative mixed",
+      "input": {
+        "fn": "parse",
+        "text": "-1 1/2"
+      },
+      "expected": {
+        "ok": true,
+        "n": -3,
+        "d": 2
+      }
+    },
+    {
+      "name": "parse decimal",
+      "input": {
+        "fn": "parse",
+        "text": "0.125"
+      },
+      "expected": {
+        "ok": true,
+        "n": 1,
+        "d": 8
+      }
+    },
+    {
+      "name": "parse junk",
+      "input": {
+        "fn": "parse",
+        "text": "abc"
+      },
+      "expected": {
+        "ok": false,
+        "error": "\"abc\" is not a fraction. Try 3/4, 1 1/2 or 0.75."
+      }
+    },
+    {
+      "name": "parse empty",
+      "input": {
+        "fn": "parse",
+        "text": " "
+      },
+      "expected": {
+        "ok": false,
+        "error": "Enter a number or fraction."
+      }
+    }
+  ]
+}

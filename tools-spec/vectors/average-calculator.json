@@ -1,0 +1,146 @@
+{
+  "tool": "average-calculator",
+  "cases": [
+    {
+      "name": "1 to 5",
+      "input": {
+        "fn": "stats",
+        "text": "1, 2, 3, 4, 5"
+      },
+      "expected": {
+        "count": 5,
+        "sum": 15,
+        "mean": 3,
+        "median": 3,
+        "modes": [],
+        "min": 1,
+        "max": 5,
+        "range": 4,
+        "stdDev": 1.4142135623730951,
+        "sampleStdDev": 1.5811388300841898,
+        "variance": 2,
+        "sampleVariance": 2.5
+      }
+    },
+    {
+      "name": "one mode",
+      "input": {
+        "fn": "stats",
+        "text": "2 2 3 5"
+      },
+      "expected": {
+        "mean": 3,
+        "median": 2.5,
+        "modes": [
+          2
+        ],
+        "sum": 12
+      }
+    },
+    {
+      "name": "two modes",
+      "input": {
+        "fn": "stats",
+        "text": "1,1,2,2,3"
+      },
+      "expected": {
+        "modes": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "single number",
+      "input": {
+        "fn": "stats",
+        "text": "7"
+      },
+      "expected": {
+        "mean": 7,
+        "median": 7,
+        "stdDev": 0,
+        "sampleStdDev": null,
+        "range": 0
+      }
+    },
+    {
+      "name": "negatives",
+      "input": {
+        "fn": "stats",
+        "text": "-5, 5"
+      },
+      "expected": {
+        "mean": 0,
+        "median": 0,
+        "range": 10
+      }
+    },
+    {
+      "name": "unsorted even count",
+      "input": {
+        "fn": "stats",
+        "text": "9\n1\n5\n3"
+      },
+      "expected": {
+        "median": 4,
+        "min": 1,
+        "max": 9
+      }
+    },
+    {
+      "name": "parse separators",
+      "input": {
+        "fn": "parseNumbers",
+        "text": "1, 2 3\n4;5"
+      },
+      "expected": {
+        "ok": true,
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "name": "parse exponent, leading dot and plus",
+      "input": {
+        "fn": "parseNumbers",
+        "text": "1e3 .5 +3"
+      },
+      "expected": {
+        "ok": true,
+        "numbers": [
+          1000,
+          0.5,
+          3
+        ]
+      }
+    },
+    {
+      "name": "parse rejects words",
+      "input": {
+        "fn": "parseNumbers",
+        "text": "1, x"
+      },
+      "expected": {
+        "ok": false,
+        "error": "\"x\" is not a number."
+      }
+    },
+    {
+      "name": "parse rejects empty",
+      "input": {
+        "fn": "parseNumbers",
+        "text": "  "
+      },
+      "expected": {
+        "ok": false,
+        "error": "Type or paste some numbers."
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "dice-roller",
+  "name": "Dice Roller and Coin Flip",
+  "category": "generators",
+  "title": "Dice Roller and Coin Flip - Roll d20, 2d6 and More",
+  "description": "Roll any dice with a click, from a d4 to a d100 or your own notation like 3d8+2, and flip one or many coins. Fair, secure random results.",
+  "summary": "Roll dice in standard notation or flip coins. Every result is truly random and shown with the total.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type dice such as d20, 2d6 or 3d8+2, or press a quick button.",
+    "Press Roll to see each die and the total.",
+    "To flip coins, choose how many and press Flip.",
+    "Your recent rolls are listed below."
+  ],
+  "benefits": [
+    "Standard tabletop notation with a modifier.",
+    "Up to 100 dice with 2 to 1000 sides.",
+    "Fair results from your browser's secure random numbers.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "2d6 rolls two six-sided dice and adds them.",
+    "3d8+2 rolls three eight-sided dice and adds 2.",
+    "Flipping 10 coins might give 6 heads and 4 tails."
+  ],
+  "faq": [
+    {
+      "q": "What does 3d8+2 mean?",
+      "a": "Roll three dice that each have eight sides, add them up and add 2. The first number is how many dice, the number after d is how many sides, and a plus or minus adds a bonus or penalty."
+    },
+    {
+      "q": "Is it really random?",
+      "a": "Yes. It uses the secure random number generator built into your browser, and avoids the small bias that simple methods have, so every side is equally likely."
+    },
+    {
+      "q": "Can I roll a d100?",
+      "a": "Yes. Press d100, or type d100. Any number of sides from 2 to 1000 works."
+    },
+    {
+      "q": "Are my rolls saved?",
+      "a": "The last ten are listed on the page until you close it. Nothing is sent or stored anywhere else."
+    }
+  ],
+  "related": [
+    "random-number-generator",
+    "random-picker-wheel",
+    "uuid-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

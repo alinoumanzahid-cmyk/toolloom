@@ -1,0 +1,222 @@
+{
+  "tool": "number-base-converter",
+  "cases": [
+    {
+      "name": "255 to binary",
+      "input": {
+        "fn": "convert",
+        "text": "255",
+        "from": 10,
+        "to": 2
+      },
+      "expected": {
+        "out": "11111111"
+      }
+    },
+    {
+      "name": "255 to octal",
+      "input": {
+        "fn": "convert",
+        "text": "255",
+        "from": 10,
+        "to": 8
+      },
+      "expected": {
+        "out": "377"
+      }
+    },
+    {
+      "name": "255 to hex",
+      "input": {
+        "fn": "convert",
+        "text": "255",
+        "from": 10,
+        "to": 16
+      },
+      "expected": {
+        "out": "ff"
+      }
+    },
+    {
+      "name": "hex with prefix",
+      "input": {
+        "fn": "convert",
+        "text": "0xFF",
+        "from": 16,
+        "to": 10
+      },
+      "expected": {
+        "out": "255"
+      }
+    },
+    {
+      "name": "binary with prefix and spaces",
+      "input": {
+        "fn": "convert",
+        "text": "0b1111 0000",
+        "from": 2,
+        "to": 10
+      },
+      "expected": {
+        "out": "240"
+      }
+    },
+    {
+      "name": "underscores",
+      "input": {
+        "fn": "convert",
+        "text": "1_000_000",
+        "from": 10,
+        "to": 16
+      },
+      "expected": {
+        "out": "f4240"
+      }
+    },
+    {
+      "name": "base 36",
+      "input": {
+        "fn": "convert",
+        "text": "zz",
+        "from": 36,
+        "to": 10
+      },
+      "expected": {
+        "out": "1295"
+      }
+    },
+    {
+      "name": "negative",
+      "input": {
+        "fn": "convert",
+        "text": "-255",
+        "from": 10,
+        "to": 16
+      },
+      "expected": {
+        "out": "-ff"
+      }
+    },
+    {
+      "name": "zero",
+      "input": {
+        "fn": "convert",
+        "text": "0",
+        "from": 10,
+        "to": 2
+      },
+      "expected": {
+        "out": "0"
+      }
+    },
+    {
+      "name": "very large number is exact",
+      "input": {
+        "fn": "convert",
+        "text": "18446744073709551616",
+        "from": 10,
+        "to": 16
+      },
+      "expected": {
+        "out": "10000000000000000"
+      }
+    },
+    {
+      "name": "another very large number",
+      "input": {
+        "fn": "convert",
+        "text": "123456789012345678901234567890",
+        "from": 10,
+        "to": 36
+      },
+      "expected": {
+        "out": "byw97um9s91dlz68tsi"
+      }
+    },
+    {
+      "name": "invalid digit",
+      "input": {
+        "fn": "convert",
+        "text": "102",
+        "from": 2,
+        "to": 10
+      },
+      "expected": {
+        "ok": false,
+        "error": "\"2\" is not a valid base 2 digit."
+      }
+    },
+    {
+      "name": "invalid letter in decimal",
+      "input": {
+        "fn": "convert",
+        "text": "12a",
+        "from": 10,
+        "to": 2
+      },
+      "expected": {
+        "ok": false,
+        "error": "\"a\" is not a valid base 10 digit."
+      }
+    },
+    {
+      "name": "empty",
+      "input": {
+        "fn": "convert",
+        "text": " ",
+        "from": 10,
+        "to": 2
+      },
+      "expected": {
+        "ok": false,
+        "error": "Type a number to convert."
+      }
+    },
+    {
+      "name": "bad base",
+      "input": {
+        "fn": "convert",
+        "text": "1",
+        "from": 40,
+        "to": 2
+      },
+      "expected": {
+        "ok": false,
+        "error": "The base must be a whole number from 2 to 36."
+      }
+    },
+    {
+      "name": "grouping binary",
+      "input": {
+        "fn": "group",
+        "text": "11111111",
+        "base": 2
+      },
+      "expected": {
+        "out": "1111 1111"
+      }
+    },
+    {
+      "name": "grouping decimal",
+      "input": {
+        "fn": "group",
+        "text": "1234567",
+        "base": 10
+      },
+      "expected": {
+        "out": "1,234,567"
+      }
+    },
+    {
+      "name": "grouping negative hex",
+      "input": {
+        "fn": "group",
+        "text": "-fffff",
+        "base": 16
+      },
+      "expected": {
+        "out": "-f ffff"
+      }
+    }
+  ]
+}

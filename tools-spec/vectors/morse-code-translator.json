@@ -1,0 +1,251 @@
+{
+  "tool": "morse-code-translator",
+  "cases": [
+    {
+      "name": "SOS",
+      "input": {
+        "fn": "toMorse",
+        "text": "SOS"
+      },
+      "expected": {
+        "text": "... --- ...",
+        "unknown": []
+      }
+    },
+    {
+      "name": "two words",
+      "input": {
+        "fn": "toMorse",
+        "text": "Hello World"
+      },
+      "expected": {
+        "text": ".... . .-.. .-.. --- / .-- --- .-. .-.. -.."
+      }
+    },
+    {
+      "name": "digits",
+      "input": {
+        "fn": "toMorse",
+        "text": "123"
+      },
+      "expected": {
+        "text": ".---- ..--- ...--"
+      }
+    },
+    {
+      "name": "punctuation",
+      "input": {
+        "fn": "toMorse",
+        "text": "Hi, you?"
+      },
+      "expected": {
+        "text": ".... .. --..-- / -.-- --- ..- ..--.."
+      }
+    },
+    {
+      "name": "accents are removed",
+      "input": {
+        "fn": "toMorse",
+        "text": "café"
+      },
+      "expected": {
+        "text": "-.-. .- ..-. ."
+      }
+    },
+    {
+      "name": "unknown characters are skipped and listed",
+      "input": {
+        "fn": "toMorse",
+        "text": "a€b😀"
+      },
+      "expected": {
+        "text": ".- -...",
+        "unknown": [
+          "€",
+          "😀"
+        ]
+      }
+    },
+    {
+      "name": "extra spaces",
+      "input": {
+        "fn": "toMorse",
+        "text": "  a   b  "
+      },
+      "expected": {
+        "text": ".- / -..."
+      }
+    },
+    {
+      "name": "decode SOS",
+      "input": {
+        "fn": "fromMorse",
+        "code": "... --- ..."
+      },
+      "expected": {
+        "ok": true,
+        "text": "SOS"
+      }
+    },
+    {
+      "name": "decode words with slash",
+      "input": {
+        "fn": "fromMorse",
+        "code": ".... .. / - .... . .-. ."
+      },
+      "expected": {
+        "ok": true,
+        "text": "HI THERE"
+      }
+    },
+    {
+      "name": "decode words with double space",
+      "input": {
+        "fn": "fromMorse",
+        "code": ".... ..  - .... . .-. ."
+      },
+      "expected": {
+        "ok": true,
+        "text": "HI THERE"
+      }
+    },
+    {
+      "name": "decode empty",
+      "input": {
+        "fn": "fromMorse",
+        "code": "  "
+      },
+      "expected": {
+        "ok": true,
+        "text": ""
+      }
+    },
+    {
+      "name": "decode unknown pattern",
+      "input": {
+        "fn": "fromMorse",
+        "code": ".......-"
+      },
+      "expected": {
+        "ok": false,
+        "error": "\".......-\" is not a known Morse letter."
+      }
+    },
+    {
+      "name": "decode junk",
+      "input": {
+        "fn": "fromMorse",
+        "code": "... abc"
+      },
+      "expected": {
+        "ok": false,
+        "error": "\"abc\" is not Morse code. Use dots, dashes, spaces and /."
+      }
+    },
+    {
+      "name": "every letter and digit round trips",
+      "input": {
+        "fn": "roundTrip"
+      },
+      "expected": {
+        "ok": true
+      }
+    },
+    {
+      "name": "timing of E at 20 wpm",
+      "input": {
+        "fn": "timings",
+        "morse": ".",
+        "wpm": 20
+      },
+      "expected": {
+        "beeps": [
+          {
+            "on": true,
+            "ms": 60
+          }
+        ]
+      }
+    },
+    {
+      "name": "timing of S at 20 wpm",
+      "input": {
+        "fn": "timings",
+        "morse": "...",
+        "wpm": 20
+      },
+      "expected": {
+        "beeps": [
+          {
+            "on": true,
+            "ms": 60
+          },
+          {
+            "on": false,
+            "ms": 60
+          },
+          {
+            "on": true,
+            "ms": 60
+          },
+          {
+            "on": false,
+            "ms": 60
+          },
+          {
+            "on": true,
+            "ms": 60
+          }
+        ]
+      }
+    },
+    {
+      "name": "timing of letter and word gaps",
+      "input": {
+        "fn": "timings",
+        "morse": "- / .",
+        "wpm": 20
+      },
+      "expected": {
+        "beeps": [
+          {
+            "on": true,
+            "ms": 180
+          },
+          {
+            "on": false,
+            "ms": 420
+          },
+          {
+            "on": true,
+            "ms": 60
+          }
+        ]
+      }
+    },
+    {
+      "name": "timing between letters",
+      "input": {
+        "fn": "timings",
+        "morse": ". .",
+        "wpm": 20
+      },
+      "expected": {
+        "beeps": [
+          {
+            "on": true,
+            "ms": 60
+          },
+          {
+            "on": false,
+            "ms": 180
+          },
+          {
+            "on": true,
+            "ms": 60
+          }
+        ]
+      }
+    }
+  ]
+}

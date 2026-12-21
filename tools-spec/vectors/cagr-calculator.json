@@ -1,0 +1,131 @@
+{
+  "tool": "cagr-calculator",
+  "cases": [
+    {
+      "name": "doubling in 5 years",
+      "input": {
+        "fn": "cagr",
+        "start": 1000,
+        "end": 2000,
+        "years": 5
+      },
+      "expected": {
+        "rate": 14.869835499703509,
+        "totalGrowth": 100,
+        "gain": 1000
+      }
+    },
+    {
+      "name": "1.5x in 3 years",
+      "input": {
+        "fn": "cagr",
+        "start": 10000,
+        "end": 15000,
+        "years": 3
+      },
+      "expected": {
+        "rate": 14.471424255333186,
+        "totalGrowth": 50
+      }
+    },
+    {
+      "name": "no change",
+      "input": {
+        "fn": "cagr",
+        "start": 100,
+        "end": 100,
+        "years": 4
+      },
+      "expected": {
+        "rate": 0,
+        "totalGrowth": 0,
+        "gain": 0
+      }
+    },
+    {
+      "name": "total loss",
+      "input": {
+        "fn": "cagr",
+        "start": 100,
+        "end": 0,
+        "years": 2
+      },
+      "expected": {
+        "rate": -100,
+        "totalGrowth": -100
+      }
+    },
+    {
+      "name": "21 percent in 2 years",
+      "input": {
+        "fn": "cagr",
+        "start": 100,
+        "end": 121,
+        "years": 2
+      },
+      "expected": {
+        "rate": 10
+      }
+    },
+    {
+      "name": "future value",
+      "input": {
+        "fn": "futureValue",
+        "start": 1000,
+        "rate": 10,
+        "years": 2
+      },
+      "expected": {
+        "value": 1210
+      }
+    },
+    {
+      "name": "check: ok",
+      "input": {
+        "fn": "check",
+        "start": 1,
+        "end": 2,
+        "years": 1
+      },
+      "expected": {
+        "error": ""
+      }
+    },
+    {
+      "name": "check: start zero",
+      "input": {
+        "fn": "check",
+        "start": 0,
+        "end": 2,
+        "years": 1
+      },
+      "expected": {
+        "error": "The starting value must be more than 0."
+      }
+    },
+    {
+      "name": "check: negative end",
+      "input": {
+        "fn": "check",
+        "start": 1,
+        "end": -2,
+        "years": 1
+      },
+      "expected": {
+        "error": "The ending value cannot be negative."
+      }
+    },
+    {
+      "name": "check: zero years",
+      "input": {
+        "fn": "check",
+        "start": 1,
+        "end": 2,
+        "years": 0
+      },
+      "expected": {
+        "error": "The number of years must be more than 0."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "fancy-text-generator",
+  "name": "Fancy Text Generator",
+  "category": "text",
+  "title": "Fancy Text Generator - Cool Fonts to Copy and Paste",
+  "description": "Turn plain text into bold, italic, script, gothic, bubble, upside-down and other fancy styles you can copy and paste into bios, posts and chats.",
+  "summary": "Type once and see your text in 19 styles, each with a Copy button.",
+  "privacy": "🔒 Your text is converted in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Type your text in the box.",
+    "Look through the styles below. They all update as you type.",
+    "Press Copy beside the one you like and paste it anywhere."
+  ],
+  "benefits": [
+    "19 styles including bold, script, gothic, double-struck, bubble and upside down.",
+    "Works in most places, because the characters are plain Unicode text.",
+    "Updates as you type.",
+    "Free and private."
+  ],
+  "examples": [
+    "Hello becomes 𝐇𝐞𝐥𝐥𝐨 in bold and ℍ𝕖𝕝𝕝𝕠 in double-struck.",
+    "In bubble style, abc becomes ⓐⓑⓒ.",
+    "Upside down, hello reads ollǝɥ."
+  ],
+  "faq": [
+    {
+      "q": "Are these real fonts?",
+      "a": "No. They are special letters from the Unicode standard that look like different fonts. That is why they can be pasted into apps that do not let you choose a font."
+    },
+    {
+      "q": "Why do some characters show as boxes?",
+      "a": "A few styles use rare symbols, and some apps or older devices do not have a font that shows them. Try another style if that happens."
+    },
+    {
+      "q": "Are they good for accessibility or SEO?",
+      "a": "Not really. Screen readers may read them letter by letter or skip them, and search engines may not match them to normal words. Use them for decoration, not for important text."
+    },
+    {
+      "q": "Why are numbers or capitals unchanged in some styles?",
+      "a": "Some alphabets have no digits or no capitals in Unicode, so those characters stay as they are."
+    }
+  ],
+  "related": [
+    "case-converter",
+    "text-to-binary",
+    "slug-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}
