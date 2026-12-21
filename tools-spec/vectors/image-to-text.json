@@ -116,6 +116,28 @@
       "expected": {
         "name": "scan.txt"
       }
+    },
+    {
+      "name": "language lookup",
+      "input": {
+        "fn": "languageOf",
+        "code": "urd"
+      },
+      "expected": {
+        "label": "Urdu",
+        "rtl": true
+      }
+    },
+    {
+      "name": "unknown language falls back to English",
+      "input": {
+        "fn": "languageOf",
+        "code": "xx"
+      },
+      "expected": {
+        "label": "English",
+        "rtl": null
+      }
     }
   ]
 }

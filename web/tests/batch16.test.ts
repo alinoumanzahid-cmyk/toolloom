@@ -5,7 +5,7 @@ import { checkDueDate, dueDate } from '@/lib/dates/duedate';
 import { durationMs, formatCountdown, formatStopwatch, lapTimes } from '@/lib/dates/clock';
 import { colorFormats, parseColor } from '@/lib/dev/colorconv';
 import { formatBytes, outputName } from '@/lib/image/format';
-import { countWords, ocrSize, textFileName, tidyText } from '@/lib/image/ocr';
+import { LANGUAGES, countWords, languageOf, ocrSize, textFileName, tidyText } from '@/lib/image/ocr';
 import { digest, sameHash, type Algorithm } from '@/lib/security/hash';
 import { formatTime, passwordStrength } from '@/lib/security/strength';
 import { decodeText, encodeText, type Base } from '@/lib/text/binary';
@@ -53,6 +53,7 @@ async function run(c: Case['input']): Promise<Record<string, unknown>> {
     case 'countWords': return { n: countWords(i.text) };
     case 'ocrSize': return { ...ocrSize(i.w, i.h) };
     case 'textFileName': return { name: textFileName(i.name) };
+    case 'languageOf': { const l = languageOf(i.code); return { label: l.label, rtl: l.rtl ?? null }; }
     default: throw new Error(`unknown fn ${c.fn}`);
   }
 }
@@ -70,6 +71,15 @@ for (const slug of SLUGS) {
     }
   });
 }
+
+describe('OCR languages', () => {
+  it('have unique codes', () => expect(new Set(LANGUAGES.map((l) => l.code)).size).toBe(LANGUAGES.length));
+  it('match the files the build copies', () => {
+    const script = readFileSync('../scripts/copy-ocr-assets.mjs', 'utf8');
+    const list = /const LANGS = \[(.*?)\]/.exec(script)![1].split(',').map((x) => x.trim().replace(/'/g, ''));
+    expect([...list].sort()).toEqual(LANGUAGES.map((l) => l.code).sort());
+  });
+});
 
 describe('activity levels', () => {
   it('rise in order', () => expect(ACTIVITY.map((a) => a.factor)).toEqual([...ACTIVITY.map((a) => a.factor)].sort((a, b) => a - b)));

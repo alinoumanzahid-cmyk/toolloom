@@ -218,3 +218,6 @@
 ## 2026-12-21 - Image to Text (OCR), 116 tools published
 - New tool: Image to Text. Reads English text from a photo, screenshot or scan on the device with Tesseract.js; shows confidence, lets the user edit, copy or download a .txt. New dependencies `tesseract.js` and `@tesseract.js-data/eng` (owner approved). All files are served from our own site (`/ocr`), never a CDN. ADR 0011.
 - `/open-source` page lists Tesseract. Real-OCR browser tests check the text and that no other host is called.
+
+## 2026-12-21 - OCR languages
+- Image to Text now reads 14 languages (English, Spanish, French, German, Portuguese, Italian, Russian, Turkish, Arabic, Urdu, Hindi, Chinese Simplified, Japanese, Korean) with a language picker. Each is loaded only when chosen (about 3 to 8 MB). 13 new `@tesseract.js-data/*` packages (MIT), `npm audit` clean. Real Spanish OCR browser test.

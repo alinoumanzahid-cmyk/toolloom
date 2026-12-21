@@ -221,6 +221,31 @@ test.describe('image to text (real OCR)', () => {
     expect(dl.suggestedFilename()).toBe('sample.txt');
     expect(outside, 'OCR must not call any other site').toEqual([]);
   });
+  test('reads Spanish when Spanish is chosen', async ({ page }, info) => {
+    if (info.project.name !== 'desktop') test.skip();
+    test.setTimeout(180_000);
+    await page.goto('/image-to-text');
+    const b64 = await page.evaluate(() => {
+      const c = document.createElement('canvas'); c.width = 1000; c.height = 260;
+      const x = c.getContext('2d')!; x.fillStyle = '#fff'; x.fillRect(0, 0, 1000, 260);
+      x.fillStyle = '#000'; x.font = 'bold 64px Arial, Helvetica, sans-serif';
+      x.fillText('Mañana comemos pan', 40, 100); x.fillText('El niño está aquí', 40, 200);
+      return c.toDataURL('image/png').split(',')[1];
+    });
+    await page.getByTestId('file-input').setInputFiles({ name: 'es.png', mimeType: 'image/png', buffer: Buffer.from(b64, 'base64') });
+    await page.getByTestId('ocr-lang').selectOption('spa');
+    await page.getByRole('button', { name: 'Extract text' }).click();
+    const text = page.getByTestId('ocr-text');
+    await expect(text).toBeVisible({ timeout: 150_000 });
+    const got = await text.inputValue();
+    expect(got).toContain('Mañana');
+    expect(got).toContain('niño');
+  });
+  test('offers 14 languages', async ({ page }) => {
+    await page.goto('/image-to-text');
+    await page.getByTestId('file-input').setInputFiles({ name: 'a.png', mimeType: 'image/png', buffer: Buffer.from('x') });
+    await expect(page.getByTestId('ocr-lang').locator('option')).toHaveCount(14);
+  });
   test('says so when there is no text', async ({ page }, info) => {
     if (info.project.name !== 'desktop') test.skip();
     test.setTimeout(180_000);

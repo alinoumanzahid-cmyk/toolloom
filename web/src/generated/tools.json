@@ -2413,14 +2413,14 @@
     "name": "Image to Text",
     "category": "images",
     "title": "Image to Text - Free OCR That Runs on Your Device",
-    "description": "Extract text from a photo, screenshot or scan with free OCR. It reads English text on your own device, so your picture is never uploaded.",
-    "summary": "Turn a picture of text into text you can copy and edit. The reading is done on your device and nothing is uploaded.",
+    "description": "Extract text from a photo, screenshot or scan with free OCR in 14 languages. It is read on your own device, so your picture is never uploaded.",
+    "summary": "Turn a picture of text into text you can copy and edit, in 14 languages. The reading is done on your device and nothing is uploaded.",
     "privacy": "🔒 Your picture is read on your device. It is never uploaded.",
     "howTo": [
       "Drag a picture onto the page, or press Choose a picture.",
-      "Press Extract text and wait while it is read. The first time takes a little longer because the reader has to load.",
-      "Check the text and fix any small mistakes in the box.",
-      "Press Copy, or download the text as a .txt file."
+      "Pick the language of the text in the picture.",
+      "Press Extract text and wait while it is read. The first time for each language takes a little longer because its reader has to load.",
+      "Check the text and fix any small mistakes in the box, then press Copy or download a .txt file."
     ],
     "benefits": [
       "Private: the picture is read on your device and never uploaded.",
@@ -2431,7 +2431,8 @@
     "examples": [
       "Photograph a printed page and copy the text into a document.",
       "Pull the text out of a screenshot of an error message or a chat.",
-      "Turn a scanned receipt into text you can search."
+      "Turn a scanned receipt into text you can search.",
+      "Read a photo of a Spanish menu or a French street sign, then copy it into a translator."
     ],
     "faq": [
       {
@@ -2444,7 +2445,7 @@
       },
       {
         "q": "Which languages does it read?",
-        "a": "English only for now. Other languages may be added later."
+        "a": "English, Spanish, French, German, Portuguese, Italian, Russian, Turkish, Arabic, Urdu, Hindi, Chinese (Simplified), Japanese and Korean. Choose the language of the text before you start, because the reader works best when it knows what to expect."
       },
       {
         "q": "How do I get the best result?",
@@ -2452,7 +2453,11 @@
       },
       {
         "q": "Why does the first run take longer?",
-        "a": "The reader is about 15 MB and loads the first time you use it. Your browser then keeps it, so later runs start faster."
+        "a": "The reader and the data for your language are loaded the first time, about 7 MB for English and 3 to 8 MB for others. Your browser then keeps them, so later runs start faster."
+      },
+      {
+        "q": "Can it read a page with two languages?",
+        "a": "Pick the main language. Words in the other language may come out with mistakes, especially if it uses a different alphabet."
       }
     ],
     "related": [

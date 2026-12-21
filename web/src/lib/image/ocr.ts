@@ -3,6 +3,16 @@ import { decodeImage } from './codec';
 
 export const OCR_MAX_SIDE = 4000;
 
+export type OcrLanguage = { code: string; label: string; rtl?: boolean };
+/** Languages we ship the reading data for (about 3 MB each, loaded only when chosen). */
+export const LANGUAGES: OcrLanguage[] = [
+  { code: 'eng', label: 'English' }, { code: 'spa', label: 'Spanish' }, { code: 'fra', label: 'French' }, { code: 'deu', label: 'German' },
+  { code: 'por', label: 'Portuguese' }, { code: 'ita', label: 'Italian' }, { code: 'rus', label: 'Russian' }, { code: 'tur', label: 'Turkish' },
+  { code: 'ara', label: 'Arabic', rtl: true }, { code: 'urd', label: 'Urdu', rtl: true }, { code: 'hin', label: 'Hindi' },
+  { code: 'chi_sim', label: 'Chinese (Simplified)' }, { code: 'jpn', label: 'Japanese' }, { code: 'kor', label: 'Korean' },
+];
+export const languageOf = (code: string): OcrLanguage => LANGUAGES.find((l) => l.code === code) ?? LANGUAGES[0];
+
 /** Tidies recognised text: one kind of line break, no trailing spaces, at most one blank line in a row. */
 export function tidyText(raw: string): string {
   return raw
@@ -24,7 +34,7 @@ export const textFileName = (name: string): string => `${name.replace(/\.[^.]+$/
 
 export type OcrResult = { text: string; confidence: number };
 
-export async function recognize(file: File, onProgress: (percent: number, status: string) => void): Promise<OcrResult> {
+export async function recognize(file: File, lang: string, onProgress: (percent: number, status: string) => void): Promise<OcrResult> {
   const d = await decodeImage(file); // applies the photo's rotation and refuses damaged files
   const { width, height } = ocrSize(d.width, d.height);
   const canvas = document.createElement('canvas');
@@ -37,7 +47,7 @@ export async function recognize(file: File, onProgress: (percent: number, status
   d.bitmap.close();
 
   const { createWorker } = await import('tesseract.js');
-  const worker = await createWorker('eng', 1, {
+  const worker = await createWorker(languageOf(lang).code, 1, {
     workerPath: '/ocr/worker.min.js',
     corePath: '/ocr/core',
     langPath: '/ocr/lang',

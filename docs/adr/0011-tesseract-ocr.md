@@ -10,5 +10,8 @@ Use `tesseract.js` 7.0.0 (Apache-2.0) with its engine `tesseract.js-core` 7.0.0 
 - The content security policy needed no change (`worker-src 'self' blob:`, `script-src 'self' 'wasm-unsafe-eval'`).
 - Pictures are drawn to a white-backed canvas first, so the photo's rotation is applied, transparent PNGs read correctly, and the longest side is capped at 4000 px.
 
+## Languages (added 21 Dec 2026)
+14 languages: English, Spanish, French, German, Portuguese, Italian, Russian, Turkish, Arabic, Urdu, Hindi, Chinese (Simplified), Japanese, Korean. One `@tesseract.js-data/<code>` package each (1.0.0, MIT, models Apache-2.0), `LANGUAGES` in `web/src/lib/image/ocr.ts`, and the same list in `scripts/copy-ocr-assets.mjs` (a test keeps them equal). `public/ocr` is about 41 MB, but a visitor downloads only the engine plus the one language chosen. Arabic and Urdu show the result right to left.
+
 ## Consequences
-English only. More languages can be added by copying more `*.traineddata.gz` files and adding a language picker (each about 3 MB). Accuracy drops on handwriting, curved pages and tiny text; the page says so.
+To add a language: install its `@tesseract.js-data/<code>` package, add it to both lists. Accuracy drops on handwriting, curved pages and tiny text; the page says so.
