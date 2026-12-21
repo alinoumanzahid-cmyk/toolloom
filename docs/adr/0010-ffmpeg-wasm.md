@@ -18,6 +18,9 @@ Use `@ffmpeg/core` 0.12.10 (FFmpeg and x264 as WebAssembly, GPL-2.0-or-later, 32
 ## Licence handling
 The GPL part is a separate WebAssembly program used unmodified, loaded in its own worker and addressed only by messages and command-line arguments. We list it on `/open-source` with source links and offer the source on request, and `public/ffmpeg/LICENSE.txt` states the licence. 
 
+## Update 21 Dec 2026
+Full GPL-2.0 text added (`legal/GPL-2.0.txt`, served as `/ffmpeg/GPL-2.0.txt`). The notice and `/open-source` now link to the exact source versions (ffmpeg.wasm v0.12.10, FFmpeg n5.1.4, x264 4-cores branch, x265 3.4) and give a three-year written offer. Still open: lawyer confirmation and the H.264/H.265 patent question.
+
 ## Open points
 - Whether combining this with an ad-supported site raises any GPL obligation beyond the above is a legal question. Ask a solicitor before large-scale launch. If advised against, the six pages can be removed (set the specs to draft) without affecting anything else.
 - x264 and some codecs are subject to patents in some countries; this is the same position as any site offering MP4 encoding.

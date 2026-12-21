@@ -193,3 +193,6 @@
 - Off unless `NEXT_PUBLIC_GA_ID` is set (production value is the ToolLoom web stream's measurement ID). CSP allows Google Analytics hosts only when it is set.
 - Privacy policy updated (analytics section, anchor `#cookies`, date 21 December 2026).
 - Tests: unit test for the config and consent parsing; `e2e/analytics.spec.ts` runs when built with `NEXT_PUBLIC_GA_ID`.
+
+## 2026-12-21 - GPL compliance for FFmpeg
+- Full GPL-2.0 text now ships with the FFmpeg files (`/ffmpeg/GPL-2.0.txt`); `/ffmpeg/LICENSE.txt` and the `/open-source` page link to the exact source versions and give a three-year source offer.

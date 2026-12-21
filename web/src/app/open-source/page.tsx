@@ -29,7 +29,16 @@ export default function OpenSource() {
         ))}
       </ul>
       <h2>About the video converters that use FFmpeg</h2>
-      <p>The AVI, WMV, FLV and MPEG converters load FFmpeg as a separate WebAssembly program (<code>/ffmpeg/ffmpeg-core.wasm</code>) the first time you use them. It is licensed under the GNU General Public License version 2 or later. We do not modify it. The files are served unchanged from the ffmpeg.wasm project&apos;s <code>@ffmpeg/core</code> package, version 0.12.10. Its source code and build scripts are at <a href="https://github.com/ffmpegwasm/ffmpeg.wasm" rel="noopener noreferrer">github.com/ffmpegwasm/ffmpeg.wasm</a>, FFmpeg&apos;s source is at <a href="https://ffmpeg.org/" rel="noopener noreferrer">ffmpeg.org</a>, and x264&apos;s is at <a href="https://www.videolan.org/developers/x264.html" rel="noopener noreferrer">videolan.org</a>. The licence text is at <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt" rel="noopener noreferrer">gnu.org</a>. If you would like a copy of the corresponding source code from us, email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+      <p>The AVI, WMV, FLV and MPEG converters load FFmpeg as a separate WebAssembly program (<code>/ffmpeg/ffmpeg-core.wasm</code>) the first time you use them. It is licensed under the GNU General Public License version 2 or later, because it includes x264, x265 and other GPL parts. We do not modify it. The files are served unchanged from the ffmpeg.wasm project&apos;s <code>@ffmpeg/core</code> package, version 0.12.10. The full licence text is at <a href="/ffmpeg/GPL-2.0.txt">/ffmpeg/GPL-2.0.txt</a>, with a notice at <a href="/ffmpeg/LICENSE.txt">/ffmpeg/LICENSE.txt</a>.</p>
+      <p>Corresponding source code for this exact build:</p>
+      <ul>
+        <li>Build scripts: <a href="https://github.com/ffmpegwasm/ffmpeg.wasm/tree/v0.12.10" rel="noopener noreferrer">ffmpeg.wasm v0.12.10</a></li>
+        <li>FFmpeg n5.1.4: <a href="https://git.ffmpeg.org/gitweb/ffmpeg.git/tree/refs/tags/n5.1.4" rel="noopener noreferrer">git.ffmpeg.org</a></li>
+        <li>x264 (ffmpegwasm fork, branch 4-cores): <a href="https://github.com/ffmpegwasm/x264/tree/4-cores" rel="noopener noreferrer">github.com/ffmpegwasm/x264</a></li>
+        <li>x265 3.4 (ffmpegwasm fork): <a href="https://github.com/ffmpegwasm/x265/tree/3.4" rel="noopener noreferrer">github.com/ffmpegwasm/x265</a></li>
+        <li>The other libraries are listed in the build&apos;s <a href="https://github.com/ffmpegwasm/ffmpeg.wasm/blob/v0.12.10/Dockerfile" rel="noopener noreferrer">Dockerfile</a>.</li>
+      </ul>
+      <p>You can also ask us for a copy of the source code: email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. This offer is valid for at least three years from the date this build was published (21 December 2026).</p>
       <p>The rest of this website is separate from FFmpeg. It talks to it only by sending it files and settings, as you would run a program from a command line.</p>
     </LegalPage>
   );
