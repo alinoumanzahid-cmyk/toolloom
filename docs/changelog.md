@@ -270,3 +270,8 @@
 - New `web/playwright.cross.config.ts` runs the suite in Firefox, Safari's engine (WebKit) and an iPhone 14 profile: `npx playwright test -c playwright.cross.config.ts`. Needs `npx playwright install firefox webkit` once.
 - Result: 1,375 passed; the failures were test assumptions, not site bugs (clipboard permission, WebP output, sidebar test keyed to a project name). Tests are now browser-aware. FFmpeg video conversion also verified in Firefox and WebKit.
 - Safari cannot encode WebP: the tools say so and save PNG (already handled). Not tested: real iPhone/Android hardware.
+
+## 2026-12-21 - Translation review sheets
+- `docs/translation-review/toolloom-review-<code>-<Language>.xlsx`: one workbook per language (home and menus, privacy lines, names/titles/summaries of all 128 tools, every screen string of the 20 most-used tools, and a list of the hardest terms). Reviewers type corrections in the yellow column.
+- `python3 scripts/review_sheets.py export [code]` regenerates them; `python3 scripts/review_sheets.py apply <file>` writes corrections back (rejects changed placeholders and titles over 70 characters). Afterwards run `node scripts/check-i18n.mjs` and `node scripts/check-screens.mjs --locale <code>`, then commit.
+- Help texts (how-to, FAQ) are not in the sheets yet; add them after the first review round.
