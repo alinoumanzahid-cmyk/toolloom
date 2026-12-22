@@ -12,7 +12,7 @@
     "reportTitle": "Report a link",
     "reportIntro": "Found a short link used for spam, scams, malware or anything illegal? Report it here. A link reported by three different people is switched off.",
     "reportLinkLabel": "Short link to report",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "Reason",
     "reason.spam": "Spam",
     "reason.phishing": "Scam or phishing",

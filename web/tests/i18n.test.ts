@@ -92,7 +92,8 @@ describe('right-to-left', () => {
 describe('translated tool screens', () => {
   const root = new URL('../src/i18n/', import.meta.url).pathname;
   const en = readFileSync(`${root}screens.ts`, 'utf8');
-  const slugs = [...en.matchAll(/^\s+'([a-z0-9-]+)':/gm)].map((m) => m[1]);
+  // Some pages appear twice in screens.ts (two screen files), so count each once.
+  const slugs = [...new Set([...en.matchAll(/^\s+'([a-z0-9-]+)':/gm)].map((m) => m[1]))];
   it('lists the 128 pages with translated screens', () => expect(slugs).toHaveLength(128));
   for (const code of LOCALE_CODES.filter((c) => c !== 'en')) {
     it(`${code}: every screen file and help text exists and keeps its placeholders`, () => {

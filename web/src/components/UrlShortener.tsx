@@ -61,7 +61,7 @@ export function UrlShortener() {
       {made && (
         <div className="short-result" role="status" aria-live="polite">
           <p>{s('yourShortLink')}</p>
-          <p className="big-result" data-testid="short-link"><a href={made.short}>{made.short}</a></p>
+          <p className="big-result" data-testid="short-link"><a href={made.short}>{made.short.replace(/^https?:\/\//, '')}</a></p>
           <p className="muted"><small>{s('goesTo', { target: made.target })}</small></p>
           <div className="actions"><button type="button" className="btn btn-primary" onClick={copy}>{copied ? s('common.copied') : s('copyShort')}</button></div>
         </div>

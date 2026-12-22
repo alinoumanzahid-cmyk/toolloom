@@ -12,7 +12,7 @@
     "reportTitle": "Bir bağlantıyı bildir",
     "reportIntro": "Spam, dolandırıcılık, zararlı yazılım veya yasa dışı bir amaçla kullanılan bir kısa bağlantı mı buldunuz? Buradan bildirin. Üç farklı kişi tarafından bildirilen bağlantı kapatılır.",
     "reportLinkLabel": "Bildirilecek kısa bağlantı",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "Neden",
     "reason.spam": "Spam",
     "reason.phishing": "Dolandırıcılık veya kimlik avı",

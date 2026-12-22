@@ -12,7 +12,7 @@
     "reportTitle": "Laporkan tautan",
     "reportIntro": "Menemukan tautan pendek yang dipakai untuk spam, penipuan, malware, atau hal ilegal? Laporkan di sini. Tautan yang dilaporkan oleh tiga orang berbeda akan dinonaktifkan.",
     "reportLinkLabel": "Tautan pendek yang dilaporkan",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "Alasan",
     "reason.spam": "Spam",
     "reason.phishing": "Penipuan atau phishing",

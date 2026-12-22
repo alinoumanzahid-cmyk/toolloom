@@ -12,7 +12,7 @@
     "reportTitle": "الإبلاغ عن رابط",
     "reportIntro": "هل وجدت رابطًا مختصرًا يُستخدم في الرسائل المزعجة أو الاحتيال أو البرمجيات الخبيثة أو أي شيء غير قانوني؟ أبلغ عنه هنا. يُعطَّل الرابط الذي يبلّغ عنه ثلاثة أشخاص مختلفين.",
     "reportLinkLabel": "الرابط المختصر المراد الإبلاغ عنه",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "السبب",
     "reason.spam": "رسائل مزعجة",
     "reason.phishing": "احتيال أو تصيّد",

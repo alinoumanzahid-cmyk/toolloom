@@ -12,7 +12,7 @@
     "reportTitle": "लिंक की शिकायत करें",
     "reportIntro": "क्या कोई छोटा लिंक स्पैम, धोखाधड़ी, मैलवेयर या किसी ग़ैरक़ानूनी चीज़ के लिए इस्तेमाल हो रहा है? यहाँ शिकायत करें। तीन अलग लोगों की शिकायत मिलने पर वह लिंक बंद कर दिया जाता है।",
     "reportLinkLabel": "शिकायत वाला छोटा लिंक",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "कारण",
     "reason.spam": "स्पैम",
     "reason.phishing": "धोखाधड़ी या फ़िशिंग",

@@ -12,7 +12,7 @@
     "reportTitle": "Segnala un link",
     "reportIntro": "Hai trovato un link breve usato per spam, truffe, malware o qualcosa di illegale? Segnalalo qui. Un link segnalato da tre persone diverse viene disattivato.",
     "reportLinkLabel": "Link breve da segnalare",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "Motivo",
     "reason.spam": "Spam",
     "reason.phishing": "Truffa o phishing",

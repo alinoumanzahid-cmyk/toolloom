@@ -12,7 +12,7 @@
     "reportTitle": "举报链接",
     "reportIntro": "发现短链接被用于垃圾信息、诈骗、恶意软件或任何违法内容？请在这里举报。被三个不同的人举报的链接会被停用。",
     "reportLinkLabel": "要举报的短链接",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "原因",
     "reason.spam": "垃圾信息",
     "reason.phishing": "诈骗或钓鱼",

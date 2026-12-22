@@ -12,7 +12,7 @@
   "reportTitle": "Denunciar um link",
   "reportIntro": "Encontrou um link curto usado para spam, golpes, malware ou algo ilegal? Denuncie aqui. Um link denunciado por três pessoas diferentes é desativado.",
   "reportLinkLabel": "Link curto a denunciar",
-  "reportLinkPlaceholder": "https://…/s/abc2345",
+  "reportLinkPlaceholder": "https://…/s/abc23",
   "reasonLabel": "Motivo",
   "reason.spam": "Spam",
   "reason.phishing": "Golpe ou phishing",

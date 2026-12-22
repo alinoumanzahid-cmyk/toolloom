@@ -12,7 +12,7 @@
     "reportTitle": "Signaler un lien",
     "reportIntro": "Vous avez trouvé un lien court utilisé pour du spam, des arnaques, des logiciels malveillants ou quoi que ce soit d'illégal ? Signalez-le ici. Un lien signalé par trois personnes différentes est désactivé.",
     "reportLinkLabel": "Lien court à signaler",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "Motif",
     "reason.spam": "Spam",
     "reason.phishing": "Arnaque ou hameçonnage",

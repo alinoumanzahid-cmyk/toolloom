@@ -8,7 +8,7 @@ test('short links: create, redirect, reuse, validation and security checks', asy
   const r = await post(request, '/api/shorten', { url: 'example.com/some/page?x=1' });
   expect(r.status()).toBe(200);
   const j = await r.json();
-  expect(j.short).toMatch(/^http:\/\/localhost:3100\/s\/[2-9a-zA-Z]{7}$/);
+  expect(j.short).toMatch(/^http:\/\/localhost:3100\/s\/[2-9a-zA-Z]{5}$/);
   expect(j.target).toBe('https://example.com/some/page?x=1');
   const go = await request.get(`/s/${j.code}`, { maxRedirects: 0 });
   expect(go.status()).toBe(302);

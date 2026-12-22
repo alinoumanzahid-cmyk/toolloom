@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { newCode } from './code';
+import { CODE_LENGTH, newCode } from './code';
 import type { Store } from './store';
 
 export const LIMITS = { perIpPerHour: 20, perDay: 5000, reportsPerIpPerHour: 10, reportsToDisable: 3 };
@@ -21,7 +21,8 @@ export async function createShortLink(store: Store, url: string, ip: string): Pr
   if (await over(store, `cap:${day()}`, LIMITS.perDay, 172800)) return { ok: false, status: 503, error: 'The service is very busy today. Please try again tomorrow.' };
   const ukey = `u:${sha(url)}`;
   const existing = await store.cmd(['GET', ukey]);
-  if (typeof existing === 'string' && existing !== '') {
+  // An older, longer code is not handed out again; it still redirects.
+  if (typeof existing === 'string' && existing.length === CODE_LENGTH) {
     if ((await store.cmd(['GET', `off:${existing}`])) === null) return { ok: true, code: existing };
   }
   for (let i = 0; i < 6; i++) {

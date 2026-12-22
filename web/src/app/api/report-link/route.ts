@@ -11,7 +11,7 @@ export async function POST(req: Request) {
   if (!store) return json({ ok: false, error: 'The URL Shortener is not switched on yet.' }, 503);
   const body = await readJson(req);
   const code = body && typeof body.link === 'string' ? codeFromInput(body.link) : null;
-  if (!code) return json({ ok: false, error: 'Paste the short link you want to report, for example https://…/s/abc2345.' }, 400);
+  if (!code) return json({ ok: false, error: 'Paste the short link you want to report, for example https://…/s/abc23.' }, 400);
   const reason = body && typeof body.reason === 'string' && (REASONS as readonly string[]).includes(body.reason) ? (body.reason as Reason) : null;
   if (!reason) return json({ ok: false, error: 'Choose a reason.' }, 400);
   try {

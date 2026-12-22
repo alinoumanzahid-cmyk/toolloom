@@ -12,7 +12,7 @@
     "reportTitle": "Einen Link melden",
     "reportIntro": "Haben Sie einen Kurzlink entdeckt, der für Spam, Betrug, Schadsoftware oder etwas Illegales genutzt wird? Melden Sie ihn hier. Ein Link, der von drei verschiedenen Personen gemeldet wird, wird abgeschaltet.",
     "reportLinkLabel": "Zu meldender Kurzlink",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "Grund",
     "reason.spam": "Spam",
     "reason.phishing": "Betrug oder Phishing",

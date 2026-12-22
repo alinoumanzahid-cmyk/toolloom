@@ -12,7 +12,7 @@
     "reportTitle": "リンクを報告",
     "reportIntro": "スパム、詐欺、マルウェア、違法な目的に使われている短縮リンクを見つけましたか？ こちらから報告してください。3人の別々の人から報告されたリンクは無効になります。",
     "reportLinkLabel": "報告する短縮リンク",
-    "reportLinkPlaceholder": "https://…/s/abc2345",
+    "reportLinkPlaceholder": "https://…/s/abc23",
     "reasonLabel": "理由",
     "reason.spam": "スパム",
     "reason.phishing": "詐欺またはフィッシング",
