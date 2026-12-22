@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan saldo dan bunga, lalu cicilan atau jumlah bulan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Menghitung waktu atau cicilan.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "5.000 pada 22% dicicil 150: 4 tahun 4 bulan, bunga 2.798,09.",
+    "Untuk melunasi 5.000 pada 22% dalam 24 bulan, bayar 259,39."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa begitu lama?",
+      "a": "Cicilan kecil sebagian besar menjadi bunga."
+    },
+    {
+      "q": "Apakah belanja baru dihitung?",
+      "a": "Tidak. Dianggap kartu tidak dipakai lagi."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce ingresos, deudas, entrada y datos del préstamo.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Usa dos límites habituales de endeudamiento.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Con ingresos de 90.000, deudas de 400 y 40.000 de entrada al 6,5%, unos 307.824.",
+    "Con ingresos de 60.000, sin deudas y 20.000 de entrada al 6,5%, unos 193.636."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué son los límites del 28% y 36%?",
+      "a": "Regla común: vivienda hasta el 28% del ingreso bruto y deudas hasta el 36%. Varía por banco."
+    },
+    {
+      "q": "¿Me prestará tanto el banco?",
+      "a": "No necesariamente. También cuentan el historial y las normas locales."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

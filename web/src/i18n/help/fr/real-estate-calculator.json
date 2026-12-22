@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez prix, apport, prêt, loyer et charges.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Réunit les trois chiffres clés du locatif.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Un bien de 250 000 loué 2 200 avec 50 000 d’apport dégage 2 512,80 par an.",
+    "Ce bien a une capitalisation de 7,39 % et un rendement sur fonds de 4,49 %."
+  ],
+  "faq": [
+    {
+      "q": "Qu’est-ce que le taux de capitalisation ?",
+      "a": "Revenu net d’exploitation divisé par le prix, hors prêt."
+    },
+    {
+      "q": "Qu’est-ce que le rendement sur fonds ?",
+      "a": "Trésorerie annuelle divisée par l’argent apporté."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

@@ -736,6 +736,36 @@
    "name": "Calculadora de títulos",
    "title": "Calculadora de títulos - Preço, rendimento e cupons",
    "summary": "Calcule o preço de um título pelo rendimento, ou o rendimento pelo preço."
+  },
+  "house-affordability-calculator": {
+   "name": "Calculadora de capacidade de compra",
+   "title": "Que imóvel posso comprar? Calculadora de capacidade",
+   "summary": "Veja o preço de imóvel que sua renda suporta, com empréstimo, imposto e seguro."
+  },
+  "rent-calculator": {
+   "name": "Calculadora de aluguel",
+   "title": "Calculadora de aluguel - Quanto posso pagar?",
+   "summary": "Calcule um aluguel mensal confortável pela sua renda e dívidas."
+  },
+  "real-estate-calculator": {
+   "name": "Calculadora imobiliária",
+   "title": "Calculadora imobiliária - Fluxo de caixa e cap rate",
+   "summary": "Avalie um imóvel de aluguel: fluxo de caixa, cap rate e retorno."
+  },
+  "lease-calculator": {
+   "name": "Calculadora de leasing",
+   "title": "Calculadora de leasing - Parcela mensal de carro ou equipamento",
+   "summary": "Estime a parcela pelo preço, valor final, juros e prazo."
+  },
+  "credit-card-payoff-calculator": {
+   "name": "Calculadora de quitação do cartão",
+   "title": "Calculadora de cartão de crédito - Prazo e juros",
+   "summary": "Veja quanto leva para quitar o cartão ou o pagamento para terminar no prazo."
+  },
+  "debt-consolidation-calculator": {
+   "name": "Calculadora de consolidação de dívidas",
+   "title": "Consolidação de dívidas - Um só empréstimo compensa?",
+   "summary": "Compare suas dívidas com um novo empréstimo, incluindo a taxa."
   }
  }
 }

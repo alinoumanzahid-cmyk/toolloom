@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce ingresos anuales, deudas y la parte que quieres dedicar al alquiler.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Muestra lo que queda tras alquiler y deudas.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Con ingresos de 60.000 al 30% puedes pagar 1.500,00 al mes.",
+    "Con ingresos de 48.000 al 25% puedes pagar 1.000,00 al mes."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es la regla del 30%?",
+      "a": "Una guía: el alquiler ronda como máximo el 30% del ingreso bruto."
+    },
+    {
+      "q": "¿Cuento las facturas?",
+      "a": "Sí. Súmalas a las deudas para dejarles hueco."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

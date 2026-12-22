@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan penghasilan, utang, uang muka, dan data pinjaman.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Memakai dua batas utang yang umum.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Penghasilan 90.000, utang 400, uang muka 40.000, 6,5%: sekitar 307.824.",
+    "Penghasilan 60.000, tanpa utang, uang muka 20.000, 6,5%: sekitar 193.636."
+  ],
+  "faq": [
+    {
+      "q": "Apa batas 28% dan 36%?",
+      "a": "Aturan umum: rumah maksimal 28% penghasilan, semua utang 36%. Bank berbeda."
+    },
+    {
+      "q": "Apakah bank akan memberi segitu?",
+      "a": "Belum tentu. Riwayat kredit dan aturan setempat juga penting."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

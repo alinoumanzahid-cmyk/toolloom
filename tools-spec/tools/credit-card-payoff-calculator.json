@@ -1,0 +1,49 @@
+{
+  "slug": "credit-card-payoff-calculator",
+  "name": "Credit Card Payoff Calculator",
+  "category": "calculators",
+  "title": "Credit Card Payoff Calculator - Time and Interest to Clear",
+  "description": "See how long a card balance takes to clear, or the payment needed to finish on time. Free and private.",
+  "summary": "See how long a card balance takes to clear, or the payment needed to finish on time.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the balance and card rate, then a payment or a number of months.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Works out either the time or the payment.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "5,000 at 22% paying 150 a month takes 4 years 4 months and costs 2,798.09 of interest.",
+    "To clear 5,000 at 22% in 24 months, pay 259.39 a month."
+  ],
+  "faq": [
+    {
+      "q": "Why does it take so long?",
+      "a": "Most of a small payment goes to interest, so the balance falls slowly."
+    },
+    {
+      "q": "Are new purchases included?",
+      "a": "No. It assumes you add nothing more to the card."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "mortgage-calculator",
+    "loan-emi-calculator",
+    "house-affordability-calculator",
+    "rent-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

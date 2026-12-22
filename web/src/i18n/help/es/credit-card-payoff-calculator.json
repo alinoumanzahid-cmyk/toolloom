@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce saldo e interés, y después un pago o un número de meses.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Calcula el tiempo o el pago.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "5.000 al 22% pagando 150 al mes tarda 4 años y 4 meses y cuesta 2.798,09 de intereses.",
+    "Para saldar 5.000 al 22% en 24 meses, paga 259,39 al mes."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué tarda tanto?",
+      "a": "Casi todo un pago pequeño va a intereses y el saldo baja despacio."
+    },
+    {
+      "q": "¿Incluye compras nuevas?",
+      "a": "No. Supone que no usas más la tarjeta."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

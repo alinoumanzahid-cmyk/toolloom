@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Saldo und Zins ein, dann eine Rate oder Monatszahl.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Berechnet Dauer oder Rate.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "5.000 zu 22 % bei 150 im Monat: 4 Jahre 4 Monate und 2.798,09 Zinsen.",
+    "Um 5.000 zu 22 % in 24 Monaten zu tilgen, zahlen Sie 259,39 monatlich."
+  ],
+  "faq": [
+    {
+      "q": "Warum dauert das so lange?",
+      "a": "Kleine Raten gehen überwiegend in die Zinsen."
+    },
+    {
+      "q": "Sind neue Einkäufe enthalten?",
+      "a": "Nein. Es wird nichts mehr dazugekauft."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci ogni debito, poi tasso, durata e spese del nuovo prestito.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Mostra chiaramente risparmio o costo extra.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Tre debiti per 12.000 in un prestito all’11% in 36 mesi con 3% di spese: risparmio 2.547,21.",
+    "Nello stesso esempio la rata scende da 430,00 a 404,65."
+  ],
+  "faq": [
+    {
+      "q": "Una rata più bassa fa sempre risparmiare?",
+      "a": "No. Una durata più lunga abbassa la rata ma può costare di più."
+    },
+    {
+      "q": "E le spese?",
+      "a": "Si aggiungono al nuovo prestito e al suo costo."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

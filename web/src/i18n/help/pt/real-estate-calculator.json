@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe preço, entrada, empréstimo, aluguel e despesas.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Reúne os três principais números do aluguel.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Imóvel de 250.000 alugado por 2.200 com 50.000 de entrada gera 2.512,80 ao ano.",
+    "O mesmo imóvel tem cap rate de 7,39% e retorno sobre o investido de 4,49%."
+  ],
+  "faq": [
+    {
+      "q": "O que é cap rate?",
+      "a": "Renda operacional líquida dividida pelo preço. Ignora o empréstimo."
+    },
+    {
+      "q": "O que é retorno sobre o dinheiro?",
+      "a": "Fluxo de caixa anual dividido pelo dinheiro que você colocou."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan tiap utang, lalu bunga, tenor, dan biaya pinjaman baru.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Menunjukkan penghematan atau biaya tambahan.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Tiga utang 12.000 ke pinjaman 11% 36 bulan biaya 3% menghemat 2.547,21.",
+    "Pada contoh sama cicilan turun dari 430,00 ke 404,65."
+  ],
+  "faq": [
+    {
+      "q": "Apakah cicilan kecil selalu hemat?",
+      "a": "Tidak. Tenor panjang menurunkan cicilan tetapi bisa lebih mahal."
+    },
+    {
+      "q": "Bagaimana dengan biayanya?",
+      "a": "Ditambahkan ke pinjaman baru dan dihitung."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

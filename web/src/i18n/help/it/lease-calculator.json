@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci prezzo, anticipo, valore finale, tasso, durata e imposta.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Divide il canone in svalutazione e costo finanziario.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "32.000, anticipo 2.000, finale 18.000, 6% in 36 mesi: 485,07 al mese.",
+    "40.000, anticipo 4.000, finale 24.000, 4,8% in 36 mesi: 453,33 al mese."
+  ],
+  "faq": [
+    {
+      "q": "Cos’è il valore finale?",
+      "a": "Il valore previsto a fine contratto, detto residuo."
+    },
+    {
+      "q": "Come ricavo il tasso dal money factor?",
+      "a": "Moltiplica il money factor per 2.400."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

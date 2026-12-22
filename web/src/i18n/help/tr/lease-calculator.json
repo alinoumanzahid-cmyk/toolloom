@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Fiyat, peşinat, son değer, faiz, süre ve vergiyi girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Ödemeyi değer kaybı ve finansmana ayırır.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "32.000, 2.000 peşin, son değer 18.000, %6, 36 ay: ayda 485,07.",
+    "40.000, 4.000 peşin, son değer 24.000, %4,8, 36 ay: ayda 453,33."
+  ],
+  "faq": [
+    {
+      "q": "Dönem sonu değeri nedir?",
+      "a": "Sözleşme bitiminde beklenen değerdir."
+    },
+    {
+      "q": "Money factor’dan faiz nasıl bulunur?",
+      "a": "Money factor’u 2.400 ile çarpın."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

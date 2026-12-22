@@ -736,6 +736,36 @@
       "name": "Calculateur d’obligations",
       "title": "Calculateur d’obligations - Prix, rendement et coupons",
       "summary": "Calculez le prix d’une obligation selon son rendement, ou l’inverse."
+    },
+    "house-affordability-calculator": {
+      "name": "Calculateur de capacité d’achat",
+      "title": "Capacité d’achat immobilier - Quel logement puis-je acheter ?",
+      "summary": "Voyez le prix que vos revenus permettent, avec prêt, taxe et assurance."
+    },
+    "rent-calculator": {
+      "name": "Calculateur de loyer",
+      "title": "Calculateur de loyer - Quel loyer puis-je payer ?",
+      "summary": "Calculez un loyer confortable selon vos revenus et dettes."
+    },
+    "real-estate-calculator": {
+      "name": "Calculateur immobilier locatif",
+      "title": "Calculateur locatif - Trésorerie et taux de capitalisation",
+      "summary": "Évaluez un bien locatif : trésorerie, capitalisation et rendement."
+    },
+    "lease-calculator": {
+      "name": "Calculateur de leasing",
+      "title": "Calculateur de leasing - Mensualité auto ou matériel",
+      "summary": "Estimez le loyer selon prix, valeur finale, taux et durée."
+    },
+    "credit-card-payoff-calculator": {
+      "name": "Calculateur de remboursement de carte",
+      "title": "Carte de crédit - Durée et intérêts du remboursement",
+      "summary": "Voyez la durée de remboursement ou le paiement pour finir à temps."
+    },
+    "debt-consolidation-calculator": {
+      "name": "Calculateur de regroupement de crédits",
+      "title": "Regroupement de crédits - Un seul prêt coûte-t-il moins ?",
+      "summary": "Comparez vos dettes à un nouveau prêt, frais compris."
     }
   }
 }

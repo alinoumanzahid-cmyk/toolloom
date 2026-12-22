@@ -736,6 +736,36 @@
    "name": "Tahvil Hesaplama",
    "title": "Tahvil Hesaplama - Fiyat, Getiri ve Kupon",
    "summary": "Getiriden tahvil fiyatını veya fiyattan vadeye kadar getiriyi bulun."
+  },
+  "house-affordability-calculator": {
+   "name": "Ev Alım Gücü Hesaplama",
+   "title": "Ev Alım Gücü - Ne Kadarlık Ev Alabilirim?",
+   "summary": "Gelirinizin kaldırdığı ev fiyatını kredi, vergi ve sigortayla görün."
+  },
+  "rent-calculator": {
+   "name": "Kira Hesaplama",
+   "title": "Kira Hesaplama - Ne Kadar Kira Ödeyebilirim?",
+   "summary": "Gelir ve borçlarınıza göre rahat bir aylık kira bulun."
+  },
+  "real-estate-calculator": {
+   "name": "Gayrimenkul Hesaplama",
+   "title": "Gayrimenkul Hesaplama - Nakit Akışı ve Getiri",
+   "summary": "Kiralık mülkü nakit akışı, kapitalizasyon ve getiriyle değerlendirin."
+  },
+  "lease-calculator": {
+   "name": "Kiralama Hesaplama",
+   "title": "Leasing Hesaplama - Araç veya Ekipman Aylık Ödemesi",
+   "summary": "Fiyat, dönem sonu değeri, faiz ve süreden aylık ödemeyi tahmin edin."
+  },
+  "credit-card-payoff-calculator": {
+   "name": "Kredi Kartı Borcu Hesaplama",
+   "title": "Kredi Kartı Borcu - Kapatma Süresi ve Faizi",
+   "summary": "Kart borcunun ne kadarda biteceğini veya gereken ödemeyi görün."
+  },
+  "debt-consolidation-calculator": {
+   "name": "Borç Birleştirme Hesaplama",
+   "title": "Borç Birleştirme - Tek Kredi Daha Ucuz mu?",
+   "summary": "Borçlarınızı masrafıyla birlikte yeni bir krediyle karşılaştırın."
   }
  }
 }

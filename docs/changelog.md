@@ -283,3 +283,4 @@
 - New tool: File Size Calculator (video, audio, picture, own files, upload time), translated into all 14 other languages.
 - Financial calculators batch 1: auto loan, payment, amortization, personal loan, business loan, student loan, in 15 languages.
 - Financial calculators batch 2: finance, interest rate, simple interest, APR, IRR and bond, in 15 languages.
+- Financial calculators batch 3: house affordability, rent, real estate, lease, credit card payoff and debt consolidation, in 15 languages.

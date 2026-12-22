@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Fiyat, peşinat, kredi, kira ve giderleri girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Üç temel kira rakamını birleştirir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "250.000’lik, 2.200 kiralı, 50.000 peşinatlı mülk yılda 2.512,80 bırakır.",
+    "Aynı mülkün kapitalizasyonu %7,39, nakit getirisi %4,49’dur."
+  ],
+  "faq": [
+    {
+      "q": "Kapitalizasyon oranı nedir?",
+      "a": "Net işletme gelirinin fiyata bölümüdür, krediyi saymaz."
+    },
+    {
+      "q": "Nakit getirisi nedir?",
+      "a": "Yıllık nakit akışının koyduğunuz paraya bölümüdür."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

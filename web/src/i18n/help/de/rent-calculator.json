@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Jahreseinkommen, Schuldenraten und den Mietanteil ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Zeigt, was nach Miete und Schulden bleibt.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "60.000 Einkommen bei 30 % erlauben 1.500,00 Miete im Monat.",
+    "48.000 Einkommen bei 25 % erlauben 1.000,00 Miete im Monat."
+  ],
+  "faq": [
+    {
+      "q": "Was ist die 30-%-Regel?",
+      "a": "Ein Richtwert: Miete etwa bis 30 % des Bruttoeinkommens."
+    },
+    {
+      "q": "Zählen Nebenkosten?",
+      "a": "Ja. Rechnen Sie feste Rechnungen zu den Raten hinzu."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

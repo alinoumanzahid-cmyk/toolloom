@@ -1,0 +1,105 @@
+{
+  "tool": "house-affordability-calculator",
+  "cases": [
+    {
+      "name": "affordability (90000, 400, 40000, 6.5, 30, 1.1, 1500, 28, 36)",
+      "input": {
+        "fn": "affordability",
+        "args": [
+          90000,
+          400,
+          40000,
+          6.5,
+          30,
+          1.1,
+          1500,
+          28,
+          36
+        ]
+      },
+      "expected": {
+        "result": 307823.74
+      }
+    },
+    {
+      "name": "affordability (60000, 0, 20000, 6.5, 30, 1.1, 1500, 28, 36)",
+      "input": {
+        "fn": "affordability",
+        "args": [
+          60000,
+          0,
+          20000,
+          6.5,
+          30,
+          1.1,
+          1500,
+          28,
+          36
+        ]
+      },
+      "expected": {
+        "result": 193636.37
+      }
+    },
+    {
+      "name": "affordability (120000, 2000, 50000, 7, 15, 1, 1200, 28, 36)",
+      "input": {
+        "fn": "affordability",
+        "args": [
+          120000,
+          2000,
+          50000,
+          7,
+          15,
+          1,
+          1200,
+          28,
+          36
+        ]
+      },
+      "expected": {
+        "result": 198482.01
+      }
+    },
+    {
+      "name": "affordability (75000, 500, 15000, 5, 25, 0, 0, 30, 40)",
+      "input": {
+        "fn": "affordability",
+        "args": [
+          75000,
+          500,
+          15000,
+          5,
+          25,
+          0,
+          0,
+          30,
+          40
+        ]
+      },
+      "expected": {
+        "result": 335737.59
+      }
+    },
+    {
+      "name": "affordability (200000, 0, 100000, 6, 30, 1.5, 3000, 28, 36)",
+      "input": {
+        "fn": "affordability",
+        "args": [
+          200000,
+          0,
+          100000,
+          6,
+          30,
+          1.5,
+          3000,
+          28,
+          36
+        ]
+      },
+      "expected": {
+        "result": 692321.24
+      }
+    }
+  ]
+}

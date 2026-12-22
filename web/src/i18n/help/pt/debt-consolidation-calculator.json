@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe cada dívida e os juros, prazo e taxa do novo empréstimo.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Mostra claramente a economia ou o custo extra.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Três dívidas de 12.000 num empréstimo a 11% em 36 meses com taxa de 3% economizam 2.547,21.",
+    "No mesmo exemplo a parcela cai de 430,00 para 404,65."
+  ],
+  "faq": [
+    {
+      "q": "Parcela menor sempre economiza?",
+      "a": "Não. Prazo maior reduz a parcela e pode custar mais."
+    },
+    {
+      "q": "E a taxa?",
+      "a": "Ela entra no novo empréstimo e no custo."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

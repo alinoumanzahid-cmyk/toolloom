@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez chaque dette puis taux, durée et frais du nouveau prêt.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Affiche clairement l’économie ou le surcoût.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Trois dettes de 12 000 vers un prêt à 11 % sur 36 mois, frais 3 % : 2 547,21 d’économie.",
+    "Dans cet exemple la mensualité passe de 430,00 à 404,65."
+  ],
+  "faq": [
+    {
+      "q": "Une mensualité plus basse économise-t-elle toujours ?",
+      "a": "Non. Une durée plus longue baisse la mensualité mais peut coûter plus."
+    },
+    {
+      "q": "Et les frais ?",
+      "a": "Ils s’ajoutent au nouveau prêt et à son coût."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci reddito, debiti, anticipo e dati del prestito.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Usa due limiti di indebitamento comuni.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Reddito 90.000, debiti 400, anticipo 40.000 al 6,5%: circa 307.824.",
+    "Reddito 60.000, senza debiti, anticipo 20.000 al 6,5%: circa 193.636."
+  ],
+  "faq": [
+    {
+      "q": "Cosa sono i limiti 28% e 36%?",
+      "a": "Regola comune: casa fino al 28% del reddito lordo, debiti fino al 36%."
+    },
+    {
+      "q": "La banca presterà tanto?",
+      "a": "Non per forza. Contano anche storia creditizia e regole locali."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

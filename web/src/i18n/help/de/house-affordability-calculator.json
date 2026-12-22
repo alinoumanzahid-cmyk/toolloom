@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Einkommen, Schulden, Anzahlung und Kreditdaten ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Nutzt zwei gängige Verschuldungsgrenzen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "90.000 Einkommen, 400 Schulden, 40.000 Anzahlung bei 6,5 %: rund 307.824.",
+    "60.000 Einkommen, keine Schulden, 20.000 Anzahlung bei 6,5 %: rund 193.636."
+  ],
+  "faq": [
+    {
+      "q": "Was bedeuten 28 % und 36 %?",
+      "a": "Faustregel: Wohnen bis 28 % vom Brutto, alle Schulden bis 36 %. Banken variieren."
+    },
+    {
+      "q": "Gibt die Bank so viel Kredit?",
+      "a": "Nicht unbedingt. Bonität und lokale Regeln zählen auch."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan harga, uang muka, pinjaman, sewa, dan biaya.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Tiga angka utama sewa dalam satu alat.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Properti 250.000, sewa 2.200, uang muka 50.000: arus kas 2.512,80 per tahun.",
+    "Properti sama: cap rate 7,39% dan imbal hasil uang sendiri 4,49%."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu cap rate?",
+      "a": "Pendapatan operasional bersih dibagi harga, tanpa pinjaman."
+    },
+    {
+      "q": "Apa itu imbal hasil uang sendiri?",
+      "a": "Arus kas tahunan dibagi uang yang Anda setor."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

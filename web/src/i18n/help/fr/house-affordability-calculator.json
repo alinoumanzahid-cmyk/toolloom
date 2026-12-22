@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez revenu, dettes, apport et données du prêt.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Utilise deux plafonds d’endettement courants.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Revenu 90 000, dettes 400, apport 40 000 à 6,5 % : environ 307 824.",
+    "Revenu 60 000, sans dettes, apport 20 000 à 6,5 % : environ 193 636."
+  ],
+  "faq": [
+    {
+      "q": "Que sont les seuils de 28 % et 36 % ?",
+      "a": "Règle courante : logement jusqu’à 28 % du revenu brut, dettes jusqu’à 36 %."
+    },
+    {
+      "q": "La banque prêtera-t-elle autant ?",
+      "a": "Pas forcément. L’historique de crédit et les règles locales comptent."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

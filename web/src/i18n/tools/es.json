@@ -736,6 +736,36 @@
       "name": "Calculadora de bonos",
       "title": "Calculadora de bonos - Precio, rendimiento y cupones",
       "summary": "Calcula el precio de un bono según su rendimiento, o su rendimiento según el precio."
+    },
+    "house-affordability-calculator": {
+      "name": "Calculadora de capacidad hipotecaria",
+      "title": "Calculadora hipotecaria - ¿Qué casa puedo comprar?",
+      "summary": "Mira el precio de vivienda que permiten tus ingresos, con préstamo, impuesto y seguro."
+    },
+    "rent-calculator": {
+      "name": "Calculadora de alquiler",
+      "title": "Calculadora de alquiler - ¿Cuánto puedo pagar?",
+      "summary": "Calcula un alquiler mensual cómodo según tus ingresos y deudas."
+    },
+    "real-estate-calculator": {
+      "name": "Calculadora inmobiliaria",
+      "title": "Calculadora inmobiliaria - Flujo de caja y capitalización",
+      "summary": "Evalúa un inmueble en alquiler: flujo de caja, capitalización y rentabilidad."
+    },
+    "lease-calculator": {
+      "name": "Calculadora de leasing",
+      "title": "Calculadora de leasing - Cuota mensual de coche o equipo",
+      "summary": "Estima la cuota mensual según precio, valor final, interés y plazo."
+    },
+    "credit-card-payoff-calculator": {
+      "name": "Calculadora de pago de tarjeta",
+      "title": "Calculadora de tarjeta de crédito - Tiempo e intereses",
+      "summary": "Mira cuánto tardas en saldar la tarjeta o qué pago necesitas para acabar a tiempo."
+    },
+    "debt-consolidation-calculator": {
+      "name": "Calculadora de reunificación de deudas",
+      "title": "Reunificación de deudas - ¿Sale más barato un préstamo?",
+      "summary": "Compara tus deudas con un solo préstamo nuevo, incluida su comisión."
     }
   }
 }

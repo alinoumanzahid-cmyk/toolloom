@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce precio, entrada, préstamo, alquiler y gastos.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Reúne las tres cifras clave del alquiler.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Un inmueble de 250.000 alquilado a 2.200 con 50.000 de entrada deja 2.512,80 al año.",
+    "El mismo tiene capitalización del 7,39% y rentabilidad sobre efectivo del 4,49%."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es la tasa de capitalización?",
+      "a": "Ingreso operativo neto dividido por el precio. No incluye el préstamo."
+    },
+    {
+      "q": "¿Qué es la rentabilidad sobre el efectivo?",
+      "a": "El flujo de caja anual dividido por el dinero que aportas."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

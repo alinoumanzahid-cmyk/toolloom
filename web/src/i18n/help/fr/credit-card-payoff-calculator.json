@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez solde et taux, puis un paiement ou un nombre de mois.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Calcule la durée ou le paiement.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "5 000 à 22 % à 150 par mois : 4 ans et 4 mois, 2 798,09 d’intérêts.",
+    "Pour solder 5 000 à 22 % en 24 mois, payez 259,39 par mois."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi est-ce si long ?",
+      "a": "Un petit paiement part surtout en intérêts."
+    },
+    {
+      "q": "Les nouveaux achats sont-ils inclus ?",
+      "a": "Non. On suppose que la carte n’est plus utilisée."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

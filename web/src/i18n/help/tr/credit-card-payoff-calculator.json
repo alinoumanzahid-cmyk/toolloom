@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Borç ve faizi, ardından ödemeyi veya ay sayısını girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Süreyi veya ödemeyi hesaplar.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "%22 ile 5.000 borca ayda 150: 4 yıl 4 ay ve 2.798,09 faiz.",
+    "%22 ile 5.000’i 24 ayda kapatmak için ayda 259,39 ödeyin."
+  ],
+  "faq": [
+    {
+      "q": "Neden bu kadar uzun sürüyor?",
+      "a": "Küçük ödemenin çoğu faize gider."
+    },
+    {
+      "q": "Yeni harcamalar dahil mi?",
+      "a": "Hayır. Karta yeni harcama yapılmadığı varsayılır."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

@@ -1405,6 +1405,55 @@
     ]
   },
   {
+    "slug": "credit-card-payoff-calculator",
+    "name": "Credit Card Payoff Calculator",
+    "category": "calculators",
+    "title": "Credit Card Payoff Calculator - Time and Interest to Clear",
+    "description": "See how long a card balance takes to clear, or the payment needed to finish on time. Free and private.",
+    "summary": "See how long a card balance takes to clear, or the payment needed to finish on time.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the balance and card rate, then a payment or a number of months.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Works out either the time or the payment.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "5,000 at 22% paying 150 a month takes 4 years 4 months and costs 2,798.09 of interest.",
+      "To clear 5,000 at 22% in 24 months, pay 259.39 a month."
+    ],
+    "faq": [
+      {
+        "q": "Why does it take so long?",
+        "a": "Most of a small payment goes to interest, so the balance falls slowly."
+      },
+      {
+        "q": "Are new purchases included?",
+        "a": "No. It assumes you add nothing more to the card."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "mortgage-calculator",
+      "loan-emi-calculator",
+      "house-affordability-calculator",
+      "rent-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "css-minifier",
     "name": "CSS Minifier",
     "category": "developer",
@@ -1631,6 +1680,55 @@
     ],
     "related": [
       "age-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "debt-consolidation-calculator",
+    "name": "Debt Consolidation Calculator",
+    "category": "calculators",
+    "title": "Debt Consolidation Calculator - Is One Loan Cheaper?",
+    "description": "Compare your current debts with one new loan, including its fee. Free and private.",
+    "summary": "Compare your current debts with one new loan, including its fee.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter each debt, then the new loan's rate, term and fee.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Shows the saving or extra cost clearly.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "Three debts of 12,000 moved to an 11% loan over 36 months with a 3% fee save 2,547.21.",
+      "The same example lowers the monthly payment from 430.00 to 404.65."
+    ],
+    "faq": [
+      {
+        "q": "Does a lower payment always save money?",
+        "a": "No. A longer term can lower the payment and still cost more."
+      },
+      {
+        "q": "What about the fee?",
+        "a": "It is added to the new loan and counted in its cost."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "mortgage-calculator",
+      "loan-emi-calculator",
+      "house-affordability-calculator",
+      "rent-calculator"
     ],
     "platforms": [
       "web",
@@ -2597,6 +2695,55 @@
       "jpg-to-png",
       "png-to-jpg",
       "image-compressor"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "house-affordability-calculator",
+    "name": "House Affordability Calculator",
+    "category": "calculators",
+    "title": "House Affordability Calculator - How Much Home Can I Buy?",
+    "description": "See the home price your income supports, including loan, property tax and insurance. Free and private.",
+    "summary": "See the home price your income supports, including loan, property tax and insurance.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your income, debts, down payment and the loan details.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Uses two common debt-to-income limits.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "With 90,000 income, 400 of debts and 40,000 down at 6.5%, the price is about 307,824.",
+      "With 60,000 income, no debts and 20,000 down at 6.5%, the price is about 193,636."
+    ],
+    "faq": [
+      {
+        "q": "What are the 28% and 36% limits?",
+        "a": "A common rule: housing up to 28% of gross income, all debts up to 36%. Lenders differ."
+      },
+      {
+        "q": "Will a bank lend me this much?",
+        "a": "Not necessarily. Credit history and local rules also matter."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "mortgage-calculator",
+      "loan-emi-calculator",
+      "rent-calculator",
+      "real-estate-calculator"
     ],
     "platforms": [
       "web",
@@ -3701,6 +3848,55 @@
       "base64-encoder-decoder",
       "unix-timestamp-converter",
       "json-formatter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "lease-calculator",
+    "name": "Lease Calculator",
+    "category": "calculators",
+    "title": "Lease Calculator - Monthly Car or Equipment Lease Payment",
+    "description": "Estimate a monthly lease payment from price, end value, rate and term. Free and private.",
+    "summary": "Estimate a monthly lease payment from price, end value, rate and term.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the price, up-front payment, end value, rate, term and tax.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Splits the payment into depreciation and finance parts.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "32,000 with 2,000 down, 18,000 end value, 6% and 36 months is 485.07 a month.",
+      "40,000 with 4,000 down, 24,000 end value, 4.8% and 36 months is 453.33 a month."
+    ],
+    "faq": [
+      {
+        "q": "What is the end value?",
+        "a": "The expected worth when the lease ends, also called the residual value."
+      },
+      {
+        "q": "How do I get the rate from a money factor?",
+        "a": "Multiply the money factor by 2,400."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "mortgage-calculator",
+      "loan-emi-calculator",
+      "house-affordability-calculator",
+      "rent-calculator"
     ],
     "platforms": [
       "web",
@@ -6059,6 +6255,55 @@
     ]
   },
   {
+    "slug": "real-estate-calculator",
+    "name": "Real Estate Calculator",
+    "category": "calculators",
+    "title": "Real Estate Calculator - Rental Cash Flow and Cap Rate",
+    "description": "Check a rental property: cash flow, cap rate and cash-on-cash return. Free and private.",
+    "summary": "Check a rental property: cash flow, cap rate and cash-on-cash return.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the price, down payment, loan, rent and expenses.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Puts the three main rental figures together.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "A 250,000 property renting at 2,200 with 50,000 down has 2,512.80 cash flow a year.",
+      "The same property has a cap rate of 7.39% and a cash-on-cash return of 4.49%."
+    ],
+    "faq": [
+      {
+        "q": "What is the cap rate?",
+        "a": "Net operating income divided by the price. It ignores the loan."
+      },
+      {
+        "q": "What is cash-on-cash return?",
+        "a": "Yearly cash flow divided by the money you put in."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "mortgage-calculator",
+      "loan-emi-calculator",
+      "house-affordability-calculator",
+      "rent-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "remove-duplicate-lines",
     "name": "Remove Duplicate Lines",
     "category": "text",
@@ -6167,6 +6412,55 @@
       "text-formatter",
       "remove-duplicate-lines",
       "word-counter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "rent-calculator",
+    "name": "Rent Calculator",
+    "category": "calculators",
+    "title": "Rent Calculator - How Much Rent Can I Afford?",
+    "description": "Work out a comfortable monthly rent from your income and debts. Free and private.",
+    "summary": "Work out a comfortable monthly rent from your income and debts.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your yearly income, debt payments and the share you want to spend on rent.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Shows what is left after rent and debts.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "An income of 60,000 at 30% allows 1,500.00 of rent a month.",
+      "An income of 48,000 at 25% allows 1,000.00 of rent a month."
+    ],
+    "faq": [
+      {
+        "q": "What is the 30% rule?",
+        "a": "A guide saying rent should stay near 30% of income before tax."
+      },
+      {
+        "q": "Should I count bills?",
+        "a": "Yes. Add regular bills to the debt payments to leave room for them."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "mortgage-calculator",
+      "loan-emi-calculator",
+      "house-affordability-calculator",
+      "real-estate-calculator"
     ],
     "platforms": [
       "web",

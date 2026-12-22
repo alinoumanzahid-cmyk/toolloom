@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci reddito annuo, debiti e quota destinata all’affitto.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Mostra cosa resta dopo affitto e debiti.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Con 60.000 di reddito al 30% puoi pagare 1.500,00 al mese.",
+    "Con 48.000 di reddito al 25% puoi pagare 1.000,00 al mese."
+  ],
+  "faq": [
+    {
+      "q": "Cos’è la regola del 30%?",
+      "a": "Una guida: affitto entro circa il 30% del reddito lordo."
+    },
+    {
+      "q": "Conto le bollette?",
+      "a": "Sì. Aggiungile ai debiti per lasciare spazio."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

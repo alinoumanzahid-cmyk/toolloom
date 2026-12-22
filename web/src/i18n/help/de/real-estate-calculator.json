@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Preis, Anzahlung, Kredit, Miete und Kosten ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Vereint die drei wichtigsten Kennzahlen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "250.000 Objekt, 2.200 Miete, 50.000 Anzahlung: 2.512,80 Cashflow im Jahr.",
+    "Dasselbe Objekt: Kapitalisierungsrate 7,39 %, Eigenkapitalrendite 4,49 %."
+  ],
+  "faq": [
+    {
+      "q": "Was ist die Kapitalisierungsrate?",
+      "a": "Nettobetriebsergebnis geteilt durch den Preis, ohne Kredit."
+    },
+    {
+      "q": "Was ist die Cashflow-Rendite?",
+      "a": "Jährlicher Cashflow geteilt durch das eingesetzte Geld."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

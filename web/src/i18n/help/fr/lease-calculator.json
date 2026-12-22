@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez prix, apport, valeur finale, taux, durée et taxe.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Sépare dépréciation et coût financier.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "32 000, apport 2 000, valeur finale 18 000, 6 % sur 36 mois : 485,07 par mois.",
+    "40 000, apport 4 000, valeur finale 24 000, 4,8 % sur 36 mois : 453,33 par mois."
+  ],
+  "faq": [
+    {
+      "q": "Qu’est-ce que la valeur finale ?",
+      "a": "La valeur prévue en fin de contrat, dite résiduelle."
+    },
+    {
+      "q": "Comment obtenir le taux à partir du money factor ?",
+      "a": "Multipliez le money factor par 2 400."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

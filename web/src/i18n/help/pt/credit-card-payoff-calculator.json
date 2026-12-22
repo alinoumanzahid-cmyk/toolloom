@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe saldo e juros, depois um pagamento ou número de meses.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Calcula o prazo ou a parcela.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "5.000 a 22% pagando 150 por mês leva 4 anos e 4 meses e custa 2.798,09 de juros.",
+    "Para quitar 5.000 a 22% em 24 meses, pague 259,39 por mês."
+  ],
+  "faq": [
+    {
+      "q": "Por que demora tanto?",
+      "a": "Quase todo pagamento pequeno vai para juros."
+    },
+    {
+      "q": "Inclui novas compras?",
+      "a": "Não. Supõe que o cartão não será mais usado."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

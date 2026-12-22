@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan penghasilan tahunan, cicilan, dan porsi untuk sewa.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Menunjukkan sisa setelah sewa dan utang.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Penghasilan 60.000 pada 30% memungkinkan sewa 1.500,00 per bulan.",
+    "Penghasilan 48.000 pada 25% memungkinkan sewa 1.000,00 per bulan."
+  ],
+  "faq": [
+    {
+      "q": "Apa aturan 30%?",
+      "a": "Patokan: sewa sekitar maksimal 30% penghasilan kotor."
+    },
+    {
+      "q": "Apakah tagihan dihitung?",
+      "a": "Ya. Tambahkan ke cicilan utang."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

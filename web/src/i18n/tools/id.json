@@ -736,6 +736,36 @@
    "name": "Kalkulator Obligasi",
    "title": "Kalkulator Obligasi - Harga, Imbal Hasil, dan Kupon",
    "summary": "Hitung harga obligasi dari imbal hasil, atau sebaliknya."
+  },
+  "house-affordability-calculator": {
+   "name": "Kalkulator Kemampuan Beli Rumah",
+   "title": "Kalkulator Beli Rumah - Rumah Seharga Berapa?",
+   "summary": "Lihat harga rumah yang sanggup dibeli, termasuk pinjaman, pajak, asuransi."
+  },
+  "rent-calculator": {
+   "name": "Kalkulator Sewa",
+   "title": "Kalkulator Sewa - Berapa Sewa yang Sanggup?",
+   "summary": "Hitung sewa bulanan yang nyaman dari penghasilan dan utang."
+  },
+  "real-estate-calculator": {
+   "name": "Kalkulator Properti",
+   "title": "Kalkulator Properti - Arus Kas dan Cap Rate",
+   "summary": "Nilai properti sewa: arus kas, cap rate, dan imbal hasil."
+  },
+  "lease-calculator": {
+   "name": "Kalkulator Leasing",
+   "title": "Kalkulator Leasing - Cicilan Mobil atau Peralatan",
+   "summary": "Perkirakan cicilan dari harga, nilai akhir, bunga, dan tenor."
+  },
+  "credit-card-payoff-calculator": {
+   "name": "Kalkulator Pelunasan Kartu Kredit",
+   "title": "Kartu Kredit - Waktu dan Bunga Pelunasan",
+   "summary": "Lihat lama pelunasan atau cicilan agar selesai tepat waktu."
+  },
+  "debt-consolidation-calculator": {
+   "name": "Kalkulator Konsolidasi Utang",
+   "title": "Konsolidasi Utang - Satu Pinjaman Lebih Murah?",
+   "summary": "Bandingkan utang Anda dengan satu pinjaman baru beserta biayanya."
   }
  }
 }

@@ -736,6 +736,36 @@
    "name": "Bond Calculator",
    "title": "Bond Calculator - Bond Price, Yield to Maturity and Coupons",
    "summary": "Work out a bond's price from its yield, or its yield to maturity from its price."
+  },
+  "house-affordability-calculator": {
+   "name": "House Affordability Calculator",
+   "title": "House Affordability Calculator - How Much Home Can I Buy?",
+   "summary": "See the home price your income supports, including loan, property tax and insurance."
+  },
+  "rent-calculator": {
+   "name": "Rent Calculator",
+   "title": "Rent Calculator - How Much Rent Can I Afford?",
+   "summary": "Work out a comfortable monthly rent from your income and debts."
+  },
+  "real-estate-calculator": {
+   "name": "Real Estate Calculator",
+   "title": "Real Estate Calculator - Rental Cash Flow and Cap Rate",
+   "summary": "Check a rental property: cash flow, cap rate and cash-on-cash return."
+  },
+  "lease-calculator": {
+   "name": "Lease Calculator",
+   "title": "Lease Calculator - Monthly Car or Equipment Lease Payment",
+   "summary": "Estimate a monthly lease payment from price, end value, rate and term."
+  },
+  "credit-card-payoff-calculator": {
+   "name": "Credit Card Payoff Calculator",
+   "title": "Credit Card Payoff Calculator - Time and Interest to Clear",
+   "summary": "See how long a card balance takes to clear, or the payment needed to finish on time."
+  },
+  "debt-consolidation-calculator": {
+   "name": "Debt Consolidation Calculator",
+   "title": "Debt Consolidation Calculator - Is One Loan Cheaper?",
+   "summary": "Compare your current debts with one new loan, including its fee."
   }
  }
 }

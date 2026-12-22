@@ -736,6 +736,36 @@
    "name": "Calcolatore obbligazioni",
    "title": "Calcolatore obbligazioni - Prezzo, rendimento e cedole",
    "summary": "Calcola il prezzo di un’obbligazione dal rendimento, o il rendimento dal prezzo."
+  },
+  "house-affordability-calculator": {
+   "name": "Calcolatore casa sostenibile",
+   "title": "Quanta casa posso permettermi? Calcolatore",
+   "summary": "Scopri il prezzo che il tuo reddito sostiene, con prestito, imposta e assicurazione."
+  },
+  "rent-calculator": {
+   "name": "Calcolatore affitto",
+   "title": "Calcolatore affitto - Quanto posso pagare?",
+   "summary": "Calcola un affitto mensile comodo in base a reddito e debiti."
+  },
+  "real-estate-calculator": {
+   "name": "Calcolatore immobiliare",
+   "title": "Calcolatore immobiliare - Flusso di cassa e rendimento",
+   "summary": "Valuta un immobile in affitto: cassa, capitalizzazione e rendimento."
+  },
+  "lease-calculator": {
+   "name": "Calcolatore leasing",
+   "title": "Calcolatore leasing - Canone mensile auto o attrezzature",
+   "summary": "Stima il canone da prezzo, valore finale, tasso e durata."
+  },
+  "credit-card-payoff-calculator": {
+   "name": "Calcolatore saldo carta di credito",
+   "title": "Carta di credito - Tempo e interessi per il saldo",
+   "summary": "Scopri quanto serve per saldare o quale rata finisce in tempo."
+  },
+  "debt-consolidation-calculator": {
+   "name": "Calcolatore consolidamento debiti",
+   "title": "Consolidamento debiti - Un solo prestito conviene?",
+   "summary": "Confronta i debiti con un nuovo prestito, spese comprese."
   }
  }
 }

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gelir, borç, peşinat ve kredi bilgilerini girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "İki yaygın borç sınırını kullanır.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "90.000 gelir, 400 borç, 40.000 peşinat ve %6,5 ile fiyat yaklaşık 307.824.",
+    "60.000 gelir, borçsuz, 20.000 peşinat ve %6,5 ile yaklaşık 193.636."
+  ],
+  "faq": [
+    {
+      "q": "%28 ve %36 sınırı nedir?",
+      "a": "Yaygın kural: konut brüt gelirin %28’i, tüm borçlar %36’sı. Bankalar farklıdır."
+    },
+    {
+      "q": "Banka bu kadar verir mi?",
+      "a": "Kesin değil. Kredi notu ve yerel kurallar da önemlidir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

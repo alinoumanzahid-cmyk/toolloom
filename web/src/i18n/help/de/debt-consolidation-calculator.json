@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie jede Schuld ein, dann Zins, Laufzeit und Gebühr des neuen Kredits.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Zeigt Ersparnis oder Mehrkosten klar.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "Drei Schulden über 12.000 auf 11 % über 36 Monate mit 3 % Gebühr sparen 2.547,21.",
+    "Im Beispiel sinkt die Monatsrate von 430,00 auf 404,65."
+  ],
+  "faq": [
+    {
+      "q": "Spart eine kleinere Rate immer Geld?",
+      "a": "Nein. Eine längere Laufzeit senkt die Rate, kann aber mehr kosten."
+    },
+    {
+      "q": "Was ist mit der Gebühr?",
+      "a": "Sie wird dem neuen Kredit zugeschlagen und mitgerechnet."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

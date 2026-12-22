@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe preço, entrada, valor final, juros, prazo e imposto.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Separa a parcela em depreciação e parte financeira.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "32.000 com 2.000 de entrada, final 18.000, 6% em 36 meses: 485,07 por mês.",
+    "40.000 com 4.000 de entrada, final 24.000, 4,8% em 36 meses: 453,33 por mês."
+  ],
+  "faq": [
+    {
+      "q": "O que é o valor final?",
+      "a": "O valor esperado ao fim do contrato, o valor residual."
+    },
+    {
+      "q": "Como tirar os juros do money factor?",
+      "a": "Multiplique o money factor por 2.400."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

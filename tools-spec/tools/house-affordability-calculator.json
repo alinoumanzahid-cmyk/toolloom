@@ -1,0 +1,49 @@
+{
+  "slug": "house-affordability-calculator",
+  "name": "House Affordability Calculator",
+  "category": "calculators",
+  "title": "House Affordability Calculator - How Much Home Can I Buy?",
+  "description": "See the home price your income supports, including loan, property tax and insurance. Free and private.",
+  "summary": "See the home price your income supports, including loan, property tax and insurance.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your income, debts, down payment and the loan details.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Uses two common debt-to-income limits.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "With 90,000 income, 400 of debts and 40,000 down at 6.5%, the price is about 307,824.",
+    "With 60,000 income, no debts and 20,000 down at 6.5%, the price is about 193,636."
+  ],
+  "faq": [
+    {
+      "q": "What are the 28% and 36% limits?",
+      "a": "A common rule: housing up to 28% of gross income, all debts up to 36%. Lenders differ."
+    },
+    {
+      "q": "Will a bank lend me this much?",
+      "a": "Not necessarily. Credit history and local rules also matter."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "mortgage-calculator",
+    "loan-emi-calculator",
+    "rent-calculator",
+    "real-estate-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

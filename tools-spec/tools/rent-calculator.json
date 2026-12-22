@@ -1,0 +1,49 @@
+{
+  "slug": "rent-calculator",
+  "name": "Rent Calculator",
+  "category": "calculators",
+  "title": "Rent Calculator - How Much Rent Can I Afford?",
+  "description": "Work out a comfortable monthly rent from your income and debts. Free and private.",
+  "summary": "Work out a comfortable monthly rent from your income and debts.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your yearly income, debt payments and the share you want to spend on rent.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Shows what is left after rent and debts.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "An income of 60,000 at 30% allows 1,500.00 of rent a month.",
+    "An income of 48,000 at 25% allows 1,000.00 of rent a month."
+  ],
+  "faq": [
+    {
+      "q": "What is the 30% rule?",
+      "a": "A guide saying rent should stay near 30% of income before tax."
+    },
+    {
+      "q": "Should I count bills?",
+      "a": "Yes. Add regular bills to the debt payments to leave room for them."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "mortgage-calculator",
+    "loan-emi-calculator",
+    "house-affordability-calculator",
+    "real-estate-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

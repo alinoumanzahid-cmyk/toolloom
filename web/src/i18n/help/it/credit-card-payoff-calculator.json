@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci saldo e tasso, poi un pagamento o un numero di mesi.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Calcola il tempo o la rata.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "5.000 al 22% pagando 150 al mese: 4 anni e 4 mesi e 2.798,09 di interessi.",
+    "Per saldare 5.000 al 22% in 24 mesi, paga 259,39 al mese."
+  ],
+  "faq": [
+    {
+      "q": "Perché ci vuole tanto?",
+      "a": "Una rata piccola va quasi tutta in interessi."
+    },
+    {
+      "q": "Include nuovi acquisti?",
+      "a": "No. Si presume che la carta non venga più usata."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

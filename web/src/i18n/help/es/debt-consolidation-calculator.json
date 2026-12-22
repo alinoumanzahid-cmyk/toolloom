@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce cada deuda y el interés, plazo y comisión del préstamo nuevo.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Muestra con claridad el ahorro o el coste extra.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Tres deudas de 12.000 a un préstamo al 11% en 36 meses con 3% de comisión ahorran 2.547,21.",
+    "En el mismo ejemplo la cuota baja de 430,00 a 404,65."
+  ],
+  "faq": [
+    {
+      "q": "¿Una cuota menor siempre ahorra?",
+      "a": "No. Un plazo más largo baja la cuota y puede costar más."
+    },
+    {
+      "q": "¿Y la comisión?",
+      "a": "Se suma al préstamo nuevo y se cuenta en su coste."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

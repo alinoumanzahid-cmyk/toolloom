@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe renda anual, dívidas e a parte destinada ao aluguel.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Mostra o que sobra após aluguel e dívidas.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Renda de 60.000 a 30% permite 1.500,00 de aluguel por mês.",
+    "Renda de 48.000 a 25% permite 1.000,00 de aluguel por mês."
+  ],
+  "faq": [
+    {
+      "q": "O que é a regra dos 30%?",
+      "a": "Um guia: aluguel até cerca de 30% da renda bruta."
+    },
+    {
+      "q": "Devo contar as contas?",
+      "a": "Sim. Some às dívidas para reservar espaço."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

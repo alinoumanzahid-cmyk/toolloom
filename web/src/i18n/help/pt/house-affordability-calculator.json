@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe renda, dívidas, entrada e dados do empréstimo.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Usa dois limites comuns de endividamento.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Com renda de 90.000, dívidas de 400 e entrada de 40.000 a 6,5%, cerca de 307.824.",
+    "Com renda de 60.000, sem dívidas e entrada de 20.000 a 6,5%, cerca de 193.636."
+  ],
+  "faq": [
+    {
+      "q": "O que são os limites de 28% e 36%?",
+      "a": "Regra comum: moradia até 28% da renda bruta e dívidas até 36%. Bancos variam."
+    },
+    {
+      "q": "O banco vai emprestar isso?",
+      "a": "Não necessariamente. Histórico de crédito e regras locais contam."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

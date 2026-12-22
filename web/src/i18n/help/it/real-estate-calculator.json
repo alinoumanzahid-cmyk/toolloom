@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci prezzo, anticipo, prestito, affitto e spese.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Riunisce le tre cifre chiave dell’affitto.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Un immobile da 250.000 affittato a 2.200 con 50.000 di anticipo rende 2.512,80 l’anno.",
+    "Lo stesso ha capitalizzazione 7,39% e rendimento sul capitale 4,49%."
+  ],
+  "faq": [
+    {
+      "q": "Cos’è il tasso di capitalizzazione?",
+      "a": "Reddito operativo netto diviso il prezzo, senza il prestito."
+    },
+    {
+      "q": "Cos’è il rendimento sul capitale?",
+      "a": "Flusso di cassa annuo diviso il denaro versato."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

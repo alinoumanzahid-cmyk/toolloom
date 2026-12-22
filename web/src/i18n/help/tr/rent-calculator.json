@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Yıllık gelir, borç ödemeleri ve kira payını girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Kira ve borçtan sonra kalanı gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "%30 ile 60.000 gelir ayda 1.500,00 kiraya izin verir.",
+    "%25 ile 48.000 gelir ayda 1.000,00 kiraya izin verir."
+  ],
+  "faq": [
+    {
+      "q": "%30 kuralı nedir?",
+      "a": "Kiranın brüt gelirin yaklaşık %30’unda kalmasını öneren bir ölçüdür."
+    },
+    {
+      "q": "Faturaları saymalı mıyım?",
+      "a": "Evet. Borç ödemelerine ekleyin."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

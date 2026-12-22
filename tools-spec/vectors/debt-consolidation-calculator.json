@@ -1,0 +1,75 @@
+{
+  "tool": "debt-consolidation-calculator",
+  "cases": [
+    {
+      "name": "payment [12360, 11, 36]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          12360,
+          11,
+          36
+        ]
+      },
+      "expected": {
+        "result": 404.65
+      }
+    },
+    {
+      "name": "payment [5150, 9, 24]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          5150,
+          9,
+          24
+        ]
+      },
+      "expected": {
+        "result": 235.28
+      }
+    },
+    {
+      "name": "payment [20600, 14, 60]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          20600,
+          14,
+          60
+        ]
+      },
+      "expected": {
+        "result": 479.33
+      }
+    },
+    {
+      "name": "payment [8000, 0, 20]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          8000,
+          0,
+          20
+        ]
+      },
+      "expected": {
+        "result": 400.0
+      }
+    },
+    {
+      "name": "payment [30900, 10.5, 48]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          30900,
+          10.5,
+          48
+        ]
+      },
+      "expected": {
+        "result": 791.14
+      }
+    }
+  ]
+}

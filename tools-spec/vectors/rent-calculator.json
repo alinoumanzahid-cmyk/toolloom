@@ -1,0 +1,75 @@
+{
+  "tool": "rent-calculator",
+  "cases": [
+    {
+      "name": "rentBudget [60000, 300, 30]",
+      "input": {
+        "fn": "rentBudget",
+        "args": [
+          60000,
+          300,
+          30
+        ]
+      },
+      "expected": {
+        "result": 1500.0
+      }
+    },
+    {
+      "name": "rentBudget [48000, 0, 25]",
+      "input": {
+        "fn": "rentBudget",
+        "args": [
+          48000,
+          0,
+          25
+        ]
+      },
+      "expected": {
+        "result": 1000.0
+      }
+    },
+    {
+      "name": "rentBudget [36000, 2500, 30]",
+      "input": {
+        "fn": "rentBudget",
+        "args": [
+          36000,
+          2500,
+          30
+        ]
+      },
+      "expected": {
+        "result": 500.0
+      }
+    },
+    {
+      "name": "rentBudget [12000, 2000, 30]",
+      "input": {
+        "fn": "rentBudget",
+        "args": [
+          12000,
+          2000,
+          30
+        ]
+      },
+      "expected": {
+        "result": 0.0
+      }
+    },
+    {
+      "name": "rentBudget [100000, 0, 35]",
+      "input": {
+        "fn": "rentBudget",
+        "args": [
+          100000,
+          0,
+          35
+        ]
+      },
+      "expected": {
+        "result": 2916.67
+      }
+    }
+  ]
+}

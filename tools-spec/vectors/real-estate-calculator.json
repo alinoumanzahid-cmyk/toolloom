@@ -1,0 +1,75 @@
+{
+  "tool": "real-estate-calculator",
+  "cases": [
+    {
+      "name": "rentalNoi [2200, 5, 550]",
+      "input": {
+        "fn": "rentalNoi",
+        "args": [
+          2200,
+          5,
+          550
+        ]
+      },
+      "expected": {
+        "result": 18480.0
+      }
+    },
+    {
+      "name": "rentalNoi [1500, 0, 300]",
+      "input": {
+        "fn": "rentalNoi",
+        "args": [
+          1500,
+          0,
+          300
+        ]
+      },
+      "expected": {
+        "result": 14400.0
+      }
+    },
+    {
+      "name": "rentalNoi [3000, 10, 900]",
+      "input": {
+        "fn": "rentalNoi",
+        "args": [
+          3000,
+          10,
+          900
+        ]
+      },
+      "expected": {
+        "result": 21600.0
+      }
+    },
+    {
+      "name": "rentalNoi [800, 8, 1000]",
+      "input": {
+        "fn": "rentalNoi",
+        "args": [
+          800,
+          8,
+          1000
+        ]
+      },
+      "expected": {
+        "result": -3168.0
+      }
+    },
+    {
+      "name": "rentalNoi [5000, 4, 1500]",
+      "input": {
+        "fn": "rentalNoi",
+        "args": [
+          5000,
+          4,
+          1500
+        ]
+      },
+      "expected": {
+        "result": 39600.0
+      }
+    }
+  ]
+}

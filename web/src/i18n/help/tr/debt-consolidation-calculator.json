@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Her borcu, sonra yeni kredinin faiz, vade ve masrafını girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Tasarrufu veya ek maliyeti net gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "12.000’lik üç borç, %11, 36 ay ve %3 masrafla 2.547,21 kazandırır.",
+    "Aynı örnekte aylık ödeme 430,00’dan 404,65’e iner."
+  ],
+  "faq": [
+    {
+      "q": "Düşük taksit hep tasarruf mu sağlar?",
+      "a": "Hayır. Uzun vade taksidi düşürür ama maliyeti artırabilir."
+    },
+    {
+      "q": "Masraf ne olur?",
+      "a": "Yeni krediye eklenir ve maliyete sayılır."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

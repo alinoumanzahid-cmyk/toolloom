@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan harga, uang muka, nilai akhir, bunga, tenor, dan pajak.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Memisahkan penyusutan dan biaya pembiayaan.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "32.000, muka 2.000, akhir 18.000, 6%, 36 bulan: 485,07 per bulan.",
+    "40.000, muka 4.000, akhir 24.000, 4,8%, 36 bulan: 453,33 per bulan."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu nilai akhir?",
+      "a": "Perkiraan nilai saat kontrak selesai."
+    },
+    {
+      "q": "Bagaimana bunga dari money factor?",
+      "a": "Kalikan money factor dengan 2.400."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

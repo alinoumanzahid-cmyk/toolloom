@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce precio, pago inicial, valor final, interés, plazo e impuesto.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Separa la cuota en depreciación y coste financiero.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "32.000 con 2.000 iniciales, valor final 18.000, 6% y 36 meses: 485,07 al mes.",
+    "40.000 con 4.000 iniciales, valor final 24.000, 4,8% y 36 meses: 453,33 al mes."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el valor final?",
+      "a": "El valor previsto al terminar el contrato, o valor residual."
+    },
+    {
+      "q": "¿Cómo obtengo el interés del factor de dinero?",
+      "a": "Multiplica el factor de dinero por 2.400."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

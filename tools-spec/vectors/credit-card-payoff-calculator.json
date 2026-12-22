@@ -1,0 +1,75 @@
+{
+  "tool": "credit-card-payoff-calculator",
+  "cases": [
+    {
+      "name": "cardMonths [5000, 22, 150]",
+      "input": {
+        "fn": "cardMonths",
+        "args": [
+          5000,
+          22,
+          150
+        ]
+      },
+      "expected": {
+        "result": 52
+      }
+    },
+    {
+      "name": "cardMonths [1000, 18, 100]",
+      "input": {
+        "fn": "cardMonths",
+        "args": [
+          1000,
+          18,
+          100
+        ]
+      },
+      "expected": {
+        "result": 11
+      }
+    },
+    {
+      "name": "cardMonths [10000, 25, 300]",
+      "input": {
+        "fn": "cardMonths",
+        "args": [
+          10000,
+          25,
+          300
+        ]
+      },
+      "expected": {
+        "result": 58
+      }
+    },
+    {
+      "name": "cardMonths [2500, 0, 100]",
+      "input": {
+        "fn": "cardMonths",
+        "args": [
+          2500,
+          0,
+          100
+        ]
+      },
+      "expected": {
+        "result": 25
+      }
+    },
+    {
+      "name": "cardMonths [750, 30, 40]",
+      "input": {
+        "fn": "cardMonths",
+        "args": [
+          750,
+          30,
+          40
+        ]
+      },
+      "expected": {
+        "result": 26
+      }
+    }
+  ]
+}

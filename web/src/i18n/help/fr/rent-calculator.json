@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez revenu annuel, dettes et part consacrée au loyer.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Montre ce qui reste après loyer et dettes.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Un revenu de 60 000 à 30 % permet 1 500,00 de loyer par mois.",
+    "Un revenu de 48 000 à 25 % permet 1 000,00 de loyer par mois."
+  ],
+  "faq": [
+    {
+      "q": "Qu’est-ce que la règle des 30 % ?",
+      "a": "Un repère : loyer proche de 30 % du revenu avant impôt."
+    },
+    {
+      "q": "Faut-il compter les factures ?",
+      "a": "Oui. Ajoutez-les aux dettes pour leur laisser de la place."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

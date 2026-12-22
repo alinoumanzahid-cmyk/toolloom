@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Preis, Anzahlung, Restwert, Zins, Laufzeit und Steuer ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Trennt Wertverlust und Finanzierungskosten.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "32.000, 2.000 Anzahlung, Restwert 18.000, 6 %, 36 Monate: 485,07 im Monat.",
+    "40.000, 4.000 Anzahlung, Restwert 24.000, 4,8 %, 36 Monate: 453,33 im Monat."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Restwert?",
+      "a": "Der erwartete Wert am Vertragsende."
+    },
+    {
+      "q": "Wie wird aus dem Money Factor ein Zins?",
+      "a": "Multiplizieren Sie den Money Factor mit 2.400."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

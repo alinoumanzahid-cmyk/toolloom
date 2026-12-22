@@ -736,6 +736,36 @@
    "name": "Anleihenrechner",
    "title": "Anleihenrechner - Kurs, Rendite und Kupons",
    "summary": "Berechnen Sie den Kurs aus der Rendite oder die Rendite aus dem Kurs."
+  },
+  "house-affordability-calculator": {
+   "name": "Budgetrechner für den Hauskauf",
+   "title": "Hauskauf-Rechner - Wie viel Haus kann ich mir leisten?",
+   "summary": "Sehen Sie, welchen Kaufpreis Ihr Einkommen trägt, mit Kredit, Steuer und Versicherung."
+  },
+  "rent-calculator": {
+   "name": "Mietrechner",
+   "title": "Mietrechner - Wie viel Miete kann ich mir leisten?",
+   "summary": "Ermitteln Sie eine tragbare Miete aus Einkommen und Schulden."
+  },
+  "real-estate-calculator": {
+   "name": "Immobilienrechner",
+   "title": "Immobilienrechner - Cashflow und Kapitalisierungsrate",
+   "summary": "Prüfen Sie eine Mietimmobilie: Cashflow, Kapitalisierungsrate und Rendite."
+  },
+  "lease-calculator": {
+   "name": "Leasingrechner",
+   "title": "Leasingrechner - Monatsrate für Auto oder Gerät",
+   "summary": "Schätzen Sie die Rate aus Preis, Restwert, Zins und Laufzeit."
+  },
+  "credit-card-payoff-calculator": {
+   "name": "Kreditkarten-Tilgungsrechner",
+   "title": "Kreditkartenrechner - Dauer und Zinsen der Tilgung",
+   "summary": "Sehen Sie, wie lange die Tilgung dauert oder welche Rate Sie brauchen."
+  },
+  "debt-consolidation-calculator": {
+   "name": "Umschuldungsrechner",
+   "title": "Umschuldungsrechner - Ist ein Kredit günstiger?",
+   "summary": "Vergleichen Sie Ihre Schulden mit einem neuen Kredit samt Gebühr."
   }
  }
 }
