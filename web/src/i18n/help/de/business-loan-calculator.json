@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Betrag, Anfangsgebühren, Zins und Laufzeit ein.",
+    "Lesen Sie Monatsrate, Zinsen und Gesamtzahlung ab.",
+    "Öffnen Sie den Plan und sehen Sie, wie die Restschuld sinkt."
+  ],
+  "benefits": [
+    "Fasst Gebühren und Zinsen zu den echten Kosten zusammen.",
+    "Zeigt den Tilgungsplan nach Jahren und Monaten.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht."
+  ],
+  "examples": [
+    "50.000 zu 9 % über 5 Jahre mit 1.000 Gebühren sind 1.037,92 im Monat, effektiv etwa 9,87 %.",
+    "50,000 zu 9 % über 3 Jahre sind 1,589.99 im Monat und 7,239.54 Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Welche Gebühren gebe ich ein?",
+      "a": "Einmalige Kosten zu Beginn, etwa für Bearbeitung oder Bürgschaft."
+    },
+    {
+      "q": "Sind Schlussraten berücksichtigt?",
+      "a": "Nein. Es werden gleiche Raten bis zur vollen Tilgung angenommen."
+    },
+    {
+      "q": "Sind diese Zahlen exakt?",
+      "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
+    }
+  ]
+}

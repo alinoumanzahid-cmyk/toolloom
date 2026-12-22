@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce importe, comisiones iniciales, interés y plazo.",
+    "Consulta la cuota mensual, los intereses y el total pagado.",
+    "Abre el calendario para ver cómo baja el saldo."
+  ],
+  "benefits": [
+    "Junta comisiones e intereses para ver el coste real del crédito.",
+    "Muestra el calendario por años y por meses.",
+    "Privado: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "50.000 al 9% a 5 años con 1.000 de comisiones son 1.037,92 al mes, una TAE de cerca del 9,87%.",
+    "50,000 al 9% a 3 años son 1,589.99 al mes, con 7,239.54 de intereses."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué comisiones debo incluir?",
+      "a": "Suma los cargos únicos del principio, como apertura, tramitación o garantía."
+    },
+    {
+      "q": "¿Incluye pagos globales al final?",
+      "a": "No. Supone cuotas iguales que liquidan todo el préstamo."
+    },
+    {
+      "q": "¿Son exactas estas cifras?",
+      "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
+    }
+  ]
+}

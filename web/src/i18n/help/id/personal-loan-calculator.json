@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah, biaya provisi, bunga, dan tenor.",
+    "Lihat cicilan bulanan, total bunga, dan total pembayaran.",
+    "Buka jadwal untuk melihat sisa pinjaman turun."
+  ],
+  "benefits": [
+    "Menampilkan bunga efektif untuk membandingkan penawaran.",
+    "Menampilkan jadwal per tahun dan per bulan.",
+    "Privat: yang Anda ketik tidak keluar dari browser."
+  ],
+  "examples": [
+    "10.000 bunga 11% 3 tahun, provisi 3%: 327,39 per bulan, efektif sekitar 13,12%.",
+    "10,000 bunga 11% selama 5 tahun: 217.42 per bulan, total bunga 3,045.50."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu biaya provisi?",
+      "a": "Biaya sekali yang sering dipotong sebelum dana cair."
+    },
+    {
+      "q": "Mengapa bunga efektif lebih tinggi?",
+      "a": "Bunga dihitung dari seluruh pinjaman, tetapi Anda menerima lebih sedikit."
+    },
+    {
+      "q": "Apakah angkanya pasti?",
+      "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
+    }
+  ]
+}

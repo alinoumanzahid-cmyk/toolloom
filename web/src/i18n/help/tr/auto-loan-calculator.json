@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Fiyat, peşinat, takas, vergi, masraf, faiz ve vadeyi girin.",
+    "Aylık taksiti, toplam faizi ve toplam ödemeyi okuyun.",
+    "Borcun nasıl azaldığını görmek için planı açın."
+  ],
+  "benefits": [
+    "Takas ve vergiyi katarak gerçekçi bir kredi tutarı verir.",
+    "Yıllık ve aylık ödeme planı gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "30.000’lik araç, 3.000 peşinat, %7 vergi, 500 masraf, %7 faiz, 5 yıl: ayda 586,12.",
+    "32,600, %7 faiz, 5 yıl: ayda 645.52, toplam faiz 6,131.16."
+  ],
+  "faq": [
+    {
+      "q": "Vergi nasıl hesaplanır?",
+      "a": "Fiyattan takas düşülerek. Bazı yerlerde tam fiyattan alınır; yerel kurala bakın."
+    },
+    {
+      "q": "Yüksek peşinat işe yarar mı?",
+      "a": "Evet. Daha az borçlanırsınız; taksit ve faiz düşer."
+    },
+    {
+      "q": "Rakamlar kesin mi?",
+      "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
+    }
+  ]
+}

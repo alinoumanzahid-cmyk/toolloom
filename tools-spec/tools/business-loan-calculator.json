@@ -1,0 +1,49 @@
+{
+  "slug": "business-loan-calculator",
+  "name": "Business Loan Calculator",
+  "category": "calculators",
+  "title": "Business Loan Calculator - Payment, Total Cost and APR",
+  "description": "Estimate the monthly payment and the full cost of a business loan, including fees. Free and private.",
+  "summary": "Estimate the monthly payment and the full cost of a business loan, including fees.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the loan amount, up-front fees, interest rate and term.",
+    "Read the monthly payment, total interest and total repaid.",
+    "Open the schedule to see how the balance falls over time."
+  ],
+  "benefits": [
+    "Puts fees and interest together so you see the real cost of borrowing.",
+    "Shows a year-by-year and month-by-month schedule.",
+    "Private: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "50,000 at 9% over 5 years with 1,000 fees is 1,037.92 a month, an APR of about 9.87%.",
+    "50,000 at 9% over 3 years is 1,589.99 a month, with 7,239.54 of interest."
+  ],
+  "faq": [
+    {
+      "q": "Which fees should I enter?",
+      "a": "Add one-time charges taken at the start, such as origination, processing or guarantee fees."
+    },
+    {
+      "q": "Does it cover balloon payments?",
+      "a": "No. It assumes equal monthly payments that clear the whole loan."
+    },
+    {
+      "q": "Are these figures exact?",
+      "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+    }
+  ],
+  "related": [
+    "loan-emi-calculator",
+    "auto-loan-calculator",
+    "payment-calculator",
+    "amortization-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

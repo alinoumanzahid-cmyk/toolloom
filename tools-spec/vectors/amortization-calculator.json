@@ -1,0 +1,75 @@
+{
+  "tool": "amortization-calculator",
+  "cases": [
+    {
+      "name": "200000 at 6.5% over 360 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          200000,
+          6.5,
+          360
+        ]
+      },
+      "expected": {
+        "result": 1264.14
+      }
+    },
+    {
+      "name": "150000 at 6% over 180 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          150000,
+          6,
+          180
+        ]
+      },
+      "expected": {
+        "result": 1265.79
+      }
+    },
+    {
+      "name": "300000 at 7% over 360 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          300000,
+          7,
+          360
+        ]
+      },
+      "expected": {
+        "result": 1995.91
+      }
+    },
+    {
+      "name": "80000 at 4% over 120 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          80000,
+          4,
+          120
+        ]
+      },
+      "expected": {
+        "result": 809.96
+      }
+    },
+    {
+      "name": "250000 at 5.5% over 240 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          250000,
+          5.5,
+          240
+        ]
+      },
+      "expected": {
+        "result": 1719.72
+      }
+    }
+  ]
+}

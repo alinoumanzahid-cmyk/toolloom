@@ -676,6 +676,36 @@
    "name": "Dosya Boyutu Hesaplayıcı",
    "title": "Dosya Boyutu Hesaplama - Video, Ses, Fotoğraf ve Yükleme Süresi",
    "summary": "Bir videonun, şarkının veya resmin ne kadar yer tutacağını hesaplayın, dosyalarınızı toplayın ve gönderme süresini görün."
+  },
+  "auto-loan-calculator": {
+   "name": "Taşıt Kredisi Hesaplama",
+   "title": "Taşıt Kredisi Hesaplama - Vergi ve Takas Dahil Taksit",
+   "summary": "Peşinat, takas, vergi ve masraflarla aylık araç taksitini hesaplayın."
+  },
+  "payment-calculator": {
+   "name": "Taksit Hesaplama",
+   "title": "Taksit Hesaplama - Aylık Ödeme veya Ödeme Süresi",
+   "summary": "Kredinin taksitini ya da seçtiğiniz taksitle ne kadar sürede biteceğini bulun."
+  },
+  "amortization-calculator": {
+   "name": "Amortisman Hesaplayıcı",
+   "title": "Amortisman Hesaplayıcı - Ek Ödemeli Ödeme Planı",
+   "summary": "Her taksitin faiz ve anapara payını ve ek ödemenin kazancını görün."
+  },
+  "personal-loan-calculator": {
+   "name": "İhtiyaç Kredisi Hesaplama",
+   "title": "İhtiyaç Kredisi Hesaplama - Taksit, Ücret ve Maliyet",
+   "summary": "Taksiti, tahsis ücretinden sonra elinize geçen parayı ve maliyet oranını görün."
+  },
+  "business-loan-calculator": {
+   "name": "Ticari Kredi Hesaplama",
+   "title": "Ticari Kredi Hesaplama - Taksit, Toplam Maliyet ve Oran",
+   "summary": "İşletme kredisinin taksitini ve masraflar dahil toplam maliyetini tahmin edin."
+  },
+  "student-loan-calculator": {
+   "name": "Öğrenim Kredisi Hesaplama",
+   "title": "Öğrenim Kredisi Hesaplama - Süre ve Ek Ödeme",
+   "summary": "Geri ödemeyi planlayın; ek ödemenin süreyi ve faizi nasıl azalttığını görün."
   }
  }
 }

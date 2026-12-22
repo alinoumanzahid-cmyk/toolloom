@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci importo, tasso, durata e l’eventuale versamento extra.",
+    "Leggi la rata, gli interessi e il totale rimborsato.",
+    "Apri il piano per vedere il debito diminuire."
+  ],
+  "benefits": [
+    "Mostra tempo e interessi risparmiati con gli extra.",
+    "Mostra il piano per anno e per mese.",
+    "Privato: ciò che scrivi non lascia il browser."
+  ],
+  "examples": [
+    "200.000 al 6,5% in 30 anni sono 1.264,14 al mese e 255.085,82 di interessi.",
+    "150,000 al 6% in 15 anni sono 1,265.79 al mese, con 77,840.88 di interessi."
+  ],
+  "faq": [
+    {
+      "q": "Che cos’è l’ammortamento?",
+      "a": "Rimborsare a rate uguali, con interessi in calo e capitale in crescita."
+    },
+    {
+      "q": "Perché all’inizio gli interessi sono alti?",
+      "a": "Si calcolano sul debito, che all’inizio è più grande."
+    },
+    {
+      "q": "Le cifre sono esatte?",
+      "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
+    }
+  ]
+}

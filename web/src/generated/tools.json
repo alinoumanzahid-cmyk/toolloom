@@ -239,6 +239,104 @@
     ]
   },
   {
+    "slug": "amortization-calculator",
+    "name": "Amortization Calculator",
+    "category": "calculators",
+    "title": "Amortization Calculator - Schedule with Extra Payments",
+    "description": "See how each payment splits into interest and principal, and what extra payments save. Free and private.",
+    "summary": "See how each payment splits into interest and principal, and what extra payments save.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the loan amount, rate, term and any extra monthly payment.",
+      "Read the monthly payment, total interest and total repaid.",
+      "Open the schedule to see how the balance falls over time."
+    ],
+    "benefits": [
+      "Shows how much time and interest extra payments save.",
+      "Shows a year-by-year and month-by-month schedule.",
+      "Private: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "200,000 at 6.5% over 30 years is 1,264.14 a month and 255,085.82 of interest.",
+      "150,000 at 6% over 15 years is 1,265.79 a month, with 77,840.88 of interest."
+    ],
+    "faq": [
+      {
+        "q": "What is amortization?",
+        "a": "It is paying a loan off in equal instalments, where the interest share falls and the principal share grows."
+      },
+      {
+        "q": "Why is early interest so high?",
+        "a": "Interest is charged on the balance, which is largest at the start."
+      },
+      {
+        "q": "Are these figures exact?",
+        "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+      }
+    ],
+    "related": [
+      "loan-emi-calculator",
+      "auto-loan-calculator",
+      "payment-calculator",
+      "personal-loan-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "auto-loan-calculator",
+    "name": "Auto Loan Calculator",
+    "category": "calculators",
+    "title": "Auto Loan Calculator - Car Payment with Tax and Trade-In",
+    "description": "Work out your monthly car payment with down payment, trade-in, sales tax and fees. Free and private.",
+    "summary": "Work out your monthly car payment with down payment, trade-in, sales tax and fees.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the car price, down payment, trade-in, sales tax, fees, rate and term.",
+      "Read the monthly payment, total interest and total repaid.",
+      "Open the schedule to see how the balance falls over time."
+    ],
+    "benefits": [
+      "Includes trade-in and sales tax, so the amount financed is realistic.",
+      "Shows a year-by-year and month-by-month schedule.",
+      "Private: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "A 30,000 car with 3,000 down, 7% tax and 500 fees at 7% over 5 years costs 586.12 a month.",
+      "32,600 at 7% over 5 years is 645.52 a month, with 6,131.16 of interest."
+    ],
+    "faq": [
+      {
+        "q": "How is the sales tax worked out?",
+        "a": "Tax is charged on the price minus the trade-in. Some places tax the full price, so check your local rule."
+      },
+      {
+        "q": "Does a bigger down payment help?",
+        "a": "Yes. You borrow less, so both the monthly payment and the total interest go down."
+      },
+      {
+        "q": "Are these figures exact?",
+        "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+      }
+    ],
+    "related": [
+      "loan-emi-calculator",
+      "payment-calculator",
+      "amortization-calculator",
+      "personal-loan-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "average-calculator",
     "name": "Average Calculator",
     "category": "calculators",
@@ -693,6 +791,55 @@
       "roas-break-even-calculator",
       "profit-margin-calculator",
       "roi-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "business-loan-calculator",
+    "name": "Business Loan Calculator",
+    "category": "calculators",
+    "title": "Business Loan Calculator - Payment, Total Cost and APR",
+    "description": "Estimate the monthly payment and the full cost of a business loan, including fees. Free and private.",
+    "summary": "Estimate the monthly payment and the full cost of a business loan, including fees.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the loan amount, up-front fees, interest rate and term.",
+      "Read the monthly payment, total interest and total repaid.",
+      "Open the schedule to see how the balance falls over time."
+    ],
+    "benefits": [
+      "Puts fees and interest together so you see the real cost of borrowing.",
+      "Shows a year-by-year and month-by-month schedule.",
+      "Private: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "50,000 at 9% over 5 years with 1,000 fees is 1,037.92 a month, an APR of about 9.87%.",
+      "50,000 at 9% over 3 years is 1,589.99 a month, with 7,239.54 of interest."
+    ],
+    "faq": [
+      {
+        "q": "Which fees should I enter?",
+        "a": "Add one-time charges taken at the start, such as origination, processing or guarantee fees."
+      },
+      {
+        "q": "Does it cover balloon payments?",
+        "a": "No. It assumes equal monthly payments that clear the whole loan."
+      },
+      {
+        "q": "Are these figures exact?",
+        "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+      }
+    ],
+    "related": [
+      "loan-emi-calculator",
+      "auto-loan-calculator",
+      "payment-calculator",
+      "amortization-calculator"
     ],
     "platforms": [
       "web",
@@ -4600,6 +4747,55 @@
     ]
   },
   {
+    "slug": "payment-calculator",
+    "name": "Payment Calculator",
+    "category": "calculators",
+    "title": "Payment Calculator - Monthly Payment or Pay-Off Time",
+    "description": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it. Free and private.",
+    "summary": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Choose what to find, then enter the amount, rate and either the term or your payment.",
+      "Read the monthly payment, total interest and total repaid.",
+      "Open the schedule to see how the balance falls over time."
+    ],
+    "benefits": [
+      "Answers both questions: what you will pay, and how long it will take.",
+      "Shows a year-by-year and month-by-month schedule.",
+      "Private: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "20,000 at 8% over 5 years is 405.53 a month; paying 400 takes 5 years 2 months.",
+      "20,000 at 8% over 3 years is 626.73 a month, with 2,562.15 of interest."
+    ],
+    "faq": [
+      {
+        "q": "Why can a payment be too low?",
+        "a": "If it is no more than one month's interest, the balance never goes down."
+      },
+      {
+        "q": "Which is cheaper, a short or a long term?",
+        "a": "A short term has higher monthly payments but costs less interest in total."
+      },
+      {
+        "q": "Are these figures exact?",
+        "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+      }
+    ],
+    "related": [
+      "loan-emi-calculator",
+      "auto-loan-calculator",
+      "amortization-calculator",
+      "personal-loan-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "pdf-compressor",
     "name": "PDF Compressor",
     "category": "pdf",
@@ -5269,6 +5465,55 @@
       }
     ],
     "related": [],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "personal-loan-calculator",
+    "name": "Personal Loan Calculator",
+    "category": "calculators",
+    "title": "Personal Loan Calculator - Payment, Fees and True APR",
+    "description": "See the monthly payment, the cash you receive after the origination fee, and the APR. Free and private.",
+    "summary": "See the monthly payment, the cash you receive after the origination fee, and the APR.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the amount, origination fee, interest rate and term.",
+      "Read the monthly payment, total interest and total repaid.",
+      "Open the schedule to see how the balance falls over time."
+    ],
+    "benefits": [
+      "Shows the APR, so you can compare offers with different fees.",
+      "Shows a year-by-year and month-by-month schedule.",
+      "Private: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "10,000 at 11% over 3 years with a 3% fee is 327.39 a month, an APR of about 13.12%.",
+      "10,000 at 11% over 5 years is 217.42 a month, with 3,045.50 of interest."
+    ],
+    "faq": [
+      {
+        "q": "What is an origination fee?",
+        "a": "A one-time charge many lenders take out of the loan before paying it to you."
+      },
+      {
+        "q": "Why is the APR higher than the interest rate?",
+        "a": "You pay interest on the full loan but receive less, because the fee is taken out."
+      },
+      {
+        "q": "Are these figures exact?",
+        "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+      }
+    ],
+    "related": [
+      "loan-emi-calculator",
+      "auto-loan-calculator",
+      "payment-calculator",
+      "amortization-calculator"
+    ],
     "platforms": [
       "web",
       "android",
@@ -6427,6 +6672,55 @@
     "related": [
       "file-size-calculator",
       "unit-converter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "student-loan-calculator",
+    "name": "Student Loan Calculator",
+    "category": "calculators",
+    "title": "Student Loan Calculator - Payoff Time and Extra Payments",
+    "description": "Plan student loan repayment and see how extra payments shorten it and save interest. Free and private.",
+    "summary": "Plan student loan repayment and see how extra payments shorten it and save interest.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your balance, interest rate, years left and any extra payment.",
+      "Read the monthly payment, total interest and total repaid.",
+      "Open the schedule to see how the balance falls over time."
+    ],
+    "benefits": [
+      "Shows the new pay-off date span and the interest you save by paying extra.",
+      "Shows a year-by-year and month-by-month schedule.",
+      "Private: nothing you type leaves your browser."
+    ],
+    "examples": [
+      "30,000 at 6% over 10 years is 333.06 a month; 50 extra clears it 1 year 8 months early.",
+      "30,000 at 6% over 20 years is 214.93 a month, with 21,582.74 of interest."
+    ],
+    "faq": [
+      {
+        "q": "Does it include income-driven plans?",
+        "a": "No. It covers fixed monthly repayment. Income-driven plans follow government rules that change."
+      },
+      {
+        "q": "What if I have several loans?",
+        "a": "Calculate each one separately, or enter the total with the average rate for a rough figure."
+      },
+      {
+        "q": "Are these figures exact?",
+        "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+      }
+    ],
+    "related": [
+      "loan-emi-calculator",
+      "auto-loan-calculator",
+      "payment-calculator",
+      "amortization-calculator"
     ],
     "platforms": [
       "web",

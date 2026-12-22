@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutar, tahsis ücreti, faiz ve vadeyi girin.",
+    "Aylık taksiti, toplam faizi ve toplam ödemeyi okuyun.",
+    "Borcun nasıl azaldığını görmek için planı açın."
+  ],
+  "benefits": [
+    "Farklı ücretli teklifleri karşılaştırmak için maliyet oranını verir.",
+    "Yıllık ve aylık ödeme planı gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "10.000, %11, 3 yıl, %3 ücret: ayda 327,39, maliyet oranı yaklaşık %13,12.",
+    "10,000, %11 faiz, 5 yıl: ayda 217.42, toplam faiz 3,045.50."
+  ],
+  "faq": [
+    {
+      "q": "Tahsis ücreti nedir?",
+      "a": "Kredi verilmeden önce kesilen bir defalık ücrettir."
+    },
+    {
+      "q": "Maliyet oranı neden faizden yüksek?",
+      "a": "Tüm tutara faiz ödersiniz ama daha az para alırsınız."
+    },
+    {
+      "q": "Rakamlar kesin mi?",
+      "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan harga, uang muka, tukar tambah, pajak, biaya, bunga, dan tenor.",
+    "Lihat cicilan bulanan, total bunga, dan total pembayaran.",
+    "Buka jadwal untuk melihat sisa pinjaman turun."
+  ],
+  "benefits": [
+    "Memperhitungkan tukar tambah dan pajak agar realistis.",
+    "Menampilkan jadwal per tahun dan per bulan.",
+    "Privat: yang Anda ketik tidak keluar dari browser."
+  ],
+  "examples": [
+    "Mobil 30.000, uang muka 3.000, pajak 7%, biaya 500, bunga 7% 5 tahun: 586,12 per bulan.",
+    "32,600 bunga 7% selama 5 tahun: 645.52 per bulan, total bunga 6,131.16."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana pajak dihitung?",
+      "a": "Dari harga dikurangi tukar tambah. Di sebagian tempat dari harga penuh; cek aturan setempat."
+    },
+    {
+      "q": "Apakah uang muka besar membantu?",
+      "a": "Ya. Pinjaman lebih kecil, cicilan dan bunga turun."
+    },
+    {
+      "q": "Apakah angkanya pasti?",
+      "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
+    }
+  ]
+}

@@ -676,6 +676,36 @@
       "name": "Calculateur de taille de fichier",
       "title": "Calculateur de taille de fichier - Vidéo, audio et photo",
       "summary": "Estimez la taille d’une vidéo, d’un morceau ou d’une image, additionnez vos fichiers et voyez combien de temps prend leur envoi."
+    },
+    "auto-loan-calculator": {
+      "name": "Calculateur de prêt auto",
+      "title": "Calculateur de prêt auto - Mensualité avec taxe et reprise",
+      "summary": "Calculez la mensualité de votre voiture avec apport, reprise, taxe et frais."
+    },
+    "payment-calculator": {
+      "name": "Calculateur de mensualités",
+      "title": "Calculateur de mensualités - Montant ou durée de remboursement",
+      "summary": "Trouvez la mensualité d’un prêt, ou en combien de temps un montant choisi le rembourse."
+    },
+    "amortization-calculator": {
+      "name": "Calculateur d’amortissement",
+      "title": "Calculateur d’amortissement - Tableau avec versements en plus",
+      "summary": "Voyez la part d’intérêts et de capital de chaque mensualité et le gain des versements en plus."
+    },
+    "personal-loan-calculator": {
+      "name": "Calculateur de prêt personnel",
+      "title": "Calculateur de prêt personnel - Mensualité, frais et TAEG",
+      "summary": "Voyez la mensualité, la somme reçue après les frais de dossier et le TAEG."
+    },
+    "business-loan-calculator": {
+      "name": "Calculateur de prêt professionnel",
+      "title": "Calculateur de prêt professionnel - Mensualité, coût et TAEG",
+      "summary": "Estimez la mensualité et le coût complet d’un prêt d’entreprise, frais compris."
+    },
+    "student-loan-calculator": {
+      "name": "Calculateur de prêt étudiant",
+      "title": "Calculateur de prêt étudiant - Durée et versements en plus",
+      "summary": "Planifiez le remboursement et voyez comment payer plus raccourcit le prêt et économise des intérêts."
     }
   }
 }

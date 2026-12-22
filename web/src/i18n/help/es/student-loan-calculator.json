@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce saldo, interés, años restantes y el pago extra.",
+    "Consulta la cuota mensual, los intereses y el total pagado.",
+    "Abre el calendario para ver cómo baja el saldo."
+  ],
+  "benefits": [
+    "Muestra el nuevo plazo y el interés que ahorras pagando de más.",
+    "Muestra el calendario por años y por meses.",
+    "Privado: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "30.000 al 6% a 10 años son 333,06 al mes; con 50 extra terminas 1 año y 8 meses antes.",
+    "30,000 al 6% a 20 años son 214.93 al mes, con 21,582.74 de intereses."
+  ],
+  "faq": [
+    {
+      "q": "¿Incluye planes según ingresos?",
+      "a": "No. Cubre cuotas mensuales fijas. Los planes según ingresos siguen normas oficiales que cambian."
+    },
+    {
+      "q": "¿Y si tengo varios préstamos?",
+      "a": "Calcula cada uno, o introduce el total con el interés medio para una cifra aproximada."
+    },
+    {
+      "q": "¿Son exactas estas cifras?",
+      "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Hesabı seçin; tutar, faiz ve vadeyi ya da taksiti girin.",
+    "Aylık taksiti, toplam faizi ve toplam ödemeyi okuyun.",
+    "Borcun nasıl azaldığını görmek için planı açın."
+  ],
+  "benefits": [
+    "İki soruyu da yanıtlar: ne kadar ve ne kadar süre.",
+    "Yıllık ve aylık ödeme planı gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "20.000, %8, 5 yıl: ayda 405,53; 400 ödenirse 5 yıl 2 ay sürer.",
+    "20,000, %8 faiz, 3 yıl: ayda 626.73, toplam faiz 2,562.15."
+  ],
+  "faq": [
+    {
+      "q": "Taksit neden çok düşük olabilir?",
+      "a": "Bir aylık faizi geçmezse borç hiç azalmaz."
+    },
+    {
+      "q": "Kısa vade mi uzun vade mi ucuz?",
+      "a": "Kısa vadede taksit yüksek, toplam faiz düşüktür."
+    },
+    {
+      "q": "Rakamlar kesin mi?",
+      "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
+    }
+  ]
+}

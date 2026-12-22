@@ -676,6 +676,36 @@
    "name": "Calculadora de tamanho de arquivo",
    "title": "Calculadora de tamanho de arquivo - Vídeo, áudio e fotos",
    "summary": "Descubra o tamanho de um vídeo, música ou imagem, some o tamanho dos seus arquivos e veja quanto tempo leva para enviá-los."
+  },
+  "auto-loan-calculator": {
+   "name": "Calculadora de financiamento de carro",
+   "title": "Calculadora de financiamento de carro - Parcela com troca",
+   "summary": "Calcule a parcela do carro com entrada, troca, imposto e taxas."
+  },
+  "payment-calculator": {
+   "name": "Calculadora de parcelas",
+   "title": "Calculadora de parcelas - Valor mensal ou tempo para quitar",
+   "summary": "Descubra a parcela de um empréstimo ou em quanto tempo uma parcela escolhida o quita."
+  },
+  "amortization-calculator": {
+   "name": "Calculadora de amortização",
+   "title": "Calculadora de amortização - Tabela com pagamentos extras",
+   "summary": "Veja quanto de cada parcela é juros e amortização, e o que os extras economizam."
+  },
+  "personal-loan-calculator": {
+   "name": "Calculadora de empréstimo pessoal",
+   "title": "Calculadora de empréstimo pessoal - Parcela, taxa e CET",
+   "summary": "Veja a parcela, o dinheiro que recebe após a taxa de abertura e o CET."
+  },
+  "business-loan-calculator": {
+   "name": "Calculadora de empréstimo empresarial",
+   "title": "Calculadora de empréstimo empresarial - Parcela, custo e CET",
+   "summary": "Estime a parcela e o custo total de um empréstimo para sua empresa, com taxas."
+  },
+  "student-loan-calculator": {
+   "name": "Calculadora de empréstimo estudantil",
+   "title": "Calculadora de empréstimo estudantil - Prazo e extras",
+   "summary": "Planeje o pagamento e veja como valores extras encurtam o prazo e economizam juros."
   }
  }
 }

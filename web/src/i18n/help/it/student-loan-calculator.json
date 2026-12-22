@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci debito, tasso, anni rimasti ed extra mensile.",
+    "Leggi la rata, gli interessi e il totale rimborsato.",
+    "Apri il piano per vedere il debito diminuire."
+  ],
+  "benefits": [
+    "Mostra la nuova durata e gli interessi risparmiati.",
+    "Mostra il piano per anno e per mese.",
+    "Privato: ciò che scrivi non lascia il browser."
+  ],
+  "examples": [
+    "30.000 al 6% in 10 anni sono 333,06 al mese; con 50 extra finisci 1 anno e 8 mesi prima.",
+    "30,000 al 6% in 20 anni sono 214.93 al mese, con 21,582.74 di interessi."
+  ],
+  "faq": [
+    {
+      "q": "Include piani in base al reddito?",
+      "a": "No. Calcola rate fisse. Quei piani seguono regole ufficiali variabili."
+    },
+    {
+      "q": "E con più prestiti?",
+      "a": "Calcolali uno a uno, o inserisci il totale con il tasso medio."
+    },
+    {
+      "q": "Le cifre sono esatte?",
+      "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
+    }
+  ]
+}

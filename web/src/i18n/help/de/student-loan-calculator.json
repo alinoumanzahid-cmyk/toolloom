@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Restschuld, Zins, restliche Jahre und Sondertilgung ein.",
+    "Lesen Sie Monatsrate, Zinsen und Gesamtzahlung ab.",
+    "Öffnen Sie den Plan und sehen Sie, wie die Restschuld sinkt."
+  ],
+  "benefits": [
+    "Zeigt die neue Dauer und die gesparten Zinsen.",
+    "Zeigt den Tilgungsplan nach Jahren und Monaten.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht."
+  ],
+  "examples": [
+    "30.000 zu 6 % über 10 Jahre sind 333,06 im Monat; 50 extra tilgen 1 Jahr 8 Monate früher.",
+    "30,000 zu 6 % über 20 Jahre sind 214.93 im Monat und 21,582.74 Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Sind einkommensabhängige Pläne enthalten?",
+      "a": "Nein. Berechnet werden feste Raten. Solche Pläne folgen wechselnden Vorschriften."
+    },
+    {
+      "q": "Und bei mehreren Krediten?",
+      "a": "Jeden einzeln berechnen oder Summe und Durchschnittszins als Näherung eingeben."
+    },
+    {
+      "q": "Sind diese Zahlen exakt?",
+      "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
+    }
+  ]
+}

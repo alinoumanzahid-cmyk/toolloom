@@ -1,0 +1,49 @@
+{
+  "slug": "amortization-calculator",
+  "name": "Amortization Calculator",
+  "category": "calculators",
+  "title": "Amortization Calculator - Schedule with Extra Payments",
+  "description": "See how each payment splits into interest and principal, and what extra payments save. Free and private.",
+  "summary": "See how each payment splits into interest and principal, and what extra payments save.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the loan amount, rate, term and any extra monthly payment.",
+    "Read the monthly payment, total interest and total repaid.",
+    "Open the schedule to see how the balance falls over time."
+  ],
+  "benefits": [
+    "Shows how much time and interest extra payments save.",
+    "Shows a year-by-year and month-by-month schedule.",
+    "Private: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "200,000 at 6.5% over 30 years is 1,264.14 a month and 255,085.82 of interest.",
+    "150,000 at 6% over 15 years is 1,265.79 a month, with 77,840.88 of interest."
+  ],
+  "faq": [
+    {
+      "q": "What is amortization?",
+      "a": "It is paying a loan off in equal instalments, where the interest share falls and the principal share grows."
+    },
+    {
+      "q": "Why is early interest so high?",
+      "a": "Interest is charged on the balance, which is largest at the start."
+    },
+    {
+      "q": "Are these figures exact?",
+      "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+    }
+  ],
+  "related": [
+    "loan-emi-calculator",
+    "auto-loan-calculator",
+    "payment-calculator",
+    "personal-loan-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "payment-calculator",
+  "name": "Payment Calculator",
+  "category": "calculators",
+  "title": "Payment Calculator - Monthly Payment or Pay-Off Time",
+  "description": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it. Free and private.",
+  "summary": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Choose what to find, then enter the amount, rate and either the term or your payment.",
+    "Read the monthly payment, total interest and total repaid.",
+    "Open the schedule to see how the balance falls over time."
+  ],
+  "benefits": [
+    "Answers both questions: what you will pay, and how long it will take.",
+    "Shows a year-by-year and month-by-month schedule.",
+    "Private: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "20,000 at 8% over 5 years is 405.53 a month; paying 400 takes 5 years 2 months.",
+    "20,000 at 8% over 3 years is 626.73 a month, with 2,562.15 of interest."
+  ],
+  "faq": [
+    {
+      "q": "Why can a payment be too low?",
+      "a": "If it is no more than one month's interest, the balance never goes down."
+    },
+    {
+      "q": "Which is cheaper, a short or a long term?",
+      "a": "A short term has higher monthly payments but costs less interest in total."
+    },
+    {
+      "q": "Are these figures exact?",
+      "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+    }
+  ],
+  "related": [
+    "loan-emi-calculator",
+    "auto-loan-calculator",
+    "amortization-calculator",
+    "personal-loan-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

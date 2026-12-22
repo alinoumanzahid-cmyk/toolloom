@@ -676,6 +676,36 @@
    "name": "文件大小计算器",
    "title": "文件大小计算器 - 视频、音频、照片与上传时间",
    "summary": "计算视频、歌曲或图片有多大，累加文件总大小，查看发送需要多长时间。"
+  },
+  "auto-loan-calculator": {
+   "name": "车贷计算器",
+   "title": "车贷计算器 - 含税费和置换的月供",
+   "summary": "计算包含首付、置换、税费的汽车月供。"
+  },
+  "payment-calculator": {
+   "name": "月供计算器",
+   "title": "月供计算器 - 月供金额或还清时间",
+   "summary": "计算贷款月供，或按你选定的金额多久还清。"
+  },
+  "amortization-calculator": {
+   "name": "分期摊还计算器",
+   "title": "分期摊还计算器 - 含提前还款的还款表",
+   "summary": "查看每期利息与本金占比，以及额外还款能省多少。"
+  },
+  "personal-loan-calculator": {
+   "name": "个人贷款计算器",
+   "title": "个人贷款计算器 - 月供、手续费与实际年利率",
+   "summary": "查看月供、扣除手续费后的到手金额和实际年利率。"
+  },
+  "business-loan-calculator": {
+   "name": "企业贷款计算器",
+   "title": "企业贷款计算器 - 月供、总成本与实际年利率",
+   "summary": "估算含费用的经营贷款月供和总成本。"
+  },
+  "student-loan-calculator": {
+   "name": "助学贷款计算器",
+   "title": "助学贷款计算器 - 还清时间与提前还款",
+   "summary": "规划还款，查看额外还款如何缩短期限并节省利息。"
   }
  }
 }

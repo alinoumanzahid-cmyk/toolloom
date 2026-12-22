@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez montant, frais de dossier, taux et durée.",
+    "Lisez la mensualité, les intérêts et le total remboursé.",
+    "Ouvrez l’échéancier pour voir le solde diminuer."
+  ],
+  "benefits": [
+    "Affiche le TAEG pour comparer des offres aux frais différents.",
+    "Affiche l’échéancier par année et par mois.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur."
+  ],
+  "examples": [
+    "10 000 à 11 % sur 3 ans avec 3 % de frais font 327,39 par mois, un TAEG d’environ 13,12 %.",
+    "10,000 à 11 % sur 5 ans font 217.42 par mois, avec 3,045.50 d’intérêts."
+  ],
+  "faq": [
+    {
+      "q": "Que sont les frais de dossier ?",
+      "a": "Des frais uniques que beaucoup de prêteurs retiennent avant de verser le prêt."
+    },
+    {
+      "q": "Pourquoi le TAEG dépasse-t-il le taux ?",
+      "a": "Vous payez des intérêts sur tout le prêt mais recevez moins à cause des frais."
+    },
+    {
+      "q": "Ces chiffres sont-ils exacts ?",
+      "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
+    }
+  ]
+}

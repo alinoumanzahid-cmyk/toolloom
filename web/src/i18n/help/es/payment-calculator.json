@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Elige qué calcular e introduce importe, interés y plazo o tu cuota.",
+    "Consulta la cuota mensual, los intereses y el total pagado.",
+    "Abre el calendario para ver cómo baja el saldo."
+  ],
+  "benefits": [
+    "Responde a las dos preguntas: cuánto pagarás y cuánto tardarás.",
+    "Muestra el calendario por años y por meses.",
+    "Privado: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "20.000 al 8% a 5 años son 405,53 al mes; pagando 400 se tarda 5 años y 2 meses.",
+    "20,000 al 8% a 3 años son 626.73 al mes, con 2,562.15 de intereses."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué una cuota puede ser demasiado baja?",
+      "a": "Si no supera el interés de un mes, el saldo nunca baja."
+    },
+    {
+      "q": "¿Es más barato un plazo corto o largo?",
+      "a": "El corto tiene cuotas más altas, pero menos intereses en total."
+    },
+    {
+      "q": "¿Son exactas estas cifras?",
+      "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
+    }
+  ]
+}

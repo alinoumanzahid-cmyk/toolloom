@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Scegli il calcolo e inserisci importo, tasso e durata o rata.",
+    "Leggi la rata, gli interessi e il totale rimborsato.",
+    "Apri il piano per vedere il debito diminuire."
+  ],
+  "benefits": [
+    "Risponde a entrambe le domande: quanto pagare e per quanto.",
+    "Mostra il piano per anno e per mese.",
+    "Privato: ciò che scrivi non lascia il browser."
+  ],
+  "examples": [
+    "20.000 all’8% in 5 anni sono 405,53 al mese; pagando 400 servono 5 anni e 2 mesi.",
+    "20,000 al 8% in 3 anni sono 626.73 al mese, con 2,562.15 di interessi."
+  ],
+  "faq": [
+    {
+      "q": "Perché una rata può essere troppo bassa?",
+      "a": "Se non supera gli interessi di un mese, il debito non cala mai."
+    },
+    {
+      "q": "Meglio una durata breve o lunga?",
+      "a": "La breve ha rate più alte ma meno interessi totali."
+    },
+    {
+      "q": "Le cifre sono esatte?",
+      "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
+    }
+  ]
+}

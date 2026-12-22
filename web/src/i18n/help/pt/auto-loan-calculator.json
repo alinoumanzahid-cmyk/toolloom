@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe preço, entrada, troca, imposto, taxas, juros e prazo.",
+    "Veja a parcela mensal, os juros e o total pago.",
+    "Abra o cronograma para ver o saldo cair."
+  ],
+  "benefits": [
+    "Inclui a troca e o imposto, para um valor financiado realista.",
+    "Mostra o cronograma por ano e por mês.",
+    "Privado: nada do que você digita sai do navegador."
+  ],
+  "examples": [
+    "Um carro de 30.000 com 3.000 de entrada, 7% de imposto e 500 de taxas a 7% em 5 anos custa 586,12 por mês.",
+    "32,600 a 7% em 5 anos são 645.52 por mês, com 6,131.16 de juros."
+  ],
+  "faq": [
+    {
+      "q": "Como o imposto é calculado?",
+      "a": "Sobre o preço menos a troca. Em alguns lugares incide sobre o preço cheio: confira a regra local."
+    },
+    {
+      "q": "Uma entrada maior ajuda?",
+      "a": "Sim. Você financia menos, e a parcela e os juros totais diminuem."
+    },
+    {
+      "q": "Esses valores são exatos?",
+      "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe valor, juros, prazo e o pagamento extra mensal, se houver.",
+    "Veja a parcela mensal, os juros e o total pago.",
+    "Abra o cronograma para ver o saldo cair."
+  ],
+  "benefits": [
+    "Mostra o tempo e os juros que os pagamentos extras economizam.",
+    "Mostra o cronograma por ano e por mês.",
+    "Privado: nada do que você digita sai do navegador."
+  ],
+  "examples": [
+    "200.000 a 6,5% em 30 anos são 1.264,14 por mês e 255.085,82 de juros.",
+    "150,000 a 6% em 15 anos são 1,265.79 por mês, com 77,840.88 de juros."
+  ],
+  "faq": [
+    {
+      "q": "O que é amortização?",
+      "a": "Quitar uma dívida em parcelas iguais, com juros caindo e a amortização crescendo."
+    },
+    {
+      "q": "Por que os juros são altos no começo?",
+      "a": "Os juros incidem sobre o saldo, que é maior no início."
+    },
+    {
+      "q": "Esses valores são exatos?",
+      "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Kalan borç, faiz, kalan yıl ve ek ödemeyi girin.",
+    "Aylık taksiti, toplam faizi ve toplam ödemeyi okuyun.",
+    "Borcun nasıl azaldığını görmek için planı açın."
+  ],
+  "benefits": [
+    "Yeni süreyi ve kazandığınız faizi gösterir.",
+    "Yıllık ve aylık ödeme planı gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "30.000, %6, 10 yıl: ayda 333,06; 50 fazla ödeyince 1 yıl 8 ay erken biter.",
+    "30,000, %6 faiz, 20 yıl: ayda 214.93, toplam faiz 21,582.74."
+  ],
+  "faq": [
+    {
+      "q": "Gelire bağlı planlar dahil mi?",
+      "a": "Hayır. Sabit taksiti hesaplar. Gelire bağlı planlar değişen resmî kurallara uyar."
+    },
+    {
+      "q": "Birden fazla kredim varsa?",
+      "a": "Her birini ayrı hesaplayın ya da toplamı ortalama faizle girin."
+    },
+    {
+      "q": "Rakamlar kesin mi?",
+      "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Betrag, Bearbeitungsgebühr, Zins und Laufzeit ein.",
+    "Lesen Sie Monatsrate, Zinsen und Gesamtzahlung ab.",
+    "Öffnen Sie den Plan und sehen Sie, wie die Restschuld sinkt."
+  ],
+  "benefits": [
+    "Zeigt den Effektivzins zum Vergleich von Angeboten.",
+    "Zeigt den Tilgungsplan nach Jahren und Monaten.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht."
+  ],
+  "examples": [
+    "10.000 zu 11 % über 3 Jahre mit 3 % Gebühr sind 327,39 im Monat, effektiv etwa 13,12 %.",
+    "10,000 zu 11 % über 5 Jahre sind 217.42 im Monat und 3,045.50 Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Was ist eine Bearbeitungsgebühr?",
+      "a": "Eine einmalige Gebühr, die manche Geber vor der Auszahlung abziehen."
+    },
+    {
+      "q": "Warum liegt der Effektivzins höher?",
+      "a": "Sie zahlen Zinsen auf den vollen Betrag, erhalten aber weniger."
+    },
+    {
+      "q": "Sind diese Zahlen exakt?",
+      "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
+    }
+  ]
+}

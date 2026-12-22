@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Choisissez le calcul, puis saisissez montant, taux et durée ou mensualité.",
+    "Lisez la mensualité, les intérêts et le total remboursé.",
+    "Ouvrez l’échéancier pour voir le solde diminuer."
+  ],
+  "benefits": [
+    "Répond aux deux questions : combien payer et pendant combien de temps.",
+    "Affiche l’échéancier par année et par mois.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur."
+  ],
+  "examples": [
+    "20 000 à 8 % sur 5 ans font 405,53 par mois ; en payant 400 il faut 5 ans et 2 mois.",
+    "20,000 à 8 % sur 3 ans font 626.73 par mois, avec 2,562.15 d’intérêts."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi une mensualité peut-elle être trop faible ?",
+      "a": "Si elle ne dépasse pas les intérêts d’un mois, le solde ne baisse jamais."
+    },
+    {
+      "q": "Durée courte ou longue : laquelle coûte moins ?",
+      "a": "La courte a des mensualités plus élevées mais moins d’intérêts au total."
+    },
+    {
+      "q": "Ces chiffres sont-ils exacts ?",
+      "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
+    }
+  ]
+}

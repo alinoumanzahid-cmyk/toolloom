@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Escolha o que calcular e informe valor, juros e prazo ou a sua parcela.",
+    "Veja a parcela mensal, os juros e o total pago.",
+    "Abra o cronograma para ver o saldo cair."
+  ],
+  "benefits": [
+    "Responde às duas perguntas: quanto pagar e por quanto tempo.",
+    "Mostra o cronograma por ano e por mês.",
+    "Privado: nada do que você digita sai do navegador."
+  ],
+  "examples": [
+    "20.000 a 8% em 5 anos são 405,53 por mês; pagando 400 leva 5 anos e 2 meses.",
+    "20,000 a 8% em 3 anos são 626.73 por mês, com 2,562.15 de juros."
+  ],
+  "faq": [
+    {
+      "q": "Por que uma parcela pode ser baixa demais?",
+      "a": "Se não passar dos juros de um mês, o saldo nunca diminui."
+    },
+    {
+      "q": "Prazo curto ou longo é mais barato?",
+      "a": "O curto tem parcelas maiores, mas menos juros no total."
+    },
+    {
+      "q": "Esses valores são exatos?",
+      "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
+    }
+  ]
+}

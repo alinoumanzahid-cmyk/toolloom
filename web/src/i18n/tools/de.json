@@ -676,6 +676,36 @@
    "name": "Dateigrößen-Rechner",
    "title": "Dateigröße berechnen - Video, Audio, Foto und Upload-Zeit",
    "summary": "Berechnen Sie, wie groß ein Video, Lied oder Bild wird, addieren Sie Ihre Dateien und sehen Sie, wie lange das Senden dauert."
+  },
+  "auto-loan-calculator": {
+   "name": "Autokredit-Rechner",
+   "title": "Autokredit-Rechner - Rate mit Steuer und Inzahlungnahme",
+   "summary": "Berechnen Sie die Autorate mit Anzahlung, Inzahlungnahme, Steuer und Gebühren."
+  },
+  "payment-calculator": {
+   "name": "Ratenrechner",
+   "title": "Ratenrechner - Monatsrate oder Dauer bis zur Tilgung",
+   "summary": "Ermitteln Sie die Rate eines Kredits oder wie lange eine gewählte Rate braucht."
+  },
+  "amortization-calculator": {
+   "name": "Tilgungsrechner",
+   "title": "Tilgungsrechner - Tilgungsplan mit Sondertilgung",
+   "summary": "Sehen Sie Zins- und Tilgungsanteil jeder Rate und was Sondertilgungen sparen."
+  },
+  "personal-loan-calculator": {
+   "name": "Privatkredit-Rechner",
+   "title": "Privatkredit-Rechner - Rate, Gebühr und Effektivzins",
+   "summary": "Sehen Sie Rate, Auszahlung nach Bearbeitungsgebühr und Effektivzins."
+  },
+  "business-loan-calculator": {
+   "name": "Firmenkredit-Rechner",
+   "title": "Firmenkredit-Rechner - Rate, Gesamtkosten und Effektivzins",
+   "summary": "Schätzen Sie Rate und Gesamtkosten eines Unternehmenskredits samt Gebühren."
+  },
+  "student-loan-calculator": {
+   "name": "Studienkredit-Rechner",
+   "title": "Studienkredit-Rechner - Dauer und Sondertilgung",
+   "summary": "Planen Sie die Rückzahlung und sehen Sie, was Sondertilgungen an Zeit und Zinsen sparen."
   }
  }
 }

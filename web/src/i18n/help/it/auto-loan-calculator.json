@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci prezzo, anticipo, permuta, imposta, spese, tasso e durata.",
+    "Leggi la rata, gli interessi e il totale rimborsato.",
+    "Apri il piano per vedere il debito diminuire."
+  ],
+  "benefits": [
+    "Considera permuta e imposta per un finanziamento realistico.",
+    "Mostra il piano per anno e per mese.",
+    "Privato: ciò che scrivi non lascia il browser."
+  ],
+  "examples": [
+    "Un’auto da 30.000 con 3.000 di anticipo, 7% di imposta e 500 di spese al 7% in 5 anni costa 586,12 al mese.",
+    "32,600 al 7% in 5 anni sono 645.52 al mese, con 6,131.16 di interessi."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola l’imposta?",
+      "a": "Sul prezzo meno la permuta. In alcuni luoghi vale sul prezzo intero: controlla la regola locale."
+    },
+    {
+      "q": "Un anticipo maggiore aiuta?",
+      "a": "Sì. Prendi meno in prestito, quindi rata e interessi calano."
+    },
+    {
+      "q": "Le cifre sono esatte?",
+      "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
+    }
+  ]
+}

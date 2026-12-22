@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce precio, entrada, vehículo entregado, impuesto, comisiones, interés y plazo.",
+    "Consulta la cuota mensual, los intereses y el total pagado.",
+    "Abre el calendario para ver cómo baja el saldo."
+  ],
+  "benefits": [
+    "Incluye el vehículo entregado y el impuesto, así el importe financiado es realista.",
+    "Muestra el calendario por años y por meses.",
+    "Privado: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "Un coche de 30.000 con 3.000 de entrada, 7% de impuesto y 500 de comisiones al 7% a 5 años cuesta 586,12 al mes.",
+    "32,600 al 7% a 5 años son 645.52 al mes, con 6,131.16 de intereses."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula el impuesto?",
+      "a": "Se aplica al precio menos el vehículo entregado. En algunos lugares se aplica al precio completo: revisa tu norma local."
+    },
+    {
+      "q": "¿Ayuda dar más entrada?",
+      "a": "Sí. Pides menos, así que bajan la cuota y los intereses totales."
+    },
+    {
+      "q": "¿Son exactas estas cifras?",
+      "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
+    }
+  ]
+}

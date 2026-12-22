@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci importo, spese iniziali, tasso e durata.",
+    "Leggi la rata, gli interessi e il totale rimborsato.",
+    "Apri il piano per vedere il debito diminuire."
+  ],
+  "benefits": [
+    "Unisce spese e interessi per mostrare il costo reale.",
+    "Mostra il piano per anno e per mese.",
+    "Privato: ciò che scrivi non lascia il browser."
+  ],
+  "examples": [
+    "50.000 al 9% in 5 anni con 1.000 di spese sono 1.037,92 al mese, TAEG di circa 9,87%.",
+    "50,000 al 9% in 3 anni sono 1,589.99 al mese, con 7,239.54 di interessi."
+  ],
+  "faq": [
+    {
+      "q": "Quali spese inserire?",
+      "a": "I costi una tantum iniziali: istruttoria, gestione o garanzia."
+    },
+    {
+      "q": "Comprende la maxirata?",
+      "a": "No. Prevede rate uguali che estinguono tutto il prestito."
+    },
+    {
+      "q": "Le cifre sono esatte?",
+      "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
+    }
+  ]
+}

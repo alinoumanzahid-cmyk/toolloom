@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci importo, spese di istruttoria, tasso e durata.",
+    "Leggi la rata, gli interessi e il totale rimborsato.",
+    "Apri il piano per vedere il debito diminuire."
+  ],
+  "benefits": [
+    "Mostra il TAEG per confrontare offerte diverse.",
+    "Mostra il piano per anno e per mese.",
+    "Privato: ciò che scrivi non lascia il browser."
+  ],
+  "examples": [
+    "10.000 all’11% in 3 anni con 3% di spese sono 327,39 al mese, TAEG di circa 13,12%.",
+    "10,000 al 11% in 5 anni sono 217.42 al mese, con 3,045.50 di interessi."
+  ],
+  "faq": [
+    {
+      "q": "Cosa sono le spese di istruttoria?",
+      "a": "Un costo una tantum spesso trattenuto prima di erogare il prestito."
+    },
+    {
+      "q": "Perché il TAEG supera il tasso?",
+      "a": "Paghi interessi sull’intero importo ma ne ricevi meno."
+    },
+    {
+      "q": "Le cifre sono esatte?",
+      "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
+    }
+  ]
+}

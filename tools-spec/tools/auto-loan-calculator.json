@@ -1,0 +1,49 @@
+{
+  "slug": "auto-loan-calculator",
+  "name": "Auto Loan Calculator",
+  "category": "calculators",
+  "title": "Auto Loan Calculator - Car Payment with Tax and Trade-In",
+  "description": "Work out your monthly car payment with down payment, trade-in, sales tax and fees. Free and private.",
+  "summary": "Work out your monthly car payment with down payment, trade-in, sales tax and fees.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the car price, down payment, trade-in, sales tax, fees, rate and term.",
+    "Read the monthly payment, total interest and total repaid.",
+    "Open the schedule to see how the balance falls over time."
+  ],
+  "benefits": [
+    "Includes trade-in and sales tax, so the amount financed is realistic.",
+    "Shows a year-by-year and month-by-month schedule.",
+    "Private: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "A 30,000 car with 3,000 down, 7% tax and 500 fees at 7% over 5 years costs 586.12 a month.",
+    "32,600 at 7% over 5 years is 645.52 a month, with 6,131.16 of interest."
+  ],
+  "faq": [
+    {
+      "q": "How is the sales tax worked out?",
+      "a": "Tax is charged on the price minus the trade-in. Some places tax the full price, so check your local rule."
+    },
+    {
+      "q": "Does a bigger down payment help?",
+      "a": "Yes. You borrow less, so both the monthly payment and the total interest go down."
+    },
+    {
+      "q": "Are these figures exact?",
+      "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+    }
+  ],
+  "related": [
+    "loan-emi-calculator",
+    "payment-calculator",
+    "amortization-calculator",
+    "personal-loan-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

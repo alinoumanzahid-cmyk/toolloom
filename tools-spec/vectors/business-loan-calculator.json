@@ -1,0 +1,75 @@
+{
+  "tool": "business-loan-calculator",
+  "cases": [
+    {
+      "name": "50000 at 9% over 60 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          50000,
+          9,
+          60
+        ]
+      },
+      "expected": {
+        "result": 1037.92
+      }
+    },
+    {
+      "name": "50000 at 9% over 36 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          50000,
+          9,
+          36
+        ]
+      },
+      "expected": {
+        "result": 1589.99
+      }
+    },
+    {
+      "name": "150000 at 10.5% over 84 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          150000,
+          10.5,
+          84
+        ]
+      },
+      "expected": {
+        "result": 2529.1
+      }
+    },
+    {
+      "name": "10000 at 14% over 12 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          10000,
+          14,
+          12
+        ]
+      },
+      "expected": {
+        "result": 897.87
+      }
+    },
+    {
+      "name": "75000 at 8% over 120 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          75000,
+          8,
+          120
+        ]
+      },
+      "expected": {
+        "result": 909.96
+      }
+    }
+  ]
+}

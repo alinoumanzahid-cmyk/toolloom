@@ -676,6 +676,36 @@
    "name": "File Size Calculator",
    "title": "File Size Calculator - Video, Audio, Photo and Upload Time",
    "summary": "Work out how big a video, song or picture will be, check the total size of your files, and see how long they take to send."
+  },
+  "auto-loan-calculator": {
+   "name": "Auto Loan Calculator",
+   "title": "Auto Loan Calculator - Car Payment with Tax and Trade-In",
+   "summary": "Work out your monthly car payment with down payment, trade-in, sales tax and fees."
+  },
+  "payment-calculator": {
+   "name": "Payment Calculator",
+   "title": "Payment Calculator - Monthly Payment or Pay-Off Time",
+   "summary": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it."
+  },
+  "amortization-calculator": {
+   "name": "Amortization Calculator",
+   "title": "Amortization Calculator - Schedule with Extra Payments",
+   "summary": "See how each payment splits into interest and principal, and what extra payments save."
+  },
+  "personal-loan-calculator": {
+   "name": "Personal Loan Calculator",
+   "title": "Personal Loan Calculator - Payment, Fees and True APR",
+   "summary": "See the monthly payment, the cash you receive after the origination fee, and the APR."
+  },
+  "business-loan-calculator": {
+   "name": "Business Loan Calculator",
+   "title": "Business Loan Calculator - Payment, Total Cost and APR",
+   "summary": "Estimate the monthly payment and the full cost of a business loan, including fees."
+  },
+  "student-loan-calculator": {
+   "name": "Student Loan Calculator",
+   "title": "Student Loan Calculator - Payoff Time and Extra Payments",
+   "summary": "Plan student loan repayment and see how extra payments shorten it and save interest."
   }
  }
 }

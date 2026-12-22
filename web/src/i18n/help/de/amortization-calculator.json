@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Betrag, Zins, Laufzeit und gegebenenfalls Sondertilgung ein.",
+    "Lesen Sie Monatsrate, Zinsen und Gesamtzahlung ab.",
+    "Öffnen Sie den Plan und sehen Sie, wie die Restschuld sinkt."
+  ],
+  "benefits": [
+    "Zeigt, wie viel Zeit und Zinsen Sondertilgungen sparen.",
+    "Zeigt den Tilgungsplan nach Jahren und Monaten.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht."
+  ],
+  "examples": [
+    "200.000 zu 6,5 % über 30 Jahre sind 1.264,14 im Monat und 255.085,82 Zinsen.",
+    "150,000 zu 6 % über 15 Jahre sind 1,265.79 im Monat und 77,840.88 Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Was ist ein Annuitätendarlehen?",
+      "a": "Gleiche Raten, bei denen der Zinsanteil sinkt und der Tilgungsanteil steigt."
+    },
+    {
+      "q": "Warum sind die Zinsen anfangs hoch?",
+      "a": "Sie fallen auf die Restschuld an, die am Anfang am größten ist."
+    },
+    {
+      "q": "Sind diese Zahlen exakt?",
+      "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
+    }
+  ]
+}

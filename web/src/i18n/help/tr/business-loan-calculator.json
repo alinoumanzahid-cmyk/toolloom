@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutar, peşin masraflar, faiz ve vadeyi girin.",
+    "Aylık taksiti, toplam faizi ve toplam ödemeyi okuyun.",
+    "Borcun nasıl azaldığını görmek için planı açın."
+  ],
+  "benefits": [
+    "Masraf ve faizi birleştirip gerçek maliyeti gösterir.",
+    "Yıllık ve aylık ödeme planı gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "50.000, %9, 5 yıl, 1.000 masraf: ayda 1.037,92, maliyet oranı yaklaşık %9,87.",
+    "50,000, %9 faiz, 3 yıl: ayda 1,589.99, toplam faiz 7,239.54."
+  ],
+  "faq": [
+    {
+      "q": "Hangi masrafları gireyim?",
+      "a": "Başta alınan tahsis, işlem veya teminat gibi bir defalık ücretleri."
+    },
+    {
+      "q": "Balon ödeme var mı?",
+      "a": "Hayır. Krediyi tümüyle kapatan eşit taksitler varsayılır."
+    },
+    {
+      "q": "Rakamlar kesin mi?",
+      "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
+    }
+  ]
+}

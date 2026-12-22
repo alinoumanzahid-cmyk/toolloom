@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez solde, taux, années restantes et versement en plus.",
+    "Lisez la mensualité, les intérêts et le total remboursé.",
+    "Ouvrez l’échéancier pour voir le solde diminuer."
+  ],
+  "benefits": [
+    "Montre la nouvelle durée et les intérêts économisés.",
+    "Affiche l’échéancier par année et par mois.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur."
+  ],
+  "examples": [
+    "30 000 à 6 % sur 10 ans font 333,06 par mois ; 50 de plus le soldent 1 an et 8 mois plus tôt.",
+    "30,000 à 6 % sur 20 ans font 214.93 par mois, avec 21,582.74 d’intérêts."
+  ],
+  "faq": [
+    {
+      "q": "Les plans selon les revenus sont-ils inclus ?",
+      "a": "Non. Il s’agit de mensualités fixes. Ces plans suivent des règles officielles changeantes."
+    },
+    {
+      "q": "Et si j’ai plusieurs prêts ?",
+      "a": "Calculez chacun, ou saisissez le total avec le taux moyen pour une estimation."
+    },
+    {
+      "q": "Ces chiffres sont-ils exacts ?",
+      "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
+    }
+  ]
+}

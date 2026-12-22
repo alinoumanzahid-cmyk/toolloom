@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe valor, taxa de abertura, juros e prazo.",
+    "Veja a parcela mensal, os juros e o total pago.",
+    "Abra o cronograma para ver o saldo cair."
+  ],
+  "benefits": [
+    "Mostra o CET para comparar ofertas com taxas diferentes.",
+    "Mostra o cronograma por ano e por mês.",
+    "Privado: nada do que você digita sai do navegador."
+  ],
+  "examples": [
+    "10.000 a 11% em 3 anos com taxa de 3% são 327,39 por mês, um CET de cerca de 13,12%.",
+    "10,000 a 11% em 5 anos são 217.42 por mês, com 3,045.50 de juros."
+  ],
+  "faq": [
+    {
+      "q": "O que é a taxa de abertura?",
+      "a": "Uma cobrança única que muitos credores descontam antes de liberar o dinheiro."
+    },
+    {
+      "q": "Por que o CET é maior que os juros?",
+      "a": "Você paga juros sobre o total, mas recebe menos por causa da taxa."
+    },
+    {
+      "q": "Esses valores são exatos?",
+      "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
+    }
+  ]
+}

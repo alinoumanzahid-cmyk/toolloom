@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan sisa, bunga, sisa tahun, dan tambahan.",
+    "Lihat cicilan bulanan, total bunga, dan total pembayaran.",
+    "Buka jadwal untuk melihat sisa pinjaman turun."
+  ],
+  "benefits": [
+    "Menunjukkan tenor baru dan bunga yang dihemat.",
+    "Menampilkan jadwal per tahun dan per bulan.",
+    "Privat: yang Anda ketik tidak keluar dari browser."
+  ],
+  "examples": [
+    "30.000 bunga 6% 10 tahun: 333,06 per bulan; tambah 50 lunas 1 tahun 8 bulan lebih cepat.",
+    "30,000 bunga 6% selama 20 tahun: 214.93 per bulan, total bunga 21,582.74."
+  ],
+  "faq": [
+    {
+      "q": "Termasuk skema sesuai penghasilan?",
+      "a": "Tidak. Hanya cicilan tetap. Skema itu mengikuti aturan resmi yang berubah."
+    },
+    {
+      "q": "Bagaimana jika punya beberapa pinjaman?",
+      "a": "Hitung satu per satu, atau total dengan bunga rata-rata."
+    },
+    {
+      "q": "Apakah angkanya pasti?",
+      "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
+    }
+  ]
+}

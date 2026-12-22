@@ -1,0 +1,75 @@
+{
+  "tool": "personal-loan-calculator",
+  "cases": [
+    {
+      "name": "10000 at 11% over 36 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          10000,
+          11,
+          36
+        ]
+      },
+      "expected": {
+        "result": 327.39
+      }
+    },
+    {
+      "name": "10000 at 11% over 60 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          10000,
+          11,
+          60
+        ]
+      },
+      "expected": {
+        "result": 217.42
+      }
+    },
+    {
+      "name": "2500 at 18% over 12 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          2500,
+          18,
+          12
+        ]
+      },
+      "expected": {
+        "result": 229.2
+      }
+    },
+    {
+      "name": "25000 at 9% over 48 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          25000,
+          9,
+          48
+        ]
+      },
+      "expected": {
+        "result": 622.13
+      }
+    },
+    {
+      "name": "6000 at 0% over 24 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          6000,
+          0,
+          24
+        ]
+      },
+      "expected": {
+        "result": 250.0
+      }
+    }
+  ]
+}

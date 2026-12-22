@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Preis, Anzahlung, Inzahlungnahme, Steuer, Gebühren, Zins und Laufzeit ein.",
+    "Lesen Sie Monatsrate, Zinsen und Gesamtzahlung ab.",
+    "Öffnen Sie den Plan und sehen Sie, wie die Restschuld sinkt."
+  ],
+  "benefits": [
+    "Berücksichtigt Inzahlungnahme und Steuer für einen realistischen Kreditbetrag.",
+    "Zeigt den Tilgungsplan nach Jahren und Monaten.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht."
+  ],
+  "examples": [
+    "Ein Auto für 30.000 mit 3.000 Anzahlung, 7 % Steuer und 500 Gebühren kostet bei 7 % über 5 Jahre 586,12 im Monat.",
+    "32,600 zu 7 % über 5 Jahre sind 645.52 im Monat und 6,131.16 Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Wie wird die Steuer berechnet?",
+      "a": "Auf den Preis minus Inzahlungnahme. Mancherorts gilt der volle Preis; prüfen Sie die örtliche Regel."
+    },
+    {
+      "q": "Hilft eine höhere Anzahlung?",
+      "a": "Ja. Sie leihen weniger, also sinken Rate und Zinsen."
+    },
+    {
+      "q": "Sind diese Zahlen exakt?",
+      "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
+    }
+  ]
+}

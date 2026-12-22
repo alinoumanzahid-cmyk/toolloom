@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe valor, taxas iniciais, juros e prazo.",
+    "Veja a parcela mensal, os juros e o total pago.",
+    "Abra o cronograma para ver o saldo cair."
+  ],
+  "benefits": [
+    "Soma taxas e juros para mostrar o custo real do crédito.",
+    "Mostra o cronograma por ano e por mês.",
+    "Privado: nada do que você digita sai do navegador."
+  ],
+  "examples": [
+    "50.000 a 9% em 5 anos com 1.000 de taxas são 1.037,92 por mês, um CET de cerca de 9,87%.",
+    "50,000 a 9% em 3 anos são 1,589.99 por mês, com 7,239.54 de juros."
+  ],
+  "faq": [
+    {
+      "q": "Quais taxas devo informar?",
+      "a": "Cobranças únicas do início, como abertura, processamento ou garantia."
+    },
+    {
+      "q": "Inclui parcela balão?",
+      "a": "Não. Considera parcelas iguais que quitam todo o empréstimo."
+    },
+    {
+      "q": "Esses valores são exatos?",
+      "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
+    }
+  ]
+}

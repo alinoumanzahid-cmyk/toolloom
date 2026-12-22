@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah, biaya awal, bunga, dan tenor.",
+    "Lihat cicilan bulanan, total bunga, dan total pembayaran.",
+    "Buka jadwal untuk melihat sisa pinjaman turun."
+  ],
+  "benefits": [
+    "Menggabungkan biaya dan bunga menjadi biaya nyata.",
+    "Menampilkan jadwal per tahun dan per bulan.",
+    "Privat: yang Anda ketik tidak keluar dari browser."
+  ],
+  "examples": [
+    "50.000 bunga 9% 5 tahun, biaya 1.000: 1.037,92 per bulan, efektif sekitar 9,87%.",
+    "50,000 bunga 9% selama 3 tahun: 1,589.99 per bulan, total bunga 7,239.54."
+  ],
+  "faq": [
+    {
+      "q": "Biaya apa yang dimasukkan?",
+      "a": "Biaya sekali di awal seperti provisi, proses, atau jaminan."
+    },
+    {
+      "q": "Apakah ada pembayaran balon?",
+      "a": "Tidak. Diasumsikan cicilan sama sampai lunas."
+    },
+    {
+      "q": "Apakah angkanya pasti?",
+      "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
+    }
+  ]
+}

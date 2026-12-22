@@ -676,6 +676,36 @@
    "name": "Calcolatore dimensione file",
    "title": "Calcolatore dimensione file - Video, audio e foto",
    "summary": "Scopri quanto sarà grande un video, un brano o un’immagine, somma le dimensioni dei tuoi file e guarda quanto serve per inviarli."
+  },
+  "auto-loan-calculator": {
+   "name": "Calcolatore prestito auto",
+   "title": "Calcolatore prestito auto - Rata con imposta e permuta",
+   "summary": "Calcola la rata dell’auto con anticipo, permuta, imposta e spese."
+  },
+  "payment-calculator": {
+   "name": "Calcolatore di rate",
+   "title": "Calcolatore di rate - Rata mensile o tempo di estinzione",
+   "summary": "Trova la rata di un prestito o in quanto tempo una rata scelta lo estingue."
+  },
+  "amortization-calculator": {
+   "name": "Calcolatore di ammortamento",
+   "title": "Calcolatore di ammortamento - Piano con versamenti extra",
+   "summary": "Vedi quota interessi e capitale di ogni rata e quanto fanno risparmiare gli extra."
+  },
+  "personal-loan-calculator": {
+   "name": "Calcolatore prestito personale",
+   "title": "Calcolatore prestito personale - Rata, spese e TAEG",
+   "summary": "Vedi la rata, la somma che ricevi dopo l’istruttoria e il TAEG."
+  },
+  "business-loan-calculator": {
+   "name": "Calcolatore prestito aziendale",
+   "title": "Calcolatore prestito aziendale - Rata, costo e TAEG",
+   "summary": "Stima rata e costo completo di un prestito per l’impresa, spese incluse."
+  },
+  "student-loan-calculator": {
+   "name": "Calcolatore prestito studenti",
+   "title": "Calcolatore prestito studenti - Durata e versamenti extra",
+   "summary": "Pianifica il rimborso e vedi quanto i versamenti extra lo accorciano."
   }
  }
 }

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe saldo, juros, anos restantes e o pagamento extra.",
+    "Veja a parcela mensal, os juros e o total pago.",
+    "Abra o cronograma para ver o saldo cair."
+  ],
+  "benefits": [
+    "Mostra o novo prazo e os juros economizados ao pagar a mais.",
+    "Mostra o cronograma por ano e por mês.",
+    "Privado: nada do que você digita sai do navegador."
+  ],
+  "examples": [
+    "30.000 a 6% em 10 anos são 333,06 por mês; com 50 a mais termina 1 ano e 8 meses antes.",
+    "30,000 a 6% em 20 anos são 214.93 por mês, com 21,582.74 de juros."
+  ],
+  "faq": [
+    {
+      "q": "Inclui planos baseados na renda?",
+      "a": "Não. Trata de parcelas fixas. Planos por renda seguem regras oficiais que mudam."
+    },
+    {
+      "q": "E se eu tiver vários empréstimos?",
+      "a": "Calcule cada um, ou informe o total com a taxa média para ter uma ideia."
+    },
+    {
+      "q": "Esses valores são exatos?",
+      "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
+    }
+  ]
+}

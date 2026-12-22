@@ -1,0 +1,75 @@
+{
+  "tool": "auto-loan-calculator",
+  "cases": [
+    {
+      "name": "29600 at 7% over 60 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          29600,
+          7,
+          60
+        ]
+      },
+      "expected": {
+        "result": 586.12
+      }
+    },
+    {
+      "name": "32600 at 7% over 60 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          32600,
+          7,
+          60
+        ]
+      },
+      "expected": {
+        "result": 645.52
+      }
+    },
+    {
+      "name": "15000 at 5% over 48 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          15000,
+          5,
+          48
+        ]
+      },
+      "expected": {
+        "result": 345.44
+      }
+    },
+    {
+      "name": "45000 at 8.5% over 72 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          45000,
+          8.5,
+          72
+        ]
+      },
+      "expected": {
+        "result": 800.03
+      }
+    },
+    {
+      "name": "12000 at 0% over 36 months",
+      "input": {
+        "fn": "payment",
+        "args": [
+          12000,
+          0,
+          36
+        ]
+      },
+      "expected": {
+        "result": 333.33
+      }
+    }
+  ]
+}

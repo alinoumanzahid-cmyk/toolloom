@@ -1,0 +1,49 @@
+{
+  "slug": "student-loan-calculator",
+  "name": "Student Loan Calculator",
+  "category": "calculators",
+  "title": "Student Loan Calculator - Payoff Time and Extra Payments",
+  "description": "Plan student loan repayment and see how extra payments shorten it and save interest. Free and private.",
+  "summary": "Plan student loan repayment and see how extra payments shorten it and save interest.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your balance, interest rate, years left and any extra payment.",
+    "Read the monthly payment, total interest and total repaid.",
+    "Open the schedule to see how the balance falls over time."
+  ],
+  "benefits": [
+    "Shows the new pay-off date span and the interest you save by paying extra.",
+    "Shows a year-by-year and month-by-month schedule.",
+    "Private: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "30,000 at 6% over 10 years is 333.06 a month; 50 extra clears it 1 year 8 months early.",
+    "30,000 at 6% over 20 years is 214.93 a month, with 21,582.74 of interest."
+  ],
+  "faq": [
+    {
+      "q": "Does it include income-driven plans?",
+      "a": "No. It covers fixed monthly repayment. Income-driven plans follow government rules that change."
+    },
+    {
+      "q": "What if I have several loans?",
+      "a": "Calculate each one separately, or enter the total with the average rate for a rough figure."
+    },
+    {
+      "q": "Are these figures exact?",
+      "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+    }
+  ],
+  "related": [
+    "loan-emi-calculator",
+    "auto-loan-calculator",
+    "payment-calculator",
+    "amortization-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

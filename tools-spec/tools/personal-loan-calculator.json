@@ -1,0 +1,49 @@
+{
+  "slug": "personal-loan-calculator",
+  "name": "Personal Loan Calculator",
+  "category": "calculators",
+  "title": "Personal Loan Calculator - Payment, Fees and True APR",
+  "description": "See the monthly payment, the cash you receive after the origination fee, and the APR. Free and private.",
+  "summary": "See the monthly payment, the cash you receive after the origination fee, and the APR.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the amount, origination fee, interest rate and term.",
+    "Read the monthly payment, total interest and total repaid.",
+    "Open the schedule to see how the balance falls over time."
+  ],
+  "benefits": [
+    "Shows the APR, so you can compare offers with different fees.",
+    "Shows a year-by-year and month-by-month schedule.",
+    "Private: nothing you type leaves your browser."
+  ],
+  "examples": [
+    "10,000 at 11% over 3 years with a 3% fee is 327.39 a month, an APR of about 13.12%.",
+    "10,000 at 11% over 5 years is 217.42 a month, with 3,045.50 of interest."
+  ],
+  "faq": [
+    {
+      "q": "What is an origination fee?",
+      "a": "A one-time charge many lenders take out of the loan before paying it to you."
+    },
+    {
+      "q": "Why is the APR higher than the interest rate?",
+      "a": "You pay interest on the full loan but receive less, because the fee is taken out."
+    },
+    {
+      "q": "Are these figures exact?",
+      "a": "They are close estimates with monthly interest. Lenders may round differently, count days, or add charges you did not enter."
+    }
+  ],
+  "related": [
+    "loan-emi-calculator",
+    "auto-loan-calculator",
+    "payment-calculator",
+    "amortization-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

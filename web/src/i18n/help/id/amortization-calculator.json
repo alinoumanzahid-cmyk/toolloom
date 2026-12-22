@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah, bunga, tenor, dan tambahan bulanan.",
+    "Lihat cicilan bulanan, total bunga, dan total pembayaran.",
+    "Buka jadwal untuk melihat sisa pinjaman turun."
+  ],
+  "benefits": [
+    "Menunjukkan waktu dan bunga yang dihemat.",
+    "Menampilkan jadwal per tahun dan per bulan.",
+    "Privat: yang Anda ketik tidak keluar dari browser."
+  ],
+  "examples": [
+    "200.000 bunga 6,5% 30 tahun: 1.264,14 per bulan dan bunga 255.085,82.",
+    "150,000 bunga 6% selama 15 tahun: 1,265.79 per bulan, total bunga 77,840.88."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu amortisasi?",
+      "a": "Melunasi dengan cicilan tetap; porsi bunga turun, pokok naik."
+    },
+    {
+      "q": "Mengapa bunga awal besar?",
+      "a": "Bunga dihitung dari sisa utang yang terbesar di awal."
+    },
+    {
+      "q": "Apakah angkanya pasti?",
+      "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
+    }
+  ]
+}

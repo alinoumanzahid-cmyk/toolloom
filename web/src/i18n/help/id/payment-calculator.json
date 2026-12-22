@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Pilih perhitungan, lalu isi jumlah, bunga, dan tenor atau cicilan.",
+    "Lihat cicilan bulanan, total bunga, dan total pembayaran.",
+    "Buka jadwal untuk melihat sisa pinjaman turun."
+  ],
+  "benefits": [
+    "Menjawab dua hal: berapa bayarnya dan berapa lama.",
+    "Menampilkan jadwal per tahun dan per bulan.",
+    "Privat: yang Anda ketik tidak keluar dari browser."
+  ],
+  "examples": [
+    "20.000 bunga 8% 5 tahun: 405,53 per bulan; dengan 400 lunas 5 tahun 2 bulan.",
+    "20,000 bunga 8% selama 3 tahun: 626.73 per bulan, total bunga 2,562.15."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa cicilan bisa terlalu kecil?",
+      "a": "Jika tidak melebihi bunga sebulan, utang tak pernah turun."
+    },
+    {
+      "q": "Tenor pendek atau panjang lebih murah?",
+      "a": "Pendek cicilannya lebih besar, total bunganya lebih kecil."
+    },
+    {
+      "q": "Apakah angkanya pasti?",
+      "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
+    }
+  ]
+}

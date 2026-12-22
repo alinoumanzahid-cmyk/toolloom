@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez montant, taux, durée et versement supplémentaire éventuel.",
+    "Lisez la mensualité, les intérêts et le total remboursé.",
+    "Ouvrez l’échéancier pour voir le solde diminuer."
+  ],
+  "benefits": [
+    "Montre le temps et les intérêts gagnés grâce aux versements en plus.",
+    "Affiche l’échéancier par année et par mois.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur."
+  ],
+  "examples": [
+    "200 000 à 6,5 % sur 30 ans font 1 264,14 par mois et 255 085,82 d’intérêts.",
+    "150,000 à 6 % sur 15 ans font 1,265.79 par mois, avec 77,840.88 d’intérêts."
+  ],
+  "faq": [
+    {
+      "q": "Qu’est-ce que l’amortissement ?",
+      "a": "Rembourser par mensualités égales, la part d’intérêts baissant et celle du capital montant."
+    },
+    {
+      "q": "Pourquoi tant d’intérêts au début ?",
+      "a": "Ils sont calculés sur le solde, le plus élevé au départ."
+    },
+    {
+      "q": "Ces chiffres sont-ils exacts ?",
+      "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
+    }
+  ]
+}

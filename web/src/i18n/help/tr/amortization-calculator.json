@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutar, faiz, vade ve varsa ek ödemeyi girin.",
+    "Aylık taksiti, toplam faizi ve toplam ödemeyi okuyun.",
+    "Borcun nasıl azaldığını görmek için planı açın."
+  ],
+  "benefits": [
+    "Ek ödemenin kazandırdığı süre ve faizi gösterir.",
+    "Yıllık ve aylık ödeme planı gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "200.000, %6,5, 30 yıl: ayda 1.264,14 ve 255.085,82 faiz.",
+    "150,000, %6 faiz, 15 yıl: ayda 1,265.79, toplam faiz 77,840.88."
+  ],
+  "faq": [
+    {
+      "q": "Amortisman nedir?",
+      "a": "Eşit taksitle ödemede faiz payı azalır, anapara payı artar."
+    },
+    {
+      "q": "Başta faiz neden yüksek?",
+      "a": "Faiz kalan borca işler; borç başta en yüksektir."
+    },
+    {
+      "q": "Rakamlar kesin mi?",
+      "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
+    }
+  ]
+}

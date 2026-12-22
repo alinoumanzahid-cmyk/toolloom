@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce importe, comisión de apertura, interés y plazo.",
+    "Consulta la cuota mensual, los intereses y el total pagado.",
+    "Abre el calendario para ver cómo baja el saldo."
+  ],
+  "benefits": [
+    "Muestra la TAE para comparar ofertas con comisiones distintas.",
+    "Muestra el calendario por años y por meses.",
+    "Privado: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "10.000 al 11% a 3 años con 3% de comisión son 327,39 al mes, una TAE de cerca del 13,12%.",
+    "10,000 al 11% a 5 años son 217.42 al mes, con 3,045.50 de intereses."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es la comisión de apertura?",
+      "a": "Un cargo único que muchas entidades descuentan antes de darte el préstamo."
+    },
+    {
+      "q": "¿Por qué la TAE es mayor que el interés?",
+      "a": "Pagas intereses por todo el préstamo pero recibes menos, porque se descuenta la comisión."
+    },
+    {
+      "q": "¿Son exactas estas cifras?",
+      "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce importe, interés, plazo y el pago extra mensual si lo hay.",
+    "Consulta la cuota mensual, los intereses y el total pagado.",
+    "Abre el calendario para ver cómo baja el saldo."
+  ],
+  "benefits": [
+    "Muestra cuánto tiempo e intereses ahorran los pagos extra.",
+    "Muestra el calendario por años y por meses.",
+    "Privado: nada de lo que escribes sale de tu navegador."
+  ],
+  "examples": [
+    "200.000 al 6,5% a 30 años son 1.264,14 al mes y 255.085,82 de intereses.",
+    "150,000 al 6% a 15 años son 1,265.79 al mes, con 77,840.88 de intereses."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es la amortización?",
+      "a": "Pagar un préstamo en cuotas iguales en las que baja la parte de interés y sube la de capital."
+    },
+    {
+      "q": "¿Por qué al principio se paga tanto interés?",
+      "a": "El interés se cobra sobre el saldo, que es mayor al inicio."
+    },
+    {
+      "q": "¿Son exactas estas cifras?",
+      "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
+    }
+  ]
+}

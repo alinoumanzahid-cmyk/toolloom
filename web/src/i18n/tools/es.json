@@ -676,6 +676,36 @@
       "name": "Calculadora de tamaño de archivo",
       "title": "Calculadora de tamaño de archivo - Vídeo, audio y fotos",
       "summary": "Calcula cuánto ocupará un vídeo, una canción o una imagen, suma el tamaño de tus archivos y mira cuánto tardan en enviarse."
+    },
+    "auto-loan-calculator": {
+      "name": "Calculadora de préstamo de coche",
+      "title": "Calculadora de préstamo de coche - Cuota con impuesto y entrega",
+      "summary": "Calcula la cuota mensual del coche con entrada, vehículo entregado, impuesto y comisiones."
+    },
+    "payment-calculator": {
+      "name": "Calculadora de cuotas",
+      "title": "Calculadora de cuotas - Pago mensual o tiempo de pago",
+      "summary": "Halla la cuota de un préstamo o cuánto tardarás en pagarlo con la cuota que elijas."
+    },
+    "amortization-calculator": {
+      "name": "Calculadora de amortización",
+      "title": "Calculadora de amortización - Tabla con pagos extra",
+      "summary": "Mira cuánto de cada cuota es interés y capital, y lo que ahorran los pagos extra."
+    },
+    "personal-loan-calculator": {
+      "name": "Calculadora de préstamo personal",
+      "title": "Calculadora de préstamo personal - Cuota, comisión y TAE",
+      "summary": "Consulta la cuota, el dinero que recibes tras la comisión de apertura y la TAE."
+    },
+    "business-loan-calculator": {
+      "name": "Calculadora de préstamo para empresas",
+      "title": "Calculadora de préstamo para empresas - Cuota, coste y TAE",
+      "summary": "Estima la cuota mensual y el coste completo de un préstamo para tu negocio, con comisiones."
+    },
+    "student-loan-calculator": {
+      "name": "Calculadora de préstamo estudiantil",
+      "title": "Calculadora de préstamo estudiantil - Plazo y pagos extra",
+      "summary": "Planifica tu préstamo de estudios y mira cómo los pagos extra acortan el plazo y ahorran intereses."
     }
   }
 }

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Wählen Sie die Berechnung und geben Sie Betrag, Zins und Laufzeit oder Rate ein.",
+    "Lesen Sie Monatsrate, Zinsen und Gesamtzahlung ab.",
+    "Öffnen Sie den Plan und sehen Sie, wie die Restschuld sinkt."
+  ],
+  "benefits": [
+    "Beantwortet beides: was Sie zahlen und wie lange.",
+    "Zeigt den Tilgungsplan nach Jahren und Monaten.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht."
+  ],
+  "examples": [
+    "20.000 zu 8 % über 5 Jahre sind 405,53 im Monat; mit 400 dauert es 5 Jahre und 2 Monate.",
+    "20,000 zu 8 % über 3 Jahre sind 626.73 im Monat und 2,562.15 Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Warum kann eine Rate zu niedrig sein?",
+      "a": "Deckt sie nur die Monatszinsen, sinkt die Schuld nie."
+    },
+    {
+      "q": "Ist eine kurze oder lange Laufzeit günstiger?",
+      "a": "Die kurze hat höhere Raten, aber weniger Zinsen insgesamt."
+    },
+    {
+      "q": "Sind diese Zahlen exakt?",
+      "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
+    }
+  ]
+}

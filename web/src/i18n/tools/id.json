@@ -676,6 +676,36 @@
    "name": "Kalkulator Ukuran File",
    "title": "Kalkulator Ukuran File - Video, Audio, Foto, dan Waktu Unggah",
    "summary": "Hitung seberapa besar video, lagu, atau gambar, jumlahkan ukuran file Anda, dan lihat berapa lama mengirimnya."
+  },
+  "auto-loan-calculator": {
+   "name": "Kalkulator Kredit Mobil",
+   "title": "Kalkulator Kredit Mobil - Cicilan dengan Pajak dan Tukar Tambah",
+   "summary": "Hitung cicilan mobil dengan uang muka, tukar tambah, pajak, dan biaya."
+  },
+  "payment-calculator": {
+   "name": "Kalkulator Cicilan",
+   "title": "Kalkulator Cicilan - Angsuran Bulanan atau Lama Pelunasan",
+   "summary": "Cari cicilan pinjaman, atau berapa lama cicilan pilihan Anda melunasinya."
+  },
+  "amortization-calculator": {
+   "name": "Kalkulator Amortisasi",
+   "title": "Kalkulator Amortisasi - Jadwal dengan Pembayaran Tambahan",
+   "summary": "Lihat porsi bunga dan pokok tiap cicilan serta hemat dari bayar lebih."
+  },
+  "personal-loan-calculator": {
+   "name": "Kalkulator Pinjaman Pribadi",
+   "title": "Kalkulator Pinjaman Pribadi - Cicilan, Provisi, dan Efektif",
+   "summary": "Lihat cicilan, uang diterima setelah provisi, dan bunga efektifnya."
+  },
+  "business-loan-calculator": {
+   "name": "Kalkulator Pinjaman Usaha",
+   "title": "Kalkulator Pinjaman Usaha - Cicilan, Total Biaya, dan Bunga",
+   "summary": "Perkirakan cicilan dan total biaya pinjaman usaha termasuk biaya awal."
+  },
+  "student-loan-calculator": {
+   "name": "Kalkulator Pinjaman Pendidikan",
+   "title": "Kalkulator Pinjaman Pendidikan - Lama Lunas dan Bayar Lebih",
+   "summary": "Rencanakan pelunasan dan lihat hemat dari pembayaran tambahan."
   }
  }
 }

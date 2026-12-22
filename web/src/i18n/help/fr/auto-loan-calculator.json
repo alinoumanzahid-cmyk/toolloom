@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez prix, apport, reprise, taxe, frais, taux et durée.",
+    "Lisez la mensualité, les intérêts et le total remboursé.",
+    "Ouvrez l’échéancier pour voir le solde diminuer."
+  ],
+  "benefits": [
+    "Tient compte de la reprise et de la taxe pour un montant financé réaliste.",
+    "Affiche l’échéancier par année et par mois.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur."
+  ],
+  "examples": [
+    "Une voiture à 30 000 avec 3 000 d’apport, 7 % de taxe et 500 de frais à 7 % sur 5 ans coûte 586,12 par mois.",
+    "32,600 à 7 % sur 5 ans font 645.52 par mois, avec 6,131.16 d’intérêts."
+  ],
+  "faq": [
+    {
+      "q": "Comment la taxe est-elle calculée ?",
+      "a": "Sur le prix moins la reprise. Certaines régions taxent le prix entier : vérifiez la règle locale."
+    },
+    {
+      "q": "Un apport plus élevé aide-t-il ?",
+      "a": "Oui. Vous empruntez moins, donc la mensualité et les intérêts baissent."
+    },
+    {
+      "q": "Ces chiffres sont-ils exacts ?",
+      "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
+    }
+  ]
+}

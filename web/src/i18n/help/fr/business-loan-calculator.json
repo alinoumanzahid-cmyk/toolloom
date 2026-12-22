@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez montant, frais initiaux, taux et durée.",
+    "Lisez la mensualité, les intérêts et le total remboursé.",
+    "Ouvrez l’échéancier pour voir le solde diminuer."
+  ],
+  "benefits": [
+    "Réunit frais et intérêts pour montrer le coût réel.",
+    "Affiche l’échéancier par année et par mois.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur."
+  ],
+  "examples": [
+    "50 000 à 9 % sur 5 ans avec 1 000 de frais font 1 037,92 par mois, un TAEG d’environ 9,87 %.",
+    "50,000 à 9 % sur 3 ans font 1,589.99 par mois, avec 7,239.54 d’intérêts."
+  ],
+  "faq": [
+    {
+      "q": "Quels frais saisir ?",
+      "a": "Les frais uniques du départ : dossier, traitement ou garantie."
+    },
+    {
+      "q": "Les paiements ballon sont-ils pris en compte ?",
+      "a": "Non. Le calcul suppose des mensualités égales qui soldent le prêt."
+    },
+    {
+      "q": "Ces chiffres sont-ils exacts ?",
+      "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
+    }
+  ]
+}
