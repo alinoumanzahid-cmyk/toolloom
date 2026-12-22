@@ -671,6 +671,11 @@
    "name": "Penghitung Kata",
    "title": "Penghitung Kata - Hitung Kata, Karakter, dan Kalimat",
    "summary": "Tempel atau ketik teks Anda untuk melihat jumlah kata, karakter, kalimat, dan paragraf, beserta waktu baca."
+  },
+  "file-size-calculator": {
+   "name": "Kalkulator Ukuran File",
+   "title": "Kalkulator Ukuran File - Video, Audio, Foto, dan Waktu Unggah",
+   "summary": "Hitung seberapa besar video, lagu, atau gambar, jumlahkan ukuran file Anda, dan lihat berapa lama mengirimnya."
   }
  }
 }

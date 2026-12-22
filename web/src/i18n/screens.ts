@@ -130,6 +130,7 @@ export const SCREEN_TOOLS: Record<string, string> = {
   'sign-pdf': 'sign-pdf',
   'slug-generator': 'slug-generator',
   'storage-calculator': 'storage-calculator',
+  'file-size-calculator': 'file-size-calculator',
   'text-diff-checker': 'text-diff-checker',
   'text-formatter': 'text-formatter',
   'text-to-binary': 'text-to-binary',

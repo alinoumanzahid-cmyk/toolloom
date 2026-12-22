@@ -671,6 +671,11 @@
    "name": "Wörter zählen",
    "title": "Wörter zählen - Wörter, Zeichen und Sätze zählen",
    "summary": "Fügen Sie Ihren Text ein oder tippen Sie ihn, um die Anzahl von Wörtern, Zeichen, Sätzen und Absätzen mit Lesezeit zu sehen."
+  },
+  "file-size-calculator": {
+   "name": "Dateigrößen-Rechner",
+   "title": "Dateigröße berechnen - Video, Audio, Foto und Upload-Zeit",
+   "summary": "Berechnen Sie, wie groß ein Video, Lied oder Bild wird, addieren Sie Ihre Dateien und sehen Sie, wie lange das Senden dauert."
   }
  }
 }

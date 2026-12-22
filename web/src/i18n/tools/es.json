@@ -671,6 +671,11 @@
       "name": "Contador de palabras",
       "title": "Contador de palabras - Cuenta palabras, caracteres y frases",
       "summary": "Pega o escribe tu texto para ver el número de palabras, caracteres, frases y párrafos, con el tiempo de lectura."
+    },
+    "file-size-calculator": {
+      "name": "Calculadora de tamaño de archivo",
+      "title": "Calculadora de tamaño de archivo - Vídeo, audio y fotos",
+      "summary": "Calcula cuánto ocupará un vídeo, una canción o una imagen, suma el tamaño de tus archivos y mira cuánto tardan en enviarse."
     }
   }
 }

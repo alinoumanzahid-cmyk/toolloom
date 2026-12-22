@@ -1,0 +1,35 @@
+{
+  "howTo": [
+    "Scegli Video, Audio, Immagine o I miei file.",
+    "Inserisci durata e qualità, le dimensioni dell’immagine, oppure scegli file dal dispositivo.",
+    "Leggi la dimensione in MB o GB.",
+    "Inserisci la velocità internet per vedere quanto serve per l’invio."
+  ],
+  "benefits": [
+    "Stima una registrazione prima di farla e scopri se ci sta.",
+    "Somma la dimensione esatta di più file senza caricarli.",
+    "Guarda i tempi di invio o download con la tua connessione."
+  ],
+  "examples": [
+    "10 minuti di video 1080p a 8 Mbps con audio a 128 kbps sono circa 610 MB.",
+    "Un brano di 3 minuti a 192 kbps è circa 4,32 MB."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola la dimensione di un video?",
+      "a": "Somma i bitrate video e audio per avere i bit al secondo, moltiplica per la durata in secondi e dividi per 8 per avere i byte."
+    },
+    {
+      "q": "Perché il mio file reale ha un’altra dimensione?",
+      "a": "Fotocamere e programmi cambiano il bitrate secondo l’immagine e aggiungono pochi dati. Considera il risultato una buona stima."
+    },
+    {
+      "q": "Quanto pesa una foto?",
+      "a": "Senza compressione, larghezza per altezza per 3 byte. Un JPG salvato è spesso circa un decimo, secondo immagine e qualità."
+    },
+    {
+      "q": "I miei file vengono caricati?",
+      "a": "No. Il browser legge solo nome e dimensione di ogni file; nulla lascia il dispositivo."
+    }
+  ]
+}

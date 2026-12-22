@@ -16,7 +16,8 @@ describe('short codes', () => {
     const seen = new Set<string>();
     const letters = new Set<string>();
     for (let i = 0; i < 5000; i++) { const c = newCode(); seen.add(c); for (const ch of c) letters.add(ch); }
-    expect(seen.size).toBe(5000);
+    // With 5 characters, an occasional repeat in 5,000 is expected; createShortLink retries on a clash.
+    expect(seen.size).toBeGreaterThan(4990);
     expect(letters.size).toBe(ALPHABET.length);
   });
   it('never use biased values (bytes at or above the cut-off are skipped)', () => {

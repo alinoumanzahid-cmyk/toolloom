@@ -1,0 +1,74 @@
+{
+  "tool": "file-size-calculator",
+  "cases": [
+    {
+      "name": "10 min 1080p",
+      "input": {
+        "fn": "videoBytes",
+        "args": [
+          8,
+          128,
+          600
+        ]
+      },
+      "expected": {
+        "result": 609600000
+      }
+    },
+    {
+      "name": "3 min song",
+      "input": {
+        "fn": "audioBytes",
+        "args": [
+          192,
+          180
+        ]
+      },
+      "expected": {
+        "result": 4320000
+      }
+    },
+    {
+      "name": "1 min CD audio",
+      "input": {
+        "fn": "wavBytes",
+        "args": [
+          44100,
+          16,
+          2,
+          60
+        ]
+      },
+      "expected": {
+        "result": 10584000
+      }
+    },
+    {
+      "name": "12 MP photo",
+      "input": {
+        "fn": "rawImageBytes",
+        "args": [
+          4000,
+          3000,
+          24
+        ]
+      },
+      "expected": {
+        "result": 36000000
+      }
+    },
+    {
+      "name": "100 MB at 20 Mbps",
+      "input": {
+        "fn": "transferSeconds",
+        "args": [
+          100000000,
+          20
+        ]
+      },
+      "expected": {
+        "result": 40
+      }
+    }
+  ]
+}

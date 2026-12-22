@@ -280,3 +280,4 @@
 - Fixed: a long link in the result made the page scroll sideways on phones. Links now wrap inside the box. Added a browser test at 320px and 390px.
 - Text, date and similar boxes now have the same size and rounded style as number boxes and dropdowns on every tool; added spacing between fields in the URL Shortener.
 - Short links are shorter: new codes have 5 characters (was 7) and the result is shown without "https://". Old 7-character links keep working. Fixed an outdated count in the translation unit test.
+- New tool: File Size Calculator (video, audio, picture, own files, upload time), translated into all 14 other languages.

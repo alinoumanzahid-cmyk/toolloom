@@ -671,6 +671,11 @@
       "name": "Compteur de mots",
       "title": "Compteur de mots - Mots, caractères et phrases",
       "summary": "Collez ou saisissez votre texte pour voir le nombre de mots, de caractères, de phrases et de paragraphes, avec le temps de lecture."
+    },
+    "file-size-calculator": {
+      "name": "Calculateur de taille de fichier",
+      "title": "Calculateur de taille de fichier - Vidéo, audio et photo",
+      "summary": "Estimez la taille d’une vidéo, d’un morceau ou d’une image, additionnez vos fichiers et voyez combien de temps prend leur envoi."
     }
   }
 }

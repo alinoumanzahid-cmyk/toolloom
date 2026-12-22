@@ -1,0 +1,35 @@
+{
+  "howTo": [
+    "Choisissez Vidéo, Audio, Image ou Mes fichiers.",
+    "Saisissez la durée et la qualité, les dimensions de l’image, ou choisissez des fichiers sur votre appareil.",
+    "Lisez la taille en MB ou en GB.",
+    "Indiquez votre débit internet pour voir la durée de l’envoi."
+  ],
+  "benefits": [
+    "Estimez un enregistrement avant de le faire pour savoir s’il tiendra.",
+    "Additionnez la taille exacte de plusieurs fichiers sans les envoyer.",
+    "Voyez la durée d’envoi ou de téléchargement avec votre connexion."
+  ],
+  "examples": [
+    "10 minutes de vidéo 1080p à 8 Mbps avec un son à 128 kbps pèsent environ 610 MB.",
+    "Un morceau de 3 minutes à 192 kbps pèse environ 4,32 MB."
+  ],
+  "faq": [
+    {
+      "q": "Comment calcule-t-on la taille d’une vidéo ?",
+      "a": "Additionnez les débits vidéo et audio pour obtenir des bits par seconde, multipliez par la durée en secondes, puis divisez par 8 pour obtenir des octets."
+    },
+    {
+      "q": "Pourquoi mon fichier réel a-t-il une autre taille ?",
+      "a": "Les caméras et les logiciels font varier le débit selon l’image et ajoutent quelques données. Considérez le résultat comme une bonne estimation."
+    },
+    {
+      "q": "Quelle est la taille d’une photo ?",
+      "a": "Avant compression, largeur × hauteur × 3 octets. Un JPG enregistré fait souvent environ un dixième de cela, selon l’image et la qualité."
+    },
+    {
+      "q": "Mes fichiers sont-ils envoyés ?",
+      "a": "Non. Votre navigateur lit seulement le nom et la taille de chaque fichier ; rien ne quitte votre appareil."
+    }
+  ]
+}

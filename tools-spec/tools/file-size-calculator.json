@@ -1,0 +1,53 @@
+{
+  "slug": "file-size-calculator",
+  "name": "File Size Calculator",
+  "category": "converters",
+  "title": "File Size Calculator - Video, Audio, Photo and Upload Time",
+  "description": "Estimate the size of a video, audio recording or picture, add up the size of your own files, and see how long they take to upload. Free and private.",
+  "summary": "Work out how big a video, song or picture will be, check the total size of your files, and see how long they take to send.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+  "status": "published",
+  "howTo": [
+    "Choose Video, Audio, Picture or My files.",
+    "Enter the length and quality, or the picture dimensions, or choose files from your device.",
+    "Read the size in MB or GB.",
+    "Enter your internet speed to see how long sending it takes."
+  ],
+  "benefits": [
+    "Estimate a recording before you make it, so you know whether it will fit.",
+    "Add up the exact size of several files without uploading them.",
+    "See upload or download time for your internet speed."
+  ],
+  "examples": [
+    "10 minutes of 1080p video at 8 Mbps with 128 kbps sound is about 610 MB.",
+    "A 3-minute song at 192 kbps is about 4.32 MB."
+  ],
+  "faq": [
+    {
+      "q": "How is video file size calculated?",
+      "a": "Add the video and audio bitrates to get bits per second, multiply by the length in seconds, then divide by 8 to get bytes."
+    },
+    {
+      "q": "Why is my real file a different size?",
+      "a": "Cameras and editors change the bitrate as the picture changes, and add a little extra data. Treat the result as a close estimate."
+    },
+    {
+      "q": "What size is a photo?",
+      "a": "Before compression, width times height times 3 bytes. A saved JPG is often around a tenth of that, depending on the picture and quality."
+    },
+    {
+      "q": "Are my files uploaded?",
+      "a": "No. Your browser only reads each file's name and size, and nothing leaves your device."
+    }
+  ],
+  "related": [
+    "storage-calculator",
+    "video-compressor",
+    "image-compressor"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

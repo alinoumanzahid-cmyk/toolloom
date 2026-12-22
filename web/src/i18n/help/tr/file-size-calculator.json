@@ -1,0 +1,35 @@
+{
+  "howTo": [
+    "Video, Ses, Resim veya Dosyalarım seçeneğini seçin.",
+    "Süre ve kaliteyi ya da resim ölçülerini girin veya cihazınızdan dosya seçin.",
+    "Boyutu MB veya GB olarak okuyun.",
+    "Gönderme süresini görmek için internet hızınızı girin."
+  ],
+  "benefits": [
+    "Kaydı yapmadan önce sığıp sığmayacağını öğrenin.",
+    "Birkaç dosyanın tam boyutunu yüklemeden toplayın.",
+    "Bağlantınıza göre yükleme veya indirme süresini görün."
+  ],
+  "examples": [
+    "8 Mbps görüntü ve 128 kbps sesli 10 dakikalık 1080p video yaklaşık 610 MB’dir.",
+    "192 kbps’lik 3 dakikalık bir şarkı yaklaşık 4,32 MB’dir."
+  ],
+  "faq": [
+    {
+      "q": "Video dosyası boyutu nasıl hesaplanır?",
+      "a": "Video ve ses bit hızlarını toplayın, saniye cinsinden süreyle çarpın ve bayt için 8’e bölün."
+    },
+    {
+      "q": "Gerçek dosyam neden farklı boyutta?",
+      "a": "Kameralar ve düzenleyiciler bit hızını görüntüye göre değiştirir ve biraz ek veri ekler. Sonucu yakın bir tahmin sayın."
+    },
+    {
+      "q": "Bir fotoğraf ne kadar yer tutar?",
+      "a": "Sıkıştırmadan önce genişlik × yükseklik × 3 bayt. Kaydedilen JPG, görüntü ve kaliteye göre çoğunlukla bunun onda biri kadardır."
+    },
+    {
+      "q": "Dosyalarım yükleniyor mu?",
+      "a": "Hayır. Tarayıcınız yalnızca dosya adını ve boyutunu okur; hiçbir şey cihazınızdan çıkmaz."
+    }
+  ]
+}

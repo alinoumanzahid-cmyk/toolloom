@@ -671,6 +671,11 @@
    "name": "Word Counter",
    "title": "Word Counter - Count Words, Characters and Sentences",
    "summary": "Paste or type your text to see word, character, sentence and paragraph counts with reading time."
+  },
+  "file-size-calculator": {
+   "name": "File Size Calculator",
+   "title": "File Size Calculator - Video, Audio, Photo and Upload Time",
+   "summary": "Work out how big a video, song or picture will be, check the total size of your files, and see how long they take to send."
   }
  }
 }

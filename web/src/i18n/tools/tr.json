@@ -118,9 +118,9 @@
    "summary": "Bir görsel ekleyin, üzerinde herhangi bir yere tıklayarak tam rengi HEX, RGB ve HSL olarak alın ve resimdeki ana renkleri görün."
   },
   "compound-interest-calculator": {
-    "name": "Bileşik Faiz Hesaplama",
-    "title": "Bileşik Faiz Hesaplama - Aylık Katkılarla",
-    "summary": "Başlangıç tutarını, faiz oranını ve yıl sayısını, isterseniz aylık para yatırmayı da girerek son bakiyenizi ve bunun ne kadarının faiz olduğunu görün."
+   "name": "Bileşik Faiz Hesaplama",
+   "title": "Bileşik Faiz Hesaplama - Aylık Katkılarla",
+   "summary": "Başlangıç tutarını, faiz oranını ve yıl sayısını, isterseniz aylık para yatırmayı da girerek son bakiyenizi ve bunun ne kadarının faiz olduğunu görün."
   },
   "countdown-calculator": {
    "name": "Geri Sayım",
@@ -671,6 +671,11 @@
    "name": "Kelime Sayacı",
    "title": "Kelime Sayacı - Kelime, Karakter ve Cümle Sayın",
    "summary": "Metninizi yapıştırın veya yazın; kelime, karakter, cümle ve paragraf sayılarını okuma süresiyle birlikte görün."
+  },
+  "file-size-calculator": {
+   "name": "Dosya Boyutu Hesaplayıcı",
+   "title": "Dosya Boyutu Hesaplama - Video, Ses, Fotoğraf ve Yükleme Süresi",
+   "summary": "Bir videonun, şarkının veya resmin ne kadar yer tutacağını hesaplayın, dosyalarınızı toplayın ve gönderme süresini görün."
   }
  }
 }

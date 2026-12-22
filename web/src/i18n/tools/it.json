@@ -671,6 +671,11 @@
    "name": "Conta parole",
    "title": "Conta parole - Conta parole, caratteri e frasi",
    "summary": "Incolla o scrivi il testo per vedere il numero di parole, caratteri, frasi e paragrafi, con il tempo di lettura."
+  },
+  "file-size-calculator": {
+   "name": "Calcolatore dimensione file",
+   "title": "Calcolatore dimensione file - Video, audio e foto",
+   "summary": "Scopri quanto sarà grande un video, un brano o un’immagine, somma le dimensioni dei tuoi file e guarda quanto serve per inviarli."
   }
  }
 }

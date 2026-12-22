@@ -1,0 +1,35 @@
+{
+  "howTo": [
+    "Elige Vídeo, Audio, Imagen o Mis archivos.",
+    "Introduce la duración y la calidad, las dimensiones de la imagen, o elige archivos de tu dispositivo.",
+    "Lee el tamaño en MB o GB.",
+    "Introduce tu velocidad de internet para ver cuánto tarda el envío."
+  ],
+  "benefits": [
+    "Calcula una grabación antes de hacerla para saber si cabrá.",
+    "Suma el tamaño exacto de varios archivos sin subirlos.",
+    "Consulta el tiempo de subida o descarga según tu conexión."
+  ],
+  "examples": [
+    "10 minutos de vídeo 1080p a 8 Mbps con sonido a 128 kbps ocupan unos 610 MB.",
+    "Una canción de 3 minutos a 192 kbps ocupa unos 4,32 MB."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula el tamaño de un vídeo?",
+      "a": "Suma las tasas de bits de vídeo y audio para obtener bits por segundo, multiplica por la duración en segundos y divide entre 8 para obtener bytes."
+    },
+    {
+      "q": "¿Por qué mi archivo real tiene otro tamaño?",
+      "a": "Las cámaras y los editores cambian la tasa de bits según la imagen y añaden algunos datos. Toma el resultado como una buena estimación."
+    },
+    {
+      "q": "¿Cuánto ocupa una foto?",
+      "a": "Sin comprimir, ancho por alto por 3 bytes. Un JPG guardado suele ocupar cerca de una décima parte, según la imagen y la calidad."
+    },
+    {
+      "q": "¿Se suben mis archivos?",
+      "a": "No. Tu navegador solo lee el nombre y el tamaño de cada archivo; nada sale de tu dispositivo."
+    }
+  ]
+}

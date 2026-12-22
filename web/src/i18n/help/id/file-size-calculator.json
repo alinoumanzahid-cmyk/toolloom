@@ -1,0 +1,35 @@
+{
+  "howTo": [
+    "Pilih Video, Audio, Gambar, atau File saya.",
+    "Masukkan durasi dan kualitas, atau ukuran gambar, atau pilih file dari perangkat.",
+    "Baca ukurannya dalam MB atau GB.",
+    "Masukkan kecepatan internet untuk melihat lama pengiriman."
+  ],
+  "benefits": [
+    "Perkirakan rekaman sebelum membuatnya agar tahu apakah muat.",
+    "Jumlahkan ukuran tepat beberapa file tanpa mengunggahnya.",
+    "Lihat waktu unggah atau unduh sesuai koneksi Anda."
+  ],
+  "examples": [
+    "10 menit video 1080p pada 8 Mbps dengan suara 128 kbps sekitar 610 MB.",
+    "Lagu 3 menit pada 192 kbps sekitar 4,32 MB."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana ukuran video dihitung?",
+      "a": "Jumlahkan bitrate video dan audio, kalikan dengan durasi dalam detik, lalu bagi 8 untuk mendapatkan byte."
+    },
+    {
+      "q": "Mengapa ukuran file asli berbeda?",
+      "a": "Kamera dan editor mengubah bitrate sesuai gambar dan menambah sedikit data. Anggap hasilnya perkiraan yang dekat."
+    },
+    {
+      "q": "Berapa ukuran sebuah foto?",
+      "a": "Sebelum kompresi, lebar × tinggi × 3 byte. JPG tersimpan sering sekitar sepersepuluhnya, tergantung gambar dan kualitas."
+    },
+    {
+      "q": "Apakah file saya diunggah?",
+      "a": "Tidak. Browser hanya membaca nama dan ukuran file; tidak ada yang keluar dari perangkat Anda."
+    }
+  ]
+}

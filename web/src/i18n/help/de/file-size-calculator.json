@@ -1,0 +1,35 @@
+{
+  "howTo": [
+    "Wählen Sie Video, Audio, Bild oder Meine Dateien.",
+    "Geben Sie Länge und Qualität oder die Bildmaße ein, oder wählen Sie Dateien von Ihrem Gerät.",
+    "Lesen Sie die Größe in MB oder GB ab.",
+    "Geben Sie Ihre Internetgeschwindigkeit ein, um die Dauer zu sehen."
+  ],
+  "benefits": [
+    "Schätzen Sie eine Aufnahme vorab und wissen Sie, ob sie passt.",
+    "Addieren Sie die genaue Größe mehrerer Dateien, ohne sie hochzuladen.",
+    "Sehen Sie die Upload- oder Download-Zeit für Ihre Leitung."
+  ],
+  "examples": [
+    "10 Minuten 1080p-Video mit 8 Mbps und Ton mit 128 kbps sind etwa 610 MB.",
+    "Ein 3-Minuten-Lied mit 192 kbps ist etwa 4,32 MB groß."
+  ],
+  "faq": [
+    {
+      "q": "Wie berechnet man die Größe eines Videos?",
+      "a": "Video- und Audio-Bitrate addieren ergibt Bits pro Sekunde. Mal die Länge in Sekunden, geteilt durch 8, ergibt Byte."
+    },
+    {
+      "q": "Warum ist meine echte Datei anders groß?",
+      "a": "Kameras und Programme ändern die Bitrate je nach Bild und fügen etwas Zusatzdaten hinzu. Das Ergebnis ist eine gute Schätzung."
+    },
+    {
+      "q": "Wie groß ist ein Foto?",
+      "a": "Unkomprimiert Breite mal Höhe mal 3 Byte. Ein gespeichertes JPG hat oft etwa ein Zehntel davon, je nach Motiv und Qualität."
+    },
+    {
+      "q": "Werden meine Dateien hochgeladen?",
+      "a": "Nein. Der Browser liest nur Name und Größe jeder Datei; nichts verlässt Ihr Gerät."
+    }
+  ]
+}
