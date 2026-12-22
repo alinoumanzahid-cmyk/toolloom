@@ -278,3 +278,4 @@
 
 ## 2026-12-22 - URL Shortener phone layout
 - Fixed: a long link in the result made the page scroll sideways on phones. Links now wrap inside the box. Added a browser test at 320px and 390px.
+- Text, date and similar boxes now have the same size and rounded style as number boxes and dropdowns on every tool; added spacing between fields in the URL Shortener.

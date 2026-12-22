@@ -51,7 +51,7 @@ export function UrlShortener() {
 
   return (
     <section className="tool-box" aria-label={s('ariaLabel')}>
-      <form onSubmit={shorten}>
+      <form className="stack-form" onSubmit={shorten}>
         <label className="field"><span>{s('linkLabel')}</span>
           <input type="text" inputMode="url" value={url} onChange={(e) => setUrl(e.target.value)} placeholder={s('linkPlaceholder')} spellCheck={false} autoComplete="off" /></label>
         <div className="actions"><button type="submit" className="btn btn-primary" disabled={busy}>{busy ? s('shortening') : s('shorten')}</button></div>
@@ -69,7 +69,7 @@ export function UrlShortener() {
 
       <h2>{s('reportTitle')}</h2>
       <p className="muted">{s('reportIntro')}</p>
-      <form onSubmit={report}>
+      <form className="stack-form" onSubmit={report}>
         <label className="field"><span>{s('reportLinkLabel')}</span>
           <input type="text" value={link} onChange={(e) => setLink(e.target.value)} placeholder={s('reportLinkPlaceholder')} spellCheck={false} autoComplete="off" /></label>
         <label className="field"><span>{s('reasonLabel')}</span>

@@ -65,7 +65,7 @@ ul, ol { padding-left: 1.3em; }
 .btn-quiet { border-color: transparent; background: transparent; color: var(--muted); min-height: 36px; padding: 4px 10px; }
 .controls { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 16px 0; align-items: end; }
 .field { display: flex; flex-direction: column; gap: 6px; font-size: 0.95rem; }
-.field input[type='number'], .field select { padding: 10px; border: 1px solid var(--border); border-radius: 8px; font: inherit; background: var(--panel); min-height: 44px; }
+.field input:where(:not([type='range'], [type='checkbox'], [type='radio'], [type='file'], [type='color'])), .field select { padding: 10px; border: 1px solid var(--border); border-radius: 8px; font: inherit; background: var(--panel); min-height: 44px; }
 .field input[type='range'] { width: 100%; min-height: 32px; }
 .check { display: flex; align-items: center; gap: 8px; min-height: 44px; }
 .check input { width: 20px; height: 20px; }
@@ -270,6 +270,7 @@ h2 { padding-top: 0.2em; }
 .big-result { font-size: 2.5rem; font-weight: 700; margin: 0.5rem 0; font-variant-numeric: tabular-nums; }
 /* Links have no spaces, so they must be allowed to break anywhere or they widen phone screens. */
 .short-result p { overflow-wrap: anywhere; }
+.stack-form .field { margin-bottom: 12px; }
 .short-result .big-result { font-size: clamp(1rem, 4.4vw, 2rem); }
 
 .wc-text.nowrap { white-space: pre; overflow-x: auto; font-size: 0.8125rem; }
