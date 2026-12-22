@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Pilih yang dicari lalu isi yang lain.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Satu alat untuk lima pertanyaan tabungan dan investasi.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "10.000 ditambah 200 per bulan, 6% selama 120 bulan menjadi 50.969,84.",
+    "Agar 5.000 menjadi 50.000 dalam 60 bulan pada 5%, tambah 640,87 per bulan."
+  ],
+  "faq": [
+    {
+      "q": "Kapan pembayaran ditambahkan?",
+      "a": "Di akhir setiap periode."
+    },
+    {
+      "q": "Apa itu nilai waktu uang?",
+      "a": "Uang hari ini lebih bernilai karena bisa menghasilkan bunga."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

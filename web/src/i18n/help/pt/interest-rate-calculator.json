@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe valor, parcela mensal e número de meses.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Mostra a taxa real por trás de uma oferta de parcela.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "20.000 pagos a 400 por mês em 60 meses são 7,420% ao ano.",
+    "10.000 pagos a 888,49 por mês em 12 meses são 12,000% ao ano."
+  ],
+  "faq": [
+    {
+      "q": "Por que às vezes não há resultado?",
+      "a": "Se as parcelas somam menos que o empréstimo, nenhuma taxa explica."
+    },
+    {
+      "q": "Inclui taxas?",
+      "a": "Só se estiverem no valor ou na parcela. Use a calculadora de CET."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

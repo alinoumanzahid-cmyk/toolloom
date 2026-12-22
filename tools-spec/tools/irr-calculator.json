@@ -1,0 +1,49 @@
+{
+  "slug": "irr-calculator",
+  "name": "IRR Calculator",
+  "category": "calculators",
+  "title": "IRR Calculator - Internal Rate of Return and NPV",
+  "description": "Find the internal rate of return and net present value of a series of cash flows. Free and private.",
+  "summary": "Find the internal rate of return and net present value of a series of cash flows.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your investment as a negative number, then each later cash flow on its own line.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Shows IRR, total gain and NPV together.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "Investing 10,000 and getting back 3,000, 4,000, 5,000 and 2,000 gives an IRR of 15.322%.",
+    "Investing 1,000 and getting 1,100 one period later gives an IRR of 10.000%."
+  ],
+  "faq": [
+    {
+      "q": "Is the IRR a yearly rate?",
+      "a": "Only if your cash flows are one year apart. Monthly flows give a monthly rate."
+    },
+    {
+      "q": "Can there be more than one IRR?",
+      "a": "Yes, when the cash flows change sign several times. NPV is then a safer guide."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "compound-interest-calculator",
+    "loan-emi-calculator",
+    "finance-calculator",
+    "interest-rate-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

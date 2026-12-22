@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez la mise en négatif puis chaque flux sur une ligne.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Affiche TRI, gain total et VAN ensemble.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Investir 10 000 et recevoir 3 000, 4 000, 5 000 et 2 000 donne un TRI de 15,322 %.",
+    "Investir 1 000 et recevoir 1 100 une période plus tard donne un TRI de 10,000 %."
+  ],
+  "faq": [
+    {
+      "q": "Le TRI est-il annuel ?",
+      "a": "Seulement si les flux sont espacés d’un an. Des flux mensuels donnent un taux mensuel."
+    },
+    {
+      "q": "Peut-il y avoir plusieurs TRI ?",
+      "a": "Oui, quand les flux changent plusieurs fois de signe. La VAN est alors plus sûre."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

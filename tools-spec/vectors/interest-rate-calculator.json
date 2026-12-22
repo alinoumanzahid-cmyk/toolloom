@@ -1,0 +1,75 @@
+{
+  "tool": "interest-rate-calculator",
+  "cases": [
+    {
+      "name": "loanRate [20000, 400, 60]",
+      "input": {
+        "fn": "loanRate",
+        "args": [
+          20000,
+          400,
+          60
+        ]
+      },
+      "expected": {
+        "result": 7.420096
+      }
+    },
+    {
+      "name": "loanRate [10000, 888.49, 12]",
+      "input": {
+        "fn": "loanRate",
+        "args": [
+          10000,
+          888.49,
+          12
+        ]
+      },
+      "expected": {
+        "result": 12.000452
+      }
+    },
+    {
+      "name": "loanRate [5000, 200, 30]",
+      "input": {
+        "fn": "loanRate",
+        "args": [
+          5000,
+          200,
+          30
+        ]
+      },
+      "expected": {
+        "result": 14.628992
+      }
+    },
+    {
+      "name": "loanRate [100000, 800, 240]",
+      "input": {
+        "fn": "loanRate",
+        "args": [
+          100000,
+          800,
+          240
+        ]
+      },
+      "expected": {
+        "result": 7.408376
+      }
+    },
+    {
+      "name": "loanRate [3000, 110, 36]",
+      "input": {
+        "fn": "loanRate",
+        "args": [
+          3000,
+          110,
+          36
+        ]
+      },
+      "expected": {
+        "result": 19.021056
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Betrag, Monatsrate und Anzahl Monate ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Zeigt den wahren Zins hinter einem Ratenangebot.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "20.000 mit 400 monatlich über 60 Monate zurückgezahlt sind 7,420 % pro Jahr.",
+    "10.000 mit 888,49 monatlich über 12 Monate sind 12,000 % pro Jahr."
+  ],
+  "faq": [
+    {
+      "q": "Warum gibt es manchmal kein Ergebnis?",
+      "a": "Ergeben die Raten weniger als der Kredit, erklärt das kein Zinssatz."
+    },
+    {
+      "q": "Sind Gebühren enthalten?",
+      "a": "Nur wenn sie in Betrag oder Rate stecken. Nutzen Sie den Effektivzins-Rechner."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

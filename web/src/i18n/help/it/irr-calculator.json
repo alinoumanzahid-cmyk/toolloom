@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci l’investimento in negativo e ogni flusso su una riga.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Mostra insieme TIR, guadagno e VAN.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Investire 10.000 e ricevere 3.000, 4.000, 5.000 e 2.000 dà un TIR del 15,322%.",
+    "Investire 1.000 e ricevere 1.100 un periodo dopo dà un TIR del 10,000%."
+  ],
+  "faq": [
+    {
+      "q": "Il TIR è annuo?",
+      "a": "Solo se i flussi distano un anno. Flussi mensili danno un tasso mensile."
+    },
+    {
+      "q": "Possono esserci più TIR?",
+      "a": "Sì, se i flussi cambiano segno più volte. Il VAN è allora più sicuro."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

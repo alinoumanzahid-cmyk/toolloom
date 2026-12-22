@@ -1,0 +1,49 @@
+{
+  "slug": "apr-calculator",
+  "name": "APR Calculator",
+  "category": "calculators",
+  "title": "APR Calculator - True Yearly Cost of a Loan with Fees",
+  "description": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly. Free and private.",
+  "summary": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the amount, rate, term, fees added to the loan and fees paid at the start.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Shows fees and interest as one yearly rate.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "200,000 at 6.5% for 30 years with 3,000 added and 2,000 paid is an APR of 6.741%.",
+    "10,000 at 8% for 3 years with 300 paid at the start is an APR of 10.081%."
+  ],
+  "faq": [
+    {
+      "q": "Why is APR higher than the interest rate?",
+      "a": "It also counts the fees you pay to get the loan."
+    },
+    {
+      "q": "Will it match my lender exactly?",
+      "a": "Not always. Rules for which fees count differ between countries."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "compound-interest-calculator",
+    "loan-emi-calculator",
+    "finance-calculator",
+    "interest-rate-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -706,6 +706,36 @@
    "name": "助学贷款计算器",
    "title": "助学贷款计算器 - 还清时间与提前还款",
    "summary": "规划还款，查看额外还款如何缩短期限并节省利息。"
+  },
+  "finance-calculator": {
+   "name": "理财计算器",
+   "title": "理财计算器 - 终值、支付额、利率与期数",
+   "summary": "求解货币时间价值：终值、现值、支付额、利率或期数。"
+  },
+  "interest-rate-calculator": {
+   "name": "利率计算器",
+   "title": "利率计算器 - 反推贷款利率",
+   "summary": "根据金额、月供和月数求贷款年利率。"
+  },
+  "simple-interest-calculator": {
+   "name": "单利计算器",
+   "title": "单利计算器 - 按年、月或天计息",
+   "summary": "计算按年、月或天的单利与本息合计。"
+  },
+  "apr-calculator": {
+   "name": "实际年利率计算器",
+   "title": "APR 计算器 - 贷款的真实年成本",
+   "summary": "把利率和费用换算成实际年利率以便比较。"
+  },
+  "irr-calculator": {
+   "name": "IRR 计算器",
+   "title": "IRR 计算器 - 内部收益率与净现值",
+   "summary": "计算一组现金流的内部收益率和净现值。"
+  },
+  "bond-calculator": {
+   "name": "债券计算器",
+   "title": "债券计算器 - 价格、到期收益率与票息",
+   "summary": "由收益率求债券价格，或由价格求收益率。"
   }
  }
 }

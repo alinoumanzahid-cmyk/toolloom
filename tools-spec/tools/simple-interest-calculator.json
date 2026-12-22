@@ -1,0 +1,49 @@
+{
+  "slug": "simple-interest-calculator",
+  "name": "Simple Interest Calculator",
+  "category": "calculators",
+  "title": "Simple Interest Calculator - Years, Months or Days",
+  "description": "Work out simple interest and the total amount for any period in years, months or days. Free and private.",
+  "summary": "Work out simple interest and the total amount for any period in years, months or days.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the amount, yearly rate and time, and choose the unit.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Handles periods counted in days.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "5,000 at 6% for 3 years earns 900.00 of interest.",
+    "10,000 at 8% for 90 days earns 197.26 of interest."
+  ],
+  "faq": [
+    {
+      "q": "What is simple interest?",
+      "a": "Interest charged only on the original amount, not on earlier interest."
+    },
+    {
+      "q": "How are days counted?",
+      "a": "As a fraction of a 365-day year."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "compound-interest-calculator",
+    "loan-emi-calculator",
+    "finance-calculator",
+    "interest-rate-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

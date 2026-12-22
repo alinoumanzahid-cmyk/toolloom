@@ -706,6 +706,36 @@
    "name": "Student Loan Calculator",
    "title": "Student Loan Calculator - Payoff Time and Extra Payments",
    "summary": "Plan student loan repayment and see how extra payments shorten it and save interest."
+  },
+  "finance-calculator": {
+   "name": "Finance Calculator",
+   "title": "Finance Calculator - Future Value, Payment, Rate and Periods",
+   "summary": "Solve any time value of money question: future value, present value, payment, rate or periods."
+  },
+  "interest-rate-calculator": {
+   "name": "Interest Rate Calculator",
+   "title": "Interest Rate Calculator - Find the Rate on a Loan",
+   "summary": "Find the yearly interest rate hidden in a loan from the amount, payment and number of months."
+  },
+  "simple-interest-calculator": {
+   "name": "Simple Interest Calculator",
+   "title": "Simple Interest Calculator - Years, Months or Days",
+   "summary": "Work out simple interest and the total amount for any period in years, months or days."
+  },
+  "apr-calculator": {
+   "name": "APR Calculator",
+   "title": "APR Calculator - True Yearly Cost of a Loan with Fees",
+   "summary": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly."
+  },
+  "irr-calculator": {
+   "name": "IRR Calculator",
+   "title": "IRR Calculator - Internal Rate of Return and NPV",
+   "summary": "Find the internal rate of return and net present value of a series of cash flows."
+  },
+  "bond-calculator": {
+   "name": "Bond Calculator",
+   "title": "Bond Calculator - Bond Price, Yield to Maturity and Coupons",
+   "summary": "Work out a bond's price from its yield, or its yield to maturity from its price."
   }
  }
 }

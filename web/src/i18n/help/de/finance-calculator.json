@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Wählen Sie die gesuchte Größe und füllen Sie die übrigen aus.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Ein Werkzeug für fünf Fragen zum Sparen und Anlegen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "10.000 plus 200 monatlich zu 6 % über 120 Monate ergeben 50.969,84.",
+    "Um 5.000 in 60 Monaten bei 5 % auf 50.000 zu bringen, zahlen Sie monatlich 640,87 ein."
+  ],
+  "faq": [
+    {
+      "q": "Wann werden die Raten eingezahlt?",
+      "a": "Am Ende jeder Periode."
+    },
+    {
+      "q": "Was ist der Zeitwert des Geldes?",
+      "a": "Geld heute ist mehr wert als später, weil es Zinsen bringen kann."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

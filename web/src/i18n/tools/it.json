@@ -706,6 +706,36 @@
    "name": "Calcolatore prestito studenti",
    "title": "Calcolatore prestito studenti - Durata e versamenti extra",
    "summary": "Pianifica il rimborso e vedi quanto i versamenti extra lo accorciano."
+  },
+  "finance-calculator": {
+   "name": "Calcolatrice finanziaria",
+   "title": "Calcolatrice finanziaria - Valore futuro, rata e tasso",
+   "summary": "Risolvi il valore temporale del denaro: futuro, attuale, versamento, tasso o periodi."
+  },
+  "interest-rate-calculator": {
+   "name": "Calcolatore del tasso di interesse",
+   "title": "Calcolatore del tasso di interesse - Il tasso del prestito",
+   "summary": "Trova il tasso annuo di un prestito da importo, rata e mesi."
+  },
+  "simple-interest-calculator": {
+   "name": "Calcolatore interesse semplice",
+   "title": "Calcolatore interesse semplice - Anni, mesi o giorni",
+   "summary": "Calcola l’interesse semplice e il totale su anni, mesi o giorni."
+  },
+  "apr-calculator": {
+   "name": "Calcolatore TAEG",
+   "title": "Calcolatore TAEG - Costo annuo reale di un prestito",
+   "summary": "Trasforma tasso e spese di un prestito nel TAEG per confrontare le offerte."
+  },
+  "irr-calculator": {
+   "name": "Calcolatore TIR",
+   "title": "Calcolatore TIR - Tasso interno di rendimento e VAN",
+   "summary": "Trova TIR e valore attuale netto di una serie di flussi di cassa."
+  },
+  "bond-calculator": {
+   "name": "Calcolatore obbligazioni",
+   "title": "Calcolatore obbligazioni - Prezzo, rendimento e cedole",
+   "summary": "Calcola il prezzo di un’obbligazione dal rendimento, o il rendimento dal prezzo."
   }
  }
 }

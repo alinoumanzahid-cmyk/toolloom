@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Seçim yapıp nominal, kupon, yıl ve fiyat ya da getiriyi girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "İki yönlü çalışır.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "1.000’lik, %5 kuponlu, 10 yıllık, %6 getirili tahvil 925,61 eder.",
+    "1.000’lik %5 kuponlu 5 yıllık tahvile 950 ödemek %6,178 getirir."
+  ],
+  "faq": [
+    {
+      "q": "Getiri artınca fiyat neden düşer?",
+      "a": "Sabit kupon cazibesini yitirir, alıcı az öder."
+    },
+    {
+      "q": "İşlemiş faiz dahil mi?",
+      "a": "Hayır. Kupon ödemesinden hemen sonra alım varsayılır."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Scegli cosa calcolare e inserisci nominale, cedola, anni e prezzo o rendimento.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Funziona nei due sensi.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Un titolo da 1.000, cedola 5%, 10 anni, rendimento 6% vale 925,61.",
+    "Pagare 950 un titolo da 1.000, cedola 5%, 5 anni rende il 6,178%."
+  ],
+  "faq": [
+    {
+      "q": "Perché il prezzo scende se i rendimenti salgono?",
+      "a": "Le cedole fisse attirano meno, quindi si paga meno."
+    },
+    {
+      "q": "Include il rateo?",
+      "a": "No. Si presume l’acquisto subito dopo una cedola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutar, faiz, vade, eklenen ve peşin masrafları girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Masraf ve faizi tek oranda toplar.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "200.000, %6,5, 30 yıl, 3.000 eklenen, 2.000 peşin: oran %6,741.",
+    "10.000, %8, 3 yıl, 300 peşin masraf: oran %10,081."
+  ],
+  "faq": [
+    {
+      "q": "Oran neden faizden yüksek?",
+      "a": "Krediyi almak için ödenen masrafları da içerir."
+    },
+    {
+      "q": "Bankayla birebir tutar mı?",
+      "a": "Her zaman değil. Sayılan masraflar ülkeye göre değişir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

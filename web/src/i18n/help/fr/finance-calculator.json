@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Choisissez l’inconnue puis remplissez les autres champs.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Un seul outil pour cinq questions d’épargne et d’investissement.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "10 000 plus 200 par mois à 6 % pendant 120 mois donnent 50 969,84.",
+    "Pour passer de 5 000 à 50 000 en 60 mois à 5 %, versez 640,87 par mois."
+  ],
+  "faq": [
+    {
+      "q": "Quand les versements sont-ils ajoutés ?",
+      "a": "À la fin de chaque période."
+    },
+    {
+      "q": "Qu’est-ce que la valeur temps de l’argent ?",
+      "a": "Une somme aujourd’hui vaut plus que plus tard, car elle peut rapporter des intérêts."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Pilih perhitungan, isi nominal, kupon, tahun, dan harga atau imbal hasil.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Bekerja dua arah.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Obligasi 1.000, kupon 5%, 10 tahun, imbal 6% bernilai 925,61.",
+    "Membeli obligasi 1.000 kupon 5% 5 tahun seharga 950 memberi 6,178%."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa harga turun saat imbal hasil naik?",
+      "a": "Kupon tetap jadi kurang menarik sehingga dibayar lebih murah."
+    },
+    {
+      "q": "Apakah bunga berjalan dihitung?",
+      "a": "Tidak. Dianggap membeli tepat setelah kupon dibayar."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

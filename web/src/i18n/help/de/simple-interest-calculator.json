@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Betrag, Jahreszins und Zeit ein und wählen Sie die Einheit.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Rechnet auch taggenau.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "5.000 zu 6 % über 3 Jahre bringen 900,00 Zinsen.",
+    "10.000 zu 8 % über 90 Tage bringen 197,26 Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Was sind einfache Zinsen?",
+      "a": "Zinsen nur auf den Anfangsbetrag, ohne Zinseszins."
+    },
+    {
+      "q": "Wie werden Tage gezählt?",
+      "a": "Als Anteil eines Jahres mit 365 Tagen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

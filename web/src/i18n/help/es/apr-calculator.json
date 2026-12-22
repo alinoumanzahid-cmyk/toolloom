@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce importe, interés, plazo, comisiones sumadas y comisiones pagadas.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Reúne comisiones e intereses en una sola tasa anual.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "200.000 al 6,5% a 30 años con 3.000 sumados y 2.000 pagados: TAE del 6,741%.",
+    "10.000 al 8% a 3 años con 300 pagados al inicio: TAE del 10,081%."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué la TAE supera al interés?",
+      "a": "Porque incluye las comisiones para obtener el préstamo."
+    },
+    {
+      "q": "¿Coincidirá con mi banco?",
+      "a": "No siempre. Las comisiones que cuentan varían según el país."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

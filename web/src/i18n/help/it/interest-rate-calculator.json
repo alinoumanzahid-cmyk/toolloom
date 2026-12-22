@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci importo, rata mensile e numero di mesi.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Mostra il tasso reale dietro un’offerta a rate.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "20.000 rimborsati a 400 al mese per 60 mesi sono il 7,420% annuo.",
+    "10.000 rimborsati a 888,49 al mese per 12 mesi sono il 12,000% annuo."
+  ],
+  "faq": [
+    {
+      "q": "Perché a volte non c’è risultato?",
+      "a": "Se le rate sommano meno del prestito, nessun tasso lo spiega."
+    },
+    {
+      "q": "Include le spese?",
+      "a": "Solo se sono nell’importo o nella rata. Usa il calcolatore TAEG."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

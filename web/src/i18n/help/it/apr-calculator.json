@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci importo, tasso, durata, spese aggiunte e spese pagate.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Riunisce spese e interessi in un unico tasso annuo.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "200.000 al 6,5% in 30 anni con 3.000 aggiunti e 2.000 pagati: TAEG 6,741%.",
+    "10.000 all’8% in 3 anni con 300 pagati all’inizio: TAEG 10,081%."
+  ],
+  "faq": [
+    {
+      "q": "Perché il TAEG supera il tasso?",
+      "a": "Conta anche le spese per ottenere il prestito."
+    },
+    {
+      "q": "Coinciderà con la banca?",
+      "a": "Non sempre. Le spese considerate variano per paese."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

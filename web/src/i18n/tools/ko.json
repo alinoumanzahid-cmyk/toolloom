@@ -706,6 +706,36 @@
    "name": "학자금 대출 계산기",
    "title": "학자금 대출 계산기 - 상환 기간과 추가 상환",
    "summary": "상환 계획을 세우고 추가 상환의 절약 효과를 확인합니다."
+  },
+  "finance-calculator": {
+   "name": "재무 계산기",
+   "title": "재무 계산기 - 미래가치·납입액·이율·기간",
+   "summary": "미래가치, 현재가치, 납입액, 이율, 기간 중 하나를 구합니다."
+  },
+  "interest-rate-calculator": {
+   "name": "이자율 계산기",
+   "title": "이자율 계산기 - 대출 금리 역산",
+   "summary": "대출액, 월 상환액, 개월 수로 연이율을 구합니다."
+  },
+  "simple-interest-calculator": {
+   "name": "단리 계산기",
+   "title": "단리 계산기 - 연·월·일 이자 계산",
+   "summary": "연, 월, 일 기간의 단리 이자와 합계를 계산합니다."
+  },
+  "apr-calculator": {
+   "name": "실질 연이율 계산기",
+   "title": "APR 계산기 - 대출의 실제 연간 비용",
+   "summary": "이율과 수수료를 실질 연이율로 바꿔 비교합니다."
+  },
+  "irr-calculator": {
+   "name": "IRR 계산기",
+   "title": "IRR 계산기 - 내부수익률과 NPV",
+   "summary": "현금 흐름의 내부수익률과 순현재가치를 구합니다."
+  },
+  "bond-calculator": {
+   "name": "채권 계산기",
+   "title": "채권 계산기 - 가격·만기수익률·이자",
+   "summary": "수익률로 채권 가격을, 가격으로 수익률을 계산합니다."
   }
  }
 }

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Hesaplanacak değeri seçip diğerlerini doldurun.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Birikim ve yatırımda beş soruya tek araç.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "10.000 artı ayda 200, %6 ile 120 ayda 50.969,84 olur.",
+    "5.000’i %5 ile 60 ayda 50.000 yapmak için ayda 640,87 ekleyin."
+  ],
+  "faq": [
+    {
+      "q": "Ödemeler ne zaman eklenir?",
+      "a": "Her dönemin sonunda."
+    },
+    {
+      "q": "Paranın zaman değeri nedir?",
+      "a": "Bugünkü para faiz kazanabildiği için ileridekinden değerlidir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

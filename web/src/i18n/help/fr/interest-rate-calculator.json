@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez montant, mensualité et nombre de mois.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Montre le vrai taux d’une offre présentée en mensualités.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "20 000 remboursés à 400 par mois sur 60 mois font 7,420 % par an.",
+    "10 000 remboursés à 888,49 par mois sur 12 mois font 12,000 % par an."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi n’y a-t-il parfois aucun résultat ?",
+      "a": "Si les paiements totalisent moins que le prêt, aucun taux ne l’explique."
+    },
+    {
+      "q": "Les frais sont-ils inclus ?",
+      "a": "Seulement s’ils figurent dans le montant ou la mensualité. Voir le calculateur de TAEG."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

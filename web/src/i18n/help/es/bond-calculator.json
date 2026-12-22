@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Elige qué calcular e introduce nominal, cupón, años y precio o rendimiento.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Funciona en ambos sentidos: precio y rendimiento.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Un bono de 1.000 con cupón del 5%, 10 años y rendimiento del 6% vale 925,61.",
+    "Pagar 950 por un bono de 1.000 con cupón del 5% a 5 años rinde un 6,178%."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué baja el precio si suben los rendimientos?",
+      "a": "Los cupones fijos atraen menos, así que se paga menos."
+    },
+    {
+      "q": "¿Incluye el cupón corrido?",
+      "a": "No. Supone la compra justo después de un cupón."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

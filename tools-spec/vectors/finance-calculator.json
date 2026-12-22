@@ -1,0 +1,80 @@
+{
+  "tool": "finance-calculator",
+  "cases": [
+    {
+      "name": "futureValue [10000, 200, 0.005, 120]",
+      "input": {
+        "fn": "futureValue",
+        "args": [
+          10000,
+          200,
+          0.005,
+          120
+        ]
+      },
+      "expected": {
+        "result": 50969.836702
+      }
+    },
+    {
+      "name": "futureValue [5000, 0, 0.05, 10]",
+      "input": {
+        "fn": "futureValue",
+        "args": [
+          5000,
+          0,
+          0.05,
+          10
+        ]
+      },
+      "expected": {
+        "result": 8144.473134
+      }
+    },
+    {
+      "name": "futureValue [0, 100, 0.01, 12]",
+      "input": {
+        "fn": "futureValue",
+        "args": [
+          0,
+          100,
+          0.01,
+          12
+        ]
+      },
+      "expected": {
+        "result": 1268.250301
+      }
+    },
+    {
+      "name": "futureValue [1000, 0, 0, 5]",
+      "input": {
+        "fn": "futureValue",
+        "args": [
+          1000,
+          0,
+          0,
+          5
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    },
+    {
+      "name": "futureValue [25000, 500, 0.0025, 240]",
+      "input": {
+        "fn": "futureValue",
+        "args": [
+          25000,
+          500,
+          0.0025,
+          240
+        ]
+      },
+      "expected": {
+        "result": 209669.873946
+      }
+    }
+  ]
+}

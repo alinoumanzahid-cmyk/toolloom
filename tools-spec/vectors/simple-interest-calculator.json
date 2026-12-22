@@ -1,0 +1,75 @@
+{
+  "tool": "simple-interest-calculator",
+  "cases": [
+    {
+      "name": "simpleInterest [5000, 6, 3]",
+      "input": {
+        "fn": "simpleInterest",
+        "args": [
+          5000,
+          6,
+          3
+        ]
+      },
+      "expected": {
+        "result": 900.0
+      }
+    },
+    {
+      "name": "simpleInterest [10000, 8, 0.25]",
+      "input": {
+        "fn": "simpleInterest",
+        "args": [
+          10000,
+          8,
+          0.25
+        ]
+      },
+      "expected": {
+        "result": 200.0
+      }
+    },
+    {
+      "name": "simpleInterest [1200, 5, 2]",
+      "input": {
+        "fn": "simpleInterest",
+        "args": [
+          1200,
+          5,
+          2
+        ]
+      },
+      "expected": {
+        "result": 120.0
+      }
+    },
+    {
+      "name": "simpleInterest [750, 12.5, 1]",
+      "input": {
+        "fn": "simpleInterest",
+        "args": [
+          750,
+          12.5,
+          1
+        ]
+      },
+      "expected": {
+        "result": 93.75
+      }
+    },
+    {
+      "name": "simpleInterest [20000, 0, 4]",
+      "input": {
+        "fn": "simpleInterest",
+        "args": [
+          20000,
+          0,
+          4
+        ]
+      },
+      "expected": {
+        "result": 0.0
+      }
+    }
+  ]
+}

@@ -288,6 +288,55 @@
     ]
   },
   {
+    "slug": "apr-calculator",
+    "name": "APR Calculator",
+    "category": "calculators",
+    "title": "APR Calculator - True Yearly Cost of a Loan with Fees",
+    "description": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly. Free and private.",
+    "summary": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the amount, rate, term, fees added to the loan and fees paid at the start.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Shows fees and interest as one yearly rate.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "200,000 at 6.5% for 30 years with 3,000 added and 2,000 paid is an APR of 6.741%.",
+      "10,000 at 8% for 3 years with 300 paid at the start is an APR of 10.081%."
+    ],
+    "faq": [
+      {
+        "q": "Why is APR higher than the interest rate?",
+        "a": "It also counts the fees you pay to get the loan."
+      },
+      {
+        "q": "Will it match my lender exactly?",
+        "a": "Not always. Rules for which fees count differ between countries."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "compound-interest-calculator",
+      "loan-emi-calculator",
+      "finance-calculator",
+      "interest-rate-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "auto-loan-calculator",
     "name": "Auto Loan Calculator",
     "category": "calculators",
@@ -733,6 +782,55 @@
     "related": [
       "percentage-calculator",
       "age-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "bond-calculator",
+    "name": "Bond Calculator",
+    "category": "calculators",
+    "title": "Bond Calculator - Bond Price, Yield to Maturity and Coupons",
+    "description": "Work out a bond's price from its yield, or its yield to maturity from its price. Free and private.",
+    "summary": "Work out a bond's price from its yield, or its yield to maturity from its price.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Choose what to find, then enter face value, coupon, years and price or yield.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Works both ways: price and yield.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "A 1,000 bond with a 5% coupon, 10 years left and a 6% yield is worth 925.61.",
+      "Paying 950 for a 1,000 bond with a 5% coupon and 5 years left yields 6.178%."
+    ],
+    "faq": [
+      {
+        "q": "Why do bond prices fall when yields rise?",
+        "a": "The fixed coupons become less attractive, so buyers pay less."
+      },
+      {
+        "q": "Is accrued interest included?",
+        "a": "No. The price assumes you buy right after a coupon payment."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "compound-interest-calculator",
+      "loan-emi-calculator",
+      "finance-calculator",
+      "interest-rate-calculator"
     ],
     "platforms": [
       "web",
@@ -1991,6 +2089,55 @@
     ]
   },
   {
+    "slug": "finance-calculator",
+    "name": "Finance Calculator",
+    "category": "calculators",
+    "title": "Finance Calculator - Future Value, Payment, Rate and Periods",
+    "description": "Solve any time value of money question: future value, present value, payment, rate or periods. Free and private.",
+    "summary": "Solve any time value of money question: future value, present value, payment, rate or periods.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Choose what to find, then fill in the other values.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "One tool answers five savings and investment questions.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "10,000 plus 200 a month at 6% for 120 months grows to 50,969.84.",
+      "To turn 5,000 into 50,000 in 60 months at 5%, you need to add 640.87 a month."
+    ],
+    "faq": [
+      {
+        "q": "When are payments added?",
+        "a": "At the end of each period."
+      },
+      {
+        "q": "What is the time value of money?",
+        "a": "Money today is worth more than the same amount later, because it can earn interest."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "compound-interest-calculator",
+      "loan-emi-calculator",
+      "interest-rate-calculator",
+      "simple-interest-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "find-and-replace",
     "name": "Find & Replace",
     "category": "text",
@@ -3000,6 +3147,55 @@
     "status": "published"
   },
   {
+    "slug": "interest-rate-calculator",
+    "name": "Interest Rate Calculator",
+    "category": "calculators",
+    "title": "Interest Rate Calculator - Find the Rate on a Loan",
+    "description": "Find the yearly interest rate hidden in a loan from the amount, payment and number of months. Free and private.",
+    "summary": "Find the yearly interest rate hidden in a loan from the amount, payment and number of months.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the loan amount, monthly payment and number of months.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Shows the real rate behind a monthly payment offer.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "20,000 repaid at 400 a month for 60 months is 7.420% a year.",
+      "10,000 repaid at 888.49 a month for 12 months is 12.000% a year."
+    ],
+    "faq": [
+      {
+        "q": "Why is there sometimes no answer?",
+        "a": "If the payments add up to less than the loan, no interest rate can explain them."
+      },
+      {
+        "q": "Does it include fees?",
+        "a": "Only if they are part of the amount or payment you enter. Use the APR Calculator for fees."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "compound-interest-calculator",
+      "loan-emi-calculator",
+      "finance-calculator",
+      "simple-interest-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "invoice-generator",
     "name": "Invoice Generator",
     "category": "generators",
@@ -3050,6 +3246,55 @@
       "salary-calculator",
       "vat-calculator",
       "email-signature-generator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "irr-calculator",
+    "name": "IRR Calculator",
+    "category": "calculators",
+    "title": "IRR Calculator - Internal Rate of Return and NPV",
+    "description": "Find the internal rate of return and net present value of a series of cash flows. Free and private.",
+    "summary": "Find the internal rate of return and net present value of a series of cash flows.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your investment as a negative number, then each later cash flow on its own line.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Shows IRR, total gain and NPV together.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "Investing 10,000 and getting back 3,000, 4,000, 5,000 and 2,000 gives an IRR of 15.322%.",
+      "Investing 1,000 and getting 1,100 one period later gives an IRR of 10.000%."
+    ],
+    "faq": [
+      {
+        "q": "Is the IRR a yearly rate?",
+        "a": "Only if your cash flows are one year apart. Monthly flows give a monthly rate."
+      },
+      {
+        "q": "Can there be more than one IRR?",
+        "a": "Yes, when the cash flows change sign several times. NPV is then a safer guide."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "compound-interest-calculator",
+      "loan-emi-calculator",
+      "finance-calculator",
+      "interest-rate-calculator"
     ],
     "platforms": [
       "web",
@@ -6501,6 +6746,55 @@
       "pdf-watermark",
       "add-page-numbers-to-pdf",
       "pdf-rotator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "simple-interest-calculator",
+    "name": "Simple Interest Calculator",
+    "category": "calculators",
+    "title": "Simple Interest Calculator - Years, Months or Days",
+    "description": "Work out simple interest and the total amount for any period in years, months or days. Free and private.",
+    "summary": "Work out simple interest and the total amount for any period in years, months or days.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter the amount, yearly rate and time, and choose the unit.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Handles periods counted in days.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "5,000 at 6% for 3 years earns 900.00 of interest.",
+      "10,000 at 8% for 90 days earns 197.26 of interest."
+    ],
+    "faq": [
+      {
+        "q": "What is simple interest?",
+        "a": "Interest charged only on the original amount, not on earlier interest."
+      },
+      {
+        "q": "How are days counted?",
+        "a": "As a fraction of a 365-day year."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "compound-interest-calculator",
+      "loan-emi-calculator",
+      "finance-calculator",
+      "interest-rate-calculator"
     ],
     "platforms": [
       "web",

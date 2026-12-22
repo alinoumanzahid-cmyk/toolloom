@@ -706,6 +706,36 @@
       "name": "Calculadora de préstamo estudiantil",
       "title": "Calculadora de préstamo estudiantil - Plazo y pagos extra",
       "summary": "Planifica tu préstamo de estudios y mira cómo los pagos extra acortan el plazo y ahorran intereses."
+    },
+    "finance-calculator": {
+      "name": "Calculadora financiera",
+      "title": "Calculadora financiera - Valor futuro, cuota, tasa y plazo",
+      "summary": "Resuelve el valor del dinero en el tiempo: valor futuro, actual, pago, tasa o periodos."
+    },
+    "interest-rate-calculator": {
+      "name": "Calculadora de tasa de interés",
+      "title": "Calculadora de tasa de interés - La tasa de tu préstamo",
+      "summary": "Halla el interés anual de un préstamo con el importe, la cuota y los meses."
+    },
+    "simple-interest-calculator": {
+      "name": "Calculadora de interés simple",
+      "title": "Calculadora de interés simple - Por años, meses o días",
+      "summary": "Calcula el interés simple y el total para cualquier plazo en años, meses o días."
+    },
+    "apr-calculator": {
+      "name": "Calculadora de TAE",
+      "title": "Calculadora de TAE - Coste anual real de un préstamo",
+      "summary": "Convierte el interés y las comisiones de un préstamo en su TAE para comparar ofertas."
+    },
+    "irr-calculator": {
+      "name": "Calculadora de TIR",
+      "title": "Calculadora de TIR - Tasa interna de retorno y VAN",
+      "summary": "Halla la TIR y el valor actual neto de una serie de flujos de caja."
+    },
+    "bond-calculator": {
+      "name": "Calculadora de bonos",
+      "title": "Calculadora de bonos - Precio, rendimiento y cupones",
+      "summary": "Calcula el precio de un bono según su rendimiento, o su rendimiento según el precio."
     }
   }
 }

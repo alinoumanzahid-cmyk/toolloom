@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez montant, taux, durée, frais ajoutés et frais payés.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Réunit frais et intérêts en un seul taux annuel.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "200 000 à 6,5 % sur 30 ans avec 3 000 ajoutés et 2 000 payés : TAEG de 6,741 %.",
+    "10 000 à 8 % sur 3 ans avec 300 payés au départ : TAEG de 10,081 %."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi le TAEG dépasse-t-il le taux ?",
+      "a": "Il compte aussi les frais d’obtention du prêt."
+    },
+    {
+      "q": "Correspondra-t-il à ma banque ?",
+      "a": "Pas toujours. Les frais pris en compte varient selon le pays."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

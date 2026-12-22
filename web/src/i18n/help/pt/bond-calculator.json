@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Escolha o que calcular e informe face, cupom, anos e preço ou rendimento.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Funciona nos dois sentidos: preço e rendimento.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Um título de 1.000, cupom de 5%, 10 anos e rendimento de 6% vale 925,61.",
+    "Pagar 950 por um título de 1.000, cupom de 5% e 5 anos rende 6,178%."
+  ],
+  "faq": [
+    {
+      "q": "Por que o preço cai quando o rendimento sobe?",
+      "a": "Cupons fixos ficam menos atraentes, então paga-se menos."
+    },
+    {
+      "q": "Inclui juros acumulados?",
+      "a": "Não. Supõe a compra logo após um cupom."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

@@ -706,6 +706,36 @@
    "name": "Öğrenim Kredisi Hesaplama",
    "title": "Öğrenim Kredisi Hesaplama - Süre ve Ek Ödeme",
    "summary": "Geri ödemeyi planlayın; ek ödemenin süreyi ve faizi nasıl azalttığını görün."
+  },
+  "finance-calculator": {
+   "name": "Finans Hesap Makinesi",
+   "title": "Finans Hesaplayıcı - Gelecek Değer, Taksit, Faiz ve Süre",
+   "summary": "Paranın zaman değerini çözün: gelecek, bugünkü değer, ödeme, faiz veya dönem."
+  },
+  "interest-rate-calculator": {
+   "name": "Faiz Oranı Hesaplama",
+   "title": "Faiz Oranı Hesaplama - Kredinizin Faizini Bulun",
+   "summary": "Tutar, taksit ve ay sayısından kredinin yıllık faizini bulun."
+  },
+  "simple-interest-calculator": {
+   "name": "Basit Faiz Hesaplama",
+   "title": "Basit Faiz Hesaplama - Yıl, Ay veya Güne Göre",
+   "summary": "Yıl, ay veya gün için basit faizi ve toplam tutarı hesaplayın."
+  },
+  "apr-calculator": {
+   "name": "APR Hesaplama",
+   "title": "APR Hesaplama - Kredinin Gerçek Yıllık Maliyeti",
+   "summary": "Faiz ve masrafları tek yıllık orana çevirip teklifleri karşılaştırın."
+  },
+  "irr-calculator": {
+   "name": "IRR Hesaplama",
+   "title": "IRR Hesaplama - İç Verim Oranı ve NBD",
+   "summary": "Nakit akışlarının iç verim oranını ve net bugünkü değerini bulun."
+  },
+  "bond-calculator": {
+   "name": "Tahvil Hesaplama",
+   "title": "Tahvil Hesaplama - Fiyat, Getiri ve Kupon",
+   "summary": "Getiriden tahvil fiyatını veya fiyattan vadeye kadar getiriyi bulun."
   }
  }
 }

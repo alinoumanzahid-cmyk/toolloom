@@ -282,3 +282,4 @@
 - Short links are shorter: new codes have 5 characters (was 7) and the result is shown without "https://". Old 7-character links keep working. Fixed an outdated count in the translation unit test.
 - New tool: File Size Calculator (video, audio, picture, own files, upload time), translated into all 14 other languages.
 - Financial calculators batch 1: auto loan, payment, amortization, personal loan, business loan, student loan, in 15 languages.
+- Financial calculators batch 2: finance, interest rate, simple interest, APR, IRR and bond, in 15 languages.

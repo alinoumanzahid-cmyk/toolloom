@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Betrag, Zins, Laufzeit, zugeschlagene und bezahlte Gebühren ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Fasst Gebühren und Zinsen in einem Jahreszins zusammen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "200.000 zu 6,5 % auf 30 Jahre, 3.000 zugeschlagen, 2.000 bezahlt: effektiv 6,741 %.",
+    "10.000 zu 8 % auf 3 Jahre mit 300 Anfangsgebühr: effektiv 10,081 %."
+  ],
+  "faq": [
+    {
+      "q": "Warum liegt der Effektivzins höher?",
+      "a": "Er zählt auch die Gebühren für den Kredit."
+    },
+    {
+      "q": "Stimmt er genau mit der Bank überein?",
+      "a": "Nicht immer. Welche Gebühren zählen, ist je nach Land verschieden."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

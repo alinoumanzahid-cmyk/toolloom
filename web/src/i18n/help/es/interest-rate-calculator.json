@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce importe, cuota mensual y número de meses.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Muestra la tasa real detrás de una oferta de cuota.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "20.000 devueltos a 400 al mes durante 60 meses son un 7,420% anual.",
+    "10.000 devueltos a 888,49 al mes durante 12 meses son un 12,000% anual."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué a veces no hay resultado?",
+      "a": "Si los pagos suman menos que el préstamo, ninguna tasa lo explica."
+    },
+    {
+      "q": "¿Incluye comisiones?",
+      "a": "Solo si van en el importe o la cuota. Usa la calculadora de TAE para ellas."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

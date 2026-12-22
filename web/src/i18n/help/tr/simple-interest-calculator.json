@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutar, yıllık oran ve süreyi girip birimi seçin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Gün hesabını destekler.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "5.000, %6 ile 3 yılda 900,00 faiz getirir.",
+    "10.000, %8 ile 90 günde 197,26 faiz getirir."
+  ],
+  "faq": [
+    {
+      "q": "Basit faiz nedir?",
+      "a": "Yalnızca anaparaya işleyen faizdir."
+    },
+    {
+      "q": "Günler nasıl sayılır?",
+      "a": "365 günlük yılın oranı olarak."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

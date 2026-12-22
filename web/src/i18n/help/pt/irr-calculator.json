@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe o investimento como negativo e cada fluxo em uma linha.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Mostra TIR, ganho total e VPL juntos.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Investir 10.000 e receber 3.000, 4.000, 5.000 e 2.000 dá TIR de 15,322%.",
+    "Investir 1.000 e receber 1.100 um período depois dá TIR de 10,000%."
+  ],
+  "faq": [
+    {
+      "q": "A TIR é anual?",
+      "a": "Só se os fluxos forem anuais. Fluxos mensais dão taxa mensal."
+    },
+    {
+      "q": "Pode haver mais de uma TIR?",
+      "a": "Sim, quando os fluxos mudam de sinal várias vezes. O VPL é então mais seguro."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

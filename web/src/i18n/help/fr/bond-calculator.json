@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Choisissez l’inconnue puis saisissez nominal, coupon, années et prix ou rendement.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Fonctionne dans les deux sens : prix et rendement.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Une obligation de 1 000, coupon 5 %, 10 ans, rendement 6 % vaut 925,61.",
+    "Payer 950 une obligation de 1 000, coupon 5 %, 5 ans rapporte 6,178 %."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi le prix baisse-t-il quand le rendement monte ?",
+      "a": "Les coupons fixes attirent moins, on paie donc moins cher."
+    },
+    {
+      "q": "Le coupon couru est-il inclus ?",
+      "a": "Non. On suppose un achat juste après un coupon."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

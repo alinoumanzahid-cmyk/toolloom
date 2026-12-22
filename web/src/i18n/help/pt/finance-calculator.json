@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Escolha o que calcular e preencha os demais campos.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Uma ferramenta para cinco perguntas de poupança e investimento.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "10.000 mais 200 por mês a 6% por 120 meses viram 50.969,84.",
+    "Para transformar 5.000 em 50.000 em 60 meses a 5%, aporte 640,87 por mês."
+  ],
+  "faq": [
+    {
+      "q": "Quando os aportes entram?",
+      "a": "No fim de cada período."
+    },
+    {
+      "q": "O que é o valor do dinheiro no tempo?",
+      "a": "Dinheiro hoje vale mais que depois, pois pode render juros."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

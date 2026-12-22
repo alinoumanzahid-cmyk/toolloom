@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci importo, tasso annuo e tempo, e scegli l’unità.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Gestisce periodi in giorni.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "5.000 al 6% per 3 anni rendono 900,00 di interessi.",
+    "10.000 all’8% per 90 giorni rendono 197,26 di interessi."
+  ],
+  "faq": [
+    {
+      "q": "Cos’è l’interesse semplice?",
+      "a": "L’interesse calcolato solo sulla somma iniziale."
+    },
+    {
+      "q": "Come si contano i giorni?",
+      "a": "Come frazione di un anno di 365 giorni."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

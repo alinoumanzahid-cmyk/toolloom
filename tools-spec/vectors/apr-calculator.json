@@ -1,0 +1,85 @@
+{
+  "tool": "apr-calculator",
+  "cases": [
+    {
+      "name": "loanApr [200000, 6.5, 360, 3000, 2000]",
+      "input": {
+        "fn": "loanApr",
+        "args": [
+          200000,
+          6.5,
+          360,
+          3000,
+          2000
+        ]
+      },
+      "expected": {
+        "result": 6.741457
+      }
+    },
+    {
+      "name": "loanApr [10000, 8, 36, 0, 300]",
+      "input": {
+        "fn": "loanApr",
+        "args": [
+          10000,
+          8,
+          36,
+          0,
+          300
+        ]
+      },
+      "expected": {
+        "result": 10.08084
+      }
+    },
+    {
+      "name": "loanApr [15000, 9, 48, 500, 0]",
+      "input": {
+        "fn": "loanApr",
+        "args": [
+          15000,
+          9,
+          48,
+          500,
+          0
+        ]
+      },
+      "expected": {
+        "result": 10.730141
+      }
+    },
+    {
+      "name": "loanApr [5000, 12, 24, 100, 50]",
+      "input": {
+        "fn": "loanApr",
+        "args": [
+          5000,
+          12,
+          24,
+          100,
+          50
+        ]
+      },
+      "expected": {
+        "result": 15.025975
+      }
+    },
+    {
+      "name": "loanApr [100000, 5, 180, 0, 1500]",
+      "input": {
+        "fn": "loanApr",
+        "args": [
+          100000,
+          5,
+          180,
+          0,
+          1500
+        ]
+      },
+      "expected": {
+        "result": 5.230114
+      }
+    }
+  ]
+}

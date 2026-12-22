@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Kredi tutarı, aylık taksit ve ay sayısını girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Taksit teklifinin ardındaki gerçek oranı gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "20.000 için 60 ay 400 ödemek yıllık %7,420’dir.",
+    "10.000 için 12 ay 888,49 ödemek yıllık %12,000’dir."
+  ],
+  "faq": [
+    {
+      "q": "Neden bazen sonuç çıkmaz?",
+      "a": "Ödemelerin toplamı krediden azsa hiçbir faiz bunu açıklamaz."
+    },
+    {
+      "q": "Masraflar dahil mi?",
+      "a": "Yalnızca tutar veya taksite dahilse. Masraf için APR aracını kullanın."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

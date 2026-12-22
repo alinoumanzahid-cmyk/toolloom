@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah, bunga, tenor, dan kedua jenis biaya.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Menggabungkan biaya dan bunga dalam satu angka tahunan.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "200.000 pada 6,5% 30 tahun, 3.000 ditambahkan dan 2.000 dibayar: APR 6,741%.",
+    "10.000 pada 8% 3 tahun dengan biaya awal 300: APR 10,081%."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa APR lebih tinggi dari bunga?",
+      "a": "APR juga menghitung biaya mendapatkan pinjaman."
+    },
+    {
+      "q": "Apakah sama persis dengan bank?",
+      "a": "Tidak selalu. Aturan biaya berbeda tiap negara."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

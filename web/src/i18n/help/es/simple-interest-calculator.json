@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce importe, tasa anual y tiempo, y elige la unidad.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Admite plazos contados en días.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "5.000 al 6% durante 3 años generan 900,00 de interés.",
+    "10.000 al 8% durante 90 días generan 197,26 de interés."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el interés simple?",
+      "a": "El que se calcula solo sobre el capital inicial, no sobre intereses anteriores."
+    },
+    {
+      "q": "¿Cómo se cuentan los días?",
+      "a": "Como fracción de un año de 365 días."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

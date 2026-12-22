@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan pinjaman, cicilan bulanan, dan jumlah bulan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Menunjukkan bunga asli di balik tawaran cicilan.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "20.000 dicicil 400 selama 60 bulan setara 7,420% per tahun.",
+    "10.000 dicicil 888,49 selama 12 bulan setara 12,000% per tahun."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa kadang tak ada hasil?",
+      "a": "Jika total cicilan kurang dari pinjaman, tak ada bunga yang cocok."
+    },
+    {
+      "q": "Apakah termasuk biaya?",
+      "a": "Hanya jika sudah dalam jumlah atau cicilan. Pakai kalkulator APR."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

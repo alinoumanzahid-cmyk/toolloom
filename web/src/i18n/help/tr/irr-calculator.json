@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Yatırımı eksi girin, sonraki her akışı ayrı satıra yazın.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "IRR, kazanç ve NBD’yi birlikte gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "10.000 yatırıp 3.000, 4.000, 5.000, 2.000 almak IRR %15,322 verir.",
+    "1.000 yatırıp bir dönem sonra 1.100 almak IRR %10,000 verir."
+  ],
+  "faq": [
+    {
+      "q": "IRR yıllık mı?",
+      "a": "Akışlar yıllıksa evet. Aylık akışlar aylık oran verir."
+    },
+    {
+      "q": "Birden fazla IRR olabilir mi?",
+      "a": "Evet, işaret birkaç kez değişirse. O zaman NBD daha güvenlidir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

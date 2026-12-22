@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe valor, taxa anual e tempo, e escolha a unidade.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Aceita prazos contados em dias.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "5.000 a 6% por 3 anos rendem 900,00 de juros.",
+    "10.000 a 8% por 90 dias rendem 197,26 de juros."
+  ],
+  "faq": [
+    {
+      "q": "O que são juros simples?",
+      "a": "Juros só sobre o valor inicial, sem juros sobre juros."
+    },
+    {
+      "q": "Como os dias são contados?",
+      "a": "Como fração de um ano de 365 dias."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

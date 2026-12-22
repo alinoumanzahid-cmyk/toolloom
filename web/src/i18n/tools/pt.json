@@ -706,6 +706,36 @@
    "name": "Calculadora de empréstimo estudantil",
    "title": "Calculadora de empréstimo estudantil - Prazo e extras",
    "summary": "Planeje o pagamento e veja como valores extras encurtam o prazo e economizam juros."
+  },
+  "finance-calculator": {
+   "name": "Calculadora financeira",
+   "title": "Calculadora financeira - Valor futuro, parcela, taxa e prazo",
+   "summary": "Resolva o valor do dinheiro no tempo: valor futuro, presente, aporte, taxa ou períodos."
+  },
+  "interest-rate-calculator": {
+   "name": "Calculadora de taxa de juros",
+   "title": "Calculadora de taxa de juros - A taxa do seu empréstimo",
+   "summary": "Descubra os juros anuais de um empréstimo pelo valor, parcela e meses."
+  },
+  "simple-interest-calculator": {
+   "name": "Calculadora de juros simples",
+   "title": "Calculadora de juros simples - Por anos, meses ou dias",
+   "summary": "Calcule juros simples e o total para qualquer prazo em anos, meses ou dias."
+  },
+  "apr-calculator": {
+   "name": "Calculadora de CET",
+   "title": "Calculadora de CET - Custo anual real do empréstimo",
+   "summary": "Transforme juros e taxas de um empréstimo no CET para comparar ofertas."
+  },
+  "irr-calculator": {
+   "name": "Calculadora de TIR",
+   "title": "Calculadora de TIR - Taxa interna de retorno e VPL",
+   "summary": "Encontre a TIR e o valor presente líquido de uma série de fluxos de caixa."
+  },
+  "bond-calculator": {
+   "name": "Calculadora de títulos",
+   "title": "Calculadora de títulos - Preço, rendimento e cupons",
+   "summary": "Calcule o preço de um título pelo rendimento, ou o rendimento pelo preço."
   }
  }
 }

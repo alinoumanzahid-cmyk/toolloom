@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah, bunga tahunan, dan waktu, lalu pilih satuan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Bisa menghitung harian.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "5.000 pada 6% selama 3 tahun berbunga 900,00.",
+    "10.000 pada 8% selama 90 hari berbunga 197,26."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu bunga sederhana?",
+      "a": "Bunga hanya atas pokok awal."
+    },
+    {
+      "q": "Bagaimana hari dihitung?",
+      "a": "Sebagai bagian dari tahun 365 hari."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

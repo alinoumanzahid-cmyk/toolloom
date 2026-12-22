@@ -706,6 +706,36 @@
    "name": "Studienkredit-Rechner",
    "title": "Studienkredit-Rechner - Dauer und Sondertilgung",
    "summary": "Planen Sie die Rückzahlung und sehen Sie, was Sondertilgungen an Zeit und Zinsen sparen."
+  },
+  "finance-calculator": {
+   "name": "Finanzrechner",
+   "title": "Finanzrechner - Endwert, Rate, Zins und Laufzeit",
+   "summary": "Lösen Sie Zeitwert-Aufgaben: Endwert, Barwert, Rate, Zins oder Perioden."
+  },
+  "interest-rate-calculator": {
+   "name": "Zinssatz-Rechner",
+   "title": "Zinssatz-Rechner - Den Zins eines Kredits ermitteln",
+   "summary": "Ermitteln Sie den Jahreszins aus Kreditbetrag, Rate und Laufzeit in Monaten."
+  },
+  "simple-interest-calculator": {
+   "name": "Einfache-Zinsen-Rechner",
+   "title": "Zinsrechner - Einfache Zinsen nach Jahren, Monaten, Tagen",
+   "summary": "Berechnen Sie einfache Zinsen und den Gesamtbetrag für Jahre, Monate oder Tage."
+  },
+  "apr-calculator": {
+   "name": "Effektivzins-Rechner",
+   "title": "Effektivzins-Rechner - Wahre Jahreskosten eines Kredits",
+   "summary": "Machen Sie aus Zins und Gebühren den Effektivzins, um Angebote zu vergleichen."
+  },
+  "irr-calculator": {
+   "name": "IRR-Rechner",
+   "title": "IRR-Rechner - Interner Zinsfuß und Kapitalwert",
+   "summary": "Ermitteln Sie internen Zinsfuß und Kapitalwert einer Reihe von Zahlungen."
+  },
+  "bond-calculator": {
+   "name": "Anleihenrechner",
+   "title": "Anleihenrechner - Kurs, Rendite und Kupons",
+   "summary": "Berechnen Sie den Kurs aus der Rendite oder die Rendite aus dem Kurs."
   }
  }
 }

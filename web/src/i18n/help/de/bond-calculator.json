@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Wählen Sie die Größe und geben Sie Nennwert, Kupon, Jahre und Kurs oder Rendite ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Rechnet in beide Richtungen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "Eine Anleihe über 1.000, Kupon 5 %, 10 Jahre, Rendite 6 % ist 925,61 wert.",
+    "950 für eine 1.000er Anleihe mit 5 % Kupon und 5 Jahren ergeben 6,178 % Rendite."
+  ],
+  "faq": [
+    {
+      "q": "Warum fallen Kurse bei steigenden Renditen?",
+      "a": "Feste Kupons werden weniger attraktiv, Käufer zahlen weniger."
+    },
+    {
+      "q": "Sind Stückzinsen enthalten?",
+      "a": "Nein. Angenommen wird ein Kauf direkt nach der Kuponzahlung."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

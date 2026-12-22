@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Scegli cosa calcolare e compila gli altri campi.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Un solo strumento per cinque domande su risparmio e investimento.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "10.000 più 200 al mese al 6% per 120 mesi diventano 50.969,84.",
+    "Per portare 5.000 a 50.000 in 60 mesi al 5%, versa 640,87 al mese."
+  ],
+  "faq": [
+    {
+      "q": "Quando si aggiungono i versamenti?",
+      "a": "Alla fine di ogni periodo."
+    },
+    {
+      "q": "Cos’è il valore temporale del denaro?",
+      "a": "Il denaro di oggi vale più di quello futuro perché può fruttare interessi."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

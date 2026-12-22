@@ -706,6 +706,36 @@
       "name": "Calculateur de prêt étudiant",
       "title": "Calculateur de prêt étudiant - Durée et versements en plus",
       "summary": "Planifiez le remboursement et voyez comment payer plus raccourcit le prêt et économise des intérêts."
+    },
+    "finance-calculator": {
+      "name": "Calculatrice financière",
+      "title": "Calculatrice financière - Valeur future, versement et taux",
+      "summary": "Résolvez la valeur temps de l’argent : valeur future, actuelle, versement, taux ou durée."
+    },
+    "interest-rate-calculator": {
+      "name": "Calculateur de taux d’intérêt",
+      "title": "Calculateur de taux d’intérêt - Le taux de votre prêt",
+      "summary": "Trouvez le taux annuel d’un prêt à partir du montant, de la mensualité et des mois."
+    },
+    "simple-interest-calculator": {
+      "name": "Calculateur d’intérêts simples",
+      "title": "Calculateur d’intérêts simples - Années, mois ou jours",
+      "summary": "Calculez les intérêts simples et le total sur des années, des mois ou des jours."
+    },
+    "apr-calculator": {
+      "name": "Calculateur de TAEG",
+      "title": "Calculateur de TAEG - Coût annuel réel d’un prêt",
+      "summary": "Convertissez le taux et les frais d’un prêt en TAEG pour comparer les offres."
+    },
+    "irr-calculator": {
+      "name": "Calculateur de TRI",
+      "title": "Calculateur de TRI - Taux de rendement interne et VAN",
+      "summary": "Trouvez le TRI et la valeur actuelle nette d’une série de flux."
+    },
+    "bond-calculator": {
+      "name": "Calculateur d’obligations",
+      "title": "Calculateur d’obligations - Prix, rendement et coupons",
+      "summary": "Calculez le prix d’une obligation selon son rendement, ou l’inverse."
     }
   }
 }

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie die Investition negativ ein und jede weitere Zahlung in einer Zeile.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Zeigt IRR, Gewinn und Kapitalwert zusammen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "10.000 investiert und 3.000, 4.000, 5.000, 2.000 zurück ergibt IRR 15,322 %.",
+    "1.000 investiert und eine Periode später 1.100 zurück ergibt IRR 10,000 %."
+  ],
+  "faq": [
+    {
+      "q": "Ist der IRR ein Jahreswert?",
+      "a": "Nur bei jährlichen Zahlungen. Monatliche ergeben einen Monatssatz."
+    },
+    {
+      "q": "Kann es mehrere IRR geben?",
+      "a": "Ja, bei mehrfachem Vorzeichenwechsel. Dann ist der Kapitalwert verlässlicher."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

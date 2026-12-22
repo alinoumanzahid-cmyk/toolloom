@@ -706,6 +706,36 @@
    "name": "Kalkulator Pinjaman Pendidikan",
    "title": "Kalkulator Pinjaman Pendidikan - Lama Lunas dan Bayar Lebih",
    "summary": "Rencanakan pelunasan dan lihat hemat dari pembayaran tambahan."
+  },
+  "finance-calculator": {
+   "name": "Kalkulator Keuangan",
+   "title": "Kalkulator Keuangan - Nilai Masa Depan, Cicilan, dan Bunga",
+   "summary": "Selesaikan nilai waktu uang: nilai masa depan, sekarang, pembayaran, bunga, atau periode."
+  },
+  "interest-rate-calculator": {
+   "name": "Kalkulator Suku Bunga",
+   "title": "Kalkulator Suku Bunga - Cari Bunga Pinjaman Anda",
+   "summary": "Temukan bunga tahunan dari jumlah pinjaman, cicilan, dan jumlah bulan."
+  },
+  "simple-interest-calculator": {
+   "name": "Kalkulator Bunga Sederhana",
+   "title": "Kalkulator Bunga Sederhana - Tahun, Bulan, atau Hari",
+   "summary": "Hitung bunga sederhana dan total untuk tahun, bulan, atau hari."
+  },
+  "apr-calculator": {
+   "name": "Kalkulator APR",
+   "title": "Kalkulator APR - Biaya Tahunan Sebenarnya Pinjaman",
+   "summary": "Ubah bunga dan biaya pinjaman menjadi APR untuk membandingkan tawaran."
+  },
+  "irr-calculator": {
+   "name": "Kalkulator IRR",
+   "title": "Kalkulator IRR - Pengembalian Internal dan NPV",
+   "summary": "Cari IRR dan nilai sekarang bersih dari serangkaian arus kas."
+  },
+  "bond-calculator": {
+   "name": "Kalkulator Obligasi",
+   "title": "Kalkulator Obligasi - Harga, Imbal Hasil, dan Kupon",
+   "summary": "Hitung harga obligasi dari imbal hasil, atau sebaliknya."
   }
  }
 }
