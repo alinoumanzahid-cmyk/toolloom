@@ -64,3 +64,15 @@ test('URL Shortener page works (runs once the tool is published)', async ({ page
   await page.getByRole('button', { name: 'Send report' }).click();
   await expect(page.getByTestId('report-msg')).toContainText('Paste the short link');
 });
+
+test('URL Shortener result does not widen the page on a phone', async ({ page }) => {
+  for (const width of [320, 390]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto('/url-shortener');
+    await page.getByLabel('Link to shorten').fill(`https://example.com/${'averylongpathwithoutbreaks'.repeat(8)}?ref=${'x'.repeat(60)}`);
+    await page.getByRole('button', { name: 'Shorten link' }).click();
+    await expect(page.getByTestId('short-link')).toContainText('/s/');
+    const extra = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(extra, `sideways scroll at ${width}px`).toBeLessThanOrEqual(0);
+  }
+});

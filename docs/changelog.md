@@ -275,3 +275,6 @@
 - `docs/translation-review/toolloom-review-<code>-<Language>.xlsx`: one workbook per language (home and menus, privacy lines, names/titles/summaries of all 128 tools, every screen string of the 20 most-used tools, and a list of the hardest terms). Reviewers type corrections in the yellow column.
 - `python3 scripts/review_sheets.py export [code]` regenerates them; `python3 scripts/review_sheets.py apply <file>` writes corrections back (rejects changed placeholders and titles over 70 characters). Afterwards run `node scripts/check-i18n.mjs` and `node scripts/check-screens.mjs --locale <code>`, then commit.
 - Help texts (how-to, FAQ) are not in the sheets yet; add them after the first review round.
+
+## 2026-12-22 - URL Shortener phone layout
+- Fixed: a long link in the result made the page scroll sideways on phones. Links now wrap inside the box. Added a browser test at 320px and 390px.
