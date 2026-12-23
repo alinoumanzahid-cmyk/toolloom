@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Il Roth rende al tasso scelto; il conto tassato riduce il guadagno annuo dell’imposta indicata. Scegli contributi a inizio o fine anno e consulta il piano. Requisiti e tassazione effettivi dipendono dalla situazione personale."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Saldo attuale: 10,000; Versamento annuo: 6,000; Rendimento annuo (%): 7%; Fine del periodo; Valore del Roth IRA (1) = 10,000 × 1.07 + 6,000 = 16,700; Totale versato = 16,000."
+      ]
+    }
   ]
 }

@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to build a monthly budget",
+      "paragraphs": [
+        "Subtract essential expenses, discretionary spending and planned saving from monthly after-tax income. The needs and wants percentages divide their totals by income; savings and unspent money is the remaining percentage after spending. The 50/30/20 guide is a comparison point. A negative balance flags a planned shortfall."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Monthly income after tax: 5,000; Essential expenses: 2,500; Discretionary expenses: 1,000; Saving and investing: 1,000; Left each month = 5,000 − 2,500 − 1,000 − 1,000 = 500."
+      ]
+    }
   ]
 }

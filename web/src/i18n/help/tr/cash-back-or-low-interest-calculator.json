@@ -26,5 +26,19 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "İki sabit faizli teklifi karşılaştırın. Nakit iadeli anapara = fiyat − peşinat − iade + finanse edilen masraflar; düşük faizli teklif iadesiz ve kendi masraflarıyla hesaplanır. M = P × i / (1 − (1 + i)^(-n)). Toplam maliyeti karşılaştırın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Araç veya ürün fiyatı: 30,000; Peşinat: 3,000; Sunulan nakit iade: 2,000; Nakit iade seçeneği ücretleri: 0; Düşük faiz seçeneği ücretleri: 0; Normal faiz oranı (%): 7%; Düşük faiz oranı (%): 1.9%; Vade (ay): 60; P = 25,000 / 27,000."
+      ]
+    }
   ]
 }

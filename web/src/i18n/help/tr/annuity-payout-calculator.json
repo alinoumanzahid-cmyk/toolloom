@@ -26,5 +26,19 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "P bakiye, i dönemsel getiri ve n dönem sonu ödeme için M = P × i / (1 − (1 + i)^(-n)); getiri sıfırsa M = P/n. Ödemeler büyümeyi aşarsa para tükenir. Son ödeme kısmi olabilir. Getiri sabit varsayılır."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Başlangıç tutarı: 500,000; Yıllık getiri (%): 5%; Yıl sayısı: 25; i = 5%/12; n = 300; Aylık ödeme ≈ 2,922.95."
+      ]
+    }
   ]
 }

@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Cash back versus low-interest financing",
+      "paragraphs": [
+        "Compare fixed-rate payments for two offers. Cash-back principal equals price minus down payment and rebate plus financed fees. Low-rate principal excludes the rebate but includes its own fees. Calculate each monthly payment with M = P × i / (1 − (1 + i)^(-n)) and compare total cost including down payment."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Car or item price: 30,000; Down payment: 3,000; Cash back offered: 2,000; Fees with cash back: 0; Fees with low rate: 0; Normal interest rate (%): 7%; Low interest rate (%): 1.9%; Loan term (months): 60; P = 25,000 / 27,000."
+      ]
+    }
   ]
 }

@@ -75,6 +75,17 @@
     "taxedValue": "同じ資金を課税口座で運用した場合",
     "advantage": "Roth IRAによる上乗せ",
     "paidIn": "拠出の合計",
-    "rothNote": "概算です。IRSの年間拠出額と所得の上限を確認してください。"
+    "rothNote": "概算です。IRSの年間拠出額と所得の上限を確認してください。",
+    "cashFee": "キャッシュバックの手数料",
+    "lowFee": "低金利の手数料",
+    "planning.needsAmount": "必需支出",
+    "planning.wantsAmount": "裁量支出",
+    "planning.finalPayment": "最終端数受取額",
+    "planning.fullPayments": "全額受取回数",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他",
+    "planning.timing": "入金のタイミング",
+    "planning.end": "期間の終了時",
+    "planning.start": "期間の開始時"
   }
 }

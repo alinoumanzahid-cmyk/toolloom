@@ -26,5 +26,19 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Roth bakiyesi seçilen getiriyi kazanır; vergili hesap yıllık kazancı girilen vergi oranıyla azaltır. Yıl başı veya sonu katkısını seçip tabloyu inceleyin. Gerçek uygunluk ve vergiler kişisel duruma bağlıdır."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Mevcut bakiye: 10,000; Yıllık katkı: 6,000; Yıllık getiri (%): 7%; Dönem sonu; Roth IRA değeri (1) = 10,000 × 1.07 + 6,000 = 16,700; Yatırdığınız toplam = 16,000."
+      ]
+    }
   ]
 }

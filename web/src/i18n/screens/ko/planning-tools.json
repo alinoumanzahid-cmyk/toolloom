@@ -75,6 +75,17 @@
     "taxedValue": "과세 계좌의 같은 돈",
     "advantage": "Roth IRA 추가 이익",
     "paidIn": "총 납입액",
-    "rothNote": "추정치입니다. IRS의 연간 납입·소득 한도를 확인하세요."
+    "rothNote": "추정치입니다. IRS의 연간 납입·소득 한도를 확인하세요.",
+    "cashFee": "캐시백 적용 수수료",
+    "lowFee": "저금리 적용 수수료",
+    "planning.needsAmount": "필수 지출",
+    "planning.wantsAmount": "재량 지출",
+    "planning.finalPayment": "최종 일부 지급액",
+    "planning.fullPayments": "전액 지급 횟수",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타",
+    "planning.timing": "입금 시점",
+    "planning.end": "기간 종료",
+    "planning.start": "기간 시작"
   }
 }

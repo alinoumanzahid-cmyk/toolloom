@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Per capitale P, rendimento periodico i e n pagamenti a fine periodo, M = P × i / (1 − (1 + i)^(-n)); a rendimento zero M = P/n. Se i prelievi superano la crescita, il capitale si esaurisce. L’ultimo pagamento può essere parziale. Rendimento costante."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Capitale iniziale: 500,000; Rendimento annuo (%): 5%; Anni: 25; i = 5%/12; n = 300; Prelievo mensile ≈ 2,922.95."
+      ]
+    }
   ]
 }

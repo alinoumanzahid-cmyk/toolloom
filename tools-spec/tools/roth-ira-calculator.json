@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Roth IRA growth and contribution timing",
+      "paragraphs": [
+        "This projection compares reinvested balances with equal annual contributions. The Roth balance earns the selected return, while the taxable model reduces the annual gain by the chosen tax percentage. Choose contributions at the start or end of each year and inspect the annual schedule. Actual eligibility, qualified distributions, fees and tax treatment depend on individual circumstances."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Current balance: 10,000; Yearly contribution: 6,000; Return per year (%): 7%; End of period; Roth IRA value (1) = 10,000 × 1.07 + 6,000 = 16,700; Total you put in = 16,000."
+      ]
+    }
   ]
 }

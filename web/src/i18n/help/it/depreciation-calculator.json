@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "L’ammortamento lineare divide costo meno valore residuo per vita utile. I metodi decrescenti applicano 150% o 200% del tasso lineare al valore contabile, passando al lineare se maggiore. La somma delle cifre pesa maggiormente i primi anni. Il valore non scende sotto il residuo."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Costo del bene: 10,000; Valore residuo finale: 1,000; Vita utile (anni): 5; Quote costanti = (10,000 − 1,000)/5 = 1,800; Ammortamento totale = 9,000."
+      ]
+    }
   ]
 }

@@ -26,5 +26,19 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Subtraia despesas essenciais, discricionárias e poupança planejada da renda mensal líquida. Cada percentual divide seu grupo pela renda. A regra 50/30/20 é uma referência; saldo negativo indica déficit."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Renda mensal líquida: 5,000; Despesas essenciais: 2,500; Despesas discricionárias: 1,000; Poupança e investimento: 1,000; Sobra por mês = 5,000 − 2,500 − 1,000 − 1,000 = 500."
+      ]
+    }
   ]
 }

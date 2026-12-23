@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Annuity payout formula and duration",
+      "paragraphs": [
+        "For a balance P, periodic return i and n end-of-period payouts, payment M = P × i / (1 − (1 + i)^(-n)). At zero return M = P/n. In duration mode, the balance is depleted if payouts exceed periodic growth. The last partial payout may be smaller than regular payments. Returns are assumed constant."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Starting sum: 500,000; Return per year (%): 5%; Years: 25; i = 5%/12; n = 300; Monthly payout ≈ 2,922.95."
+      ]
+    }
   ]
 }

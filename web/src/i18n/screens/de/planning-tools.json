@@ -75,6 +75,17 @@
     "taxedValue": "Dasselbe Geld mit Besteuerung",
     "advantage": "Plus durch die Roth IRA",
     "paidIn": "Eingezahlt gesamt",
-    "rothNote": "Nur Schätzung. Prüfen Sie die jährlichen IRS-Grenzen für Beitrag und Einkommen."
+    "rothNote": "Nur Schätzung. Prüfen Sie die jährlichen IRS-Grenzen für Beitrag und Einkommen.",
+    "cashFee": "Gebühren bei Cashback",
+    "lowFee": "Gebühren beim Niedrigzins",
+    "planning.needsAmount": "Notwendige Ausgaben",
+    "planning.wantsAmount": "Freiwillige Ausgaben",
+    "planning.finalPayment": "Letzte Teilzahlung",
+    "planning.fullPayments": "Volle Auszahlungen",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere",
+    "planning.timing": "Einzahlungszeitpunkt",
+    "planning.end": "Periodenende",
+    "planning.start": "Periodenbeginn"
   }
 }

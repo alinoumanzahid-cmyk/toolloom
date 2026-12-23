@@ -75,6 +75,17 @@
     "taxedValue": "Mesmo dinheiro em conta tributada",
     "advantage": "Ganho extra da Roth IRA",
     "paidIn": "Total investido",
-    "rothNote": "Apenas estimativa. Verifique os limites anuais de aporte e renda do IRS."
+    "rothNote": "Apenas estimativa. Verifique os limites anuais de aporte e renda do IRS.",
+    "cashFee": "Taxas com cashback",
+    "lowFee": "Taxas com juros baixos",
+    "planning.needsAmount": "Despesas essenciais",
+    "planning.wantsAmount": "Despesas discricionárias",
+    "planning.finalPayment": "Último pagamento parcial",
+    "planning.fullPayments": "Pagamentos completos",
+    "forex.currency": "Moeda",
+    "loan.currencyDefault": "Outra",
+    "planning.timing": "Momento do depósito",
+    "planning.end": "Fim do período",
+    "planning.start": "Início do período"
   }
 }

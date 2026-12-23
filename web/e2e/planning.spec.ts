@@ -25,3 +25,17 @@ test('planning tools are translated', async ({ page }) => {
   await expect(page.getByLabel('毎月の手取り収入')).toBeVisible();
   await expect(page.getByTestId('pl-main')).toHaveText('750.00');
 });
+
+test('planning enhancements respond to fees and contribution timing', async ({page}) => {
+  await page.goto('/cash-back-or-low-interest-calculator');
+  await page.getByLabel('Fees with cash back').fill('1000');
+  await expect(page.getByText('Total cost with cash back',{exact:true})).toBeVisible();
+  await page.goto('/roth-ira-calculator');
+  await page.getByLabel('Deposit timing').selectOption('start');
+  await expect(page.getByTestId('pl-main')).not.toHaveText('642,887.27');
+  await expect(page.locator('tbody tr')).toHaveCount(30);
+  await expect(page.getByRole('button',{name:/download/i})).toBeVisible();
+  await page.goto('/annuity-payout-calculator');
+  await page.getByLabel('What to find').selectOption('time');
+  await expect(page.getByText('Final partial payout',{exact:true})).toBeVisible();
+});

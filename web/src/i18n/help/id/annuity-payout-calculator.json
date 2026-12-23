@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Untuk saldo P, hasil berkala i dan n pembayaran akhir periode, M = P × i / (1 − (1 + i)^(-n)); tanpa hasil M = P/n. Pembayaran melebihi pertumbuhan menghabiskan saldo. Pembayaran terakhir bisa sebagian. Hasil dianggap tetap."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Jumlah awal: 500,000; Imbal hasil per tahun (%): 5%; Tahun: 25; i = 5%/12; n = 300; Pencairan bulanan ≈ 2,922.95."
+      ]
+    }
   ]
 }

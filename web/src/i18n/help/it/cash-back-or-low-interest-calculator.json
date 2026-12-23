@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Confronta due prestiti fissi. Capitale con rimborso = prezzo − anticipo − rimborso + spese finanziate; a tasso basso senza rimborso e con costi propri. M = P × i / (1 − (1 + i)^(-n)). Confronta il costo totale."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo dell’auto o articolo: 30,000; Anticipo: 3,000; Cashback offerto: 2,000; Spese con rimborso: 0; Spese con tasso basso: 0; Tasso normale (%): 7%; Tasso agevolato (%): 1.9%; Durata (mesi): 60; P = 25,000 / 27,000."
+      ]
+    }
   ]
 }

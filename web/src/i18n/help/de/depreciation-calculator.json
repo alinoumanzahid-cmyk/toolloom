@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Lineare Abschreibung teilt Anschaffungskosten minus Restwert durch Nutzungsdauer. Degressive Methoden nutzen 150% oder 200% des linearen Satzes auf den Buchwert und wechseln bei höherem linearem Betrag. Die Jahresziffernmethode gewichtet frühe Jahre stärker. Der Wert fällt nicht unter den Restwert."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Anschaffungskosten: 10,000; Restwert am Ende: 1,000; Nutzungsdauer (Jahre): 5; Linear = (10,000 − 1,000)/5 = 1,800; Abschreibung gesamt = 9,000."
+      ]
+    }
   ]
 }

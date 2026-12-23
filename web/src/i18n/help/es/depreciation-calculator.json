@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "La depreciación lineal divide coste menos valor residual entre vida útil. Los métodos decrecientes aplican 150% o 200% de la tasa lineal al valor contable inicial, cambiando a lineal si resulta mayor. La suma de dígitos da más peso a los primeros años. El valor nunca baja del residual."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Coste del activo: 10,000; Valor residual final: 1,000; Vida útil (años): 5; Línea recta = (10,000 − 1,000)/5 = 1,800; Depreciación total = 9,000."
+      ]
+    }
   ]
 }

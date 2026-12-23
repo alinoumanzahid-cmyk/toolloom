@@ -75,6 +75,17 @@
     "taxedValue": "Même argent sur un compte imposé",
     "advantage": "Gain grâce au Roth IRA",
     "paidIn": "Total versé",
-    "rothNote": "Estimation. Vérifiez les plafonds annuels de versement et de revenu de l’IRS."
+    "rothNote": "Estimation. Vérifiez les plafonds annuels de versement et de revenu de l’IRS.",
+    "cashFee": "Frais avec remise",
+    "lowFee": "Frais avec taux réduit",
+    "planning.needsAmount": "Dépenses essentielles",
+    "planning.wantsAmount": "Dépenses facultatives",
+    "planning.finalPayment": "Dernier versement partiel",
+    "planning.fullPayments": "Versements complets",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre",
+    "planning.timing": "Moment du versement",
+    "planning.end": "Fin de période",
+    "planning.start": "Début de période"
   }
 }

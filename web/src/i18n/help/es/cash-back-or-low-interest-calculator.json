@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Compara dos cuotas fijas. El capital con devolución es precio menos entrada y devolución más comisiones financiadas; con tasa baja no hay devolución y se suman sus propias comisiones. M = P × i / (1 − (1 + i)^(-n)). Compara costes totales."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio del coche o artículo: 30,000; Entrada: 3,000; Reembolso ofrecido: 2,000; Comisiones con devolución: 0; Comisiones con tasa baja: 0; Interés normal (%): 7%; Interés reducido (%): 1.9%; Plazo (meses): 60; P = 25,000 / 27,000."
+      ]
+    }
   ]
 }

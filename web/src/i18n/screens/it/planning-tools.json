@@ -75,6 +75,17 @@
     "taxedValue": "Stessi soldi in un conto tassato",
     "advantage": "Extra grazie al Roth IRA",
     "paidIn": "Totale versato",
-    "rothNote": "Solo stima. Controlla i limiti annuali di versamento e reddito dell’IRS."
+    "rothNote": "Solo stima. Controlla i limiti annuali di versamento e reddito dell’IRS.",
+    "cashFee": "Spese con rimborso",
+    "lowFee": "Spese con tasso basso",
+    "planning.needsAmount": "Spese essenziali",
+    "planning.wantsAmount": "Spese discrezionali",
+    "planning.finalPayment": "Ultimo pagamento parziale",
+    "planning.fullPayments": "Pagamenti interi",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro",
+    "planning.timing": "Momento del versamento",
+    "planning.end": "Fine del periodo",
+    "planning.start": "Inizio del periodo"
   }
 }

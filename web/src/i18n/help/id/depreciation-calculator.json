@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Depresiasi garis lurus membagi biaya kurang nilai sisa dengan umur manfaat. Metode saldo menurun memakai 150% atau 200% tarif garis lurus pada nilai buku dan beralih bila garis lurus lebih besar. Jumlah angka tahun memberi bobot pada tahun awal. Nilai tidak turun di bawah nilai sisa."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga perolehan aset: 10,000; Nilai sisa di akhir: 1,000; Umur manfaat (tahun): 5; Garis lurus = (10,000 − 1,000)/5 = 1,800; Total penyusutan = 9,000."
+      ]
+    }
   ]
 }

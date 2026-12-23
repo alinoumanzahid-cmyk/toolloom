@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El saldo Roth gana el rendimiento elegido; la cuenta gravada reduce la ganancia anual por el impuesto indicado. Aplica aportes iguales al principio o fin de cada año. Revisa el calendario. La elegibilidad y los impuestos reales dependen de circunstancias individuales."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Saldo actual: 10,000; Aportación anual: 6,000; Rentabilidad anual (%): 7%; Final del período; Valor de la Roth IRA (1) = 10,000 × 1.07 + 6,000 = 16,700; Total aportado = 16,000."
+      ]
+    }
   ]
 }

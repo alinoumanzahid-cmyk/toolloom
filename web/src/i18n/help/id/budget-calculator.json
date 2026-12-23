@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Kurangi pengeluaran pokok, pilihan dan tabungan terencana dari pendapatan bersih bulanan. Persentase membagi setiap kelompok dengan pendapatan. Panduan 50/30/20 untuk perbandingan; saldo negatif menunjukkan defisit."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Penghasilan bersih per bulan: 5,000; Pengeluaran pokok: 2,500; Pengeluaran pilihan: 1,000; Tabungan dan investasi: 1,000; Sisa per bulan = 5,000 − 2,500 − 1,000 − 1,000 = 500."
+      ]
+    }
   ]
 }

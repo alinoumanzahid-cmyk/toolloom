@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Vergleichen Sie zwei Festzinsangebote. Bei Cashback gilt Kapital = Preis − Anzahlung − Rabatt + finanzierte Gebühren; bei Niedrigzins ohne Rabatt und mit eigenen Gebühren. M = P × i / (1 − (1 + i)^(-n)). Gesamtkosten vergleichen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Preis des Autos oder Artikels: 30,000; Anzahlung: 3,000; Angebotener Barrabatt: 2,000; Gebühren bei Cashback: 0; Gebühren beim Niedrigzins: 0; Normaler Zinssatz (%): 7%; Niedriger Zinssatz (%): 1.9%; Laufzeit (Monate): 60; P = 25,000 / 27,000."
+      ]
+    }
   ]
 }

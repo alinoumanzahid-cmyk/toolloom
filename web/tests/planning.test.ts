@@ -39,3 +39,23 @@ describe('planning maths', () => {
     expect(f.payoutPeriods(500000, 5, 12, 2922.95)).toBeCloseTo(300, 0);
   });
 });
+
+describe('planning options', () => {
+  it('includes financed fees in each offer', () => {
+    const baseline = f.cashBackOrLowRate(30000,3000,2000,7,1.9,60);
+    const fees = f.cashBackOrLowRate(30000,3000,2000,7,1.9,60,500,100);
+    expect(fees.cash.total).toBeGreaterThan(baseline.cash.total);
+    expect(fees.low.amount).toBe(27100);
+  });
+  it('accounts for a final partial annuity payout', () => {
+    expect(f.payoutDetails(1000,0,12,300)).toEqual({full:3,partial:100,total:1000});
+    const details = f.payoutDetails(500000,5,12,3000)!;
+    expect(details.full).toBe(285);
+    expect(details.partial).toBeGreaterThan(0);
+    expect(details.partial).toBeLessThan(3000);
+  });
+  it('grows earlier contributions for longer', () => {
+    expect(f.rothIra(10000,6000,7,1,22,true).roth).toBe(17120);
+    expect(f.rothIra(10000,6000,7,1,22).roth).toBe(16700);
+  });
+});

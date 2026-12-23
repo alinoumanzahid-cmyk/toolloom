@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Resta gastos esenciales, discrecionales y ahorro previsto del ingreso mensual neto. Cada porcentaje divide su grupo entre ingresos. La guía 50/30/20 sirve de referencia; un saldo negativo indica déficit."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Ingreso mensual neto: 5,000; Gastos esenciales: 2,500; Gastos discrecionales: 1,000; Ahorro e inversión: 1,000; Te sobra cada mes = 5,000 − 2,500 − 1,000 − 1,000 = 500."
+      ]
+    }
   ]
 }

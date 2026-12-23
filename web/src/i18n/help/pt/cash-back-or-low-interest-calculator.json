@@ -26,5 +26,19 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Compare dois financiamentos fixos. Com cashback, principal = preço − entrada − cashback + taxas financiadas; com juros baixos, sem cashback e com taxas próprias. M = P × i / (1 − (1 + i)^(-n)). Compare os custos totais."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Preço do carro ou item: 30,000; Entrada: 3,000; Cashback oferecido: 2,000; Taxas com cashback: 0; Taxas com juros baixos: 0; Juros normais (%): 7%; Juros reduzidos (%): 1.9%; Prazo (meses): 60; P = 25,000 / 27,000."
+      ]
+    }
   ]
 }

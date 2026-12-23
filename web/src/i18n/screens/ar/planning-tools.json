@@ -75,6 +75,17 @@
     "taxedValue": "المال نفسه في حساب خاضع للضريبة",
     "advantage": "الزيادة بفضل Roth IRA",
     "paidIn": "إجمالي ما أودعته",
-    "rothNote": "تقدير فقط. تحقق من حدود المساهمة والدخل السنوية لدى IRS."
+    "rothNote": "تقدير فقط. تحقق من حدود المساهمة والدخل السنوية لدى IRS.",
+    "cashFee": "رسوم خيار الاسترداد النقدي",
+    "lowFee": "رسوم خيار الفائدة المنخفضة",
+    "planning.needsAmount": "النفقات الأساسية",
+    "planning.wantsAmount": "النفقات الاختيارية",
+    "planning.finalPayment": "الدفعة الجزئية الأخيرة",
+    "planning.fullPayments": "الدفعات الكاملة",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى",
+    "planning.timing": "توقيت الإيداع",
+    "planning.end": "نهاية الفترة",
+    "planning.start": "بداية الفترة"
   }
 }

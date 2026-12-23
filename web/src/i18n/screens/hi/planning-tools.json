@@ -75,6 +75,17 @@
     "taxedValue": "वही पैसा टैक्स वाले खाते में",
     "advantage": "Roth IRA से अतिरिक्त",
     "paidIn": "आपकी कुल जमा",
-    "rothNote": "केवल अनुमान। IRS की सालाना योगदान और आय सीमा जाँचें।"
+    "rothNote": "केवल अनुमान। IRS की सालाना योगदान और आय सीमा जाँचें।",
+    "cashFee": "कैशबैक के साथ शुल्क",
+    "lowFee": "कम दर के साथ शुल्क",
+    "planning.needsAmount": "आवश्यक खर्च",
+    "planning.wantsAmount": "वैकल्पिक खर्च",
+    "planning.finalPayment": "अंतिम आंशिक भुगतान",
+    "planning.fullPayments": "पूर्ण भुगतान",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य",
+    "planning.timing": "जमा करने का समय",
+    "planning.end": "अवधि के अंत में",
+    "planning.start": "अवधि की शुरुआत में"
   }
 }

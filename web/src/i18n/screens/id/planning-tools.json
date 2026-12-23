@@ -75,6 +75,17 @@
     "taxedValue": "Uang sama di rekening kena pajak",
     "advantage": "Tambahan dari Roth IRA",
     "paidIn": "Total yang disetor",
-    "rothNote": "Hanya perkiraan. Cek batas setoran dan penghasilan tahunan IRS."
+    "rothNote": "Hanya perkiraan. Cek batas setoran dan penghasilan tahunan IRS.",
+    "cashFee": "Biaya opsi cashback",
+    "lowFee": "Biaya opsi bunga rendah",
+    "planning.needsAmount": "Pengeluaran pokok",
+    "planning.wantsAmount": "Pengeluaran pilihan",
+    "planning.finalPayment": "Pembayaran sebagian terakhir",
+    "planning.fullPayments": "Pembayaran penuh",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya",
+    "planning.timing": "Waktu setoran",
+    "planning.end": "Akhir periode",
+    "planning.start": "Awal periode"
   }
 }

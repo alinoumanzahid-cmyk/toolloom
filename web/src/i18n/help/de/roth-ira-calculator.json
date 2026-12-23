@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Das Roth-Konto erzielt die gewählte Rendite; beim besteuerten Konto wird der jährliche Gewinn um den Steuersatz reduziert. Beiträge zu Jahresbeginn oder -ende wählen und den Plan prüfen. Tatsächliche Berechtigung und Besteuerung hängen von der individuellen Situation ab."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Aktueller Stand: 10,000; Jährliche Einzahlung: 6,000; Rendite pro Jahr (%): 7%; Periodenende; Wert der Roth IRA (1) = 10,000 × 1.07 + 6,000 = 16,700; Eingezahlt gesamt = 16,000."
+      ]
+    }
   ]
 }

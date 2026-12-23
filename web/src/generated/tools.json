@@ -354,6 +354,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Annuity payout formula and duration",
+        "paragraphs": [
+          "For a balance P, periodic return i and n end-of-period payouts, payment M = P × i / (1 − (1 + i)^(-n)). At zero return M = P/n. In duration mode, the balance is depleted if payouts exceed periodic growth. The last partial payout may be smaller than regular payments. Returns are assumed constant."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Starting sum: 500,000; Return per year (%): 5%; Years: 25; i = 5%/12; n = 300; Monthly payout ≈ 2,922.95."
+        ]
+      }
     ]
   },
   {
@@ -1141,6 +1155,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to build a monthly budget",
+        "paragraphs": [
+          "Subtract essential expenses, discretionary spending and planned saving from monthly after-tax income. The needs and wants percentages divide their totals by income; savings and unspent money is the remaining percentage after spending. The 50/30/20 guide is a comparison point. A negative balance flags a planned shortfall."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Monthly income after tax: 5,000; Essential expenses: 2,500; Discretionary expenses: 1,000; Saving and investing: 1,000; Left each month = 5,000 − 2,500 − 1,000 − 1,000 = 500."
+        ]
+      }
     ]
   },
   {
@@ -1448,6 +1476,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Cash back versus low-interest financing",
+        "paragraphs": [
+          "Compare fixed-rate payments for two offers. Cash-back principal equals price minus down payment and rebate plus financed fees. Low-rate principal excludes the rebate but includes its own fees. Calculate each monthly payment with M = P × i / (1 − (1 + i)^(-n)) and compare total cost including down payment."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Car or item price: 30,000; Down payment: 3,000; Cash back offered: 2,000; Fees with cash back: 0; Fees with low rate: 0; Normal interest rate (%): 7%; Low interest rate (%): 1.9%; Loan term (months): 60; P = 25,000 / 27,000."
+        ]
+      }
     ]
   },
   {
@@ -2236,6 +2278,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How depreciation methods calculate book value",
+        "paragraphs": [
+          "Straight-line depreciation divides asset cost less salvage value by useful life. Declining-balance methods apply 150% or 200% of the straight-line rate to opening book value, switching when straight-line on the remaining balance is larger. Sum-of-years digits weights earlier years more heavily. The schedule never depreciates below salvage; compare methods for planning purposes."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Cost of the asset: 10,000; Salvage value at the end: 1,000; Useful life (years): 5; Straight line = (10,000 − 1,000)/5 = 1,800; Total depreciation = 9,000."
+        ]
+      }
     ]
   },
   {
@@ -7855,6 +7911,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Roth IRA growth and contribution timing",
+        "paragraphs": [
+          "This projection compares reinvested balances with equal annual contributions. The Roth balance earns the selected return, while the taxable model reduces the annual gain by the chosen tax percentage. Choose contributions at the start or end of each year and inspect the annual schedule. Actual eligibility, qualified distributions, fees and tax treatment depend on individual circumstances."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Current balance: 10,000; Yearly contribution: 6,000; Return per year (%): 7%; End of period; Roth IRA value (1) = 10,000 × 1.07 + 6,000 = 16,700; Total you put in = 16,000."
+        ]
+      }
     ]
   },
   {

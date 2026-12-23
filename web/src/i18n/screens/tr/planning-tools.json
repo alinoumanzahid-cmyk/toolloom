@@ -75,6 +75,17 @@
     "taxedValue": "Aynı para vergili hesapta",
     "advantage": "Roth IRA’nın fazlası",
     "paidIn": "Yatırdığınız toplam",
-    "rothNote": "Yalnızca tahmin. IRS’nin yıllık katkı ve gelir sınırlarını kontrol edin."
+    "rothNote": "Yalnızca tahmin. IRS’nin yıllık katkı ve gelir sınırlarını kontrol edin.",
+    "cashFee": "Nakit iade seçeneği ücretleri",
+    "lowFee": "Düşük faiz seçeneği ücretleri",
+    "planning.needsAmount": "Zorunlu giderler",
+    "planning.wantsAmount": "İsteğe bağlı giderler",
+    "planning.finalPayment": "Son kısmi ödeme",
+    "planning.fullPayments": "Tam ödemeler",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer",
+    "planning.timing": "Para yatırma zamanı",
+    "planning.end": "Dönem sonu",
+    "planning.start": "Dönem başı"
   }
 }

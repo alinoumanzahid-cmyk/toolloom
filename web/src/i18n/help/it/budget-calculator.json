@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Sottrai spese essenziali, discrezionali e risparmio previsto dal reddito mensile netto. Le percentuali dividono ogni gruppo per il reddito. La guida 50/30/20 è indicativa; un saldo negativo segnala un deficit."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Reddito mensile netto: 5,000; Spese essenziali: 2,500; Spese discrezionali: 1,000; Risparmio e investimenti: 1,000; Resta ogni mese = 5,000 − 2,500 − 1,000 − 1,000 = 500."
+      ]
+    }
   ]
 }

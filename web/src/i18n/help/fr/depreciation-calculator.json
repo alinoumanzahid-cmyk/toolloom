@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "L’amortissement linéaire divise coût moins valeur résiduelle par durée utile. Les méthodes dégressives appliquent 150% ou 200% au taux linéaire sur la valeur comptable, puis passent au linéaire s’il est supérieur. La somme des années privilégie les premières. La valeur ne descend pas sous le résiduel."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Coût du bien: 10,000; Valeur résiduelle finale: 1,000; Durée d’utilité (années): 5; Linéaire = (10,000 − 1,000)/5 = 1,800; Amortissement total = 9,000."
+      ]
+    }
   ]
 }

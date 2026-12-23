@@ -26,5 +26,19 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Para capital P, retorno periódico i e n pagamentos no fim do período, M = P × i / (1 − (1 + i)^(-n)); sem retorno M = P/n. Retiradas superiores ao crescimento esgotam o saldo. O último pagamento pode ser parcial. Retorno constante."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Valor inicial: 500,000; Rendimento anual (%): 5%; Anos: 25; i = 5%/12; n = 300; Saque mensal ≈ 2,922.95."
+      ]
+    }
   ]
 }

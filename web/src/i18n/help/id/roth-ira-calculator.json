@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Saldo Roth menerima hasil yang dipilih; akun kena pajak mengurangi hasil tahunan dengan tarif pajak. Pilih setoran awal atau akhir tahun dan lihat jadwal. Kelayakan dan pajak sebenarnya bergantung pada keadaan pribadi."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Saldo saat ini: 10,000; Setoran tahunan: 6,000; Imbal hasil per tahun (%): 7%; Akhir periode; Nilai Roth IRA (1) = 10,000 × 1.07 + 6,000 = 16,700; Total yang disetor = 16,000."
+      ]
+    }
   ]
 }

@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Para saldo P, rendimiento periódico i y n pagos al final, M = P × i / (1 − (1 + i)^(-n)); sin rendimiento M = P/n. Si los pagos superan el crecimiento, se agota el saldo. El último pago puede ser parcial. Rendimiento constante supuesto."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Capital inicial: 500,000; Rentabilidad anual (%): 5%; Años: 25; i = 5%/12; n = 300; Cobro mensual ≈ 2,922.95."
+      ]
+    }
   ]
 }

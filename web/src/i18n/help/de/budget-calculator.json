@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Ziehen Sie notwendige und freiwillige Ausgaben sowie geplantes Sparen vom monatlichen Nettoeinkommen ab. Die Anteile teilen Ausgaben durch Einkommen. 50/30/20 dient als Richtwert; ein negativer Saldo zeigt eine Unterdeckung."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Monatliches Nettoeinkommen: 5,000; Notwendige Ausgaben: 2,500; Freiwillige Ausgaben: 1,000; Sparen und Anlegen: 1,000; Monatlich übrig = 5,000 − 2,500 − 1,000 − 1,000 = 500."
+      ]
+    }
   ]
 }

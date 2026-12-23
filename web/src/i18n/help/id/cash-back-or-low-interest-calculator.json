@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Bandingkan dua pinjaman tetap. Pokok cashback = harga − uang muka − cashback + biaya yang dibiayai; bunga rendah tanpa cashback dan dengan biaya tersendiri. M = P × i / (1 − (1 + i)^(-n)). Bandingkan total biaya."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga mobil atau barang: 30,000; Uang muka: 3,000; Cashback yang ditawarkan: 2,000; Biaya opsi cashback: 0; Biaya opsi bunga rendah: 0; Bunga normal (%): 7%; Bunga rendah (%): 1.9%; Tenor (bulan): 60; P = 25,000 / 27,000."
+      ]
+    }
   ]
 }

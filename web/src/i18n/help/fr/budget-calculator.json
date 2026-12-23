@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Soustrayez dépenses essentielles, facultatives et épargne prévue au revenu mensuel net. Chaque pourcentage divise le total par le revenu. Le guide 50/30/20 sert de repère; un solde négatif indique un déficit."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Revenu mensuel net: 5,000; Dépenses essentielles: 2,500; Dépenses facultatives: 1,000; Épargne et placements: 1,000; Reste chaque mois = 5,000 − 2,500 − 1,000 − 1,000 = 500."
+      ]
+    }
   ]
 }

@@ -75,6 +75,17 @@
     "taxedValue": "Same money in a taxed account",
     "advantage": "Extra from the Roth IRA",
     "paidIn": "Total you put in",
-    "rothNote": "Estimate only. Check the IRS yearly contribution and income limits."
+    "rothNote": "Estimate only. Check the IRS yearly contribution and income limits.",
+    "cashFee": "Fees with cash back",
+    "lowFee": "Fees with low rate",
+    "planning.needsAmount": "Essential expenses",
+    "planning.wantsAmount": "Discretionary expenses",
+    "planning.finalPayment": "Final partial payout",
+    "planning.fullPayments": "Full payouts",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other",
+    "planning.timing": "Deposit timing",
+    "planning.end": "End of period",
+    "planning.start": "Beginning of period"
   }
 }

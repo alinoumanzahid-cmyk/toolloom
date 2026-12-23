@@ -75,6 +75,17 @@
     "taxedValue": "同样的钱放在应税账户",
     "advantage": "Roth IRA 多出的部分",
     "paidIn": "累计投入",
-    "rothNote": "仅为估算。请核对 IRS 当年的存入与收入上限。"
+    "rothNote": "仅为估算。请核对 IRS 当年的存入与收入上限。",
+    "cashFee": "返现方案手续费",
+    "lowFee": "低利率方案手续费",
+    "planning.needsAmount": "必要开支",
+    "planning.wantsAmount": "可选开支",
+    "planning.finalPayment": "最后部分款项",
+    "planning.fullPayments": "全额支付次数",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他",
+    "planning.timing": "存入时间",
+    "planning.end": "期末",
+    "planning.start": "期初"
   }
 }

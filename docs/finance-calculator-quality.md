@@ -30,6 +30,7 @@ Compare each group's functions before implementation and keep published tools us
 | Finance, interest rate, simple interest, APR, IRR and bonds | Flexible modes, payment timing, cost comparisons, effective rates, IRR warning, bond premiums and discounts | Completed |
 | Auto, payment, amortization, personal, business and student loans | Extra and lump-sum payments, costs and time saved, term flexibility, tax basis, CSV and educational articles | Completed |
 | Loan EMI, mortgages, housing and debt | Payment and amortization detail, fees, optional extra payments and realistic limits where applicable | Completed |
+| Depreciation, budget, cash back or low rate, annuity payout, Roth IRA | Currency, cost breakdown, fee comparisons, contribution timing, final payout and CSV | Completed |
 | Business, tax and other finance tools | Clear inputs and region-dependent assumptions, auditable results, relevant breakdowns | Pending |
 | New finance calculators | Apply the release criteria during development | Ongoing |
 

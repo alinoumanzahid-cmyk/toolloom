@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le Roth gagne le rendement choisi; le modèle imposé réduit le gain annuel du taux fiscal saisi. Versez en début ou fin d’année et consultez le tableau. L’éligibilité et la fiscalité réelles dépendent de la situation individuelle."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Solde actuel: 10,000; Versement annuel: 6,000; Rendement annuel (%): 7%; Fin de période; Valeur du Roth IRA (1) = 10,000 × 1.07 + 6,000 = 16,700; Total versé = 16,000."
+      ]
+    }
   ]
 }

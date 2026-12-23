@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Pour capital P, rendement périodique i et n versements en fin de période, M = P × i / (1 − (1 + i)^(-n)); sans rendement M = P/n. Si les versements dépassent la croissance, le solde s’épuise. Le dernier versement peut être partiel. Rendement constant supposé."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Capital de départ: 500,000; Rendement annuel (%): 5%; Années: 25; i = 5%/12; n = 300; Versement mensuel ≈ 2,922.95."
+      ]
+    }
   ]
 }

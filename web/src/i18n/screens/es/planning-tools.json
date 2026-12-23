@@ -75,6 +75,17 @@
     "taxedValue": "Mismo dinero en cuenta con impuestos",
     "advantage": "Extra gracias a la Roth IRA",
     "paidIn": "Total aportado",
-    "rothNote": "Solo estimación. Consulta los límites anuales de aportación e ingresos del IRS."
+    "rothNote": "Solo estimación. Consulta los límites anuales de aportación e ingresos del IRS.",
+    "cashFee": "Comisiones con devolución",
+    "lowFee": "Comisiones con tasa baja",
+    "planning.needsAmount": "Gastos esenciales",
+    "planning.wantsAmount": "Gastos discrecionales",
+    "planning.finalPayment": "Último pago parcial",
+    "planning.fullPayments": "Pagos completos",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra",
+    "planning.timing": "Momento del depósito",
+    "planning.end": "Final del período",
+    "planning.start": "Inicio del período"
   }
 }

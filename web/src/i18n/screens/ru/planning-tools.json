@@ -75,6 +75,17 @@
     "taxedValue": "Те же деньги на облагаемом счёте",
     "advantage": "Выигрыш от Roth IRA",
     "paidIn": "Всего внесено",
-    "rothNote": "Только оценка. Проверьте годовые лимиты IRS по взносам и доходу."
+    "rothNote": "Только оценка. Проверьте годовые лимиты IRS по взносам и доходу.",
+    "cashFee": "Комиссии при кешбэке",
+    "lowFee": "Комиссии при низкой ставке",
+    "planning.needsAmount": "Необходимые расходы",
+    "planning.wantsAmount": "Необязательные расходы",
+    "planning.finalPayment": "Последняя частичная выплата",
+    "planning.fullPayments": "Полные выплаты",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой",
+    "planning.timing": "Момент пополнения",
+    "planning.end": "Конец периода",
+    "planning.start": "Начало периода"
   }
 }

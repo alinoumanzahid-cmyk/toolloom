@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Für Kapital P, Periodenzins i und n Auszahlungen am Periodenende gilt M = P × i / (1 − (1 + i)^(-n)); bei null Zins M = P/n. Übersteigt die Auszahlung das Wachstum, wird das Kapital verbraucht. Die letzte Auszahlung kann kleiner sein. Konstante Rendite angenommen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Startkapital: 500,000; Rendite pro Jahr (%): 5%; Jahre: 25; i = 5%/12; n = 300; Monatliche Auszahlung ≈ 2,922.95."
+      ]
+    }
   ]
 }

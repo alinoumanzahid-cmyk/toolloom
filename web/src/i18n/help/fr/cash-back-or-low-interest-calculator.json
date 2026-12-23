@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Comparez deux crédits à taux fixe. Avec remise, capital = prix − apport − remise + frais financés. Avec taux réduit, retirez seulement l’apport et ajoutez les frais propres. M = P × i / (1 − (1 + i)^(-n)). Comparez le coût total."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix de la voiture ou de l’article: 30,000; Apport: 3,000; Remise en espèces offerte: 2,000; Frais avec remise: 0; Frais avec taux réduit: 0; Taux normal (%): 7%; Taux réduit (%): 1.9%; Durée (mois): 60; P = 25,000 / 27,000."
+      ]
+    }
   ]
 }
