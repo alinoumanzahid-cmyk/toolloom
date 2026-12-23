@@ -10,7 +10,7 @@
     "Grátis e sem cadastro."
   ],
   "examples": [
-    "Para chegar a 20,000 em 5 anos a partir de 2,000 a 4%, poupe 264.83 por mês.",
+    "Para chegar a 20,000 em 5 anos a partir de 2,000 a 4%, poupe 264.84 por mês.",
     "Reduzir o prazo para 3 anos sobe para 464.77 por mês."
   ],
   "faq": [
@@ -25,6 +25,26 @@
     {
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "Para meta G, calcule o crescimento da quantia inicial P e divida G − P × (1 + r)^n pelo fator ((1 + r)^n − 1)/r. Sem juros, divida a diferença por n. O aporte mensal é arredondado para cima ao centavo."
+      ]
+    },
+    {
+      "heading": "Exemplo de cálculo",
+      "paragraphs": [
+        "Para chegar a 6.000 de 1.000 em 20 meses sem juros, deposite 250 por mês. A 4,8% nominal anual capitalizado mensalmente, cerca de 236,64 ao fim de cada mês."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Compare prazos e taxas. Se o saldo inicial atingir a meta sozinho, o aporte exigido é zero. Use o cronograma para conferir o saldo final."
+      ]
     }
   ]
 }

@@ -10,7 +10,7 @@
     "Kostenlos und ohne Anmeldung."
   ],
   "examples": [
-    "Für 20,000 in 5 Jahren ab 2,000 bei 4 % sparst du 264.83 im Monat.",
+    "Für 20,000 in 5 Jahren ab 2,000 bei 4 % sparst du 264.84 im Monat.",
     "Bei 3 Jahren steigt die Rate auf 464.77."
   ],
   "faq": [
@@ -25,6 +25,26 @@
     {
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Für Ziel G berechnen Sie das Wachstum von P ohne Einzahlungen und teilen G − P × (1 + r)^n durch ((1 + r)^n − 1)/r. Ohne Zinsen wird die Differenz durch n geteilt. Die Monatsrate wird auf volle Cent aufgerundet."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Für 6.000 aus 1.000 in 20 Monaten ohne Zins sind 250 pro Monat nötig. Bei nominal 4,8 % und monatlicher Verzinsung genügen etwa 236,64 am Monatsende."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Testen Sie verschiedene Fristen und Zinsen. Erreicht das Anfangskapital allein die Zielsumme, ist die Sparrate null. Überprüfen Sie das Endguthaben im Zeitplan."
+      ]
     }
   ]
 }

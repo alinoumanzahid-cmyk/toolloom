@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "La calculadora suma el interés y aporte mensual D al saldo P hasta llegar a la meta. Se comprueba el primer mes completo que alcanza el objetivo, teniendo en cuenta el momento del depósito."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "De 1.000 a 5.000 con 300 al mes sin interés se necesitan 14 depósitos. Con una tasa nominal del 6% anual y depósitos al final de mes, la meta se alcanza en el mes 13."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar los resultados",
+      "paragraphs": [
+        "Compara contribuciones mayores y tasas conservadoras. Si ya tienes la meta, el tiempo es cero. Si no se alcanza en 100 años, aparece ese límite."
+      ]
+    }
   ]
 }

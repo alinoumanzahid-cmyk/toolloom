@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Der Zukunftswert von P mit Periodenzins r und Zahlung D am Ende von n Perioden ist FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Ohne Zinsen werden Zahlungen direkt addiert."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "5.000 mit 200 je Quartalsende über drei Jahre bei nominal 6 % Jahreszins und Quartalsverzinsung ergeben 8.586,33. Insgesamt wurden 7.400 beigetragen."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Vergleichen Sie konsistente Zins- und Einzahlungsperioden. APY wird in einen äquivalenten Periodenzins umgerechnet. Das Ergebnis ist nominal, ohne Inflations- oder Gebührenbereinigung."
+      ]
+    }
   ]
 }

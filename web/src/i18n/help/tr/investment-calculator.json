@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama yöntemi",
+      "paragraphs": [
+        "Yatırım değeri başlangıç tutarı, katkılar ve getirilerle büyür. Nominal yıllık oran aylık oranlara bölünür. Bugünkü değer bakiye / (1 + enflasyon)^yıl ile hesaplanır."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "10.000 başlangıç ve 10 yıl ay sonunda 200, yıllık %6 nominal getiriyle tahmini 50.969,84 olur. %3 enflasyonla bugünkü alım gücü yaklaşık 37.926,35; yatırılan 34.000."
+      ]
+    },
+    {
+      "heading": "Sonuçları yorumlama",
+      "paragraphs": [
+        "Düşük ve negatif getirileri ve farklı süreleri deneyin. Ana parayı kazançtan ve nominal tutarı alım gücünden ayırın. Vergi ve ücretler hariç, getiriler garanti değildir."
+      ]
+    }
   ]
 }

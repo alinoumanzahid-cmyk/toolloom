@@ -31,6 +31,24 @@
     "over100": "Mehr als 100 Jahre",
     "totalOut": "Insgesamt entnommen",
     "f.12": "Monatlich",
-    "f.1": "Jährlich"
+    "f.1": "Jährlich",
+    "forex.currency": "Währung",
+    "forex.rateBasis": "Zinsbasis",
+    "deposit.apr": "Nominaler Jahreszins (APR %)",
+    "forex.timing": "Einzahlungszeitpunkt",
+    "forex.end": "Periodenende",
+    "forex.beginning": "Periodenbeginn",
+    "forex.limit": "Die Prognose überschreitet das unterstützte Guthabenlimit. Senken Sie Rendite oder Laufzeit.",
+    "forex.schedule": "Prognose je Periode",
+    "forex.contribution": "Regelmäßige Einzahlung",
+    "forex.rows": "{count} von {total} Perioden werden angezeigt. Laden Sie die vollständige CSV-Datei herunter.",
+    "bal": "Kontostand",
+    "period": "Zeitraum",
+    "deposit.month": "Monat",
+    "daily.payout": "Auszahlung",
+    "apy": "APY (%)",
+    "extraMonths": "Zusätzliche Monate",
+    "withdrawTiming": "Zeitpunkt der Auszahlung",
+    "assumptions": "Der Nominalzins wird durch die Zahl der Perioden im Jahr geteilt. APY wird in eine äquivalente Periodenrendite umgerechnet. Die Zinsen bleiben in der Schätzung konstant; tatsächliche Zinsen, Gebühren und Steuern können abweichen."
   }
 }

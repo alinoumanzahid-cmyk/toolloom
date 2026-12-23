@@ -10,7 +10,7 @@
     "Ücretsiz, üyelik gerekmez."
   ],
   "examples": [
-    "2,000 ile başlayıp 5 yılda 20,000 için %4 ile ayda 264.83 biriktirin.",
+    "2,000 ile başlayıp 5 yılda 20,000 için %4 ile ayda 264.84 biriktirin.",
     "Süre 3 yıla inerse aylık tutar 464.77 olur."
   ],
   "faq": [
@@ -25,6 +25,26 @@
     {
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama yöntemi",
+      "paragraphs": [
+        "G hedefi için P tutarının kendi büyümesini hesaplayıp G − P × (1 + r)^n farkını ((1 + r)^n − 1)/r faktörüne bölün. Faiz sıfırsa n’ye bölün. Aylık gerekli yatırım kuruş cinsinden yukarı yuvarlanır."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "1.000 tutarından 6.000 hedefine 20 ayda faizsiz ulaşmak için ayda 250 gerekir. Yıllık %4,8 nominal, aylık bileşik faizle ay sonunda yaklaşık 236,64 yeterlidir."
+      ]
+    },
+    {
+      "heading": "Sonuçları yorumlama",
+      "paragraphs": [
+        "Farklı hedef tarihleri ve oranlar deneyin. Başlangıç tutarı tek başına hedefe ulaşırsa gerekli yatırım sıfırdır. Son bakiyeyi kontrol edin."
+      ]
     }
   ]
 }

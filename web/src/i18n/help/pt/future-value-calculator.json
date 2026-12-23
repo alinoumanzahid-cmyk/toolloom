@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "O valor futuro do capital P com taxa periódica r e aportes D ao fim de n períodos é FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Sem juros, some os aportes."
+      ]
+    },
+    {
+      "heading": "Exemplo de cálculo",
+      "paragraphs": [
+        "Com 5.000 e 200 no fim de cada trimestre por três anos, taxa nominal anual de 6% capitalizada trimestralmente, o valor futuro é 8.586,33. Total aportado: 7.400."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Compare períodos de capitalização e aportes consistentes. O APY vira taxa periódica equivalente. O valor é nominal, sem ajuste de inflação ou tarifas."
+      ]
+    }
   ]
 }

@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "¿Puede durar para siempre?",
-      "a": "Sí, cuando el interés mensual es al menos igual a lo que retiras."
+      "a": "Si el interés cubre los retiros según la tasa fija, el resultado indica duración indefinida. Duraciones finitas de más de 100 años se distinguen. Tasas e inflación pueden variar."
     },
     {
       "q": "¿Se guardan mis datos?",
@@ -25,6 +25,26 @@
     {
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "El saldo cambia cada mes aplicando el interés y restando el retiro planificado W. Con retiros al final del mes, el nuevo saldo es el anterior × (1 + r) − W. El retiro final se limita al saldo disponible."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "Un saldo de 12.000 con retiros de 500 al mes sin interés dura 24 meses. Con tasa nominal fija del 4,8% y retiros al final de mes, dura unos 26 meses."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar los resultados",
+      "paragraphs": [
+        "Si el interés cubre los retiros según la tasa fija, el resultado indica duración indefinida. Duraciones finitas de más de 100 años se distinguen. Tasas e inflación pueden variar."
+      ]
     }
   ]
 }

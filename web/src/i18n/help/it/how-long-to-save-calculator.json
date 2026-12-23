@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Ogni mese si applica il rendimento al saldo P e si aggiunge il versamento D finché il saldo raggiunge l’obiettivo. Si individua il primo mese intero in cui la somma è sufficiente, considerando il momento del versamento."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Da 1.000 a 5.000 risparmiando 300 al mese senza interesse servono 14 versamenti. Con 6% nominale annuo e versamenti a fine mese si raggiunge l’obiettivo al mese 13."
+      ]
+    },
+    {
+      "heading": "Interpretazione dei risultati",
+      "paragraphs": [
+        "Confronta versamenti maggiori e tassi prudenti. Se hai già la somma, il tempo è zero. Il calcolatore indica se l’obiettivo non è raggiunto in 100 anni."
+      ]
+    }
   ]
 }

@@ -31,6 +31,24 @@
     "over100": "100년 이상",
     "totalOut": "총 인출액",
     "f.12": "매월",
-    "f.1": "매년"
+    "f.1": "매년",
+    "forex.currency": "통화",
+    "forex.rateBasis": "수익률 기준",
+    "deposit.apr": "명목 연이율 (APR %)",
+    "forex.timing": "입금 시점",
+    "forex.end": "기간 종료",
+    "forex.beginning": "기간 시작",
+    "forex.limit": "예상 잔액이 지원 한도를 초과합니다. 수익률 또는 기간을 줄이세요.",
+    "forex.schedule": "기간별 예상 결과",
+    "forex.contribution": "정기 입금",
+    "forex.rows": "전체 {total}기간 중 {count}기간 표시. 전체 CSV를 다운로드하세요.",
+    "bal": "잔액",
+    "period": "기간",
+    "deposit.month": "개월",
+    "daily.payout": "인출액",
+    "apy": "APY (%)",
+    "extraMonths": "추가 개월",
+    "withdrawTiming": "인출 시점",
+    "assumptions": "명목 연이율을 연간 기간 수로 나눕니다. APY는 기간별 등가 수익률로 변환합니다. 예상 계산에서는 이율이 일정하며 실제 이자, 수수료, 세금은 다를 수 있습니다."
   }
 }

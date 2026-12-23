@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "La inversión crece por el capital inicial, aportes y rendimientos. La tasa nominal anual se divide en tasas mensuales y el valor real se estima dividiendo el saldo por (1 + inflación)^años."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "Con 10.000 y 200 al final de cada mes durante 10 años al 6% nominal anual, se estiman 50.969,84. Con inflación del 3%, equivalen a 37.926,35 de hoy; se aportaron 34.000."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar los resultados",
+      "paragraphs": [
+        "Prueba rentabilidades menores y negativas y otros plazos. Separa aportes de ganancias y saldo nominal de poder adquisitivo. No se incluyen impuestos ni comisiones y no hay rendimiento garantizado."
+      ]
+    }
   ]
 }

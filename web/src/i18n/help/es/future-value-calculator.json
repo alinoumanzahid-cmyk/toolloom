@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "El valor futuro del capital P con tasa por período r y aportes D al final de n períodos es FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Sin interés basta sumar los aportes."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "Con 5.000 más 200 al final de cada trimestre durante tres años, al 6% nominal anual capitalizado trimestralmente, el valor futuro es 8.586,33 y los aportes suman 7.400."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar los resultados",
+      "paragraphs": [
+        "Compara períodos de depósito y capitalización coherentes. El APY se convierte a una tasa equivalente; el resultado es nominal, sin ajustar inflación ni costes."
+      ]
+    }
   ]
 }

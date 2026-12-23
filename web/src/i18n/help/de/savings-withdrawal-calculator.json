@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Kann das Geld ewig reichen?",
-      "a": "Ja, wenn die Monatszinsen mindestens so hoch wie die Entnahme sind."
+      "a": "Decken die Zinsen unter konstantem Zins dauerhaft die Auszahlung, lautet die Dauer unbegrenzt. Endliche Laufzeiten über 100 Jahre werden gesondert angezeigt. Zinsen und Inflation können sich ändern."
     },
     {
       "q": "Werden meine Daten gespeichert?",
@@ -25,6 +25,26 @@
     {
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Jeden Monat werden Zinsen angewendet und die geplante Auszahlung W abgezogen. Bei Auszahlung am Monatsende gilt neues Guthaben = bisheriges × (1 + r) − W. Die letzte Auszahlung überschreitet das Restguthaben nicht."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "12.000 mit monatlich 500 Auszahlung ohne Zinsen reichen 24 Monate, bei konstantem Nominalzins 4,8 % und Auszahlung am Monatsende etwa 26 Monate."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Decken die Zinsen unter konstantem Zins dauerhaft die Auszahlung, lautet die Dauer unbegrenzt. Endliche Laufzeiten über 100 Jahre werden gesondert angezeigt. Zinsen und Inflation können sich ändern."
+      ]
     }
   ]
 }

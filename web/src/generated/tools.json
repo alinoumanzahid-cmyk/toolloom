@@ -2876,7 +2876,7 @@
     "name": "Future Value Calculator",
     "category": "calculators",
     "title": "Future Value Calculator - Value of Money Over Time",
-    "description": "Work out what money today and regular deposits will be worth later. Free and private.",
+    "description": "Calculate future value using periodic contributions, compounding frequency, nominal rates or APY and a detailed balance schedule.",
     "summary": "Work out what money today and regular deposits will be worth later.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -2918,6 +2918,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Future value formula and compounding",
+        "paragraphs": [
+          "Future value describes the amount a balance could grow to after a defined term. With starting amount P, periodic rate r, n periods and contribution D at the end of each period, FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Without interest, add the contributions directly."
+        ]
+      },
+      {
+        "heading": "Worked calculation",
+        "paragraphs": [
+          "Invest 5,000 with an additional 200 at the end of every quarter for three years at a nominal annual rate of 6%, compounded quarterly. The rate per quarter is 1.5%, and the projected future value is 8,586.33. Your own contributions total 7,400."
+        ]
+      },
+      {
+        "heading": "Interpreting the results",
+        "paragraphs": [
+          "Use consistent compounding and contribution periods when comparing alternatives. An effective annual yield is converted to an equivalent periodic rate. The result is a nominal future amount, not adjusted for purchasing power or account fees."
+        ]
+      }
     ]
   },
   {
@@ -3208,7 +3228,7 @@
     "name": "How Long to Save Calculator",
     "category": "calculators",
     "title": "How Long to Save Calculator - Time to Reach a Goal",
-    "description": "See how many months it takes to reach your savings goal. Free and private.",
+    "description": "Calculate the months needed to reach your savings target with recurring deposits, interest and flexible timing. View growth over time.",
     "summary": "See how many months it takes to reach your savings goal.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -3250,6 +3270,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to estimate the time to reach a savings goal",
+        "paragraphs": [
+          "Starting from balance P, apply one period of interest and add your planned contribution D each month until the balance reaches your target. The calculator checks the actual month-by-month amounts and stops at the first full month in which the goal is met. Contribution timing matters."
+        ]
+      },
+      {
+        "heading": "Worked calculation",
+        "paragraphs": [
+          "To grow from 1,000 to 5,000 by saving 300 monthly with no interest takes 14 monthly deposits. With a fixed nominal annual rate of 6% compounded monthly and deposits at month-end, the projected target is reached in month 13."
+        ]
+      },
+      {
+        "heading": "Interpreting the results",
+        "paragraphs": [
+          "Use the output to compare a larger monthly contribution, a different goal or a more conservative rate. If you already have the target amount, the time is zero. A target not reached within the 100-year projection is clearly marked."
+        ]
+      }
     ]
   },
   {
@@ -3848,7 +3888,7 @@
     "name": "Investment Calculator",
     "category": "calculators",
     "title": "Investment Calculator - Growth and Value After Inflation",
-    "description": "Estimate investment growth and what it is worth after inflation. Free and private.",
+    "description": "Estimate investment growth with regular deposits, flexible rate assumptions, contribution timing, inflation adjustment and CSV projection.",
     "summary": "Estimate investment growth and what it is worth after inflation.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -3890,6 +3930,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Investment growth and inflation-adjusted value",
+        "paragraphs": [
+          "Investment value grows from two sources: the opening amount and periodic contributions, with returns applied each period. A nominal annual return r is divided into monthly rates; a projected value can also be expressed in today’s money by dividing it by (1 + inflation)^years."
+        ]
+      },
+      {
+        "heading": "Worked calculation",
+        "paragraphs": [
+          "For 10,000 initially and 200 at the end of each month over 10 years at a fixed 6% nominal annual return, the estimated account balance is 50,969.84. At assumed inflation of 3%, it is worth about 37,926.35 in today’s purchasing power. Total contributions are 34,000."
+        ]
+      },
+      {
+        "heading": "Interpreting the results",
+        "paragraphs": [
+          "Try different returns, including losses, and compare contribution timing and investment horizons. Distinguish invested capital from growth and future currency amounts from real purchasing power. Fees and taxes are excluded, and investment returns are not guaranteed."
+        ]
+      }
     ]
   },
   {
@@ -7545,7 +7605,7 @@
     "name": "Savings Calculator",
     "category": "calculators",
     "title": "Savings Calculator - See How Your Savings Grow",
-    "description": "See how your savings grow with monthly deposits and interest. Free and private.",
+    "description": "Calculate savings growth with regular deposits, nominal interest or APY, flexible duration, deposit timing and CSV projections.",
     "summary": "See how your savings grow with monthly deposits and interest.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -7566,7 +7626,7 @@
     "faq": [
       {
         "q": "When is interest added?",
-        "a": "Interest is added monthly and deposits are made at the end of each month."
+        "a": "Interest is applied monthly. You can choose whether deposits are added at the beginning or end of each month."
       },
       {
         "q": "Is my data saved?",
@@ -7587,6 +7647,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How compound savings growth is calculated",
+        "paragraphs": [
+          "With opening savings P, a periodic interest rate r and a deposit D at the end of every period, the balance after n periods is P × (1 + r)^n + D × ((1 + r)^n − 1)/r. At a zero rate, it is P + n × D. Beginning-of-period deposits grow for one additional period each."
+        ]
+      },
+      {
+        "heading": "Worked calculation",
+        "paragraphs": [
+          "Start with 2,000, add 100 at the end of each month for one year, and use a 6% nominal annual rate (0.5% per month). The estimated balance is 3,356.91, including 3,200 of your own deposits and 156.91 interest."
+        ]
+      },
+      {
+        "heading": "Interpreting the results",
+        "paragraphs": [
+          "Compare your total contributed amount with projected interest rather than just the ending balance. Try a shorter term or a lower interest rate. The rate is assumed constant, so actual bank credits, account fees and taxes can alter results."
+        ]
+      }
     ]
   },
   {
@@ -7594,7 +7674,7 @@
     "name": "Savings Goals Calculator",
     "category": "calculators",
     "title": "Savings Goal Calculator - How Much to Save a Month",
-    "description": "Find how much to save each month to reach a goal on time. Free and private.",
+    "description": "Estimate the minimum monthly deposit to reach a savings goal using flexible terms, interest rates, deposit timing and a full projection.",
     "summary": "Find how much to save each month to reach a goal on time.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -7609,7 +7689,7 @@
       "Free, with no sign-up."
     ],
     "examples": [
-      "To reach 20,000 in 5 years from 2,000 at 4%, save 264.83 a month.",
+      "To reach 20,000 in 5 years from 2,000 at 4%, save 264.84 a month.",
       "Cutting the time to 3 years raises it to 464.77 a month."
     ],
     "faq": [
@@ -7636,6 +7716,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How much to save each month",
+        "paragraphs": [
+          "To find the minimum contribution needed to meet a target G, first estimate how the starting amount P grows on its own. Divide the difference G − P × (1 + r)^n by the future-value annuity factor ((1 + r)^n − 1)/r. At zero interest, divide the gap by n. The monthly contribution is rounded upward to a cent."
+        ]
+      },
+      {
+        "heading": "Worked calculation",
+        "paragraphs": [
+          "For a target of 6,000, starting at 1,000 and saving over 20 months with no interest, the monthly deposit must be 250. With a nominal annual rate of 4.8% compounded monthly, it falls to approximately 236.64 at month-end. A contribution at the beginning can reduce it further."
+        ]
+      },
+      {
+        "heading": "Interpreting the results",
+        "paragraphs": [
+          "Test alternative target dates and rates without treating interest as guaranteed. If the starting savings already reach the target by themselves under your assumptions, the needed contribution is zero. Use the schedule to check that the final balance meets the goal."
+        ]
+      }
     ]
   },
   {
@@ -7643,7 +7743,7 @@
     "name": "Savings Withdrawal Calculator",
     "category": "calculators",
     "title": "Savings Withdrawal Calculator - How Long Money Lasts",
-    "description": "Find how long your savings last with a fixed monthly withdrawal. Free and private.",
+    "description": "Estimate how long savings last under recurring withdrawals, flexible rates and withdrawal timing. Compare the projected withdrawal schedule.",
     "summary": "Find how long your savings last with a fixed monthly withdrawal.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -7664,7 +7764,7 @@
     "faq": [
       {
         "q": "Can the money last forever?",
-        "a": "Yes, when the monthly interest is at least as large as what you take out."
+        "a": "Under the constant-rate assumption, the balance can last indefinitely when the selected withdrawals do not exceed the interest that remains after accounting for withdrawal timing. A finite depletion time beyond 100 years is displayed separately."
       },
       {
         "q": "Is my data saved?",
@@ -7685,6 +7785,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to calculate the duration of savings withdrawals",
+        "paragraphs": [
+          "This calculator simulates recurring monthly withdrawals from an account. With end-of-month withdrawals, the balance is updated each month by multiplying the previous balance by (1 + r) then subtracting the withdrawal W. The final withdrawal is capped by the available balance."
+        ]
+      },
+      {
+        "heading": "Worked calculation",
+        "paragraphs": [
+          "A 12,000 balance with monthly withdrawals of 500 and no interest lasts 24 months. With a constant nominal annual rate of 4.8% compounded monthly, it lasts roughly 26 months under the same timing. At zero interest, exactly 12,000 is withdrawn."
+        ]
+      },
+      {
+        "heading": "Interpreting the results",
+        "paragraphs": [
+          "When projected interest covers each withdrawal forever under the fixed-rate assumption, the calculator displays indefinitely. A finite schedule beyond 100 years is identified separately. Real yields can change and inflation may raise your spending; the estimate does not represent a retirement guarantee."
+        ]
+      }
     ]
   },
   {

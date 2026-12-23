@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara perhitungan bekerja",
+      "paragraphs": [
+        "Investasi tumbuh karena saldo awal, setoran dan imbal hasil. Tingkat nominal tahunan dibagi ke tingkat bulanan; nilai sekarang membagi saldo dengan (1 + inflasi)^tahun."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "10.000 dan 200 setiap akhir bulan selama 10 tahun pada tingkat nominal 6% menghasilkan perkiraan 50.969,84. Dengan inflasi 3%, setara 37.926,35 dalam uang hari ini. Setoran 34.000."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Uji hasil lebih rendah dan negatif serta durasi berbeda. Pisahkan modal, pertumbuhan, nilai nominal dan daya beli. Pajak dan biaya tidak termasuk; hasil tidak dijamin."
+      ]
+    }
   ]
 }

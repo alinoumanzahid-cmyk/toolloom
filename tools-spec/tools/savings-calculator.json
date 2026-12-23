@@ -3,7 +3,7 @@
   "name": "Savings Calculator",
   "category": "calculators",
   "title": "Savings Calculator - See How Your Savings Grow",
-  "description": "See how your savings grow with monthly deposits and interest. Free and private.",
+  "description": "Calculate savings growth with regular deposits, nominal interest or APY, flexible duration, deposit timing and CSV projections.",
   "summary": "See how your savings grow with monthly deposits and interest.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -24,7 +24,7 @@
   "faq": [
     {
       "q": "When is interest added?",
-      "a": "Interest is added monthly and deposits are made at the end of each month."
+      "a": "Interest is applied monthly. You can choose whether deposits are added at the beginning or end of each month."
     },
     {
       "q": "Is my data saved?",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How compound savings growth is calculated",
+      "paragraphs": [
+        "With opening savings P, a periodic interest rate r and a deposit D at the end of every period, the balance after n periods is P × (1 + r)^n + D × ((1 + r)^n − 1)/r. At a zero rate, it is P + n × D. Beginning-of-period deposits grow for one additional period each."
+      ]
+    },
+    {
+      "heading": "Worked calculation",
+      "paragraphs": [
+        "Start with 2,000, add 100 at the end of each month for one year, and use a 6% nominal annual rate (0.5% per month). The estimated balance is 3,356.91, including 3,200 of your own deposits and 156.91 interest."
+      ]
+    },
+    {
+      "heading": "Interpreting the results",
+      "paragraphs": [
+        "Compare your total contributed amount with projected interest rather than just the ending balance. Try a shorter term or a lower interest rate. The rate is assumed constant, so actual bank credits, account fees and taxes can alter results."
+      ]
+    }
   ]
 }

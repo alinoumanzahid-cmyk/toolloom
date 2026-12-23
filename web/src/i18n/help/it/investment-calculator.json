@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "L’investimento cresce per effetto di capitale iniziale, versamenti e rendimenti. Il tasso annuo nominale viene diviso in tassi mensili; il valore reale divide il saldo previsto per (1 + inflazione)^anni."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "10.000 con 200 a fine mese per 10 anni al 6% nominale annuo generano un saldo stimato di 50.969,84. Con inflazione del 3% corrisponde a 37.926,35 odierni. Versamenti: 34.000."
+      ]
+    },
+    {
+      "heading": "Interpretazione dei risultati",
+      "paragraphs": [
+        "Prova rendimenti inferiori o negativi e durate diverse. Distingui contributi, crescita, valore nominale e potere d’acquisto. Imposte e commissioni sono escluse e i rendimenti non sono garantiti."
+      ]
+    }
   ]
 }

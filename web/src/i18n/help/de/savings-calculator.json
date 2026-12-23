@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Wann werden Zinsen gutgeschrieben?",
-      "a": "Monatlich; die Einzahlungen erfolgen am Monatsende."
+      "a": "Die Zinsen werden monatlich berechnet. Einzahlungen sind zu Monatsbeginn oder -ende möglich."
     },
     {
       "q": "Werden meine Daten gespeichert?",
@@ -25,6 +25,26 @@
     {
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Mit Startkapital P, Periodenzins r und Einzahlung D am Periodenende gilt nach n Perioden P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Ohne Zinsen gilt P + n × D. Einzahlungen zu Beginn wachsen eine Periode länger."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "2.000 plus 100 am Ende jedes Monats für ein Jahr bei nominal 6 % Jahreszins ergeben geschätzt 3.356,91, davon 3.200 Einzahlungen und 156,91 Zinsen."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Trennen Sie Einzahlungen und Zinsertrag und testen Sie niedrigere Zinsen oder andere Laufzeiten. Konstante Zinsen werden angenommen; Bankgutschriften, Gebühren und Steuern können abweichen."
+      ]
     }
   ]
 }

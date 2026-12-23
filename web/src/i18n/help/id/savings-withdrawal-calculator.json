@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Bisakah uang bertahan selamanya?",
-      "a": "Bisa, jika bunga bulanan minimal sebesar penarikan."
+      "a": "Jika bunga terus menutup penarikan pada tingkat tetap, durasi tidak terbatas. Durasi terbatas di atas 100 tahun dibedakan. Tingkat nyata dan inflasi bisa berubah."
     },
     {
       "q": "Apakah data disimpan?",
@@ -25,6 +25,26 @@
     {
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara perhitungan bekerja",
+      "paragraphs": [
+        "Setiap bulan, terapkan bunga ke saldo lalu kurangi penarikan W. Penarikan akhir bulan memperbarui saldo menjadi saldo sebelumnya × (1 + r) − W. Penarikan terakhir tidak melebihi saldo yang tersedia."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Saldo 12.000 dengan penarikan 500 per bulan tanpa bunga bertahan 24 bulan. Pada tingkat nominal tetap 4,8% dan penarikan akhir bulan, sekitar 26 bulan."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Jika bunga terus menutup penarikan pada tingkat tetap, durasi tidak terbatas. Durasi terbatas di atas 100 tahun dibedakan. Tingkat nyata dan inflasi bisa berubah."
+      ]
     }
   ]
 }

@@ -31,6 +31,24 @@
     "over100": "100年超",
     "totalOut": "引き出し総額",
     "f.12": "毎月",
-    "f.1": "毎年"
+    "f.1": "毎年",
+    "forex.currency": "通貨",
+    "forex.rateBasis": "利回りの基準",
+    "deposit.apr": "名目年率 (APR %)",
+    "forex.timing": "入金のタイミング",
+    "forex.end": "期間の終了時",
+    "forex.beginning": "期間の開始時",
+    "forex.limit": "予測残高が対応上限を超えました。利回りまたは期間を減らしてください。",
+    "forex.schedule": "期間別の予測",
+    "forex.contribution": "定期入金",
+    "forex.rows": "全{total}期間のうち{count}期間を表示。完全なCSVをダウンロードできます。",
+    "bal": "残高",
+    "period": "期間",
+    "deposit.month": "月",
+    "daily.payout": "出金",
+    "apy": "APY（%）",
+    "extraMonths": "追加月数",
+    "withdrawTiming": "出金のタイミング",
+    "assumptions": "名目年率を年間の期間数で割ります。APYは各期間の等価利回りに換算します。試算では金利一定を仮定し、実際の利息、手数料、税金は異なる場合があります。"
   }
 }

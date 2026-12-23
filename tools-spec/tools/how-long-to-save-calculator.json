@@ -3,7 +3,7 @@
   "name": "How Long to Save Calculator",
   "category": "calculators",
   "title": "How Long to Save Calculator - Time to Reach a Goal",
-  "description": "See how many months it takes to reach your savings goal. Free and private.",
+  "description": "Calculate the months needed to reach your savings target with recurring deposits, interest and flexible timing. View growth over time.",
   "summary": "See how many months it takes to reach your savings goal.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to estimate the time to reach a savings goal",
+      "paragraphs": [
+        "Starting from balance P, apply one period of interest and add your planned contribution D each month until the balance reaches your target. The calculator checks the actual month-by-month amounts and stops at the first full month in which the goal is met. Contribution timing matters."
+      ]
+    },
+    {
+      "heading": "Worked calculation",
+      "paragraphs": [
+        "To grow from 1,000 to 5,000 by saving 300 monthly with no interest takes 14 monthly deposits. With a fixed nominal annual rate of 6% compounded monthly and deposits at month-end, the projected target is reached in month 13."
+      ]
+    },
+    {
+      "heading": "Interpreting the results",
+      "paragraphs": [
+        "Use the output to compare a larger monthly contribution, a different goal or a more conservative rate. If you already have the target amount, the time is zero. A target not reached within the 100-year projection is clearly marked."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Die Anlage wächst durch Anfangskapital, Einzahlungen und Renditen. Die nominale Jahresrendite wird in Monatsraten aufgeteilt. Der Wert in heutiger Kaufkraft ist der Endwert geteilt durch (1 + Inflation)^Jahre."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "10.000 plus 200 am Monatsende über 10 Jahre bei nominal 6 % Rendite ergeben geschätzt 50.969,84. Bei 3 % Inflation entspricht dies 37.926,35 heutiger Kaufkraft. Einzahlungen: 34.000."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Testen Sie geringere und negative Renditen und andere Anlagehorizonte. Unterscheiden Sie Einzahlungen, Gewinne, nominalen Wert und Kaufkraft. Steuern und Gebühren fehlen; Renditen sind nicht garantiert."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "La valeur future d’un capital P avec taux périodique r et versements D en fin de n périodes est FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Sans intérêts, additionnez les versements."
+      ]
+    },
+    {
+      "heading": "Exemple de calcul",
+      "paragraphs": [
+        "5 000 et 200 versés en fin de trimestre pendant trois ans, au taux nominal annuel de 6 % capitalisé trimestriellement, donnent 8 586,33. Les apports totalisent 7 400."
+      ]
+    },
+    {
+      "heading": "Interprétation des résultats",
+      "paragraphs": [
+        "Utilisez des périodes de capitalisation et de versement cohérentes. L’APY devient un taux périodique équivalent. Le résultat est nominal, sans inflation ni frais."
+      ]
+    }
   ]
 }

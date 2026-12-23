@@ -10,7 +10,7 @@
     "Gratuit et sans inscription."
   ],
   "examples": [
-    "Pour 20,000 en 5 ans à partir de 2,000 à 4 %, épargnez 264.83 par mois.",
+    "Pour 20,000 en 5 ans à partir de 2,000 à 4 %, épargnez 264.84 par mois.",
     "Réduire la durée à 3 ans porte la somme à 464.77 par mois."
   ],
   "faq": [
@@ -25,6 +25,26 @@
     {
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Pour une cible G, estimez la croissance de P puis divisez G − P × (1 + r)^n par le facteur ((1 + r)^n − 1)/r. Sans intérêts, divisez l’écart par n. Le versement mensuel est arrondi au centime supérieur."
+      ]
+    },
+    {
+      "heading": "Exemple de calcul",
+      "paragraphs": [
+        "Pour atteindre 6 000 en partant de 1 000 en 20 mois sans intérêts, versez 250 par mois. Au taux nominal annuel de 4,8 % avec capitalisation mensuelle, il faut environ 236,64 en fin de mois."
+      ]
+    },
+    {
+      "heading": "Interprétation des résultats",
+      "paragraphs": [
+        "Testez plusieurs délais et taux. Si le capital initial atteint seul l’objectif, le versement requis est nul. Vérifiez le solde final du calendrier."
+      ]
     }
   ]
 }

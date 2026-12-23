@@ -31,6 +31,24 @@
     "lasts": "The money lasts",
     "forever": "Indefinitely",
     "totalOut": "Total withdrawn",
-    "duration": "{years} years {months} months"
+    "duration": "{years} years {months} months",
+    "forex.currency": "Currency",
+    "forex.rateBasis": "Rate basis",
+    "deposit.apr": "Nominal annual rate (APR %)",
+    "forex.timing": "Deposit timing",
+    "forex.end": "End of period",
+    "forex.beginning": "Beginning of period",
+    "forex.limit": "The projection exceeds the supported balance limit. Reduce the rate or duration.",
+    "forex.schedule": "Period-by-period projection",
+    "forex.contribution": "Recurring deposit",
+    "forex.rows": "Showing {count} of {total} periods. Download the CSV for all periods.",
+    "bal": "Balance",
+    "period": "Period",
+    "deposit.month": "Month",
+    "daily.payout": "Payout",
+    "apy": "APY (%)",
+    "extraMonths": "Additional months",
+    "withdrawTiming": "Withdrawal timing",
+    "assumptions": "The stated nominal rate is divided by the number of periods in a year. APY is converted to an equivalent periodic yield. Rates stay fixed in the estimate; actual interest, fees and taxes can differ."
   }
 }

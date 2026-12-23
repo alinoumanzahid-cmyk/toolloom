@@ -3,7 +3,7 @@
   "name": "Investment Calculator",
   "category": "calculators",
   "title": "Investment Calculator - Growth and Value After Inflation",
-  "description": "Estimate investment growth and what it is worth after inflation. Free and private.",
+  "description": "Estimate investment growth with regular deposits, flexible rate assumptions, contribution timing, inflation adjustment and CSV projection.",
   "summary": "Estimate investment growth and what it is worth after inflation.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Investment growth and inflation-adjusted value",
+      "paragraphs": [
+        "Investment value grows from two sources: the opening amount and periodic contributions, with returns applied each period. A nominal annual return r is divided into monthly rates; a projected value can also be expressed in today’s money by dividing it by (1 + inflation)^years."
+      ]
+    },
+    {
+      "heading": "Worked calculation",
+      "paragraphs": [
+        "For 10,000 initially and 200 at the end of each month over 10 years at a fixed 6% nominal annual return, the estimated account balance is 50,969.84. At assumed inflation of 3%, it is worth about 37,926.35 in today’s purchasing power. Total contributions are 34,000."
+      ]
+    },
+    {
+      "heading": "Interpreting the results",
+      "paragraphs": [
+        "Try different returns, including losses, and compare contribution timing and investment horizons. Distinguish invested capital from growth and future currency amounts from real purchasing power. Fees and taxes are excluded, and investment returns are not guaranteed."
+      ]
+    }
   ]
 }

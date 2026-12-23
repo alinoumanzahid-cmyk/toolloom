@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Faiz ne zaman eklenir?",
-      "a": "Her ay eklenir; yatırımlar ay sonunda yapılır."
+      "a": "Faiz aylık uygulanır. Yatırımı ay başında veya sonunda yapmayı seçebilirsiniz."
     },
     {
       "q": "Verilerim kaydediliyor mu?",
@@ -25,6 +25,26 @@
     {
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama yöntemi",
+      "paragraphs": [
+        "P başlangıç bakiyesi, r dönemsel faiz ve D dönem sonu yatırımıyla n dönem sonunda P × (1 + r)^n + D × ((1 + r)^n − 1)/r elde edilir. Sıfır faizle P + n × D. Dönem başındaki her yatırım bir dönem daha büyür."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "2.000 başlangıç, ay sonunda 100 yatırım ve yıllık %6 nominal faizle bir yılda tahmini bakiye 3.356,91: 3.200 ana para ve yatırımlar, 156,91 faiz."
+      ]
+    },
+    {
+      "heading": "Sonuçları yorumlama",
+      "paragraphs": [
+        "Yatırımları faizden ayırın, düşük faiz ve farklı vadeleri deneyin. Tahminde oran sabittir; banka kayıtları, ücretler ve vergiler değişebilir."
+      ]
     }
   ]
 }

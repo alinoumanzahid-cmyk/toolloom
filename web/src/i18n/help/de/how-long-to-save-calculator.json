@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Monatlich werden Zinsen auf das Guthaben P gerechnet und Sparrate D hinzugefügt, bis der Zielbetrag erreicht ist. Ermittelt wird der erste volle Monat mit ausreichendem Guthaben unter Berücksichtigung des Einzahlungszeitpunkts."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Von 1.000 auf 5.000 mit 300 pro Monat ohne Zins benötigt 14 Einzahlungen. Bei nominal 6 % Jahreszins und Einzahlung am Monatsende wird das Ziel im 13. Monat erreicht."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Vergleichen Sie höhere Sparraten und konservativere Zinsen. Ist das Ziel bereits erreicht, beträgt die Zeit null. Wird es in 100 Jahren nicht erreicht, weist die Berechnung darauf hin."
+      ]
+    }
   ]
 }

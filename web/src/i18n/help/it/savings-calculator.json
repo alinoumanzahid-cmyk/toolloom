@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Quando vengono aggiunti gli interessi?",
-      "a": "Ogni mese, con versamenti a fine mese."
+      "a": "Gli interessi si applicano mensilmente. Puoi versare a inizio o fine mese."
     },
     {
       "q": "I dati vengono salvati?",
@@ -25,6 +25,26 @@
     {
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Con capitale P, tasso periodico r e versamento D a fine periodo, il saldo dopo n periodi è P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Senza interessi, P + n × D. Un versamento iniziale matura un periodo in più."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Con 2.000 e 100 a fine mese per un anno al 6% nominale annuo, il saldo stimato è 3.356,91: versamenti 3.200 e interessi 156,91."
+      ]
+    },
+    {
+      "heading": "Interpretazione dei risultati",
+      "paragraphs": [
+        "Confronta i versamenti con gli interessi, prova tassi inferiori e durate diverse. Il tasso è costante nella stima; imposte, costi e accrediti bancari effettivi possono variare."
+      ]
     }
   ]
 }

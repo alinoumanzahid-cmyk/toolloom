@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Kapan bunga ditambahkan?",
-      "a": "Setiap bulan, dengan setoran di akhir bulan."
+      "a": "Bunga diterapkan setiap bulan. Setoran dapat dilakukan di awal atau akhir bulan."
     },
     {
       "q": "Apakah data disimpan?",
@@ -25,6 +25,26 @@
     {
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara perhitungan bekerja",
+      "paragraphs": [
+        "Dengan saldo awal P, tingkat per periode r dan setoran D di akhir periode, saldo setelah n periode adalah P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Tanpa bunga, P + n × D. Setoran awal tumbuh satu periode lebih lama."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Saldo 2.000 dengan setoran 100 pada akhir bulan selama setahun dan tingkat nominal 6% menghasilkan estimasi 3.356,91, termasuk 3.200 setoran dan 156,91 bunga."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Pisahkan setoran dari bunga dan coba tingkat lebih rendah serta durasi berbeda. Tingkat dianggap tetap; pengkreditan bank, biaya dan pajak dapat berbeda."
+      ]
     }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama yöntemi",
+      "paragraphs": [
+        "Her ay P bakiyesine faiz ve D düzenli yatırımı eklenerek hedefe ulaşılan ilk tam ay bulunur. Yatırma zamanı hesaba katılır."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "1.000 tutarından 5.000 hedefine ayda 300 faizsiz yatırım ile 14 ayda ulaşılır. %6 yıllık nominal getiri ve ay sonu yatırımıyla 13. ayda ulaşılır."
+      ]
+    },
+    {
+      "heading": "Sonuçları yorumlama",
+      "paragraphs": [
+        "Daha yüksek tasarruf tutarları ve düşük faizler deneyin. Hedefe zaten ulaştıysanız süre sıfırdır. 100 yılda ulaşılamazsa bu belirgin şekilde gösterilir."
+      ]
+    }
   ]
 }

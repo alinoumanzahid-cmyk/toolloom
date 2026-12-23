@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "¿Cuándo se añaden los intereses?",
-      "a": "Los intereses se añaden cada mes y los depósitos se hacen al final del mes."
+      "a": "El interés se aplica mensualmente. Puedes hacer depósitos al inicio o al final del mes."
     },
     {
       "q": "¿Se guardan mis datos?",
@@ -25,6 +25,26 @@
     {
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "Con saldo inicial P, tasa por período r y depósito D al final de cada período, el saldo tras n períodos es P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Sin interés se suma P + n × D. Depositar al inicio da un período extra de crecimiento."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "Con 2.000 iniciales, 100 al final de cada mes y una tasa nominal anual del 6%, el saldo estimado tras un año es 3.356,91. De ello, 3.200 son aportes y 156,91 intereses."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar los resultados",
+      "paragraphs": [
+        "Compara el total aportado con los intereses y prueba tasas menores y plazos distintos. La tasa es constante en el cálculo; comisiones, impuestos y abonos bancarios reales pueden variar."
+      ]
     }
   ]
 }

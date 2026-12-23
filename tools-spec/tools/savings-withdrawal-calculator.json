@@ -3,7 +3,7 @@
   "name": "Savings Withdrawal Calculator",
   "category": "calculators",
   "title": "Savings Withdrawal Calculator - How Long Money Lasts",
-  "description": "Find how long your savings last with a fixed monthly withdrawal. Free and private.",
+  "description": "Estimate how long savings last under recurring withdrawals, flexible rates and withdrawal timing. Compare the projected withdrawal schedule.",
   "summary": "Find how long your savings last with a fixed monthly withdrawal.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -24,7 +24,7 @@
   "faq": [
     {
       "q": "Can the money last forever?",
-      "a": "Yes, when the monthly interest is at least as large as what you take out."
+      "a": "Under the constant-rate assumption, the balance can last indefinitely when the selected withdrawals do not exceed the interest that remains after accounting for withdrawal timing. A finite depletion time beyond 100 years is displayed separately."
     },
     {
       "q": "Is my data saved?",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to calculate the duration of savings withdrawals",
+      "paragraphs": [
+        "This calculator simulates recurring monthly withdrawals from an account. With end-of-month withdrawals, the balance is updated each month by multiplying the previous balance by (1 + r) then subtracting the withdrawal W. The final withdrawal is capped by the available balance."
+      ]
+    },
+    {
+      "heading": "Worked calculation",
+      "paragraphs": [
+        "A 12,000 balance with monthly withdrawals of 500 and no interest lasts 24 months. With a constant nominal annual rate of 4.8% compounded monthly, it lasts roughly 26 months under the same timing. At zero interest, exactly 12,000 is withdrawn."
+      ]
+    },
+    {
+      "heading": "Interpreting the results",
+      "paragraphs": [
+        "When projected interest covers each withdrawal forever under the fixed-rate assumption, the calculator displays indefinitely. A finite schedule beyond 100 years is identified separately. Real yields can change and inflation may raise your spending; the estimate does not represent a retirement guarantee."
+      ]
+    }
   ]
 }

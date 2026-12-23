@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "I soldi possono durare per sempre?",
-      "a": "Sì, se gli interessi mensili coprono almeno il prelievo."
+      "a": "Se gli interessi coprono stabilmente i prelievi al tasso ipotizzato, la durata è indefinita. Una durata finita oltre 100 anni viene distinta. Tassi e inflazione possono variare."
     },
     {
       "q": "I dati vengono salvati?",
@@ -25,6 +25,26 @@
     {
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Ogni mese si applica l’interesse al saldo e si sottrae il prelievo W. Per prelievi a fine mese, nuovo saldo = precedente × (1 + r) − W. L’ultimo prelievo è limitato al saldo disponibile."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "12.000 con prelievi mensili di 500 senza interessi durano 24 mesi; con il 4,8% nominale annuo fisso e prelievi a fine mese durano circa 26 mesi."
+      ]
+    },
+    {
+      "heading": "Interpretazione dei risultati",
+      "paragraphs": [
+        "Se gli interessi coprono stabilmente i prelievi al tasso ipotizzato, la durata è indefinita. Una durata finita oltre 100 anni viene distinta. Tassi e inflazione possono variare."
+      ]
     }
   ]
 }

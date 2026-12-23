@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama yöntemi",
+      "paragraphs": [
+        "P başlangıç tutarı, r dönemsel oran ve n dönem sonundaki D katkıyla FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Faiz yoksa katkılar doğrudan eklenir."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "5.000 başlangıç ve üç yıl her çeyrek sonunda 200 yatırımla, yıllık %6 nominal üç aylık bileşik faiz sonucu 8.586,33. Kendi yatırımlarınız 7.400 olur."
+      ]
+    },
+    {
+      "heading": "Sonuçları yorumlama",
+      "paragraphs": [
+        "Tutarlı bileşik ve katkı dönemlerini karşılaştırın. APY eşdeğer dönemsel orana çevrilir. Sonuç enflasyon ve ücretler için düzeltilmemiş nominal değerdir."
+      ]
+    }
   ]
 }

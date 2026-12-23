@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "O dinheiro pode durar para sempre?",
-      "a": "Sim, quando os juros do mês são ao menos iguais ao valor sacado."
+      "a": "Se os juros cobrirem as retiradas continuamente sob a taxa fixa, o prazo é indefinido. Um prazo finito acima de 100 anos é distinguido. Taxas e inflação reais podem mudar."
     },
     {
       "q": "Meus dados são salvos?",
@@ -25,6 +25,26 @@
     {
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "O saldo é atualizado aplicando juros e subtraindo a retirada mensal W. Para retirada ao fim do mês, novo saldo = saldo anterior × (1 + r) − W. A retirada final não excede o saldo disponível."
+      ]
+    },
+    {
+      "heading": "Exemplo de cálculo",
+      "paragraphs": [
+        "12.000 com retiradas de 500 mensais sem juros dura 24 meses. A uma taxa nominal anual fixa de 4,8% com retiradas no fim do mês, dura cerca de 26 meses."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Se os juros cobrirem as retiradas continuamente sob a taxa fixa, o prazo é indefinido. Um prazo finito acima de 100 anos é distinguido. Taxas e inflação reais podem mudar."
+      ]
     }
   ]
 }

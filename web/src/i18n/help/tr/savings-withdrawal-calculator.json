@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Para sonsuza kadar yeter mi?",
-      "a": "Evet, aylık faiz en az çektiğiniz kadar ise."
+      "a": "Sabit faiz çekimleri sürekli karşılıyorsa süre belirsizdir. 100 yılı aşan sonlu süre ayrı gösterilir. Gerçek faiz ve enflasyon değişebilir."
     },
     {
       "q": "Verilerim kaydediliyor mu?",
@@ -25,6 +25,26 @@
     {
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama yöntemi",
+      "paragraphs": [
+        "Her ay bakiyeye faiz uygulanır ve W çekimi çıkarılır. Ay sonunda çekimde yeni bakiye önceki × (1 + r) − W olur. Son çekim eldeki bakiyeyi aşmaz."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "12.000 bakiye ayda 500 çekimle faizsiz 24 ay, sabit %4,8 nominal yıllık faiz ve ay sonu çekimle yaklaşık 26 ay yeter."
+      ]
+    },
+    {
+      "heading": "Sonuçları yorumlama",
+      "paragraphs": [
+        "Sabit faiz çekimleri sürekli karşılıyorsa süre belirsizdir. 100 yılı aşan sonlu süre ayrı gösterilir. Gerçek faiz ve enflasyon değişebilir."
+      ]
     }
   ]
 }

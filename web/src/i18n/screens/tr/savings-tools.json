@@ -31,6 +31,24 @@
     "over100": "100 yıldan fazla",
     "totalOut": "Toplam çekilen",
     "f.12": "Aylık",
-    "f.1": "Yıllık"
+    "f.1": "Yıllık",
+    "forex.currency": "Para birimi",
+    "forex.rateBasis": "Getiri oranının temeli",
+    "deposit.apr": "Nominal yıllık oran (APR %)",
+    "forex.timing": "Para yatırma zamanı",
+    "forex.end": "Dönem sonu",
+    "forex.beginning": "Dönem başı",
+    "forex.limit": "Tahmin desteklenen bakiye sınırını aşıyor. Oranı veya süreyi azaltın.",
+    "forex.schedule": "Dönemlere göre tahmin",
+    "forex.contribution": "Düzenli para yatırma",
+    "forex.rows": "{total} dönemden {count} tanesi gösteriliyor. Tam CSV dosyasını indirin.",
+    "bal": "Bakiye",
+    "period": "Dönem",
+    "deposit.month": "Ay",
+    "daily.payout": "Çekilen",
+    "apy": "APY (%)",
+    "extraMonths": "Ek aylar",
+    "withdrawTiming": "Para çekme zamanı",
+    "assumptions": "Nominal oran yıldaki dönem sayısına bölünür. APY eşdeğer dönemsel getiriye dönüştürülür. Tahminde oranlar sabittir; gerçek faiz, ücretler ve vergiler farklı olabilir."
   }
 }

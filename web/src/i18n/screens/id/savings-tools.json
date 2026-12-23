@@ -31,6 +31,24 @@
     "over100": "Lebih dari 100 tahun",
     "totalOut": "Total ditarik",
     "f.12": "Bulanan",
-    "f.1": "Tahunan"
+    "f.1": "Tahunan",
+    "forex.currency": "Mata uang",
+    "forex.rateBasis": "Dasar tingkat imbal hasil",
+    "deposit.apr": "Suku bunga tahunan nominal (APR %)",
+    "forex.timing": "Waktu setoran",
+    "forex.end": "Akhir periode",
+    "forex.beginning": "Awal periode",
+    "forex.limit": "Proyeksi melebihi batas saldo. Kurangi tingkat imbal hasil atau durasi.",
+    "forex.schedule": "Proyeksi per periode",
+    "forex.contribution": "Setoran rutin",
+    "forex.rows": "Menampilkan {count} dari {total} periode. Unduh CSV lengkap.",
+    "bal": "Saldo",
+    "period": "Periode",
+    "deposit.month": "Bulan",
+    "daily.payout": "Pembayaran",
+    "apy": "APY (%)",
+    "extraMonths": "Bulan tambahan",
+    "withdrawTiming": "Waktu penarikan",
+    "assumptions": "Tingkat nominal dibagi jumlah periode per tahun. APY dikonversi ke hasil ekuivalen per periode. Tingkat dianggap tetap; bunga nyata, biaya, dan pajak dapat berbeda."
   }
 }

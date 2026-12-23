@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara perhitungan bekerja",
+      "paragraphs": [
+        "Nilai masa depan P dengan tingkat periodik r dan setoran D di akhir n periode adalah FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Tanpa bunga, tambahkan setoran langsung."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "5.000 dan 200 setiap akhir kuartal selama tiga tahun pada tingkat nominal 6% dikapitalisasi triwulanan menghasilkan 8.586,33. Total setoran 7.400."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Bandingkan periode penggabungan dan setoran yang konsisten. APY dikonversi menjadi tingkat periodik setara. Hasil adalah nilai nominal tanpa penyesuaian inflasi dan biaya."
+      ]
+    }
   ]
 }

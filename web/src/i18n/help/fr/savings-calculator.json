@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Quand les intérêts sont-ils ajoutés ?",
-      "a": "Chaque mois, et les versements sont faits en fin de mois."
+      "a": "Les intérêts sont appliqués chaque mois. Vous pouvez choisir des versements en début ou fin de mois."
     },
     {
       "q": "Mes données sont-elles gardées ?",
@@ -25,6 +25,26 @@
     {
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Avec un solde P, un taux périodique r et un versement D en fin de période, le solde après n périodes vaut P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Sans intérêts, P + n × D. Un versement au début rapporte une période de plus."
+      ]
+    },
+    {
+      "heading": "Exemple de calcul",
+      "paragraphs": [
+        "Avec 2 000, 100 versés en fin de mois pendant un an et un taux nominal annuel de 6 %, le solde estimé est 3 356,91 : apports 3 200 et intérêts 156,91."
+      ]
+    },
+    {
+      "heading": "Interprétation des résultats",
+      "paragraphs": [
+        "Comparez les apports et intérêts en testant des taux moins élevés et des durées différentes. Le taux est supposé constant ; frais, impôts et modalités bancaires peuvent varier."
+      ]
     }
   ]
 }

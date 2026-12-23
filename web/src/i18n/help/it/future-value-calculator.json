@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Il valore futuro di P con tasso periodico r e versamenti D a fine di n periodi è FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Senza interessi si sommano i versamenti."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "5.000 con 200 a fine trimestre per tre anni al 6% nominale annuo, capitalizzato trimestralmente, diventano 8.586,33. I versamenti totali sono 7.400."
+      ]
+    },
+    {
+      "heading": "Interpretazione dei risultati",
+      "paragraphs": [
+        "Confronta periodi di capitalizzazione e versamento coerenti. L’APY viene convertito in tasso periodico equivalente. Il valore è nominale, senza inflazione e costi."
+      ]
+    }
   ]
 }

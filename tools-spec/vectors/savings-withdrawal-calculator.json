@@ -70,6 +70,21 @@
       "expected": {
         "result": 1
       }
+    },
+    {
+      "name": "Withdrawal at beginning, zero rate",
+      "input": {
+        "fn": "withdrawPlan",
+        "args": [
+          12000,
+          500,
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "result": 24
+      }
     }
   ]
 }

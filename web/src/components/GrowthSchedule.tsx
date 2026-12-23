@@ -4,13 +4,14 @@ import type { GrowthPeriod } from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
 import { formatAccountMoney } from '@/lib/finance/money';
 
-export function GrowthSchedule({ rows, currency, filename, periodLabel, gainLabel, showPayouts = false }: {
+export function GrowthSchedule({ rows, currency, filename, periodLabel, gainLabel, showPayouts = false, withdrawalOnly = false }: {
   rows: GrowthPeriod[];
   currency: string;
   filename: string;
   periodLabel: string;
   gainLabel: string;
   showPayouts?: boolean;
+  withdrawalOnly?: boolean;
 }) {
   const { s, locale } = useScreen();
   if (!rows.length) return null;
@@ -53,12 +54,12 @@ export function GrowthSchedule({ rows, currency, filename, periodLabel, gainLabe
       <div className="table-wrap">
         <table>
           <thead><tr>
-            <th scope="col">{periodLabel}</th><th scope="col">{s('forex.contribution')}</th>
-            <th scope="col">{gainLabel}</th>{showPayouts && <th scope="col">{s('daily.payout')}</th>}<th scope="col">{s('paidIn')}</th><th scope="col">{s('bal')}</th>
+            <th scope="col">{periodLabel}</th>{!withdrawalOnly && <th scope="col">{s('forex.contribution')}</th>}
+            <th scope="col">{gainLabel}</th>{showPayouts && <th scope="col">{s('daily.payout')}</th>}{!withdrawalOnly && <th scope="col">{s('paidIn')}</th>}<th scope="col">{s('bal')}</th>
           </tr></thead>
           <tbody>{visible.map(row => <tr key={row.period}>
-            <th scope="row">{row.period}</th><td>{money(row.contribution)}</td><td>{money(row.gain)}</td>
-            {showPayouts && <td>{money(row.payout)}</td>}<td>{money(row.contributed)}</td><td>{money(row.balance)}</td>
+            <th scope="row">{row.period}</th>{!withdrawalOnly && <td>{money(row.contribution)}</td>}<td>{money(row.gain)}</td>
+            {showPayouts && <td>{money(row.payout)}</td>}{!withdrawalOnly && <td>{money(row.contributed)}</td>}<td>{money(row.balance)}</td>
           </tr>)}</tbody>
         </table>
       </div>

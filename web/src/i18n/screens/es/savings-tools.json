@@ -31,6 +31,24 @@
     "over100": "Más de 100 años",
     "totalOut": "Total retirado",
     "f.12": "Mensuales",
-    "f.1": "Anuales"
+    "f.1": "Anuales",
+    "forex.currency": "Moneda",
+    "forex.rateBasis": "Base de la tasa",
+    "deposit.apr": "Tasa anual nominal (APR %)",
+    "forex.timing": "Momento del depósito",
+    "forex.end": "Final del período",
+    "forex.beginning": "Inicio del período",
+    "forex.limit": "La proyección supera el saldo máximo admitido. Reduce la tasa o la duración.",
+    "forex.schedule": "Proyección por período",
+    "forex.contribution": "Depósito periódico",
+    "forex.rows": "Se muestran {count} de {total} períodos. Descarga el CSV completo.",
+    "bal": "Saldo",
+    "period": "Periodo",
+    "deposit.month": "Mes",
+    "daily.payout": "Retiro",
+    "apy": "APY (%)",
+    "extraMonths": "Meses adicionales",
+    "withdrawTiming": "Momento del retiro",
+    "assumptions": "La tasa nominal se divide por los períodos del año. El APY se convierte a una tasa equivalente por período. Las tasas se mantienen fijas en el cálculo; los intereses reales, comisiones e impuestos pueden variar."
   }
 }

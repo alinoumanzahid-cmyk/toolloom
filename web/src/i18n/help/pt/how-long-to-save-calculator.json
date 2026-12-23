@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "A cada mês, aplique juros ao saldo P e some o aporte D até atingir a meta. A calculadora encontra o primeiro mês completo que atinge o objetivo, considerando o momento do depósito."
+      ]
+    },
+    {
+      "heading": "Exemplo de cálculo",
+      "paragraphs": [
+        "Poupar de 1.000 até 5.000, com 300 por mês sem juros, requer 14 depósitos. Com taxa nominal de 6% ao ano e depósitos ao fim do mês, atinge a meta no mês 13."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Teste aportes maiores e taxas conservadoras. Se já tiver a meta, o prazo é zero. Se não for alcançada em 100 anos, a projeção indica o limite."
+      ]
+    }
   ]
 }

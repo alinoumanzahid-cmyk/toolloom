@@ -3,7 +3,7 @@
   "name": "Future Value Calculator",
   "category": "calculators",
   "title": "Future Value Calculator - Value of Money Over Time",
-  "description": "Work out what money today and regular deposits will be worth later. Free and private.",
+  "description": "Calculate future value using periodic contributions, compounding frequency, nominal rates or APY and a detailed balance schedule.",
   "summary": "Work out what money today and regular deposits will be worth later.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Future value formula and compounding",
+      "paragraphs": [
+        "Future value describes the amount a balance could grow to after a defined term. With starting amount P, periodic rate r, n periods and contribution D at the end of each period, FV = P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Without interest, add the contributions directly."
+      ]
+    },
+    {
+      "heading": "Worked calculation",
+      "paragraphs": [
+        "Invest 5,000 with an additional 200 at the end of every quarter for three years at a nominal annual rate of 6%, compounded quarterly. The rate per quarter is 1.5%, and the projected future value is 8,586.33. Your own contributions total 7,400."
+      ]
+    },
+    {
+      "heading": "Interpreting the results",
+      "paragraphs": [
+        "Use consistent compounding and contribution periods when comparing alternatives. An effective annual yield is converted to an equivalent periodic rate. The result is a nominal future amount, not adjusted for purchasing power or account fees."
+      ]
+    }
   ]
 }

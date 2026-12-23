@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Ajoutez chaque mois au capital P les intérêts et le versement D jusqu’à atteindre l’objectif. Le calcul trouve le premier mois complet où le solde atteint la cible, selon le moment du versement."
+      ]
+    },
+    {
+      "heading": "Exemple de calcul",
+      "paragraphs": [
+        "Pour passer de 1 000 à 5 000 en épargnant 300 par mois sans intérêts, il faut 14 versements. Au taux nominal annuel de 6 % avec versements en fin de mois, la cible est atteinte au treizième mois."
+      ]
+    },
+    {
+      "heading": "Interprétation des résultats",
+      "paragraphs": [
+        "Essayez des apports plus élevés et un taux prudent. Le délai est nul si vous avez déjà atteint l’objectif ; la projection indique si la cible dépasse 100 ans."
+      ]
+    }
   ]
 }

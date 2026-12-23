@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "L’argent peut-il durer toujours ?",
-      "a": "Oui, si les intérêts du mois couvrent au moins le retrait."
+      "a": "Si les intérêts couvrent durablement les retraits au taux supposé, la durée est indéfinie. Une durée finie supérieure à 100 ans est distinguée. L’inflation et les taux peuvent changer."
     },
     {
       "q": "Mes données sont-elles gardées ?",
@@ -25,6 +25,26 @@
     {
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Chaque mois, appliquez les intérêts au solde puis retranchez le retrait W. En fin de mois, nouveau solde = ancien × (1 + r) − W. Le dernier retrait ne dépasse pas le solde disponible."
+      ]
+    },
+    {
+      "heading": "Exemple de calcul",
+      "paragraphs": [
+        "12 000 avec des retraits mensuels de 500 sans intérêts durent 24 mois. Avec un taux nominal fixe de 4,8 % et des retraits en fin de mois, environ 26 mois."
+      ]
+    },
+    {
+      "heading": "Interprétation des résultats",
+      "paragraphs": [
+        "Si les intérêts couvrent durablement les retraits au taux supposé, la durée est indéfinie. Une durée finie supérieure à 100 ans est distinguée. L’inflation et les taux peuvent changer."
+      ]
     }
   ]
 }

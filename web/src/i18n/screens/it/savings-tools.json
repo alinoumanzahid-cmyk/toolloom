@@ -31,6 +31,24 @@
     "over100": "Più di 100 anni",
     "totalOut": "Totale prelevato",
     "f.12": "Mensili",
-    "f.1": "Annuali"
+    "f.1": "Annuali",
+    "forex.currency": "Valuta",
+    "forex.rateBasis": "Base del tasso",
+    "deposit.apr": "Tasso annuo nominale (APR %)",
+    "forex.timing": "Momento del versamento",
+    "forex.end": "Fine del periodo",
+    "forex.beginning": "Inizio del periodo",
+    "forex.limit": "La proiezione supera il saldo massimo supportato. Riduci il tasso o la durata.",
+    "forex.schedule": "Proiezione per periodo",
+    "forex.contribution": "Versamento ricorrente",
+    "forex.rows": "Visualizzati {count} di {total} periodi. Scarica il CSV completo.",
+    "bal": "Saldo",
+    "period": "Periodo",
+    "deposit.month": "Mese",
+    "daily.payout": "Prelievo",
+    "apy": "APY (%)",
+    "extraMonths": "Mesi aggiuntivi",
+    "withdrawTiming": "Momento del prelievo",
+    "assumptions": "Il tasso nominale viene diviso per il numero di periodi annui. L’APY viene convertito nel rendimento equivalente per periodo. I tassi rimangono fissi nella stima; interessi effettivi, commissioni e imposte possono variare."
   }
 }

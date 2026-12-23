@@ -3,7 +3,7 @@
   "name": "Savings Goals Calculator",
   "category": "calculators",
   "title": "Savings Goal Calculator - How Much to Save a Month",
-  "description": "Find how much to save each month to reach a goal on time. Free and private.",
+  "description": "Estimate the minimum monthly deposit to reach a savings goal using flexible terms, interest rates, deposit timing and a full projection.",
   "summary": "Find how much to save each month to reach a goal on time.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -18,7 +18,7 @@
     "Free, with no sign-up."
   ],
   "examples": [
-    "To reach 20,000 in 5 years from 2,000 at 4%, save 264.83 a month.",
+    "To reach 20,000 in 5 years from 2,000 at 4%, save 264.84 a month.",
     "Cutting the time to 3 years raises it to 464.77 a month."
   ],
   "faq": [
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How much to save each month",
+      "paragraphs": [
+        "To find the minimum contribution needed to meet a target G, first estimate how the starting amount P grows on its own. Divide the difference G − P × (1 + r)^n by the future-value annuity factor ((1 + r)^n − 1)/r. At zero interest, divide the gap by n. The monthly contribution is rounded upward to a cent."
+      ]
+    },
+    {
+      "heading": "Worked calculation",
+      "paragraphs": [
+        "For a target of 6,000, starting at 1,000 and saving over 20 months with no interest, the monthly deposit must be 250. With a nominal annual rate of 4.8% compounded monthly, it falls to approximately 236.64 at month-end. A contribution at the beginning can reduce it further."
+      ]
+    },
+    {
+      "heading": "Interpreting the results",
+      "paragraphs": [
+        "Test alternative target dates and rates without treating interest as guaranteed. If the starting savings already reach the target by themselves under your assumptions, the needed contribution is zero. Use the schedule to check that the final balance meets the goal."
+      ]
+    }
   ]
 }

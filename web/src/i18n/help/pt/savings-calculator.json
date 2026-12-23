@@ -16,7 +16,7 @@
   "faq": [
     {
       "q": "Quando os juros são creditados?",
-      "a": "Os juros entram todo mês e os depósitos são feitos no fim do mês."
+      "a": "Os juros são aplicados mensalmente. Você pode depositar no início ou no fim do mês."
     },
     {
       "q": "Meus dados são salvos?",
@@ -25,6 +25,26 @@
     {
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "Com saldo inicial P, taxa periódica r e depósito D no fim de cada período, após n períodos o saldo é P × (1 + r)^n + D × ((1 + r)^n − 1)/r. Sem juros, P + n × D. Depósitos no início rendem um período a mais."
+      ]
+    },
+    {
+      "heading": "Exemplo de cálculo",
+      "paragraphs": [
+        "Com 2.000, depósitos mensais de 100 no fim do mês e taxa nominal anual de 6%, após um ano o saldo é estimado em 3.356,91: 3.200 de aportes e 156,91 de juros."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Separe aportes e juros e compare taxas menores e prazos diferentes. A estimativa pressupõe taxa fixa; tarifas, impostos e créditos bancários reais podem mudar o resultado."
+      ]
     }
   ]
 }

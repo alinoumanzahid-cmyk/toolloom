@@ -31,6 +31,24 @@
     "over100": "超过100年",
     "totalOut": "支取总额",
     "f.12": "每月",
-    "f.1": "每年"
+    "f.1": "每年",
+    "forex.currency": "货币",
+    "forex.rateBasis": "收益率基准",
+    "deposit.apr": "名义年利率（APR %）",
+    "forex.timing": "存入时间",
+    "forex.end": "期末",
+    "forex.beginning": "期初",
+    "forex.limit": "预计余额超过支持上限。请降低收益率或缩短期限。",
+    "forex.schedule": "逐期预测",
+    "forex.contribution": "定期存入",
+    "forex.rows": "显示全部{total}期中的{count}期。下载完整CSV。",
+    "bal": "余额",
+    "period": "期",
+    "deposit.month": "月",
+    "daily.payout": "取出金额",
+    "apy": "APY（%）",
+    "extraMonths": "额外月数",
+    "withdrawTiming": "取款时间",
+    "assumptions": "名义年利率除以每年的计息期数，APY换算为等效每期收益率。估算假设利率恒定，实际利息、费用及税费可能不同。"
   }
 }

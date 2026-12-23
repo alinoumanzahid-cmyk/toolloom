@@ -10,7 +10,7 @@
     "Gratis e senza registrazione."
   ],
   "examples": [
-    "Per 20,000 in 5 anni partendo da 2,000 al 4%, risparmia 264.83 al mese.",
+    "Per 20,000 in 5 anni partendo da 2,000 al 4%, risparmia 264.84 al mese.",
     "Riducendo a 3 anni servono 464.77 al mese."
   ],
   "faq": [
@@ -25,6 +25,26 @@
     {
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Per obiettivo G, calcola la crescita di P senza versamenti e dividi G − P × (1 + r)^n per ((1 + r)^n − 1)/r. Senza interessi dividi la differenza per n. Il versamento mensile viene arrotondato per eccesso al centesimo."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Per arrivare a 6.000 partendo da 1.000 in 20 mesi senza interesse servono 250 al mese. Al 4,8% nominale annuo capitalizzato mensilmente sono circa 236,64 a fine mese."
+      ]
+    },
+    {
+      "heading": "Interpretazione dei risultati",
+      "paragraphs": [
+        "Prova altri termini e tassi. Se il capitale iniziale raggiunge da solo l’obiettivo, il versamento richiesto è zero. Controlla il saldo finale."
+      ]
     }
   ]
 }

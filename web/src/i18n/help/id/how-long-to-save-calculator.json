@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara perhitungan bekerja",
+      "paragraphs": [
+        "Setiap bulan tambahkan bunga dan setoran D ke saldo P hingga mencapai target. Kalkulator menemukan bulan penuh pertama yang mencapai target dengan mempertimbangkan waktu setoran."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Dari 1.000 ke 5.000 dengan 300 per bulan tanpa bunga membutuhkan 14 setoran. Dengan tingkat nominal 6% dan setoran akhir bulan, target tercapai pada bulan ke-13."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Bandingkan setoran lebih besar dan tingkat konservatif. Waktu nol jika target sudah tercapai. Jika gagal tercapai dalam 100 tahun, batasnya ditampilkan."
+      ]
+    }
   ]
 }

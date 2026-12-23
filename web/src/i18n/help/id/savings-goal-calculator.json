@@ -10,7 +10,7 @@
     "Gratis tanpa daftar."
   ],
   "examples": [
-    "Untuk 20,000 dalam 5 tahun dari 2,000 dengan 4%, tabung 264.83 per bulan.",
+    "Untuk 20,000 dalam 5 tahun dari 2,000 dengan 4%, tabung 264.84 per bulan.",
     "Jika 3 tahun, menjadi 464.77 per bulan."
   ],
   "faq": [
@@ -25,6 +25,26 @@
     {
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara perhitungan bekerja",
+      "paragraphs": [
+        "Untuk target G, hitung pertumbuhan modal awal P dan bagi G − P × (1 + r)^n dengan ((1 + r)^n − 1)/r. Tanpa bunga, bagi selisih dengan n. Setoran bulanan dibulatkan ke atas hingga satu sen."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Untuk mencapai 6.000 dari 1.000 dalam 20 bulan tanpa bunga, setor 250 per bulan. Dengan tingkat nominal 4,8% dikapitalisasi bulanan, diperlukan sekitar 236,64 di akhir bulan."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Coba tenggat dan tingkat berbeda. Jika saldo awal mencapai target sendiri, setoran yang diperlukan nol. Periksa saldo akhir pada jadwal."
+      ]
     }
   ]
 }
