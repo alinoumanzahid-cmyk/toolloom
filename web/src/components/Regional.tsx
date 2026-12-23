@@ -41,9 +41,9 @@ export function Regional({ regions = REGIONS, note, children }: { regions?: read
   };
   return (
     <RegionContext.Provider value={region}>
-      <div className="controls">
-        <label className="field">
-          <span>{s('common.region')}</span>
+      <div className="region-bar">
+        <label>
+          <span className="region-title"><span aria-hidden="true">🌍</span> {s('common.region')}</span>
           <select value={region} onChange={(e) => choose(e.target.value)} data-testid="region">
             {regions.map((r) => <option key={r} value={r} suppressHydrationWarning>{label(r)}</option>)}
           </select>

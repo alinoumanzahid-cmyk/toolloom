@@ -422,3 +422,9 @@ progress { width: 100%; height: 10px; }
 .file-sizes { list-style: none; padding: 0; }
 .file-sizes li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--border); }
 .file-sizes span { overflow-wrap: anywhere; min-width: 0; }
+
+/* Region menu: a highlighted box so visitors notice they can change it. */
+.region-bar { margin: 16px 0; padding: 14px 16px; border: 2px solid var(--brand); border-radius: var(--radius); background: rgba(45, 212, 191, 0.1); }
+.region-bar label { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+.region-title { font-size: 1.2rem; font-weight: 700; color: var(--brand-dark); }
+.region-bar select { flex: 1 1 220px; min-height: 48px; padding: 10px 12px; font: inherit; font-size: 1.1rem; font-weight: 600; background: var(--surface); border: 2px solid var(--brand); border-radius: 8px; cursor: pointer; }
