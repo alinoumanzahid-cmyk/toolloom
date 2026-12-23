@@ -3,17 +3,24 @@
 import { useState } from 'react';
 import { bmi, bmiImperial } from '@/lib/calc/health';
 import { Card, Field, num } from './CalcParts';
+import { Regional } from './Regional';
+import type { Region } from '@/lib/region';
 import { useScreen } from '@/i18n/Screen';
 
 export function BmiCalculator() {
+  return <Regional>{(r) => <Bmi region={r} />}</Regional>;
+}
+
+function Bmi({ region }: { region: Region }) {
+  const us = region === 'us';
   const { s } = useScreen();
   const categoryLabels: Record<string, string> = { 'Underweight': s('category.underweight'), 'Normal weight': s('category.normal'), 'Overweight': s('category.overweight'), 'Obese': s('category.obese') };
-  const [unit, setUnit] = useState<'metric' | 'imperial'>('metric');
+  const [unit, setUnit] = useState<'metric' | 'imperial'>(us ? 'imperial' : 'metric');
   const [kg, setKg] = useState('70');
   const [cm, setCm] = useState('175');
-  const [lb, setLb] = useState('');
-  const [ft, setFt] = useState('');
-  const [inch, setInch] = useState('');
+  const [lb, setLb] = useState(us ? '160' : '');
+  const [ft, setFt] = useState(us ? '5' : '');
+  const [inch, setInch] = useState(us ? '9' : '');
 
   let weight: number | null, height: number | null;
   if (unit === 'metric') { weight = num(kg); height = num(cm); }

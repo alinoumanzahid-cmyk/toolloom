@@ -77,7 +77,7 @@ test.describe('salary calculator', () => {
   test('converts pay and estimates take-home', async ({ page }) => {
     await page.goto('/salary-calculator');
     await page.getByLabel('Pay amount').fill('25');
-    await page.locator('select').first().selectOption('hour');
+    await page.locator('select:not([data-testid="region"])').first().selectOption('hour');
     await expect(page.getByTestId('sal-yearly')).toHaveText('52,000.00');
     await expect(page.getByTestId('sal-monthly')).toHaveText('4,333.33');
     await expect(page.getByTestId('sal-weekly')).toHaveText('1,000.00');

@@ -1,14 +1,22 @@
 'use client';
 
 import { useState } from 'react';
-import { formatMoney } from '@/lib/finance/money';
 import { PERIODS, salary, takeHome, type Period } from '@/lib/finance/salary';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
+import { Regional, useMoney } from './Regional';
+import { areaOf, type Region } from '@/lib/region';
+
+const START_PAY = { us: '60000', ca: '60000', gb: '35000', eu: '40000', other: '52000' };
 
 export function SalaryCalculator() {
+  return <Regional>{(r) => <Salary region={r} />}</Regional>;
+}
+
+function Salary({ region }: { region: Region }) {
   const { s } = useScreen();
-  const [amount, setAmount] = useState('52000');
+  const formatMoney = useMoney();
+  const [amount, setAmount] = useState(START_PAY[areaOf(region)]);
   const [period, setPeriod] = useState<Period>('year');
   const [hours, setHours] = useState('40');
   const [days, setDays] = useState('5');

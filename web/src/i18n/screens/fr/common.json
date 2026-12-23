@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name} : lecture impossible.",
     "common.batch.error": "Une erreur s'est produite.",
     "common.pdf.onlyFirst": "Seul le premier PDF est utilisé.",
-    "common.pdf.unreadable": "Le PDF n'a pas pu être lu."
+    "common.pdf.unreadable": "Le PDF n'a pas pu être lu.",
+    "common.region": "Région",
+    "common.region.other": "Autre",
+    "common.region.eu": "Autre pays de la zone euro",
+    "common.region.rates": "Taux normal vérifié en décembre 2026. Des taux réduits existent aussi."
   }
 }

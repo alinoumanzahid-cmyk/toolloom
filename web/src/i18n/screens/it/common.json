@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: impossibile leggere il file.",
     "common.batch.error": "Qualcosa è andato storto.",
     "common.pdf.onlyFirst": "Viene usato solo il primo PDF.",
-    "common.pdf.unreadable": "Impossibile leggere il PDF."
+    "common.pdf.unreadable": "Impossibile leggere il PDF.",
+    "common.region": "Area geografica",
+    "common.region.other": "Altro",
+    "common.region.eu": "Altro paese dell’eurozona",
+    "common.region.rates": "Aliquota ordinaria verificata a dicembre 2026. Esistono anche aliquote ridotte."
   }
 }

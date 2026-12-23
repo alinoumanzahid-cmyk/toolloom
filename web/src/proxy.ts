@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
+import { GEO_COOKIE, REGION_PATHS } from './lib/region';
 import { DEFAULT_LOCALE, LOCALE_COOKIE, isBot, isEnglishOnly, isLocale, pickLocale, splitLocale } from './i18n/config';
 
 /**
@@ -21,7 +22,7 @@ export function proxy(request: NextRequest) {
     }
     // The choice is saved only when the visitor picks a language in the menu. Saving it here would let background
     // page prefetches overwrite a choice that was just made.
-    return NextResponse.next();
+    return withCountry(request, path, NextResponse.next());
   }
 
   // No prefix. Work out whether this visitor should see another language.
@@ -39,7 +40,15 @@ export function proxy(request: NextRequest) {
   }
 
   url.pathname = `/${DEFAULT_LOCALE}${path === '/' ? '' : path}`;
-  const res = NextResponse.rewrite(url);
+  return withCountry(request, path, NextResponse.rewrite(url));
+}
+
+/** Region tools need the visitor's country (from the host, no IP address is read or stored). */
+function withCountry(request: NextRequest, path: string, res: NextResponse) {
+  const country = request.headers.get('x-vercel-ip-country');
+  if (country && REGION_PATHS.includes(path) && request.cookies.get(GEO_COOKIE)?.value !== country) {
+    res.cookies.set(GEO_COOKIE, country, { path: '/', sameSite: 'lax', maxAge: 86400 });
+  }
   return res;
 }
 

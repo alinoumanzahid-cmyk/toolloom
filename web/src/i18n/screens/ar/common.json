@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: تعذرت قراءته.",
     "common.batch.error": "حدث خطأ ما.",
     "common.pdf.onlyFirst": "يتم استخدام أول ملف PDF فقط.",
-    "common.pdf.unreadable": "تعذرت قراءة ملف PDF."
+    "common.pdf.unreadable": "تعذرت قراءة ملف PDF.",
+    "common.region": "المنطقة",
+    "common.region.other": "أخرى",
+    "common.region.eu": "دولة أخرى في منطقة اليورو",
+    "common.region.rates": "المعدل القياسي كما تم التحقق منه في ديسمبر 2026. توجد أيضًا معدلات مخفضة."
   }
 }

@@ -6,6 +6,8 @@ import {
   amazonProfit, breakEven, ebayProfit, etsyProfit, roasBreakEven, shippingCost, shopifyProfit, splitTax, taxCalc, type TaxMode,
 } from '@/lib/finance/seller';
 import { Card, Field, num } from './CalcParts';
+import { Regional, useMoney } from './Regional';
+import type { Region } from '@/lib/region';
 import { useScreen } from '@/i18n/Screen';
 
 type FieldDef = { key: string; label: string; hint?: string; def?: string; required?: boolean; max?: number };
@@ -283,6 +285,7 @@ function TaxCalculator({ kind, presets, splitLabels, defaultRate }: { kind: 'vat
   const { s } = useScreen();
   // s('tax.name.vat') s('tax.name.salesTax') s('tax.name.gst')
   const taxName = s(`tax.name.${kind}`);
+  const money = useMoney();
   const amountLabel = s('tax.price');
   const [mode, setMode] = useState<TaxMode>('add');
   const [amount, setAmount] = useState('100');
@@ -315,19 +318,38 @@ function TaxCalculator({ kind, presets, splitLabels, defaultRate }: { kind: 'vat
       <Card title={s('tax.card.results')}>
         {res ? (
           <dl className="result-list" role="status" aria-live="polite">
-            <div><dt>{s('tax.priceWithout', { tax: taxName })}</dt><dd data-testid="r-net">{m(res.net)}</dd></div>
-            <div><dt>{s('tax.taxAmount', { tax: taxName })}</dt><dd data-testid="r-tax">{m(res.tax)}</dd></div>
-            {halves && splitLabels && <><div><dt>{splitLabels[0]}</dt><dd data-testid="r-half1">{m(halves.half1)}</dd></div><div><dt>{splitLabels[1]}</dt><dd data-testid="r-half2">{m(halves.half2)}</dd></div></>}
-            <div><dt>{s('tax.priceWith', { tax: taxName })}</dt><dd data-testid="r-gross"><strong>{m(res.gross)}</strong></dd></div>
+            <div><dt>{s('tax.priceWithout', { tax: taxName })}</dt><dd data-testid="r-net">{money(res.net)}</dd></div>
+            <div><dt>{s('tax.taxAmount', { tax: taxName })}</dt><dd data-testid="r-tax">{money(res.tax)}</dd></div>
+            {halves && splitLabels && <><div><dt>{splitLabels[0]}</dt><dd data-testid="r-half1">{money(halves.half1)}</dd></div><div><dt>{splitLabels[1]}</dt><dd data-testid="r-half2">{money(halves.half2)}</dd></div></>}
+            <div><dt>{s('tax.priceWith', { tax: taxName })}</dt><dd data-testid="r-gross"><strong>{money(res.gross)}</strong></dd></div>
           </dl>
         ) : <p className="muted">{s('tax.enterAmount')}</p>}
       </Card>
     </div>
   );
 }
-export const VatCalculator = () => <TaxCalculator kind="vat" presets={[5, 10, 20, 23]} defaultRate="20" />;
-export const SalesTaxCalculator = () => <TaxCalculator kind="salesTax" presets={[4, 6, 7, 8.25, 10]} defaultRate="7" />;
-export const GstCalculator = () => <TaxCalculator kind="gst" presets={[5, 10, 15, 18]} splitLabels={['CGST', 'SGST']} defaultRate="18" />;
+// Standard VAT rates, checked December 2026 (gov.uk, revenue.ie and the EU's Your Europe page).
+const VAT: Partial<Record<Region, number>> = { gb: 20, de: 19, fr: 20, es: 21, it: 22, nl: 21, ie: 23 };
+const VAT_REGIONS: Region[] = ['gb', 'de', 'fr', 'es', 'it', 'nl', 'ie', 'eu', 'other'];
+
+export function VatCalculator() {
+  const { s } = useScreen();
+  return (
+    <Regional regions={VAT_REGIONS} note={s('common.region.rates')}>
+      {(r) => <TaxCalculator kind="vat" presets={[...new Set([5, 10, 20, 23, VAT[r] ?? 20])].sort((a, b) => a - b)} defaultRate={String(VAT[r] ?? 20)} />}
+    </Regional>
+  );
+}
+export const SalesTaxCalculator = () => (
+  <Regional regions={['us', 'ca', 'other']}>{() => <TaxCalculator kind="salesTax" presets={[4, 6, 7, 8.25, 10]} defaultRate="7" />}</Regional>
+);
+export const GstCalculator = () => (
+  <Regional regions={['ca', 'other']}>
+    {(r) => r === 'ca'
+      ? <TaxCalculator kind="gst" presets={[5]} defaultRate="5" />
+      : <TaxCalculator kind="gst" presets={[5, 10, 15, 18]} splitLabels={['CGST', 'SGST']} defaultRate="18" />}
+  </Regional>
+);
 
 export function ShippingCostCalculator() {
   const { s } = useScreen();

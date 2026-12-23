@@ -2,9 +2,10 @@
 
 import { useState } from 'react';
 import { checkMortgage, mortgage } from '@/lib/finance/mortgage';
-import { formatMoney } from '@/lib/finance/money';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
+import { Regional, useMoney } from './Regional';
+import { areaOf, type Region } from '@/lib/region';
 
 const ERROR_KEYS: Record<string, string> = {
   'Enter the home price.': 'error.homePrice',
@@ -13,14 +14,29 @@ const ERROR_KEYS: Record<string, string> = {
   'The interest rate must be between 0% and 50%.': 'error.rate',
 };
 
+// Example figures to start from, not market rates or local rules.
+const START = {
+  us: { price: '400000', down: '80000', rate: '6.5', years: '30', tax: '4800', ins: '1500' },
+  ca: { price: '600000', down: '120000', rate: '5', years: '25', tax: '4200', ins: '1200' },
+  gb: { price: '300000', down: '45000', rate: '5', years: '25', tax: '', ins: '300' },
+  eu: { price: '300000', down: '60000', rate: '4', years: '25', tax: '', ins: '300' },
+  other: { price: '400000', down: '80000', rate: '6.5', years: '30', tax: '4800', ins: '1500' },
+};
+
 export function MortgageCalculator() {
+  return <Regional>{(r) => <Mortgage region={r} />}</Regional>;
+}
+
+function Mortgage({ region }: { region: Region }) {
+  const d = START[areaOf(region)];
+  const formatMoney = useMoney();
   const { s } = useScreen();
-  const [price, setPrice] = useState('400000');
-  const [down, setDown] = useState('80000');
-  const [rate, setRate] = useState('6.5');
-  const [years, setYears] = useState('30');
-  const [tax, setTax] = useState('4800');
-  const [ins, setIns] = useState('1500');
+  const [price, setPrice] = useState(d.price);
+  const [down, setDown] = useState(d.down);
+  const [rate, setRate] = useState(d.rate);
+  const [years, setYears] = useState(d.years);
+  const [tax, setTax] = useState(d.tax);
+  const [ins, setIns] = useState(d.ins);
   const [hoa, setHoa] = useState('');
   const [showYears, setShowYears] = useState(false);
 
@@ -56,7 +72,7 @@ export function MortgageCalculator() {
               <div><dt>{s('loanAmount')}</dt><dd data-testid="mort-loan">{s('loanDetail', { amount: formatMoney(r.loanAmount), percent: String(r.downPercent) })}</dd></div>
               <div><dt>{s('totalInterest')}</dt><dd data-testid="mort-interest">{formatMoney(r.totalInterest)}</dd></div>
             </dl>
-            <p className="muted"><small>{s('pmiNote')}</small></p>
+            {(region === 'us' || region === 'other') && <p className="muted"><small>{s('pmiNote')}</small></p>}
             <div className="actions"><button type="button" className="btn" onClick={() => setShowYears((v) => !v)}>{showYears ? s('hideYears') : s('showYears')}</button></div>
             {showYears && (
               <div className="table-wrap">

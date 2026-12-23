@@ -1,11 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { formatMoney } from '@/lib/finance/money';
 import * as f from '@/lib/finance/home';
 import { payment } from '@/lib/finance/loanplus';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
+import { Regional, useMoney } from './Regional';
+import { areaOf, type Area, type Region } from '@/lib/region';
 
 export type HomeDebtVariant = 'afford' | 'rent' | 'property' | 'lease' | 'card' | 'debt';
 type Row = [string, string, string?];
@@ -21,9 +22,25 @@ const START: Record<HomeDebtVariant, Record<string, string>> = {
   debt: { newRate: '11', newMonths: '36', fee: '3' },
 };
 
+// Example figures for each region, where they differ from the ones above.
+const LOCAL: Partial<Record<HomeDebtVariant, Partial<Record<Area, Record<string, string>>>>> = {
+  afford: {
+    ca: { income: '100000', down: '80000', rate: '5', years: '25', taxPct: '0.8', insurance: '1200' },
+    gb: { income: '50000', down: '30000', rate: '5', years: '25', taxPct: '0', insurance: '300' },
+    eu: { income: '55000', down: '40000', rate: '4', years: '25', taxPct: '0', insurance: '300' },
+  },
+  rent: { us: { income: '65000' }, ca: { income: '65000' }, gb: { income: '35000' }, eu: { income: '40000' } },
+};
+
 export function HomeDebtTools({ variant }: { variant: HomeDebtVariant }) {
+  if (variant !== 'afford' && variant !== 'rent') return <HomeDebt variant={variant} region="other" />;
+  return <Regional>{(r) => <HomeDebt variant={variant} region={r} />}</Regional>;
+}
+
+function HomeDebt({ variant, region }: { variant: HomeDebtVariant; region: Region }) {
   const { s } = useScreen();
-  const [v, setV] = useState(START[variant]);
+  const formatMoney = useMoney();
+  const [v, setV] = useState<Record<string, string>>({ ...START[variant], ...LOCAL[variant]?.[areaOf(region)] });
   const [byMonths, setByMonths] = useState(false);
   const [debts, setDebts] = useState<DebtText[]>([{ balance: '6000', rate: '24', pay: '200' }, { balance: '4000', rate: '20', pay: '150' }, { balance: '2000', rate: '18', pay: '80' }]);
   // s('income') s('debts') s('down') s('rate') s('years') s('taxPct') s('insurance') s('housingPct') s('totalPct') s('rentPct') s('price') s('closing') s('monthlyRent') s('vacancy') s('expenses') s('carPrice') s('upfront') s('residual') s('leaseRate') s('months') s('salesTax') s('balance') s('monthlyPay') s('targetMonths') s('newRate') s('newMonths') s('fee')

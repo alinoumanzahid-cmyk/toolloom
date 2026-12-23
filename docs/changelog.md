@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-15 - M0 Foundation
+- 2026-12-23: Region menu on 10 calculators (VAT, GST, sales tax, salary, mortgage, house affordability, rent, auto loan, fuel cost, BMI). Picked from the visitor's country, changeable, remembered. Sets currency, units, example figures and standard VAT rates.
 - Created repo structure, docs, ADRs 0001-0003.
 - Added tool-spec format and a dependency-free validator (`npm run spec:validate`).
 - Added CI workflow (spec validation and tests).

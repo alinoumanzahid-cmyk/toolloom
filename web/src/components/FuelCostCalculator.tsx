@@ -1,19 +1,37 @@
 'use client';
 
 import { useState } from 'react';
-import { formatMoney } from '@/lib/finance/money';
 import { fuelTrip, type DistanceUnit, type EfficiencyUnit, type PriceUnit } from '@/lib/units/fuel';
 import { Card, Field, num } from './CalcParts';
+import { Regional, useMoney } from './Regional';
+import { areaOf, type Area, type Region } from '@/lib/region';
 import { useScreen } from '@/i18n/Screen';
 
+type Trip = { distance: string; dUnit: DistanceUnit; eff: string; eUnit: EfficiencyUnit; price: string; pUnit: PriceUnit };
+const metric: Trip = { distance: '300', dUnit: 'km', eff: '7', eUnit: 'l100', price: '1.60', pUnit: 'l' };
+// The units each region uses, with example figures.
+const START: Record<Area, Trip> = {
+  us: { distance: '300', dUnit: 'mi', eff: '28', eUnit: 'mpgus', price: '3.20', pUnit: 'usgal' },
+  gb: { distance: '200', dUnit: 'mi', eff: '45', eUnit: 'mpguk', price: '1.40', pUnit: 'l' },
+  eu: { ...metric, eff: '6.5', price: '1.75' },
+  ca: { ...metric, eff: '8' },
+  other: metric,
+};
+
 export function FuelCostCalculator() {
+  return <Regional>{(r) => <FuelCost region={r} />}</Regional>;
+}
+
+function FuelCost({ region }: { region: Region }) {
   const { s } = useScreen();
-  const [distance, setDistance] = useState('300');
-  const [dUnit, setDUnit] = useState<DistanceUnit>('km');
-  const [eff, setEff] = useState('7');
-  const [eUnit, setEUnit] = useState<EfficiencyUnit>('l100');
-  const [price, setPrice] = useState('1.60');
-  const [pUnit, setPUnit] = useState<PriceUnit>('l');
+  const formatMoney = useMoney();
+  const start = START[areaOf(region)];
+  const [distance, setDistance] = useState(start.distance);
+  const [dUnit, setDUnit] = useState<DistanceUnit>(start.dUnit);
+  const [eff, setEff] = useState(start.eff);
+  const [eUnit, setEUnit] = useState<EfficiencyUnit>(start.eUnit);
+  const [price, setPrice] = useState(start.price);
+  const [pUnit, setPUnit] = useState<PriceUnit>(start.pUnit);
 
   const d = num(distance), e = num(eff), p = num(price);
   let error = '';

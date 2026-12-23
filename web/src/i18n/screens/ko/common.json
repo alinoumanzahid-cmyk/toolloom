@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: 파일을 읽을 수 없습니다.",
     "common.batch.error": "문제가 발생했습니다.",
     "common.pdf.onlyFirst": "첫 번째 PDF만 사용됩니다.",
-    "common.pdf.unreadable": "PDF를 읽을 수 없습니다."
+    "common.pdf.unreadable": "PDF를 읽을 수 없습니다.",
+    "common.region": "지역",
+    "common.region.other": "기타",
+    "common.region.eu": "기타 유로존 국가",
+    "common.region.rates": "표준 세율은 2026년 12월에 확인한 것입니다. 경감 세율도 있습니다."
   }
 }

@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: पढ़ी नहीं जा सकी।",
     "common.batch.error": "कुछ गड़बड़ हो गई।",
     "common.pdf.onlyFirst": "सिर्फ़ पहली PDF इस्तेमाल होगी।",
-    "common.pdf.unreadable": "PDF पढ़ी नहीं जा सकी।"
+    "common.pdf.unreadable": "PDF पढ़ी नहीं जा सकी।",
+    "common.region": "क्षेत्र",
+    "common.region.other": "अन्य",
+    "common.region.eu": "यूरोज़ोन का अन्य देश",
+    "common.region.rates": "मानक दर दिसंबर 2026 में जाँची गई। कम दरें भी होती हैं।"
   }
 }

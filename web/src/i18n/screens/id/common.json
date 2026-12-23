@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: tidak dapat dibaca.",
     "common.batch.error": "Terjadi kesalahan.",
     "common.pdf.onlyFirst": "Hanya PDF pertama yang digunakan.",
-    "common.pdf.unreadable": "PDF tidak dapat dibaca."
+    "common.pdf.unreadable": "PDF tidak dapat dibaca.",
+    "common.region": "Wilayah",
+    "common.region.other": "Lainnya",
+    "common.region.eu": "Negara zona euro lainnya",
+    "common.region.rates": "Tarif standar diperiksa pada Desember 2026. Ada juga tarif yang lebih rendah."
   }
 }

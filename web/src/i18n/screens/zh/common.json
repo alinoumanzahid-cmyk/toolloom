@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}：无法读取。",
     "common.batch.error": "出错了。",
     "common.pdf.onlyFirst": "只会使用第一个 PDF。",
-    "common.pdf.unreadable": "无法读取该 PDF。"
+    "common.pdf.unreadable": "无法读取该 PDF。",
+    "common.region": "地区",
+    "common.region.other": "其他",
+    "common.region.eu": "其他欧元区国家",
+    "common.region.rates": "标准税率核对于2026年12月。另有优惠税率。"
   }
 }

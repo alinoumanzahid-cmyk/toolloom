@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}：読み込めませんでした。",
     "common.batch.error": "問題が発生しました。",
     "common.pdf.onlyFirst": "最初のPDFだけを使用します。",
-    "common.pdf.unreadable": "PDFを読み込めませんでした。"
+    "common.pdf.unreadable": "PDFを読み込めませんでした。",
+    "common.region": "地域",
+    "common.region.other": "その他",
+    "common.region.eu": "その他のユーロ圏",
+    "common.region.rates": "標準税率は2026年12月に確認したものです。軽減税率もあります。"
   }
 }

@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: не удалось прочитать файл.",
     "common.batch.error": "Что-то пошло не так.",
     "common.pdf.onlyFirst": "Используется только первый PDF.",
-    "common.pdf.unreadable": "Не удалось прочитать PDF."
+    "common.pdf.unreadable": "Не удалось прочитать PDF.",
+    "common.region": "Регион",
+    "common.region.other": "Другой",
+    "common.region.eu": "Другая страна еврозоны",
+    "common.region.rates": "Стандартная ставка по состоянию на декабрь 2026 г. Есть и пониженные ставки."
   }
 }

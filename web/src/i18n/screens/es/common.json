@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: no se pudo leer.",
     "common.batch.error": "Algo salió mal.",
     "common.pdf.onlyFirst": "Solo se usa el primer PDF.",
-    "common.pdf.unreadable": "No se pudo leer el PDF."
+    "common.pdf.unreadable": "No se pudo leer el PDF.",
+    "common.region": "Región",
+    "common.region.other": "Otra",
+    "common.region.eu": "Otro país de la zona euro",
+    "common.region.rates": "Tipo general comprobado en diciembre de 2026. También existen tipos reducidos."
   }
 }

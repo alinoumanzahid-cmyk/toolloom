@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: پڑھی نہیں جا سکی۔",
     "common.batch.error": "کچھ غلط ہو گیا۔",
     "common.pdf.onlyFirst": "صرف پہلی PDF استعمال ہوگی۔",
-    "common.pdf.unreadable": "PDF پڑھی نہیں جا سکی۔"
+    "common.pdf.unreadable": "PDF پڑھی نہیں جا سکی۔",
+    "common.region": "علاقہ",
+    "common.region.other": "دیگر",
+    "common.region.eu": "یورو زون کا کوئی اور ملک",
+    "common.region.rates": "معیاری شرح دسمبر 2026 میں جانچی گئی۔ کم شرحیں بھی موجود ہیں۔"
   }
 }

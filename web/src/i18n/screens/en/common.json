@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: could not be read.",
     "common.batch.error": "Something went wrong.",
     "common.pdf.onlyFirst": "Only the first PDF is used.",
-    "common.pdf.unreadable": "The PDF could not be read."
+    "common.pdf.unreadable": "The PDF could not be read.",
+    "common.region": "Region",
+    "common.region.other": "Other",
+    "common.region.eu": "Other eurozone",
+    "common.region.rates": "Standard rate as checked in December 2026. Reduced rates also exist."
   }
 }

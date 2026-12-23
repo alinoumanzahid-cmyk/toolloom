@@ -31,6 +31,10 @@
     "common.batch.unreadable": "{name}: konnte nicht gelesen werden.",
     "common.batch.error": "Etwas ist schiefgelaufen.",
     "common.pdf.onlyFirst": "Es wird nur die erste PDF verwendet.",
-    "common.pdf.unreadable": "Die PDF konnte nicht gelesen werden."
+    "common.pdf.unreadable": "Die PDF konnte nicht gelesen werden.",
+    "common.region": "Region",
+    "common.region.other": "Andere",
+    "common.region.eu": "Anderes Land der Eurozone",
+    "common.region.rates": "Regelsteuersatz, Stand Dezember 2026. Es gibt auch ermäßigte Sätze."
   }
 }

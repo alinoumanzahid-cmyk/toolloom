@@ -1,11 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { formatMoney } from '@/lib/finance/money';
 import { yearlySummary } from '@/lib/finance/loan';
 import { LOAN_MONTHS_MAX, apr, carLoanAmount, payment, run, type Run } from '@/lib/finance/loanplus';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
+import { Regional, useMoney } from './Regional';
+import { areaOf, type Region } from '@/lib/region';
 
 export type LoanVariant = 'auto' | 'payment' | 'amortization' | 'personal' | 'business' | 'student';
 
@@ -19,14 +20,30 @@ const DEFAULTS: Record<LoanVariant, { amount: string; rate: string; years: strin
   student: { amount: '30000', rate: '6', years: '10', extra: '50' },
 };
 
+// Example car figures. Where listed prices already include tax, sales tax starts at 0.
+const CAR = {
+  us: { amount: '30000', rate: '7', tax: '7', down: '3000', fee: '500' },
+  ca: { amount: '40000', rate: '7', tax: '13', down: '4000', fee: '500' },
+  gb: { amount: '20000', rate: '8', tax: '0', down: '2000', fee: '0' },
+  eu: { amount: '25000', rate: '6', tax: '0', down: '2500', fee: '0' },
+  other: { amount: '30000', rate: '7', tax: '7', down: '3000', fee: '500' },
+};
+
 export function LoanTools({ variant }: { variant: LoanVariant }) {
+  if (variant !== 'auto') return <Loan variant={variant} region="other" />;
+  return <Regional>{(r) => <Loan variant={variant} region={r} />}</Regional>;
+}
+
+function Loan({ variant, region }: { variant: LoanVariant; region: Region }) {
   const { s } = useScreen();
-  const d = DEFAULTS[variant];
+  const formatMoney = useMoney();
+  const car0 = CAR[areaOf(region)];
+  const d = variant === 'auto' ? { ...DEFAULTS.auto, amount: car0.amount, rate: car0.rate } : DEFAULTS[variant];
   const [amount, setAmount] = useState(d.amount);
-  const [down, setDown] = useState('3000');
+  const [down, setDown] = useState(car0.down);
   const [trade, setTrade] = useState('0');
-  const [tax, setTax] = useState('7');
-  const [fee, setFee] = useState(variant === 'auto' ? '500' : d.fee ?? '0');
+  const [tax, setTax] = useState(car0.tax);
+  const [fee, setFee] = useState(variant === 'auto' ? car0.fee : d.fee ?? '0');
   const [rate, setRate] = useState(d.rate);
   const [years, setYears] = useState(d.years);
   const [extra, setExtra] = useState(d.extra ?? '0');
