@@ -50,6 +50,18 @@
     "bondPrice": "Preço do título",
     "bondYield": "Rendimento no vencimento",
     "currentYield": "Rendimento atual",
-    "couponPay": "Valor de cada cupom"
+    "couponPay": "Valor de cada cupom",
+    "forex.currency": "Moeda",
+    "forex.timing": "Momento do depósito",
+    "forex.end": "Fim do período",
+    "forex.beginning": "Início do período",
+    "apy": "Rendimento anual efetivo (APY)",
+    "simple.principal": "Valor principal",
+    "simple.dayBasis": "Dias por ano",
+    "apr.fees": "Taxas pagas e financiadas",
+    "apr.cost": "Custo total do empréstimo",
+    "irr.multiple": "Os fluxos mudam de sinal mais de uma vez; podem existir várias TIRs. É exibida uma raiz encontrada.",
+    "irr.annual": "TIR anual equivalente",
+    "bond.difference": "Prêmio ou desconto sobre o valor de face"
   }
 }

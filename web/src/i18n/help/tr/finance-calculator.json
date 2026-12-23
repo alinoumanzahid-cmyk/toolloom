@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama formülü",
+      "paragraphs": [
+        "P başlangıç, D ödeme, i dönem oranı ve n dönem için dönem sonunda ödeme varsa F = P × (1 + i)^n + D × ((1 + i)^n − 1)/i. Dönem başında ödeme faktörü (1 + i) ile çarpılır. Denklem bilinmeyen için çözülür."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "P = 5,000; D = 100; i = 1%; n = 12. Gelecek değer = 5,000 × 1.01^12 + 100 × (1.01^12 − 1)/0.01 = 6,902.38."
+      ]
+    },
+    {
+      "heading": "Sonucu yorumlama",
+      "paragraphs": [
+        "Tutarlı dönemleri karşılaştırın. Model eşit ödemeler ve sabit oran varsayar; düzensiz nakit akışları farklı yöntem gerektirir. Sıfır oranda ödemeler toplanır."
+      ]
+    }
   ]
 }

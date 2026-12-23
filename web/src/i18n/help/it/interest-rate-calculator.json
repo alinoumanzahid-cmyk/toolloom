@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formula di calcolo",
+      "paragraphs": [
+        "Un prestito P con rata mensile M, tasso mensile i e n rate soddisfa P = M × (1 − (1 + i)^(-n))/i. Risolvi i e moltiplica per 12 per il tasso nominale annuo. Il tasso effettivo è (1 + i)^12 − 1."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Importo del prestito: 12,000; Rata mensile: 550; Numero di mesi: 24. Tasso di interesse annuo (%) ≈ 9.324%. Totale pagato = 13,200; Interessi totali = 1,200."
+      ]
+    },
+    {
+      "heading": "Interpretare il risultato",
+      "paragraphs": [
+        "Il tasso deriva da capitale e rate. Assicurazioni, spese e date irregolari possono cambiare il costo; usa APR per le commissioni."
+      ]
+    }
   ]
 }

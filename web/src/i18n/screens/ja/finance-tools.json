@@ -50,6 +50,18 @@
     "bondPrice": "債券価格",
     "bondYield": "最終利回り",
     "currentYield": "直接利回り",
-    "couponPay": "1回の利払い額"
+    "couponPay": "1回の利払い額",
+    "forex.currency": "通貨",
+    "forex.timing": "入金のタイミング",
+    "forex.end": "期間の終了時",
+    "forex.beginning": "期間の開始時",
+    "apy": "実質年利回り（APY）",
+    "simple.principal": "元本",
+    "simple.dayBasis": "年間日数",
+    "apr.fees": "前払い・借入組入手数料",
+    "apr.cost": "借入総費用",
+    "irr.multiple": "キャッシュフローの符号が複数回変わるため、複数のIRRが存在する可能性があります。算出された解の一つを表示します。",
+    "irr.annual": "等価年率IRR",
+    "bond.difference": "額面に対するプレミアムまたは割引"
   }
 }

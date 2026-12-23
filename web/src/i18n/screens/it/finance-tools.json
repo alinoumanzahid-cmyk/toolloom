@@ -50,6 +50,18 @@
     "bondPrice": "Prezzo dell’obbligazione",
     "bondYield": "Rendimento a scadenza",
     "currentYield": "Rendimento corrente",
-    "couponPay": "Importo di ogni cedola"
+    "couponPay": "Importo di ogni cedola",
+    "forex.currency": "Valuta",
+    "forex.timing": "Momento del versamento",
+    "forex.end": "Fine del periodo",
+    "forex.beginning": "Inizio del periodo",
+    "apy": "Rendimento annuo effettivo (APY)",
+    "simple.principal": "Capitale iniziale",
+    "simple.dayBasis": "Giorni per anno",
+    "apr.fees": "Commissioni iniziali e finanziate",
+    "apr.cost": "Costo totale del prestito",
+    "irr.multiple": "I flussi cambiano segno più volte; possono esistere più TIR. Viene mostrata una soluzione trovata.",
+    "irr.annual": "TIR annuo equivalente",
+    "bond.difference": "Premio o sconto sul valore nominale"
   }
 }

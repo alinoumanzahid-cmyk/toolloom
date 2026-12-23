@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsformel",
+      "paragraphs": [
+        "Kapitalwert(r) = Σ CF_t/(1 + r)^t, mit Zahlungsstrom CF_t in Periode t. IRR ist der Zinssatz, bei dem der Kapitalwert null ist. Bei gleichmäßigen Intervallen kann annualisiert werden."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Mehrere Vorzeichenwechsel können mehrere IRRs oder keine gültige Lösung erzeugen. Prüfen Sie den Kapitalwert beim eigenen Diskontsatz; unregelmäßige Termine benötigen ein datumsbasiertes Modell."
+      ]
+    }
   ]
 }

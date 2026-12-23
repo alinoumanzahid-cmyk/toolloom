@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsformel",
+      "paragraphs": [
+        "APR schätzt den Jahreszins aus der Rate für Kapital und finanzierte Gebühren. P_net ist Kapital minus Vorabgebühren; P_net = M × (1 − (1 + i)^(-n))/i. Nominaler APR = 12 × i."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Kreditbetrag: 10,000; Zinssatz pro Jahr (%): 6%; Anzahl Monate: 12; Dem Kredit zugeschlagene Gebühren: 200; Anfangs bezahlte Gebühren: 100. Monatsrate ≈ 877.88; APR ≈ 11.628%."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Vergleichen Sie APR, Laufzeit, Rate und Gesamtkosten. Gebührenzeitpunkte, Rundung und Offenlegungspflichten können abweichen. Vorabgebühren ab Kreditbetrag machen die Schätzung ungültig."
+      ]
+    }
   ]
 }

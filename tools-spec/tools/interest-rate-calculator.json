@@ -3,7 +3,7 @@
   "name": "Interest Rate Calculator",
   "category": "calculators",
   "title": "Interest Rate Calculator - Find the Rate on a Loan",
-  "description": "Find the yearly interest rate hidden in a loan from the amount, payment and number of months. Free and private.",
+  "description": "Find the implied annual loan interest rate from principal and monthly payments, see effective yield, total paid and total interest.",
   "summary": "Find the yearly interest rate hidden in a loan from the amount, payment and number of months.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Calculation formula",
+      "paragraphs": [
+        "A fixed-rate amortizing loan of amount P, monthly payment M, monthly rate i and n payments satisfies P = M × (1 − (1 + i)^(-n))/i. The calculator solves for i and multiplies by 12 to report the nominal annual rate. The effective annual rate is (1 + i)^12 − 1."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Loan amount: 12,000; Monthly payment: 550; Number of months: 24. Interest rate per year (%) ≈ 9.324%. Total paid = 13,200; Total interest = 1,200."
+      ]
+    },
+    {
+      "heading": "What the result tells you",
+      "paragraphs": [
+        "This is an implied rate based on stated payments and loan principal; origination charges, insurance or irregular payment intervals may change borrowing costs. Fees should be modeled in the APR calculator."
+      ]
+    }
   ]
 }

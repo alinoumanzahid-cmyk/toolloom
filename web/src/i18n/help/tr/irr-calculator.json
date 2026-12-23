@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama formülü",
+      "paragraphs": [
+        "NPV(r) = Σ CF_t/(1 + r)^t; CF_t, t döneminin nakit akışıdır. IRR, NPV’yi sıfır yapan orandır. Eşit aralıklarda dönemsel IRR yıllıklandırılabilir."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+      ]
+    },
+    {
+      "heading": "Sonucu yorumlama",
+      "paragraphs": [
+        "Birden fazla işaret değişimi birden çok IRR veya geçerli kök olmaması anlamına gelebilir. Kendi iskonto oranınızda NPV’yi inceleyin; düzensiz tarihler ayrı model gerektirir."
+      ]
+    }
   ]
 }

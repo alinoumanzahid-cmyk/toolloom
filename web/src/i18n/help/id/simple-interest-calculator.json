@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Rumus perhitungan",
+      "paragraphs": [
+        "Bunga sederhana I = P × r × t, P pokok, r tingkat tahunan desimal, t tahun. Total = P + I. Selesaikan variabel yang belum diketahui dan pilih hari per tahun."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "P = 8,000; r = 6%; Hari = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Bunga tidak diinvestasikan kembali. Konvensi 360 dan 365 hari berbeda; periksa kontrak. Biaya, penggabungan dan perubahan pokok dikecualikan."
+      ]
+    }
   ]
 }

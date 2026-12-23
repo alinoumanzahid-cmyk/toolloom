@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsformel",
+      "paragraphs": [
+        "Einfache Zinsen I = P × r × t, mit Kapital P, dezimalem Jahreszins r und Jahren t. Gesamtbetrag = P + I. Löse nach der fehlenden Größe und wähle bei Tageslaufzeiten die Jahresbasis."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "P = 8,000; r = 6%; Tage = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Einfache Zinsen werden nicht wieder angelegt. Die 360- und 365-Tage-Konvention unterscheiden sich; siehe Vertrag. Gebühren, Zinseszins und Kapitaländerungen sind ausgeschlossen."
+      ]
+    }
   ]
 }

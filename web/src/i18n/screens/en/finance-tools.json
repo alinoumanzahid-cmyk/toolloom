@@ -50,6 +50,18 @@
     "bondPrice": "Bond price",
     "bondYield": "Yield to maturity",
     "currentYield": "Current yield",
-    "couponPay": "Each coupon payment"
+    "couponPay": "Each coupon payment",
+    "forex.currency": "Currency",
+    "forex.timing": "Deposit timing",
+    "forex.end": "End of period",
+    "forex.beginning": "Beginning of period",
+    "apy": "Annual percentage yield (APY)",
+    "simple.principal": "Principal amount",
+    "simple.dayBasis": "Days per year",
+    "apr.fees": "Upfront and financed fees",
+    "apr.cost": "Total borrowing cost",
+    "irr.multiple": "Cash flows change sign more than once, so multiple IRRs may exist. The displayed IRR is one root found by the calculator.",
+    "irr.annual": "Equivalent annual IRR",
+    "bond.difference": "Premium or discount to face value"
   }
 }

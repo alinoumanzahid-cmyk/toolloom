@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formula di calcolo",
+      "paragraphs": [
+        "Il prezzo dell’obbligazione è il valore attuale di cedole e capitale. Con nominale F, cedola C, rendimento periodico i e n periodi: Prezzo = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). A i = 0, Prezzo = n × C + F."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Valore nominale: 1,000; Cedola annua (%): 5%; Rendimento a scadenza (%): 6%; Durata (anni): 5; n = 10. C = 25; i = 3%; Prezzo dell’obbligazione ≈ 957.35."
+      ]
+    },
+    {
+      "heading": "Interpretare il risultato",
+      "paragraphs": [
+        "Il rendimento a scadenza considera prezzo e pagamenti; quello corrente divide cedola annua per prezzo. Esclude rischio di credito, ratei, imposte e commissioni."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsformel",
+      "paragraphs": [
+        "Bei Anfangswert P, Zahlung D, Periodenzins i und n Perioden ist F = P × (1 + i)^n + D × ((1 + i)^n − 1)/i für Zahlungen am Ende. Bei Beginn wird der Zahlungsfaktor mit (1 + i) multipliziert. Die Gleichung lässt sich nach der unbekannten Größe auflösen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "P = 5,000; D = 100; i = 1%; n = 12. Endwert = 5,000 × 1.01^12 + 100 × (1.01^12 − 1)/0.01 = 6,902.38."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Vergleichen Sie gleiche Perioden. Das Modell setzt konstante Zahlungen und Zinsen voraus; unregelmäßige Zahlungsdaten erfordern ein anderes Modell. Bei Nullzins werden Zahlungen addiert."
+      ]
+    }
   ]
 }

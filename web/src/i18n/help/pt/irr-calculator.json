@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "VPL(r) = Σ CF_t/(1 + r)^t, onde CF_t é o fluxo no período t. TIR é a taxa que zera o VPL. Com intervalos iguais, a TIR periódica pode ser anualizada."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Várias mudanças de sinal podem gerar múltiplas TIRs ou nenhuma raiz válida. Verifique o VPL à sua taxa de desconto; fluxos irregulares precisam de um modelo com datas."
+      ]
+    }
   ]
 }

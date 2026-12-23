@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsformel",
+      "paragraphs": [
+        "Anleihepreis ist der Barwert von Kupons und Nennwert. Mit F Nennwert, C Kupon, i Periodenrendite und n Perioden gilt Preis = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). Bei i = 0: Preis = n × C + F."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Nennwert: 1,000; Kupon pro Jahr (%): 5%; Rendite bis Fälligkeit (%): 6%; Laufzeit (Jahre): 5; n = 10. C = 25; i = 3%; Anleihekurs ≈ 957.35."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Die Endfälligkeitsrendite berücksichtigt Preis und Zahlungen; laufende Rendite ist Jahreskupon geteilt durch Preis. Kreditrisiko, Stückzinsen, Steuern und Gebühren sind ausgeschlossen."
+      ]
+    }
   ]
 }

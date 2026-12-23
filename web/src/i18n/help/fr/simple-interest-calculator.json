@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formule de calcul",
+      "paragraphs": [
+        "L’intérêt simple I = P × r × t avec capital P, taux annuel décimal r et t années. Total = P + I. Isolez l’inconnue et choisissez la convention annuelle en jours si nécessaire."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "P = 8,000; r = 6%; Jours = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+      ]
+    },
+    {
+      "heading": "Interpréter le résultat",
+      "paragraphs": [
+        "Les intérêts ne sont pas réinvestis. Les conventions 360 et 365 jours diffèrent : vérifiez le contrat. Frais, capitalisation et variations du capital sont exclus."
+      ]
+    }
   ]
 }

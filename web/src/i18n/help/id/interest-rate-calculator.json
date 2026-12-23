@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Rumus perhitungan",
+      "paragraphs": [
+        "Pinjaman P dengan cicilan bulanan M, tingkat bulanan i dan n cicilan memenuhi P = M × (1 − (1 + i)^(-n))/i. Tingkat nominal tahunan adalah 12 × i, tingkat efektif (1 + i)^12 − 1."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Jumlah pinjaman: 12,000; Cicilan bulanan: 550; Jumlah bulan: 24. Bunga per tahun (%) ≈ 9.324%. Total dibayar = 13,200; Total bunga = 1,200."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Tingkat tersirat dari pokok dan cicilan. Asuransi, biaya dan tanggal tidak teratur dapat mengubah biaya; gunakan kalkulator APR untuk biaya."
+      ]
+    }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Bond Calculator",
   "category": "calculators",
   "title": "Bond Calculator - Bond Price, Yield to Maturity and Coupons",
-  "description": "Work out a bond's price from its yield, or its yield to maturity from its price. Free and private.",
+  "description": "Calculate bond price or yield to maturity including negative yields, coupon payments, current yield and premium or discount to face value.",
   "summary": "Work out a bond's price from its yield, or its yield to maturity from its price.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Calculation formula",
+      "paragraphs": [
+        "A fixed coupon bond price is the present value of its coupons and principal. Let F be face value, C periodic coupon, i yield per period and n remaining coupon periods: Price = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). At zero yield, Price = n × C + F."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Face value: 1,000; Coupon rate per year (%): 5%; Yield to maturity (%): 6%; Term (years): 5; n = 10. C = 25; i = 3%; Bond price ≈ 957.35."
+      ]
+    },
+    {
+      "heading": "What the result tells you",
+      "paragraphs": [
+        "Yield to maturity estimates the return implied by the bond price and scheduled payments if held to maturity. Current yield is annual coupon divided by price. The two differ because discounts or premiums are recovered at maturity. Credit risk, accrued interest, taxes and trading fees are excluded."
+      ]
+    }
   ]
 }

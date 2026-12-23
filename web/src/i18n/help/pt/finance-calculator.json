@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "Para valor inicial P, pagamento D, taxa periódica i e n períodos, F = P × (1 + i)^n + D × ((1 + i)^n − 1)/i em pagamentos no fim. No início, multiplique o fator dos pagamentos por (1 + i). Resolva a variável desconhecida."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "P = 5,000; D = 100; i = 1%; n = 12. Valor futuro = 5,000 × 1.01^12 + 100 × (1.01^12 − 1)/0.01 = 6,902.38."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Compare períodos consistentes. O modelo pressupõe pagamentos iguais e taxa fixa; fluxos com datas irregulares requerem outro método. Taxa zero soma pagamentos ao capital."
+      ]
+    }
   ]
 }

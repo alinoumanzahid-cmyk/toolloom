@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "Un préstamo con principal P, cuota mensual M, tasa mensual i y n cuotas satisface P = M × (1 − (1 + i)^(-n))/i. Se despeja i y se multiplica por 12 para la tasa nominal anual. La tasa efectiva es (1 + i)^12 − 1."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "Importe del préstamo: 12,000; Cuota mensual: 550; Número de meses: 24. Interés anual (%) ≈ 9.324%. Total pagado = 13,200; Intereses totales = 1,200."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar el resultado",
+      "paragraphs": [
+        "El resultado se deduce del importe y las cuotas. Seguros, comisiones y fechas irregulares pueden alterar el coste; utiliza la calculadora APR para comisiones."
+      ]
+    }
   ]
 }

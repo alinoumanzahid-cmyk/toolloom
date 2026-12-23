@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formule de calcul",
+      "paragraphs": [
+        "Un prêt de montant P, mensualité M, taux mensuel i et n mensualités vérifie P = M × (1 − (1 + i)^(-n))/i. On résout i puis on multiplie par 12 pour le taux nominal annuel. Le taux effectif est (1 + i)^12 − 1."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Montant du prêt: 12,000; Mensualité: 550; Nombre de mois: 24. Taux d’intérêt annuel (%) ≈ 9.324%. Total payé = 13,200; Total des intérêts = 1,200."
+      ]
+    },
+    {
+      "heading": "Interpréter le résultat",
+      "paragraphs": [
+        "Ce taux découle du capital et des mensualités. Assurance, frais et échéances irrégulières peuvent modifier le coût ; le calcul APR permet d’inclure les frais."
+      ]
+    }
   ]
 }

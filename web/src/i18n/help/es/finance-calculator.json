@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "Para valor inicial P, pago D, tasa por período i y n períodos, F = P × (1 + i)^n + D × ((1 + i)^n − 1)/i al pagar al final. Con aportes al inicio, multiplica el factor de pagos por (1 + i). Despeja la variable desconocida."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "P = 5,000; D = 100; i = 1%; n = 12. Valor futuro = 5,000 × 1.01^12 + 100 × (1.01^12 − 1)/0.01 = 6,902.38."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar el resultado",
+      "paragraphs": [
+        "Compara períodos coherentes. El modelo supone pagos iguales y tasa fija; los flujos con fechas irregulares necesitan otro método. Con tasa cero, suma los pagos al capital."
+      ]
+    }
   ]
 }

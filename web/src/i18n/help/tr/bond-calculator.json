@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama formülü",
+      "paragraphs": [
+        "Tahvil fiyatı kuponların ve ana paranın bugünkü değeridir. F nominal, C kupon, i dönemsel getiri, n dönem: Fiyat = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). i = 0 ise fiyat = n × C + F."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "Nominal değer: 1,000; Yıllık kupon oranı (%): 5%; Vadeye kadar getiri (%): 6%; Vade (yıl): 5; n = 10. C = 25; i = 3%; Tahvil fiyatı ≈ 957.35."
+      ]
+    },
+    {
+      "heading": "Sonucu yorumlama",
+      "paragraphs": [
+        "Vadeye kadar getiri fiyat ve ödemeleri; cari getiri yıllık kuponun fiyata oranını içerir. Kredi riski, işlemiş faiz, vergiler ve ücretler hariçtir."
+      ]
+    }
   ]
 }

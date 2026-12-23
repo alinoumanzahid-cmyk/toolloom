@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsformel",
+      "paragraphs": [
+        "Ein Kredit P mit Monatsrate M, Monatszins i und n Raten erfüllt P = M × (1 − (1 + i)^(-n))/i. Der nominale Jahreszins ist 12 × i. Der effektive Jahreszins ist (1 + i)^12 − 1."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Kreditbetrag: 12,000; Monatsrate: 550; Anzahl Monate: 24. Zinssatz pro Jahr (%) ≈ 9.324%. Gesamtzahlung = 13,200; Zinsen gesamt = 1,200."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Der Zins wird aus Kreditbetrag und Raten abgeleitet. Versicherung, Gebühren und unregelmäßige Termine können die Kosten verändern. Nutze den APR-Rechner für Gebühren."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Rumus perhitungan",
+      "paragraphs": [
+        "NPV(r) = Σ CF_t/(1 + r)^t, CF_t arus periode t. IRR adalah tingkat yang membuat NPV nol. IRR per periode bisa disetahunkan jika interval sama."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Beberapa perubahan tanda dapat menghasilkan beberapa IRR atau tidak ada akar valid. Periksa NPV pada tingkat diskonto pilihan; tanggal tidak teratur perlu model tanggal."
+      ]
+    }
   ]
 }

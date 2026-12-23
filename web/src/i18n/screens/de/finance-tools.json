@@ -50,6 +50,18 @@
     "bondPrice": "Anleihekurs",
     "bondYield": "Rendite bis Fälligkeit",
     "currentYield": "Laufende Verzinsung",
-    "couponPay": "Betrag je Kupon"
+    "couponPay": "Betrag je Kupon",
+    "forex.currency": "Währung",
+    "forex.timing": "Einzahlungszeitpunkt",
+    "forex.end": "Periodenende",
+    "forex.beginning": "Periodenbeginn",
+    "apy": "Effektivzins pro Jahr (APY)",
+    "simple.principal": "Kapitalbetrag",
+    "simple.dayBasis": "Tage pro Jahr",
+    "apr.fees": "Vorab gezahlte und finanzierte Gebühren",
+    "apr.cost": "Gesamte Kreditkosten",
+    "irr.multiple": "Die Zahlungsströme wechseln mehrmals das Vorzeichen; mehrere interne Zinsfüße können existieren. Eine gefundene Lösung wird angezeigt.",
+    "irr.annual": "Äquivalenter jährlicher IRR",
+    "bond.difference": "Auf- oder Abschlag zum Nennwert"
   }
 }

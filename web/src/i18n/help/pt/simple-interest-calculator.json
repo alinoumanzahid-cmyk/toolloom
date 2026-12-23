@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "Juros simples I = P × r × t, com principal P, taxa anual decimal r e anos t. Total = P + I. Resolva a variável ausente e escolha os dias por ano quando o prazo estiver em dias."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "P = 8,000; r = 6%; Dias = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Não há reinvestimento de juros. Convenções de 360 e 365 dias diferem: confira o contrato. Custos, capitalização e mudanças no principal não são incluídos."
+      ]
+    }
   ]
 }

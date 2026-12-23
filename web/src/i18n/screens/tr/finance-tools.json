@@ -50,6 +50,18 @@
     "bondPrice": "Tahvil fiyatı",
     "bondYield": "Vadeye kadar getiri",
     "currentYield": "Cari getiri",
-    "couponPay": "Her kupon ödemesi"
+    "couponPay": "Her kupon ödemesi",
+    "forex.currency": "Para birimi",
+    "forex.timing": "Para yatırma zamanı",
+    "forex.end": "Dönem sonu",
+    "forex.beginning": "Dönem başı",
+    "apy": "Yıllık efektif getiri (APY)",
+    "simple.principal": "Ana para tutarı",
+    "simple.dayBasis": "Yıldaki gün sayısı",
+    "apr.fees": "Peşin ve finanse edilen ücretler",
+    "apr.cost": "Toplam borçlanma maliyeti",
+    "irr.multiple": "Nakit akışları birden fazla kez işaret değiştirir; birden çok IRR olabilir. Bulunan bir kök gösterilir.",
+    "irr.annual": "Eşdeğer yıllık IRR",
+    "bond.difference": "Nominal değere göre prim veya iskonto"
   }
 }

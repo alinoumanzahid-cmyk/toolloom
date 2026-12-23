@@ -3,7 +3,7 @@
   "name": "Finance Calculator",
   "category": "calculators",
   "title": "Finance Calculator - Future Value, Payment, Rate and Periods",
-  "description": "Solve any time value of money question: future value, present value, payment, rate or periods. Free and private.",
+  "description": "Solve future or present value, regular payments, number of periods or interest rate with flexible payment timing and currency selection.",
   "summary": "Solve any time value of money question: future value, present value, payment, rate or periods.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Calculation formula",
+      "paragraphs": [
+        "For opening value P, periodic payment D, periodic interest rate i and n periods, future value F = P × (1 + i)^n + D × ((1 + i)^n − 1)/i for payments at the end. If payments are at the beginning, multiply the payment factor by (1 + i). The same equation can be rearranged to find the missing principal, payment, period count or rate."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "P = 5,000; D = 100; i = 1%; n = 12. Future value = 5,000 × 1.01^12 + 100 × (1.01^12 − 1)/0.01 = 6,902.38."
+      ]
+    },
+    {
+      "heading": "What the result tells you",
+      "paragraphs": [
+        "Compare scenarios using consistent period lengths. The five-variable model assumes equal payments and a fixed rate; irregular cash-flow dates require a different model. A zero rate simply adds the payments to principal."
+      ]
+    }
   ]
 }

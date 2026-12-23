@@ -3,7 +3,7 @@
   "name": "APR Calculator",
   "category": "calculators",
   "title": "APR Calculator - True Yearly Cost of a Loan with Fees",
-  "description": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly. Free and private.",
+  "description": "Estimate loan APR with upfront and financed fees, monthly payments, total fees and total cost of borrowing.",
   "summary": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Calculation formula",
+      "paragraphs": [
+        "The loan APR estimate uses the monthly payment on the financed principal including financed fees, then solves P_net = M × (1 − (1 + i)^(-n))/i, where P_net is original principal minus upfront fees. The nominal annual estimate is 12 × i. Total borrowing cost compares all payments and upfront fees with the original amount."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Loan amount: 10,000; Interest rate per year (%): 6%; Number of months: 12; Fees added to the loan: 200; Fees paid at the start: 100. Monthly payment ≈ 877.88; APR ≈ 11.628%."
+      ]
+    },
+    {
+      "heading": "What the result tells you",
+      "paragraphs": [
+        "Compare APR with term, payment and total borrowing cost rather than rate alone. Timing of real lender fees, rounding and legally required disclosures may vary. Upfront fees equal to or exceeding original principal make this estimate invalid."
+      ]
+    }
   ]
 }

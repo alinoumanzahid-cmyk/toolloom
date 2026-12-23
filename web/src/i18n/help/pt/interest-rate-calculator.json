@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "Em um empréstimo P com prestação mensal M, taxa mensal i e n prestações, P = M × (1 − (1 + i)^(-n))/i. Resolva i e multiplique por 12 para a taxa nominal anual. A taxa efetiva é (1 + i)^12 − 1."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Valor do empréstimo: 12,000; Parcela mensal: 550; Número de meses: 24. Juros ao ano (%) ≈ 9.324%. Total pago = 13,200; Total de juros = 1,200."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "A taxa é implícita nas prestações e no principal. Seguros, tarifas e intervalos irregulares podem mudar o custo; use a calculadora APR para tarifas."
+      ]
+    }
   ]
 }

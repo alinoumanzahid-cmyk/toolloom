@@ -50,6 +50,18 @@
     "bondPrice": "债券价格",
     "bondYield": "到期收益率",
     "currentYield": "当期收益率",
-    "couponPay": "每次付息金额"
+    "couponPay": "每次付息金额",
+    "forex.currency": "货币",
+    "forex.timing": "存入时间",
+    "forex.end": "期末",
+    "forex.beginning": "期初",
+    "apy": "实际年化收益率（APY）",
+    "simple.principal": "本金",
+    "simple.dayBasis": "每年天数",
+    "apr.fees": "预付及融资费用",
+    "apr.cost": "总借款成本",
+    "irr.multiple": "现金流符号变化超过一次，可能存在多个IRR。此处显示计算得到的一个根。",
+    "irr.annual": "等效年化IRR",
+    "bond.difference": "相对于面值的溢价或折价"
   }
 }

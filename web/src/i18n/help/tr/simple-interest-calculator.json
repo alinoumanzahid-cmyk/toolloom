@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama formülü",
+      "paragraphs": [
+        "Basit faiz I = P × r × t; P ana para, r ondalık yıllık oran, t yıldır. Toplam = P + I. Bilinmeyeni çözün; süre günlerse yıllık gün sayısını seçin."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "P = 8,000; r = 6%; Gün = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+      ]
+    },
+    {
+      "heading": "Sonucu yorumlama",
+      "paragraphs": [
+        "Faiz yeniden yatırılmaz. 360 ve 365 gün kuralı farklıdır; sözleşmeyi kontrol edin. Ücret, bileşik faiz ve ana para değişimi hariçtir."
+      ]
+    }
   ]
 }

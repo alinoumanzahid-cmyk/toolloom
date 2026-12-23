@@ -50,6 +50,18 @@
     "bondPrice": "채권 가격",
     "bondYield": "만기수익률",
     "currentYield": "경상수익률",
-    "couponPay": "회당 이자"
+    "couponPay": "회당 이자",
+    "forex.currency": "통화",
+    "forex.timing": "입금 시점",
+    "forex.end": "기간 종료",
+    "forex.beginning": "기간 시작",
+    "apy": "실질 연수익률 (APY)",
+    "simple.principal": "원금",
+    "simple.dayBasis": "연간 일수",
+    "apr.fees": "선불 및 대출 포함 수수료",
+    "apr.cost": "총 차입 비용",
+    "irr.multiple": "현금 흐름 부호가 여러 번 변경되어 여러 IRR이 존재할 수 있습니다. 계산된 해 중 하나를 표시합니다.",
+    "irr.annual": "등가 연간 IRR",
+    "bond.difference": "액면가 대비 프리미엄 또는 할인"
   }
 }

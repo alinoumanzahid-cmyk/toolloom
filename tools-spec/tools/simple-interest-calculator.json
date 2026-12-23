@@ -3,7 +3,7 @@
   "name": "Simple Interest Calculator",
   "category": "calculators",
   "title": "Simple Interest Calculator - Years, Months or Days",
-  "description": "Work out simple interest and the total amount for any period in years, months or days. Free and private.",
+  "description": "Calculate simple interest, principal, rate or time, choose 360-day or 365-day convention and view the total with interest.",
   "summary": "Work out simple interest and the total amount for any period in years, months or days.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Calculation formula",
+      "paragraphs": [
+        "Simple interest I is calculated as I = P × r × t, where P is principal, r the annual rate as a decimal, and t the time in years. The ending amount is P + I. Rearrange to solve for the principal, rate or time, and select the appropriate annual day-count convention for a term entered in days."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "P = 8,000; r = 6%; Days = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+      ]
+    },
+    {
+      "heading": "What the result tells you",
+      "paragraphs": [
+        "Simple interest does not reinvest earnings. A 360-day and a 365-day convention give different fractional-year results; check the contract for its method. Loan fees, compounding and changes in principal are excluded."
+      ]
+    }
   ]
 }

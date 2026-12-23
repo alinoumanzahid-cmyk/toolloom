@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama formülü",
+      "paragraphs": [
+        "P kredi tutarı, M aylık ödeme, i aylık oran ve n ödeme için P = M × (1 − (1 + i)^(-n))/i. i çözülerek 12 ile çarpılır; efektik yıllık oran (1 + i)^12 − 1 olur."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "Kredi tutarı: 12,000; Aylık taksit: 550; Ay sayısı: 24. Yıllık faiz oranı (%) ≈ 9.324%. Toplam ödeme = 13,200; Toplam faiz = 1,200."
+      ]
+    },
+    {
+      "heading": "Sonucu yorumlama",
+      "paragraphs": [
+        "Oran kredi ve ödemelerden çıkarılır. Sigorta, ücret ve düzensiz ödeme aralığı maliyeti değiştirebilir; ücretler için APR hesaplayıcısını kullanın."
+      ]
+    }
   ]
 }

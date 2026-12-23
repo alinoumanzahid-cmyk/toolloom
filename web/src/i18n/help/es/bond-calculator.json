@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "El precio del bono es el valor actual de cupones y principal. Con nominal F, cupón C, rendimiento periódico i y n cupones restantes: Precio = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). Si i = 0: Precio = n × C + F."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "Valor nominal: 1,000; Cupón anual (%): 5%; Rendimiento al vencimiento (%): 6%; Plazo (años): 5; n = 10. C = 25; i = 3%; Precio del bono ≈ 957.35."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar el resultado",
+      "paragraphs": [
+        "El rendimiento al vencimiento considera precio y pagos previstos; el rendimiento corriente divide cupón anual entre precio. Excluye riesgo crediticio, intereses devengados, impuestos y gastos."
+      ]
+    }
   ]
 }

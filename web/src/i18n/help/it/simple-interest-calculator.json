@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formula di calcolo",
+      "paragraphs": [
+        "Interesse semplice I = P × r × t, con capitale P, tasso annuo decimale r e anni t. Totale = P + I. Risolvi l’incognita e scegli la convenzione dei giorni annui per durate espresse in giorni."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "P = 8,000; r = 6%; Giorni = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+      ]
+    },
+    {
+      "heading": "Interpretare il risultato",
+      "paragraphs": [
+        "Gli interessi non vengono reinvestiti. Le convenzioni 360 e 365 giorni differiscono: consulta il contratto. Costi, capitalizzazione e variazioni del capitale sono esclusi."
+      ]
+    }
   ]
 }

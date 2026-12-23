@@ -33,3 +33,17 @@ describe('finance maths', () => {
     expect(f.periodCount(100, 1000, 0, 0.05)).toBeNull();
   });
 });
+
+describe('finance calculation enhancements', () => {
+  it('supports beginning-of-period payments in forward and inverse calculations', () => {
+    expect(f.futureValue(0,100,0.01,2,true)).toBeCloseTo(203.01);
+    expect(f.periodPayment(203.01,0,0.01,2,true)).toBeCloseTo(100);
+    expect(f.presentValue(203.01,100,0.01,2,true)).toBeCloseTo(0);
+  });
+  it('identifies multiple changes of sign in cash flows', () => {
+    expect(f.cashFlowSignChanges([-100,0,230,-132])).toBe(2);
+  });
+  it('rejects loans with invalid proceeds', () => {
+    expect(f.loanApr(1000,5,12,0,1000).apr).toBeNull();
+  });
+});

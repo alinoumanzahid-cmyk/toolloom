@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "APR estima la tasa anual a partir de una cuota sobre principal más comisiones financiadas. Importe neto P_net = principal menos comisiones iniciales; P_net = M × (1 − (1 + i)^(-n))/i. APR nominal = 12 × i."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "Importe del préstamo: 10,000; Interés anual (%): 6%; Número de meses: 12; Comisiones sumadas al préstamo: 200; Comisiones pagadas al inicio: 100. Cuota mensual ≈ 877.88; APR ≈ 11.628%."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar el resultado",
+      "paragraphs": [
+        "Compara APR, plazo, cuota y coste total. Fechas, redondeo y requisitos legales de los prestamistas pueden diferir. Comisiones iniciales iguales o superiores al principal invalidan la estimación."
+      ]
+    }
   ]
 }

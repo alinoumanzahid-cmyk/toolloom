@@ -3,7 +3,7 @@
   "name": "IRR Calculator",
   "category": "calculators",
   "title": "IRR Calculator - Internal Rate of Return and NPV",
-  "description": "Find the internal rate of return and net present value of a series of cash flows. Free and private.",
+  "description": "Calculate periodic IRR and annualized return for regular investment cash flows, estimate NPV and identify multiple-root risk.",
   "summary": "Find the internal rate of return and net present value of a series of cash flows.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Calculation formula",
+      "paragraphs": [
+        "Net present value is NPV(r) = Σ CF_t/(1 + r)^t, where cash flow CF_t occurs t periods after the start. IRR is a rate r that makes NPV zero. The calculator estimates an IRR per interval and can convert it into an annual rate when intervals are equally spaced."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+      ]
+    },
+    {
+      "heading": "What the result tells you",
+      "paragraphs": [
+        "Cash-flow sign changes more than once can create multiple IRRs or no feasible root. Use NPV at your own discount rate to inspect such cases. Annualization assumes equal intervals; irregular calendar dates require a dated cash-flow model."
+      ]
+    }
   ]
 }

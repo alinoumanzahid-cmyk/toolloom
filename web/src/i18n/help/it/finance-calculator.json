@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formula di calcolo",
+      "paragraphs": [
+        "Con capitale P, pagamento D, tasso periodico i e n periodi, F = P × (1 + i)^n + D × ((1 + i)^n − 1)/i per pagamenti a fine periodo. All’inizio, moltiplica il fattore dei pagamenti per (1 + i). Si può risolvere per la variabile mancante."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "P = 5,000; D = 100; i = 1%; n = 12. Valore futuro = 5,000 × 1.01^12 + 100 × (1.01^12 − 1)/0.01 = 6,902.38."
+      ]
+    },
+    {
+      "heading": "Interpretare il risultato",
+      "paragraphs": [
+        "Confronta periodi coerenti. Il modello assume pagamenti uguali e tasso fisso; flussi irregolari richiedono un metodo diverso. A tasso zero si sommano i pagamenti."
+      ]
+    }
   ]
 }

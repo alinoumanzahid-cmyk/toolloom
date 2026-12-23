@@ -50,6 +50,18 @@
     "bondPrice": "بانڈ کی قیمت",
     "bondYield": "میچورٹی تک ییلڈ",
     "currentYield": "موجودہ ییلڈ",
-    "couponPay": "ہر کوپن ادائیگی"
+    "couponPay": "ہر کوپن ادائیگی",
+    "forex.currency": "کرنسی",
+    "forex.timing": "رقم جمع کرنے کا وقت",
+    "forex.end": "مدت کے اختتام پر",
+    "forex.beginning": "مدت کے آغاز پر",
+    "apy": "مؤثر سالانہ منافع (APY)",
+    "simple.principal": "اصل رقم",
+    "simple.dayBasis": "سال کے دن",
+    "apr.fees": "پیشگی اور قرض میں شامل فیس",
+    "apr.cost": "قرض لینے کی کل لاگت",
+    "irr.multiple": "نقد آمدنی کے نشان ایک سے زائد بار بدلتے ہیں، لہٰذا متعدد IRR ہو سکتے ہیں۔ ایک حساب شدہ حل دکھایا جاتا ہے۔",
+    "irr.annual": "مساوی سالانہ IRR",
+    "bond.difference": "اسمی قیمت پر پریمیم یا رعایت"
   }
 }

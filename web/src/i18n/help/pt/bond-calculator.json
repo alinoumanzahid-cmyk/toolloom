@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "O preço do título é o valor presente dos cupons e principal. Para valor de face F, cupom C, rendimento periódico i e n períodos: Preço = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). Com i = 0, Preço = n × C + F."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Valor de face: 1,000; Cupom anual (%): 5%; Rendimento no vencimento (%): 6%; Prazo (anos): 5; n = 10. C = 25; i = 3%; Preço do título ≈ 957.35."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "O rendimento até o vencimento usa preço e pagamentos; o rendimento corrente divide cupom anual pelo preço. Risco de crédito, juros acumulados, impostos e tarifas são excluídos."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formule de calcul",
+      "paragraphs": [
+        "Le prix d’une obligation est la valeur actuelle des coupons et du nominal. Pour nominal F, coupon C, rendement périodique i et n périodes : Prix = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). Avec i = 0, prix = n × C + F."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Valeur nominale: 1,000; Coupon annuel (%): 5%; Rendement à l’échéance (%): 6%; Durée (années): 5; n = 10. C = 25; i = 3%; Prix de l’obligation ≈ 957.35."
+      ]
+    },
+    {
+      "heading": "Interpréter le résultat",
+      "paragraphs": [
+        "Le rendement à l’échéance tient compte du prix et des échéances ; le rendement courant est le coupon annuel divisé par le prix. Risque de crédit, intérêts courus, impôts et frais exclus."
+      ]
+    }
   ]
 }

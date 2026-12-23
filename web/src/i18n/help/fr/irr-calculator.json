@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formule de calcul",
+      "paragraphs": [
+        "VAN(r) = Σ CF_t/(1 + r)^t, où CF_t est le flux à la période t. Le TRI annule la VAN. Avec intervalles réguliers, le TRI périodique peut être annualisé."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+      ]
+    },
+    {
+      "heading": "Interpréter le résultat",
+      "paragraphs": [
+        "Plusieurs changements de signe peuvent donner plusieurs TRI ou aucune solution valable. Examinez la VAN au taux choisi ; les dates irrégulières exigent un modèle daté."
+      ]
+    }
   ]
 }

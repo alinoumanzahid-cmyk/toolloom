@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Rumus perhitungan",
+      "paragraphs": [
+        "APR menggunakan cicilan atas pokok dan biaya yang dibiayai. P_net adalah pokok dikurangi biaya awal; P_net = M × (1 − (1 + i)^(-n))/i. APR nominal = 12 × i."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Jumlah pinjaman: 10,000; Bunga per tahun (%): 6%; Jumlah bulan: 12; Biaya yang ditambahkan ke pinjaman: 200; Biaya dibayar di awal: 100. Cicilan bulanan ≈ 877.88; APR ≈ 11.628%."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Bandingkan APR, durasi, cicilan, dan biaya total. Pembulatan, tanggal biaya dan pengungkapan hukum bisa berbeda. Biaya awal setara pokok atau lebih membuat estimasi tidak berlaku."
+      ]
+    }
   ]
 }

@@ -50,6 +50,18 @@
     "bondPrice": "Harga obligasi",
     "bondYield": "Imbal hasil jatuh tempo",
     "currentYield": "Imbal hasil berjalan",
-    "couponPay": "Setiap pembayaran kupon"
+    "couponPay": "Setiap pembayaran kupon",
+    "forex.currency": "Mata uang",
+    "forex.timing": "Waktu setoran",
+    "forex.end": "Akhir periode",
+    "forex.beginning": "Awal periode",
+    "apy": "Imbal hasil tahunan efektif (APY)",
+    "simple.principal": "Jumlah pokok",
+    "simple.dayBasis": "Hari per tahun",
+    "apr.fees": "Biaya dibayar dan dibiayai",
+    "apr.cost": "Total biaya pinjaman",
+    "irr.multiple": "Tanda arus kas berubah lebih dari sekali; beberapa IRR mungkin ada. Satu akar yang ditemukan ditampilkan.",
+    "irr.annual": "IRR tahunan ekuivalen",
+    "bond.difference": "Premi atau diskon nilai nominal"
   }
 }

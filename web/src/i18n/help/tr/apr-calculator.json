@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama formülü",
+      "paragraphs": [
+        "APR, kredi ve finanse edilen ücretler üzerinden hesaplanan taksite dayanır. P_net, kredi tutarı eksi peşin ücretlerdir; P_net = M × (1 − (1 + i)^(-n))/i. Nominal APR = 12 × i."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "Kredi tutarı: 10,000; Yıllık faiz oranı (%): 6%; Ay sayısı: 12; Krediye eklenen masraflar: 200; Başta ödenen masraflar: 100. Aylık taksit ≈ 877.88; APR ≈ 11.628%."
+      ]
+    },
+    {
+      "heading": "Sonucu yorumlama",
+      "paragraphs": [
+        "APR, vade, taksit ve toplam maliyeti karşılaştırın. Ücret zamanı ve yasal açıklamalar değişebilir. Peşin ücret ana paraya eşit veya yüksekse tahmin geçersizdir."
+      ]
+    }
   ]
 }

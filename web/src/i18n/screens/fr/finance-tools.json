@@ -50,6 +50,18 @@
     "bondPrice": "Prix de l’obligation",
     "bondYield": "Rendement à l’échéance",
     "currentYield": "Rendement courant",
-    "couponPay": "Montant de chaque coupon"
+    "couponPay": "Montant de chaque coupon",
+    "forex.currency": "Devise",
+    "forex.timing": "Moment du versement",
+    "forex.end": "Fin de période",
+    "forex.beginning": "Début de période",
+    "apy": "Rendement annuel effectif (APY)",
+    "simple.principal": "Capital initial",
+    "simple.dayBasis": "Jours par an",
+    "apr.fees": "Frais initiaux et financés",
+    "apr.cost": "Coût total de l’emprunt",
+    "irr.multiple": "Les flux changent de signe plusieurs fois ; plusieurs TRI peuvent exister. Un taux trouvé est affiché.",
+    "irr.annual": "TRI annuel équivalent",
+    "bond.difference": "Prime ou décote par rapport au nominal"
   }
 }

@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formula di calcolo",
+      "paragraphs": [
+        "APR stima il tasso annuo dalla rata su capitale e commissioni finanziate. P_net è il capitale meno spese iniziali; P_net = M × (1 − (1 + i)^(-n))/i. APR nominale = 12 × i."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Importo del prestito: 10,000; Tasso di interesse annuo (%): 6%; Numero di mesi: 12; Spese aggiunte al prestito: 200; Spese pagate all’inizio: 100. Rata mensile ≈ 877.88; APR ≈ 11.628%."
+      ]
+    },
+    {
+      "heading": "Interpretare il risultato",
+      "paragraphs": [
+        "Confronta APR, durata, rata e costo complessivo. Date, arrotondamenti e obblighi informativi possono variare. Spese iniziali pari o superiori al capitale invalidano la stima."
+      ]
+    }
   ]
 }

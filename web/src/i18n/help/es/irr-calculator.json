@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "NPV(r) = Σ CF_t/(1 + r)^t, donde CF_t es el flujo en el período t. La TIR es la tasa que hace NPV cero. La TIR periódica puede anualizarse con intervalos iguales."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar el resultado",
+      "paragraphs": [
+        "Varios cambios de signo pueden crear varias TIR o ninguna raíz válida. Revisa NPV a tu tasa de descuento; las fechas no regulares requieren un modelo fechado."
+      ]
+    }
   ]
 }

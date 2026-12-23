@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "El interés simple es I = P × r × t, con principal P, tasa anual decimal r y años t. Total = P + I. Despeja la variable desconocida y elige la convención de días por año si el plazo está en días."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "P = 8,000; r = 6%; Días = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar el resultado",
+      "paragraphs": [
+        "No se reinvierten intereses. Las convenciones de 360 y 365 días difieren: consulta el contrato. Se excluyen comisiones, capitalización y variaciones del principal."
+      ]
+    }
   ]
 }

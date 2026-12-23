@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formula di calcolo",
+      "paragraphs": [
+        "VAN(r) = Σ CF_t/(1 + r)^t, dove CF_t è il flusso nel periodo t. TIR è il tasso che azzera il VAN. Con intervalli regolari può essere annualizzato."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+      ]
+    },
+    {
+      "heading": "Interpretare il risultato",
+      "paragraphs": [
+        "Più cambi di segno possono produrre più TIR o nessuna radice valida. Controlla il VAN al tasso scelto; flussi con date irregolari richiedono un modello datato."
+      ]
+    }
   ]
 }

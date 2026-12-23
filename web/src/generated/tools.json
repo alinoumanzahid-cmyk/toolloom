@@ -341,7 +341,7 @@
     "name": "APR Calculator",
     "category": "calculators",
     "title": "APR Calculator - True Yearly Cost of a Loan with Fees",
-    "description": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly. Free and private.",
+    "description": "Estimate loan APR with upfront and financed fees, monthly payments, total fees and total cost of borrowing.",
     "summary": "Turn a loan's interest rate and fees into its APR so you can compare offers fairly.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -383,6 +383,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Calculation formula",
+        "paragraphs": [
+          "The loan APR estimate uses the monthly payment on the financed principal including financed fees, then solves P_net = M × (1 − (1 + i)^(-n))/i, where P_net is original principal minus upfront fees. The nominal annual estimate is 12 × i. Total borrowing cost compares all payments and upfront fees with the original amount."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Loan amount: 10,000; Interest rate per year (%): 6%; Number of months: 12; Fees added to the loan: 200; Fees paid at the start: 100. Monthly payment ≈ 877.88; APR ≈ 11.628%."
+        ]
+      },
+      {
+        "heading": "What the result tells you",
+        "paragraphs": [
+          "Compare APR with term, payment and total borrowing cost rather than rate alone. Timing of real lender fees, rounding and legally required disclosures may vary. Upfront fees equal to or exceeding original principal make this estimate invalid."
+        ]
+      }
     ]
   },
   {
@@ -912,7 +932,7 @@
     "name": "Bond Calculator",
     "category": "calculators",
     "title": "Bond Calculator - Bond Price, Yield to Maturity and Coupons",
-    "description": "Work out a bond's price from its yield, or its yield to maturity from its price. Free and private.",
+    "description": "Calculate bond price or yield to maturity including negative yields, coupon payments, current yield and premium or discount to face value.",
     "summary": "Work out a bond's price from its yield, or its yield to maturity from its price.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -954,6 +974,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Calculation formula",
+        "paragraphs": [
+          "A fixed coupon bond price is the present value of its coupons and principal. Let F be face value, C periodic coupon, i yield per period and n remaining coupon periods: Price = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). At zero yield, Price = n × C + F."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Face value: 1,000; Coupon rate per year (%): 5%; Yield to maturity (%): 6%; Term (years): 5; n = 10. C = 25; i = 3%; Bond price ≈ 957.35."
+        ]
+      },
+      {
+        "heading": "What the result tells you",
+        "paragraphs": [
+          "Yield to maturity estimates the return implied by the bond price and scheduled payments if held to maturity. Current yield is annual coupon divided by price. The two differ because discounts or premiums are recovered at maturity. Credit risk, accrued interest, taxes and trading fees are excluded."
+        ]
+      }
     ]
   },
   {
@@ -2565,7 +2605,7 @@
     "name": "Finance Calculator",
     "category": "calculators",
     "title": "Finance Calculator - Future Value, Payment, Rate and Periods",
-    "description": "Solve any time value of money question: future value, present value, payment, rate or periods. Free and private.",
+    "description": "Solve future or present value, regular payments, number of periods or interest rate with flexible payment timing and currency selection.",
     "summary": "Solve any time value of money question: future value, present value, payment, rate or periods.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -2607,6 +2647,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Calculation formula",
+        "paragraphs": [
+          "For opening value P, periodic payment D, periodic interest rate i and n periods, future value F = P × (1 + i)^n + D × ((1 + i)^n − 1)/i for payments at the end. If payments are at the beginning, multiply the payment factor by (1 + i). The same equation can be rearranged to find the missing principal, payment, period count or rate."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "P = 5,000; D = 100; i = 1%; n = 12. Future value = 5,000 × 1.01^12 + 100 × (1.01^12 − 1)/0.01 = 6,902.38."
+        ]
+      },
+      {
+        "heading": "What the result tells you",
+        "paragraphs": [
+          "Compare scenarios using consistent period lengths. The five-variable model assumes equal payments and a fixed rate; irregular cash-flow dates require a different model. A zero rate simply adds the payments to principal."
+        ]
+      }
     ]
   },
   {
@@ -3879,7 +3939,7 @@
     "name": "Interest Rate Calculator",
     "category": "calculators",
     "title": "Interest Rate Calculator - Find the Rate on a Loan",
-    "description": "Find the yearly interest rate hidden in a loan from the amount, payment and number of months. Free and private.",
+    "description": "Find the implied annual loan interest rate from principal and monthly payments, see effective yield, total paid and total interest.",
     "summary": "Find the yearly interest rate hidden in a loan from the amount, payment and number of months.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -3921,6 +3981,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Calculation formula",
+        "paragraphs": [
+          "A fixed-rate amortizing loan of amount P, monthly payment M, monthly rate i and n payments satisfies P = M × (1 − (1 + i)^(-n))/i. The calculator solves for i and multiplies by 12 to report the nominal annual rate. The effective annual rate is (1 + i)^12 − 1."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Loan amount: 12,000; Monthly payment: 550; Number of months: 24. Interest rate per year (%) ≈ 9.324%. Total paid = 13,200; Total interest = 1,200."
+        ]
+      },
+      {
+        "heading": "What the result tells you",
+        "paragraphs": [
+          "This is an implied rate based on stated payments and loan principal; origination charges, insurance or irregular payment intervals may change borrowing costs. Fees should be modeled in the APR calculator."
+        ]
+      }
     ]
   },
   {
@@ -4055,7 +4135,7 @@
     "name": "IRR Calculator",
     "category": "calculators",
     "title": "IRR Calculator - Internal Rate of Return and NPV",
-    "description": "Find the internal rate of return and net present value of a series of cash flows. Free and private.",
+    "description": "Calculate periodic IRR and annualized return for regular investment cash flows, estimate NPV and identify multiple-root risk.",
     "summary": "Find the internal rate of return and net present value of a series of cash flows.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -4097,6 +4177,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Calculation formula",
+        "paragraphs": [
+          "Net present value is NPV(r) = Σ CF_t/(1 + r)^t, where cash flow CF_t occurs t periods after the start. IRR is a rate r that makes NPV zero. The calculator estimates an IRR per interval and can convert it into an annual rate when intervals are equally spaced."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "CF₀ = −1,000; CF₁ = 600; CF₂ = 600. IRR ≈ 13.066%; −1,000 + 600/(1+r) + 600/(1+r)^2 = 0."
+        ]
+      },
+      {
+        "heading": "What the result tells you",
+        "paragraphs": [
+          "Cash-flow sign changes more than once can create multiple IRRs or no feasible root. Use NPV at your own discount rate to inspect such cases. Annualization assumes equal intervals; irregular calendar dates require a dated cash-flow model."
+        ]
+      }
     ]
   },
   {
@@ -8047,7 +8147,7 @@
     "name": "Simple Interest Calculator",
     "category": "calculators",
     "title": "Simple Interest Calculator - Years, Months or Days",
-    "description": "Work out simple interest and the total amount for any period in years, months or days. Free and private.",
+    "description": "Calculate simple interest, principal, rate or time, choose 360-day or 365-day convention and view the total with interest.",
     "summary": "Work out simple interest and the total amount for any period in years, months or days.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -8089,6 +8189,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Calculation formula",
+        "paragraphs": [
+          "Simple interest I is calculated as I = P × r × t, where P is principal, r the annual rate as a decimal, and t the time in years. The ending amount is P + I. Rearrange to solve for the principal, rate or time, and select the appropriate annual day-count convention for a term entered in days."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "P = 8,000; r = 6%; Days = 180. I (365) = 8,000 × 0.06 × 180/365 = 236.71. I (360) = 8,000 × 0.06 × 180/360 = 240."
+        ]
+      },
+      {
+        "heading": "What the result tells you",
+        "paragraphs": [
+          "Simple interest does not reinvest earnings. A 360-day and a 365-day convention give different fractional-year results; check the contract for its method. Loan fees, compounding and changes in principal are excluded."
+        ]
+      }
     ]
   },
   {

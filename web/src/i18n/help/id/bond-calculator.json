@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Rumus perhitungan",
+      "paragraphs": [
+        "Harga obligasi adalah nilai kini kupon dan pokok. F nilai nominal, C kupon, i hasil periodik, n periode: Harga = C × (1 − (1 + i)^(-n))/i + F × (1 + i)^(-n). Bila i = 0, Harga = n × C + F."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Nilai nominal: 1,000; Kupon per tahun (%): 5%; Imbal hasil jatuh tempo (%): 6%; Tenor (tahun): 5; n = 10. C = 25; i = 3%; Harga obligasi ≈ 957.35."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Yield hingga jatuh tempo melibatkan harga dan pembayaran; yield kini adalah kupon tahunan dibagi harga. Risiko kredit, bunga akrual, pajak dan biaya dikecualikan."
+      ]
+    }
   ]
 }

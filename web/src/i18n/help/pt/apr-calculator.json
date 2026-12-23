@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula de cálculo",
+      "paragraphs": [
+        "APR estima a taxa anual pela prestação sobre principal mais taxas financiadas. P_net é principal menos taxas iniciais; P_net = M × (1 − (1 + i)^(-n))/i. APR nominal = 12 × i."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Valor do empréstimo: 10,000; Juros ao ano (%): 6%; Número de meses: 12; Taxas somadas ao empréstimo: 200; Taxas pagas no início: 100. Parcela mensal ≈ 877.88; APR ≈ 11.628%."
+      ]
+    },
+    {
+      "heading": "Interpretar o resultado",
+      "paragraphs": [
+        "Compare APR, prazo, prestação e custo total. Datas, arredondamento e regras de divulgação podem variar. Taxas iniciais iguais ou maiores que principal invalidam a estimativa."
+      ]
+    }
   ]
 }
