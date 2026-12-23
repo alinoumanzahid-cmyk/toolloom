@@ -3,7 +3,7 @@
   "name": "ROI Calculator",
   "category": "calculators",
   "title": "ROI Calculator - Return on Investment and Annual Rate",
-  "description": "Work out your return on investment as a percent, your net profit and the average yearly return from what you put in and what you got back. Free and private.",
+  "description": "Calculate investment ROI and annualized return with optional acquisition fees, selling costs, extra income and multiple currencies.",
   "summary": "Enter what you invested and what it is worth now to see profit, return on investment and, if you add the years, the average yearly return.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
   "status": "published",
@@ -57,5 +57,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to calculate net return on investment",
+      "paragraphs": [
+        "Return on investment (ROI) compares net profit with the cost of an investment. Calculate cost as the amount invested plus purchase fees, and net proceeds as final value plus additional cash income minus the selling fee. ROI = (net proceeds − cost) / cost × 100. For a holding period t, annualized ROI is ((net proceeds / cost)^(1/t) − 1) × 100 when proceeds are nonnegative."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Suppose the investment costs 1,000 with a 10 purchase fee, is sold for 1,500 with a 20 selling fee and produces 100 of cash income. Cost is 1,010 and net proceeds are 1,580. Net profit is 570 and ROI is about 56.44%. Without any fees or income, the same purchase and sale would report 50% ROI."
+      ]
+    },
+    {
+      "heading": "How to interpret the result",
+      "paragraphs": [
+        "Use consistent cost and income definitions across investments. A longer holding period can produce the same total ROI but a lower annualized return. Annualization treats all net proceeds as received at the end, so investments with substantial intermediate cash flows may require an IRR calculation. Taxes and other unentered costs are excluded."
+      ]
+    }
   ]
 }

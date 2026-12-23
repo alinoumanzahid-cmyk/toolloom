@@ -12,6 +12,14 @@
     "result.profit": "Net kâr",
     "result.roi": "ROI (yatırım getirisi)",
     "result.annual": "Yıllık ortalama",
-    "empty": "Yatırılan tutarı ve son değeri girin."
+    "empty": "Yatırılan tutarı ve son değeri girin.",
+    "forex.currency": "Para birimi",
+    "stock.fee": "Alış ücreti",
+    "stock.saleFee": "Tahmini satış ücreti",
+    "error.values": "Girdiğiniz değerleri kontrol edin.",
+    "roi.income": "Ek nakit gelir",
+    "roi.cost": "Toplam yatırım maliyeti",
+    "roi.netValue": "Net gelir ve kazanç",
+    "roi.assumptions": "ROI isteğe bağlı gelir ve maliyetleri içerir. Yıllıklandırılmış getiri gelirlerin vade sonunda alındığını kabul eder; nakit akışı tarihlerini dikkate almaz."
   }
 }

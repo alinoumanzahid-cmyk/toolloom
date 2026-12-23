@@ -12,6 +12,14 @@
     "result.profit": "순이익",
     "result.roi": "ROI(투자수익률)",
     "result.annual": "연평균",
-    "empty": "투자 금액과 최종 가치를 입력하세요."
+    "empty": "투자 금액과 최종 가치를 입력하세요.",
+    "forex.currency": "통화",
+    "stock.fee": "매수 수수료",
+    "stock.saleFee": "예상 매도 수수료",
+    "error.values": "입력한 숫자를 확인하세요.",
+    "roi.income": "추가 현금 수입",
+    "roi.cost": "총 투자 비용",
+    "roi.netValue": "순수령액과 수입",
+    "roi.assumptions": "ROI에는 선택적 수입과 비용을 포함합니다. 연환산 수익률은 보유 기간 끝에 모두 수령한다고 가정하며 개별 현금 흐름 날짜는 반영하지 않습니다."
   }
 }

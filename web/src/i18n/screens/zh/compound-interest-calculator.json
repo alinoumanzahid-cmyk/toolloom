@@ -24,6 +24,27 @@
     "schedule.label": "逐年明细",
     "schedule.summary": "逐年余额",
     "schedule.year": "年",
-    "schedule.balance": "年末余额"
+    "schedule.balance": "年末余额",
+    "f.365": "每日",
+    "forex.weekly": "每周",
+    "forex.currency": "货币",
+    "forex.rateBasis": "收益率基准",
+    "deposit.apr": "名义年利率（APR %）",
+    "mmaApy": "APY（%）",
+    "deposit.months": "额外月数",
+    "forex.contribution": "定期存入",
+    "deposit.frequency": "存款频率",
+    "forex.timing": "存入时间",
+    "forex.end": "期末",
+    "forex.beginning": "期初",
+    "forex.limit": "预计余额超过支持上限。请降低收益率或缩短期限。",
+    "apy": "实际年化收益率（APY）",
+    "deposit.assumptions": "假设利率不变。月末余额使用等效月收益率；银行实际计息方式和费用可能不同。复利频率用于在APR和APY之间换算。",
+    "forex.schedule": "逐期预测",
+    "deposit.month": "月",
+    "forex.rows": "显示全部{total}期中的{count}期。下载完整CSV。",
+    "bal": "余额",
+    "paidIn": "累计投入",
+    "daily.payout": "取出金额"
   }
 }

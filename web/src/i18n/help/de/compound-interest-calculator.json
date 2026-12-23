@@ -36,5 +36,25 @@
       "q": "Warum hilft häufigere Verzinsung nur wenig?",
       "a": "Der Wechsel von jährlicher zu monatlicher Verzinsung bringt nur einen kleinen Betrag mehr. Der Zinssatz und die Dauer sind viel wichtiger."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formel und Berechnung",
+      "paragraphs": [
+        "Zinseszinsen werden auf ein Guthaben einschließlich früherer Zinsen angewandt. Ohne Einzahlungen gilt A = P × (1 + r/n)^(n × t), mit P Kapital, r nominalem Jahreszins als Dezimalzahl, n Zinsperioden und t Jahren. Monatliche Einzahlungen nutzen die äquivalente Monatsrendite."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "1.000 bei nominal 5 % mit Monatsverzinsung werden nach zehn Jahren ohne Einzahlungen zu 1.647,01. Der APY beträgt etwa 5,12 %. Einzahlungen erhöhen Kapital und Zinsen."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Vergleichen Sie Zins, Frequenz, Laufzeit und Einzahlungszeitpunkt. Prüfen Sie Jahresguthaben oder den Zeitplan. Konstanter Zins, ohne Steuern und Gebühren."
+      ]
+    }
   ]
 }

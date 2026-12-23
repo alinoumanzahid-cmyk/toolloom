@@ -1,3 +1,25 @@
-{"strings":{
-"error.amountPositive":"O valor investido deve ser maior que zero.","error.finalNegative":"O valor final não pode ser negativo.","error.yearsNegative":"O número de anos não pode ser negativo.",
-"investment.title":"Seu investimento","field.invested":"Valor investido","field.finalValue":"Valor final","field.years":"Anos de aplicação","field.optional":"opcional","return.title":"Seu retorno","result.profit":"Lucro líquido","result.roi":"ROI","result.annual":"Média por ano","empty":"Digite o valor investido e o valor final."}}
+{
+  "strings": {
+    "error.amountPositive": "O valor investido deve ser maior que zero.",
+    "error.finalNegative": "O valor final não pode ser negativo.",
+    "error.yearsNegative": "O número de anos não pode ser negativo.",
+    "investment.title": "Seu investimento",
+    "field.invested": "Valor investido",
+    "field.finalValue": "Valor final",
+    "field.years": "Anos de aplicação",
+    "field.optional": "opcional",
+    "return.title": "Seu retorno",
+    "result.profit": "Lucro líquido",
+    "result.roi": "ROI",
+    "result.annual": "Média por ano",
+    "empty": "Digite o valor investido e o valor final.",
+    "forex.currency": "Moeda",
+    "stock.fee": "Taxa de compra",
+    "stock.saleFee": "Taxa de venda estimada",
+    "error.values": "Confira os dados informados.",
+    "roi.income": "Renda adicional em dinheiro",
+    "roi.cost": "Custo total do investimento",
+    "roi.netValue": "Receitas líquidas e renda",
+    "roi.assumptions": "O ROI inclui rendimentos e custos opcionais. O retorno anualizado considera os valores recebidos ao fim do período; não considera as datas dos fluxos."
+  }
+}

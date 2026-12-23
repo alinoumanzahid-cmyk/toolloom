@@ -40,5 +40,25 @@
       "q": "Ist das eine Anlageberatung?",
       "a": "Nein. Es ist ein Rechner für Ihre eigenen Zahlen. Frühere Renditen sind kein Indikator für künftige Ergebnisse."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formel und Berechnung",
+      "paragraphs": [
+        "ROI = (Nettoerlös − Kosten) / Kosten × 100. Kosten enthalten Kaufgebühren, der Nettoerlös enthält Verkaufserlös und zusätzliche Einnahmen abzüglich Verkaufsgebühr. Annualisiert gilt ((Nettoerlös/Kosten)^(1/t) − 1) × 100 bei nichtnegativem Erlös."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Kauf für 1.000 plus 10 Gebühr, Verkauf für 1.500 minus 20 Gebühr und 100 Einnahmen: Kosten 1.010, Nettoerlös 1.580, Gewinn 570 und ROI 56,44 %. Ohne Gebühren und Einnahmen ROI 50 %."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Nutzen Sie konsistente Kostenbegriffe. Gleiche Gesamt-ROI über verschiedene Zeiträume ergeben unterschiedliche annualisierte Renditen. Die Annualisierung nimmt Erlöse zum Laufzeitende an; bei Zwischenzahlungen hilft IRR. Steuern sind ausgeschlossen."
+      ]
+    }
   ]
 }

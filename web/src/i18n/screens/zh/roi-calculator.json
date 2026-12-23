@@ -12,6 +12,14 @@
     "result.profit": "净利润",
     "result.roi": "投资回报率（ROI）",
     "result.annual": "年均回报",
-    "empty": "请输入投资金额和最终价值。"
+    "empty": "请输入投资金额和最终价值。",
+    "forex.currency": "货币",
+    "stock.fee": "买入手续费",
+    "stock.saleFee": "预计卖出手续费",
+    "error.values": "请检查输入的数据。",
+    "roi.income": "额外现金收入",
+    "roi.cost": "投资总成本",
+    "roi.netValue": "净收入及收益",
+    "roi.assumptions": "ROI计入可选收入和费用。年化收益率假设所有收益和款项在持有期末收到，不考虑各笔现金流的实际日期。"
   }
 }

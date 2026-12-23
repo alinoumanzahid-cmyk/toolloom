@@ -14,6 +14,8 @@
     "gain": "Gewinn",
     "check": "Kontrolle: Anfangswert mit dieser Rate gewachsen",
     "empty": "Geben Sie Ihre Zahlen ein.",
-    "note": "Die CAGR ist die gleichmäßige jährliche Rate, die Sie vom Anfangs- zum Endwert bringt. Echte Renditen schwanken. Sie sagt nichts über die Zukunft voraus."
+    "note": "Die CAGR ist die gleichmäßige jährliche Rate, die Sie vom Anfangs- zum Endwert bringt. Echte Renditen schwanken. Sie sagt nichts über die Zukunft voraus.",
+    "forex.currency": "Währung",
+    "deposit.months": "Zusätzliche Monate"
   }
 }

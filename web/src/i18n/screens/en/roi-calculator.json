@@ -12,6 +12,14 @@
     "result.profit": "Net profit",
     "result.roi": "ROI",
     "result.annual": "Average per year",
-    "empty": "Enter the amount invested and the final value."
+    "empty": "Enter the amount invested and the final value.",
+    "forex.currency": "Currency",
+    "stock.fee": "Purchase fee",
+    "stock.saleFee": "Estimated selling fee",
+    "error.values": "Check the numbers you entered.",
+    "roi.income": "Additional cash income",
+    "roi.cost": "Total investment cost",
+    "roi.netValue": "Net proceeds and income",
+    "roi.assumptions": "ROI includes optional income and costs. Annualized return treats the proceeds and income as received at the end of the holding period; it does not account for cash-flow dates."
   }
 }

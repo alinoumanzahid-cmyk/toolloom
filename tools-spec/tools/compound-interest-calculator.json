@@ -3,7 +3,7 @@
   "name": "Compound Interest Calculator",
   "category": "calculators",
   "title": "Compound Interest Calculator with Monthly Deposits",
-  "description": "See how savings or investments grow with compound interest. Add a starting amount, a rate, a term and monthly deposits and get a year-by-year table.",
+  "description": "Calculate compound interest with APY or nominal rates, flexible contribution timing, currencies and a detailed balance projection.",
   "summary": "Enter a starting amount, interest rate and number of years, with optional monthly deposits, to see your final balance and how much is interest.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
   "status": "published",
@@ -53,5 +53,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Compound interest formula and compounding frequency",
+      "paragraphs": [
+        "Compound interest applies an interest rate to a balance that already includes previous earnings. Without deposits, A = P × (1 + r/n)^(n × t), where P is principal, r the nominal annual rate as a decimal, n the compounding frequency per year and t the term in years. For regular monthly cash flows this calculator converts the annual effective yield into an equivalent monthly rate."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "With a starting balance of 1,000, a 5% nominal annual rate compounded monthly and no further deposits, ten years yields 1,647.01. At monthly compounding, APY is approximately 5.12%, so the nominal annual rate and actual effective annual yield differ. Adding 100 each month increases both the contributed capital and the interest it can earn."
+      ]
+    },
+    {
+      "heading": "How to interpret the result",
+      "paragraphs": [
+        "Compare the same starting amount under different rates, compounding intervals, terms and contribution timing. Review annual balances or expand the detailed projection for monthly contributions. The calculation assumes a fixed rate and excludes taxes and account fees; actual interest crediting may differ."
+      ]
+    }
   ]
 }

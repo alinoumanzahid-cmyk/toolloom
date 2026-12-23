@@ -40,5 +40,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Bukan. Ini kalkulator untuk angka Anda sendiri. Imbal hasil masa lalu tidak memprediksi hasil di masa depan."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Rumus dan metode",
+      "paragraphs": [
+        "ROI = (hasil bersih − biaya) / biaya × 100. Biaya mencakup biaya pembelian; hasil bersih adalah nilai akhir plus pendapatan dikurangi biaya jual. ROI tahunan = ((hasil bersih/biaya)^(1/t) − 1) × 100 bila hasil tidak negatif."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Beli 1.000 dengan biaya 10, jual 1.500 dengan biaya 20, pendapatan 100: biaya 1.010, hasil bersih 1.580, untung 570 dan ROI 56,44%. Tanpa biaya atau pendapatan, ROI 50%."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Gunakan definisi biaya seragam. ROI total sama dengan durasi berbeda menghasilkan imbal hasil tahunan berbeda. Perhitungan tahunan berasumsi hasil di akhir; arus kas antara waktu itu mungkin lebih sesuai dengan IRR. Pajak tidak termasuk."
+      ]
+    }
   ]
 }

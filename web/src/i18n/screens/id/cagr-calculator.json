@@ -14,6 +14,8 @@
     "gain": "Keuntungan",
     "check": "Pengecekan: nilai awal dengan tingkat tersebut",
     "empty": "Masukkan angka Anda.",
-    "note": "CAGR adalah tingkat tahunan yang stabil yang membawa nilai awal ke nilai akhir. Imbal hasil sebenarnya naik turun. Angka ini tidak memprediksi masa depan."
+    "note": "CAGR adalah tingkat tahunan yang stabil yang membawa nilai awal ke nilai akhir. Imbal hasil sebenarnya naik turun. Angka ini tidak memprediksi masa depan.",
+    "forex.currency": "Mata uang",
+    "deposit.months": "Bulan tambahan"
   }
 }

@@ -32,5 +32,25 @@
       "q": "Apakah ini memprediksi imbal hasil di masa depan?",
       "a": "Tidak. Investasi sungguhan naik turun dari tahun ke tahun. CAGR hanya menggambarkan jalur di masa lalu antara dua titik."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Rumus dan metode",
+      "paragraphs": [
+        "CAGR = ((A/P)^(1/t) − 1) × 100, P nilai awal positif, A nilai akhir dan t tahun. Ini tingkat pertumbuhan tahunan tetap ekuivalen; sebagian tahun dapat dimasukkan."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Dari 10.000 ke 15.000 dalam tiga tahun, total tumbuh 50% dan CAGR sekitar 14,47%. Tidak berarti hasil sama setiap tahun."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Bandingkan durasi berbeda tanpa arus kas di antaranya. CAGR meratakan volatilitas; untuk setoran dan penarikan, IRR mungkin lebih sesuai."
+      ]
+    }
   ]
 }

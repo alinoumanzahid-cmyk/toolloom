@@ -14,6 +14,8 @@
     "gain": "Guadagno",
     "check": "Verifica: valore iniziale con quel tasso",
     "empty": "Inserisci i tuoi numeri.",
-    "note": "Il CAGR è il tasso annuo costante che porterebbe dal valore iniziale a quello finale. I rendimenti reali salgono e scendono. Non prevede il futuro."
+    "note": "Il CAGR è il tasso annuo costante che porterebbe dal valore iniziale a quello finale. I rendimenti reali salgono e scendono. Non prevede il futuro.",
+    "forex.currency": "Valuta",
+    "deposit.months": "Mesi aggiuntivi"
   }
 }

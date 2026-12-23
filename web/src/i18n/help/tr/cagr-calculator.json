@@ -32,5 +32,25 @@
       "q": "Gelecekteki getirileri tahmin eder mi?",
       "a": "Hayır. Gerçek yatırımlar yıldan yıla inip çıkar. CAGR yalnızca iki nokta arasındaki geçmiş yolu anlatır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formül ve yöntem",
+      "paragraphs": [
+        "CAGR = ((A/P)^(1/t) − 1) × 100, P pozitif başlangıç, A bitiş ve t yıl sayısıdır. Sabit eşdeğer yıllık büyümedir; kısmi yıllar girilebilir."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "10.000 tutar üç yılda 15.000 olursa toplam büyüme %50 ve CAGR yaklaşık %14,47’dir. Her yıl aynı kazanç elde edildiği anlamına gelmez."
+      ]
+    },
+    {
+      "heading": "Sonucu yorumlama",
+      "paragraphs": [
+        "Ara nakit akışları olmadan farklı dönemleri karşılaştırın. CAGR oynaklığı düzleştirir; ek yatırımlar veya çekimler için IRR daha uygun olabilir."
+      ]
+    }
   ]
 }

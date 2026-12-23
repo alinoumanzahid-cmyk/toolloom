@@ -40,5 +40,25 @@
       "q": "¿Es asesoría financiera?",
       "a": "No. Es una calculadora para tus propios números. Los rendimientos pasados no predicen resultados futuros."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula y método",
+      "paragraphs": [
+        "ROI = (ingresos netos − coste) / coste × 100. El coste incluye importe y comisión de compra; ingresos netos incluyen valor final, ingresos en efectivo y restan comisión de venta. La tasa anualizada es ((ingresos netos/coste)^(1/t) − 1) × 100 si los ingresos son no negativos."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "Compra de 1.000 con comisión 10, venta de 1.500 con comisión 20 e ingreso 100: coste 1.010, ingresos netos 1.580, beneficio 570 y ROI 56,44%. Sin comisiones ni ingresos, ROI 50%."
+      ]
+    },
+    {
+      "heading": "Interpretación del resultado",
+      "paragraphs": [
+        "Usa definiciones coherentes. Períodos distintos producen tasas anuales diferentes pese al mismo ROI total. La anualización supone ingresos al final; con flujos intermedios puede ser más útil TIR. No incluye impuestos."
+      ]
+    }
   ]
 }

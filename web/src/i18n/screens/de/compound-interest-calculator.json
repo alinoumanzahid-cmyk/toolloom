@@ -24,6 +24,27 @@
     "schedule.label": "Jahr für Jahr",
     "schedule.summary": "Guthaben Jahr für Jahr",
     "schedule.year": "Jahr",
-    "schedule.balance": "Guthaben am Jahresende"
+    "schedule.balance": "Guthaben am Jahresende",
+    "f.365": "Täglich",
+    "forex.weekly": "Wöchentlich",
+    "forex.currency": "Währung",
+    "forex.rateBasis": "Zinsbasis",
+    "deposit.apr": "Nominaler Jahreszins (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "Zusätzliche Monate",
+    "forex.contribution": "Regelmäßige Einzahlung",
+    "deposit.frequency": "Einzahlungshäufigkeit",
+    "forex.timing": "Einzahlungszeitpunkt",
+    "forex.end": "Periodenende",
+    "forex.beginning": "Periodenbeginn",
+    "forex.limit": "Die Prognose überschreitet das unterstützte Guthabenlimit. Senken Sie Rendite oder Laufzeit.",
+    "apy": "Effektivzins pro Jahr (APY)",
+    "deposit.assumptions": "Der Zinssatz bleibt konstant. Monatliche Guthaben nutzen die äquivalente Monatsrendite; tatsächliche Bankgutschriften und Gebühren können abweichen. Die Zinsfrequenz rechnet APR in APY oder umgekehrt um.",
+    "forex.schedule": "Prognose je Periode",
+    "deposit.month": "Monat",
+    "forex.rows": "{count} von {total} Perioden werden angezeigt. Laden Sie die vollständige CSV-Datei herunter.",
+    "bal": "Kontostand",
+    "paidIn": "Eingezahlt gesamt",
+    "daily.payout": "Auszahlung"
   }
 }

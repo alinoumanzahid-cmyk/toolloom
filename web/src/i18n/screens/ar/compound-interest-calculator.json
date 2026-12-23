@@ -24,6 +24,27 @@
     "schedule.label": "سنة بسنة",
     "schedule.summary": "الرصيد سنة بسنة",
     "schedule.year": "السنة",
-    "schedule.balance": "الرصيد في نهاية السنة"
+    "schedule.balance": "الرصيد في نهاية السنة",
+    "f.365": "يوميًا",
+    "forex.weekly": "أسبوعيًا",
+    "forex.currency": "العملة",
+    "forex.rateBasis": "أساس معدل العائد",
+    "deposit.apr": "المعدل السنوي الاسمي (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "أشهر إضافية",
+    "forex.contribution": "إيداع دوري",
+    "deposit.frequency": "تكرار الإيداع",
+    "forex.timing": "توقيت الإيداع",
+    "forex.end": "نهاية الفترة",
+    "forex.beginning": "بداية الفترة",
+    "forex.limit": "يتجاوز التقدير الحد الأقصى للرصيد المدعوم. خفّض معدل العائد أو المدة.",
+    "apy": "العائد السنوي الفعلي (APY)",
+    "deposit.assumptions": "يُفترض ثبات المعدل. تُحسب الأرصدة الشهرية بالعائد الشهري المكافئ؛ قد تختلف طريقة قيد الفائدة والرسوم المصرفية. يحوّل تكرار التركيب APR إلى APY أو العكس.",
+    "forex.schedule": "التقدير حسب الفترة",
+    "deposit.month": "شهر",
+    "forex.rows": "عرض {count} من {total} فترة. نزّل ملف CSV الكامل.",
+    "bal": "الرصيد",
+    "paidIn": "إجمالي ما أودعته",
+    "daily.payout": "دفعة"
   }
 }

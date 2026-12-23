@@ -40,5 +40,25 @@
       "q": "Bu finansal tavsiye mi?",
       "a": "Hayır. Kendi sayılarınız için bir hesaplayıcıdır. Geçmiş getiriler gelecekteki sonuçları öngörmez."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formül ve yöntem",
+      "paragraphs": [
+        "ROI = (net gelir − maliyet) / maliyet × 100. Alış ücreti maliyete eklenir; net gelir son değer ve ek nakit gelirden satış ücretinin çıkarılmasıdır. Net gelir negatif değilse yıllıklandırılmış oran ((net gelir/maliyet)^(1/t) − 1) × 100."
+      ]
+    },
+    {
+      "heading": "Hesaplama örneği",
+      "paragraphs": [
+        "1.000 alış ve 10 ücret, 1.500 satış ve 20 ücret, 100 nakit gelirle maliyet 1.010, net gelir 1.580, kazanç 570 ve ROI %56,44. Ücret ve gelir olmadan %50."
+      ]
+    },
+    {
+      "heading": "Sonucu yorumlama",
+      "paragraphs": [
+        "Tutarlı maliyet tanımları kullanın. Aynı toplam ROI farklı sürelerde farklı yıllık getiri verir. Yıllık hesaplama gelirleri dönem sonuna koyar; ara nakit akışlarında IRR daha uygun olabilir. Vergiler hariç."
+      ]
+    }
   ]
 }

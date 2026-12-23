@@ -14,6 +14,8 @@
     "gain": "Gain",
     "check": "Check: start grown at that rate",
     "empty": "Enter your numbers.",
-    "note": "CAGR is the steady yearly rate that would take you from the start to the end value. Real returns go up and down. It does not predict the future."
+    "note": "CAGR is the steady yearly rate that would take you from the start to the end value. Real returns go up and down. It does not predict the future.",
+    "forex.currency": "Currency",
+    "deposit.months": "Additional months"
   }
 }

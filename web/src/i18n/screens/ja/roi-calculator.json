@@ -12,6 +12,14 @@
     "result.profit": "純利益",
     "result.roi": "ROI",
     "result.annual": "年平均",
-    "empty": "投資額と最終的な価値を入力してください。"
+    "empty": "投資額と最終的な価値を入力してください。",
+    "forex.currency": "通貨",
+    "stock.fee": "購入手数料",
+    "stock.saleFee": "推定売却手数料",
+    "error.values": "入力した数値を確認してください。",
+    "roi.income": "追加現金収益",
+    "roi.cost": "投資総費用",
+    "roi.netValue": "純受取額と収益",
+    "roi.assumptions": "ROIには任意の収益と費用を含みます。年率換算はすべての受取を保有期間末と仮定し、個別のキャッシュフロー日を考慮しません。"
   }
 }

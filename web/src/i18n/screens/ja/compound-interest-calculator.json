@@ -24,6 +24,27 @@
     "schedule.label": "年ごとの推移",
     "schedule.summary": "年ごとの残高",
     "schedule.year": "年",
-    "schedule.balance": "年末の残高"
+    "schedule.balance": "年末の残高",
+    "f.365": "毎日",
+    "forex.weekly": "毎週",
+    "forex.currency": "通貨",
+    "forex.rateBasis": "利回りの基準",
+    "deposit.apr": "名目年率 (APR %)",
+    "mmaApy": "APY（%）",
+    "deposit.months": "追加月数",
+    "forex.contribution": "定期入金",
+    "deposit.frequency": "入金頻度",
+    "forex.timing": "入金のタイミング",
+    "forex.end": "期間の終了時",
+    "forex.beginning": "期間の開始時",
+    "forex.limit": "予測残高が対応上限を超えました。利回りまたは期間を減らしてください。",
+    "apy": "実質年利回り（APY）",
+    "deposit.assumptions": "利率は一定と仮定します。月次残高は等価月利で計算し、実際の銀行の利息計上や手数料は異なる場合があります。複利頻度によりAPRとAPYを相互に換算します。",
+    "forex.schedule": "期間別の予測",
+    "deposit.month": "月",
+    "forex.rows": "全{total}期間のうち{count}期間を表示。完全なCSVをダウンロードできます。",
+    "bal": "残高",
+    "paidIn": "拠出の合計",
+    "daily.payout": "出金"
   }
 }

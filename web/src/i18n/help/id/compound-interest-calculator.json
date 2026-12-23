@@ -36,5 +36,25 @@
       "q": "Mengapa pemajemukan yang lebih sering hanya membantu sedikit?",
       "a": "Beralih dari pemajemukan tahunan ke bulanan hanya menambah sedikit. Suku bunga dan lamanya waktu jauh lebih berpengaruh."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Rumus dan metode",
+      "paragraphs": [
+        "Bunga majemuk berlaku atas saldo termasuk bunga sebelumnya. Tanpa setoran, A = P × (1 + r/n)^(n × t), dengan P pokok, r tingkat nominal tahunan desimal, n penggabungan per tahun dan t tahun. Setoran bulanan memakai tingkat bulanan ekuivalen."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "1.000 pada 5% nominal tahunan dikapitalisasi bulanan selama sepuluh tahun tanpa setoran menjadi 1.647,01. APY sekitar 5,12%. Setoran menaikkan pokok dan bunga."
+      ]
+    },
+    {
+      "heading": "Menafsirkan hasil",
+      "paragraphs": [
+        "Bandingkan tingkat, frekuensi, durasi dan waktu setoran. Lihat saldo tahunan atau jadwal rinci. Tingkat tetap; pajak dan biaya dikecualikan."
+      ]
+    }
   ]
 }

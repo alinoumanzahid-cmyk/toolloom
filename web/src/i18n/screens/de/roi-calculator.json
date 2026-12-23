@@ -12,6 +12,14 @@
     "result.profit": "Nettogewinn",
     "result.roi": "ROI",
     "result.annual": "Durchschnitt pro Jahr",
-    "empty": "Geben Sie den investierten Betrag und den Endwert ein."
+    "empty": "Geben Sie den investierten Betrag und den Endwert ein.",
+    "forex.currency": "Währung",
+    "stock.fee": "Kaufgebühr",
+    "stock.saleFee": "Geschätzte Verkaufsgebühr",
+    "error.values": "Prüfen Sie Ihre Eingaben.",
+    "roi.income": "Zusätzliche Bareinnahmen",
+    "roi.cost": "Gesamte Anlagekosten",
+    "roi.netValue": "Nettoerlös und Einnahmen",
+    "roi.assumptions": "ROI enthält optionale Einnahmen und Kosten. Die annualisierte Rendite behandelt Erlöse und Einnahmen als am Laufzeitende erhalten, ohne einzelne Zahlungsdaten zu berücksichtigen."
   }
 }

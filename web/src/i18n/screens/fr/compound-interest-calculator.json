@@ -24,6 +24,27 @@
     "schedule.label": "Année par année",
     "schedule.summary": "Solde année par année",
     "schedule.year": "Année",
-    "schedule.balance": "Solde en fin d'année"
+    "schedule.balance": "Solde en fin d'année",
+    "f.365": "Chaque jour",
+    "forex.weekly": "Hebdomadaire",
+    "forex.currency": "Devise",
+    "forex.rateBasis": "Base du taux",
+    "deposit.apr": "Taux annuel nominal (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "Mois supplémentaires",
+    "forex.contribution": "Versement régulier",
+    "deposit.frequency": "Fréquence des versements",
+    "forex.timing": "Moment du versement",
+    "forex.end": "Fin de période",
+    "forex.beginning": "Début de période",
+    "forex.limit": "La projection dépasse le solde maximal pris en charge. Réduisez le taux ou la durée.",
+    "apy": "Rendement annuel effectif (APY)",
+    "deposit.assumptions": "Le taux reste constant. Les soldes mensuels utilisent le rendement mensuel équivalent ; les modalités de crédit et les frais bancaires peuvent varier. La fréquence de capitalisation permet de convertir APR en APY ou l’inverse.",
+    "forex.schedule": "Projection par période",
+    "deposit.month": "Mois",
+    "forex.rows": "Affichage de {count} périodes sur {total}. Téléchargez le CSV complet.",
+    "bal": "Solde",
+    "paidIn": "Total versé",
+    "daily.payout": "Retrait"
   }
 }

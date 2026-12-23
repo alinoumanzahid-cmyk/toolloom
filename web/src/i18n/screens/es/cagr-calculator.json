@@ -14,6 +14,8 @@
     "gain": "Ganancia",
     "check": "Comprobación: el valor inicial crecido a esa tasa",
     "empty": "Introduce tus números.",
-    "note": "La TCAC (CAGR) es la tasa anual constante que te llevaría del valor inicial al final. Los rendimientos reales suben y bajan. No predice el futuro."
+    "note": "La TCAC (CAGR) es la tasa anual constante que te llevaría del valor inicial al final. Los rendimientos reales suben y bajan. No predice el futuro.",
+    "forex.currency": "Moneda",
+    "deposit.months": "Meses adicionales"
   }
 }

@@ -35,13 +35,13 @@ test.describe('compound interest calculator', () => {
     await page.getByLabel('Starting amount').fill('1000');
     await page.getByLabel(/^Interest rate/).fill('5');
     await page.getByLabel('Number of years').fill('10');
-    await expect(page.getByTestId('ci-final')).toHaveText('1,647.01');
-    await expect(page.getByTestId('ci-contributed')).toHaveText('1,000.00');
-    await expect(page.getByTestId('ci-interest')).toHaveText('647.01');
+    await expect(page.getByTestId('ci-final')).toHaveText('$1,647.01');
+    await expect(page.getByTestId('ci-contributed')).toHaveText('$1,000.00');
+    await expect(page.getByTestId('ci-interest')).toHaveText('$647.01');
     await page.getByText('Year-by-year balance').click();
     await expect(page.locator('tbody tr')).toHaveCount(10);
     await page.getByLabel(/^Monthly deposit/).fill('100');
-    await expect(page.getByTestId('ci-contributed')).toHaveText('13,000.00');
+    await expect(page.getByTestId('ci-contributed')).toHaveText('$13,000.00');
   });
   test('validates input', async ({ page }) => {
     await page.goto('/compound-interest-calculator');

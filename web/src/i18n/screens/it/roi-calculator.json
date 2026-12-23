@@ -12,6 +12,14 @@
     "result.profit": "Profitto netto",
     "result.roi": "ROI",
     "result.annual": "Media annua",
-    "empty": "Inserisci l'importo investito e il valore finale."
+    "empty": "Inserisci l'importo investito e il valore finale.",
+    "forex.currency": "Valuta",
+    "stock.fee": "Commissione di acquisto",
+    "stock.saleFee": "Commissione di vendita stimata",
+    "error.values": "Controlla i dati inseriti.",
+    "roi.income": "Redditi aggiuntivi in denaro",
+    "roi.cost": "Costo totale investimento",
+    "roi.netValue": "Proventi netti e redditi",
+    "roi.assumptions": "Il ROI include redditi e costi opzionali. Il rendimento annualizzato considera tutti i proventi ricevuti a fine periodo e non considera le date dei flussi."
   }
 }

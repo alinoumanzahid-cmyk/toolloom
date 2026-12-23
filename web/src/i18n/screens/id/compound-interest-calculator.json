@@ -24,6 +24,27 @@
     "schedule.label": "Per tahun",
     "schedule.summary": "Saldo per tahun",
     "schedule.year": "Tahun",
-    "schedule.balance": "Saldo akhir tahun"
+    "schedule.balance": "Saldo akhir tahun",
+    "f.365": "Harian",
+    "forex.weekly": "Mingguan",
+    "forex.currency": "Mata uang",
+    "forex.rateBasis": "Dasar tingkat imbal hasil",
+    "deposit.apr": "Suku bunga tahunan nominal (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "Bulan tambahan",
+    "forex.contribution": "Setoran rutin",
+    "deposit.frequency": "Frekuensi setoran",
+    "forex.timing": "Waktu setoran",
+    "forex.end": "Akhir periode",
+    "forex.beginning": "Awal periode",
+    "forex.limit": "Proyeksi melebihi batas saldo. Kurangi tingkat imbal hasil atau durasi.",
+    "apy": "Imbal hasil tahunan efektif (APY)",
+    "deposit.assumptions": "Suku bunga dianggap tetap. Saldo bulanan menggunakan imbal hasil bulanan ekuivalen; kredit dan biaya bank sebenarnya dapat berbeda. Frekuensi penggabungan mengonversi APR ke APY atau sebaliknya.",
+    "forex.schedule": "Proyeksi per periode",
+    "deposit.month": "Bulan",
+    "forex.rows": "Menampilkan {count} dari {total} periode. Unduh CSV lengkap.",
+    "bal": "Saldo",
+    "paidIn": "Total yang disetor",
+    "daily.payout": "Pembayaran"
   }
 }

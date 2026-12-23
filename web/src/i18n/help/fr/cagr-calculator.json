@@ -32,5 +32,25 @@
       "q": "Prédit-il les rendements futurs ?",
       "a": "Non. Les vrais investissements montent et descendent d'une année à l'autre. Le TCAC décrit seulement le chemin parcouru entre deux points dans le passé."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formule et méthode",
+      "paragraphs": [
+        "CAGR = ((A/P)^(1/t) − 1) × 100, avec P valeur initiale positive, A valeur finale et t années. Il représente le taux annuel constant équivalent ; les années partielles sont possibles."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Passer de 10 000 à 15 000 en trois ans correspond à 50 % de croissance totale et un CAGR d’environ 14,47 %. Cela ne signifie pas que chaque année a le même rendement."
+      ]
+    },
+    {
+      "heading": "Interpréter le résultat",
+      "paragraphs": [
+        "Comparez des périodes différentes sans flux intermédiaires. Le CAGR lisse la volatilité ; avec versements ou retraits, le TRI peut mieux refléter le rendement."
+      ]
+    }
   ]
 }

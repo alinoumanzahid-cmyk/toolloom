@@ -36,5 +36,25 @@
       "q": "¿Por qué capitalizar con más frecuencia ayuda solo un poco?",
       "a": "Pasar de capitalización anual a mensual añade una cantidad pequeña. La tasa y el tiempo importan mucho más."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fórmula y método",
+      "paragraphs": [
+        "El interés compuesto se aplica al saldo con intereses anteriores. Sin depósitos, A = P × (1 + r/n)^(n × t), con P capital, r tasa anual nominal decimal, n capitalizaciones al año y t años. Los aportes mensuales usan la tasa mensual equivalente al rendimiento anual efectivo."
+      ]
+    },
+    {
+      "heading": "Ejemplo numérico",
+      "paragraphs": [
+        "1.000 al 5% nominal anual capitalizado mensualmente durante diez años sin depósitos se convierte en 1.647,01. El APY es aproximadamente 5,12%. Los depósitos aumentan el capital propio y los intereses."
+      ]
+    },
+    {
+      "heading": "Interpretación del resultado",
+      "paragraphs": [
+        "Compara tasas, frecuencia, plazo y momento de depósitos. Consulta saldos anuales o el calendario detallado. La tasa es constante y no se incluyen impuestos ni comisiones."
+      ]
+    }
   ]
 }

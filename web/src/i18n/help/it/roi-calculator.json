@@ -40,5 +40,25 @@
       "q": "È una consulenza finanziaria?",
       "a": "No. È un calcolatore per i tuoi numeri. I rendimenti passati non prevedono i risultati futuri."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formula e metodo",
+      "paragraphs": [
+        "ROI = (proventi netti − costo) / costo × 100. Il costo include commissioni di acquisto, i proventi netti valore finale e redditi meno commissione di vendita. ROI annualizzato = ((proventi netti/costo)^(1/t) − 1) × 100 per proventi non negativi."
+      ]
+    },
+    {
+      "heading": "Esempio di calcolo",
+      "paragraphs": [
+        "Acquisto 1.000 con costo 10, vendita 1.500 con costo 20 e reddito 100: costo 1.010, proventi 1.580, guadagno 570 e ROI 56,44%. Senza commissioni o redditi, ROI 50%."
+      ]
+    },
+    {
+      "heading": "Interpretare il risultato",
+      "paragraphs": [
+        "Usa definizioni coerenti. Lo stesso ROI su durate diverse dà rendimenti annualizzati diversi. Il modello annualizzato assume flussi alla fine; con flussi intermedi può essere utile il TIR. Imposte escluse."
+      ]
+    }
   ]
 }

@@ -12,6 +12,14 @@
     "result.profit": "Ganancia neta",
     "result.roi": "ROI",
     "result.annual": "Promedio por año",
-    "empty": "Introduce el monto invertido y el valor final."
+    "empty": "Introduce el monto invertido y el valor final.",
+    "forex.currency": "Moneda",
+    "stock.fee": "Comisión de compra",
+    "stock.saleFee": "Comisión de venta estimada",
+    "error.values": "Revisa los datos introducidos.",
+    "roi.income": "Ingresos adicionales en efectivo",
+    "roi.cost": "Coste total de inversión",
+    "roi.netValue": "Ingresos netos",
+    "roi.assumptions": "El ROI incluye ingresos y costes opcionales. La rentabilidad anualizada considera los ingresos al final del período; no tiene en cuenta fechas de cobro."
   }
 }

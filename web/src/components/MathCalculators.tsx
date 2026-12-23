@@ -6,7 +6,7 @@ import { calculate, parseFraction, type Op } from '@/lib/calc/fraction';
 import { checkMarkup, fromMargin, fromMarkup, fromPrice } from '@/lib/calc/markup';
 import { cagr, checkCagr, futureValue } from '@/lib/finance/cagr';
 import { KM_PER_MILE, RACES, checkPace, formatDuration, pace, predictTime } from '@/lib/calc/pace';
-import { formatMoney } from '@/lib/finance/money';
+import { formatMoney, formatAccountMoney, ACCOUNT_CURRENCIES } from '@/lib/finance/money';
 import { Card, Field, num } from './CalcParts';
 import { useScreen } from '@/i18n/Screen';
 
@@ -133,20 +133,23 @@ export function CagrCalculator() {
   const [start, setStart] = useState('10000');
   const [end, setEnd] = useState('18000');
   const [years, setYears] = useState('5');
-  const { s } = useScreen();
+  const { s, locale } = useScreen();
+  const [currency, setCurrency] = useState('USD');
+  const [months, setMonths] = useState('0');
   const errs: Record<string, string> = {
     'The starting value must be more than 0.': s('error.start'),
     'The ending value cannot be negative.': s('error.end'),
     'The number of years must be more than 0.': s('error.years'),
   };
-  const sv = num(start), e = num(end), y = num(years);
+  const sv = num(start), e = num(end), yearNumber = num(years), extraMonths = num(months);
+  const y = yearNumber !== null && extraMonths !== null && yearNumber >= 0 && extraMonths >= 0 && extraMonths <= 11 && Number.isInteger(extraMonths) ? yearNumber + extraMonths / 12 : null;
   const checked = sv === null || e === null || y === null ? '' : checkCagr(sv, e, y);
   const error = sv === null || e === null || y === null ? s('error.all') : (errs[checked] ?? checked);
   const r = error ? null : cagr(sv!, e!, y!);
   return (
     <div className="calc-grid">
       <Card title={s('investment.title')}>
-        <div className="controls"><Field label={s('startValue')} value={start} onChange={setStart} /><Field label={s('endValue')} value={end} onChange={setEnd} /><Field label={s('years')} value={years} onChange={setYears} /></div>
+        <div className="controls"><label className="field"><span>{s('forex.currency')}</span><select value={currency} onChange={event => setCurrency(event.target.value)}>{ACCOUNT_CURRENCIES.map(code => <option key={code}>{code}</option>)}</select></label><Field label={s('startValue')} value={start} onChange={setStart} /><Field label={s('endValue')} value={end} onChange={setEnd} /><Field label={s('years')} value={years} onChange={setYears} /><Field label={s('deposit.months')} value={months} onChange={setMonths}/></div>
       </Card>
       <Card title={s('growth.title')}>
         {error && sv !== null && e !== null && y !== null ? <p className="error" role="status">{error}</p> : r ? (
@@ -155,8 +158,8 @@ export function CagrCalculator() {
             <p className="big-result" data-testid="cagr-rate">{fmt(r.rate, 2)}%</p>
             <dl className="result-list">
               <div><dt>{s('totalGrowth')}</dt><dd data-testid="cagr-total">{fmt(r.totalGrowth, 2)}%</dd></div>
-              <div><dt>{s('gain')}</dt><dd>{formatMoney(r.gain)}</dd></div>
-              <div><dt>{s('check')}</dt><dd>{formatMoney(futureValue(sv!, r.rate, y!))}</dd></div>
+              <div><dt>{s('gain')}</dt><dd>{formatAccountMoney(r.gain, locale, currency)}</dd></div>
+              <div><dt>{s('check')}</dt><dd>{formatAccountMoney(futureValue(sv!, r.rate, y!), locale, currency)}</dd></div>
             </dl>
           </div>
         ) : <p className="muted">{s('empty')}</p>}

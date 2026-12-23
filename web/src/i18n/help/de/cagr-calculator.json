@@ -32,5 +32,25 @@
       "q": "Sagt sie künftige Renditen voraus?",
       "a": "Nein. Echte Geldanlagen steigen und fallen von Jahr zu Jahr. Die CAGR beschreibt nur den vergangenen Weg zwischen zwei Punkten."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formel und Berechnung",
+      "paragraphs": [
+        "CAGR = ((A/P)^(1/t) − 1) × 100, mit positivem Anfangswert P, Endwert A und t Jahren. Er bezeichnet die äquivalente konstante Jahreswachstumsrate, auch bei Teiljahren."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Von 10.000 auf 15.000 in drei Jahren entspricht 50 % Gesamtwachstum und einem CAGR von rund 14,47 %. Die tatsächlichen Jahresrenditen müssen nicht identisch sein."
+      ]
+    },
+    {
+      "heading": "Ergebnis interpretieren",
+      "paragraphs": [
+        "Vergleichen Sie unterschiedliche Zeiträume ohne Zwischenzahlungen. CAGR glättet Schwankungen; bei Ein- oder Auszahlungen ist IRR eine mögliche Alternative."
+      ]
+    }
   ]
 }

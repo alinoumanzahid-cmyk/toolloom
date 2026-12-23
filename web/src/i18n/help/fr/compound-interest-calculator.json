@@ -36,5 +36,25 @@
       "q": "Pourquoi une capitalisation plus fréquente n'aide-t-elle que peu ?",
       "a": "Passer d'une capitalisation annuelle à mensuelle ajoute une petite somme. Le taux et la durée comptent bien plus."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formule et méthode",
+      "paragraphs": [
+        "Les intérêts composés s’appliquent à un solde qui inclut les intérêts précédents. Sans versement, A = P × (1 + r/n)^(n × t), avec P capital, r taux nominal annuel décimal, n capitalisations annuelles et t années. Les versements mensuels utilisent le taux mensuel équivalent."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "1 000 au taux nominal de 5 % capitalisé mensuellement pendant dix ans sans versements donne 1 647,01. L’APY est d’environ 5,12 %. Ajouter des fonds augmente le capital et les intérêts."
+      ]
+    },
+    {
+      "heading": "Interpréter le résultat",
+      "paragraphs": [
+        "Comparez taux, fréquence, durée et moment des versements. Consultez soldes annuels ou échéancier détaillé. Le taux est constant ; impôts et frais exclus."
+      ]
+    }
   ]
 }

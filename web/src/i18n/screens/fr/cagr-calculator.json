@@ -14,6 +14,8 @@
     "gain": "Gain",
     "check": "Vérification : le départ avec ce taux",
     "empty": "Saisissez vos nombres.",
-    "note": "Le TCAC est le taux annuel constant qui mènerait de la valeur de départ à la valeur finale. Les rendements réels montent et descendent. Il ne prédit pas l'avenir."
+    "note": "Le TCAC est le taux annuel constant qui mènerait de la valeur de départ à la valeur finale. Les rendements réels montent et descendent. Il ne prédit pas l'avenir.",
+    "forex.currency": "Devise",
+    "deposit.months": "Mois supplémentaires"
   }
 }

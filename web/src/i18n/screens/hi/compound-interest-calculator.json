@@ -24,6 +24,27 @@
     "schedule.label": "साल दर साल",
     "schedule.summary": "साल दर साल बैलेंस",
     "schedule.year": "साल",
-    "schedule.balance": "साल के अंत में बैलेंस"
+    "schedule.balance": "साल के अंत में बैलेंस",
+    "f.365": "रोज़",
+    "forex.weekly": "साप्ताहिक",
+    "forex.currency": "मुद्रा",
+    "forex.rateBasis": "दर का आधार",
+    "deposit.apr": "नाममात्र वार्षिक दर (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "अतिरिक्त महीने",
+    "forex.contribution": "नियमित जमा",
+    "deposit.frequency": "जमा की आवृत्ति",
+    "forex.timing": "जमा करने का समय",
+    "forex.end": "अवधि के अंत में",
+    "forex.beginning": "अवधि की शुरुआत में",
+    "forex.limit": "अनुमान समर्थित शेष सीमा से अधिक है। दर या अवधि घटाएँ।",
+    "apy": "प्रभावी वार्षिक प्रतिफल (APY)",
+    "deposit.assumptions": "दर स्थिर मानी गई है। मासिक शेष समतुल्य मासिक यील्ड पर आधारित है; बैंक का वास्तविक ब्याज और शुल्क अलग हो सकते हैं। चक्रवृद्धि आवृत्ति APR को APY या APY को APR में बदलती है।",
+    "forex.schedule": "अवधिवार अनुमान",
+    "deposit.month": "महीना",
+    "forex.rows": "{total} में से {count} अवधियाँ दिखाई जा रही हैं। पूरा CSV डाउनलोड करें।",
+    "bal": "शेष",
+    "paidIn": "आपकी कुल जमा",
+    "daily.payout": "निकासी"
   }
 }

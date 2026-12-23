@@ -40,5 +40,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C'est un calculateur pour vos propres chiffres. Les rendements passés ne prédisent pas les résultats futurs."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formule et méthode",
+      "paragraphs": [
+        "ROI = (recettes nettes − coût) / coût × 100. Le coût inclut les frais d’achat ; les recettes nettes incluent valeur finale et revenus moins frais de vente. Le taux annualisé est ((recettes nettes/coût)^(1/t) − 1) × 100 si les recettes sont positives ou nulles."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Achat 1 000 avec 10 de frais, vente 1 500 avec 20 de frais et revenu 100 : coût 1 010, recettes nettes 1 580, gain 570 et ROI 56,44 %. Sans frais ni revenus, ROI 50 %."
+      ]
+    },
+    {
+      "heading": "Interpréter le résultat",
+      "paragraphs": [
+        "Comparez des coûts définis de façon cohérente. Les mêmes ROI totaux sur des durées différentes donnent des rendements annualisés différents. Les recettes sont supposées en fin de période ; avec flux intermédiaires, le TRI est utile. Impôts exclus."
+      ]
+    }
   ]
 }

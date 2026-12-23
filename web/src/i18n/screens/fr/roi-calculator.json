@@ -12,6 +12,14 @@
     "result.profit": "Bénéfice net",
     "result.roi": "ROI",
     "result.annual": "Moyenne par an",
-    "empty": "Saisissez le montant investi et la valeur finale."
+    "empty": "Saisissez le montant investi et la valeur finale.",
+    "forex.currency": "Devise",
+    "stock.fee": "Frais d’achat",
+    "stock.saleFee": "Frais de vente estimés",
+    "error.values": "Vérifiez les données saisies.",
+    "roi.income": "Revenus supplémentaires en espèces",
+    "roi.cost": "Coût total de l’investissement",
+    "roi.netValue": "Recettes nettes et revenus",
+    "roi.assumptions": "Le ROI inclut les revenus et frais facultatifs. Le rendement annualisé considère les recettes en fin de période et ne distingue pas les dates des flux."
   }
 }

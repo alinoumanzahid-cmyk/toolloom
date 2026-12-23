@@ -36,5 +36,25 @@
       "q": "Perché una capitalizzazione più frequente aiuta solo un po'?",
       "a": "Passare dalla capitalizzazione annuale a quella mensile aggiunge poco. Il tasso e la durata contano molto di più."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Formula e metodo",
+      "paragraphs": [
+        "L’interesse composto si applica anche agli interessi maturati. Senza versamenti, A = P × (1 + r/n)^(n × t), con P capitale, r tasso nominale decimale annuo, n capitalizzazioni per anno e t anni. Per versamenti mensili si usa il tasso equivalente mensile."
+      ]
+    },
+    {
+      "heading": "Esempio di calcolo",
+      "paragraphs": [
+        "1.000 al 5% nominale annuo con capitalizzazione mensile per dieci anni senza versamenti diventano 1.647,01. APY circa 5,12%. Versamenti aggiuntivi aumentano capitale e interessi."
+      ]
+    },
+    {
+      "heading": "Interpretare il risultato",
+      "paragraphs": [
+        "Confronta tassi, frequenza, durata e momento dei versamenti. Consulta saldi annuali e dettaglio mensile. Tasso costante; imposte e costi esclusi."
+      ]
+    }
   ]
 }

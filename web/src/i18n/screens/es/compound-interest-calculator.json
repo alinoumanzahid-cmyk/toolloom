@@ -24,6 +24,27 @@
     "schedule.label": "Año por año",
     "schedule.summary": "Saldo año por año",
     "schedule.year": "Año",
-    "schedule.balance": "Saldo al final del año"
+    "schedule.balance": "Saldo al final del año",
+    "f.365": "Diario",
+    "forex.weekly": "Semanal",
+    "forex.currency": "Moneda",
+    "forex.rateBasis": "Base de la tasa",
+    "deposit.apr": "Tasa anual nominal (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "Meses adicionales",
+    "forex.contribution": "Depósito periódico",
+    "deposit.frequency": "Frecuencia de depósito",
+    "forex.timing": "Momento del depósito",
+    "forex.end": "Final del período",
+    "forex.beginning": "Inicio del período",
+    "forex.limit": "La proyección supera el saldo máximo admitido. Reduce la tasa o la duración.",
+    "apy": "Rendimiento anual efectivo (APY)",
+    "deposit.assumptions": "La tasa permanece fija. Los saldos mensuales usan la rentabilidad mensual equivalente; los abonos y comisiones bancarias pueden variar. La frecuencia de capitalización convierte APR en APY o viceversa.",
+    "forex.schedule": "Proyección por período",
+    "deposit.month": "Mes",
+    "forex.rows": "Se muestran {count} de {total} períodos. Descarga el CSV completo.",
+    "bal": "Saldo",
+    "paidIn": "Total aportado",
+    "daily.payout": "Retiro"
   }
 }

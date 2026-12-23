@@ -12,6 +12,14 @@
     "result.profit": "Laba bersih",
     "result.roi": "ROI",
     "result.annual": "Rata-rata per tahun",
-    "empty": "Masukkan jumlah investasi dan nilai akhir."
+    "empty": "Masukkan jumlah investasi dan nilai akhir.",
+    "forex.currency": "Mata uang",
+    "stock.fee": "Biaya pembelian",
+    "stock.saleFee": "Perkiraan biaya penjualan",
+    "error.values": "Periksa angka yang dimasukkan.",
+    "roi.income": "Pendapatan tunai tambahan",
+    "roi.cost": "Total biaya investasi",
+    "roi.netValue": "Hasil bersih dan pendapatan",
+    "roi.assumptions": "ROI mencakup pendapatan dan biaya opsional. Imbal hasil tahunan menganggap hasil diterima di akhir periode dan tidak memperhitungkan tanggal arus kas."
   }
 }

@@ -9,7 +9,7 @@ test.describe('roi calculator', () => {
     await page.goto('/roi-calculator');
     await page.getByLabel('Amount invested').fill('1000');
     await page.getByLabel('Final value').fill('1500');
-    await expect(page.getByTestId('roi-profit')).toHaveText('500.00');
+    await expect(page.getByTestId('roi-profit')).toHaveText('$500.00');
     await expect(page.getByTestId('roi-roi')).toHaveText('50%');
     await expect(page.getByTestId('roi-annual')).toHaveCount(0);
     await page.getByLabel(/^Years held/).fill('3');
@@ -69,4 +69,13 @@ test.describe('storage calculator', () => {
     await f.getByLabel(/^Size of one file/).fill('0');
     await expect(f.getByText('must be above zero')).toBeVisible();
   });
+});
+
+test('ROI includes fees and cash income', async ({page}) => {
+  await page.goto('/roi-calculator');
+  await page.getByLabel('Purchase fee').fill('10');
+  await page.getByLabel('Estimated selling fee').fill('20');
+  await page.getByLabel('Additional cash income').fill('100');
+  await expect(page.getByTestId('roi-profit')).toHaveText('$570.00');
+  await expect(page.getByTestId('roi-roi')).toHaveText('56.44%');
 });

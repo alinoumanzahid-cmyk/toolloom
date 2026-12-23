@@ -23,9 +23,10 @@ Compare each group's functions before implementation and keep published tools us
 | Daily compound interest | Flexible rate basis and time horizon, reinvestment fraction, weekday and calendar-day treatment, cash flows, schedule | Completed |
 | APY and money market | APR/APY comparison, compounding frequency, flexible duration and deposit timing, contribution and interest breakdown | Completed |
 | SIP | Step-up contributions, optional inflation, contribution timing, richer projections | Completed |
-| Savings and investment | Savings, goal, time-to-save, withdrawal, future value, investment: currency, APR/APY, contribution timing, partial years, projection charts and CSV; precise goal and withdrawal handling | Implemented, pending release |
+| Savings and investment | Savings, goal, time-to-save, withdrawal, future value, investment: currency, APR/APY, contribution timing, partial years, projection charts and CSV; precise goal and withdrawal handling | Completed |
 | Stock average | Cost basis and fees, break-even and gain/loss measures, purchase breakdown and documentation | Completed |
-| CAGR and ROI | Useful comparisons, assumptions and documentation | Pending |
+| CAGR and ROI | Partial-year duration, fees and additional income, comparison and educational content | Implemented, pending release |
+| Compound interest | APR/APY, flexible compounding, deposits and timing, annual and monthly balance schedules | Implemented, pending release |
 | Loans, mortgages and debt | Payment and amortization detail, fees, optional extra payments and realistic limits where applicable | Pending |
 | Business, tax and other finance tools | Clear inputs and region-dependent assumptions, auditable results, relevant breakdowns | Pending |
 | New finance calculators | Apply the release criteria during development | Ongoing |

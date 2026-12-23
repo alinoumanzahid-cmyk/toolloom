@@ -24,6 +24,27 @@
     "schedule.label": "Anno per anno",
     "schedule.summary": "Saldo anno per anno",
     "schedule.year": "Anno",
-    "schedule.balance": "Saldo a fine anno"
+    "schedule.balance": "Saldo a fine anno",
+    "f.365": "Ogni giorno",
+    "forex.weekly": "Settimanale",
+    "forex.currency": "Valuta",
+    "forex.rateBasis": "Base del tasso",
+    "deposit.apr": "Tasso annuo nominale (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "Mesi aggiuntivi",
+    "forex.contribution": "Versamento ricorrente",
+    "deposit.frequency": "Frequenza dei versamenti",
+    "forex.timing": "Momento del versamento",
+    "forex.end": "Fine del periodo",
+    "forex.beginning": "Inizio del periodo",
+    "forex.limit": "La proiezione supera il saldo massimo supportato. Riduci il tasso o la durata.",
+    "apy": "Rendimento annuo effettivo (APY)",
+    "deposit.assumptions": "Il tasso rimane costante. I saldi mensili utilizzano il rendimento mensile equivalente; accrediti e commissioni bancarie possono variare. La frequenza di capitalizzazione converte APR in APY o viceversa.",
+    "forex.schedule": "Proiezione per periodo",
+    "deposit.month": "Mese",
+    "forex.rows": "Visualizzati {count} di {total} periodi. Scarica il CSV completo.",
+    "bal": "Saldo",
+    "paidIn": "Totale versato",
+    "daily.payout": "Prelievo"
   }
 }

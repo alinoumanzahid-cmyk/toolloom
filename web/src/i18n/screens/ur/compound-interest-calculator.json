@@ -24,6 +24,27 @@
     "schedule.label": "سال بہ سال",
     "schedule.summary": "سال بہ سال بیلنس",
     "schedule.year": "سال",
-    "schedule.balance": "سال کے آخر میں بیلنس"
+    "schedule.balance": "سال کے آخر میں بیلنس",
+    "f.365": "روزانہ",
+    "forex.weekly": "ہفتہ وار",
+    "forex.currency": "کرنسی",
+    "forex.rateBasis": "شرح کی بنیاد",
+    "deposit.apr": "نامیاتی سالانہ شرح (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "اضافی مہینے",
+    "forex.contribution": "باقاعدہ جمع رقم",
+    "deposit.frequency": "رقم جمع کرنے کی تعدد",
+    "forex.timing": "رقم جمع کرنے کا وقت",
+    "forex.end": "مدت کے اختتام پر",
+    "forex.beginning": "مدت کے آغاز پر",
+    "forex.limit": "تخمینہ قابل قبول بیلنس کی حد سے زیادہ ہے۔ شرح یا مدت کم کریں۔",
+    "apy": "مؤثر سالانہ منافع (APY)",
+    "deposit.assumptions": "شرح مستقل فرض کی گئی ہے۔ ماہانہ بیلنس مساوی ماہانہ منافع پر مبنی ہے؛ بینک کی اصل سود کی ادائیگی اور فیس مختلف ہو سکتی ہیں۔ مرکب تعدد سے APR کو APY یا اس کے برعکس تبدیل کیا جاتا ہے۔",
+    "forex.schedule": "مدت وار تخمینہ",
+    "deposit.month": "مہینہ",
+    "forex.rows": "{total} میں سے {count} مدتیں دکھائی جا رہی ہیں۔ مکمل CSV ڈاؤن لوڈ کریں۔",
+    "bal": "بیلنس",
+    "paidIn": "آپ کی کل جمع رقم",
+    "daily.payout": "نکالی گئی رقم"
   }
 }

@@ -14,6 +14,8 @@
     "gain": "Kazanç",
     "check": "Kontrol: başlangıç değerinin bu oranla büyümesi",
     "empty": "Sayılarınızı girin.",
-    "note": "CAGR, başlangıç değerinden bitiş değerine ulaşmanızı sağlayacak sabit yıllık orandır. Gerçek getiriler inip çıkar. Geleceği tahmin etmez."
+    "note": "CAGR, başlangıç değerinden bitiş değerine ulaşmanızı sağlayacak sabit yıllık orandır. Gerçek getiriler inip çıkar. Geleceği tahmin etmez.",
+    "forex.currency": "Para birimi",
+    "deposit.months": "Ek aylar"
   }
 }

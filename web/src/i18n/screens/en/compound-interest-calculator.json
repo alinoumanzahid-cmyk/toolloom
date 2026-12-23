@@ -24,6 +24,27 @@
     "schedule.label": "Year by year",
     "schedule.summary": "Year-by-year balance",
     "schedule.year": "Year",
-    "schedule.balance": "Balance at end of year"
+    "schedule.balance": "Balance at end of year",
+    "f.365": "Daily",
+    "forex.weekly": "Weekly",
+    "forex.currency": "Currency",
+    "forex.rateBasis": "Rate basis",
+    "deposit.apr": "Nominal annual rate (APR %)",
+    "mmaApy": "APY (%)",
+    "deposit.months": "Additional months",
+    "forex.contribution": "Recurring deposit",
+    "deposit.frequency": "Deposit frequency",
+    "forex.timing": "Deposit timing",
+    "forex.end": "End of period",
+    "forex.beginning": "Beginning of period",
+    "forex.limit": "The projection exceeds the supported balance limit. Reduce the rate or duration.",
+    "apy": "Annual percentage yield (APY)",
+    "deposit.assumptions": "The rate stays constant. Monthly balances use the equivalent monthly yield; actual bank crediting and fees may differ. Changing the compounding frequency converts APR to APY or APY to APR.",
+    "forex.schedule": "Period-by-period projection",
+    "deposit.month": "Month",
+    "forex.rows": "Showing {count} of {total} periods. Download the CSV for all periods.",
+    "bal": "Balance",
+    "paidIn": "Total you put in",
+    "daily.payout": "Payout"
   }
 }

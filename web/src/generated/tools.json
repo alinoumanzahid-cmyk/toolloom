@@ -1117,7 +1117,7 @@
     "name": "CAGR Calculator",
     "category": "calculators",
     "title": "CAGR Calculator - Compound Annual Growth Rate",
-    "description": "Calculate the compound annual growth rate of an investment from its starting value, ending value and number of years. Free, with no sign-up.",
+    "description": "Calculate CAGR and total growth over whole or partial years, compare beginning and ending investment values, and see the gain.",
     "summary": "Find the steady yearly growth rate that takes an investment from its start value to its end value.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
     "status": "published",
@@ -1164,6 +1164,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "The compound annual growth rate formula",
+        "paragraphs": [
+          "Compound annual growth rate (CAGR) expresses the constant annual rate that would move a starting value P to an ending value A over t years. CAGR = ((A/P)^(1/t) − 1) × 100. A starting value must be positive; an ending value of zero corresponds to a 100% annual loss. Partial years can be entered to measure shorter periods."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "An investment that rises from 10,000 to 15,000 in three years has total growth of 50%. CAGR is (1.5^(1/3) − 1) × 100 = about 14.47% annually. Compounding the starting value at that rate for three years reproduces the ending value, without implying that every year actually earned the same rate."
+        ]
+      },
+      {
+        "heading": "How to interpret the result",
+        "paragraphs": [
+          "CAGR is useful for comparing growth over periods of different lengths when there are no intermediate deposits or withdrawals. It smooths volatility and cannot show the timing of gains or losses. When there are meaningful cash flows, a cash-flow-sensitive measure such as IRR may better describe investment performance."
+        ]
+      }
     ]
   },
   {
@@ -1507,7 +1527,7 @@
     "name": "Compound Interest Calculator",
     "category": "calculators",
     "title": "Compound Interest Calculator with Monthly Deposits",
-    "description": "See how savings or investments grow with compound interest. Add a starting amount, a rate, a term and monthly deposits and get a year-by-year table.",
+    "description": "Calculate compound interest with APY or nominal rates, flexible contribution timing, currencies and a detailed balance projection.",
     "summary": "Enter a starting amount, interest rate and number of years, with optional monthly deposits, to see your final balance and how much is interest.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
     "status": "published",
@@ -1557,6 +1577,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Compound interest formula and compounding frequency",
+        "paragraphs": [
+          "Compound interest applies an interest rate to a balance that already includes previous earnings. Without deposits, A = P × (1 + r/n)^(n × t), where P is principal, r the nominal annual rate as a decimal, n the compounding frequency per year and t the term in years. For regular monthly cash flows this calculator converts the annual effective yield into an equivalent monthly rate."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "With a starting balance of 1,000, a 5% nominal annual rate compounded monthly and no further deposits, ten years yields 1,647.01. At monthly compounding, APY is approximately 5.12%, so the nominal annual rate and actual effective annual yield differ. Adding 100 each month increases both the contributed capital and the interest it can earn."
+        ]
+      },
+      {
+        "heading": "How to interpret the result",
+        "paragraphs": [
+          "Compare the same starting amount under different rates, compounding intervals, terms and contribution timing. Review annual balances or expand the detailed projection for monthly contributions. The calculation assumes a fixed rate and excludes taxes and account fees; actual interest crediting may differ."
+        ]
+      }
     ]
   },
   {
@@ -7326,7 +7366,7 @@
     "name": "ROI Calculator",
     "category": "calculators",
     "title": "ROI Calculator - Return on Investment and Annual Rate",
-    "description": "Work out your return on investment as a percent, your net profit and the average yearly return from what you put in and what you got back. Free and private.",
+    "description": "Calculate investment ROI and annualized return with optional acquisition fees, selling costs, extra income and multiple currencies.",
     "summary": "Enter what you invested and what it is worth now to see profit, return on investment and, if you add the years, the average yearly return.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
     "status": "published",
@@ -7380,6 +7420,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to calculate net return on investment",
+        "paragraphs": [
+          "Return on investment (ROI) compares net profit with the cost of an investment. Calculate cost as the amount invested plus purchase fees, and net proceeds as final value plus additional cash income minus the selling fee. ROI = (net proceeds − cost) / cost × 100. For a holding period t, annualized ROI is ((net proceeds / cost)^(1/t) − 1) × 100 when proceeds are nonnegative."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Suppose the investment costs 1,000 with a 10 purchase fee, is sold for 1,500 with a 20 selling fee and produces 100 of cash income. Cost is 1,010 and net proceeds are 1,580. Net profit is 570 and ROI is about 56.44%. Without any fees or income, the same purchase and sale would report 50% ROI."
+        ]
+      },
+      {
+        "heading": "How to interpret the result",
+        "paragraphs": [
+          "Use consistent cost and income definitions across investments. A longer holding period can produce the same total ROI but a lower annualized return. Annualization treats all net proceeds as received at the end, so investments with substantial intermediate cash flows may require an IRR calculation. Taxes and other unentered costs are excluded."
+        ]
+      }
     ]
   },
   {
