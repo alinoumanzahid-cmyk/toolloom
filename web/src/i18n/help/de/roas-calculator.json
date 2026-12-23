@@ -36,5 +36,19 @@
       "q": "Welche Marge soll ich eingeben?",
       "a": "Ihre Gewinnmarge vor Werbekosten: Umsatz minus Produkt-, Versand- und Gebührenkosten, als Prozentsatz des Umsatzes."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "ROAS teilt Werbeumsatz durch Ausgaben; ACOS ist umgekehrt. Gewinn = Umsatz × Marge vor Werbung − Ausgaben. Break-even-ROAS ist Kehrwert der Marge; CPA teilt Ausgaben durch Bestellungen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Werbeausgaben: 500; Umsatz aus der Werbung: 2,000; ROAS = 4x; ACOS = 25%; Gewinnmarge vor Werbung (%): 40%; Gewinn nach Werbeausgaben = 2,000 × 0.4 − 500 = 300; Anzahl Bestellungen: 25; Kosten pro Bestellung = 20."
+      ]
+    }
   ]
 }

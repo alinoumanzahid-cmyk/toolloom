@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "손익분기 ROAS",
     "row.breakEvenCpa": "손익분기 주문당 비용",
     "row.targetRoas": "수익률 {pct}%에 필요한 ROAS",
-    "row.targetCpa": "해당 수익을 위한 최대 주문당 비용"
+    "row.targetCpa": "해당 수익을 위한 최대 주문당 비용",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

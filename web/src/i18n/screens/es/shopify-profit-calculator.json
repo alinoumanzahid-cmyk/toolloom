@@ -27,6 +27,9 @@
     "row.plan": "Costo del plan por pedido",
     "row.profit": "Ganancia por pedido",
     "row.margin": "Margen de ganancia",
-    "row.monthly": "Ganancia al mes"
+    "row.monthly": "Ganancia al mes",
+    "merchant.totalCost": "Costes totales",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

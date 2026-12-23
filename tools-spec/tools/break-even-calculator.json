@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Break-even formula and sales target",
+      "paragraphs": [
+        "Contribution is selling price minus variable cost. The break-even or target units equal fixed costs plus target profit divided by contribution, rounded up to a whole unit. Use costs and sales volumes for the same period. A non-positive contribution cannot cover positive fixed costs."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Fixed costs (rent, software, salaries): 5,000; Selling price per unit: 50; Variable cost per unit: 30; Contribution per unit = 20; Break-even units = 5,000/20 = 250; Profit you want: 2,000; Units to reach your profit goal = 7,000/20 = 350."
+      ]
+    }
   ]
 }

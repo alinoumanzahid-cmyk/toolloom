@@ -36,5 +36,19 @@
       "q": "Werden meine Daten hochgeladen?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Gewinn vor Werbung ist Umsatz minus Bestellkosten. Break-even-ROAS = Umsatz/Deckungsbeitrag, maximaler CPA = Deckungsbeitrag. Zielgewinn reduziert zulässige Werbekosten."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Verkaufspreis (was der Kunde zahlt): 50; Produktkosten: 20; Versand und Verpackung, die Sie bezahlen: 5; Gewinn pro Bestellung vor Werbung = 50 − 20 − 5 = 25; ROAS an der Gewinnschwelle = 50/25 = 2x; Kosten pro Bestellung an der Gewinnschwelle = 25."
+      ]
+    }
   ]
 }

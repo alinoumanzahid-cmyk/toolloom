@@ -19,6 +19,10 @@
     "row.units": "وحدات التعادل",
     "row.revenue": "المبيعات المطلوبة",
     "row.contribution": "هامش المساهمة للوحدة",
-    "row.contributionPct": "نسبة هامش المساهمة"
+    "row.contributionPct": "نسبة هامش المساهمة",
+    "merchant.expectedUnits": "الوحدات المتوقع بيعها",
+    "merchant.expectedProfit": "الربح عند هذا الحجم",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

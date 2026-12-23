@@ -19,6 +19,10 @@
     "row.units": "Единиц для безубыточности",
     "row.revenue": "Нужная выручка",
     "row.contribution": "Маржинальный доход с единицы",
-    "row.contributionPct": "Маржинальность"
+    "row.contributionPct": "Маржинальность",
+    "merchant.expectedUnits": "Ожидаемое число продаж",
+    "merchant.expectedProfit": "Прибыль при таком объёме",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

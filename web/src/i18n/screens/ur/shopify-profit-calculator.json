@@ -27,6 +27,9 @@
     "row.plan": "فی آرڈر پلان کی لاگت",
     "row.profit": "فی آرڈر منافع",
     "row.margin": "منافع کا مارجن",
-    "row.monthly": "ماہانہ منافع"
+    "row.monthly": "ماہانہ منافع",
+    "merchant.totalCost": "کل اخراجات",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

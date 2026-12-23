@@ -41,6 +41,11 @@
     "row.charge": "Costo di spedizione",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (volumetrico)",
-    "chargeable.actual": "{value} {unit} (reale)"
+    "chargeable.actual": "{value} {unit} (reale)",
+    "merchant.quantity": "Numero di colli",
+    "merchant.quantityError": "Inserisci un intero da 1 a 1.000.000.",
+    "merchant.shipmentTotal": "Costo totale spedizione",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "ब्रेक-ईवन ROAS",
     "profit": "विज्ञापन खर्च के बाद मुनाफ़ा",
-    "empty": "अपना विज्ञापन खर्च और आमदनी डालें।"
+    "empty": "अपना विज्ञापन खर्च और आमदनी डालें।",
+    "merchant.orders": "ऑर्डर की संख्या",
+    "merchant.cpa": "प्रति ऑर्डर लागत",
+    "merchant.quantityError": "1 से 1,000,000 तक पूर्णांक दर्ज करें।",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

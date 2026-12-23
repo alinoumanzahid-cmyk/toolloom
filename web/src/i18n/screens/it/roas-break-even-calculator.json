@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "ROAS di pareggio",
     "row.breakEvenCpa": "Costo per ordine di pareggio",
     "row.targetRoas": "ROAS necessario per un profitto del {pct}%",
-    "row.targetCpa": "Costo per ordine massimo per quel profitto"
+    "row.targetCpa": "Costo per ordine massimo per quel profitto",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

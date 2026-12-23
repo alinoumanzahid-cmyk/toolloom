@@ -22,6 +22,9 @@
     "row.profit": "Birim başına kâr",
     "row.margin": "Kâr marjı",
     "row.roi": "Ürün maliyetine göre ROI",
-    "row.breakEven": "Başabaş fiyatı"
+    "row.breakEven": "Başabaş fiyatı",
+    "merchant.totalCost": "Toplam maliyetler",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

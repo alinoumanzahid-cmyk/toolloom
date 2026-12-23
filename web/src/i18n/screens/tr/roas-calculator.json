@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "Başabaş ROAS",
     "profit": "Reklam harcamasından sonra kâr",
-    "empty": "Reklam harcamanızı ve gelirinizi girin."
+    "empty": "Reklam harcamanızı ve gelirinizi girin.",
+    "merchant.orders": "Sipariş sayısı",
+    "merchant.cpa": "Sipariş başına maliyet",
+    "merchant.quantityError": "1 ile 1.000.000 arasında tam sayı girin.",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

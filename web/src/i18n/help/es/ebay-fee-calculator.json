@@ -36,5 +36,19 @@
       "q": "¿Se suben mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "La comisión sobre venta usa el total del comprador con envío e impuesto, con otra tasa sobre el umbral. El anuncio se calcula sobre el precio. Resta comisiones, producto y envío de tus ingresos; compara con la factura."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio del artículo: 40; Envío que cobras al comprador: 5; Impuesto sobre la venta del comprador (%): 0%; Tarifa de valor final (%): 13.6%; Tarifa de valor final = 45 × 13.6% = 6.12; Tarifa por pedido: 0.40; Lo que te costó el artículo: 15; Envío que pagas: 5; Tu ganancia = 45 − 6.12 − 0.40 − 15 − 5 = 18.48."
+      ]
+    }
   ]
 }

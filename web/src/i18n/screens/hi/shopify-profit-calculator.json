@@ -27,6 +27,9 @@
     "row.plan": "प्रति ऑर्डर प्लान खर्च",
     "row.profit": "प्रति ऑर्डर मुनाफ़ा",
     "row.margin": "मुनाफ़ा मार्जिन",
-    "row.monthly": "प्रति माह मुनाफ़ा"
+    "row.monthly": "प्रति माह मुनाफ़ा",
+    "merchant.totalCost": "कुल लागत",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

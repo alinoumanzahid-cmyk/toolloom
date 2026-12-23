@@ -27,6 +27,9 @@
     "row.ads": "Biaya iklan",
     "row.fees": "Total biaya eBay",
     "row.profit": "Laba Anda",
-    "row.margin": "Margin laba"
+    "row.margin": "Margin laba",
+    "merchant.totalCost": "Total biaya",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

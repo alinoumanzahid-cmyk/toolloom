@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "Break-even ROAS",
     "profit": "Profit after ad spend",
-    "empty": "Enter your ad spend and revenue."
+    "empty": "Enter your ad spend and revenue.",
+    "merchant.orders": "Number of orders",
+    "merchant.cpa": "Cost per order",
+    "merchant.quantityError": "Enter a whole number from 1 to 1,000,000.",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

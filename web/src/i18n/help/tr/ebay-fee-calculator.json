@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Satış komisyonu kargo ve vergi dahil alıcı toplamına uygulanır; eşik üstü oran ayrıdır. Reklam ürün fiyatına dayanır. Ücretleri, ürünü ve kargoyu gelirden çıkarın; faturayı kontrol edin."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Ürün fiyatı: 40; Alıcıdan aldığınız kargo ücreti: 5; Alıcının satış vergisi (%): 0%; Nihai değer ücreti (%): 13.6%; Nihai değer ücreti = 45 × 13.6% = 6.12; Sipariş başına ücret: 0.40; Ürünün size maliyeti: 15; Ödediğiniz kargo ücreti: 5; Kârınız = 45 − 6.12 − 0.40 − 15 − 5 = 18.48."
+      ]
+    }
   ]
 }

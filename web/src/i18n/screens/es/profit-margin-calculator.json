@@ -16,6 +16,11 @@
     "hint.costTarget": "Introduce el costo y un objetivo.",
     "targetBasedOn": "Objetivo basado en",
     "targetMargin": "Margen objetivo (%)",
-    "targetMarkup": "Margen sobre costo objetivo (%)"
+    "targetMarkup": "Margen sobre costo objetivo (%)",
+    "merchant.quantity": "Cantidad vendida",
+    "merchant.quantityError": "Introduce un entero de 1 a 1.000.000.",
+    "merchant.expectedProfit": "Beneficio a este volumen",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

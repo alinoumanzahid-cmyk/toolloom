@@ -27,6 +27,9 @@
     "row.plan": "Biaya paket per pesanan",
     "row.profit": "Laba per pesanan",
     "row.margin": "Margin laba",
-    "row.monthly": "Laba per bulan"
+    "row.monthly": "Laba per bulan",
+    "merchant.totalCost": "Total biaya",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

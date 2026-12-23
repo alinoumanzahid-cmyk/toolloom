@@ -27,6 +27,9 @@
     "row.offsite": "رسوم Offsite Ads",
     "row.fees": "إجمالي رسوم Etsy",
     "row.profit": "ربحك",
-    "row.margin": "هامش الربح"
+    "row.margin": "هامش الربح",
+    "merchant.totalCost": "إجمالي التكاليف",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

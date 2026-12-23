@@ -16,6 +16,11 @@
     "hint.costTarget": "लागत और लक्ष्य डालें।",
     "targetBasedOn": "लक्ष्य किस पर आधारित",
     "targetMargin": "लक्ष्य मार्जिन (%)",
-    "targetMarkup": "लक्ष्य मार्कअप (%)"
+    "targetMarkup": "लक्ष्य मार्कअप (%)",
+    "merchant.quantity": "बेची गई मात्रा",
+    "merchant.quantityError": "1 से 1,000,000 तक पूर्णांक दर्ज करें।",
+    "merchant.expectedProfit": "इस मात्रा पर लाभ",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

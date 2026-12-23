@@ -19,6 +19,10 @@
     "row.units": "손익분기 수량",
     "row.revenue": "필요한 매출",
     "row.contribution": "개당 공헌이익",
-    "row.contributionPct": "공헌이익률"
+    "row.contributionPct": "공헌이익률",
+    "merchant.expectedUnits": "예상 판매 수량",
+    "merchant.expectedProfit": "이 판매량의 이익",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

@@ -27,6 +27,9 @@
     "row.plan": "Plan cost per order",
     "row.profit": "Profit per order",
     "row.margin": "Profit margin",
-    "row.monthly": "Profit per month"
+    "row.monthly": "Profit per month",
+    "merchant.totalCost": "Total costs",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

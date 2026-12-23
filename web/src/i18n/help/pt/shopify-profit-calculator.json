@@ -1,40 +1,54 @@
 {
- "howTo": [
-  "Digite o preço do produto, o desconto e o frete que você cobra e paga.",
-  "Digite o custo do produto, a embalagem e o custo de anúncios por pedido.",
-  "Confira a taxa do cartão e o preço do plano, e digite seus pedidos por mês.",
-  "Veja o lucro por pedido, a margem e o lucro por mês."
- ],
- "benefits": [
-  "Inclui taxas de cartão, custo do plano e anúncios.",
-  "Lida com descontos e com o frete cobrado.",
-  "Lucro por mês, além do lucro por pedido.",
-  "Privado: nada é enviado."
- ],
- "examples": [
-  "Um produto de 49,00 com 20% de desconto: veja o que sobra.",
-  "Confira se um plano maior compensa no seu volume de pedidos."
- ],
- "faq": [
-  {
-   "q": "Que taxa de cartão devo usar?",
-   "a": "A taxa do seu plano e do seu país, mostrada nas configurações da Shopify e na página de preços da Shopify. 2,9% + 0,30 é apenas um exemplo dos EUA."
-  },
-  {
-   "q": "As taxas estão atualizadas?",
-   "a": "Os valores iniciais foram conferidos nas páginas do próprio marketplace em dezembro de 2026, para vendedores dos EUA. As taxas mudam e variam por país, categoria e conta, então confira suas taxas atuais e edite os campos. Todas as taxas podem ser alteradas."
-  },
-  {
-   "q": "Por que o custo do plano é dividido entre os pedidos?",
-   "a": "O preço mensal do plano é um custo fixo, então a calculadora o divide pelos seus pedidos por mês para mostrar o efeito em cada pedido."
-  },
-  {
-   "q": "O que é a taxa de terceiros?",
-   "a": "Uma porcentagem extra que a Shopify pode cobrar quando você usa outro provedor de pagamento. Deixe em 0 se usa só o Shopify Payments."
-  },
-  {
-   "q": "Meus dados são enviados para algum servidor?",
-   "a": "Não. Tudo é calculado no seu navegador."
-  }
- ]
+  "howTo": [
+    "Digite o preço do produto, o desconto e o frete que você cobra e paga.",
+    "Digite o custo do produto, a embalagem e o custo de anúncios por pedido.",
+    "Confira a taxa do cartão e o preço do plano, e digite seus pedidos por mês.",
+    "Veja o lucro por pedido, a margem e o lucro por mês."
+  ],
+  "benefits": [
+    "Inclui taxas de cartão, custo do plano e anúncios.",
+    "Lida com descontos e com o frete cobrado.",
+    "Lucro por mês, além do lucro por pedido.",
+    "Privado: nada é enviado."
+  ],
+  "examples": [
+    "Um produto de 49,00 com 20% de desconto: veja o que sobra.",
+    "Confira se um plano maior compensa no seu volume de pedidos."
+  ],
+  "faq": [
+    {
+      "q": "Que taxa de cartão devo usar?",
+      "a": "A taxa do seu plano e do seu país, mostrada nas configurações da Shopify e na página de preços da Shopify. 2,9% + 0,30 é apenas um exemplo dos EUA."
+    },
+    {
+      "q": "As taxas estão atualizadas?",
+      "a": "Os valores iniciais foram conferidos nas páginas do próprio marketplace em dezembro de 2026, para vendedores dos EUA. As taxas mudam e variam por país, categoria e conta, então confira suas taxas atuais e edite os campos. Todas as taxas podem ser alteradas."
+    },
+    {
+      "q": "Por que o custo do plano é dividido entre os pedidos?",
+      "a": "O preço mensal do plano é um custo fixo, então a calculadora o divide pelos seus pedidos por mês para mostrar o efeito em cada pedido."
+    },
+    {
+      "q": "O que é a taxa de terceiros?",
+      "a": "Uma porcentagem extra que a Shopify pode cobrar quando você usa outro provedor de pagamento. Deixe em 0 se usa só o Shopify Payments."
+    },
+    {
+      "q": "Meus dados são enviados para algum servidor?",
+      "a": "Não. Tudo é calculado no seu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Receita = preço com desconto mais frete. Subtraia produto, frete, embalagem, anúncios e taxas; distribua assinatura pelos pedidos. Sem pedidos, a assinatura continua sendo custo mensal."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Preço do produto: 50; Desconto (%): 10%; Frete que você cobra: 5; O cliente paga = 50 × 0.9 + 5 = 50; Preço mensal do plano: 39; Pedidos por mês: 100; Custo do plano por pedido = 39/100 = 0.39."
+      ]
+    }
+  ]
 }

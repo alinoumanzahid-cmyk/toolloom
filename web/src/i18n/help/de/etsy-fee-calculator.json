@@ -36,5 +36,19 @@
       "q": "Werden meine Daten hochgeladen?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Der Umsatz enthält Artikelpreis und berechneten Versand. Transaktions-, Zahlungs-, Einstell- und gedeckelte externe Werbegebühren addieren. Alle Kosten abziehen. Nutzen Sie Ihre Shopgebühren."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Artikelpreis: 25; Transaktionsgebühr (%): 6.5%; Zahlungsabwicklung (%): 3%; Feste Gebühr der Zahlungsabwicklung: 0.25; Einstellgebühr: 0.20; Etsy-Gebühren gesamt = 1.63 + 1.00 + 0.20 = 2.83; Kosten des Artikels (Material, Herstellung): 7; Versand, den Sie bezahlen: 4.50; Ihr Gewinn = 25 − 2.83 − 7 − 4.50 = 10.67."
+      ]
+    }
   ]
 }

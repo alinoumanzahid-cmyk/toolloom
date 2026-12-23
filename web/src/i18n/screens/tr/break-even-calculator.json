@@ -19,6 +19,10 @@
     "row.units": "Başabaş birim sayısı",
     "row.revenue": "Gereken satış",
     "row.contribution": "Birim başına katkı",
-    "row.contributionPct": "Katkı marjı"
+    "row.contributionPct": "Katkı marjı",
+    "merchant.expectedUnits": "Beklenen satış adedi",
+    "merchant.expectedProfit": "Bu hacimde kâr",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

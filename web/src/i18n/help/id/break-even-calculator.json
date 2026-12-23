@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Kontribusi = harga − biaya variabel. Unit = (biaya tetap + laba target)/kontribusi, dibulatkan ke atas. Gunakan periode yang sama."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Biaya tetap (sewa, software, gaji): 5,000; Harga jual per unit: 50; Biaya variabel per unit: 30; Kontribusi per unit = 20; Unit titik impas = 5,000/20 = 250; Laba yang diinginkan: 2,000; Unit untuk mencapai target laba = 7,000/20 = 350."
+      ]
+    }
   ]
 }

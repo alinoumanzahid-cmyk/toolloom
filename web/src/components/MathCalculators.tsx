@@ -91,7 +91,9 @@ export function MarkupCalculator() {
   const [mode, setMode] = useState<'markup' | 'price' | 'margin'>('markup');
   const [x, setX] = useState('50');
   const [y, setY] = useState('40');
-  const { s } = useScreen();
+  const { s, locale } = useScreen();
+  const [currency,setCurrency] = useState('');
+  const money = (value:number)=>currency?formatAccountMoney(value,locale,currency):formatMoney(value);
   const labels = { markup: [s('cost'), s('markupPct')], price: [s('cost'), s('sellingPrice')], margin: [s('sellingPrice'), s('marginWant')] }[mode];
   const errs: Record<string, string> = {
     'The margin must be under 100%.': s('error.marginUnder'),
@@ -111,14 +113,14 @@ export function MarkupCalculator() {
             <button key={m} role="tab" aria-selected={mode === m} className={`tab${mode === m ? ' tab-active' : ''}`} onClick={() => setMode(m)}>{label}</button>
           ))}
         </div>
-        <div className="controls"><Field label={labels[0]} value={x} onChange={setX} /><Field label={labels[1]} value={y} onChange={setY} /></div>
+        <div className="controls"><label className="field"><span>{s('forex.currency')}</span><select value={currency} onChange={event=>setCurrency(event.target.value)}><option value="">{s('loan.currencyDefault')}</option>{ACCOUNT_CURRENCIES.map(code=><option key={code}>{code}</option>)}</select></label><Field label={labels[0]} value={x} onChange={setX} /><Field label={labels[1]} value={y} onChange={setY} /></div>
       </Card>
       <Card title={s('result.title')}>
         {error && a !== null && b !== null ? <p className="error" role="status">{error}</p> : r ? (
           <dl className="result-list" role="status" aria-live="polite">
-            <div><dt>{s('sellingPrice')}</dt><dd data-testid="mk-price"><strong>{formatMoney(r.price)}</strong></dd></div>
-            <div><dt>{s('cost')}</dt><dd data-testid="mk-cost">{formatMoney(r.cost)}</dd></div>
-            <div><dt>{s('profit')}</dt><dd data-testid="mk-profit">{formatMoney(r.profit)}</dd></div>
+            <div><dt>{s('sellingPrice')}</dt><dd data-testid="mk-price"><strong>{money(r.price)}</strong></dd></div>
+            <div><dt>{s('cost')}</dt><dd data-testid="mk-cost">{money(r.cost)}</dd></div>
+            <div><dt>{s('profit')}</dt><dd data-testid="mk-profit">{money(r.profit)}</dd></div>
             <div><dt>{s('markupDef')}</dt><dd data-testid="mk-markup">{fmt(r.markup, 2)}%</dd></div>
             <div><dt>{s('marginDef')}</dt><dd data-testid="mk-margin">{fmt(r.margin, 2)}%</dd></div>
           </dl>

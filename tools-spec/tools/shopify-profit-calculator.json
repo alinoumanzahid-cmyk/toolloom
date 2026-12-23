@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to calculate Shopify profit per order",
+      "paragraphs": [
+        "Revenue equals discounted price plus shipping charged. Subtract product, shipping, packaging, advertising, processing and gateway fees, then allocate the monthly subscription across expected orders. At zero monthly orders the subscription remains a monthly cost. Compare profit per order and per month."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Product price: 50; Discount (%): 10%; Shipping you charge: 5; Customer pays = 50 × 0.9 + 5 = 50; Monthly plan price: 39; Orders per month: 100; Plan cost per order = 39/100 = 0.39."
+      ]
+    }
   ]
 }

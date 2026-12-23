@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées quelque part ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "La commission utilise le total acheteur avec port et taxe, avec un taux distinct au-delà du seuil. La publicité utilise le prix. Déduisez frais, produit et port du revenu; comparez à la facture."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix de l'article: 40; Livraison facturée à l'acheteur: 5; Taxe de vente de l'acheteur (%): 0%; Frais sur la valeur finale (%): 13.6%; Frais sur la valeur finale = 45 × 13.6% = 6.12; Frais par commande: 0.40; Ce que l'article vous a coûté: 15; Livraison que vous payez: 5; Votre bénéfice = 45 − 6.12 − 0.40 − 15 − 5 = 18.48."
+      ]
+    }
   ]
 }

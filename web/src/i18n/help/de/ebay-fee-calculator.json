@@ -36,5 +36,19 @@
       "q": "Werden meine Daten hochgeladen?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Die Verkaufsprovision nutzt den Käufergesamtbetrag inklusive Versand und Steuer, mit gesondertem Satz oberhalb der Grenze. Werbung basiert auf Artikelpreis. Gebühren, Produkt und Versand vom Umsatz abziehen; Rechnung vergleichen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Artikelpreis: 40; Versand, den Sie dem Käufer berechnen: 5; Umsatzsteuer des Käufers (%): 0%; Verkaufsprovision (%): 13.6%; Verkaufsprovision = 45 × 13.6% = 6.12; Gebühr pro Bestellung: 0.40; Was Sie der Artikel gekostet hat: 15; Versand, den Sie bezahlen: 5; Ihr Gewinn = 45 − 6.12 − 0.40 − 15 − 5 = 18.48."
+      ]
+    }
   ]
 }

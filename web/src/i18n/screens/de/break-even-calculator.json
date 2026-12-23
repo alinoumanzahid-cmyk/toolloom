@@ -19,6 +19,10 @@
     "row.units": "Stückzahl an der Gewinnschwelle",
     "row.revenue": "Nötiger Umsatz",
     "row.contribution": "Deckungsbeitrag pro Stück",
-    "row.contributionPct": "Deckungsbeitragsmarge"
+    "row.contributionPct": "Deckungsbeitragsmarge",
+    "merchant.expectedUnits": "Erwartete Absatzmenge",
+    "merchant.expectedProfit": "Gewinn bei dieser Menge",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

@@ -41,6 +41,11 @@
     "row.charge": "送料",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit}（容積）",
-    "chargeable.actual": "{value} {unit}（実重量）"
+    "chargeable.actual": "{value} {unit}（実重量）",
+    "merchant.quantity": "荷物の個数",
+    "merchant.quantityError": "1〜1,000,000の整数を入力してください。",
+    "merchant.shipmentTotal": "発送総費用",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

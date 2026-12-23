@@ -22,6 +22,9 @@
     "row.profit": "الربح لكل وحدة",
     "row.margin": "هامش الربح",
     "row.roi": "العائد على تكلفة المنتج",
-    "row.breakEven": "سعر التعادل"
+    "row.breakEven": "سعر التعادل",
+    "merchant.totalCost": "إجمالي التكاليف",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

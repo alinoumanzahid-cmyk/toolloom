@@ -32,5 +32,19 @@
       "q": "¿Incluye impuestos, comisiones o envío?",
       "a": "No. Suma esos costos al costo si quieres que cuenten en la ganancia."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El recargo expresa beneficio respecto al coste. Precio = coste × (1 + recargo). El margen divide beneficio por precio. Incluye todos los costes relevantes."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Costo: 80; Recargo sobre el costo (%): 25%; Precio de venta = 80 × 1.25 = 100; Ganancia = 20; Margen (ganancia sobre el precio) = 20/100 = 20%."
+      ]
+    }
   ]
 }

@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Dimensional weight and total shipping cost",
+      "paragraphs": [
+        "Volumetric weight is length times width times height divided by the carrier divisor. Chargeable weight is the larger of scale and volumetric weights, rounded upward to the selected billing step. Add base, weight-related and handling charges, then multiply by parcel count. Use the carrier’s quoted units and tariff."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Length (cm): 40; Width (cm): 30; Height (cm): 20; Weight (kg): 3; Volumetric divisor: 5,000; Volumetric weight = 40 × 30 × 20 / 5,000 = 4.8 kg; Billed weight: 5 kg; Shipping cost = 4 + 5 × 2.5 + 1 = 17.50; Number of parcels: 3; Total shipment cost = 52.50."
+      ]
+    }
   ]
 }

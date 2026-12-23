@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "ROAS an der Gewinnschwelle",
     "profit": "Gewinn nach Werbeausgaben",
-    "empty": "Geben Sie Ihre Werbeausgaben und Ihren Umsatz ein."
+    "empty": "Geben Sie Ihre Werbeausgaben und Ihren Umsatz ein.",
+    "merchant.orders": "Anzahl Bestellungen",
+    "merchant.cpa": "Kosten pro Bestellung",
+    "merchant.quantityError": "Geben Sie eine ganze Zahl von 1 bis 1.000.000 ein.",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

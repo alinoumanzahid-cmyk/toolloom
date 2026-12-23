@@ -36,5 +36,19 @@
       "q": "I miei dati vengono caricati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Peso volumetrico = lunghezza × larghezza × altezza/divisore. Usa il maggiore tra peso reale e volumetrico, arrotondato per eccesso. Somma tariffe e moltiplica per colli."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Lunghezza (cm): 40; Larghezza (cm): 30; Altezza (cm): 20; Peso (kg): 3; Divisore volumetrico: 5,000; Peso volumetrico = 40 × 30 × 20 / 5,000 = 4.8 kg; Peso fatturato: 5 kg; Costo di spedizione = 4 + 5 × 2.5 + 1 = 17.50; Numero di colli: 3; Costo totale spedizione = 52.50."
+      ]
+    }
   ]
 }

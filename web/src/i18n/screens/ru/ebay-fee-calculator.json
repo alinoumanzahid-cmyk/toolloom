@@ -27,6 +27,9 @@
     "row.ads": "Комиссия за рекламу",
     "row.fees": "Все комиссии eBay",
     "row.profit": "Ваша прибыль",
-    "row.margin": "Рентабельность"
+    "row.margin": "Рентабельность",
+    "merchant.totalCost": "Общие затраты",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

@@ -16,6 +16,11 @@
     "hint.costTarget": "Geben Sie die Kosten und ein Ziel ein.",
     "targetBasedOn": "Ziel basiert auf",
     "targetMargin": "Zielmarge (%)",
-    "targetMarkup": "Zielaufschlag (%)"
+    "targetMarkup": "Zielaufschlag (%)",
+    "merchant.quantity": "Verkaufte Menge",
+    "merchant.quantityError": "Geben Sie eine ganze Zahl von 1 bis 1.000.000 ein.",
+    "merchant.expectedProfit": "Gewinn bei dieser Menge",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

@@ -1,4 +1,26 @@
-{"strings":{
-"error.negative":"O custo e o preço não podem ser negativos.","error.costNegative":"O custo não pode ser negativo.","error.marginRange":"A margem deve ser de pelo menos 0 e menor que 100%.","error.markupNegative":"A margem sobre o custo (markup) não pode ser negativa.",
-"card.profit":"Lucro a partir do custo e do preço","card.target":"Preço para uma meta","cost":"Custo","sellingPrice":"Preço de venda","profit":"Lucro","profitMargin":"Margem de lucro","markup":"Markup","notDefined":"Indefinido",
-"hint.costPrice":"Digite o custo e o preço de venda.","hint.costTarget":"Digite o custo e uma meta.","targetBasedOn":"Meta baseada em","targetMargin":"Margem desejada (%)","targetMarkup":"Markup desejado (%)"}}
+{
+  "strings": {
+    "error.negative": "O custo e o preço não podem ser negativos.",
+    "error.costNegative": "O custo não pode ser negativo.",
+    "error.marginRange": "A margem deve ser de pelo menos 0 e menor que 100%.",
+    "error.markupNegative": "A margem sobre o custo (markup) não pode ser negativa.",
+    "card.profit": "Lucro a partir do custo e do preço",
+    "card.target": "Preço para uma meta",
+    "cost": "Custo",
+    "sellingPrice": "Preço de venda",
+    "profit": "Lucro",
+    "profitMargin": "Margem de lucro",
+    "markup": "Markup",
+    "notDefined": "Indefinido",
+    "hint.costPrice": "Digite o custo e o preço de venda.",
+    "hint.costTarget": "Digite o custo e uma meta.",
+    "targetBasedOn": "Meta baseada em",
+    "targetMargin": "Margem desejada (%)",
+    "targetMarkup": "Markup desejado (%)",
+    "merchant.quantity": "Quantidade vendida",
+    "merchant.quantityError": "Insira um inteiro de 1 a 1.000.000.",
+    "merchant.expectedProfit": "Lucro neste volume",
+    "forex.currency": "Moeda",
+    "loan.currencyDefault": "Outra"
+  }
+}

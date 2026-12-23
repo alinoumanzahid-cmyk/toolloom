@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { formatMoney } from '@/lib/finance/money';
+import { ACCOUNT_CURRENCIES, formatAccountMoney, formatMoney as plainMoney } from '@/lib/finance/money';
 import { priceFromMarkup, priceFromMargin, profit } from '@/lib/finance/profit';
 import { Card, Field, num } from './CalcParts';
 import { useScreen } from '@/i18n/Screen';
@@ -9,16 +9,20 @@ import { useScreen } from '@/i18n/Screen';
 const pct = (x: number) => x.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
 export function ProfitCalculator() {
-  const { s } = useScreen();
+  const { s,locale } = useScreen();
+  const [currency,setCurrency] = useState('');
+  const formatMoney = (value:number) => currency ? formatAccountMoney(value,locale,currency) : plainMoney(value);
   const [cost, setCost] = useState('60');
+  const [quantity,setQuantity] = useState('1');
   const [price, setPrice] = useState('100');
   const [cost2, setCost2] = useState('');
   const [target, setTarget] = useState('');
   const [mode, setMode] = useState<'margin' | 'markup'>('margin');
 
-  const c = num(cost), p = num(price);
+  const c = num(cost), p = num(price), qty = num(quantity);
   let err1 = '';
-  if ((c !== null && c < 0) || (p !== null && p < 0)) err1 = s('error.negative');
+  if (qty===null || !Number.isInteger(qty) || qty<1 || qty>1e6) err1 = s('merchant.quantityError');
+  else if ((c !== null && c < 0) || (p !== null && p < 0)) err1 = s('error.negative');
   const r1 = c !== null && p !== null && !err1 ? profit(c, p) : null;
 
   const c2 = num(cost2), t = num(target);
@@ -32,14 +36,17 @@ export function ProfitCalculator() {
     <div className="calc-grid">
       <Card title={s('card.profit')}>
         <div className="controls">
+          <label className="field"><span>{s('forex.currency')}</span><select value={currency} onChange={event=>setCurrency(event.target.value)}><option value="">{s('loan.currencyDefault')}</option>{ACCOUNT_CURRENCIES.map(code=><option key={code}>{code}</option>)}</select></label>
           <Field label={s('cost')} value={cost} onChange={setCost} />
           <Field label={s('sellingPrice')} value={price} onChange={setPrice} />
+          <Field label={s('merchant.quantity')} value={quantity} onChange={setQuantity}/>
         </div>
         {err1 ? (
           <p className="error" role="status">{err1}</p>
         ) : r1 ? (
           <dl className="result-list" role="status" aria-live="polite">
             <div><dt>{s('profit')}</dt><dd data-testid="pf-profit">{formatMoney(r1.profit)}</dd></div>
+            <div><dt>{s('merchant.expectedProfit')}</dt><dd>{formatMoney(r1.profit*(qty??1))}</dd></div>
             <div><dt>{s('profitMargin')}</dt><dd data-testid="pf-margin">{r1.margin === null ? s('notDefined') : `${pct(r1.margin)}%`}</dd></div>
             <div><dt>{s('markup')}</dt><dd data-testid="pf-markup">{r1.markup === null ? s('notDefined') : `${pct(r1.markup)}%`}</dd></div>
           </dl>

@@ -36,5 +36,19 @@
       "q": "¿Se suben mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Los ingresos incluyen producto y envío cobrado. Suma transacción, procesamiento, publicación y publicidad externa con su límite. Resta todos los costes. Usa las tarifas de tu tienda."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio del artículo: 25; Tarifa de transacción (%): 6.5%; Procesamiento de pagos (%): 3%; Tarifa fija de procesamiento de pagos: 0.25; Tarifa de publicación: 0.20; Total de tarifas de Etsy = 1.63 + 1.00 + 0.20 = 2.83; Costo del artículo (materiales, elaboración): 7; Envío que pagas: 4.50; Tu ganancia = 25 − 2.83 − 7 − 4.50 = 10.67."
+      ]
+    }
   ]
 }

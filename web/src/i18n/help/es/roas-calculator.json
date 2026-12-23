@@ -36,5 +36,19 @@
       "q": "¿Qué margen debo ingresar?",
       "a": "Tu margen de ganancia antes de los costos publicitarios: ingresos menos producto, envío y comisiones, como porcentaje de los ingresos."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "ROAS divide ingresos publicitarios por gasto; ACOS hace lo inverso. Beneficio = ingresos × margen previo − gasto. El ROAS de equilibrio es el inverso del margen; CPA divide gasto por pedidos."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Gasto en anuncios: 500; Ingresos de los anuncios: 2,000; ROAS = 4x; ACOS = 25%; Margen de ganancia antes de la publicidad (%): 40%; Ganancia después del gasto en anuncios = 2,000 × 0.4 − 500 = 300; Número de pedidos: 25; Coste por pedido = 20."
+      ]
+    }
   ]
 }

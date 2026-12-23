@@ -36,5 +36,19 @@
       "q": "¿Se suben mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El beneficio antes de anuncios es ingreso menos costes del pedido. ROAS de equilibrio = ingreso/contribución; CPA máximo = contribución. El beneficio objetivo reduce el gasto publicitario admisible."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio de venta (lo que paga el cliente): 50; Costo del producto: 20; Envío y embalaje que pagas: 5; Ganancia por pedido antes de la publicidad = 50 − 20 − 5 = 25; ROAS de equilibrio = 50/25 = 2x; Costo por pedido de equilibrio = 25."
+      ]
+    }
   ]
 }

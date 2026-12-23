@@ -134,3 +134,22 @@ test('shipping cost calculator', async ({ page }) => {
   await page.getByLabel('Inches and pounds').check();
   await expect(page.getByLabel(/^Length \(in\)/)).toBeVisible();
 });
+
+test('merchant currency, cost export and sales volume scenarios', async ({ page }) => {
+  await page.goto('/etsy-fee-calculator');
+  await expect(r(page,'totalCost')).toBeVisible();
+  await page.getByLabel('Currency').selectOption('USD');
+  await expect(r(page,'profit')).toContainText('$');
+  await expect(page.getByRole('button',{name:/download/i})).toBeVisible();
+  await page.goto('/break-even-calculator');
+  await page.getByLabel('Expected units sold').fill('400');
+  await expect(r(page,'expectedProfit')).toHaveText('1,000.00');
+  await page.goto('/shipping-cost-calculator');
+  await fill(page,/^Length/,'40');
+  await fill(page,/^Width/,'30');
+  await fill(page,/^Height/,'20');
+  await fill(page,/^Weight/,'3');
+  await fill(page,/^Rate per kg/,'2');
+  await fill(page,/^Number of parcels/,'3');
+  await expect(r(page,'shipmentTotal')).toHaveText('30.00');
+});

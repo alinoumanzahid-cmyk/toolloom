@@ -36,5 +36,19 @@
       "q": "Quale margine devo inserire?",
       "a": "Il tuo margine di profitto prima dei costi pubblicitari: fatturato meno prodotto, spedizione e commissioni, in percentuale del fatturato."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "ROAS divide ricavi pubblicitari per spesa; ACOS è l’inverso. Utile = ricavi × margine prima annunci − spesa. ROAS di pareggio è l’inverso del margine; CPA divide spesa per ordini."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Spesa pubblicitaria: 500; Entrate dalle inserzioni: 2,000; ROAS = 4x; ACOS = 25%; Margine di profitto prima della pubblicità (%): 40%; Profitto dopo la spesa pubblicitaria = 2,000 × 0.4 − 500 = 300; Numero di ordini: 25; Costo per ordine = 20."
+      ]
+    }
   ]
 }

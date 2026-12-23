@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Biaya akhir memakai total pembeli termasuk pengiriman dan pajak, dengan tarif lain di atas ambang. Iklan memakai harga barang. Kurangi biaya, produk dan ongkir dari pendapatan; periksa tagihan."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga barang: 40; Ongkos kirim yang Anda tagihkan ke pembeli: 5; Pajak penjualan pembeli (%): 0%; Biaya nilai akhir (%): 13.6%; Biaya nilai akhir = 45 × 13.6% = 6.12; Biaya per pesanan: 0.40; Modal barang Anda: 15; Ongkos kirim yang Anda bayar: 5; Laba Anda = 45 − 6.12 − 0.40 − 15 − 5 = 18.48."
+      ]
+    }
   ]
 }

@@ -18,6 +18,8 @@
     "profit": "Laba",
     "markupDef": "Markup (laba dari modal)",
     "marginDef": "Margin (laba dari harga jual)",
-    "note": "Markup adalah laba dibagi biaya modal. Margin adalah laba dibagi harga jual, sehingga angkanya selalu lebih rendah."
+    "note": "Markup adalah laba dibagi biaya modal. Margin adalah laba dibagi harga jual, sehingga angkanya selalu lebih rendah.",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

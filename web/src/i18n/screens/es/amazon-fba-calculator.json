@@ -22,6 +22,9 @@
     "row.profit": "Ganancia por unidad",
     "row.margin": "Margen de ganancia",
     "row.roi": "ROI sobre el costo del producto",
-    "row.breakEven": "Precio de equilibrio"
+    "row.breakEven": "Precio de equilibrio",
+    "merchant.totalCost": "Costes totales",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

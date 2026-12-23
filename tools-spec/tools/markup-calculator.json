@@ -50,5 +50,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Markup, margin and selling price formulas",
+      "paragraphs": [
+        "Markup is profit as a percentage of cost. Price equals cost times one plus markup. Margin is profit divided by selling price, so a 25% markup corresponds to a 20% margin. Use the three modes to compare price, markup and cost; include relevant costs in your input."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Cost: 80; Markup (%): 25%; Selling price = 80 × 1.25 = 100; Profit = 20; Margin (profit on price) = 20/100 = 20%."
+      ]
+    }
   ]
 }

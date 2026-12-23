@@ -22,6 +22,9 @@
     "row.profit": "Gewinn pro Stück",
     "row.margin": "Gewinnmarge",
     "row.roi": "ROI auf die Produktkosten",
-    "row.breakEven": "Preis an der Gewinnschwelle"
+    "row.breakEven": "Preis an der Gewinnschwelle",
+    "merchant.totalCost": "Gesamtkosten",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

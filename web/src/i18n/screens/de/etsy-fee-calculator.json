@@ -27,6 +27,9 @@
     "row.offsite": "Offsite-Ads-Gebühr",
     "row.fees": "Etsy-Gebühren gesamt",
     "row.profit": "Ihr Gewinn",
-    "row.margin": "Gewinnmarge"
+    "row.margin": "Gewinnmarge",
+    "merchant.totalCost": "Gesamtkosten",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

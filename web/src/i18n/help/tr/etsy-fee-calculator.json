@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Gelir ürün ve müşteriden alınan kargoyu içerir. İşlem, ödeme, listeleme ve sınırlı harici reklam ücretlerini toplayın. Giderleri çıkarın. Mağaza tarifelerini kullanın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Ürün fiyatı: 25; İşlem ücreti (%): 6.5%; Ödeme işleme (%): 3%; Ödeme işleme sabit ücreti: 0.25; Listeleme ücreti: 0.20; Toplam Etsy ücretleri = 1.63 + 1.00 + 0.20 = 2.83; Ürün maliyeti (malzeme, üretim): 7; Ödediğiniz kargo ücreti: 4.50; Kârınız = 25 − 2.83 − 7 − 4.50 = 10.67."
+      ]
+    }
   ]
 }

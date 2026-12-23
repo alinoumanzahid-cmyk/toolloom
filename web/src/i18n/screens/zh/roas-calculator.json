@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "保本 ROAS",
     "profit": "扣除广告花费后的利润",
-    "empty": "请输入广告花费和收入。"
+    "empty": "请输入广告花费和收入。",
+    "merchant.orders": "订单数量",
+    "merchant.cpa": "每单成本",
+    "merchant.quantityError": "请输入1至1,000,000的整数。",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

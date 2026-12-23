@@ -19,6 +19,10 @@
     "row.units": "ब्रेक-ईवन यूनिट",
     "row.revenue": "ज़रूरी बिक्री",
     "row.contribution": "प्रति यूनिट योगदान",
-    "row.contributionPct": "योगदान मार्जिन"
+    "row.contributionPct": "योगदान मार्जिन",
+    "merchant.expectedUnits": "अनुमानित बिक्री इकाइयाँ",
+    "merchant.expectedProfit": "इस मात्रा पर लाभ",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

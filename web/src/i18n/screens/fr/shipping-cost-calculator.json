@@ -41,6 +41,11 @@
     "row.charge": "Coût d'expédition",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (volumétrique)",
-    "chargeable.actual": "{value} {unit} (réel)"
+    "chargeable.actual": "{value} {unit} (réel)",
+    "merchant.quantity": "Nombre de colis",
+    "merchant.quantityError": "Saisissez un entier de 1 à 1 000 000.",
+    "merchant.shipmentTotal": "Coût total de l’envoi",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

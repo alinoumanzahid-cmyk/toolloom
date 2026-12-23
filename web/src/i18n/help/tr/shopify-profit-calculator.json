@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Gelir indirimli fiyat artı kargodur. Ürün, kargo, paketleme, reklam ve ücretleri çıkarın; aboneliği siparişlere dağıtın. Sipariş yoksa abonelik aylık maliyettir."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Ürün fiyatı: 50; İndirim (%): 10%; Aldığınız kargo ücreti: 5; Müşterinin ödediği = 50 × 0.9 + 5 = 50; Aylık plan ücreti: 39; Aylık sipariş sayısı: 100; Sipariş başına plan maliyeti = 39/100 = 0.39."
+      ]
+    }
   ]
 }

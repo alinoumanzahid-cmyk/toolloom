@@ -27,6 +27,9 @@
     "row.plan": "Sipariş başına plan maliyeti",
     "row.profit": "Sipariş başına kâr",
     "row.margin": "Kâr marjı",
-    "row.monthly": "Aylık kâr"
+    "row.monthly": "Aylık kâr",
+    "merchant.totalCost": "Toplam maliyetler",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

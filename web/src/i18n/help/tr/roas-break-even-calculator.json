@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Reklam öncesi kâr = gelir − maliyetler. Başabaş ROAS = gelir/katkı; azami CPA = katkı. Hedef kâr izin verilen reklam harcamasını düşürür."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Satış fiyatı (müşterinin ödediği): 50; Ürün maliyeti: 20; Ödediğiniz kargo ve ambalaj: 5; Reklamdan önce sipariş başına kâr = 50 − 20 − 5 = 25; Başabaş ROAS = 50/25 = 2x; Başabaş sipariş maliyeti = 25."
+      ]
+    }
   ]
 }

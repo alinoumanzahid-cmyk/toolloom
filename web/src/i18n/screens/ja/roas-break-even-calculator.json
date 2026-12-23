@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "損益分岐ROAS",
     "row.breakEvenCpa": "損益分岐の注文獲得単価",
     "row.targetRoas": "利益{pct}%に必要なROAS",
-    "row.targetCpa": "その利益を保てる注文獲得単価の上限"
+    "row.targetCpa": "その利益を保てる注文獲得単価の上限",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

@@ -27,6 +27,9 @@
     "row.plan": "每笔订单分摊的套餐费",
     "row.profit": "每笔订单利润",
     "row.margin": "利润率",
-    "row.monthly": "每月利润"
+    "row.monthly": "每月利润",
+    "merchant.totalCost": "总成本",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

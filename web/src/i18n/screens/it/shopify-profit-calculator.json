@@ -27,6 +27,9 @@
     "row.plan": "Costo del piano per ordine",
     "row.profit": "Profitto per ordine",
     "row.margin": "Margine di profitto",
-    "row.monthly": "Profitto al mese"
+    "row.monthly": "Profitto al mese",
+    "merchant.totalCost": "Costi totali",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

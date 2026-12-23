@@ -12,7 +12,7 @@ export function etsyProfit(i: EtsyInput) {
   const offsite = round2(Math.min((revenue * i.offsitePct) / 100, i.offsiteCap));
   const totalFees = round2(i.listingFee + transaction + processing + offsite);
   const profit = round2(revenue - totalFees - i.itemCost - i.shipCost);
-  return { revenue, listing: i.listingFee, transaction, processing, offsite, totalFees, profit, margin: pct(profit, revenue) };
+  return { revenue, listing: i.listingFee, transaction, processing, offsite, totalFees, profit, totalCost: round2(revenue-profit), margin: pct(profit, revenue) };
 }
 
 // ---------- eBay ----------
@@ -25,7 +25,7 @@ export function ebayProfit(i: EbayInput) {
   const ads = round2((i.price * i.adPct) / 100);
   const totalFees = round2(finalValue + perOrder + ads);
   const profit = round2(revenue - totalFees - i.itemCost - i.shipCost);
-  return { revenue, buyerTotal, finalValue, perOrder, ads, totalFees, profit, margin: pct(profit, revenue) };
+  return { revenue, buyerTotal, finalValue, perOrder, ads, totalFees, profit, totalCost: round2(revenue-profit), margin: pct(profit, revenue) };
 }
 
 // ---------- Amazon FBA ----------
@@ -36,7 +36,7 @@ export function amazonProfit(i: AmazonInput) {
   const otherCosts = i.itemCost + i.inbound + i.storage + i.adCost + i.other;
   const profit = round2(i.price - totalFees - otherCosts);
   const breakEvenPrice = i.referralPct < 100 ? round2((i.fbaFee + otherCosts) / (1 - i.referralPct / 100)) : null;
-  return { referral, totalFees, profit, margin: pct(profit, i.price), roi: i.itemCost > 0 ? round2((profit / i.itemCost) * 100) : null, breakEvenPrice };
+  return { referral, totalFees, profit, totalCost: round2(i.price-profit), margin: pct(profit, i.price), roi: i.itemCost > 0 ? round2((profit / i.itemCost) * 100) : null, breakEvenPrice };
 }
 
 // ---------- Shopify ----------
@@ -47,8 +47,9 @@ export function shopifyProfit(i: ShopifyInput) {
   const processing = round2((revenue * i.payPct) / 100 + i.payFixed);
   const thirdParty = round2((revenue * i.thirdPartyPct) / 100);
   const planShare = i.ordersPerMonth > 0 ? round2(i.planMonthly / i.ordersPerMonth) : 0;
-  const profit = round2(revenue - processing - thirdParty - i.itemCost - i.shipCost - i.adCost - i.packaging - planShare);
-  return { revenue, processing, thirdParty, planShare, profit, margin: pct(profit, revenue), monthlyProfit: round2(profit * i.ordersPerMonth) };
+  const beforePlan = revenue - processing - thirdParty - i.itemCost - i.shipCost - i.adCost - i.packaging;
+  const profit = round2(beforePlan - planShare);
+  return { revenue, processing, thirdParty, planShare, profit, totalCost: round2(revenue-profit), margin: pct(profit, revenue), monthlyProfit: round2(beforePlan * i.ordersPerMonth - i.planMonthly) };
 }
 
 // ---------- Break-even ----------
@@ -97,9 +98,11 @@ export function splitTax(tax: number): { half1: number; half2: number } {
 // ---------- Shipping ----------
 export type ShippingInput = { length: number; width: number; height: number; weight: number; divisor: number; step: number; base: number; perUnit: number; handling: number };
 export function shippingCost(i: ShippingInput) {
-  const dimWeight = i.divisor > 0 ? r3((i.length * i.width * i.height) / i.divisor) : 0;
-  const chargeable = r3(Math.max(i.weight, dimWeight));
-  const billable = i.step > 0 ? r3(Math.ceil(chargeable / i.step - 1e-9) * i.step) : chargeable;
+  const rawDimWeight = i.divisor > 0 ? (i.length * i.width * i.height) / i.divisor : 0;
+  const rawChargeable = Math.max(i.weight, rawDimWeight);
+  const dimWeight = r3(rawDimWeight);
+  const chargeable = r3(rawChargeable);
+  const billable = i.step > 0 ? r3(Math.ceil(rawChargeable / i.step - 1e-9) * i.step) : chargeable;
   const charge = round2(i.base + billable * i.perUnit + i.handling);
-  return { dimWeight, chargeable, billable, charge, usesDimensional: dimWeight > i.weight };
+  return { dimWeight, chargeable, billable, charge, usesDimensional: rawDimWeight > i.weight };
 }

@@ -32,5 +32,19 @@
       "q": "Sind Steuern, Gebühren oder Versand enthalten?",
       "a": "Nein. Addieren Sie diese Kosten zum Kostenwert, wenn sie im Gewinn berücksichtigt werden sollen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Aufschlag ist Gewinn in Prozent der Kosten. Preis = Kosten × (1 + Aufschlag). Marge teilt Gewinn durch Preis. Alle relevanten Kosten einschließen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Kosten: 80; Aufschlag (%): 25%; Verkaufspreis = 80 × 1.25 = 100; Gewinn = 20; Marge (Gewinn auf den Preis) = 20/100 = 20%."
+      ]
+    }
   ]
 }

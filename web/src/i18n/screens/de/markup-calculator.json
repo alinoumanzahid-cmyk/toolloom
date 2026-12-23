@@ -18,6 +18,8 @@
     "profit": "Gewinn",
     "markupDef": "Aufschlag (Gewinn auf die Kosten)",
     "marginDef": "Marge (Gewinn auf den Preis)",
-    "note": "Der Aufschlag ist der Gewinn geteilt durch die Kosten. Die Marge ist der Gewinn geteilt durch den Verkaufspreis und deshalb immer niedriger."
+    "note": "Der Aufschlag ist der Gewinn geteilt durch die Kosten. Die Marge ist der Gewinn geteilt durch den Verkaufspreis und deshalb immer niedriger.",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

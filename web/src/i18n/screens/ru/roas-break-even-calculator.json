@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "ROAS безубыточности",
     "row.breakEvenCpa": "Стоимость заказа при безубыточности",
     "row.targetRoas": "ROAS для прибыли {pct}%",
-    "row.targetCpa": "Максимальная стоимость заказа для такой прибыли"
+    "row.targetCpa": "Максимальная стоимость заказа для такой прибыли",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

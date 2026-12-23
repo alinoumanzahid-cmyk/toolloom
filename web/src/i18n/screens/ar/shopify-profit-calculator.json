@@ -27,6 +27,9 @@
     "row.plan": "تكلفة الباقة لكل طلب",
     "row.profit": "الربح لكل طلب",
     "row.margin": "هامش الربح",
-    "row.monthly": "الربح في الشهر"
+    "row.monthly": "الربح في الشهر",
+    "merchant.totalCost": "إجمالي التكاليف",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

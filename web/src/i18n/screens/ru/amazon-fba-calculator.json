@@ -22,6 +22,9 @@
     "row.profit": "Прибыль с единицы",
     "row.margin": "Рентабельность",
     "row.roi": "Окупаемость затрат на товар (ROI)",
-    "row.breakEven": "Цена безубыточности"
+    "row.breakEven": "Цена безубыточности",
+    "merchant.totalCost": "Общие затраты",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

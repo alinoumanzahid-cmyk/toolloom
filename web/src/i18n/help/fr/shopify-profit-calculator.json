@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le revenu est le prix remisé plus port. Déduisez produit, expédition, emballage, publicité et frais, puis répartissez l’abonnement entre commandes. Sans commandes, l’abonnement reste un coût mensuel."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix du produit: 50; Remise (%): 10%; Livraison que vous facturez: 5; Le client paie = 50 × 0.9 + 5 = 50; Prix mensuel de l'offre: 39; Commandes par mois: 100; Coût de l'offre par commande = 39/100 = 0.39."
+      ]
+    }
   ]
 }

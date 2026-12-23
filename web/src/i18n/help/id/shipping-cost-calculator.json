@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Berat volumetrik = panjang × lebar × tinggi/pembagi. Gunakan berat aktual atau volumetrik yang lebih besar dan bulatkan ke atas. Jumlah biaya lalu kalikan jumlah paket."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Panjang (cm): 40; Lebar (cm): 30; Tinggi (cm): 20; Berat (kg): 3; Pembagi volumetrik: 5,000; Berat volumetrik = 40 × 30 × 20 / 5,000 = 4.8 kg; Berat yang ditagihkan: 5 kg; Ongkos kirim = 4 + 5 × 2.5 + 1 = 17.50; Jumlah paket: 3; Total biaya kiriman = 52.50."
+      ]
+    }
   ]
 }

@@ -36,5 +36,19 @@
       "q": "I miei dati vengono caricati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Ricavo = prezzo scontato più spedizione. Sottrai prodotto, spedizione, imballaggio, annunci e commissioni; ripartisci abbonamento tra ordini. Senza ordini resta un costo mensile."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo del prodotto: 50; Sconto (%): 10%; Spedizione che addebiti: 5; Il cliente paga = 50 × 0.9 + 5 = 50; Prezzo mensile del piano: 39; Ordini al mese: 100; Costo del piano per ordine = 39/100 = 0.39."
+      ]
+    }
   ]
 }

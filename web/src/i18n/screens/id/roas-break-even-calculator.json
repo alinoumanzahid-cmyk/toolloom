@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "ROAS titik impas",
     "row.breakEvenCpa": "Biaya per pesanan titik impas",
     "row.targetRoas": "ROAS yang dibutuhkan untuk laba {pct}%",
-    "row.targetCpa": "Biaya per pesanan tertinggi untuk laba itu"
+    "row.targetCpa": "Biaya per pesanan tertinggi untuk laba itu",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

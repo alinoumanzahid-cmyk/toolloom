@@ -41,6 +41,11 @@
     "row.charge": "运费",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit}（体积重）",
-    "chargeable.actual": "{value} {unit}（实际重量）"
+    "chargeable.actual": "{value} {unit}（实际重量）",
+    "merchant.quantity": "包裹数量",
+    "merchant.quantityError": "请输入1至1,000,000的整数。",
+    "merchant.shipmentTotal": "总运输成本",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

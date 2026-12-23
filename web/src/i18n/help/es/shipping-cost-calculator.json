@@ -36,5 +36,19 @@
       "q": "¿Se suben mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El peso volumétrico es largo × ancho × alto/divisor. Se usa el mayor peso real o volumétrico y se redondea hacia arriba. Suma tarifas y multiplica por paquetes. Usa las condiciones del transportista."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Largo (cm): 40; Ancho (cm): 30; Alto (cm): 20; Peso (kg): 3; Divisor volumétrico: 5,000; Peso volumétrico = 40 × 30 × 20 / 5,000 = 4.8 kg; Peso facturado: 5 kg; Costo de envío = 4 + 5 × 2.5 + 1 = 17.50; Número de paquetes: 3; Coste total del envío = 52.50."
+      ]
+    }
   ]
 }

@@ -27,6 +27,9 @@
     "row.offsite": "Commissione Offsite Ads",
     "row.fees": "Totale commissioni Etsy",
     "row.profit": "Il tuo profitto",
-    "row.margin": "Margine di profitto"
+    "row.margin": "Margine di profitto",
+    "merchant.totalCost": "Costi totali",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

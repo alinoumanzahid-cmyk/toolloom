@@ -53,5 +53,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to calculate ROAS, ACOS and profit",
+      "paragraphs": [
+        "ROAS divides ad revenue by ad spend; ACOS divides spending by revenue. Profit after advertising equals revenue times the pre-ad margin less spending. Break-even ROAS is the reciprocal of the margin expressed as a fraction. If you enter orders, cost per order divides spending by orders."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Ad spend: 500; Revenue from ads: 2,000; ROAS = 4x; ACOS = 25%; Profit margin before ads (%): 40%; Profit after ad spend = 2,000 × 0.4 − 500 = 300; Number of orders: 25; Cost per order = 20."
+      ]
+    }
   ]
 }

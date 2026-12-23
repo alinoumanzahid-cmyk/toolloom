@@ -1,1 +1,54 @@
-{"howTo":["Informe seus custos fixos do período.","Informe o preço de venda e o custo variável por unidade.","Se quiser, informe o lucro desejado.","Veja as unidades e as vendas necessárias."],"benefits":["Unidades e vendas do ponto de equilíbrio em um só passo.","Meta de lucro opcional.","Mostra a margem de contribuição por unidade e a margem.","Privado: nada é enviado."],"examples":["Custos fixos de 5.000, preço de 50, custo variável de 30: 250 unidades para chegar ao equilíbrio.","Adicione uma meta de lucro de 2.000 para ver as unidades necessárias."],"faq":[{"q":"O que são custos fixos e variáveis?","a":"Custos fixos não mudam, não importa quanto você venda, como o aluguel. Custos variáveis aumentam a cada unidade, como materiais e frete."},{"q":"O que é a margem de contribuição por unidade?","a":"É o preço de venda menos o custo variável. Cada venda contribui com esse valor para cobrir seus custos fixos."},{"q":"Por que ele arredonda para cima?","a":"Você não pode vender parte de uma unidade, então a resposta é o primeiro número inteiro de unidades igual ou acima do ponto de equilíbrio."},{"q":"E se o preço for menor que o custo variável?","a":"Cada venda dá prejuízo, então você nunca chega ao equilíbrio. A ferramenta avisa para aumentar o preço ou reduzir custos."},{"q":"Meus dados são enviados?","a":"Não. Tudo é calculado no seu navegador."}]}
+{
+  "howTo": [
+    "Informe seus custos fixos do período.",
+    "Informe o preço de venda e o custo variável por unidade.",
+    "Se quiser, informe o lucro desejado.",
+    "Veja as unidades e as vendas necessárias."
+  ],
+  "benefits": [
+    "Unidades e vendas do ponto de equilíbrio em um só passo.",
+    "Meta de lucro opcional.",
+    "Mostra a margem de contribuição por unidade e a margem.",
+    "Privado: nada é enviado."
+  ],
+  "examples": [
+    "Custos fixos de 5.000, preço de 50, custo variável de 30: 250 unidades para chegar ao equilíbrio.",
+    "Adicione uma meta de lucro de 2.000 para ver as unidades necessárias."
+  ],
+  "faq": [
+    {
+      "q": "O que são custos fixos e variáveis?",
+      "a": "Custos fixos não mudam, não importa quanto você venda, como o aluguel. Custos variáveis aumentam a cada unidade, como materiais e frete."
+    },
+    {
+      "q": "O que é a margem de contribuição por unidade?",
+      "a": "É o preço de venda menos o custo variável. Cada venda contribui com esse valor para cobrir seus custos fixos."
+    },
+    {
+      "q": "Por que ele arredonda para cima?",
+      "a": "Você não pode vender parte de uma unidade, então a resposta é o primeiro número inteiro de unidades igual ou acima do ponto de equilíbrio."
+    },
+    {
+      "q": "E se o preço for menor que o custo variável?",
+      "a": "Cada venda dá prejuízo, então você nunca chega ao equilíbrio. A ferramenta avisa para aumentar o preço ou reduzir custos."
+    },
+    {
+      "q": "Meus dados são enviados?",
+      "a": "Não. Tudo é calculado no seu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Contribuição = preço menos custo variável. Unidades = (custos fixos + lucro alvo)/contribuição, arredondadas para cima. Use o mesmo período."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Custos fixos (aluguel, software, salários): 5,000; Preço de venda por unidade: 50; Custo variável por unidade: 30; Margem de contribuição por unidade = 20; Unidades no ponto de equilíbrio = 5,000/20 = 250; Lucro desejado: 2,000; Unidades para atingir sua meta de lucro = 7,000/20 = 350."
+      ]
+    }
+  ]
+}

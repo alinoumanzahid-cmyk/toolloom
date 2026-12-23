@@ -22,6 +22,9 @@
     "row.profit": "प्रति यूनिट मुनाफ़ा",
     "row.margin": "मुनाफ़ा मार्जिन",
     "row.roi": "प्रोडक्ट लागत पर ROI",
-    "row.breakEven": "ब्रेक-ईवन कीमत"
+    "row.breakEven": "ब्रेक-ईवन कीमत",
+    "merchant.totalCost": "कुल लागत",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

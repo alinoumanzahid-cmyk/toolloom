@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "ROAS an der Gewinnschwelle",
     "row.breakEvenCpa": "Kosten pro Bestellung an der Gewinnschwelle",
     "row.targetRoas": "Nötiger ROAS für {pct} % Gewinn",
-    "row.targetCpa": "Höchste Kosten pro Bestellung für diesen Gewinn"
+    "row.targetCpa": "Höchste Kosten pro Bestellung für diesen Gewinn",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

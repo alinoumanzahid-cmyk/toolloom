@@ -19,6 +19,10 @@
     "row.units": "Break-even units",
     "row.revenue": "Sales needed",
     "row.contribution": "Contribution per unit",
-    "row.contributionPct": "Contribution margin"
+    "row.contributionPct": "Contribution margin",
+    "merchant.expectedUnits": "Expected units sold",
+    "merchant.expectedProfit": "Profit at this volume",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

@@ -40,5 +40,19 @@
       "q": "Werden meine Daten gespeichert?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Gewinn = Preis minus Kosten. Marge teilt Gewinn durch Preis, Aufschlag durch Kosten. Zielpreis = Kosten/(1 − Marge). Stückgewinn mit Menge multiplizieren."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Kosten: 60; Verkaufspreis: 100; Gewinn = 100 − 60 = 40; Gewinnmarge = 40/100 = 40%; Aufschlag = 40/60 ≈ 66.67%."
+      ]
+    }
   ]
 }

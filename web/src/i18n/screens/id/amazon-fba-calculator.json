@@ -22,6 +22,9 @@
     "row.profit": "Laba per unit",
     "row.margin": "Margin laba",
     "row.roi": "ROI terhadap modal produk",
-    "row.breakEven": "Harga impas"
+    "row.breakEven": "Harga impas",
+    "merchant.totalCost": "Total biaya",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

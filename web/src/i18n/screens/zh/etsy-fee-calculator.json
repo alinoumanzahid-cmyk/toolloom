@@ -27,6 +27,9 @@
     "row.offsite": "站外广告费",
     "row.fees": "Etsy 费用合计",
     "row.profit": "你的利润",
-    "row.margin": "利润率"
+    "row.margin": "利润率",
+    "merchant.totalCost": "总成本",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

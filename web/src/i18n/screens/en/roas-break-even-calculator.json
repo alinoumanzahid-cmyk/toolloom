@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "Break-even ROAS",
     "row.breakEvenCpa": "Break-even cost per order",
     "row.targetRoas": "ROAS needed for {pct}% profit",
-    "row.targetCpa": "Highest cost per order for that profit"
+    "row.targetCpa": "Highest cost per order for that profit",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

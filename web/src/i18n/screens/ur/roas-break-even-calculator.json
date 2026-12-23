@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "بریک ایون ROAS",
     "row.breakEvenCpa": "بریک ایون فی آرڈر لاگت",
     "row.targetRoas": "{pct}% منافع کے لیے درکار ROAS",
-    "row.targetCpa": "اس منافع کے لیے فی آرڈر زیادہ سے زیادہ لاگت"
+    "row.targetCpa": "اس منافع کے لیے فی آرڈر زیادہ سے زیادہ لاگت",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

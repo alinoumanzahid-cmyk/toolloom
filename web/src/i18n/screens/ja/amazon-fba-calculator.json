@@ -22,6 +22,9 @@
     "row.profit": "1個あたりの利益",
     "row.margin": "利益率",
     "row.roi": "商品原価に対するROI",
-    "row.breakEven": "損益分岐価格"
+    "row.breakEven": "損益分岐価格",
+    "merchant.totalCost": "総費用",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

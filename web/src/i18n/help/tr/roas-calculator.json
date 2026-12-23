@@ -36,5 +36,19 @@
       "q": "Hangi marjı girmeliyim?",
       "a": "Reklam maliyetlerinden önceki kâr marjınız: gelirden ürün, kargo ve ücretler çıkarıldıktan sonra kalan, gelirin yüzdesi olarak."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "ROAS reklam gelirini harcamaya böler, ACOS tersidir. Kâr = gelir × reklam öncesi marj − harcama. Başabaş ROAS marjın tersidir; CPA harcamayı siparişe böler."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Reklam harcaması: 500; Reklamlardan gelen gelir: 2,000; ROAS = 4x; ACOS = 25%; Reklamdan önceki kâr marjı (%): 40%; Reklam harcamasından sonra kâr = 2,000 × 0.4 − 500 = 300; Sipariş sayısı: 25; Sipariş başına maliyet = 20."
+      ]
+    }
   ]
 }

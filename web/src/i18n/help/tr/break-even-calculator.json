@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Katkı = fiyat − değişken maliyet. Gerekli adet = (sabit gider + hedef kâr)/katkı, yukarı yuvarlanır. Aynı dönemi kullanın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Sabit giderler (kira, yazılım, maaşlar): 5,000; Birim satış fiyatı: 50; Birim değişken maliyet: 30; Birim başına katkı = 20; Başabaş birim sayısı = 5,000/20 = 250; İstediğiniz kâr: 2,000; Kâr hedefinize ulaşmak için birim sayısı = 7,000/20 = 350."
+      ]
+    }
   ]
 }

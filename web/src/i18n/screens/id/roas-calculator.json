@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "ROAS titik impas",
     "profit": "Laba setelah biaya iklan",
-    "empty": "Masukkan biaya iklan dan pendapatan Anda."
+    "empty": "Masukkan biaya iklan dan pendapatan Anda.",
+    "merchant.orders": "Jumlah pesanan",
+    "merchant.cpa": "Biaya per pesanan",
+    "merchant.quantityError": "Masukkan bilangan bulat dari 1 hingga 1.000.000.",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

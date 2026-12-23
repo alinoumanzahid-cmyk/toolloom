@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Hacimsel ağırlık = uzunluk × genişlik × yükseklik/bölen. Gerçek ve hacimsel ağırlığın büyüğünü yukarı yuvarlayın. Ücretleri toplayıp paket sayısıyla çarpın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Uzunluk (cm): 40; Genişlik (cm): 30; Yükseklik (cm): 20; Ağırlık (kg): 3; Hacimsel bölen: 5,000; Hacimsel ağırlık = 40 × 30 × 20 / 5,000 = 4.8 kg; Faturalanan ağırlık: 5 kg; Kargo maliyeti = 4 + 5 × 2.5 + 1 = 17.50; Paket sayısı: 3; Toplam gönderim maliyeti = 52.50."
+      ]
+    }
   ]
 }

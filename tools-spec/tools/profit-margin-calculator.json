@@ -57,5 +57,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Profit margin formula and total profit",
+      "paragraphs": [
+        "Profit equals selling price minus cost. Margin divides profit by selling price and markup divides profit by cost. For a target margin, divide cost by one minus the target rate. Include all relevant unit costs and multiply unit profit by quantity for an overall estimate."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Cost: 60; Selling price: 100; Profit = 100 − 60 = 40; Profit margin = 40/100 = 40%; Markup = 40/60 ≈ 66.67%."
+      ]
+    }
   ]
 }

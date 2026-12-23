@@ -40,5 +40,19 @@
       "q": "¿Se guardan mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Beneficio = precio menos coste. Margen divide beneficio por precio y recargo por coste. Precio objetivo = coste/(1 − margen). Multiplica beneficio unitario por cantidad."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Costo: 60; Precio de venta: 100; Ganancia = 100 − 60 = 40; Margen de ganancia = 40/100 = 40%; Margen sobre costo = 40/60 ≈ 66.67%."
+      ]
+    }
   ]
 }

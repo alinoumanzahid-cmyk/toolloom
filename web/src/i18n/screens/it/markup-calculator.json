@@ -18,6 +18,8 @@
     "profit": "Guadagno",
     "markupDef": "Ricarico (guadagno sul costo)",
     "marginDef": "Margine (guadagno sul prezzo)",
-    "note": "Il ricarico è il guadagno diviso per il costo. Il margine è il guadagno diviso per il prezzo di vendita, quindi è sempre più basso."
+    "note": "Il ricarico è il guadagno diviso per il costo. Il margine è il guadagno diviso per il prezzo di vendita, quindi è sempre più basso.",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

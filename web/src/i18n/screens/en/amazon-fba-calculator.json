@@ -22,6 +22,9 @@
     "row.profit": "Profit per unit",
     "row.margin": "Profit margin",
     "row.roi": "ROI on product cost",
-    "row.breakEven": "Break-even price"
+    "row.breakEven": "Break-even price",
+    "merchant.totalCost": "Total costs",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

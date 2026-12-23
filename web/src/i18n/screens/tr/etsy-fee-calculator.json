@@ -27,6 +27,9 @@
     "row.offsite": "Offsite Ads ücreti",
     "row.fees": "Toplam Etsy ücretleri",
     "row.profit": "Kârınız",
-    "row.margin": "Kâr marjı"
+    "row.margin": "Kâr marjı",
+    "merchant.totalCost": "Toplam maliyetler",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

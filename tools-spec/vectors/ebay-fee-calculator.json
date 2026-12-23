@@ -25,7 +25,8 @@
         "ads": 0.0,
         "totalFees": 6.52,
         "profit": 18.48,
-        "margin": 41.07
+        "margin": 41.07,
+        "totalCost": 26.52
       }
     },
     {
@@ -52,7 +53,8 @@
         "ads": 0.0,
         "totalFees": 1.39,
         "profit": 4.61,
-        "margin": 57.63
+        "margin": 57.63,
+        "totalCost": 3.39
       }
     },
     {
@@ -79,7 +81,8 @@
         "ads": 0.0,
         "totalFees": 1.66,
         "profit": -11.66,
-        "margin": -116.6
+        "margin": -116.6,
+        "totalCost": 21.66
       }
     },
     {
@@ -106,7 +109,8 @@
         "ads": 0.0,
         "totalFees": 1055.65,
         "profit": 2894.35,
-        "margin": 32.16
+        "margin": 32.16,
+        "totalCost": 6105.65
       }
     },
     {
@@ -133,7 +137,8 @@
         "ads": 21.53,
         "totalFees": 54.23,
         "profit": 92.1,
-        "margin": 41.98
+        "margin": 41.98,
+        "totalCost": 127.29
       }
     },
     {
@@ -160,7 +165,8 @@
         "ads": 1.48,
         "totalFees": 6.65,
         "profit": -13.61,
-        "margin": -42.03
+        "margin": -42.03,
+        "totalCost": 45.99
       }
     },
     {
@@ -187,7 +193,8 @@
         "ads": 0.0,
         "totalFees": 29.84,
         "profit": 75.32,
-        "margin": 37.67
+        "margin": 37.67,
+        "totalCost": 124.65
       }
     },
     {
@@ -214,7 +221,8 @@
         "ads": 10.67,
         "totalFees": 76.26,
         "profit": 347.6,
-        "margin": 79.77
+        "margin": 79.77,
+        "totalCost": 88.18
       }
     },
     {
@@ -241,7 +249,8 @@
         "ads": 3.93,
         "totalFees": 10.85,
         "profit": -77.47,
-        "margin": -169.78
+        "margin": -169.78,
+        "totalCost": 123.1
       }
     },
     {
@@ -268,7 +277,8 @@
         "ads": 3.13,
         "totalFees": 13.24,
         "profit": -57.59,
-        "margin": -88.71
+        "margin": -88.71,
+        "totalCost": 122.51
       }
     },
     {
@@ -295,7 +305,8 @@
         "ads": 42.8,
         "totalFees": 104.36,
         "profit": 241.02,
-        "margin": 56.27
+        "margin": 56.27,
+        "totalCost": 187.27
       }
     },
     {
@@ -322,7 +333,8 @@
         "ads": 10.67,
         "totalFees": 76.12,
         "profit": 272.75,
-        "margin": 62.72
+        "margin": 62.72,
+        "totalCost": 162.1
       }
     },
     {
@@ -349,7 +361,8 @@
         "ads": 0.0,
         "totalFees": 38.57,
         "profit": 165.34,
-        "margin": 64.81
+        "margin": 64.81,
+        "totalCost": 89.79
       }
     }
   ]

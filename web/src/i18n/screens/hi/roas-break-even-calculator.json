@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "ब्रेक-ईवन ROAS",
     "row.breakEvenCpa": "ब्रेक-ईवन प्रति ऑर्डर लागत",
     "row.targetRoas": "{pct}% मुनाफ़े के लिए ज़रूरी ROAS",
-    "row.targetCpa": "उस मुनाफ़े के लिए प्रति ऑर्डर अधिकतम लागत"
+    "row.targetCpa": "उस मुनाफ़े के लिए प्रति ऑर्डर अधिकतम लागत",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

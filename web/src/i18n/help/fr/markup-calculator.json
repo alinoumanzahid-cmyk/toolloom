@@ -32,5 +32,19 @@
       "q": "Les taxes, les frais ou la livraison sont-ils inclus ?",
       "a": "Non. Ajoutez ces coûts au chiffre du coût si vous voulez qu'ils soient pris en compte dans le bénéfice."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "La majoration exprime le bénéfice sur le coût. Prix = coût × (1 + majoration). La marge divise le bénéfice par le prix. Incluez les coûts pertinents."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Coût: 80; Taux de marque (%): 25%; Prix de vente = 80 × 1.25 = 100; Bénéfice = 20; Marge (bénéfice sur le prix) = 20/100 = 20%."
+      ]
+    }
   ]
 }

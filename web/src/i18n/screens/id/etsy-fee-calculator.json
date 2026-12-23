@@ -27,6 +27,9 @@
     "row.offsite": "Biaya Offsite Ads",
     "row.fees": "Total biaya Etsy",
     "row.profit": "Laba Anda",
-    "row.margin": "Margin laba"
+    "row.margin": "Margin laba",
+    "merchant.totalCost": "Total biaya",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

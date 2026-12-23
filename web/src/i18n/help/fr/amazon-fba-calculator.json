@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées quelque part ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "La commission est une part du prix. Déduisez logistique, produit, transport, stockage et publicité. Le prix d’équilibre divise les coûts fixes par un moins le taux de commission. Utilisez vos frais réels."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix de vente: 30; Coût du produit (par unité): 8; Frais de vente (%): 15%; Frais d'expédition FBA (par unité): 4.50; Publicité (par unité vendue): 2; Bénéfice par unité = 30 − 8 − 4.50 − 4.50 − 2 = 11; Marge bénéficiaire = 11/30 × 100 ≈ 36.67%."
+      ]
+    }
   ]
 }

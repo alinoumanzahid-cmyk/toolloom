@@ -32,5 +32,19 @@
       "q": "Apakah ini sudah termasuk pajak, biaya, atau ongkos kirim?",
       "a": "Tidak. Tambahkan biaya-biaya itu ke angka modal jika ingin dihitung dalam laba."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Markup adalah persentase laba atas biaya. Harga = biaya × (1 + markup). Margin membagi laba dengan harga. Masukkan semua biaya yang relevan."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Biaya modal: 80; Markup (%): 25%; Harga jual = 80 × 1.25 = 100; Laba = 20; Margin (laba dari harga jual) = 20/100 = 20%."
+      ]
+    }
   ]
 }

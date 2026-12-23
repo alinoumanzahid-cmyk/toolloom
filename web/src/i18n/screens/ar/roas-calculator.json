@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "ROAS التعادل",
     "profit": "الربح بعد الإنفاق الإعلاني",
-    "empty": "أدخل إنفاقك الإعلاني وإيراداتك."
+    "empty": "أدخل إنفاقك الإعلاني وإيراداتك.",
+    "merchant.orders": "عدد الطلبات",
+    "merchant.cpa": "التكلفة لكل طلب",
+    "merchant.quantityError": "أدخل عدداً صحيحاً من 1 إلى 1,000,000.",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

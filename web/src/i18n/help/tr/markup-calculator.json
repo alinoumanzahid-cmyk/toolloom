@@ -32,5 +32,19 @@
       "q": "Vergi, ücret veya kargo dahil mi?",
       "a": "Hayır. Kârda hesaba katılmasını istiyorsanız bu giderleri maliyet rakamına ekleyin."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Fiyat farkı maliyete göre kâr yüzdesidir. Fiyat = maliyet × (1 + fiyat farkı). Marj kârı fiyata böler. Tüm ilgili maliyetleri ekleyin."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Maliyet: 80; Kâr payı (%): 25%; Satış fiyatı = 80 × 1.25 = 100; Kâr = 20; Kâr marjı (fiyat üzerinden kâr) = 20/100 = 20%."
+      ]
+    }
   ]
 }

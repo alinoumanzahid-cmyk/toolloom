@@ -19,6 +19,10 @@
     "row.units": "損益分岐点の販売数",
     "row.revenue": "必要な売上",
     "row.contribution": "1個あたりの限界利益",
-    "row.contributionPct": "限界利益率"
+    "row.contributionPct": "限界利益率",
+    "merchant.expectedUnits": "予想販売数",
+    "merchant.expectedProfit": "この販売数での利益",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

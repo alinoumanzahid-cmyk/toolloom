@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "ROAS di pareggio",
     "profit": "Profitto dopo la spesa pubblicitaria",
-    "empty": "Inserisci la spesa pubblicitaria e le entrate."
+    "empty": "Inserisci la spesa pubblicitaria e le entrate.",
+    "merchant.orders": "Numero di ordini",
+    "merchant.cpa": "Costo per ordine",
+    "merchant.quantityError": "Inserisci un intero da 1 a 1.000.000.",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

@@ -40,5 +40,19 @@
       "q": "I miei dati vengono salvati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Utile = prezzo meno costo. Margine divide utile per prezzo, ricarico per costo. Prezzo obiettivo = costo/(1 − margine). Moltiplica utile unitario per quantità."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Costo: 60; Prezzo di vendita: 100; Profitto = 100 − 60 = 40; Margine di profitto = 40/100 = 40%; Ricarico = 40/60 ≈ 66.67%."
+      ]
+    }
   ]
 }

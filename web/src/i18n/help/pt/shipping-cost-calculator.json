@@ -1,40 +1,54 @@
 {
- "howTo": [
-  "Escolha centímetros e quilos, ou polegadas e libras.",
-  "Digite o comprimento, a largura, a altura e o peso do pacote.",
-  "Informe o divisor, o arredondamento e as tarifas da sua transportadora.",
-  "Veja o peso usado e o custo do frete."
- ],
- "benefits": [
-  "Peso volumétrico (cubado) calculado para você.",
-  "Usa o maior entre o peso real e o volumétrico.",
-  "Arredonda para cima do jeito que as transportadoras fazem.",
-  "Privado: nada é enviado."
- ],
- "examples": [
-  "Um pacote de 40 por 30 por 20 cm pesando 3 kg é cobrado pelo peso volumétrico de 4,8 kg.",
-  "Compare custos mudando a tarifa por quilo."
- ],
- "faq": [
-  {
-   "q": "O que é peso volumétrico?",
-   "a": "É a forma que as transportadoras têm de cobrar por pacotes grandes e leves: comprimento vezes largura vezes altura dividido por um divisor. As transportadoras cobram o maior entre o peso real e o volumétrico."
-  },
-  {
-   "q": "Qual divisor devo usar?",
-   "a": "O que consta nos termos da sua transportadora. 5000 (cm e kg) e 139 (polegadas e libras) são comuns, mas as transportadoras variam."
-  },
-  {
-   "q": "Ele conhece os preços reais das transportadoras?",
-   "a": "Não. Os preços dependem da distância, do serviço e do contrato, então você informa a taxa base e a tarifa da sua tabela de preços. A calculadora faz a conta."
-  },
-  {
-   "q": "O que faz Arredondar o peso para cima?",
-   "a": "Muitas transportadoras cobram em faixas, como 0,5 kg. O peso é arredondado para a próxima faixa. Use 0 para desligar."
-  },
-  {
-   "q": "Meus dados são enviados para algum servidor?",
-   "a": "Não. Tudo é calculado no seu navegador."
-  }
- ]
+  "howTo": [
+    "Escolha centímetros e quilos, ou polegadas e libras.",
+    "Digite o comprimento, a largura, a altura e o peso do pacote.",
+    "Informe o divisor, o arredondamento e as tarifas da sua transportadora.",
+    "Veja o peso usado e o custo do frete."
+  ],
+  "benefits": [
+    "Peso volumétrico (cubado) calculado para você.",
+    "Usa o maior entre o peso real e o volumétrico.",
+    "Arredonda para cima do jeito que as transportadoras fazem.",
+    "Privado: nada é enviado."
+  ],
+  "examples": [
+    "Um pacote de 40 por 30 por 20 cm pesando 3 kg é cobrado pelo peso volumétrico de 4,8 kg.",
+    "Compare custos mudando a tarifa por quilo."
+  ],
+  "faq": [
+    {
+      "q": "O que é peso volumétrico?",
+      "a": "É a forma que as transportadoras têm de cobrar por pacotes grandes e leves: comprimento vezes largura vezes altura dividido por um divisor. As transportadoras cobram o maior entre o peso real e o volumétrico."
+    },
+    {
+      "q": "Qual divisor devo usar?",
+      "a": "O que consta nos termos da sua transportadora. 5000 (cm e kg) e 139 (polegadas e libras) são comuns, mas as transportadoras variam."
+    },
+    {
+      "q": "Ele conhece os preços reais das transportadoras?",
+      "a": "Não. Os preços dependem da distância, do serviço e do contrato, então você informa a taxa base e a tarifa da sua tabela de preços. A calculadora faz a conta."
+    },
+    {
+      "q": "O que faz Arredondar o peso para cima?",
+      "a": "Muitas transportadoras cobram em faixas, como 0,5 kg. O peso é arredondado para a próxima faixa. Use 0 para desligar."
+    },
+    {
+      "q": "Meus dados são enviados para algum servidor?",
+      "a": "Não. Tudo é calculado no seu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Peso volumétrico = comprimento × largura × altura/divisor. Use o maior peso real ou volumétrico, arredondado para cima. Some tarifas e multiplique pelos pacotes."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Comprimento (cm): 40; Largura (cm): 30; Altura (cm): 20; Peso (kg): 3; Divisor volumétrico: 5,000; Peso volumétrico = 40 × 30 × 20 / 5,000 = 4.8 kg; Peso cobrado: 5 kg; Custo do frete = 4 + 5 × 2.5 + 1 = 17.50; Número de pacotes: 3; Custo total do envio = 52.50."
+      ]
+    }
+  ]
 }

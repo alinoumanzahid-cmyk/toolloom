@@ -18,6 +18,8 @@
     "profit": "Ganancia",
     "markupDef": "Recargo (ganancia sobre el costo)",
     "marginDef": "Margen (ganancia sobre el precio)",
-    "note": "El recargo es la ganancia dividida entre el costo. El margen es la ganancia dividida entre el precio de venta, por eso siempre es menor."
+    "note": "El recargo es la ganancia dividida entre el costo. El margen es la ganancia dividida entre el precio de venta, por eso siempre es menor.",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

@@ -36,5 +36,19 @@
       "q": "Werden meine Daten hochgeladen?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Volumengewicht = Länge × Breite × Höhe/Teiler. Das größere reale oder volumetrische Gewicht wird aufgerundet. Gebühren addieren und mit Paketanzahl multiplizieren. Tarife des Beförderers verwenden."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Länge (cm): 40; Breite (cm): 30; Höhe (cm): 20; Gewicht (kg): 3; Volumendivisor: 5,000; Volumengewicht = 40 × 30 × 20 / 5,000 = 4.8 kg; Berechnetes Gewicht: 5 kg; Versandkosten = 4 + 5 × 2.5 + 1 = 17.50; Anzahl Pakete: 3; Gesamte Versandkosten = 52.50."
+      ]
+    }
   ]
 }

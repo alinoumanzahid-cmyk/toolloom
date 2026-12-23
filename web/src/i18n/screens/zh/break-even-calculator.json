@@ -19,6 +19,10 @@
     "row.units": "保本销量",
     "row.revenue": "所需销售额",
     "row.contribution": "每件边际贡献",
-    "row.contributionPct": "边际贡献率"
+    "row.contributionPct": "边际贡献率",
+    "merchant.expectedUnits": "预计销售件数",
+    "merchant.expectedProfit": "此销量下的利润",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

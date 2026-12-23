@@ -36,5 +36,19 @@
       "q": "¿Se suben mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "La comisión de referencia es un porcentaje del precio. Resta logística, producto, transporte, almacenamiento y anuncios. El precio de equilibrio divide costes fijos por uno menos la comisión. Usa tus tarifas reales."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio de venta: 30; Costo del producto (por unidad): 8; Tarifa de recomendación (%): 15%; Tarifa de gestión logística de FBA (por unidad): 4.50; Publicidad (por unidad vendida): 2; Ganancia por unidad = 30 − 8 − 4.50 − 4.50 − 2 = 11; Margen de ganancia = 11/30 × 100 ≈ 36.67%."
+      ]
+    }
   ]
 }

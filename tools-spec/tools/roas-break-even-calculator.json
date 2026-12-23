@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Break-even ROAS and maximum advertising cost",
+      "paragraphs": [
+        "Calculate contribution before ads by subtracting product, shipping, marketplace and other costs from order revenue. Break-even ROAS equals revenue divided by this contribution, and break-even CPA equals contribution. A target profit reduces allowable ad cost; the target is infeasible if it consumes the entire contribution."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Selling price (what the customer pays): 50; Product cost: 20; Shipping and packaging you pay: 5; Profit per order before ads = 50 − 20 − 5 = 25; Break-even ROAS = 50/25 = 2x; Break-even cost per order = 25."
+      ]
+    }
   ]
 }

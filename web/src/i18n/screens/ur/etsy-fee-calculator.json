@@ -27,6 +27,9 @@
     "row.offsite": "Offsite Ads فیس",
     "row.fees": "Etsy کی کل فیس",
     "row.profit": "آپ کا منافع",
-    "row.margin": "منافع کا مارجن"
+    "row.margin": "منافع کا مارجن",
+    "merchant.totalCost": "کل اخراجات",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

@@ -25,7 +25,8 @@
         "planShare": 0.39,
         "profit": 18.74,
         "margin": 34.7,
-        "monthlyProfit": 1874.0
+        "monthlyProfit": 1874.0,
+        "totalCost": 35.26
       }
     },
     {
@@ -52,7 +53,8 @@
         "planShare": 0.0,
         "profit": 19.13,
         "margin": 35.43,
-        "monthlyProfit": 0.0
+        "monthlyProfit": -39.0,
+        "totalCost": 34.87
       }
     },
     {
@@ -79,7 +81,8 @@
         "planShare": 0.39,
         "profit": 9.23,
         "margin": 20.88,
-        "monthlyProfit": 923.0
+        "monthlyProfit": 923.0,
+        "totalCost": 34.97
       }
     },
     {
@@ -106,7 +109,8 @@
         "planShare": 0.42,
         "profit": 25.16,
         "margin": 18.8,
-        "monthlyProfit": 6290.0
+        "monthlyProfit": 6290.0,
+        "totalCost": 108.65
       }
     },
     {
@@ -133,7 +137,8 @@
         "planShare": 3.99,
         "profit": 78.32,
         "margin": 41.18,
-        "monthlyProfit": 7832.0
+        "monthlyProfit": 7832.0,
+        "totalCost": 111.86
       }
     },
     {
@@ -160,7 +165,8 @@
         "planShare": 10.78,
         "profit": 44.15,
         "margin": 44.02,
-        "monthlyProfit": 1633.55
+        "monthlyProfit": 1633.41,
+        "totalCost": 56.14
       }
     },
     {
@@ -187,7 +193,8 @@
         "planShare": 10.78,
         "profit": 1.1,
         "margin": 1.13,
-        "monthlyProfit": 40.7
+        "monthlyProfit": 40.56,
+        "totalCost": 96.1
       }
     },
     {
@@ -214,7 +221,8 @@
         "planShare": 0.39,
         "profit": 20.99,
         "margin": 19.65,
-        "monthlyProfit": 2099.0
+        "monthlyProfit": 2099.0,
+        "totalCost": 85.83
       }
     },
     {
@@ -241,7 +249,8 @@
         "planShare": 1.05,
         "profit": 72.55,
         "margin": 71.61,
-        "monthlyProfit": 7255.0
+        "monthlyProfit": 7255.0,
+        "totalCost": 28.76
       }
     },
     {
@@ -268,7 +277,8 @@
         "planShare": 10.5,
         "profit": -75.38,
         "margin": -136.78,
-        "monthlyProfit": -753.8
+        "monthlyProfit": -753.8,
+        "totalCost": 130.49
       }
     },
     {
@@ -295,7 +305,8 @@
         "planShare": 10.78,
         "profit": -66.81,
         "margin": -161.18,
-        "monthlyProfit": -2471.97
+        "monthlyProfit": -2472.11,
+        "totalCost": 108.26
       }
     },
     {
@@ -322,7 +333,8 @@
         "planShare": 0.42,
         "profit": 51.83,
         "margin": 60.01,
-        "monthlyProfit": 12957.5
+        "monthlyProfit": 12957.5,
+        "totalCost": 34.54
       }
     }
   ]

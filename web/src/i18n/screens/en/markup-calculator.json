@@ -18,6 +18,8 @@
     "profit": "Profit",
     "markupDef": "Markup (profit on cost)",
     "marginDef": "Margin (profit on price)",
-    "note": "Markup is profit divided by cost. Margin is profit divided by the selling price, so it is always lower."
+    "note": "Markup is profit divided by cost. Margin is profit divided by the selling price, so it is always lower.",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

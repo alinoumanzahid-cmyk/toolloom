@@ -36,5 +36,19 @@
       "q": "¿Se suben mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El ingreso es precio descontado más envío. Resta producto, envío, embalaje, anuncios y comisiones y reparte la suscripción entre pedidos. Sin pedidos, la suscripción sigue siendo un coste mensual."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio del producto: 50; Descuento (%): 10%; Envío que cobras: 5; El cliente paga = 50 × 0.9 + 5 = 50; Precio mensual del plan: 39; Pedidos al mes: 100; Costo del plan por pedido = 39/100 = 0.39."
+      ]
+    }
   ]
 }

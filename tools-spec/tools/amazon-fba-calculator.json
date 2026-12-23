@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How Amazon FBA profit and break-even price are calculated",
+      "paragraphs": [
+        "Referral fees are a share of selling price. Subtract fulfilment, product, inbound freight, storage, ads and other costs to estimate profit per unit. Break-even price divides the non-percentage costs by one minus the referral rate. Adjust the inputs to match the fees quoted for your product."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Selling price: 30; Cost of the product (per unit): 8; Referral fee (%): 15%; FBA fulfilment fee (per unit): 4.50; Advertising (per unit sold): 2; Profit per unit = 30 − 8 − 4.50 − 4.50 − 2 = 11; Profit margin = 11/30 × 100 ≈ 36.67%."
+      ]
+    }
   ]
 }

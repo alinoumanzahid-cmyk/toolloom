@@ -41,6 +41,11 @@
     "row.charge": "تكلفة الشحن",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (حجمي)",
-    "chargeable.actual": "{value} {unit} (فعلي)"
+    "chargeable.actual": "{value} {unit} (فعلي)",
+    "merchant.quantity": "عدد الطرود",
+    "merchant.quantityError": "أدخل عدداً صحيحاً من 1 إلى 1,000,000.",
+    "merchant.shipmentTotal": "إجمالي تكلفة الشحنة",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

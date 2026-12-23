@@ -41,6 +41,11 @@
     "row.charge": "شپنگ کی لاگت",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (والیومیٹرک)",
-    "chargeable.actual": "{value} {unit} (اصل)"
+    "chargeable.actual": "{value} {unit} (اصل)",
+    "merchant.quantity": "پارسل کی تعداد",
+    "merchant.quantityError": "1 سے 1,000,000 تک مکمل عدد داخل کریں۔",
+    "merchant.shipmentTotal": "کل ترسیلی لاگت",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées quelque part ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "La contribution est prix moins coût variable. Les unités nécessaires sont coûts fixes plus bénéfice cible divisés par contribution, arrondis au supérieur. Utilisez la même période."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Coûts fixes (loyer, logiciels, salaires): 5,000; Prix de vente par unité: 50; Coût variable par unité: 30; Contribution par unité = 20; Unités au seuil de rentabilité = 5,000/20 = 250; Bénéfice souhaité: 2,000; Unités pour atteindre votre objectif de bénéfice = 7,000/20 = 350."
+      ]
+    }
   ]
 }

@@ -27,6 +27,9 @@
     "row.offsite": "Tarifa de Offsite Ads",
     "row.fees": "Total de tarifas de Etsy",
     "row.profit": "Tu ganancia",
-    "row.margin": "Margen de ganancia"
+    "row.margin": "Margen de ganancia",
+    "merchant.totalCost": "Costes totales",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

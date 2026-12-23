@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { formatMoney } from '@/lib/finance/money';
+import { ACCOUNT_CURRENCIES, formatAccountMoney, formatMoney } from '@/lib/finance/money';
 import {
   amazonProfit, breakEven, ebayProfit, etsyProfit, roasBreakEven, shippingCost, shopifyProfit, splitTax, taxCalc, type TaxMode,
 } from '@/lib/finance/seller';
@@ -15,12 +15,13 @@ type Group = { title: string; fields: FieldDef[] };
 type Row = { id: string; label: string; value: string; strong?: boolean };
 type Computed = { rows: Row[]; error?: never } | { error: string; rows?: never };
 
-const m = (n: number) => formatMoney(n);
 const fmtPct = (n: number | null, na: string) => (n === null ? na : `${n.toLocaleString('en-US', { maximumFractionDigits: 2 })}%`);
 
 /** Shared layout: groups of number fields on the left, results on the right. Blank optional fields count as 0. */
-function SimpleCalc({ groups, compute, note, emptyText, example = {} }: { groups: Group[]; compute: (v: Record<string, number>) => Computed; note?: string; emptyText?: string; example?: Record<string, string> }) {
-  const { s } = useScreen();
+function SimpleCalc({ groups, compute, note, emptyText, example = {} }: { groups: Group[]; compute: (v: Record<string, number>, money: (n: number) => string) => Computed; note?: string; emptyText?: string; example?: Record<string, string> }) {
+  const { s, locale } = useScreen();
+  const [currency, setCurrency] = useState('');
+  const money = (value: number) => currency ? formatAccountMoney(value,locale,currency) : formatMoney(value);
   const all = groups.flatMap((g) => g.fields);
   const [vals, setVals] = useState<Record<string, string>>(() => Object.fromEntries(all.map((f) => [f.key, example[f.key] ?? f.def ?? ''])));
   let error = '';
@@ -35,12 +36,20 @@ function SimpleCalc({ groups, compute, note, emptyText, example = {} }: { groups
     if (f.max !== undefined && n > f.max) { error ||= s('error.max', { label: f.label, max: f.max }); continue; }
     parsed[f.key] = n;
   }
-  const res = !error && !missing ? compute(parsed) : null;
+  const res = !error && !missing ? compute(parsed,money) : null;
   if (res && res.error) error = res.error;
   const rows = res && !res.error ? res.rows : null;
+  function download() {
+    const quote = (value: string) => '"' + value.replaceAll('"','""') + '"';
+    const csv = [['Metric','Value'], ...((rows ?? []).map(row=>[row.label,row.value]))].map(row=>row.map(quote).join(',')).join('\n');
+    const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+    const link=document.createElement('a'); link.href=url; link.download='calculation.csv'; link.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
   return (
     <div className="calc-grid">
       <div>
+        <label className="field"><span>{s('forex.currency')}</span><select value={currency} onChange={event=>setCurrency(event.target.value)}><option value="">{s('loan.currencyDefault')}</option>{ACCOUNT_CURRENCIES.map(code=><option key={code}>{code}</option>)}</select></label>
         {groups.map((g) => (
           <Card key={g.title} title={g.title}>
             <div className="controls">
@@ -56,6 +65,7 @@ function SimpleCalc({ groups, compute, note, emptyText, example = {} }: { groups
             {rows.map((r) => <div key={r.id}><dt>{r.label}</dt><dd data-testid={`r-${r.id}`}>{r.strong ? <strong>{r.value}</strong> : r.value}</dd></div>)}
           </dl>
         ) : !error && <p className="muted">{emptyText ?? s('empty')}</p>}
+        {rows && <div className="actions"><button type="button" className="btn" onClick={download}>{s('common.download')} CSV</button></div>}
         {note && <p className="muted"><small>{note}</small></p>}
       </Card>
     </div>
@@ -85,7 +95,7 @@ export function EtsyFeeCalculator() {
           { key: 'offsiteCap', label: s('field.offsiteCap'), def: '100' },
         ] },
       ]}
-      compute={(v) => {
+      compute={(v,m) => {
         const r = etsyProfit({ price: v.price, shipCharged: v.shipCharged, shipCost: v.shipCost, itemCost: v.itemCost, listingFee: v.listingFee, txnPct: v.txnPct, procPct: v.procPct, procFixed: v.procFixed, offsitePct: v.offsitePct, offsiteCap: v.offsiteCap });
         return { rows: [
           { id: 'revenue', label: s('row.revenue'), value: m(r.revenue) },
@@ -95,6 +105,7 @@ export function EtsyFeeCalculator() {
           { id: 'offsite', label: s('row.offsite'), value: m(r.offsite) },
           { id: 'fees', label: s('row.fees'), value: m(r.totalFees) },
           { id: 'profit', label: s('row.profit'), value: m(r.profit), strong: true },
+          { id: 'totalCost', label: s('merchant.totalCost'), value: m(r.totalCost) },
           { id: 'margin', label: s('row.margin'), value: pct(r.margin) },
         ] };
       }}
@@ -126,7 +137,7 @@ export function EbayFeeCalculator() {
           { key: 'adPct', label: s('field.adPct'), def: '0', max: 100 },
         ] },
       ]}
-      compute={(v) => {
+      compute={(v,m) => {
         const r = ebayProfit({ price: v.price, shipCharged: v.shipCharged, taxPct: v.taxPct, fvfPct: v.fvfPct, tierAbove: v.tierAbove, tierPct: v.tierPct, perOrderLow: v.perOrderLow, perOrderHigh: v.perOrderHigh, adPct: v.adPct, itemCost: v.itemCost, shipCost: v.shipCost });
         return { rows: [
           { id: 'buyerTotal', label: s('row.buyerTotal'), value: m(r.buyerTotal) },
@@ -135,6 +146,7 @@ export function EbayFeeCalculator() {
           { id: 'ads', label: s('row.ads'), value: m(r.ads) },
           { id: 'fees', label: s('row.fees'), value: m(r.totalFees) },
           { id: 'profit', label: s('row.profit'), value: m(r.profit), strong: true },
+          { id: 'totalCost', label: s('merchant.totalCost'), value: m(r.totalCost) },
           { id: 'margin', label: s('row.margin'), value: pct(r.margin) },
         ] };
       }}
@@ -163,12 +175,13 @@ export function AmazonFbaCalculator() {
           { key: 'fbaFee', label: s('field.fbaFee'), required: true },
         ] },
       ]}
-      compute={(v) => {
+      compute={(v,m) => {
         const r = amazonProfit({ price: v.price, itemCost: v.itemCost, referralPct: v.referralPct, fbaFee: v.fbaFee, inbound: v.inbound, storage: v.storage, adCost: v.adCost, other: v.other });
         return { rows: [
           { id: 'referral', label: s('row.referral'), value: m(r.referral) },
           { id: 'fees', label: s('row.fees'), value: m(r.totalFees) },
           { id: 'profit', label: s('row.profit'), value: m(r.profit), strong: true },
+          { id: 'totalCost', label: s('merchant.totalCost'), value: m(r.totalCost) },
           { id: 'margin', label: s('row.margin'), value: pct(r.margin) },
           { id: 'roi', label: s('row.roi'), value: pct(r.roi) },
           { id: 'breakEven', label: s('row.breakEven'), value: r.breakEvenPrice === null ? s('na') : m(r.breakEvenPrice) },
@@ -203,7 +216,7 @@ export function ShopifyProfitCalculator() {
           { key: 'ordersPerMonth', label: s('field.ordersPerMonth'), def: '100' },
         ] },
       ]}
-      compute={(v) => {
+      compute={(v,m) => {
         const r = shopifyProfit({ price: v.price, discountPct: v.discountPct, shipCharged: v.shipCharged, shipCost: v.shipCost, itemCost: v.itemCost, payPct: v.payPct, payFixed: v.payFixed, thirdPartyPct: v.thirdPartyPct, adCost: v.adCost, packaging: v.packaging, planMonthly: v.planMonthly, ordersPerMonth: v.ordersPerMonth });
         return { rows: [
           { id: 'revenue', label: s('row.revenue'), value: m(r.revenue) },
@@ -211,6 +224,7 @@ export function ShopifyProfitCalculator() {
           { id: 'thirdParty', label: s('row.thirdParty'), value: m(r.thirdParty) },
           { id: 'plan', label: s('row.plan'), value: m(r.planShare) },
           { id: 'profit', label: s('row.profit'), value: m(r.profit), strong: true },
+          { id: 'totalCost', label: s('merchant.totalCost'), value: m(r.totalCost) },
           { id: 'margin', label: s('row.margin'), value: pct(r.margin) },
           { id: 'monthly', label: s('row.monthly'), value: m(r.monthlyProfit) },
         ] };
@@ -230,8 +244,9 @@ export function BreakEvenCalculator() {
         { key: 'price', label: s('field.price'), required: true },
         { key: 'variable', label: s('field.variable'), hint: s('field.variable.hint'), required: true },
         { key: 'target', label: s('field.target'), hint: s('field.target.hint') },
+        { key: 'expectedUnits', label: s('merchant.expectedUnits'), def: '0' },
       ] }]}
-      compute={(v) => {
+      compute={(v,m) => {
         const r = breakEven(v.fixed, v.price, v.variable, v.target);
         if (!r.possible) return { error: s('error.impossible') };
         return { rows: [
@@ -239,6 +254,7 @@ export function BreakEvenCalculator() {
           { id: 'revenue', label: s('row.revenue'), value: m(r.revenue) },
           { id: 'contribution', label: s('row.contribution'), value: m(r.contribution) },
           { id: 'contributionPct', label: s('row.contributionPct'), value: pct(r.contributionPct) },
+          { id: 'expectedProfit',label:s('merchant.expectedProfit'),value:m(r.contribution*Math.floor(v.expectedUnits)-v.fixed) },
         ] };
       }}
     />
@@ -260,7 +276,7 @@ export function RoasBreakEvenCalculator() {
         { key: 'otherCost', label: s('field.otherCost') },
         { key: 'targetProfitPct', label: s('field.targetProfitPct'), hint: s('field.targetProfitPct.hint'), max: 100 },
       ] }]}
-      compute={(v) => {
+      compute={(v,m) => {
         const r = roasBreakEven({ price: v.price, productCost: v.productCost, shipCost: v.shipCost, feePct: v.feePct, feeFixed: v.feeFixed, otherCost: v.otherCost, targetProfitPct: v.targetProfitPct });
         if (!r.possible) return { error: s('error.impossible', { amount: m(r.profitBeforeAds) }) };
         const rows: Row[] = [
@@ -352,7 +368,10 @@ export const GstCalculator = () => (
 );
 
 export function ShippingCostCalculator() {
-  const { s } = useScreen();
+  const { s, locale } = useScreen();
+  const [currency,setCurrency] = useState('');
+  const [quantity,setQuantity] = useState('1');
+  const m = (value:number)=>currency?formatAccountMoney(value,locale,currency):formatMoney(value);
   const [system, setSystem] = useState<'metric' | 'imperial'>('metric');
   const [v, setV] = useState({ length: '', width: '', height: '', weight: '', divisor: '5000', step: '0.5', base: '', perUnit: '', handling: '' });
   const set = (k: keyof typeof v) => (x: string) => setV({ ...v, [k]: x });
@@ -366,6 +385,8 @@ export function ShippingCostCalculator() {
     const x = n(k);
     if (v[k].trim() !== '' && (x === null || x < 0)) { error ||= s('error.zeroOrMore', { label }); }
   }
+  const qty = num(quantity);
+  if (qty===null || !Number.isInteger(qty) || qty<1 || qty>1e6) error ||= s('merchant.quantityError');
   const ready = !error && len !== null && wid !== null && hei !== null && wt !== null && rate !== null;
   if (ready && !(div !== null && div > 0)) error = s('error.divisor');
   const r = ready && !error ? shippingCost({ length: len, width: wid, height: hei, weight: wt, divisor: div ?? 0, step: st ?? 0, base: n('base') ?? 0, perUnit: rate, handling: n('handling') ?? 0 }) : null;
@@ -387,6 +408,8 @@ export function ShippingCostCalculator() {
         </Card>
         <Card title={s('card.rates')}>
           <div className="controls">
+            <label className="field"><span>{s('forex.currency')}</span><select value={currency} onChange={event=>setCurrency(event.target.value)}><option value="">{s('loan.currencyDefault')}</option>{ACCOUNT_CURRENCIES.map(code=><option key={code}>{code}</option>)}</select></label>
+            <Field label={s('merchant.quantity')} value={quantity} onChange={setQuantity}/>
             <Field label={s('field.divisor')} hint={metric ? s('field.divisor.hintMetric') : s('field.divisor.hintImperial')} value={v.divisor} onChange={set('divisor')} />
             <Field label={s('field.step', { unit: u })} hint={s('field.step.hint')} value={v.step} onChange={set('step')} />
             <Field label={s('field.base')} value={v.base} onChange={set('base')} />
@@ -404,6 +427,7 @@ export function ShippingCostCalculator() {
             <div><dt>{s('row.chargeable')}</dt><dd data-testid="r-chargeable">{r.usesDimensional ? s('chargeable.volumetric', { value: r.chargeable, unit: u }) : s('chargeable.actual', { value: r.chargeable, unit: u })}</dd></div>
             <div><dt>{s('row.billable')}</dt><dd data-testid="r-billable">{s('weightValue', { value: r.billable, unit: u })}</dd></div>
             <div><dt>{s('row.charge')}</dt><dd data-testid="r-charge"><strong>{m(r.charge)}</strong></dd></div>
+            <div><dt>{s('merchant.shipmentTotal')}</dt><dd data-testid="r-shipmentTotal">{m(r.charge*(qty??1))}</dd></div>
           </dl>
         ) : !error && <p className="muted">{s('empty')}</p>}
       </Card>

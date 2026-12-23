@@ -19,6 +19,10 @@
     "row.units": "Unidades de equilibrio",
     "row.revenue": "Ventas necesarias",
     "row.contribution": "Contribución por unidad",
-    "row.contributionPct": "Margen de contribución"
+    "row.contributionPct": "Margen de contribución",
+    "merchant.expectedUnits": "Unidades de venta previstas",
+    "merchant.expectedProfit": "Beneficio a este volumen",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

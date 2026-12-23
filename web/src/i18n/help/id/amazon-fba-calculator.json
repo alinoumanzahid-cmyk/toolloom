@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Biaya referensi adalah bagian harga jual. Kurangi fulfilment, produk, pengiriman, penyimpanan dan iklan. Harga impas membagi biaya tetap dengan satu kurang tarif komisi. Gunakan tarif aktual."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga jual: 30; Modal produk (per unit): 8; Biaya referral (%): 15%; Biaya fulfillment FBA (per unit): 4.50; Iklan (per unit terjual): 2; Laba per unit = 30 − 8 − 4.50 − 4.50 − 2 = 11; Margin laba = 11/30 × 100 ≈ 36.67%."
+      ]
+    }
   ]
 }

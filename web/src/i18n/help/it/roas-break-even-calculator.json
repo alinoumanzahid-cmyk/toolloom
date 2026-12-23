@@ -36,5 +36,19 @@
       "q": "I miei dati vengono caricati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Utile prima degli annunci = ricavo meno costi. ROAS di pareggio = ricavo/contributo; CPA massimo = contributo. L’utile obiettivo riduce la spesa pubblicitaria ammissibile."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo di vendita (quello che paga il cliente): 50; Costo del prodotto: 20; Spedizione e imballaggio che paghi tu: 5; Profitto per ordine prima della pubblicità = 50 − 20 − 5 = 25; ROAS di pareggio = 50/25 = 2x; Costo per ordine di pareggio = 25."
+      ]
+    }
   ]
 }

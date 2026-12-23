@@ -27,6 +27,9 @@
     "row.plan": "Стоимость тарифа на заказ",
     "row.profit": "Прибыль с заказа",
     "row.margin": "Рентабельность",
-    "row.monthly": "Прибыль за месяц"
+    "row.monthly": "Прибыль за месяц",
+    "merchant.totalCost": "Общие затраты",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

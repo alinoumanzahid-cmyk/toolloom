@@ -19,6 +19,10 @@
     "row.units": "بریک ایون یونٹس",
     "row.revenue": "درکار فروخت",
     "row.contribution": "فی یونٹ حصہ",
-    "row.contributionPct": "کنٹری بیوشن مارجن"
+    "row.contributionPct": "کنٹری بیوشن مارجن",
+    "merchant.expectedUnits": "متوقع فروخت شدہ یونٹس",
+    "merchant.expectedProfit": "اس مقدار پر منافع",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

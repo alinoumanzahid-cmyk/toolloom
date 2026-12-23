@@ -22,6 +22,9 @@
     "row.profit": "فی یونٹ منافع",
     "row.margin": "منافع کا مارجن",
     "row.roi": "پروڈکٹ کی لاگت پر ROI",
-    "row.breakEven": "بریک ایون قیمت"
+    "row.breakEven": "بریک ایون قیمت",
+    "merchant.totalCost": "کل اخراجات",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

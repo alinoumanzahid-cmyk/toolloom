@@ -41,6 +41,11 @@
     "row.charge": "Kargo maliyeti",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (hacimsel)",
-    "chargeable.actual": "{value} {unit} (gerçek)"
+    "chargeable.actual": "{value} {unit} (gerçek)",
+    "merchant.quantity": "Paket sayısı",
+    "merchant.quantityError": "1 ile 1.000.000 arasında tam sayı girin.",
+    "merchant.shipmentTotal": "Toplam gönderim maliyeti",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

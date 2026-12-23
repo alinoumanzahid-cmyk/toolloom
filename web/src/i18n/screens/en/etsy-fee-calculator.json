@@ -27,6 +27,9 @@
     "row.offsite": "Offsite Ads fee",
     "row.fees": "Total Etsy fees",
     "row.profit": "Your profit",
-    "row.margin": "Profit margin"
+    "row.margin": "Profit margin",
+    "merchant.totalCost": "Total costs",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

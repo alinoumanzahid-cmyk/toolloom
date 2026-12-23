@@ -27,6 +27,9 @@
     "row.ads": "Frais de publicité",
     "row.fees": "Total des frais eBay",
     "row.profit": "Votre bénéfice",
-    "row.margin": "Marge bénéficiaire"
+    "row.margin": "Marge bénéficiaire",
+    "merchant.totalCost": "Coûts totaux",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

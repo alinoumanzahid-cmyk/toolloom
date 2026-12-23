@@ -27,6 +27,9 @@
     "row.offsite": "Frais Offsite Ads",
     "row.fees": "Total des frais Etsy",
     "row.profit": "Votre bénéfice",
-    "row.margin": "Marge bénéficiaire"
+    "row.margin": "Marge bénéficiaire",
+    "merchant.totalCost": "Coûts totaux",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

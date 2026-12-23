@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées quelque part ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le revenu inclut article et port facturé. Additionnez transaction, paiement, annonce et publicité externe plafonnée. Déduisez les coûts. Utilisez les taux de votre boutique."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix de l'article: 25; Frais de transaction (%): 6.5%; Traitement du paiement (%): 3%; Frais fixes de traitement du paiement: 0.25; Frais de mise en vente: 0.20; Total des frais Etsy = 1.63 + 1.00 + 0.20 = 2.83; Coût de l'article (matériaux, fabrication): 7; Livraison que vous payez: 4.50; Votre bénéfice = 25 − 2.83 − 7 − 4.50 = 10.67."
+      ]
+    }
   ]
 }

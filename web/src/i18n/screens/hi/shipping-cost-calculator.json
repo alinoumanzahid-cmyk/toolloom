@@ -41,6 +41,11 @@
     "row.charge": "शिपिंग लागत",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (वॉल्यूमेट्रिक)",
-    "chargeable.actual": "{value} {unit} (असली)"
+    "chargeable.actual": "{value} {unit} (असली)",
+    "merchant.quantity": "पार्सल की संख्या",
+    "merchant.quantityError": "1 से 1,000,000 तक पूर्णांक दर्ज करें।",
+    "merchant.shipmentTotal": "कुल शिपमेंट लागत",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

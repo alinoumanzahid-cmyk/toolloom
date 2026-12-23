@@ -41,6 +41,11 @@
     "row.charge": "Versandkosten",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (Volumen)",
-    "chargeable.actual": "{value} {unit} (tatsächlich)"
+    "chargeable.actual": "{value} {unit} (tatsächlich)",
+    "merchant.quantity": "Anzahl Pakete",
+    "merchant.quantityError": "Geben Sie eine ganze Zahl von 1 bis 1.000.000 ein.",
+    "merchant.shipmentTotal": "Gesamte Versandkosten",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

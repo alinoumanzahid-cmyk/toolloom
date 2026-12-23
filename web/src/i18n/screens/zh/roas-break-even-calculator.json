@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "保本 ROAS",
     "row.breakEvenCpa": "保本单笔订单成本",
     "row.targetRoas": "达到 {pct}% 利润所需的 ROAS",
-    "row.targetCpa": "该利润下的最高单笔订单成本"
+    "row.targetCpa": "该利润下的最高单笔订单成本",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

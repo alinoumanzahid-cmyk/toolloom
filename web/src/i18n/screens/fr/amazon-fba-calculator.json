@@ -22,6 +22,9 @@
     "row.profit": "Bénéfice par unité",
     "row.margin": "Marge bénéficiaire",
     "row.roi": "ROI sur le coût du produit",
-    "row.breakEven": "Prix d'équilibre"
+    "row.breakEven": "Prix d'équilibre",
+    "merchant.totalCost": "Coûts totaux",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

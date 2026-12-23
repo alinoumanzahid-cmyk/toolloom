@@ -1,4 +1,58 @@
-{"howTo":["Para conferir um preço, digite o custo e o preço de venda.","Veja o lucro, a margem de lucro e o markup.","Para definir um preço, digite o custo e escolha uma margem ou um markup desejado.","Veja o preço de venda necessário e o lucro que ele dá."],
-"benefits":["Mostra margem e markup lado a lado, para você nunca confundir os dois.","Funciona nos dois sentidos: do preço para o lucro, ou da margem ou markup desejado para o preço.","Funciona em qualquer moeda, com mensagens claras quando um número não é possível.","Privado e instantâneo: nada do que você digita sai do navegador."],
-"examples":["Custo 60 e preço 100 dão lucro de 40, margem de 40% e markup de 66,67%.","Para ter 40% de margem sobre um custo de 60, venda a 100. Um markup de 40% daria apenas 84."],
-"faq":[{"q":"Qual a diferença entre margem e markup?","a":"Margem é o lucro como porcentagem do preço de venda. Markup é o lucro como porcentagem do custo. Para a mesma venda, o markup é sempre o número maior, a menos que o lucro seja zero."},{"q":"Como calculo a margem de lucro?","a":"Subtraia o custo do preço, divida pelo preço e multiplique por 100. Para preço 100 e custo 60, a margem é (100 - 60) / 100 = 40%."},{"q":"Como acho o preço para uma margem desejada?","a":"Divida o custo por 1 menos a margem em decimal. Com custo 60 e margem de 40%, o preço é 60 / 0,6 = 100."},{"q":"Por que a margem não pode ser 100% ou mais?","a":"Uma margem de 100% significaria custo zero, então o preço seria ilimitado. As margens devem ficar abaixo de 100%."},{"q":"Inclui impostos, frete ou taxas?","a":"Não. Some esses itens ao custo antes, se quiser que apareçam, para o resultado mostrar o seu lucro real."},{"q":"Meus dados são guardados?","a":"Não. Tudo é calculado no seu navegador."}]}
+{
+  "howTo": [
+    "Para conferir um preço, digite o custo e o preço de venda.",
+    "Veja o lucro, a margem de lucro e o markup.",
+    "Para definir um preço, digite o custo e escolha uma margem ou um markup desejado.",
+    "Veja o preço de venda necessário e o lucro que ele dá."
+  ],
+  "benefits": [
+    "Mostra margem e markup lado a lado, para você nunca confundir os dois.",
+    "Funciona nos dois sentidos: do preço para o lucro, ou da margem ou markup desejado para o preço.",
+    "Funciona em qualquer moeda, com mensagens claras quando um número não é possível.",
+    "Privado e instantâneo: nada do que você digita sai do navegador."
+  ],
+  "examples": [
+    "Custo 60 e preço 100 dão lucro de 40, margem de 40% e markup de 66,67%.",
+    "Para ter 40% de margem sobre um custo de 60, venda a 100. Um markup de 40% daria apenas 84."
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre margem e markup?",
+      "a": "Margem é o lucro como porcentagem do preço de venda. Markup é o lucro como porcentagem do custo. Para a mesma venda, o markup é sempre o número maior, a menos que o lucro seja zero."
+    },
+    {
+      "q": "Como calculo a margem de lucro?",
+      "a": "Subtraia o custo do preço, divida pelo preço e multiplique por 100. Para preço 100 e custo 60, a margem é (100 - 60) / 100 = 40%."
+    },
+    {
+      "q": "Como acho o preço para uma margem desejada?",
+      "a": "Divida o custo por 1 menos a margem em decimal. Com custo 60 e margem de 40%, o preço é 60 / 0,6 = 100."
+    },
+    {
+      "q": "Por que a margem não pode ser 100% ou mais?",
+      "a": "Uma margem de 100% significaria custo zero, então o preço seria ilimitado. As margens devem ficar abaixo de 100%."
+    },
+    {
+      "q": "Inclui impostos, frete ou taxas?",
+      "a": "Não. Some esses itens ao custo antes, se quiser que apareçam, para o resultado mostrar o seu lucro real."
+    },
+    {
+      "q": "Meus dados são guardados?",
+      "a": "Não. Tudo é calculado no seu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Lucro = preço menos custo. Margem divide lucro por preço, markup por custo. Preço alvo = custo/(1 − margem). Multiplique lucro unitário pela quantidade."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Custo: 60; Preço de venda: 100; Lucro = 100 − 60 = 40; Margem de lucro = 40/100 = 40%; Markup = 40/60 ≈ 66.67%."
+      ]
+    }
+  ]
+}

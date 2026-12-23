@@ -41,6 +41,11 @@
     "row.charge": "배송비",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (부피)",
-    "chargeable.actual": "{value} {unit} (실제)"
+    "chargeable.actual": "{value} {unit} (실제)",
+    "merchant.quantity": "소포 수",
+    "merchant.quantityError": "1부터 1,000,000까지 정수를 입력하세요.",
+    "merchant.shipmentTotal": "총 배송비",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

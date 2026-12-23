@@ -36,5 +36,19 @@
       "q": "I miei dati vengono caricati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Il ricavo include articolo e spedizione addebitata. Somma commissioni di transazione, pagamento, inserzione e pubblicità esterna con tetto. Sottrai tutti i costi. Usa le tariffe del negozio."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo dell'articolo: 25; Commissione di transazione (%): 6.5%; Elaborazione dei pagamenti (%): 3%; Commissione fissa di elaborazione dei pagamenti: 0.25; Commissione di inserzione: 0.20; Totale commissioni Etsy = 1.63 + 1.00 + 0.20 = 2.83; Costo dell'articolo (materiali, lavorazione): 7; Spedizione che paghi tu: 4.50; Il tuo profitto = 25 − 2.83 − 7 − 4.50 = 10.67."
+      ]
+    }
   ]
 }

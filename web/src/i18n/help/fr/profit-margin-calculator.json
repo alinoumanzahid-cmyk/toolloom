@@ -40,5 +40,19 @@
       "q": "Mes données sont-elles enregistrées ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Bénéfice = prix moins coût. Marge divise bénéfice par prix, majoration par coût. Prix cible = coût/(1 − marge). Multipliez bénéfice unitaire par quantité."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Coût: 60; Prix de vente: 100; Bénéfice = 100 − 60 = 40; Marge bénéficiaire = 40/100 = 40%; Coefficient de majoration = 40/60 ≈ 66.67%."
+      ]
+    }
   ]
 }

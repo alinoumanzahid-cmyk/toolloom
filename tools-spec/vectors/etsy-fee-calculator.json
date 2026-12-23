@@ -24,7 +24,8 @@
         "offsite": 0.0,
         "totalFees": 2.83,
         "profit": 10.67,
-        "margin": 42.68
+        "margin": 42.68,
+        "totalCost": 14.33
       }
     },
     {
@@ -50,7 +51,8 @@
         "offsite": 0.0,
         "totalFees": 6.79,
         "profit": 18.05,
-        "margin": 27.03
+        "margin": 27.03,
+        "totalCost": 48.72
       }
     },
     {
@@ -76,7 +78,8 @@
         "offsite": 0.0,
         "totalFees": 15.39,
         "profit": 66.48,
-        "margin": 42.27
+        "margin": 42.27,
+        "totalCost": 90.8
       }
     },
     {
@@ -102,7 +105,8 @@
         "offsite": 43.79,
         "totalFees": 71.97,
         "profit": 199.44,
-        "margin": 68.32
+        "margin": 68.32,
+        "totalCost": 92.47
       }
     },
     {
@@ -128,7 +132,8 @@
         "offsite": 0.0,
         "totalFees": 11.76,
         "profit": 45.29,
-        "margin": 38.06
+        "margin": 38.06,
+        "totalCost": 73.72
       }
     },
     {
@@ -154,7 +159,8 @@
         "offsite": 0.0,
         "totalFees": 15.23,
         "profit": 51.3,
-        "margin": 32.97
+        "margin": 32.97,
+        "totalCost": 104.29
       }
     },
     {
@@ -180,7 +186,8 @@
         "offsite": 0.0,
         "totalFees": 15.87,
         "profit": 37.41,
-        "margin": 23.04
+        "margin": 23.04,
+        "totalCost": 124.95
       }
     },
     {
@@ -206,7 +213,8 @@
         "offsite": 0.0,
         "totalFees": 9.03,
         "profit": -11.05,
-        "margin": -12.24
+        "margin": -12.24,
+        "totalCost": 101.33
       }
     },
     {
@@ -232,7 +240,8 @@
         "offsite": 33.63,
         "totalFees": 55.38,
         "profit": 159.31,
-        "margin": 71.05
+        "margin": 71.05,
+        "totalCost": 64.92
       }
     },
     {
@@ -258,7 +267,8 @@
         "offsite": 38.71,
         "totalFees": 63.67,
         "profit": 159.31,
-        "margin": 61.73
+        "margin": 61.73,
+        "totalCost": 98.75
       }
     },
     {
@@ -284,7 +294,8 @@
         "offsite": 36.79,
         "totalFees": 60.54,
         "profit": 127.49,
-        "margin": 51.98
+        "margin": 51.98,
+        "totalCost": 117.8
       }
     },
     {
@@ -310,7 +321,8 @@
         "offsite": 100.0,
         "totalFees": 291.18,
         "profit": 1617.16,
-        "margin": 80.55
+        "margin": 80.55,
+        "totalCost": 390.48
       }
     }
   ]

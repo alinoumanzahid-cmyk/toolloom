@@ -16,6 +16,11 @@
     "hint.costTarget": "原価と目標を入力してください。",
     "targetBasedOn": "目標の基準",
     "targetMargin": "目標利益率（%）",
-    "targetMarkup": "目標マークアップ率（%）"
+    "targetMarkup": "目標マークアップ率（%）",
+    "merchant.quantity": "販売数量",
+    "merchant.quantityError": "1〜1,000,000の整数を入力してください。",
+    "merchant.expectedProfit": "この販売数での利益",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

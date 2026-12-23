@@ -36,5 +36,19 @@
       "q": "I miei dati vengono caricati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "La commissione usa il totale del compratore con spedizione e imposta, con tasso diverso oltre soglia. Gli annunci usano il prezzo. Sottrai commissioni, prodotto e spedizione dal ricavo; verifica la fattura."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo dell'articolo: 40; Spedizione che addebiti all'acquirente: 5; Imposta sulle vendite dell'acquirente (%): 0%; Commissione sul valore finale (%): 13.6%; Commissione sul valore finale = 45 × 13.6% = 6.12; Commissione per ordine: 0.40; Quanto ti è costato l'articolo: 15; Spedizione che paghi tu: 5; Il tuo profitto = 45 − 6.12 − 0.40 − 15 − 5 = 18.48."
+      ]
+    }
   ]
 }

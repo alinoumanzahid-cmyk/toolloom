@@ -40,5 +40,19 @@
       "q": "Apakah data saya disimpan?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Laba = harga − biaya. Margin membagi laba dengan harga, markup dengan biaya. Harga target = biaya/(1 − margin). Kalikan laba per unit dengan jumlah."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Modal: 60; Harga jual: 100; Laba = 100 − 60 = 40; Margin laba = 40/100 = 40%; Markup = 40/60 ≈ 66.67%."
+      ]
+    }
   ]
 }

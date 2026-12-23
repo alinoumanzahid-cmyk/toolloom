@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le bénéfice avant publicité est revenu moins coûts. ROAS d’équilibre = revenu/contribution; CPA maximal = contribution. Un objectif de bénéfice réduit le budget publicitaire admissible."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix de vente (ce que paie le client): 50; Coût du produit: 20; Livraison et emballage que vous payez: 5; Bénéfice par commande avant publicité = 50 − 20 − 5 = 25; ROAS d'équilibre = 50/25 = 2x; Coût par commande d'équilibre = 25."
+      ]
+    }
   ]
 }

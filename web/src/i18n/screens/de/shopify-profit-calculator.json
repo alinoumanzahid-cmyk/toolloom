@@ -27,6 +27,9 @@
     "row.plan": "Tarifkosten pro Bestellung",
     "row.profit": "Gewinn pro Bestellung",
     "row.margin": "Gewinnmarge",
-    "row.monthly": "Gewinn pro Monat"
+    "row.monthly": "Gewinn pro Monat",
+    "merchant.totalCost": "Gesamtkosten",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

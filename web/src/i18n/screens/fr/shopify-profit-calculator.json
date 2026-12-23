@@ -27,6 +27,9 @@
     "row.plan": "Coût de l'offre par commande",
     "row.profit": "Bénéfice par commande",
     "row.margin": "Marge bénéficiaire",
-    "row.monthly": "Bénéfice par mois"
+    "row.monthly": "Bénéfice par mois",
+    "merchant.totalCost": "Coûts totaux",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

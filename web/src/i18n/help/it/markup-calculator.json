@@ -32,5 +32,19 @@
       "q": "Include tasse, commissioni o spedizione?",
       "a": "No. Aggiungi questi costi al costo se vuoi che contino nel guadagno."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Il ricarico è l’utile sul costo. Prezzo = costo × (1 + ricarico). Il margine divide utile per prezzo. Includi tutti i costi pertinenti."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Costo: 80; Ricarico (%): 25%; Prezzo di vendita = 80 × 1.25 = 100; Guadagno = 20; Margine (guadagno sul prezzo) = 20/100 = 20%."
+      ]
+    }
   ]
 }

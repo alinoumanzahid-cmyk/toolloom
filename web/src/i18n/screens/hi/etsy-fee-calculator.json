@@ -27,6 +27,9 @@
     "row.offsite": "Offsite Ads शुल्क",
     "row.fees": "कुल Etsy शुल्क",
     "row.profit": "आपका मुनाफ़ा",
-    "row.margin": "मुनाफ़ा मार्जिन"
+    "row.margin": "मुनाफ़ा मार्जिन",
+    "merchant.totalCost": "कुल लागत",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

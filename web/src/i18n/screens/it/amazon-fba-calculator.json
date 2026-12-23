@@ -22,6 +22,9 @@
     "row.profit": "Profitto per unità",
     "row.margin": "Margine di profitto",
     "row.roi": "ROI sul costo del prodotto",
-    "row.breakEven": "Prezzo di pareggio"
+    "row.breakEven": "Prezzo di pareggio",
+    "merchant.totalCost": "Costi totali",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

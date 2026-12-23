@@ -27,6 +27,9 @@
     "row.plan": "1注文あたりのプラン費用",
     "row.profit": "1注文あたりの利益",
     "row.margin": "利益率",
-    "row.monthly": "月間の利益"
+    "row.monthly": "月間の利益",
+    "merchant.totalCost": "総費用",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

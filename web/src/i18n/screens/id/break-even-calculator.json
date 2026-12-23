@@ -19,6 +19,10 @@
     "row.units": "Unit titik impas",
     "row.revenue": "Penjualan yang dibutuhkan",
     "row.contribution": "Kontribusi per unit",
-    "row.contributionPct": "Margin kontribusi"
+    "row.contributionPct": "Margin kontribusi",
+    "merchant.expectedUnits": "Perkiraan unit terjual",
+    "merchant.expectedProfit": "Laba pada volume ini",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "ROAS de equilibrio",
     "profit": "Ganancia después del gasto en anuncios",
-    "empty": "Introduce tu gasto en anuncios y tus ingresos."
+    "empty": "Introduce tu gasto en anuncios y tus ingresos.",
+    "merchant.orders": "Número de pedidos",
+    "merchant.cpa": "Coste por pedido",
+    "merchant.quantityError": "Introduce un entero de 1 a 1.000.000.",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

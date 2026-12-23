@@ -27,6 +27,9 @@
     "row.ads": "Reklam ücreti",
     "row.fees": "Toplam eBay ücretleri",
     "row.profit": "Kârınız",
-    "row.margin": "Kâr marjı"
+    "row.margin": "Kâr marjı",
+    "merchant.totalCost": "Toplam maliyetler",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

@@ -27,6 +27,9 @@
     "row.ads": "広告費",
     "row.fees": "eBay手数料の合計",
     "row.profit": "利益",
-    "row.margin": "利益率"
+    "row.margin": "利益率",
+    "merchant.totalCost": "総費用",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

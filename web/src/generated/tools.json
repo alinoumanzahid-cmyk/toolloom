@@ -236,6 +236,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How Amazon FBA profit and break-even price are calculated",
+        "paragraphs": [
+          "Referral fees are a share of selling price. Subtract fulfilment, product, inbound freight, storage, ads and other costs to estimate profit per unit. Break-even price divides the non-percentage costs by one minus the referral rate. Adjust the inputs to match the fees quoted for your product."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Selling price: 30; Cost of the product (per unit): 8; Referral fee (%): 15%; FBA fulfilment fee (per unit): 4.50; Advertising (per unit sold): 2; Profit per unit = 30 − 8 − 4.50 − 4.50 − 2 = 11; Profit margin = 11/30 × 100 ≈ 36.67%."
+        ]
+      }
     ]
   },
   {
@@ -1106,6 +1120,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Break-even formula and sales target",
+        "paragraphs": [
+          "Contribution is selling price minus variable cost. The break-even or target units equal fixed costs plus target profit divided by contribution, rounded up to a whole unit. Use costs and sales volumes for the same period. A non-positive contribution cannot cover positive fixed costs."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Fixed costs (rent, software, salaries): 5,000; Selling price per unit: 50; Variable cost per unit: 30; Contribution per unit = 20; Break-even units = 5,000/20 = 250; Profit you want: 2,000; Units to reach your profit goal = 7,000/20 = 350."
+        ]
+      }
     ]
   },
   {
@@ -2519,6 +2547,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How eBay fees affect seller profit",
+        "paragraphs": [
+          "The final-value fee applies to the buyer total, including shipping and the entered sales tax, with a separate rate above the threshold. Ad fees in this model use the item price. Subtract all fees, item cost and shipping from the seller revenue; compare the result with your actual invoice."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Item price: 40; Shipping you charge the buyer: 5; Buyer sales tax (%): 0%; Final value fee (%): 13.6%; Final value fee = 45 × 13.6% = 6.12; Per-order fee: 0.40; What the item cost you: 15; Shipping you pay: 5; Your profit = 45 − 6.12 − 0.40 − 15 − 5 = 18.48."
+        ]
+      }
     ]
   },
   {
@@ -2635,6 +2677,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How Etsy fees and seller profit are calculated",
+        "paragraphs": [
+          "Revenue includes the item price and shipping charged. Transaction and processing fees use this revenue, the fixed processing fee and listing fee are added, and offsite ad fees use the selected cap. Subtract product and shipping costs from revenue after fees. Use the rates that apply to your shop."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Item price: 25; Transaction fee (%): 6.5%; Payment processing (%): 3%; Payment processing fixed fee: 0.25; Listing fee: 0.20; Total Etsy fees = 1.63 + 1.00 + 0.20 = 2.83; Cost of the item (materials, making): 7; Shipping you pay: 4.50; Your profit = 25 − 2.83 − 7 − 4.50 = 10.67."
+        ]
+      }
     ]
   },
   {
@@ -5008,6 +5064,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Markup, margin and selling price formulas",
+        "paragraphs": [
+          "Markup is profit as a percentage of cost. Price equals cost times one plus markup. Margin is profit divided by selling price, so a 25% markup corresponds to a 20% margin. Use the three modes to compare price, markup and cost; include relevant costs in your input."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Cost: 80; Markup (%): 25%; Selling price = 80 × 1.25 = 100; Profit = 20; Margin (profit on price) = 20/100 = 20%."
+        ]
+      }
     ]
   },
   {
@@ -7136,6 +7206,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Profit margin formula and total profit",
+        "paragraphs": [
+          "Profit equals selling price minus cost. Margin divides profit by selling price and markup divides profit by cost. For a target margin, divide cost by one minus the target rate. Include all relevant unit costs and multiply unit profit by quantity for an overall estimate."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Cost: 60; Selling price: 100; Profit = 100 − 60 = 40; Profit margin = 40/100 = 40%; Markup = 40/60 ≈ 66.67%."
+        ]
+      }
     ]
   },
   {
@@ -7670,6 +7754,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Break-even ROAS and maximum advertising cost",
+        "paragraphs": [
+          "Calculate contribution before ads by subtracting product, shipping, marketplace and other costs from order revenue. Break-even ROAS equals revenue divided by this contribution, and break-even CPA equals contribution. A target profit reduces allowable ad cost; the target is infeasible if it consumes the entire contribution."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Selling price (what the customer pays): 50; Product cost: 20; Shipping and packaging you pay: 5; Profit per order before ads = 50 − 20 − 5 = 25; Break-even ROAS = 50/25 = 2x; Break-even cost per order = 25."
+        ]
+      }
     ]
   },
   {
@@ -7727,6 +7825,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to calculate ROAS, ACOS and profit",
+        "paragraphs": [
+          "ROAS divides ad revenue by ad spend; ACOS divides spending by revenue. Profit after advertising equals revenue times the pre-ad margin less spending. Break-even ROAS is the reciprocal of the margin expressed as a fraction. If you enter orders, cost per order divides spending by orders."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Ad spend: 500; Revenue from ads: 2,000; ROAS = 4x; ACOS = 25%; Profit margin before ads (%): 40%; Profit after ad spend = 2,000 × 0.4 − 500 = 300; Number of orders: 25; Cost per order = 20."
+        ]
+      }
     ]
   },
   {
@@ -8305,6 +8417,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Dimensional weight and total shipping cost",
+        "paragraphs": [
+          "Volumetric weight is length times width times height divided by the carrier divisor. Chargeable weight is the larger of scale and volumetric weights, rounded upward to the selected billing step. Add base, weight-related and handling charges, then multiply by parcel count. Use the carrier’s quoted units and tariff."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Length (cm): 40; Width (cm): 30; Height (cm): 20; Weight (kg): 3; Volumetric divisor: 5,000; Volumetric weight = 40 × 30 × 20 / 5,000 = 4.8 kg; Billed weight: 5 kg; Shipping cost = 4 + 5 × 2.5 + 1 = 17.50; Number of parcels: 3; Total shipment cost = 52.50."
+        ]
+      }
     ]
   },
   {
@@ -8363,6 +8489,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to calculate Shopify profit per order",
+        "paragraphs": [
+          "Revenue equals discounted price plus shipping charged. Subtract product, shipping, packaging, advertising, processing and gateway fees, then allocate the monthly subscription across expected orders. At zero monthly orders the subscription remains a monthly cost. Compare profit per order and per month."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Product price: 50; Discount (%): 10%; Shipping you charge: 5; Customer pays = 50 × 0.9 + 5 = 50; Monthly plan price: 39; Orders per month: 100; Plan cost per order = 39/100 = 0.39."
+        ]
+      }
     ]
   },
   {

@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "Başabaş ROAS",
     "row.breakEvenCpa": "Başabaş sipariş maliyeti",
     "row.targetRoas": "%{pct} kâr için gereken ROAS",
-    "row.targetCpa": "Bu kâr için en yüksek sipariş maliyeti"
+    "row.targetCpa": "Bu kâr için en yüksek sipariş maliyeti",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

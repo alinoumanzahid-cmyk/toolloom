@@ -41,6 +41,11 @@
     "row.charge": "Costo de envío",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (volumétrico)",
-    "chargeable.actual": "{value} {unit} (real)"
+    "chargeable.actual": "{value} {unit} (real)",
+    "merchant.quantity": "Número de paquetes",
+    "merchant.quantityError": "Introduce un entero de 1 a 1.000.000.",
+    "merchant.shipmentTotal": "Coste total del envío",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

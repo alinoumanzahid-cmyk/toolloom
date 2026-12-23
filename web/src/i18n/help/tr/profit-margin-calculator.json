@@ -40,5 +40,19 @@
       "q": "Verilerim saklanıyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Kâr = fiyat − maliyet. Marj kârı fiyata, fiyat farkı maliyete böler. Hedef fiyat = maliyet/(1 − marj). Birim kârı miktarla çarpın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Maliyet: 60; Satış fiyatı: 100; Kâr = 100 − 60 = 40; Kâr marjı = 40/100 = 40%; Maliyet üzerine kâr (markup) = 40/60 ≈ 66.67%."
+      ]
+    }
   ]
 }

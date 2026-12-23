@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How Etsy fees and seller profit are calculated",
+      "paragraphs": [
+        "Revenue includes the item price and shipping charged. Transaction and processing fees use this revenue, the fixed processing fee and listing fee are added, and offsite ad fees use the selected cap. Subtract product and shipping costs from revenue after fees. Use the rates that apply to your shop."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Item price: 25; Transaction fee (%): 6.5%; Payment processing (%): 3%; Payment processing fixed fee: 0.25; Listing fee: 0.20; Total Etsy fees = 1.63 + 1.00 + 0.20 = 2.83; Cost of the item (materials, making): 7; Shipping you pay: 4.50; Your profit = 25 − 2.83 − 7 − 4.50 = 10.67."
+      ]
+    }
   ]
 }

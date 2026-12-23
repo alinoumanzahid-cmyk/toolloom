@@ -27,6 +27,9 @@
     "row.offsite": "Offsite Ads 수수료",
     "row.fees": "Etsy 수수료 합계",
     "row.profit": "내 수익",
-    "row.margin": "수익률"
+    "row.margin": "수익률",
+    "merchant.totalCost": "총비용",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

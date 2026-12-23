@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Pendapatan adalah harga diskon ditambah ongkir. Kurangi produk, pengiriman, kemasan, iklan dan biaya; alokasikan langganan per pesanan. Tanpa pesanan, langganan tetap biaya bulanan."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga produk: 50; Diskon (%): 10%; Ongkos kirim yang Anda tagihkan: 5; Pelanggan membayar = 50 × 0.9 + 5 = 50; Harga paket bulanan: 39; Pesanan per bulan: 100; Biaya paket per pesanan = 39/100 = 0.39."
+      ]
+    }
   ]
 }

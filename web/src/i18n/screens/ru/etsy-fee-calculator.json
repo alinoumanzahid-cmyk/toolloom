@@ -27,6 +27,9 @@
     "row.offsite": "Комиссия Offsite Ads",
     "row.fees": "Все комиссии Etsy",
     "row.profit": "Ваша прибыль",
-    "row.margin": "Рентабельность"
+    "row.margin": "Рентабельность",
+    "merchant.totalCost": "Общие затраты",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

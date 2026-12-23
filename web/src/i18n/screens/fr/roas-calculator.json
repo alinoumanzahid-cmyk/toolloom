@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "ROAS d'équilibre",
     "profit": "Bénéfice après dépenses publicitaires",
-    "empty": "Saisissez vos dépenses publicitaires et votre chiffre d'affaires."
+    "empty": "Saisissez vos dépenses publicitaires et votre chiffre d'affaires.",
+    "merchant.orders": "Nombre de commandes",
+    "merchant.cpa": "Coût par commande",
+    "merchant.quantityError": "Saisissez un entier de 1 à 1 000 000.",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

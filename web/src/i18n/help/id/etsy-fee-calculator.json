@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Pendapatan mencakup barang dan ongkir yang ditagih. Jumlahkan biaya transaksi, pembayaran, pencatatan dan iklan luar dengan batasnya. Kurangi biaya. Gunakan tarif toko Anda."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga barang: 25; Biaya transaksi (%): 6.5%; Pemrosesan pembayaran (%): 3%; Biaya tetap pemrosesan pembayaran: 0.25; Biaya listing: 0.20; Total biaya Etsy = 1.63 + 1.00 + 0.20 = 2.83; Biaya barang (bahan, pembuatan): 7; Ongkos kirim yang Anda bayar: 4.50; Laba Anda = 25 − 2.83 − 7 − 4.50 = 10.67."
+      ]
+    }
   ]
 }

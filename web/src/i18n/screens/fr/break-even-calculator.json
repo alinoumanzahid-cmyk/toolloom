@@ -19,6 +19,10 @@
     "row.units": "Unités au seuil de rentabilité",
     "row.revenue": "Ventes nécessaires",
     "row.contribution": "Contribution par unité",
-    "row.contributionPct": "Marge sur coûts variables"
+    "row.contributionPct": "Marge sur coûts variables",
+    "merchant.expectedUnits": "Unités vendues prévues",
+    "merchant.expectedProfit": "Bénéfice à ce volume",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

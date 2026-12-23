@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "損益分岐ROAS",
     "profit": "広告費を引いた後の利益",
-    "empty": "広告費と売上を入力してください。"
+    "empty": "広告費と売上を入力してください。",
+    "merchant.orders": "注文数",
+    "merchant.cpa": "注文当たり費用",
+    "merchant.quantityError": "1〜1,000,000の整数を入力してください。",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

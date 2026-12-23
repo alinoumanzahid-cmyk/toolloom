@@ -41,6 +41,11 @@
     "row.charge": "Ongkos kirim",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (volumetrik)",
-    "chargeable.actual": "{value} {unit} (aktual)"
+    "chargeable.actual": "{value} {unit} (aktual)",
+    "merchant.quantity": "Jumlah paket",
+    "merchant.quantityError": "Masukkan bilangan bulat dari 1 hingga 1.000.000.",
+    "merchant.shipmentTotal": "Total biaya kiriman",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

@@ -22,6 +22,8 @@
     "row.breakEvenRoas": "ROAS التعادل",
     "row.breakEvenCpa": "تكلفة الطلب عند التعادل",
     "row.targetRoas": "ROAS المطلوب لربح {pct}%",
-    "row.targetCpa": "أعلى تكلفة للطلب لتحقيق هذا الربح"
+    "row.targetCpa": "أعلى تكلفة للطلب لتحقيق هذا الربح",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

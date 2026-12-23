@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Poids volumétrique = longueur × largeur × hauteur/diviseur. Retenez le plus grand poids réel ou volumétrique, arrondi au supérieur. Additionnez frais et multipliez par colis selon le transporteur."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Longueur (cm): 40; Largeur (cm): 30; Hauteur (cm): 20; Poids (kg): 3; Diviseur volumétrique: 5,000; Poids volumétrique = 40 × 30 × 20 / 5,000 = 4.8 kg; Poids facturé: 5 kg; Coût d'expédition = 4 + 5 × 2.5 + 1 = 17.50; Nombre de colis: 3; Coût total de l’envoi = 52.50."
+      ]
+    }
   ]
 }

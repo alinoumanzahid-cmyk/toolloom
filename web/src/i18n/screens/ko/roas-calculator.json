@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "손익분기 ROAS",
     "profit": "광고비 차감 후 수익",
-    "empty": "광고비와 매출을 입력하세요."
+    "empty": "광고비와 매출을 입력하세요.",
+    "merchant.orders": "주문 수",
+    "merchant.cpa": "주문당 비용",
+    "merchant.quantityError": "1부터 1,000,000까지 정수를 입력하세요.",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

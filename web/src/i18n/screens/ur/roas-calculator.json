@@ -14,6 +14,11 @@
     "acos": "ACOS",
     "breakEven": "بریک ایون ROAS",
     "profit": "اشتہاری خرچ کے بعد منافع",
-    "empty": "اپنا اشتہاری خرچ اور آمدنی درج کریں۔"
+    "empty": "اپنا اشتہاری خرچ اور آمدنی درج کریں۔",
+    "merchant.orders": "آرڈرز کی تعداد",
+    "merchant.cpa": "فی آرڈر لاگت",
+    "merchant.quantityError": "1 سے 1,000,000 تک مکمل عدد داخل کریں۔",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

@@ -22,6 +22,9 @@
     "row.profit": "每件利润",
     "row.margin": "利润率",
     "row.roi": "商品成本回报率（ROI）",
-    "row.breakEven": "保本价"
+    "row.breakEven": "保本价",
+    "merchant.totalCost": "总成本",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

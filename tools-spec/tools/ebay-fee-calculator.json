@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How eBay fees affect seller profit",
+      "paragraphs": [
+        "The final-value fee applies to the buyer total, including shipping and the entered sales tax, with a separate rate above the threshold. Ad fees in this model use the item price. Subtract all fees, item cost and shipping from the seller revenue; compare the result with your actual invoice."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Item price: 40; Shipping you charge the buyer: 5; Buyer sales tax (%): 0%; Final value fee (%): 13.6%; Final value fee = 45 × 13.6% = 6.12; Per-order fee: 0.40; What the item cost you: 15; Shipping you pay: 5; Your profit = 45 − 6.12 − 0.40 − 15 − 5 = 18.48."
+      ]
+    }
   ]
 }

@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Laba sebelum iklan = pendapatan − biaya. ROAS impas = pendapatan/kontribusi; CPA maksimum = kontribusi. Target laba mengurangi biaya iklan yang diperbolehkan."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga jual (yang dibayar pelanggan): 50; Modal produk: 20; Pengiriman dan kemasan yang Anda bayar: 5; Laba per pesanan sebelum iklan = 50 − 20 − 5 = 25; ROAS titik impas = 50/25 = 2x; Biaya per pesanan titik impas = 25."
+      ]
+    }
   ]
 }

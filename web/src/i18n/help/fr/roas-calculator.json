@@ -36,5 +36,19 @@
       "q": "Quelle marge dois-je saisir ?",
       "a": "Votre marge bénéficiaire avant coûts publicitaires : chiffre d'affaires moins produit, livraison et frais, en pourcentage du chiffre d'affaires."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "ROAS divise revenu publicitaire par dépenses; ACOS est l’inverse. Bénéfice = revenu × marge avant publicité − dépenses. Le ROAS d’équilibre est l’inverse de la marge; CPA divise dépenses par commandes."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Dépenses publicitaires: 500; Chiffre d'affaires des publicités: 2,000; ROAS = 4x; ACOS = 25%; Marge bénéficiaire avant publicité (%): 40%; Bénéfice après dépenses publicitaires = 2,000 × 0.4 − 500 = 300; Nombre de commandes: 25; Coût par commande = 20."
+      ]
+    }
   ]
 }

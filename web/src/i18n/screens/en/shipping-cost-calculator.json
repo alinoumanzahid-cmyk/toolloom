@@ -41,6 +41,11 @@
     "row.charge": "Shipping cost",
     "weightValue": "{value} {unit}",
     "chargeable.volumetric": "{value} {unit} (volumetric)",
-    "chargeable.actual": "{value} {unit} (actual)"
+    "chargeable.actual": "{value} {unit} (actual)",
+    "merchant.quantity": "Number of parcels",
+    "merchant.quantityError": "Enter a whole number from 1 to 1,000,000.",
+    "merchant.shipmentTotal": "Total shipment cost",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

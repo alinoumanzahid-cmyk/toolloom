@@ -16,6 +16,11 @@
     "hint.costTarget": "원가와 목표를 입력하세요.",
     "targetBasedOn": "목표 기준",
     "targetMargin": "목표 마진율 (%)",
-    "targetMarkup": "목표 마크업 (%)"
+    "targetMarkup": "목표 마크업 (%)",
+    "merchant.quantity": "판매 수량",
+    "merchant.quantityError": "1부터 1,000,000까지 정수를 입력하세요.",
+    "merchant.expectedProfit": "이 판매량의 이익",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }
