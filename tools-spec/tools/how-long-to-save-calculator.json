@@ -1,0 +1,49 @@
+{
+  "slug": "how-long-to-save-calculator",
+  "name": "How Long to Save Calculator",
+  "category": "calculators",
+  "title": "How Long to Save Calculator - Time to Reach a Goal",
+  "description": "See how many months it takes to reach your savings goal. Free and private.",
+  "summary": "See how many months it takes to reach your savings goal.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your amounts and the yearly rate.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "See how many months it takes to reach your savings goal.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "From 1,000, saving 300 a month at 4% reaches 10,000 in 2 years 5 months.",
+    "Saving 500 a month reaches it in 1 year 6 months."
+  ],
+  "faq": [
+    {
+      "q": "What if the goal is very far?",
+      "a": "If it would take more than 100 years, the calculator says so."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "savings-calculator",
+    "savings-goal-calculator",
+    "compound-interest-calculator",
+    "finance-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

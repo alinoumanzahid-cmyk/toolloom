@@ -1,796 +1,826 @@
 {
- "privacy": [
-  "Questo strumento salva sul nostro server il link che accorci, in modo che il link breve possa funzionare. Non viene salvato nient'altro su di te. Consulta l'informativa sulla privacy.",
-  "🔒 Tutto viene calcolato nel tuo browser. Nulla viene caricato.",
-  "🔒 Tutto viene calcolato nel tuo browser. Nulla viene caricato. I risultati sono stime, non consulenza finanziaria.",
-  "🔒 Tutto viene calcolato nel tuo browser. Nulla viene caricato. Gli importi delle imposte sono stime basate sulle aliquote che inserisci.",
-  "🔒 Tutto viene creato nel tuo browser. Nulla viene inviato altrove.",
-  "🔒 Tutto viene creato nel tuo browser. Nulla viene caricato.",
-  "🔒 Tutto funziona nel tuo browser. Nulla viene caricato.",
-  "🔒 L'hash viene calcolato nel tuo browser. Il tuo testo e i tuoi file non vengono mai caricati.",
-  "🔒 Le password vengono generate nel tuo browser e non vengono mai inviate né salvate.",
-  "🔒 Il PDF viene creato sul tuo dispositivo. Le tue immagini non vengono mai caricate.",
-  "🔒 I tuoi file PDF vengono elaborati sul tuo dispositivo. Non vengono mai caricati.",
-  "🔒 Il tuo PDF viene elaborato sul tuo dispositivo. Non viene mai caricato.",
-  "🔒 Il tuo SVG viene disegnato sul tuo dispositivo. Nulla viene caricato.",
-  "🔒 Gli importi che inserisci restano nel tuo browser. Dal servizio ExchangeRate-API viene scaricata solo la tabella giornaliera dei tassi.",
-  "🔒 Il tuo codice resta nel tuo browser. Nulla viene caricato.",
-  "🔒 I tuoi dati vengono convertiti nel tuo browser. Nulla viene caricato.",
-  "🔒 I tuoi file restano sul tuo dispositivo. Nulla viene caricato.",
-  "🔒 La tua immagine viene ritagliata sul tuo dispositivo. Non viene mai caricata.",
-  "🔒 Le tue immagini restano sul tuo dispositivo. Nulla viene caricato.",
-  "🔒 Il tuo elenco resta nel tuo browser. Nulla viene caricato.",
-  "🔒 I tuoi numeri restano nel tuo browser. Nulla viene caricato.",
-  "🔒 La tua password viene controllata nel tuo browser. Non viene mai inviata né salvata.",
-  "🔒 Le tue foto restano sul tuo dispositivo. Nulla viene caricato.",
-  "🔒 La tua immagine viene letta sul tuo dispositivo. Non viene mai caricata.",
-  "🔒 Il tuo testo viene convertito nel tuo browser. Nulla viene caricato.",
-  "🔒 Il tuo testo diventa un codice QR nel tuo browser. Nulla viene caricato né salvato.",
-  "🔒 Il tuo testo resta nel tuo browser. Nulla viene caricato.",
-  "🔒 Il tuo token viene decodificato nel tuo browser. Nulla viene caricato.",
-  "🔒 Il tuo video resta sul tuo dispositivo. Nulla viene caricato.",
-  "🔒 Il tuo video resta sul tuo dispositivo. Nulla viene caricato. Al primo utilizzo vengono scaricati circa 30 MB di codice di conversione, che il browser poi conserva."
- ],
- "tools": {
-  "3gp-to-mp4": {
-   "name": "Convertitore da 3GP a MP4",
-   "title": "Convertitore 3GP in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video 3GP e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
-  },
-  "add-page-numbers-to-pdf": {
-   "name": "Aggiungi numeri di pagina al PDF",
-   "title": "Aggiungi numeri di pagina al PDF - Gratis e privato",
-   "summary": "Numera le pagine di un PDF nel tuo browser. Scegli lo stile e la posizione, parti da una pagina qualsiasi e scarica il risultato."
-  },
-  "age-calculator": {
-   "name": "Calcolatore di età",
-   "title": "Calcolatore di età - Scopri la tua età esatta",
-   "summary": "Inserisci una data di nascita per vedere l'età esatta, quanti giorni hai vissuto e quando cade il prossimo compleanno."
-  },
-  "amazon-fba-calculator": {
-   "name": "Calcolatore Amazon FBA",
-   "title": "Calcolatore Amazon FBA - Profitto e prezzo di pareggio",
-   "summary": "Inserisci prezzo, costo del prodotto e commissioni Amazon per vedere profitto per unità, margine, ROI e il prezzo minimo che porta in pareggio."
-  },
-  "average-calculator": {
-   "name": "Calcolatore di media",
-   "title": "Calcolatore di media - Media, mediana, moda e range",
-   "summary": "Incolla un elenco di numeri e ottieni media, mediana, moda, range, somma, varianza e deviazione standard."
-  },
-  "avi-to-mp4": {
-   "name": "Convertitore da AVI a MP4",
-   "title": "Convertitore AVI in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video AVI e ottieni un file MP4. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
-  },
-  "avif-to-jpg": {
-   "name": "Convertitore da AVIF a JPG",
-   "title": "Convertitore da AVIF a JPG - Gratis, sul tuo dispositivo",
-   "summary": "Trasforma le immagini AVIF in file JPG o PNG che si aprono ovunque, senza caricarle da nessuna parte."
-  },
-  "barcode-generator": {
-   "name": "Generatore di codici a barre",
-   "title": "Generatore di codici a barre - Code 128, EAN-13, UPC-A",
-   "summary": "Scrivi un numero o un testo, scegli il tipo di codice a barre e scaricalo come immagine PNG o SVG."
-  },
-  "base64-encoder-decoder": {
-   "name": "Codifica e decodifica Base64",
-   "title": "Codifica e decodifica Base64 - Converti testo online",
-   "summary": "Trasforma il testo in Base64 o il Base64 in testo. Gestisce accenti, lettere non latine ed emoji."
-  },
-  "bmi-calculator": {
-   "name": "Calcolatore BMI",
-   "title": "Calcolatore BMI - Indice di massa corporea in kg o lb",
-   "summary": "Inserisci peso e altezza per vedere il tuo BMI, la categoria per gli adulti e l'intervallo di peso considerato normale per la tua altezza."
-  },
-  "break-even-calculator": {
-   "name": "Calcolatore del punto di pareggio",
-   "title": "Calcolatore del punto di pareggio - Unità e vendite",
-   "summary": "Inserisci costi fissi, prezzo e costo variabile per unità per vedere quante unità coprono i costi e quante servono per raggiungere un obiettivo di profitto."
-  },
-  "cagr-calculator": {
-   "name": "Calcolatore CAGR",
-   "title": "Calcolatore CAGR - Tasso di crescita annuo composto",
-   "summary": "Trova il tasso di crescita annuo costante che porta un investimento dal valore iniziale a quello finale."
-  },
-  "calorie-calculator": {
-   "name": "Calcolatore di calorie",
-   "title": "Calcolatore di calorie - Fabbisogno per dimagrire o salire",
-   "summary": "Scopri il tuo fabbisogno calorico giornaliero da età, sesso, altezza, peso e livello di attività, con obiettivi per perdere o aumentare di peso."
-  },
-  "case-converter": {
-   "name": "Convertitore maiuscole e minuscole",
-   "title": "Maiuscole e minuscole - MAIUSCOLO, minuscolo, camelCase",
-   "summary": "Incolla il testo e passa da maiuscolo a minuscolo, iniziali maiuscole, stile frase e formati da programmatore come camelCase."
-  },
-  "character-counter": {
-   "name": "Conta caratteri",
-   "title": "Conta caratteri - Conta i caratteri e controlla i limiti",
-   "summary": "Conta i caratteri del testo e scopri quanti ne restano per i limiti più comuni, come un post, un SMS o la descrizione di un risultato di ricerca."
-  },
-  "color-converter": {
-   "name": "Convertitore di colori",
-   "title": "Convertitore di colori - HEX, RGB, HSL e CMYK",
-   "summary": "Scrivi o scegli un colore e ottieni subito i valori HEX, RGB, HSL e CMYK, pronti da copiare."
-  },
-  "color-picker": {
-   "name": "Selettore di colori",
-   "title": "Selettore colori da immagine - Codici HEX, RGB e HSL",
-   "summary": "Aggiungi un'immagine, clicca in un punto per ottenere il colore esatto in HEX, RGB e HSL e scopri i colori principali della foto."
-  },
-  "compound-interest-calculator": {
-   "name": "Calcolatore di interesse composto",
-   "title": "Calcolatore di interesse composto con versamenti mensili",
-   "summary": "Inserisci un importo iniziale, il tasso di interesse e gli anni, con eventuali versamenti mensili, per vedere il saldo finale e la parte di interessi."
-  },
-  "countdown-calculator": {
-   "name": "Conto alla rovescia",
-   "title": "Conto alla rovescia a una data - Giorni, ore e minuti",
-   "summary": "Scegli data e ora per vedere un conto alla rovescia dal vivo in giorni, ore, minuti e secondi. Dopo la scadenza mostra quanto tempo è passato."
-  },
-  "css-minifier": {
-   "name": "Minificatore CSS",
-   "title": "Minificatore CSS - Comprimi e minimizza CSS online",
-   "summary": "Incolla il CSS per rimuovere commenti, a capo e spazi superflui, così il file è più leggero e si carica più in fretta."
-  },
-  "csv-to-json": {
-   "name": "Convertitore da CSV a JSON",
-   "title": "Convertitore da CSV a JSON - Gratis e privato",
-   "summary": "Incolla un CSV, o qualsiasi esportazione di un foglio di calcolo, e ottieni un JSON ordinato. La conversione avviene sul tuo dispositivo."
-  },
-  "currency-converter": {
-   "name": "Convertitore di valuta",
-   "title": "Convertitore di valuta - Tassi per oltre 160 valute",
-   "summary": "Inserisci un importo, scegli due valute e vedi l'importo convertito con l'ultimo tasso di cambio giornaliero."
-  },
-  "date-difference-calculator": {
-   "name": "Calcolatore di differenza tra date",
-   "title": "Differenza tra date - Giorni tra due date",
-   "summary": "Scegli due date per vedere il tempo che le separa in anni, mesi e giorni, il totale di giorni e settimane e quanti sono giorni feriali."
-  },
-  "dice-roller": {
-   "name": "Lancio di dadi e testa o croce",
-   "title": "Lancio di dadi e testa o croce - d20, 2d6 e altro",
-   "summary": "Lancia dadi con la notazione standard o gioca a testa o croce. Ogni risultato è davvero casuale e viene mostrato con il totale."
-  },
-  "discount-calculator": {
-   "name": "Calcolatore di sconti",
-   "title": "Calcolatore di sconti - Prezzo scontato e risparmio",
-   "summary": "Scopri quanto costa un articolo dopo lo sconto, anche con un secondo sconto e l'imposta sulle vendite, oppure ricava lo sconto da due prezzi."
-  },
-  "due-date-calculator": {
-   "name": "Calcolatore della data del parto",
-   "title": "Calcolatore data del parto - Settimane di gravidanza",
-   "summary": "Stima la data presunta del parto dall'ultima mestruazione, scopri a che punto sei, in quale trimestre ti trovi e quanti giorni mancano."
-  },
-  "ebay-fee-calculator": {
-   "name": "Calcolatore commissioni eBay",
-   "title": "Calcolatore commissioni eBay - Costi e profitto",
-   "summary": "Inserisci prezzo, spedizione e costi per vedere le commissioni eBay e il tuo profitto. Le aliquote si possono modificare per la tua categoria."
-  },
-  "email-signature-generator": {
-   "name": "Generatore di firma email",
-   "title": "Generatore di firma email - Crea una firma HTML gratis",
-   "summary": "Compila i tuoi dati, controlla l'anteprima e copia una firma email professionale."
-  },
-  "etsy-fee-calculator": {
-   "name": "Calcolatore commissioni Etsy",
-   "title": "Calcolatore commissioni Etsy - Profitto per vendita",
-   "summary": "Inserisci prezzo, spedizione e costi per vedere tutte le commissioni Etsy e quanto ti resta. Tutte le aliquote sono modificabili."
-  },
-  "fancy-text-generator": {
-   "name": "Generatore di testo fantasia",
-   "title": "Generatore di testo fantasia - Font da copiare e incollare",
-   "summary": "Scrivi una volta e vedi il testo in 19 stili, ciascuno con il suo pulsante Copia."
-  },
-  "find-and-replace": {
-   "name": "Trova e sostituisci",
-   "title": "Trova e sostituisci testo online - Gratis",
-   "summary": "Incolla il testo, scrivi cosa cercare e cosa mettere al suo posto, e vedi subito il risultato e il numero di sostituzioni."
-  },
-  "flv-to-mp4": {
-   "name": "Convertitore da FLV a MP4",
-   "title": "Convertitore FLV in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video FLV e ottieni un file MP4. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
-  },
-  "fraction-calculator": {
-   "name": "Calcolatore di frazioni",
-   "title": "Calcolatore di frazioni - Somma, sottrai, moltiplica",
-   "summary": "Lavora con frazioni, numeri misti, numeri interi e decimali e ottieni il risultato semplificato."
-  },
-  "fuel-cost-calculator": {
-   "name": "Calcolatore del costo del carburante",
-   "title": "Costo del carburante - Costo viaggio, MPG e L/100 km",
-   "summary": "Inserisci la distanza del viaggio, i consumi e il prezzo del carburante per vedere quanto carburante serve e quanto costerà il viaggio."
-  },
-  "gpa-calculator": {
-   "name": "Calcolatore GPA e voto finale",
-   "title": "Calcolatore GPA e calcolatore del voto finale",
-   "summary": "Calcola il tuo GPA da voti e crediti, aggiungi un nuovo periodo al GPA complessivo e scopri che voto ti serve all'esame finale per raggiungere quello desiderato."
-  },
-  "gst-calculator": {
-   "name": "Calcolatore GST",
-   "title": "Calcolatore GST - Aggiungi o scorpora GST, con CGST e SGST",
-   "summary": "Aggiungi la GST a un prezzo netto o scorporala da un prezzo lordo e, se vuoi, dividi l'imposta in CGST e SGST."
-  },
-  "hash-generator": {
-   "name": "Generatore di hash",
-   "title": "Generatore di hash - SHA-256, SHA-1, SHA-512 online",
-   "summary": "Crea hash SHA-1, SHA-256, SHA-384 e SHA-512 di un testo o di un file e verifica un download con il checksum che ti hanno fornito."
-  },
-  "heic-to-jpg": {
-   "name": "Convertitore da HEIC a JPG",
-   "title": "Da HEIC a JPG - Foto iPhone, senza caricamenti",
-   "summary": "Aggiungi le foto HEIC del tuo iPhone e ottieni file JPG che si aprono su qualsiasi dispositivo. Nulla viene caricato."
-  },
-  "html-formatter": {
-   "name": "Formattatore HTML",
-   "title": "Formattatore HTML - Indenta e abbellisci HTML online",
-   "summary": "Incolla l'HTML e ottienilo con ogni tag su una riga e un'indentazione coerente."
-  },
-  "image-compressor": {
-   "name": "Compressore di immagini",
-   "title": "Compressore di immagini - Riduci JPG, PNG e WebP",
-   "summary": "Rendi più leggere foto e grafiche senza caricarle da nessuna parte. Tutto funziona nel tuo browser."
-  },
-  "image-converter": {
-   "name": "Convertitore di immagini",
-   "title": "Convertitore di immagini - Converti JPG, PNG e WebP",
-   "summary": "Cambia il formato di un'immagine in pochi secondi. La conversione avviene in privato nel tuo browser."
-  },
-  "image-cropper": {
-   "name": "Ritaglia immagine",
-   "title": "Ritaglia immagine - Ritaglia foto a qualsiasi misura",
-   "summary": "Scegli una foto, seleziona le proporzioni, sposta e ingrandisci l'area di ritaglio e scarica l'immagine ritagliata."
-  },
-  "image-resizer": {
-   "name": "Ridimensiona immagine",
-   "title": "Ridimensiona immagine - Cambia larghezza e altezza",
-   "summary": "Imposta una misura esatta, scala in percentuale o scegli un preset. Il ridimensionamento avviene in privato nel tuo browser."
-  },
-  "image-rotator": {
-   "name": "Ruota immagine",
-   "title": "Ruota immagine online - Gira e specchia le foto",
-   "summary": "Raddrizza le foto o specchiale. Ruota a sinistra o a destra, capovolgi e scarica nello stesso formato."
-  },
-  "image-to-base64": {
-   "name": "Da immagine a Base64",
-   "title": "Da immagine a Base64 - Generatore di data URI",
-   "summary": "Aggiungi un'immagine e copiala come testo Base64, data URI, tag HTML img o sfondo CSS."
-  },
-  "image-to-pdf": {
-   "name": "Da immagine a PDF",
-   "title": "Da immagine a PDF - Unisci JPG e PNG in un solo PDF",
-   "summary": "Aggiungi immagini JPG, PNG o WebP, mettile in ordine, scegli il formato della pagina e scarica un unico PDF."
-  },
-  "image-to-text": {
-   "name": "Da immagine a testo",
-   "title": "Da immagine a testo - OCR gratuito sul tuo dispositivo",
-   "summary": "Trasforma l'immagine di un testo in testo da copiare e modificare, in 14 lingue. La lettura avviene sul tuo dispositivo e nulla viene caricato."
-  },
-  "invoice-generator": {
-   "name": "Generatore di fatture",
-   "title": "Generatore di fatture - PDF gratis, senza registrazione",
-   "summary": "Indica chi fattura a chi, aggiungi le voci e scarica una fattura in PDF con i totali già calcolati."
-  },
-  "javascript-minifier": {
-   "name": "Minificatore JavaScript",
-   "title": "Minificatore JavaScript - Comprimi JS online",
-   "summary": "Incolla il JavaScript per renderlo più piccolo e veloce da caricare. Commenti e spazi spariscono e i nomi locali vengono abbreviati, senza cambiare il funzionamento del codice."
-  },
-  "jpg-to-pdf": {
-   "name": "Da JPG a PDF",
-   "title": "Da JPG a PDF - Foto in PDF, senza caricamenti",
-   "summary": "Aggiungi foto JPG, mettile in ordine e scaricale come un unico PDF. Nulla viene caricato."
-  },
-  "jpg-to-png": {
-   "name": "Da JPG a PNG",
-   "title": "Da JPG a PNG - Gratis, privato, senza upload",
-   "summary": "Aggiungi foto JPG e ottieni file PNG. Nulla viene caricato, quindi è sicuro anche per le immagini personali."
-  },
-  "json-formatter": {
-   "name": "Formattatore JSON",
-   "title": "Formattatore JSON - Formatta, abbellisci e minimizza",
-   "summary": "Incolla il JSON per renderlo leggibile con le indentazioni, comprimerlo su una riga o ordinarne le chiavi. Gli errori mostrano riga e colonna."
-  },
-  "json-to-csv": {
-   "name": "Convertitore da JSON a CSV",
-   "title": "Convertitore da JSON a CSV - Gratis e privato",
-   "summary": "Trasforma un array JSON di oggetti in un CSV da aprire in un foglio di calcolo, direttamente nel tuo browser."
-  },
-  "json-validator": {
-   "name": "Validatore JSON",
-   "title": "Validatore JSON - Controlla il JSON online e trova errori",
-   "summary": "Incolla il JSON per sapere subito se è valido e, in caso contrario, dove si trova il primo errore."
-  },
-  "jwt-decoder": {
-   "name": "Decodificatore JWT",
-   "title": "Decodificatore JWT - Leggi un JSON Web Token online",
-   "summary": "Decodifica un JWT per vedere intestazione, claim e scadenza. Il tuo token resta nel tuo browser."
-  },
-  "loan-emi-calculator": {
-   "name": "Calcolatore rata del prestito (EMI)",
-   "title": "Calcolatore rata prestito EMI - Rata mensile e interessi",
-   "summary": "Inserisci importo, tasso di interesse e durata per vedere la rata mensile, gli interessi totali e il piano di pagamento rata per rata."
-  },
-  "lorem-ipsum-generator": {
-   "name": "Generatore Lorem Ipsum",
-   "title": "Generatore Lorem Ipsum - Testo segnaposto per il design",
-   "summary": "Crea testo segnaposto per grafiche e mock-up: scegli paragrafi, frasi o parole e copia il risultato."
-  },
-  "markup-calculator": {
-   "name": "Calcolatore di ricarico",
-   "title": "Calcolatore di ricarico - Prezzo, profitto e margine",
-   "summary": "Trasforma il costo in prezzo di vendita con il ricarico, oppure risali da prezzo e margine, e vedi insieme profitto, ricarico e margine."
-  },
-  "mkv-to-avi": {
-   "name": "Convertitore da MKV a AVI",
-   "title": "Convertitore MKV in AVI - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MKV e ottieni un file AVI. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
-  },
-  "mkv-to-mp4": {
-   "name": "Convertitore da MKV a MP4",
-   "title": "Convertitore MKV in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MKV e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
-  },
-  "morse-code-translator": {
-   "name": "Traduttore codice Morse",
-   "title": "Traduttore codice Morse - Da testo a Morse e viceversa",
-   "summary": "Converti le parole in punti e linee o decodifica il Morse, e ascoltalo riprodotto come segnali acustici."
-  },
-  "mortgage-calculator": {
-   "name": "Calcolatore del mutuo",
-   "title": "Calcolatore del mutuo - Rata mensile con imposte",
-   "summary": "Scopri la rata mensile del mutuo da prezzo della casa, anticipo, tasso di interesse e durata, con imposta sulla proprietà, assicurazione e spese di condominio incluse."
-  },
-  "mov-to-gif": {
-   "name": "Convertitore da MOV a GIF",
-   "title": "Convertitore MOV in GIF - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MOV e crea una breve GIF animata. Decidi tu da dove parte, quanto dura, quanto è larga e quanto è fluida."
-  },
-  "mov-to-mp4": {
-   "name": "Convertitore da MOV a MP4",
-   "title": "Convertitore MOV in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MOV e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
-  },
-  "mp4-to-avi": {
-   "name": "Convertitore da MP4 a AVI",
-   "title": "Convertitore MP4 in AVI - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MP4 e ottieni un file AVI. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
-  },
-  "mp4-to-gif": {
-   "name": "Convertitore da MP4 a GIF",
-   "title": "Convertitore MP4 in GIF - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MP4 e crea una breve GIF animata. Decidi tu da dove parte, quanto dura, quanto è larga e quanto è fluida."
-  },
-  "mp4-to-mov": {
-   "name": "Convertitore da MP4 a MOV",
-   "title": "Convertitore MP4 in MOV - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MP4 e ottieni un file MOV. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
-  },
-  "mp4-to-mp3": {
-   "name": "Convertitore da MP4 a MP3",
-   "title": "Convertitore da MP4 a MP3 - Estrai l'audio gratis",
-   "summary": "Trasforma l'audio di un video in un file MP3. Scegli la qualità e scaricalo, senza caricare il video."
-  },
-  "mp4-to-webm": {
-   "name": "Convertitore da MP4 a WebM",
-   "title": "Convertitore MP4 in WebM - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MP4 e ottieni un file WebM. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
-  },
-  "mpeg-to-mp4": {
-   "name": "Convertitore da MPEG a MP4",
-   "title": "Convertitore MPEG in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MPEG e ottieni un file MP4. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
-  },
-  "mts-to-mp4": {
-   "name": "Convertitore da MTS a MP4",
-   "title": "Convertitore MTS in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video MTS e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
-  },
-  "number-base-converter": {
-   "name": "Convertitore di basi numeriche",
-   "title": "Convertitore di basi - Binario, decimale, esadecimale",
-   "summary": "Scrivi un numero in una base e vedilo in binario, ottale, decimale ed esadecimale, oltre a qualsiasi altra base fino a 36."
-  },
-  "number-to-words": {
-   "name": "Da numero a lettere",
-   "title": "Da numero a lettere - Numeri e importi di assegni",
-   "summary": "Trasforma i numeri in parole, compresi numeri negativi, decimali e importi per assegni in dollari, sterline o euro."
-  },
-  "online-timer": {
-   "name": "Timer online",
-   "title": "Timer online - Conto alla rovescia gratis con sveglia",
-   "summary": "Un semplice timer con preset rapidi, pausa e ripresa e un suono quando il tempo è scaduto."
-  },
-  "pace-calculator": {
-   "name": "Calcolatore del ritmo di corsa",
-   "title": "Calcolatore del passo di corsa - Passo, velocità, gare",
-   "summary": "Inserisci una distanza e un tempo per ottenere passo e velocità e vedere cosa significano su altre distanze di gara."
-  },
-  "password-generator": {
-   "name": "Generatore di password",
-   "title": "Generatore di password - Crea password casuali sicure",
-   "summary": "Crea una password casuale e sicura con un clic. Scegli la lunghezza e i tipi di caratteri da includere."
-  },
-  "password-strength-checker": {
-   "name": "Verifica sicurezza password",
-   "title": "Verifica sicurezza password - Quanto è forte?",
-   "summary": "Scopri quanto è sicura la tua password e come renderla più forte. Tutto viene controllato sul tuo dispositivo."
-  },
-  "pdf-compressor": {
-   "name": "Comprimi PDF",
-   "title": "Comprimi PDF - Riduci le dimensioni dei PDF online",
-   "summary": "Scegli un PDF, seleziona il livello di compressione e scarica un file più leggero. Funziona meglio con PDF creati da foto e scansioni."
-  },
-  "pdf-merger": {
-   "name": "Unisci PDF",
-   "title": "Unisci PDF - Combina più file PDF in uno",
-   "summary": "Aggiungi due o più file PDF, mettili in ordine e scarica un unico PDF combinato."
-  },
-  "pdf-metadata-viewer": {
-   "name": "Visualizzatore metadati PDF",
-   "title": "Metadati PDF - Autore, date e programma di creazione",
-   "summary": "Aggiungi un PDF per vedere le proprietà del documento: chi l'ha creato, con quale programma, quando e quante pagine ha."
-  },
-  "pdf-page-deleter": {
-   "name": "Elimina pagine PDF",
-   "title": "Elimina pagine PDF online - Rimuovi pagine gratis",
-   "summary": "Scrivi le pagine che non vuoi, ad esempio 2, 5-7, e ottieni un nuovo PDF senza di esse."
-  },
-  "pdf-page-extractor": {
-   "name": "Estrai pagine PDF",
-   "title": "Estrai pagine PDF - Estrai o elimina pagine",
-   "summary": "Scegli un PDF, scrivi le pagine da tenere o da eliminare e scarica il nuovo PDF."
-  },
-  "pdf-rotator": {
-   "name": "Ruota PDF",
-   "title": "Ruota PDF online - Gira le pagine PDF gratis",
-   "summary": "Correggi le pagine storte o capovolte. Ruota tutte le pagine o solo quelle che scegli e scarica il nuovo PDF."
-  },
-  "pdf-splitter": {
-   "name": "Dividi PDF",
-   "title": "Dividi PDF - Separa un PDF per pagina o intervallo",
-   "summary": "Scegli un PDF e dividilo in singole pagine, in gruppi di pagine o in intervalli personalizzati. Più file vengono salvati insieme in uno ZIP."
-  },
-  "pdf-to-jpg": {
-   "name": "Da PDF a JPG",
-   "title": "Da PDF a JPG - Trasforma le pagine PDF in immagini",
-   "summary": "Trasforma ogni pagina di un PDF in un'immagine JPG. Scegli risoluzione e qualità, poi scarica una sola immagine o uno ZIP."
-  },
-  "pdf-to-text": {
-   "name": "Da PDF a testo",
-   "title": "Da PDF a testo - Estrai il testo da un PDF",
-   "summary": "Estrai tutto il testo da un PDF, pagina per pagina, poi copialo o scaricalo come file di testo semplice."
-  },
-  "pdf-watermark": {
-   "name": "Filigrana PDF",
-   "title": "Aggiungi filigrana al PDF online - Testo gratis",
-   "summary": "Applica un testo sulle pagine di un PDF. Scegli parole, dimensione, colore, direzione e quanto deve essere tenue."
-  },
-  "percentage-calculator": {
-   "name": "Calcolatore di percentuali",
-   "title": "Calcolatore di percentuali - Percentuale di, variazione",
-   "summary": "Quattro calcoli percentuali comuni in un solo posto, con risposte immediate mentre scrivi."
-  },
-  "png-to-jpg": {
-   "name": "Da PNG a JPG",
-   "title": "Da PNG a JPG - File più leggeri gratis",
-   "summary": "Aggiungi immagini PNG e ottieni file JPG più leggeri, con un cursore per la qualità. Nulla viene caricato."
-  },
-  "profit-margin-calculator": {
-   "name": "Calcolatore del margine di profitto",
-   "title": "Calcolatore margine di profitto - Margine, ricarico, prezzo",
-   "summary": "Inserisci quanto costa un articolo e a quanto lo vendi per vedere profitto, margine e ricarico, oppure imposta un margine o ricarico obiettivo per trovare il prezzo."
-  },
-  "qr-code-generator": {
-   "name": "Generatore di codici QR",
-   "title": "Generatore di codici QR - Gratis, PNG e SVG",
-   "summary": "Scrivi o incolla un link o un testo qualsiasi e ottieni un codice QR da scaricare come PNG o SVG. Il codice viene creato nel tuo browser."
-  },
-  "random-number-generator": {
-   "name": "Generatore di numeri casuali",
-   "title": "Generatore di numeri casuali - Estrai numeri in fretta",
-   "summary": "Scegli il numero minimo e massimo e quanti ne vuoi. Attiva Senza ripetizioni per un'estrazione, come numeri della lotteria o di una riffa."
-  },
-  "random-picker-wheel": {
-   "name": "Ruota della fortuna",
-   "title": "Ruota della fortuna - Gira per scegliere un nome",
-   "summary": "Inserisci nomi o opzioni, gira la ruota e lascia decidere al caso. Rimuovi il vincitore e gira ancora per estrarne più di uno."
-  },
-  "remove-duplicate-lines": {
-   "name": "Rimuovi righe duplicate",
-   "title": "Rimuovi righe duplicate - Elimina i doppioni online",
-   "summary": "Incolla un elenco e ottienilo senza le righe ripetute. Viene mantenuta la prima copia di ogni riga, nell'ordine originale."
-  },
-  "remove-extra-spaces": {
-   "name": "Rimuovi spazi extra",
-   "title": "Rimuovi spazi extra - Pulisci gli spazi nel testo online",
-   "summary": "Incolla il testo e rimuovi spazi doppi, spazi a fine riga, spazi strani copiati dal web e troppe righe vuote."
-  },
-  "reorder-pdf-pages": {
-   "name": "Riordina pagine PDF",
-   "title": "Riordina pagine PDF - Sposta ed elimina pagine",
-   "summary": "Vedi ogni pagina del PDF come una piccola anteprima, sposta le pagine in un nuovo ordine, rimuovi quelle che non servono e salva il risultato."
-  },
-  "roas-break-even-calculator": {
-   "name": "Calcolatore ROAS di pareggio",
-   "title": "Calcolatore ROAS di pareggio - Il ROAS per andare in utile",
-   "summary": "Inserisci prezzo e costi di un ordine per trovare il ROAS in cui la pubblicità va in pareggio e il ROAS necessario per raggiungere un obiettivo di profitto."
-  },
-  "roas-calculator": {
-   "name": "Calcolatore ROAS",
-   "title": "Calcolatore ROAS - Ritorno sulla spesa pubblicitaria",
-   "summary": "Inserisci la spesa pubblicitaria e i ricavi generati per ottenere il ROAS. Aggiungi il margine di profitto per vedere il ROAS di pareggio e il profitto dopo la spesa pubblicitaria."
-  },
-  "roi-calculator": {
-   "name": "Calcolatore ROI",
-   "title": "Calcolatore ROI - Ritorno sull'investimento e tasso annuo",
-   "summary": "Inserisci quanto hai investito e quanto vale ora per vedere profitto, ritorno sull'investimento e, aggiungendo gli anni, il rendimento medio annuo."
-  },
-  "roman-numeral-converter": {
-   "name": "Convertitore numeri romani",
-   "title": "Convertitore numeri romani - Da numeri a romani e viceversa",
-   "summary": "Scrivi un numero o un numero romano e ottieni subito l'altro."
-  },
-  "salary-calculator": {
-   "name": "Calcolatore di stipendio",
-   "title": "Calcolatore di stipendio - Paga oraria, mensile e annua",
-   "summary": "Inserisci la tua paga per qualsiasi periodo per vederla come paga oraria, giornaliera, settimanale, quindicinale, mensile e annua. Poi stima lo stipendio netto."
-  },
-  "sales-tax-calculator": {
-   "name": "Calcolatore imposta sulle vendite",
-   "title": "Calcolatore imposta sulle vendite - Aggiungi o scorpora",
-   "summary": "Aggiungi l'imposta sulle vendite a un prezzo, o scorporala da un totale, usando la tua aliquota complessiva."
-  },
-  "shipping-cost-calculator": {
-   "name": "Calcolatore costi di spedizione",
-   "title": "Costi di spedizione - Peso volumetrico e peso tassato",
-   "summary": "Inserisci dimensioni e peso del pacco e le tariffe del corriere per vedere peso volumetrico, peso tassato e costo di spedizione."
-  },
-  "shopify-profit-calculator": {
-   "name": "Calcolatore profitto Shopify",
-   "title": "Calcolatore profitto Shopify - Profitto per ordine e mese",
-   "summary": "Inserisci un ordine tipico per vedere profitto per ordine, margine e profitto mensile dopo le commissioni di Shopify e i tuoi costi."
-  },
-  "sign-pdf": {
-   "name": "Firma PDF",
-   "title": "Firma PDF online - Disegna o scrivi la tua firma",
-   "summary": "Disegna o scrivi la tua firma, posizionala su qualsiasi pagina del PDF e salva la copia firmata, tutto nel tuo browser."
-  },
-  "slug-generator": {
-   "name": "Generatore di slug",
-   "title": "Generatore di slug - Crea uno slug URL da un titolo",
-   "summary": "Crea uno slug URL ordinato e adatto ai motori di ricerca da un titolo di pagina o da qualsiasi testo."
-  },
-  "stopwatch": {
-   "name": "Cronometro",
-   "title": "Cronometro online - Gratis, con tempi sul giro",
-   "summary": "Misura qualsiasi cosa con un cronometro preciso. Registra i giri e vedi a colpo d'occhio il più veloce e il più lento."
-  },
-  "storage-calculator": {
-   "name": "Calcolatore di archiviazione",
-   "title": "Calcolatore di archiviazione - GB, MB, TB e quanti file",
-   "summary": "Converti le dimensioni dei dati tra unità decimali e binarie e calcola quanti file di una certa dimensione stanno in un dato spazio."
-  },
-  "svg-to-png": {
-   "name": "Convertitore da SVG a PNG",
-   "title": "Convertitore da SVG a PNG - Gratis, sul tuo dispositivo",
-   "summary": "Trasforma un SVG in un'immagine PNG, JPG o WebP nitida, alla dimensione che scegli, senza caricarlo."
-  },
-  "text-diff-checker": {
-   "name": "Confronta testi",
-   "title": "Confronta testi - Differenze tra due testi affiancati",
-   "summary": "Incolla un originale e una versione modificata per vedere quali righe sono state aggiunte, rimosse o mantenute, con le parole cambiate evidenziate."
-  },
-  "text-formatter": {
-   "name": "Formattatore di testo",
-   "title": "Formattatore di testo - Rimuovi spazi e a capo extra",
-   "summary": "Incolla il testo e seleziona i passaggi di pulizia che ti servono, come rimuovere spazi extra, righe vuote e righe duplicate, oppure ordinare le righe."
-  },
-  "text-reverser": {
-   "name": "Inverti testo",
-   "title": "Inverti testo - Inverti testo, parole e righe online",
-   "summary": "Inverti il testo in quattro modi: ogni carattere, l'ordine delle parole, le lettere dentro ogni parola o l'ordine delle righe."
-  },
-  "text-sorter": {
-   "name": "Ordina testo",
-   "title": "Ordina testo - Ordina le righe in ordine alfabetico",
-   "summary": "Incolla un elenco e ordina le righe in ordine alfabetico, naturale, per numero, per lunghezza o in modo casuale."
-  },
-  "text-to-binary": {
-   "name": "Da testo a binario",
-   "title": "Da testo a binario - Binario, esadecimale e decimale",
-   "summary": "Trasforma il testo in codici binari, esadecimali, decimali o ottali e viceversa."
-  },
-  "time-zone-converter": {
-   "name": "Convertitore di fusi orari",
-   "title": "Convertitore di fusi orari - Confronta l'ora nel mondo",
-   "summary": "Inserisci data e ora in un fuso orario e vedi che ora è nelle principali città del mondo, compreso il giorno se è diverso."
-  },
-  "tip-calculator": {
-   "name": "Calcolatore di mancia",
-   "title": "Calcolatore di mancia - Dividi il conto e la mancia",
-   "summary": "Aggiungi la mancia al conto, scegli una percentuale e dividi il totale in parti uguali tra tutti i presenti al tavolo."
-  },
-  "unit-converter": {
-   "name": "Convertitore di unità",
-   "title": "Convertitore di unità - Lunghezza, peso, temperatura",
-   "summary": "Scegli una categoria, inserisci un valore e vedilo convertito tra unità metriche, statunitensi e britanniche mentre scrivi."
-  },
-  "unix-timestamp-converter": {
-   "name": "Convertitore timestamp Unix",
-   "title": "Convertitore timestamp Unix - Da epoch a data",
-   "summary": "Trasforma i secondi o i millisecondi epoch Unix in una data e una data in un timestamp. Vedi l'ora attuale in tempo reale."
-  },
-  "url-encoder-decoder": {
-   "name": "Codifica e decodifica URL",
-   "title": "Codifica e decodifica URL - Percent encoding online",
-   "summary": "Codifica i caratteri speciali di un URL come codici %XX oppure decodifica un URL in testo leggibile."
-  },
-  "url-shortener": {
-   "name": "Accorcia URL",
-   "title": "Accorcia URL - Crea link brevi gratis, senza registrazione",
-   "summary": "Incolla un link lungo e ottienine uno breve che porta alla stessa pagina. Copialo e condividilo ovunque."
-  },
-  "utm-link-builder": {
-   "name": "Generatore di link UTM",
-   "title": "Generatore di link UTM - Tracciamento campagne nei link",
-   "summary": "Aggiungi tag di tracciamento delle campagne a qualsiasi indirizzo web, così le statistiche mostrano quale link, email o annuncio ha portato ogni visitatore."
-  },
-  "uuid-generator": {
-   "name": "Generatore di UUID",
-   "title": "Generatore di UUID - UUID v4 casuali online",
-   "summary": "Crea da uno fino a 1.000 UUID casuali (chiamati anche GUID) alla volta e copiali tutti."
-  },
-  "vat-calculator": {
-   "name": "Calcolatore IVA",
-   "title": "Calcolatore IVA - Aggiungi o scorpora l'IVA da un prezzo",
-   "summary": "Aggiungi l'IVA a un prezzo netto o scorporala da un prezzo lordo e vedi imponibile, IVA e totale."
-  },
-  "video-compressor": {
-   "name": "Comprimi video",
-   "title": "Comprimi video - Riduci le dimensioni di un file video",
-   "summary": "Riduci le dimensioni di un video con tre semplici livelli, da leggero a forte. Il video non viene mai caricato."
-  },
-  "webm-to-mp4": {
-   "name": "Convertitore da WebM a MP4",
-   "title": "Convertitore WebM in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video WebM e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
-  },
-  "webp-converter": {
-   "name": "Convertitore WebP",
-   "title": "Convertitore WebP - Converti immagini da e verso WebP",
-   "summary": "Trasforma le immagini in WebP per siti più veloci, oppure converti i file WebP in JPG o PNG che si aprono ovunque."
-  },
-  "wmv-to-mp4": {
-   "name": "Convertitore da WMV a MP4",
-   "title": "Convertitore WMV in MP4 - Gratis, Privato, Senza Upload",
-   "summary": "Scegli un video WMV e ottieni un file MP4. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
-  },
-  "word-counter": {
-   "name": "Conta parole",
-   "title": "Conta parole - Conta parole, caratteri e frasi",
-   "summary": "Incolla o scrivi il testo per vedere il numero di parole, caratteri, frasi e paragrafi, con il tempo di lettura."
-  },
-  "file-size-calculator": {
-   "name": "Calcolatore dimensione file",
-   "title": "Calcolatore dimensione file - Video, audio e foto",
-   "summary": "Scopri quanto sarà grande un video, un brano o un’immagine, somma le dimensioni dei tuoi file e guarda quanto serve per inviarli."
-  },
-  "auto-loan-calculator": {
-   "name": "Calcolatore prestito auto",
-   "title": "Calcolatore prestito auto - Rata con imposta e permuta",
-   "summary": "Calcola la rata dell’auto con anticipo, permuta, imposta e spese."
-  },
-  "payment-calculator": {
-   "name": "Calcolatore di rate",
-   "title": "Calcolatore di rate - Rata mensile o tempo di estinzione",
-   "summary": "Trova la rata di un prestito o in quanto tempo una rata scelta lo estingue."
-  },
-  "amortization-calculator": {
-   "name": "Calcolatore di ammortamento",
-   "title": "Calcolatore di ammortamento - Piano con versamenti extra",
-   "summary": "Vedi quota interessi e capitale di ogni rata e quanto fanno risparmiare gli extra."
-  },
-  "personal-loan-calculator": {
-   "name": "Calcolatore prestito personale",
-   "title": "Calcolatore prestito personale - Rata, spese e TAEG",
-   "summary": "Vedi la rata, la somma che ricevi dopo l’istruttoria e il TAEG."
-  },
-  "business-loan-calculator": {
-   "name": "Calcolatore prestito aziendale",
-   "title": "Calcolatore prestito aziendale - Rata, costo e TAEG",
-   "summary": "Stima rata e costo completo di un prestito per l’impresa, spese incluse."
-  },
-  "student-loan-calculator": {
-   "name": "Calcolatore prestito studenti",
-   "title": "Calcolatore prestito studenti - Durata e versamenti extra",
-   "summary": "Pianifica il rimborso e vedi quanto i versamenti extra lo accorciano."
-  },
-  "finance-calculator": {
-   "name": "Calcolatrice finanziaria",
-   "title": "Calcolatrice finanziaria - Valore futuro, rata e tasso",
-   "summary": "Risolvi il valore temporale del denaro: futuro, attuale, versamento, tasso o periodi."
-  },
-  "interest-rate-calculator": {
-   "name": "Calcolatore del tasso di interesse",
-   "title": "Calcolatore del tasso di interesse - Il tasso del prestito",
-   "summary": "Trova il tasso annuo di un prestito da importo, rata e mesi."
-  },
-  "simple-interest-calculator": {
-   "name": "Calcolatore interesse semplice",
-   "title": "Calcolatore interesse semplice - Anni, mesi o giorni",
-   "summary": "Calcola l’interesse semplice e il totale su anni, mesi o giorni."
-  },
-  "apr-calculator": {
-   "name": "Calcolatore TAEG",
-   "title": "Calcolatore TAEG - Costo annuo reale di un prestito",
-   "summary": "Trasforma tasso e spese di un prestito nel TAEG per confrontare le offerte."
-  },
-  "irr-calculator": {
-   "name": "Calcolatore TIR",
-   "title": "Calcolatore TIR - Tasso interno di rendimento e VAN",
-   "summary": "Trova TIR e valore attuale netto di una serie di flussi di cassa."
-  },
-  "bond-calculator": {
-   "name": "Calcolatore obbligazioni",
-   "title": "Calcolatore obbligazioni - Prezzo, rendimento e cedole",
-   "summary": "Calcola il prezzo di un’obbligazione dal rendimento, o il rendimento dal prezzo."
-  },
-  "house-affordability-calculator": {
-   "name": "Calcolatore casa sostenibile",
-   "title": "Quanta casa posso permettermi? Calcolatore",
-   "summary": "Scopri il prezzo che il tuo reddito sostiene, con prestito, imposta e assicurazione."
-  },
-  "rent-calculator": {
-   "name": "Calcolatore affitto",
-   "title": "Calcolatore affitto - Quanto posso pagare?",
-   "summary": "Calcola un affitto mensile comodo in base a reddito e debiti."
-  },
-  "real-estate-calculator": {
-   "name": "Calcolatore immobiliare",
-   "title": "Calcolatore immobiliare - Flusso di cassa e rendimento",
-   "summary": "Valuta un immobile in affitto: cassa, capitalizzazione e rendimento."
-  },
-  "lease-calculator": {
-   "name": "Calcolatore leasing",
-   "title": "Calcolatore leasing - Canone mensile auto o attrezzature",
-   "summary": "Stima il canone da prezzo, valore finale, tasso e durata."
-  },
-  "credit-card-payoff-calculator": {
-   "name": "Calcolatore saldo carta di credito",
-   "title": "Carta di credito - Tempo e interessi per il saldo",
-   "summary": "Scopri quanto serve per saldare o quale rata finisce in tempo."
-  },
-  "debt-consolidation-calculator": {
-   "name": "Calcolatore consolidamento debiti",
-   "title": "Consolidamento debiti - Un solo prestito conviene?",
-   "summary": "Confronta i debiti con un nuovo prestito, spese comprese."
-  },
-  "depreciation-calculator": {
-   "name": "Calcolatore di ammortamento beni",
-   "title": "Ammortamento beni - Quote costanti e decrescenti",
-   "summary": "Calcola l’ammortamento annuo e il valore contabile con quattro metodi."
-  },
-  "budget-calculator": {
-   "name": "Calcolatore di budget",
-   "title": "Calcolatore di budget - Mensile e regola 50/30/20",
-   "summary": "Pianifica il mese e confrontalo con la guida 50/30/20."
-  },
-  "cash-back-or-low-interest-calculator": {
-   "name": "Calcolatore cashback o tasso basso",
-   "title": "Cashback o tasso basso? Calcolatore di confronto",
-   "summary": "Confronta un rimborso immediato con un prestito agevolato."
-  },
-  "annuity-payout-calculator": {
-   "name": "Calcolatore rendita",
-   "title": "Calcolatore rendita - Entrata mensile da un capitale",
-   "summary": "Scopri quanto può pagare un capitale al mese o quanto dura."
-  },
-  "roth-ira-calculator": {
-   "name": "Calcolatore Roth IRA",
-   "title": "Calcolatore Roth IRA - Crescita senza tasse",
-   "summary": "Stima il valore di un Roth IRA e confrontalo con un conto tassato."
+  "privacy": [
+    "Questo strumento salva sul nostro server il link che accorci, in modo che il link breve possa funzionare. Non viene salvato nient'altro su di te. Consulta l'informativa sulla privacy.",
+    "🔒 Tutto viene calcolato nel tuo browser. Nulla viene caricato.",
+    "🔒 Tutto viene calcolato nel tuo browser. Nulla viene caricato. I risultati sono stime, non consulenza finanziaria.",
+    "🔒 Tutto viene calcolato nel tuo browser. Nulla viene caricato. Gli importi delle imposte sono stime basate sulle aliquote che inserisci.",
+    "🔒 Tutto viene creato nel tuo browser. Nulla viene inviato altrove.",
+    "🔒 Tutto viene creato nel tuo browser. Nulla viene caricato.",
+    "🔒 Tutto funziona nel tuo browser. Nulla viene caricato.",
+    "🔒 L'hash viene calcolato nel tuo browser. Il tuo testo e i tuoi file non vengono mai caricati.",
+    "🔒 Le password vengono generate nel tuo browser e non vengono mai inviate né salvate.",
+    "🔒 Il PDF viene creato sul tuo dispositivo. Le tue immagini non vengono mai caricate.",
+    "🔒 I tuoi file PDF vengono elaborati sul tuo dispositivo. Non vengono mai caricati.",
+    "🔒 Il tuo PDF viene elaborato sul tuo dispositivo. Non viene mai caricato.",
+    "🔒 Il tuo SVG viene disegnato sul tuo dispositivo. Nulla viene caricato.",
+    "🔒 Gli importi che inserisci restano nel tuo browser. Dal servizio ExchangeRate-API viene scaricata solo la tabella giornaliera dei tassi.",
+    "🔒 Il tuo codice resta nel tuo browser. Nulla viene caricato.",
+    "🔒 I tuoi dati vengono convertiti nel tuo browser. Nulla viene caricato.",
+    "🔒 I tuoi file restano sul tuo dispositivo. Nulla viene caricato.",
+    "🔒 La tua immagine viene ritagliata sul tuo dispositivo. Non viene mai caricata.",
+    "🔒 Le tue immagini restano sul tuo dispositivo. Nulla viene caricato.",
+    "🔒 Il tuo elenco resta nel tuo browser. Nulla viene caricato.",
+    "🔒 I tuoi numeri restano nel tuo browser. Nulla viene caricato.",
+    "🔒 La tua password viene controllata nel tuo browser. Non viene mai inviata né salvata.",
+    "🔒 Le tue foto restano sul tuo dispositivo. Nulla viene caricato.",
+    "🔒 La tua immagine viene letta sul tuo dispositivo. Non viene mai caricata.",
+    "🔒 Il tuo testo viene convertito nel tuo browser. Nulla viene caricato.",
+    "🔒 Il tuo testo diventa un codice QR nel tuo browser. Nulla viene caricato né salvato.",
+    "🔒 Il tuo testo resta nel tuo browser. Nulla viene caricato.",
+    "🔒 Il tuo token viene decodificato nel tuo browser. Nulla viene caricato.",
+    "🔒 Il tuo video resta sul tuo dispositivo. Nulla viene caricato.",
+    "🔒 Il tuo video resta sul tuo dispositivo. Nulla viene caricato. Al primo utilizzo vengono scaricati circa 30 MB di codice di conversione, che il browser poi conserva."
+  ],
+  "tools": {
+    "3gp-to-mp4": {
+      "name": "Convertitore da 3GP a MP4",
+      "title": "Convertitore 3GP in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video 3GP e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
+    },
+    "add-page-numbers-to-pdf": {
+      "name": "Aggiungi numeri di pagina al PDF",
+      "title": "Aggiungi numeri di pagina al PDF - Gratis e privato",
+      "summary": "Numera le pagine di un PDF nel tuo browser. Scegli lo stile e la posizione, parti da una pagina qualsiasi e scarica il risultato."
+    },
+    "age-calculator": {
+      "name": "Calcolatore di età",
+      "title": "Calcolatore di età - Scopri la tua età esatta",
+      "summary": "Inserisci una data di nascita per vedere l'età esatta, quanti giorni hai vissuto e quando cade il prossimo compleanno."
+    },
+    "amazon-fba-calculator": {
+      "name": "Calcolatore Amazon FBA",
+      "title": "Calcolatore Amazon FBA - Profitto e prezzo di pareggio",
+      "summary": "Inserisci prezzo, costo del prodotto e commissioni Amazon per vedere profitto per unità, margine, ROI e il prezzo minimo che porta in pareggio."
+    },
+    "average-calculator": {
+      "name": "Calcolatore di media",
+      "title": "Calcolatore di media - Media, mediana, moda e range",
+      "summary": "Incolla un elenco di numeri e ottieni media, mediana, moda, range, somma, varianza e deviazione standard."
+    },
+    "avi-to-mp4": {
+      "name": "Convertitore da AVI a MP4",
+      "title": "Convertitore AVI in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video AVI e ottieni un file MP4. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
+    },
+    "avif-to-jpg": {
+      "name": "Convertitore da AVIF a JPG",
+      "title": "Convertitore da AVIF a JPG - Gratis, sul tuo dispositivo",
+      "summary": "Trasforma le immagini AVIF in file JPG o PNG che si aprono ovunque, senza caricarle da nessuna parte."
+    },
+    "barcode-generator": {
+      "name": "Generatore di codici a barre",
+      "title": "Generatore di codici a barre - Code 128, EAN-13, UPC-A",
+      "summary": "Scrivi un numero o un testo, scegli il tipo di codice a barre e scaricalo come immagine PNG o SVG."
+    },
+    "base64-encoder-decoder": {
+      "name": "Codifica e decodifica Base64",
+      "title": "Codifica e decodifica Base64 - Converti testo online",
+      "summary": "Trasforma il testo in Base64 o il Base64 in testo. Gestisce accenti, lettere non latine ed emoji."
+    },
+    "bmi-calculator": {
+      "name": "Calcolatore BMI",
+      "title": "Calcolatore BMI - Indice di massa corporea in kg o lb",
+      "summary": "Inserisci peso e altezza per vedere il tuo BMI, la categoria per gli adulti e l'intervallo di peso considerato normale per la tua altezza."
+    },
+    "break-even-calculator": {
+      "name": "Calcolatore del punto di pareggio",
+      "title": "Calcolatore del punto di pareggio - Unità e vendite",
+      "summary": "Inserisci costi fissi, prezzo e costo variabile per unità per vedere quante unità coprono i costi e quante servono per raggiungere un obiettivo di profitto."
+    },
+    "cagr-calculator": {
+      "name": "Calcolatore CAGR",
+      "title": "Calcolatore CAGR - Tasso di crescita annuo composto",
+      "summary": "Trova il tasso di crescita annuo costante che porta un investimento dal valore iniziale a quello finale."
+    },
+    "calorie-calculator": {
+      "name": "Calcolatore di calorie",
+      "title": "Calcolatore di calorie - Fabbisogno per dimagrire o salire",
+      "summary": "Scopri il tuo fabbisogno calorico giornaliero da età, sesso, altezza, peso e livello di attività, con obiettivi per perdere o aumentare di peso."
+    },
+    "case-converter": {
+      "name": "Convertitore maiuscole e minuscole",
+      "title": "Maiuscole e minuscole - MAIUSCOLO, minuscolo, camelCase",
+      "summary": "Incolla il testo e passa da maiuscolo a minuscolo, iniziali maiuscole, stile frase e formati da programmatore come camelCase."
+    },
+    "character-counter": {
+      "name": "Conta caratteri",
+      "title": "Conta caratteri - Conta i caratteri e controlla i limiti",
+      "summary": "Conta i caratteri del testo e scopri quanti ne restano per i limiti più comuni, come un post, un SMS o la descrizione di un risultato di ricerca."
+    },
+    "color-converter": {
+      "name": "Convertitore di colori",
+      "title": "Convertitore di colori - HEX, RGB, HSL e CMYK",
+      "summary": "Scrivi o scegli un colore e ottieni subito i valori HEX, RGB, HSL e CMYK, pronti da copiare."
+    },
+    "color-picker": {
+      "name": "Selettore di colori",
+      "title": "Selettore colori da immagine - Codici HEX, RGB e HSL",
+      "summary": "Aggiungi un'immagine, clicca in un punto per ottenere il colore esatto in HEX, RGB e HSL e scopri i colori principali della foto."
+    },
+    "compound-interest-calculator": {
+      "name": "Calcolatore di interesse composto",
+      "title": "Calcolatore di interesse composto con versamenti mensili",
+      "summary": "Inserisci un importo iniziale, il tasso di interesse e gli anni, con eventuali versamenti mensili, per vedere il saldo finale e la parte di interessi."
+    },
+    "countdown-calculator": {
+      "name": "Conto alla rovescia",
+      "title": "Conto alla rovescia a una data - Giorni, ore e minuti",
+      "summary": "Scegli data e ora per vedere un conto alla rovescia dal vivo in giorni, ore, minuti e secondi. Dopo la scadenza mostra quanto tempo è passato."
+    },
+    "css-minifier": {
+      "name": "Minificatore CSS",
+      "title": "Minificatore CSS - Comprimi e minimizza CSS online",
+      "summary": "Incolla il CSS per rimuovere commenti, a capo e spazi superflui, così il file è più leggero e si carica più in fretta."
+    },
+    "csv-to-json": {
+      "name": "Convertitore da CSV a JSON",
+      "title": "Convertitore da CSV a JSON - Gratis e privato",
+      "summary": "Incolla un CSV, o qualsiasi esportazione di un foglio di calcolo, e ottieni un JSON ordinato. La conversione avviene sul tuo dispositivo."
+    },
+    "currency-converter": {
+      "name": "Convertitore di valuta",
+      "title": "Convertitore di valuta - Tassi per oltre 160 valute",
+      "summary": "Inserisci un importo, scegli due valute e vedi l'importo convertito con l'ultimo tasso di cambio giornaliero."
+    },
+    "date-difference-calculator": {
+      "name": "Calcolatore di differenza tra date",
+      "title": "Differenza tra date - Giorni tra due date",
+      "summary": "Scegli due date per vedere il tempo che le separa in anni, mesi e giorni, il totale di giorni e settimane e quanti sono giorni feriali."
+    },
+    "dice-roller": {
+      "name": "Lancio di dadi e testa o croce",
+      "title": "Lancio di dadi e testa o croce - d20, 2d6 e altro",
+      "summary": "Lancia dadi con la notazione standard o gioca a testa o croce. Ogni risultato è davvero casuale e viene mostrato con il totale."
+    },
+    "discount-calculator": {
+      "name": "Calcolatore di sconti",
+      "title": "Calcolatore di sconti - Prezzo scontato e risparmio",
+      "summary": "Scopri quanto costa un articolo dopo lo sconto, anche con un secondo sconto e l'imposta sulle vendite, oppure ricava lo sconto da due prezzi."
+    },
+    "due-date-calculator": {
+      "name": "Calcolatore della data del parto",
+      "title": "Calcolatore data del parto - Settimane di gravidanza",
+      "summary": "Stima la data presunta del parto dall'ultima mestruazione, scopri a che punto sei, in quale trimestre ti trovi e quanti giorni mancano."
+    },
+    "ebay-fee-calculator": {
+      "name": "Calcolatore commissioni eBay",
+      "title": "Calcolatore commissioni eBay - Costi e profitto",
+      "summary": "Inserisci prezzo, spedizione e costi per vedere le commissioni eBay e il tuo profitto. Le aliquote si possono modificare per la tua categoria."
+    },
+    "email-signature-generator": {
+      "name": "Generatore di firma email",
+      "title": "Generatore di firma email - Crea una firma HTML gratis",
+      "summary": "Compila i tuoi dati, controlla l'anteprima e copia una firma email professionale."
+    },
+    "etsy-fee-calculator": {
+      "name": "Calcolatore commissioni Etsy",
+      "title": "Calcolatore commissioni Etsy - Profitto per vendita",
+      "summary": "Inserisci prezzo, spedizione e costi per vedere tutte le commissioni Etsy e quanto ti resta. Tutte le aliquote sono modificabili."
+    },
+    "fancy-text-generator": {
+      "name": "Generatore di testo fantasia",
+      "title": "Generatore di testo fantasia - Font da copiare e incollare",
+      "summary": "Scrivi una volta e vedi il testo in 19 stili, ciascuno con il suo pulsante Copia."
+    },
+    "find-and-replace": {
+      "name": "Trova e sostituisci",
+      "title": "Trova e sostituisci testo online - Gratis",
+      "summary": "Incolla il testo, scrivi cosa cercare e cosa mettere al suo posto, e vedi subito il risultato e il numero di sostituzioni."
+    },
+    "flv-to-mp4": {
+      "name": "Convertitore da FLV a MP4",
+      "title": "Convertitore FLV in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video FLV e ottieni un file MP4. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
+    },
+    "fraction-calculator": {
+      "name": "Calcolatore di frazioni",
+      "title": "Calcolatore di frazioni - Somma, sottrai, moltiplica",
+      "summary": "Lavora con frazioni, numeri misti, numeri interi e decimali e ottieni il risultato semplificato."
+    },
+    "fuel-cost-calculator": {
+      "name": "Calcolatore del costo del carburante",
+      "title": "Costo del carburante - Costo viaggio, MPG e L/100 km",
+      "summary": "Inserisci la distanza del viaggio, i consumi e il prezzo del carburante per vedere quanto carburante serve e quanto costerà il viaggio."
+    },
+    "gpa-calculator": {
+      "name": "Calcolatore GPA e voto finale",
+      "title": "Calcolatore GPA e calcolatore del voto finale",
+      "summary": "Calcola il tuo GPA da voti e crediti, aggiungi un nuovo periodo al GPA complessivo e scopri che voto ti serve all'esame finale per raggiungere quello desiderato."
+    },
+    "gst-calculator": {
+      "name": "Calcolatore GST",
+      "title": "Calcolatore GST - Aggiungi o scorpora GST, con CGST e SGST",
+      "summary": "Aggiungi la GST a un prezzo netto o scorporala da un prezzo lordo e, se vuoi, dividi l'imposta in CGST e SGST."
+    },
+    "hash-generator": {
+      "name": "Generatore di hash",
+      "title": "Generatore di hash - SHA-256, SHA-1, SHA-512 online",
+      "summary": "Crea hash SHA-1, SHA-256, SHA-384 e SHA-512 di un testo o di un file e verifica un download con il checksum che ti hanno fornito."
+    },
+    "heic-to-jpg": {
+      "name": "Convertitore da HEIC a JPG",
+      "title": "Da HEIC a JPG - Foto iPhone, senza caricamenti",
+      "summary": "Aggiungi le foto HEIC del tuo iPhone e ottieni file JPG che si aprono su qualsiasi dispositivo. Nulla viene caricato."
+    },
+    "html-formatter": {
+      "name": "Formattatore HTML",
+      "title": "Formattatore HTML - Indenta e abbellisci HTML online",
+      "summary": "Incolla l'HTML e ottienilo con ogni tag su una riga e un'indentazione coerente."
+    },
+    "image-compressor": {
+      "name": "Compressore di immagini",
+      "title": "Compressore di immagini - Riduci JPG, PNG e WebP",
+      "summary": "Rendi più leggere foto e grafiche senza caricarle da nessuna parte. Tutto funziona nel tuo browser."
+    },
+    "image-converter": {
+      "name": "Convertitore di immagini",
+      "title": "Convertitore di immagini - Converti JPG, PNG e WebP",
+      "summary": "Cambia il formato di un'immagine in pochi secondi. La conversione avviene in privato nel tuo browser."
+    },
+    "image-cropper": {
+      "name": "Ritaglia immagine",
+      "title": "Ritaglia immagine - Ritaglia foto a qualsiasi misura",
+      "summary": "Scegli una foto, seleziona le proporzioni, sposta e ingrandisci l'area di ritaglio e scarica l'immagine ritagliata."
+    },
+    "image-resizer": {
+      "name": "Ridimensiona immagine",
+      "title": "Ridimensiona immagine - Cambia larghezza e altezza",
+      "summary": "Imposta una misura esatta, scala in percentuale o scegli un preset. Il ridimensionamento avviene in privato nel tuo browser."
+    },
+    "image-rotator": {
+      "name": "Ruota immagine",
+      "title": "Ruota immagine online - Gira e specchia le foto",
+      "summary": "Raddrizza le foto o specchiale. Ruota a sinistra o a destra, capovolgi e scarica nello stesso formato."
+    },
+    "image-to-base64": {
+      "name": "Da immagine a Base64",
+      "title": "Da immagine a Base64 - Generatore di data URI",
+      "summary": "Aggiungi un'immagine e copiala come testo Base64, data URI, tag HTML img o sfondo CSS."
+    },
+    "image-to-pdf": {
+      "name": "Da immagine a PDF",
+      "title": "Da immagine a PDF - Unisci JPG e PNG in un solo PDF",
+      "summary": "Aggiungi immagini JPG, PNG o WebP, mettile in ordine, scegli il formato della pagina e scarica un unico PDF."
+    },
+    "image-to-text": {
+      "name": "Da immagine a testo",
+      "title": "Da immagine a testo - OCR gratuito sul tuo dispositivo",
+      "summary": "Trasforma l'immagine di un testo in testo da copiare e modificare, in 14 lingue. La lettura avviene sul tuo dispositivo e nulla viene caricato."
+    },
+    "invoice-generator": {
+      "name": "Generatore di fatture",
+      "title": "Generatore di fatture - PDF gratis, senza registrazione",
+      "summary": "Indica chi fattura a chi, aggiungi le voci e scarica una fattura in PDF con i totali già calcolati."
+    },
+    "javascript-minifier": {
+      "name": "Minificatore JavaScript",
+      "title": "Minificatore JavaScript - Comprimi JS online",
+      "summary": "Incolla il JavaScript per renderlo più piccolo e veloce da caricare. Commenti e spazi spariscono e i nomi locali vengono abbreviati, senza cambiare il funzionamento del codice."
+    },
+    "jpg-to-pdf": {
+      "name": "Da JPG a PDF",
+      "title": "Da JPG a PDF - Foto in PDF, senza caricamenti",
+      "summary": "Aggiungi foto JPG, mettile in ordine e scaricale come un unico PDF. Nulla viene caricato."
+    },
+    "jpg-to-png": {
+      "name": "Da JPG a PNG",
+      "title": "Da JPG a PNG - Gratis, privato, senza upload",
+      "summary": "Aggiungi foto JPG e ottieni file PNG. Nulla viene caricato, quindi è sicuro anche per le immagini personali."
+    },
+    "json-formatter": {
+      "name": "Formattatore JSON",
+      "title": "Formattatore JSON - Formatta, abbellisci e minimizza",
+      "summary": "Incolla il JSON per renderlo leggibile con le indentazioni, comprimerlo su una riga o ordinarne le chiavi. Gli errori mostrano riga e colonna."
+    },
+    "json-to-csv": {
+      "name": "Convertitore da JSON a CSV",
+      "title": "Convertitore da JSON a CSV - Gratis e privato",
+      "summary": "Trasforma un array JSON di oggetti in un CSV da aprire in un foglio di calcolo, direttamente nel tuo browser."
+    },
+    "json-validator": {
+      "name": "Validatore JSON",
+      "title": "Validatore JSON - Controlla il JSON online e trova errori",
+      "summary": "Incolla il JSON per sapere subito se è valido e, in caso contrario, dove si trova il primo errore."
+    },
+    "jwt-decoder": {
+      "name": "Decodificatore JWT",
+      "title": "Decodificatore JWT - Leggi un JSON Web Token online",
+      "summary": "Decodifica un JWT per vedere intestazione, claim e scadenza. Il tuo token resta nel tuo browser."
+    },
+    "loan-emi-calculator": {
+      "name": "Calcolatore rata del prestito (EMI)",
+      "title": "Calcolatore rata prestito EMI - Rata mensile e interessi",
+      "summary": "Inserisci importo, tasso di interesse e durata per vedere la rata mensile, gli interessi totali e il piano di pagamento rata per rata."
+    },
+    "lorem-ipsum-generator": {
+      "name": "Generatore Lorem Ipsum",
+      "title": "Generatore Lorem Ipsum - Testo segnaposto per il design",
+      "summary": "Crea testo segnaposto per grafiche e mock-up: scegli paragrafi, frasi o parole e copia il risultato."
+    },
+    "markup-calculator": {
+      "name": "Calcolatore di ricarico",
+      "title": "Calcolatore di ricarico - Prezzo, profitto e margine",
+      "summary": "Trasforma il costo in prezzo di vendita con il ricarico, oppure risali da prezzo e margine, e vedi insieme profitto, ricarico e margine."
+    },
+    "mkv-to-avi": {
+      "name": "Convertitore da MKV a AVI",
+      "title": "Convertitore MKV in AVI - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MKV e ottieni un file AVI. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
+    },
+    "mkv-to-mp4": {
+      "name": "Convertitore da MKV a MP4",
+      "title": "Convertitore MKV in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MKV e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
+    },
+    "morse-code-translator": {
+      "name": "Traduttore codice Morse",
+      "title": "Traduttore codice Morse - Da testo a Morse e viceversa",
+      "summary": "Converti le parole in punti e linee o decodifica il Morse, e ascoltalo riprodotto come segnali acustici."
+    },
+    "mortgage-calculator": {
+      "name": "Calcolatore del mutuo",
+      "title": "Calcolatore del mutuo - Rata mensile con imposte",
+      "summary": "Scopri la rata mensile del mutuo da prezzo della casa, anticipo, tasso di interesse e durata, con imposta sulla proprietà, assicurazione e spese di condominio incluse."
+    },
+    "mov-to-gif": {
+      "name": "Convertitore da MOV a GIF",
+      "title": "Convertitore MOV in GIF - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MOV e crea una breve GIF animata. Decidi tu da dove parte, quanto dura, quanto è larga e quanto è fluida."
+    },
+    "mov-to-mp4": {
+      "name": "Convertitore da MOV a MP4",
+      "title": "Convertitore MOV in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MOV e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
+    },
+    "mp4-to-avi": {
+      "name": "Convertitore da MP4 a AVI",
+      "title": "Convertitore MP4 in AVI - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MP4 e ottieni un file AVI. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
+    },
+    "mp4-to-gif": {
+      "name": "Convertitore da MP4 a GIF",
+      "title": "Convertitore MP4 in GIF - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MP4 e crea una breve GIF animata. Decidi tu da dove parte, quanto dura, quanto è larga e quanto è fluida."
+    },
+    "mp4-to-mov": {
+      "name": "Convertitore da MP4 a MOV",
+      "title": "Convertitore MP4 in MOV - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MP4 e ottieni un file MOV. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
+    },
+    "mp4-to-mp3": {
+      "name": "Convertitore da MP4 a MP3",
+      "title": "Convertitore da MP4 a MP3 - Estrai l'audio gratis",
+      "summary": "Trasforma l'audio di un video in un file MP3. Scegli la qualità e scaricalo, senza caricare il video."
+    },
+    "mp4-to-webm": {
+      "name": "Convertitore da MP4 a WebM",
+      "title": "Convertitore MP4 in WebM - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MP4 e ottieni un file WebM. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
+    },
+    "mpeg-to-mp4": {
+      "name": "Convertitore da MPEG a MP4",
+      "title": "Convertitore MPEG in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MPEG e ottieni un file MP4. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
+    },
+    "mts-to-mp4": {
+      "name": "Convertitore da MTS a MP4",
+      "title": "Convertitore MTS in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video MTS e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
+    },
+    "number-base-converter": {
+      "name": "Convertitore di basi numeriche",
+      "title": "Convertitore di basi - Binario, decimale, esadecimale",
+      "summary": "Scrivi un numero in una base e vedilo in binario, ottale, decimale ed esadecimale, oltre a qualsiasi altra base fino a 36."
+    },
+    "number-to-words": {
+      "name": "Da numero a lettere",
+      "title": "Da numero a lettere - Numeri e importi di assegni",
+      "summary": "Trasforma i numeri in parole, compresi numeri negativi, decimali e importi per assegni in dollari, sterline o euro."
+    },
+    "online-timer": {
+      "name": "Timer online",
+      "title": "Timer online - Conto alla rovescia gratis con sveglia",
+      "summary": "Un semplice timer con preset rapidi, pausa e ripresa e un suono quando il tempo è scaduto."
+    },
+    "pace-calculator": {
+      "name": "Calcolatore del ritmo di corsa",
+      "title": "Calcolatore del passo di corsa - Passo, velocità, gare",
+      "summary": "Inserisci una distanza e un tempo per ottenere passo e velocità e vedere cosa significano su altre distanze di gara."
+    },
+    "password-generator": {
+      "name": "Generatore di password",
+      "title": "Generatore di password - Crea password casuali sicure",
+      "summary": "Crea una password casuale e sicura con un clic. Scegli la lunghezza e i tipi di caratteri da includere."
+    },
+    "password-strength-checker": {
+      "name": "Verifica sicurezza password",
+      "title": "Verifica sicurezza password - Quanto è forte?",
+      "summary": "Scopri quanto è sicura la tua password e come renderla più forte. Tutto viene controllato sul tuo dispositivo."
+    },
+    "pdf-compressor": {
+      "name": "Comprimi PDF",
+      "title": "Comprimi PDF - Riduci le dimensioni dei PDF online",
+      "summary": "Scegli un PDF, seleziona il livello di compressione e scarica un file più leggero. Funziona meglio con PDF creati da foto e scansioni."
+    },
+    "pdf-merger": {
+      "name": "Unisci PDF",
+      "title": "Unisci PDF - Combina più file PDF in uno",
+      "summary": "Aggiungi due o più file PDF, mettili in ordine e scarica un unico PDF combinato."
+    },
+    "pdf-metadata-viewer": {
+      "name": "Visualizzatore metadati PDF",
+      "title": "Metadati PDF - Autore, date e programma di creazione",
+      "summary": "Aggiungi un PDF per vedere le proprietà del documento: chi l'ha creato, con quale programma, quando e quante pagine ha."
+    },
+    "pdf-page-deleter": {
+      "name": "Elimina pagine PDF",
+      "title": "Elimina pagine PDF online - Rimuovi pagine gratis",
+      "summary": "Scrivi le pagine che non vuoi, ad esempio 2, 5-7, e ottieni un nuovo PDF senza di esse."
+    },
+    "pdf-page-extractor": {
+      "name": "Estrai pagine PDF",
+      "title": "Estrai pagine PDF - Estrai o elimina pagine",
+      "summary": "Scegli un PDF, scrivi le pagine da tenere o da eliminare e scarica il nuovo PDF."
+    },
+    "pdf-rotator": {
+      "name": "Ruota PDF",
+      "title": "Ruota PDF online - Gira le pagine PDF gratis",
+      "summary": "Correggi le pagine storte o capovolte. Ruota tutte le pagine o solo quelle che scegli e scarica il nuovo PDF."
+    },
+    "pdf-splitter": {
+      "name": "Dividi PDF",
+      "title": "Dividi PDF - Separa un PDF per pagina o intervallo",
+      "summary": "Scegli un PDF e dividilo in singole pagine, in gruppi di pagine o in intervalli personalizzati. Più file vengono salvati insieme in uno ZIP."
+    },
+    "pdf-to-jpg": {
+      "name": "Da PDF a JPG",
+      "title": "Da PDF a JPG - Trasforma le pagine PDF in immagini",
+      "summary": "Trasforma ogni pagina di un PDF in un'immagine JPG. Scegli risoluzione e qualità, poi scarica una sola immagine o uno ZIP."
+    },
+    "pdf-to-text": {
+      "name": "Da PDF a testo",
+      "title": "Da PDF a testo - Estrai il testo da un PDF",
+      "summary": "Estrai tutto il testo da un PDF, pagina per pagina, poi copialo o scaricalo come file di testo semplice."
+    },
+    "pdf-watermark": {
+      "name": "Filigrana PDF",
+      "title": "Aggiungi filigrana al PDF online - Testo gratis",
+      "summary": "Applica un testo sulle pagine di un PDF. Scegli parole, dimensione, colore, direzione e quanto deve essere tenue."
+    },
+    "percentage-calculator": {
+      "name": "Calcolatore di percentuali",
+      "title": "Calcolatore di percentuali - Percentuale di, variazione",
+      "summary": "Quattro calcoli percentuali comuni in un solo posto, con risposte immediate mentre scrivi."
+    },
+    "png-to-jpg": {
+      "name": "Da PNG a JPG",
+      "title": "Da PNG a JPG - File più leggeri gratis",
+      "summary": "Aggiungi immagini PNG e ottieni file JPG più leggeri, con un cursore per la qualità. Nulla viene caricato."
+    },
+    "profit-margin-calculator": {
+      "name": "Calcolatore del margine di profitto",
+      "title": "Calcolatore margine di profitto - Margine, ricarico, prezzo",
+      "summary": "Inserisci quanto costa un articolo e a quanto lo vendi per vedere profitto, margine e ricarico, oppure imposta un margine o ricarico obiettivo per trovare il prezzo."
+    },
+    "qr-code-generator": {
+      "name": "Generatore di codici QR",
+      "title": "Generatore di codici QR - Gratis, PNG e SVG",
+      "summary": "Scrivi o incolla un link o un testo qualsiasi e ottieni un codice QR da scaricare come PNG o SVG. Il codice viene creato nel tuo browser."
+    },
+    "random-number-generator": {
+      "name": "Generatore di numeri casuali",
+      "title": "Generatore di numeri casuali - Estrai numeri in fretta",
+      "summary": "Scegli il numero minimo e massimo e quanti ne vuoi. Attiva Senza ripetizioni per un'estrazione, come numeri della lotteria o di una riffa."
+    },
+    "random-picker-wheel": {
+      "name": "Ruota della fortuna",
+      "title": "Ruota della fortuna - Gira per scegliere un nome",
+      "summary": "Inserisci nomi o opzioni, gira la ruota e lascia decidere al caso. Rimuovi il vincitore e gira ancora per estrarne più di uno."
+    },
+    "remove-duplicate-lines": {
+      "name": "Rimuovi righe duplicate",
+      "title": "Rimuovi righe duplicate - Elimina i doppioni online",
+      "summary": "Incolla un elenco e ottienilo senza le righe ripetute. Viene mantenuta la prima copia di ogni riga, nell'ordine originale."
+    },
+    "remove-extra-spaces": {
+      "name": "Rimuovi spazi extra",
+      "title": "Rimuovi spazi extra - Pulisci gli spazi nel testo online",
+      "summary": "Incolla il testo e rimuovi spazi doppi, spazi a fine riga, spazi strani copiati dal web e troppe righe vuote."
+    },
+    "reorder-pdf-pages": {
+      "name": "Riordina pagine PDF",
+      "title": "Riordina pagine PDF - Sposta ed elimina pagine",
+      "summary": "Vedi ogni pagina del PDF come una piccola anteprima, sposta le pagine in un nuovo ordine, rimuovi quelle che non servono e salva il risultato."
+    },
+    "roas-break-even-calculator": {
+      "name": "Calcolatore ROAS di pareggio",
+      "title": "Calcolatore ROAS di pareggio - Il ROAS per andare in utile",
+      "summary": "Inserisci prezzo e costi di un ordine per trovare il ROAS in cui la pubblicità va in pareggio e il ROAS necessario per raggiungere un obiettivo di profitto."
+    },
+    "roas-calculator": {
+      "name": "Calcolatore ROAS",
+      "title": "Calcolatore ROAS - Ritorno sulla spesa pubblicitaria",
+      "summary": "Inserisci la spesa pubblicitaria e i ricavi generati per ottenere il ROAS. Aggiungi il margine di profitto per vedere il ROAS di pareggio e il profitto dopo la spesa pubblicitaria."
+    },
+    "roi-calculator": {
+      "name": "Calcolatore ROI",
+      "title": "Calcolatore ROI - Ritorno sull'investimento e tasso annuo",
+      "summary": "Inserisci quanto hai investito e quanto vale ora per vedere profitto, ritorno sull'investimento e, aggiungendo gli anni, il rendimento medio annuo."
+    },
+    "roman-numeral-converter": {
+      "name": "Convertitore numeri romani",
+      "title": "Convertitore numeri romani - Da numeri a romani e viceversa",
+      "summary": "Scrivi un numero o un numero romano e ottieni subito l'altro."
+    },
+    "salary-calculator": {
+      "name": "Calcolatore di stipendio",
+      "title": "Calcolatore di stipendio - Paga oraria, mensile e annua",
+      "summary": "Inserisci la tua paga per qualsiasi periodo per vederla come paga oraria, giornaliera, settimanale, quindicinale, mensile e annua. Poi stima lo stipendio netto."
+    },
+    "sales-tax-calculator": {
+      "name": "Calcolatore imposta sulle vendite",
+      "title": "Calcolatore imposta sulle vendite - Aggiungi o scorpora",
+      "summary": "Aggiungi l'imposta sulle vendite a un prezzo, o scorporala da un totale, usando la tua aliquota complessiva."
+    },
+    "shipping-cost-calculator": {
+      "name": "Calcolatore costi di spedizione",
+      "title": "Costi di spedizione - Peso volumetrico e peso tassato",
+      "summary": "Inserisci dimensioni e peso del pacco e le tariffe del corriere per vedere peso volumetrico, peso tassato e costo di spedizione."
+    },
+    "shopify-profit-calculator": {
+      "name": "Calcolatore profitto Shopify",
+      "title": "Calcolatore profitto Shopify - Profitto per ordine e mese",
+      "summary": "Inserisci un ordine tipico per vedere profitto per ordine, margine e profitto mensile dopo le commissioni di Shopify e i tuoi costi."
+    },
+    "sign-pdf": {
+      "name": "Firma PDF",
+      "title": "Firma PDF online - Disegna o scrivi la tua firma",
+      "summary": "Disegna o scrivi la tua firma, posizionala su qualsiasi pagina del PDF e salva la copia firmata, tutto nel tuo browser."
+    },
+    "slug-generator": {
+      "name": "Generatore di slug",
+      "title": "Generatore di slug - Crea uno slug URL da un titolo",
+      "summary": "Crea uno slug URL ordinato e adatto ai motori di ricerca da un titolo di pagina o da qualsiasi testo."
+    },
+    "stopwatch": {
+      "name": "Cronometro",
+      "title": "Cronometro online - Gratis, con tempi sul giro",
+      "summary": "Misura qualsiasi cosa con un cronometro preciso. Registra i giri e vedi a colpo d'occhio il più veloce e il più lento."
+    },
+    "storage-calculator": {
+      "name": "Calcolatore di archiviazione",
+      "title": "Calcolatore di archiviazione - GB, MB, TB e quanti file",
+      "summary": "Converti le dimensioni dei dati tra unità decimali e binarie e calcola quanti file di una certa dimensione stanno in un dato spazio."
+    },
+    "svg-to-png": {
+      "name": "Convertitore da SVG a PNG",
+      "title": "Convertitore da SVG a PNG - Gratis, sul tuo dispositivo",
+      "summary": "Trasforma un SVG in un'immagine PNG, JPG o WebP nitida, alla dimensione che scegli, senza caricarlo."
+    },
+    "text-diff-checker": {
+      "name": "Confronta testi",
+      "title": "Confronta testi - Differenze tra due testi affiancati",
+      "summary": "Incolla un originale e una versione modificata per vedere quali righe sono state aggiunte, rimosse o mantenute, con le parole cambiate evidenziate."
+    },
+    "text-formatter": {
+      "name": "Formattatore di testo",
+      "title": "Formattatore di testo - Rimuovi spazi e a capo extra",
+      "summary": "Incolla il testo e seleziona i passaggi di pulizia che ti servono, come rimuovere spazi extra, righe vuote e righe duplicate, oppure ordinare le righe."
+    },
+    "text-reverser": {
+      "name": "Inverti testo",
+      "title": "Inverti testo - Inverti testo, parole e righe online",
+      "summary": "Inverti il testo in quattro modi: ogni carattere, l'ordine delle parole, le lettere dentro ogni parola o l'ordine delle righe."
+    },
+    "text-sorter": {
+      "name": "Ordina testo",
+      "title": "Ordina testo - Ordina le righe in ordine alfabetico",
+      "summary": "Incolla un elenco e ordina le righe in ordine alfabetico, naturale, per numero, per lunghezza o in modo casuale."
+    },
+    "text-to-binary": {
+      "name": "Da testo a binario",
+      "title": "Da testo a binario - Binario, esadecimale e decimale",
+      "summary": "Trasforma il testo in codici binari, esadecimali, decimali o ottali e viceversa."
+    },
+    "time-zone-converter": {
+      "name": "Convertitore di fusi orari",
+      "title": "Convertitore di fusi orari - Confronta l'ora nel mondo",
+      "summary": "Inserisci data e ora in un fuso orario e vedi che ora è nelle principali città del mondo, compreso il giorno se è diverso."
+    },
+    "tip-calculator": {
+      "name": "Calcolatore di mancia",
+      "title": "Calcolatore di mancia - Dividi il conto e la mancia",
+      "summary": "Aggiungi la mancia al conto, scegli una percentuale e dividi il totale in parti uguali tra tutti i presenti al tavolo."
+    },
+    "unit-converter": {
+      "name": "Convertitore di unità",
+      "title": "Convertitore di unità - Lunghezza, peso, temperatura",
+      "summary": "Scegli una categoria, inserisci un valore e vedilo convertito tra unità metriche, statunitensi e britanniche mentre scrivi."
+    },
+    "unix-timestamp-converter": {
+      "name": "Convertitore timestamp Unix",
+      "title": "Convertitore timestamp Unix - Da epoch a data",
+      "summary": "Trasforma i secondi o i millisecondi epoch Unix in una data e una data in un timestamp. Vedi l'ora attuale in tempo reale."
+    },
+    "url-encoder-decoder": {
+      "name": "Codifica e decodifica URL",
+      "title": "Codifica e decodifica URL - Percent encoding online",
+      "summary": "Codifica i caratteri speciali di un URL come codici %XX oppure decodifica un URL in testo leggibile."
+    },
+    "url-shortener": {
+      "name": "Accorcia URL",
+      "title": "Accorcia URL - Crea link brevi gratis, senza registrazione",
+      "summary": "Incolla un link lungo e ottienine uno breve che porta alla stessa pagina. Copialo e condividilo ovunque."
+    },
+    "utm-link-builder": {
+      "name": "Generatore di link UTM",
+      "title": "Generatore di link UTM - Tracciamento campagne nei link",
+      "summary": "Aggiungi tag di tracciamento delle campagne a qualsiasi indirizzo web, così le statistiche mostrano quale link, email o annuncio ha portato ogni visitatore."
+    },
+    "uuid-generator": {
+      "name": "Generatore di UUID",
+      "title": "Generatore di UUID - UUID v4 casuali online",
+      "summary": "Crea da uno fino a 1.000 UUID casuali (chiamati anche GUID) alla volta e copiali tutti."
+    },
+    "vat-calculator": {
+      "name": "Calcolatore IVA",
+      "title": "Calcolatore IVA - Aggiungi o scorpora l'IVA da un prezzo",
+      "summary": "Aggiungi l'IVA a un prezzo netto o scorporala da un prezzo lordo e vedi imponibile, IVA e totale."
+    },
+    "video-compressor": {
+      "name": "Comprimi video",
+      "title": "Comprimi video - Riduci le dimensioni di un file video",
+      "summary": "Riduci le dimensioni di un video con tre semplici livelli, da leggero a forte. Il video non viene mai caricato."
+    },
+    "webm-to-mp4": {
+      "name": "Convertitore da WebM a MP4",
+      "title": "Convertitore WebM in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video WebM e ottieni un file MP4. La conversione avviene sul tuo dispositivo, quindi il video non viene mai caricato."
+    },
+    "webp-converter": {
+      "name": "Convertitore WebP",
+      "title": "Convertitore WebP - Converti immagini da e verso WebP",
+      "summary": "Trasforma le immagini in WebP per siti più veloci, oppure converti i file WebP in JPG o PNG che si aprono ovunque."
+    },
+    "wmv-to-mp4": {
+      "name": "Convertitore da WMV a MP4",
+      "title": "Convertitore WMV in MP4 - Gratis, Privato, Senza Upload",
+      "summary": "Scegli un video WMV e ottieni un file MP4. FFmpeg funziona nel tuo browser, quindi il video non viene mai caricato."
+    },
+    "word-counter": {
+      "name": "Conta parole",
+      "title": "Conta parole - Conta parole, caratteri e frasi",
+      "summary": "Incolla o scrivi il testo per vedere il numero di parole, caratteri, frasi e paragrafi, con il tempo di lettura."
+    },
+    "file-size-calculator": {
+      "name": "Calcolatore dimensione file",
+      "title": "Calcolatore dimensione file - Video, audio e foto",
+      "summary": "Scopri quanto sarà grande un video, un brano o un’immagine, somma le dimensioni dei tuoi file e guarda quanto serve per inviarli."
+    },
+    "auto-loan-calculator": {
+      "name": "Calcolatore prestito auto",
+      "title": "Calcolatore prestito auto - Rata con imposta e permuta",
+      "summary": "Calcola la rata dell’auto con anticipo, permuta, imposta e spese."
+    },
+    "payment-calculator": {
+      "name": "Calcolatore di rate",
+      "title": "Calcolatore di rate - Rata mensile o tempo di estinzione",
+      "summary": "Trova la rata di un prestito o in quanto tempo una rata scelta lo estingue."
+    },
+    "amortization-calculator": {
+      "name": "Calcolatore di ammortamento",
+      "title": "Calcolatore di ammortamento - Piano con versamenti extra",
+      "summary": "Vedi quota interessi e capitale di ogni rata e quanto fanno risparmiare gli extra."
+    },
+    "personal-loan-calculator": {
+      "name": "Calcolatore prestito personale",
+      "title": "Calcolatore prestito personale - Rata, spese e TAEG",
+      "summary": "Vedi la rata, la somma che ricevi dopo l’istruttoria e il TAEG."
+    },
+    "business-loan-calculator": {
+      "name": "Calcolatore prestito aziendale",
+      "title": "Calcolatore prestito aziendale - Rata, costo e TAEG",
+      "summary": "Stima rata e costo completo di un prestito per l’impresa, spese incluse."
+    },
+    "student-loan-calculator": {
+      "name": "Calcolatore prestito studenti",
+      "title": "Calcolatore prestito studenti - Durata e versamenti extra",
+      "summary": "Pianifica il rimborso e vedi quanto i versamenti extra lo accorciano."
+    },
+    "finance-calculator": {
+      "name": "Calcolatrice finanziaria",
+      "title": "Calcolatrice finanziaria - Valore futuro, rata e tasso",
+      "summary": "Risolvi il valore temporale del denaro: futuro, attuale, versamento, tasso o periodi."
+    },
+    "interest-rate-calculator": {
+      "name": "Calcolatore del tasso di interesse",
+      "title": "Calcolatore del tasso di interesse - Il tasso del prestito",
+      "summary": "Trova il tasso annuo di un prestito da importo, rata e mesi."
+    },
+    "simple-interest-calculator": {
+      "name": "Calcolatore interesse semplice",
+      "title": "Calcolatore interesse semplice - Anni, mesi o giorni",
+      "summary": "Calcola l’interesse semplice e il totale su anni, mesi o giorni."
+    },
+    "apr-calculator": {
+      "name": "Calcolatore TAEG",
+      "title": "Calcolatore TAEG - Costo annuo reale di un prestito",
+      "summary": "Trasforma tasso e spese di un prestito nel TAEG per confrontare le offerte."
+    },
+    "irr-calculator": {
+      "name": "Calcolatore TIR",
+      "title": "Calcolatore TIR - Tasso interno di rendimento e VAN",
+      "summary": "Trova TIR e valore attuale netto di una serie di flussi di cassa."
+    },
+    "bond-calculator": {
+      "name": "Calcolatore obbligazioni",
+      "title": "Calcolatore obbligazioni - Prezzo, rendimento e cedole",
+      "summary": "Calcola il prezzo di un’obbligazione dal rendimento, o il rendimento dal prezzo."
+    },
+    "house-affordability-calculator": {
+      "name": "Calcolatore casa sostenibile",
+      "title": "Quanta casa posso permettermi? Calcolatore",
+      "summary": "Scopri il prezzo che il tuo reddito sostiene, con prestito, imposta e assicurazione."
+    },
+    "rent-calculator": {
+      "name": "Calcolatore affitto",
+      "title": "Calcolatore affitto - Quanto posso pagare?",
+      "summary": "Calcola un affitto mensile comodo in base a reddito e debiti."
+    },
+    "real-estate-calculator": {
+      "name": "Calcolatore immobiliare",
+      "title": "Calcolatore immobiliare - Flusso di cassa e rendimento",
+      "summary": "Valuta un immobile in affitto: cassa, capitalizzazione e rendimento."
+    },
+    "lease-calculator": {
+      "name": "Calcolatore leasing",
+      "title": "Calcolatore leasing - Canone mensile auto o attrezzature",
+      "summary": "Stima il canone da prezzo, valore finale, tasso e durata."
+    },
+    "credit-card-payoff-calculator": {
+      "name": "Calcolatore saldo carta di credito",
+      "title": "Carta di credito - Tempo e interessi per il saldo",
+      "summary": "Scopri quanto serve per saldare o quale rata finisce in tempo."
+    },
+    "debt-consolidation-calculator": {
+      "name": "Calcolatore consolidamento debiti",
+      "title": "Consolidamento debiti - Un solo prestito conviene?",
+      "summary": "Confronta i debiti con un nuovo prestito, spese comprese."
+    },
+    "depreciation-calculator": {
+      "name": "Calcolatore di ammortamento beni",
+      "title": "Ammortamento beni - Quote costanti e decrescenti",
+      "summary": "Calcola l’ammortamento annuo e il valore contabile con quattro metodi."
+    },
+    "budget-calculator": {
+      "name": "Calcolatore di budget",
+      "title": "Calcolatore di budget - Mensile e regola 50/30/20",
+      "summary": "Pianifica il mese e confrontalo con la guida 50/30/20."
+    },
+    "cash-back-or-low-interest-calculator": {
+      "name": "Calcolatore cashback o tasso basso",
+      "title": "Cashback o tasso basso? Calcolatore di confronto",
+      "summary": "Confronta un rimborso immediato con un prestito agevolato."
+    },
+    "annuity-payout-calculator": {
+      "name": "Calcolatore rendita",
+      "title": "Calcolatore rendita - Entrata mensile da un capitale",
+      "summary": "Scopri quanto può pagare un capitale al mese o quanto dura."
+    },
+    "roth-ira-calculator": {
+      "name": "Calcolatore Roth IRA",
+      "title": "Calcolatore Roth IRA - Crescita senza tasse",
+      "summary": "Stima il valore di un Roth IRA e confrontalo con un conto tassato."
+    },
+    "savings-calculator": {
+      "name": "Calcolatore di risparmio",
+      "title": "Calcolatore di risparmio - Guarda i soldi crescere",
+      "summary": "Guarda i risparmi crescere con versamenti mensili e interessi."
+    },
+    "savings-goal-calculator": {
+      "name": "Calcolatore obiettivo di risparmio",
+      "title": "Obiettivo di risparmio - Quanto mettere ogni mese",
+      "summary": "Scopri quanto risparmiare al mese per raggiungere l’obiettivo."
+    },
+    "savings-withdrawal-calculator": {
+      "name": "Calcolatore di prelievi dai risparmi",
+      "title": "Prelievi dai risparmi - Quanto durano i soldi",
+      "summary": "Scopri quanto durano i risparmi con un prelievo mensile fisso."
+    },
+    "how-long-to-save-calculator": {
+      "name": "Calcolatore del tempo di risparmio",
+      "title": "Quanto tempo per risparmiare - Verso il tuo obiettivo",
+      "summary": "Vedi in quanti mesi raggiungi l’obiettivo di risparmio."
+    },
+    "future-value-calculator": {
+      "name": "Calcolatore del valore futuro",
+      "title": "Calcolatore del valore futuro - Il denaro nel tempo",
+      "summary": "Calcola quanto varranno in futuro denaro e versamenti."
+    },
+    "investment-calculator": {
+      "name": "Calcolatore di investimenti",
+      "title": "Calcolatore di investimenti - Crescita e inflazione",
+      "summary": "Stima la crescita di un investimento e il valore dopo l’inflazione."
+    }
   }
- }
 }

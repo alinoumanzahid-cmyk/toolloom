@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os valores e a taxa anual.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Calcule quanto seu dinheiro e depósitos valerão no futuro.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "10,000 mais 100 por mês a 5% valem 31,998.32 em 10 anos.",
+    "10,000 sozinhos, com juros anuais de 5%, viram 16,288.95."
+  ],
+  "faq": [
+    {
+      "q": "O que é frequência de capitalização?",
+      "a": "É a frequência com que os juros entram. O depósito segue o mesmo intervalo."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

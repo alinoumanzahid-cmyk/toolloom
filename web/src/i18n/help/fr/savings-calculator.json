@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez les montants et le taux annuel.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Voyez votre épargne grandir avec des versements mensuels et des intérêts.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "En épargnant 200 par mois à partir de 5,000 à 4 %, vous avez 36,904.12 après 10 ans.",
+    "Sur ce total, 29,000.00 viennent de vous et le reste des intérêts."
+  ],
+  "faq": [
+    {
+      "q": "Quand les intérêts sont-ils ajoutés ?",
+      "a": "Chaque mois, et les versements sont faits en fin de mois."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

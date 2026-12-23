@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce los importes y la tasa anual.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Calcula cuánto ahorrar cada mes para llegar a tu meta a tiempo.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Para llegar a 20,000 en 5 años desde 2,000 al 4%, ahorra 264.83 al mes.",
+    "Acortar el plazo a 3 años lo sube a 464.77 al mes."
+  ],
+  "faq": [
+    {
+      "q": "¿Y si ya tengo suficiente?",
+      "a": "Si tu dinero inicial alcanza la meta por sí solo, la cuota mensual es cero."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce los importes y la tasa anual.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Estima el crecimiento de una inversión y su valor tras la inflación.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "10,000 más 500 al mes al 7% llegan a 300,850.72 en 20 años.",
+    "Con un 3% de inflación equivale a 166,573.75 de hoy."
+  ],
+  "faq": [
+    {
+      "q": "¿Están garantizados los rendimientos?",
+      "a": "No. Las inversiones pueden bajar. La tasa que introduces es solo una suposición."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

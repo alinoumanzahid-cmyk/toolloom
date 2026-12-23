@@ -791,6 +791,36 @@
       "name": "Calculateur Roth IRA",
       "title": "Calculateur Roth IRA - Croissance sans impôt",
       "summary": "Estimez un Roth IRA et comparez-le à un compte imposé."
+    },
+    "savings-calculator": {
+      "name": "Calculateur d’épargne",
+      "title": "Calculateur d’épargne - Voyez votre argent grandir",
+      "summary": "Voyez votre épargne grandir avec des versements mensuels et des intérêts."
+    },
+    "savings-goal-calculator": {
+      "name": "Calculateur d’objectif d’épargne",
+      "title": "Objectif d’épargne - Combien mettre de côté par mois",
+      "summary": "Trouvez la somme à épargner chaque mois pour atteindre votre objectif."
+    },
+    "savings-withdrawal-calculator": {
+      "name": "Calculateur de retraits d’épargne",
+      "title": "Retraits d’épargne - Combien de temps dure l’argent",
+      "summary": "Trouvez la durée de votre épargne avec un retrait mensuel fixe."
+    },
+    "how-long-to-save-calculator": {
+      "name": "Calculateur de durée d’épargne",
+      "title": "Combien de temps pour épargner - Atteindre son but",
+      "summary": "Voyez en combien de mois vous atteindrez votre objectif."
+    },
+    "future-value-calculator": {
+      "name": "Calculateur de valeur future",
+      "title": "Calculateur de valeur future - Argent dans le temps",
+      "summary": "Calculez ce que vaudront votre argent et vos versements plus tard."
+    },
+    "investment-calculator": {
+      "name": "Calculateur d’investissement",
+      "title": "Calculateur d’investissement - Gains et inflation",
+      "summary": "Estimez la croissance d’un placement et sa valeur après inflation."
     }
   }
 }

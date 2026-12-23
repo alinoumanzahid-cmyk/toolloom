@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce los importes y la tasa anual.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Averigua cuánto duran tus ahorros con una retirada mensual fija.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Retirar 1,000 al mes de 100,000 al 4% dura 10 años y 2 meses.",
+    "Retirar 500 al mes hace que dure 27 años y 7 meses."
+  ],
+  "faq": [
+    {
+      "q": "¿Puede durar para siempre?",
+      "a": "Sí, cuando el interés mensual es al menos igual a lo que retiras."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

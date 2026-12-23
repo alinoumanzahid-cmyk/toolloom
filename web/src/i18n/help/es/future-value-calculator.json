@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce los importes y la tasa anual.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Calcula cuánto valdrán tu dinero y tus depósitos más adelante.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "10,000 más 100 al mes al 5% valen 31,998.32 en 10 años.",
+    "10,000 solos, con interés anual del 5%, llegan a 16,288.95."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es la frecuencia de capitalización?",
+      "a": "Es cada cuánto se añade el interés. Tu depósito se hace con la misma frecuencia."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

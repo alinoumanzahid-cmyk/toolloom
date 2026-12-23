@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib die Beträge und den Jahreszins ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Finde heraus, wie lange dein Geld bei fester Entnahme reicht.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "1,000 im Monat aus 100,000 bei 4 % reichen 10 Jahre und 2 Monate.",
+    "Mit 500 im Monat reicht es 27 Jahre und 7 Monate."
+  ],
+  "faq": [
+    {
+      "q": "Kann das Geld ewig reichen?",
+      "a": "Ja, wenn die Monatszinsen mindestens so hoch wie die Entnahme sind."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

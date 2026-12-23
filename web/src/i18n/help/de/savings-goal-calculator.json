@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib die Beträge und den Jahreszins ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Finde die monatliche Sparrate, um dein Ziel rechtzeitig zu erreichen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "Für 20,000 in 5 Jahren ab 2,000 bei 4 % sparst du 264.83 im Monat.",
+    "Bei 3 Jahren steigt die Rate auf 464.77."
+  ],
+  "faq": [
+    {
+      "q": "Und wenn ich schon genug habe?",
+      "a": "Erreicht das Startgeld das Ziel allein, ist die Rate null."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

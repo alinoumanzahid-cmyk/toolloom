@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib die Beträge und den Jahreszins ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Sieh, wie dein Erspartes mit Sparraten und Zinsen wächst.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "200 pro Monat ab 5,000 bei 4 % ergeben nach 10 Jahren 36,904.12.",
+    "Davon sind 29,000.00 eigenes Geld, der Rest sind Zinsen."
+  ],
+  "faq": [
+    {
+      "q": "Wann werden Zinsen gutgeschrieben?",
+      "a": "Monatlich; die Einzahlungen erfolgen am Monatsende."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

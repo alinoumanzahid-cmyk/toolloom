@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah dan suku bunga tahunan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Perkirakan pertumbuhan investasi dan nilainya setelah inflasi.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "10,000 plus 500 per bulan dengan 7% menjadi 300,850.72 dalam 20 tahun.",
+    "Dengan inflasi 3% setara 166,573.75 uang sekarang."
+  ],
+  "faq": [
+    {
+      "q": "Apakah hasilnya dijamin?",
+      "a": "Tidak. Investasi bisa turun. Angka yang Anda isi hanya asumsi."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

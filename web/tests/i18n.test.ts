@@ -94,7 +94,7 @@ describe('translated tool screens', () => {
   const en = readFileSync(`${root}screens.ts`, 'utf8');
   // Some pages appear twice in screens.ts (two screen files), so count each once.
   const slugs = [...new Set([...en.matchAll(/^\s+'([a-z0-9-]+)':/gm)].map((m) => m[1]))];
-  it('lists the 152 pages with translated screens', () => expect(slugs).toHaveLength(152));
+  it('lists the 158 pages with translated screens', () => expect(slugs).toHaveLength(158));
   for (const code of LOCALE_CODES.filter((c) => c !== 'en')) {
     it(`${code}: every screen file and help text exists and keeps its placeholders`, () => {
       const files = ['common', ...new Set(slugs.map((s) => /screens\/en/.test(s) ? s : s))];

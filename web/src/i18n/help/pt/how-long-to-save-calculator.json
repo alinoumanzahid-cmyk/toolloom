@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os valores e a taxa anual.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Veja quantos meses faltam para atingir sua meta de poupança.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "A partir de 1,000, poupando 300 por mês a 4% você chega a 10,000 em 2 anos e 5 meses.",
+    "Poupando 500 por mês chega em 1 ano e 6 meses."
+  ],
+  "faq": [
+    {
+      "q": "E se a meta for muito distante?",
+      "a": "Se levar mais de 100 anos, a calculadora avisa."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

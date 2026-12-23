@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce los importes y la tasa anual.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Mira cuántos meses tardas en alcanzar tu meta de ahorro.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Desde 1,000, ahorrando 300 al mes al 4% llegas a 10,000 en 2 años y 5 meses.",
+    "Ahorrando 500 al mes llegas en 1 año y 6 meses."
+  ],
+  "faq": [
+    {
+      "q": "¿Y si la meta está muy lejos?",
+      "a": "Si se tardaran más de 100 años, la calculadora lo indica."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

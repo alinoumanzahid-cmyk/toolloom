@@ -1,0 +1,80 @@
+{
+  "tool": "savings-calculator",
+  "cases": [
+    {
+      "name": "future [5000, 200, 4, 10]",
+      "input": {
+        "fn": "future",
+        "args": [
+          5000,
+          200,
+          4,
+          10
+        ]
+      },
+      "expected": {
+        "result": 36904.12
+      }
+    },
+    {
+      "name": "future [1000, 0, 0, 5]",
+      "input": {
+        "fn": "future",
+        "args": [
+          1000,
+          0,
+          0,
+          5
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    },
+    {
+      "name": "future [0, 100, 0, 1]",
+      "input": {
+        "fn": "future",
+        "args": [
+          0,
+          100,
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "result": 1200
+      }
+    },
+    {
+      "name": "future [1000, 0, 12, 1]",
+      "input": {
+        "fn": "future",
+        "args": [
+          1000,
+          0,
+          12,
+          1
+        ]
+      },
+      "expected": {
+        "result": 1126.83
+      }
+    },
+    {
+      "name": "future [0, 100, 12, 1]",
+      "input": {
+        "fn": "future",
+        "args": [
+          0,
+          100,
+          12,
+          1
+        ]
+      },
+      "expected": {
+        "result": 1268.25
+      }
+    }
+  ]
+}

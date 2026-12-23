@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci gli importi e il tasso annuo.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Vedi in quanti mesi raggiungi l’obiettivo di risparmio.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Da 1,000, con 300 al mese al 4% arrivi a 10,000 in 2 anni e 5 mesi.",
+    "Con 500 al mese bastano 1 anno e 6 mesi."
+  ],
+  "faq": [
+    {
+      "q": "E se l’obiettivo è molto lontano?",
+      "a": "Se servono più di 100 anni, il calcolatore lo segnala."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

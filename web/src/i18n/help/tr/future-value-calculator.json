@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutarları ve yıllık oranı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Bugünkü paranız ve düzenli yatırımların ileride ne edeceğini bulun.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "10,000 artı ayda 100, %5 ile 10 yılda 31,998.32 eder.",
+    "Yalnız 10,000, yıllık %5 ile 16,288.95 olur."
+  ],
+  "faq": [
+    {
+      "q": "Bileşik sıklığı nedir?",
+      "a": "Faizin ne sıklıkla eklendiğidir. Yatırımınız da aynı aralıkla yapılır."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

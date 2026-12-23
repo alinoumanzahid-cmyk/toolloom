@@ -1,796 +1,826 @@
 {
- "privacy": [
-  "Alat ini menyimpan tautan yang Anda perpendek di server kami agar tautan pendek bisa berfungsi. Tidak ada data lain tentang Anda yang disimpan. Lihat kebijakan privasi.",
-  "🔒 Semua dihitung di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Semua dihitung di browser Anda. Tidak ada yang diunggah. Hasilnya hanya perkiraan, bukan nasihat keuangan.",
-  "🔒 Semua dihitung di browser Anda. Tidak ada yang diunggah. Angka pajak adalah perkiraan berdasarkan tarif yang Anda masukkan.",
-  "🔒 Semua dibuat di browser Anda. Tidak ada yang dikirim ke mana pun.",
-  "🔒 Semua dibuat di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Semua berjalan di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Proses hash berjalan di browser Anda. Teks dan file Anda tidak pernah diunggah.",
-  "🔒 Kata sandi dibuat di browser Anda dan tidak pernah dikirim atau disimpan.",
-  "🔒 PDF dibuat di perangkat Anda. Gambar Anda tidak pernah diunggah.",
-  "🔒 File PDF Anda diproses di perangkat Anda. File tidak pernah diunggah.",
-  "🔒 PDF Anda diproses di perangkat Anda. File tidak pernah diunggah.",
-  "🔒 SVG Anda digambar di perangkat Anda. Tidak ada yang diunggah.",
-  "🔒 Jumlah uang Anda tetap di browser Anda. Hanya tabel kurs harian yang diunduh dari ExchangeRate-API.",
-  "🔒 Kode Anda tetap di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Data Anda dikonversi di browser Anda. Tidak ada yang diunggah.",
-  "🔒 File Anda tetap di perangkat Anda. Tidak ada yang diunggah.",
-  "🔒 Gambar Anda dipotong di perangkat Anda. Gambar tidak pernah diunggah.",
-  "🔒 Gambar Anda tetap di perangkat Anda. Tidak ada yang diunggah.",
-  "🔒 Daftar Anda tetap di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Angka Anda tetap di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Kata sandi Anda diperiksa di browser Anda. Tidak pernah dikirim atau disimpan.",
-  "🔒 Foto Anda tetap di perangkat Anda. Tidak ada yang diunggah.",
-  "🔒 Gambar Anda dibaca di perangkat Anda. Tidak pernah diunggah.",
-  "🔒 Teks Anda dikonversi di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Teks Anda diubah menjadi kode QR di browser Anda. Tidak ada yang diunggah atau disimpan.",
-  "🔒 Teks Anda tetap di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Token Anda didekode di browser Anda. Tidak ada yang diunggah.",
-  "🔒 Video Anda tetap di perangkat Anda. Tidak ada yang diunggah.",
-  "🔒 Video Anda tetap di perangkat Anda. Tidak ada yang diunggah. Penggunaan pertama mengunduh sekitar 30 MB kode konverter, yang kemudian disimpan oleh browser Anda."
- ],
- "tools": {
-  "3gp-to-mp4": {
-   "name": "Konverter 3GP ke MP4",
-   "title": "Konverter 3GP ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video 3GP dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "add-page-numbers-to-pdf": {
-   "name": "Tambah Nomor Halaman PDF",
-   "title": "Tambah Nomor Halaman PDF - Gratis dan Privat",
-   "summary": "Beri nomor halaman pada PDF di browser Anda. Pilih gaya dan posisi, mulai dari halaman mana pun, lalu unduh hasilnya."
-  },
-  "age-calculator": {
-   "name": "Kalkulator Usia",
-   "title": "Kalkulator Usia - Cari Usia Tepat dalam Tahun dan Hari",
-   "summary": "Masukkan tanggal lahir untuk melihat usia yang tepat, berapa hari Anda sudah hidup, dan kapan ulang tahun berikutnya."
-  },
-  "amazon-fba-calculator": {
-   "name": "Kalkulator Amazon FBA",
-   "title": "Kalkulator Amazon FBA - Laba dan Harga Impas",
-   "summary": "Masukkan harga, biaya produk, dan biaya Amazon untuk melihat laba per unit, margin, ROI, dan harga terendah yang mencapai titik impas."
-  },
-  "average-calculator": {
-   "name": "Kalkulator Rata-Rata",
-   "title": "Kalkulator Rata-Rata - Mean, Median, Modus, Rentang",
-   "summary": "Tempel daftar angka dan dapatkan mean, median, modus, rentang, jumlah, varians, dan simpangan baku."
-  },
-  "avi-to-mp4": {
-   "name": "Konverter AVI ke MP4",
-   "title": "Konverter AVI ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video AVI dan dapatkan file MP4. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "avif-to-jpg": {
-   "name": "Konverter AVIF ke JPG",
-   "title": "Konverter AVIF ke JPG - Gratis, di Perangkat Anda",
-   "summary": "Ubah gambar AVIF menjadi file JPG atau PNG yang bisa dibuka di mana saja, tanpa mengunggahnya ke mana pun."
-  },
-  "barcode-generator": {
-   "name": "Pembuat Barcode",
-   "title": "Pembuat Barcode - Code 128, EAN-13, UPC-A, Code 39",
-   "summary": "Ketik angka atau teks, pilih jenis barcode, lalu unduh barcode sebagai gambar PNG atau SVG."
-  },
-  "base64-encoder-decoder": {
-   "name": "Enkoder / Dekoder Base64",
-   "title": "Enkoder dan Dekoder Base64 - Konversi Teks Online",
-   "summary": "Ubah teks menjadi Base64 atau Base64 kembali menjadi teks. Mendukung huruf beraksen, huruf non-Latin, dan emoji."
-  },
-  "bmi-calculator": {
-   "name": "Kalkulator BMI",
-   "title": "Kalkulator BMI - Indeks Massa Tubuh dalam kg atau lb",
-   "summary": "Masukkan berat dan tinggi badan untuk melihat BMI, kategori BMI dewasa, dan rentang berat badan normal untuk tinggi Anda."
-  },
-  "break-even-calculator": {
-   "name": "Kalkulator Titik Impas",
-   "title": "Kalkulator Titik Impas - Unit dan Penjualan Balik Modal",
-   "summary": "Masukkan biaya tetap, harga, dan biaya variabel per unit untuk melihat berapa unit yang menutup biaya Anda, dan berapa unit untuk mencapai target laba."
-  },
-  "cagr-calculator": {
-   "name": "Kalkulator CAGR",
-   "title": "Kalkulator CAGR - Tingkat Pertumbuhan Tahunan Majemuk",
-   "summary": "Temukan tingkat pertumbuhan tahunan yang stabil yang membawa investasi dari nilai awal ke nilai akhir."
-  },
-  "calorie-calculator": {
-   "name": "Kalkulator Kalori",
-   "title": "Kalkulator Kalori - Kalori Harian untuk Turun atau Naik Berat",
-   "summary": "Cari kebutuhan kalori harian dari usia, jenis kelamin, tinggi, berat, dan tingkat aktivitas, lengkap dengan target untuk menurunkan atau menaikkan berat badan."
-  },
-  "case-converter": {
-   "name": "Pengubah Huruf Besar Kecil",
-   "title": "Pengubah Huruf Besar Kecil - UPPER, lower, Title, camelCase",
-   "summary": "Tempel teks Anda dan ubah ke huruf besar, huruf kecil, huruf judul, huruf kalimat, dan gaya pemrograman seperti camelCase."
-  },
-  "character-counter": {
-   "name": "Penghitung Karakter",
-   "title": "Penghitung Karakter - Hitung Karakter dan Cek Batas",
-   "summary": "Hitung karakter dalam teks Anda dan lihat sisa karakter untuk batas umum seperti postingan, pesan teks, atau deskripsi hasil pencarian."
-  },
-  "color-converter": {
-   "name": "Konverter Warna",
-   "title": "Konverter Warna - HEX, RGB, HSL, dan CMYK",
-   "summary": "Ketik atau pilih warna dan dapatkan nilai HEX, RGB, HSL, dan CMYK sekaligus, siap disalin."
-  },
-  "color-picker": {
-   "name": "Pemilih Warna",
-   "title": "Pemilih Warna dari Gambar - Kode HEX, RGB, HSL",
-   "summary": "Tambahkan gambar, klik di mana saja untuk mendapatkan warna tepatnya sebagai HEX, RGB, dan HSL, dan lihat warna utama dalam gambar."
-  },
-  "compound-interest-calculator": {
-   "name": "Kalkulator Bunga Majemuk",
-   "title": "Kalkulator Bunga Majemuk dengan Setoran Bulanan",
-   "summary": "Masukkan jumlah awal, suku bunga, dan jumlah tahun, dengan setoran bulanan opsional, untuk melihat saldo akhir dan berapa bagian yang berupa bunga."
-  },
-  "countdown-calculator": {
-   "name": "Kalkulator Hitung Mundur",
-   "title": "Hitung Mundur ke Tanggal - Sisa Hari, Jam, dan Menit",
-   "summary": "Pilih tanggal dan waktu untuk melihat hitung mundur langsung dalam hari, jam, menit, dan detik. Setelah waktunya lewat, alat ini menunjukkan sudah berapa lama berlalu."
-  },
-  "css-minifier": {
-   "name": "Minifier CSS",
-   "title": "Minifier CSS - Kompres dan Minify CSS Online",
-   "summary": "Tempel CSS untuk menghapus komentar, baris baru, dan spasi berlebih, sehingga file lebih kecil dan dimuat lebih cepat."
-  },
-  "csv-to-json": {
-   "name": "Konverter CSV ke JSON",
-   "title": "Konverter CSV ke JSON - Gratis dan Privat",
-   "summary": "Tempel CSV, atau ekspor spreadsheet apa pun, dan dapatkan JSON yang rapi. Konversi dilakukan di perangkat Anda."
-  },
-  "currency-converter": {
-   "name": "Konverter Mata Uang",
-   "title": "Konverter Mata Uang - Kurs Terkini 160+ Mata Uang",
-   "summary": "Masukkan jumlah, pilih dua mata uang, dan lihat hasil konversinya menggunakan kurs harian terbaru."
-  },
-  "date-difference-calculator": {
-   "name": "Kalkulator Selisih Tanggal",
-   "title": "Kalkulator Selisih Tanggal - Jumlah Hari Antar Tanggal",
-   "summary": "Pilih dua tanggal untuk melihat selisihnya dalam tahun, bulan, dan hari, total hari dan minggu, serta berapa di antaranya hari kerja."
-  },
-  "dice-roller": {
-   "name": "Pelempar Dadu dan Lempar Koin",
-   "title": "Pelempar Dadu dan Lempar Koin - d20, 2d6, dan Lainnya",
-   "summary": "Lempar dadu dengan notasi standar atau lempar koin. Setiap hasil benar-benar acak dan ditampilkan bersama totalnya."
-  },
-  "discount-calculator": {
-   "name": "Kalkulator Diskon",
-   "title": "Kalkulator Diskon - Harga Jual dan Hemat",
-   "summary": "Lihat harga barang setelah diskon, termasuk diskon kedua dan pajak penjualan, atau hitung besar diskon dari dua harga."
-  },
-  "due-date-calculator": {
-   "name": "Kalkulator Perkiraan Lahir",
-   "title": "Kalkulator Perkiraan Lahir - Hari Lahir dan Usia Kehamilan",
-   "summary": "Perkirakan hari perkiraan lahir dari haid terakhir, lihat usia kehamilan, trimester ke berapa, dan berapa hari lagi."
-  },
-  "ebay-fee-calculator": {
-   "name": "Kalkulator Biaya eBay",
-   "title": "Kalkulator Biaya eBay - Biaya Nilai Akhir dan Laba",
-   "summary": "Masukkan harga, ongkos kirim, dan biaya Anda untuk melihat biaya eBay dan laba Anda. Tarif bisa diubah sesuai kategori Anda."
-  },
-  "email-signature-generator": {
-   "name": "Pembuat Tanda Tangan Email",
-   "title": "Pembuat Tanda Tangan Email - Gratis, Format HTML",
-   "summary": "Isi data Anda, periksa pratinjau, lalu salin tanda tangan email yang profesional."
-  },
-  "etsy-fee-calculator": {
-   "name": "Kalkulator Biaya Etsy",
-   "title": "Kalkulator Biaya Etsy - Hitung Laba per Penjualan",
-   "summary": "Masukkan harga, ongkos kirim, dan biaya Anda untuk melihat semua biaya Etsy dan berapa yang Anda terima. Semua tarif bisa diubah."
-  },
-  "fancy-text-generator": {
-   "name": "Pembuat Teks Unik",
-   "title": "Pembuat Teks Unik - Font Keren untuk Salin dan Tempel",
-   "summary": "Ketik sekali dan lihat teks Anda dalam 19 gaya, masing-masing dengan tombol Salin."
-  },
-  "find-and-replace": {
-   "name": "Cari & Ganti",
-   "title": "Cari dan Ganti Teks Online - Pengganti Teks Gratis",
-   "summary": "Tempel teks Anda, ketik apa yang dicari dan penggantinya, lalu lihat hasil dan jumlah penggantian sekaligus."
-  },
-  "flv-to-mp4": {
-   "name": "Konverter FLV ke MP4",
-   "title": "Konverter FLV ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video FLV dan dapatkan file MP4. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "fraction-calculator": {
-   "name": "Kalkulator Pecahan",
-   "title": "Kalkulator Pecahan - Tambah, Kurang, Kali, Bagi",
-   "summary": "Hitung pecahan, bilangan campuran, bilangan bulat, dan desimal, lalu dapatkan jawaban yang sudah disederhanakan."
-  },
-  "fuel-cost-calculator": {
-   "name": "Kalkulator Biaya BBM",
-   "title": "Kalkulator Biaya BBM - Biaya Perjalanan, MPG, L/100 km",
-   "summary": "Masukkan jarak perjalanan, konsumsi bahan bakar, dan harga BBM untuk melihat berapa BBM yang dibutuhkan dan biaya perjalanannya."
-  },
-  "gpa-calculator": {
-   "name": "Kalkulator IPK dan Nilai Akhir",
-   "title": "Kalkulator IPK dan Nilai Akhir (GPA)",
-   "summary": "Hitung IPK (GPA) dari nilai dan SKS, tambahkan semester baru ke IPK keseluruhan, dan lihat nilai ujian akhir yang Anda butuhkan untuk mencapai nilai yang diinginkan."
-  },
-  "gst-calculator": {
-   "name": "Kalkulator GST",
-   "title": "Kalkulator GST - Tambah atau Hapus GST, dengan CGST dan SGST",
-   "summary": "Tambahkan GST ke harga bersih atau hapus dari harga kotor, dan bagi pajak menjadi CGST dan SGST jika perlu."
-  },
-  "hash-generator": {
-   "name": "Pembuat Hash",
-   "title": "Pembuat Hash - SHA-256, SHA-1, SHA-512 Online",
-   "summary": "Buat hash SHA-1, SHA-256, SHA-384, dan SHA-512 dari teks atau file apa pun, dan cocokkan unduhan dengan checksum yang Anda terima."
-  },
-  "heic-to-jpg": {
-   "name": "HEIC ke JPG",
-   "title": "Konverter HEIC ke JPG - Foto iPhone, Tanpa Unggah",
-   "summary": "Tambahkan foto HEIC dari iPhone dan dapatkan file JPG yang bisa dibuka di perangkat apa pun. Tidak ada yang diunggah."
-  },
-  "html-formatter": {
-   "name": "Pemformat HTML",
-   "title": "Pemformat HTML - Rapikan dan Indentasi HTML Online",
-   "summary": "Tempel HTML dan dapatkan kembali dengan setiap tag di barisnya sendiri dan indentasi yang konsisten."
-  },
-  "image-compressor": {
-   "name": "Kompresor Gambar",
-   "title": "Kompresor Gambar - Perkecil Ukuran JPG, PNG, WebP",
-   "summary": "Perkecil foto dan grafis tanpa mengunggahnya ke mana pun. Semuanya berjalan di dalam browser Anda."
-  },
-  "image-converter": {
-   "name": "Konverter Gambar",
-   "title": "Konverter Gambar - Ubah JPG, PNG, dan WebP",
-   "summary": "Ubah gambar dari satu format ke format lain dalam hitungan detik. Konversi berjalan secara privat di browser Anda."
-  },
-  "image-cropper": {
-   "name": "Pemotong Gambar",
-   "title": "Pemotong Gambar - Potong Foto ke Ukuran atau Rasio Apa Pun",
-   "summary": "Pilih foto, tentukan rasio aspek, geser dan zoom kotak pemotong, lalu unduh gambar hasil potongan."
-  },
-  "image-resizer": {
-   "name": "Pengubah Ukuran Gambar",
-   "title": "Pengubah Ukuran Gambar - Ubah Lebar dan Tinggi",
-   "summary": "Tentukan ukuran persis, skala dengan persentase, atau pilih preset. Perubahan ukuran berjalan secara privat di browser Anda."
-  },
-  "image-rotator": {
-   "name": "Pemutar Gambar",
-   "title": "Putar Gambar Online - Putar dan Balik Foto Gratis",
-   "summary": "Putar foto ke posisi yang benar atau cerminkan. Putar ke kiri atau kanan, balik, dan unduh dalam format yang sama."
-  },
-  "image-to-base64": {
-   "name": "Gambar ke Base64",
-   "title": "Konverter Gambar ke Base64 - Pembuat Data URI",
-   "summary": "Tambahkan gambar dan salin sebagai teks Base64, data URI, tag HTML img, atau latar belakang CSS."
-  },
-  "image-to-pdf": {
-   "name": "Gambar ke PDF",
-   "title": "Gambar ke PDF - Gabungkan JPG dan PNG jadi Satu PDF",
-   "summary": "Tambahkan gambar JPG, PNG, atau WebP, atur urutannya, pilih ukuran halaman, dan unduh satu PDF."
-  },
-  "image-to-text": {
-   "name": "Gambar ke Teks",
-   "title": "Gambar ke Teks - OCR Gratis yang Berjalan di Perangkat",
-   "summary": "Ubah gambar berisi teks menjadi teks yang bisa disalin dan diedit, dalam 14 bahasa. Pembacaan dilakukan di perangkat Anda dan tidak ada yang diunggah."
-  },
-  "invoice-generator": {
-   "name": "Pembuat Faktur",
-   "title": "Pembuat Faktur - Faktur PDF Gratis, Tanpa Daftar",
-   "summary": "Isi siapa menagih siapa, tambahkan item Anda, dan unduh faktur PDF dengan total yang sudah dihitung."
-  },
-  "javascript-minifier": {
-   "name": "Minifier JavaScript",
-   "title": "Minifier JavaScript - Kompres dan Minify JS Online",
-   "summary": "Tempel JavaScript agar lebih kecil dan dimuat lebih cepat. Komentar dan spasi dihapus, dan nama lokal dipersingkat, tanpa mengubah cara kerja kode."
-  },
-  "jpg-to-pdf": {
-   "name": "JPG ke PDF",
-   "title": "Konverter JPG ke PDF - Foto ke PDF, Tanpa Unggah",
-   "summary": "Tambahkan foto JPG, atur urutannya, dan unduh sebagai satu PDF. Tidak ada yang diunggah."
-  },
-  "jpg-to-png": {
-   "name": "JPG ke PNG",
-   "title": "Konverter JPG ke PNG - Gratis, Privat, Tanpa Unggah",
-   "summary": "Tambahkan foto JPG dan dapatkan file PNG. Tidak ada yang diunggah, jadi aman untuk gambar pribadi."
-  },
-  "json-formatter": {
-   "name": "Pemformat JSON",
-   "title": "Pemformat JSON - Format, Rapikan, dan Minify JSON",
-   "summary": "Tempel JSON agar mudah dibaca dengan indentasi, ringkas jadi satu baris, atau urutkan kuncinya. Kesalahan menampilkan baris dan kolomnya."
-  },
-  "json-to-csv": {
-   "name": "Konverter JSON ke CSV",
-   "title": "Konverter JSON ke CSV - Gratis dan Privat",
-   "summary": "Ubah array objek JSON menjadi CSV yang bisa dibuka di spreadsheet, langsung di browser Anda."
-  },
-  "json-validator": {
-   "name": "Validator JSON",
-   "title": "Validator JSON - Cek JSON Online dan Temukan Kesalahan",
-   "summary": "Tempel JSON untuk langsung tahu apakah valid, dan di mana kesalahan pertamanya jika tidak valid."
-  },
-  "jwt-decoder": {
-   "name": "Dekoder JWT",
-   "title": "Dekoder JWT - Baca JSON Web Token Online",
-   "summary": "Dekode JWT untuk melihat header, klaim, dan masa berlakunya. Token Anda tetap di browser Anda."
-  },
-  "loan-emi-calculator": {
-   "name": "Kalkulator Cicilan Pinjaman (EMI)",
-   "title": "Kalkulator Cicilan Pinjaman EMI - Angsuran dan Bunga",
-   "summary": "Masukkan jumlah pinjaman, suku bunga, dan jangka waktu untuk melihat cicilan bulanan, total bunga, dan jadwal pembayaran per cicilan."
-  },
-  "lorem-ipsum-generator": {
-   "name": "Pembuat Lorem Ipsum",
-   "title": "Pembuat Lorem Ipsum - Teks Contoh untuk Desain",
-   "summary": "Buat teks contoh untuk desain dan mockup: pilih paragraf, kalimat, atau kata, lalu salin hasilnya."
-  },
-  "markup-calculator": {
-   "name": "Kalkulator Markup",
-   "title": "Kalkulator Markup - Harga, Laba, dan Margin",
-   "summary": "Ubah biaya menjadi harga jual dengan markup, atau hitung mundur dari harga dan margin, dan lihat laba, markup, dan margin sekaligus."
-  },
-  "mkv-to-avi": {
-   "name": "Konverter MKV ke AVI",
-   "title": "Konverter MKV ke AVI - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MKV dan dapatkan file AVI. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "mkv-to-mp4": {
-   "name": "Konverter MKV ke MP4",
-   "title": "Konverter MKV ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MKV dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "morse-code-translator": {
-   "name": "Penerjemah Kode Morse",
-   "title": "Penerjemah Kode Morse - Teks ke Morse dan Sebaliknya",
-   "summary": "Ubah kata menjadi titik dan garis atau dekode Morse, dan dengarkan dalam bentuk bunyi bip."
-  },
-  "mortgage-calculator": {
-   "name": "Kalkulator KPR",
-   "title": "Kalkulator KPR - Cicilan Bulanan dengan Pajak",
-   "summary": "Lihat cicilan KPR bulanan dari harga rumah, uang muka, suku bunga, dan jangka waktu, dengan pajak properti, asuransi, dan biaya HOA ditambahkan."
-  },
-  "mov-to-gif": {
-   "name": "Konverter MOV ke GIF",
-   "title": "Konverter MOV ke GIF - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MOV dan buat GIF animasi singkat darinya. Anda menentukan awal, durasi, lebar, dan kehalusannya."
-  },
-  "mov-to-mp4": {
-   "name": "Konverter MOV ke MP4",
-   "title": "Konverter MOV ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MOV dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "mp4-to-avi": {
-   "name": "Konverter MP4 ke AVI",
-   "title": "Konverter MP4 ke AVI - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MP4 dan dapatkan file AVI. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "mp4-to-gif": {
-   "name": "Konverter MP4 ke GIF",
-   "title": "Konverter MP4 ke GIF - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MP4 dan buat GIF animasi singkat darinya. Anda menentukan awal, durasi, lebar, dan kehalusannya."
-  },
-  "mp4-to-mov": {
-   "name": "Konverter MP4 ke MOV",
-   "title": "Konverter MP4 ke MOV - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MP4 dan dapatkan file MOV. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "mp4-to-mp3": {
-   "name": "Konverter MP4 ke MP3",
-   "title": "Konverter MP4 ke MP3 - Ekstrak Audio Gratis",
-   "summary": "Ubah audio dari video menjadi file MP3. Pilih kualitasnya dan unduh, tanpa mengunggah video Anda."
-  },
-  "mp4-to-webm": {
-   "name": "Konverter MP4 ke WebM",
-   "title": "Konverter MP4 ke WebM - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MP4 dan dapatkan file WebM. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "mpeg-to-mp4": {
-   "name": "Konverter MPEG ke MP4",
-   "title": "Konverter MPEG ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MPEG dan dapatkan file MP4. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "mts-to-mp4": {
-   "name": "Konverter MTS ke MP4",
-   "title": "Konverter MTS ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video MTS dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "number-base-converter": {
-   "name": "Konverter Basis Bilangan",
-   "title": "Konverter Basis Bilangan - Biner, Desimal, Heks, Oktal",
-   "summary": "Ketik angka dalam satu basis dan lihat dalam biner, oktal, desimal, dan heksadesimal, serta basis lain hingga 36."
-  },
-  "number-to-words": {
-   "name": "Konverter Angka ke Kata",
-   "title": "Konverter Angka ke Kata - Angka dan Nominal Cek",
-   "summary": "Ubah angka menjadi kata, termasuk angka negatif, desimal, dan nominal cek dalam dolar, pound, atau euro."
-  },
-  "online-timer": {
-   "name": "Timer Online",
-   "title": "Timer Online - Timer Hitung Mundur Gratis dengan Alarm",
-   "summary": "Timer hitung mundur sederhana dengan preset cepat, jeda dan lanjutkan, serta bunyi saat waktu habis."
-  },
-  "pace-calculator": {
-   "name": "Kalkulator Pace Lari",
-   "title": "Kalkulator Pace Lari - Pace, Kecepatan, Waktu Lomba",
-   "summary": "Masukkan jarak dan waktu untuk mendapatkan pace dan kecepatan, dan lihat artinya untuk jarak lomba lainnya."
-  },
-  "password-generator": {
-   "name": "Pembuat Kata Sandi",
-   "title": "Pembuat Kata Sandi - Buat Sandi Acak yang Kuat",
-   "summary": "Buat kata sandi acak yang kuat dengan satu klik. Pilih panjang dan jenis karakter yang disertakan."
-  },
-  "password-strength-checker": {
-   "name": "Pemeriksa Kekuatan Kata Sandi",
-   "title": "Pemeriksa Kekuatan Kata Sandi - Seberapa Kuat?",
-   "summary": "Cari tahu seberapa kuat kata sandi Anda dan cara membuatnya lebih kuat. Semua diperiksa di perangkat Anda."
-  },
-  "pdf-compressor": {
-   "name": "Kompresor PDF",
-   "title": "Kompresor PDF - Perkecil Ukuran File PDF Online",
-   "summary": "Pilih PDF, tentukan tingkat kompresi, dan unduh file yang lebih kecil. Paling efektif untuk PDF dari foto dan hasil pindai."
-  },
-  "pdf-merger": {
-   "name": "Gabung PDF",
-   "title": "Gabung PDF - Satukan File PDF Menjadi Satu",
-   "summary": "Tambahkan dua file PDF atau lebih, atur urutannya, dan unduh satu PDF gabungan."
-  },
-  "pdf-metadata-viewer": {
-   "name": "Penampil Metadata PDF",
-   "title": "Penampil Metadata PDF - Lihat Penulis, Tanggal, Produsen",
-   "summary": "Tambahkan PDF untuk melihat properti dokumennya: siapa yang membuat, dengan program apa, kapan, dan berapa halamannya."
-  },
-  "pdf-page-deleter": {
-   "name": "Hapus Halaman PDF",
-   "title": "Hapus Halaman PDF Online - Buang Halaman Gratis",
-   "summary": "Ketik halaman yang tidak Anda inginkan, misalnya 2, 5-7, dan dapatkan PDF baru tanpa halaman tersebut."
-  },
-  "pdf-page-extractor": {
-   "name": "Ekstrak Halaman PDF",
-   "title": "Ekstrak Halaman PDF - Ambil atau Hapus Halaman PDF",
-   "summary": "Pilih PDF, ketik halaman yang ingin disimpan atau dihapus, lalu unduh PDF barunya."
-  },
-  "pdf-rotator": {
-   "name": "Putar PDF",
-   "title": "Putar PDF Online - Putar Halaman PDF Gratis",
-   "summary": "Perbaiki halaman yang miring atau terbalik. Putar semua halaman, atau hanya halaman yang Anda pilih, lalu unduh PDF barunya."
-  },
-  "pdf-splitter": {
-   "name": "Pisah PDF",
-   "title": "Pisah PDF - Pecah PDF per Halaman atau Rentang",
-   "summary": "Pilih PDF dan pecah menjadi tiap halaman, tiap beberapa halaman, atau rentang halaman khusus. Beberapa file disimpan bersama dalam ZIP."
-  },
-  "pdf-to-jpg": {
-   "name": "PDF ke JPG",
-   "title": "Konverter PDF ke JPG - Ubah Halaman PDF Jadi Gambar",
-   "summary": "Ubah setiap halaman PDF menjadi gambar JPG. Pilih resolusi dan kualitas, lalu unduh satu gambar atau ZIP."
-  },
-  "pdf-to-text": {
-   "name": "PDF ke Teks",
-   "title": "PDF ke Teks - Ekstrak Teks dari PDF",
-   "summary": "Ekstrak seluruh teks dari PDF, halaman demi halaman, lalu salin atau unduh sebagai file teks biasa."
-  },
-  "pdf-watermark": {
-   "name": "Watermark PDF",
-   "title": "Tambah Watermark ke PDF Online - Watermark Teks Gratis",
-   "summary": "Cap teks di seluruh halaman PDF. Pilih kata, ukuran, warna, arah, dan seberapa samar tampilannya."
-  },
-  "percentage-calculator": {
-   "name": "Kalkulator Persentase",
-   "title": "Kalkulator Persentase - Persen dari, Perubahan, dan Lainnya",
-   "summary": "Empat perhitungan persentase yang umum di satu tempat, dengan jawaban instan saat Anda mengetik."
-  },
-  "png-to-jpg": {
-   "name": "PNG ke JPG",
-   "title": "Konverter PNG ke JPG - Perkecil File Gratis",
-   "summary": "Tambahkan gambar PNG dan dapatkan file JPG yang lebih kecil, dengan penggeser kualitas. Tidak ada yang diunggah."
-  },
-  "profit-margin-calculator": {
-   "name": "Kalkulator Margin Laba",
-   "title": "Kalkulator Margin Laba - Margin, Markup, dan Harga",
-   "summary": "Masukkan biaya dan harga jual untuk melihat laba, margin, dan markup, atau tetapkan target margin atau markup untuk mencari harga."
-  },
-  "qr-code-generator": {
-   "name": "Pembuat Kode QR",
-   "title": "Pembuat Kode QR - Gratis, Tanpa Daftar, PNG dan SVG",
-   "summary": "Ketik atau tempel tautan atau teks apa pun, dan dapatkan kode QR yang bisa diunduh sebagai PNG atau SVG. Kode dibuat di browser Anda."
-  },
-  "random-number-generator": {
-   "name": "Pembuat Angka Acak",
-   "title": "Pembuat Angka Acak - Pilih Angka Acak dengan Cepat",
-   "summary": "Tentukan angka terkecil dan terbesar serta jumlah yang diinginkan. Aktifkan Tanpa pengulangan untuk undian, seperti nomor lotere atau arisan."
-  },
-  "random-picker-wheel": {
-   "name": "Roda Pemilih Acak",
-   "title": "Roda Pemilih Acak - Putar untuk Memilih Nama",
-   "summary": "Masukkan nama atau pilihan, putar roda, dan biarkan keberuntungan yang menentukan. Hapus pemenang dan putar lagi untuk mengundi beberapa kali."
-  },
-  "remove-duplicate-lines": {
-   "name": "Hapus Baris Duplikat",
-   "title": "Hapus Baris Duplikat - Penghapus Baris Ganda Online",
-   "summary": "Tempel daftar dan dapatkan kembali tanpa baris yang berulang. Salinan pertama setiap baris dipertahankan, dengan urutan aslinya."
-  },
-  "remove-extra-spaces": {
-   "name": "Hapus Spasi Berlebih",
-   "title": "Hapus Spasi Berlebih - Bersihkan Spasi dalam Teks Online",
-   "summary": "Tempel teks dan hapus spasi ganda, spasi di ujung baris, spasi aneh hasil salinan dari web, dan baris kosong yang terlalu banyak."
-  },
-  "reorder-pdf-pages": {
-   "name": "Atur Ulang Halaman PDF",
-   "title": "Atur Ulang Halaman PDF - Pindah dan Hapus Halaman",
-   "summary": "Lihat setiap halaman PDF sebagai gambar kecil, pindahkan halaman ke urutan baru, hapus yang tidak perlu, dan simpan hasilnya."
-  },
-  "roas-break-even-calculator": {
-   "name": "Kalkulator ROAS Impas",
-   "title": "Kalkulator ROAS Impas - ROAS yang Dibutuhkan agar Untung",
-   "summary": "Masukkan harga dan biaya satu pesanan untuk menemukan ROAS saat iklan impas, dan ROAS yang dibutuhkan untuk mencapai target laba."
-  },
-  "roas-calculator": {
-   "name": "Kalkulator ROAS",
-   "title": "Kalkulator ROAS - Return on Ad Spend dan Titik Impas",
-   "summary": "Masukkan biaya iklan dan pendapatan yang dihasilkannya untuk mendapatkan ROAS. Tambahkan margin laba untuk melihat ROAS impas dan laba setelah biaya iklan."
-  },
-  "roi-calculator": {
-   "name": "Kalkulator ROI",
-   "title": "Kalkulator ROI - Return on Investment dan Tingkat Tahunan",
-   "summary": "Masukkan modal yang Anda tanamkan dan nilainya sekarang untuk melihat laba, return on investment, dan, jika Anda menambahkan jumlah tahun, rata-rata return per tahun."
-  },
-  "roman-numeral-converter": {
-   "name": "Konverter Angka Romawi",
-   "title": "Konverter Angka Romawi - Angka ke Romawi dan Sebaliknya",
-   "summary": "Ketik angka atau angka Romawi dan langsung dapatkan padanannya."
-  },
-  "salary-calculator": {
-   "name": "Kalkulator Gaji",
-   "title": "Kalkulator Gaji - Gaji per Jam, Bulan, dan Tahun",
-   "summary": "Masukkan gaji untuk periode mana pun untuk melihatnya per jam, hari, minggu, dua minggu, bulan, dan tahun. Lalu perkirakan gaji bersih Anda."
-  },
-  "sales-tax-calculator": {
-   "name": "Kalkulator Pajak Penjualan",
-   "title": "Kalkulator Pajak Penjualan - Tambah atau Hapus Pajak",
-   "summary": "Tambahkan pajak penjualan ke harga, atau keluarkan dari total, menggunakan tarif gabungan Anda sendiri."
-  },
-  "shipping-cost-calculator": {
-   "name": "Kalkulator Ongkos Kirim",
-   "title": "Kalkulator Ongkos Kirim - Berat Volumetrik dan Berat Tertagih",
-   "summary": "Masukkan ukuran paket, berat, dan tarif kurir Anda untuk melihat berat volumetrik, berat yang ditagih, dan ongkos kirim."
-  },
-  "shopify-profit-calculator": {
-   "name": "Kalkulator Laba Shopify",
-   "title": "Kalkulator Laba Shopify - Laba per Pesanan dan Bulan",
-   "summary": "Masukkan satu pesanan yang umum untuk melihat laba per pesanan, margin, dan laba per bulan setelah biaya Shopify dan biaya Anda."
-  },
-  "sign-pdf": {
-   "name": "Tanda Tangan PDF",
-   "title": "Tanda Tangan PDF Online - Gambar atau Ketik Tanda Tangan",
-   "summary": "Gambar atau ketik tanda tangan Anda, tempatkan di halaman PDF mana pun, dan simpan salinan yang sudah ditandatangani, semuanya di browser Anda."
-  },
-  "slug-generator": {
-   "name": "Pembuat Slug",
-   "title": "Pembuat Slug - Buat Slug URL dari Judul Apa Pun",
-   "summary": "Buat slug URL yang rapi dan ramah pencarian dari judul halaman atau teks apa pun."
-  },
-  "stopwatch": {
-   "name": "Stopwatch",
-   "title": "Stopwatch Online - Stopwatch Gratis dengan Waktu Putaran",
-   "summary": "Catat waktu apa pun dengan stopwatch yang presisi. Rekam putaran dan lihat yang tercepat dan terlambat sekilas."
-  },
-  "storage-calculator": {
-   "name": "Kalkulator Penyimpanan",
-   "title": "Kalkulator Penyimpanan - GB, MB, TB, dan Muat Berapa File",
-   "summary": "Konversi ukuran data antara satuan desimal dan biner, dan hitung berapa file berukuran tertentu yang muat dalam kapasitas penyimpanan tertentu."
-  },
-  "svg-to-png": {
-   "name": "Konverter SVG ke PNG",
-   "title": "Konverter SVG ke PNG - Gratis, di Perangkat Anda",
-   "summary": "Ubah SVG menjadi gambar PNG, JPG, atau WebP yang tajam, dengan ukuran pilihan Anda, tanpa mengunggahnya."
-  },
-  "text-diff-checker": {
-   "name": "Pembanding Teks",
-   "title": "Pembanding Teks - Bandingkan Dua Teks Berdampingan",
-   "summary": "Tempel versi asli dan versi yang diubah untuk melihat baris mana yang ditambah, dihapus, atau dipertahankan, dengan kata yang berubah disorot."
-  },
-  "text-formatter": {
-   "name": "Pemformat Teks",
-   "title": "Pemformat Teks - Hapus Spasi Berlebih dan Baris Kosong",
-   "summary": "Tempel teks Anda dan centang langkah pembersihan yang diperlukan, seperti menghapus spasi berlebih, baris kosong, dan baris duplikat, atau mengurutkan baris."
-  },
-  "text-reverser": {
-   "name": "Pembalik Teks",
-   "title": "Pembalik Teks - Balik Teks, Kata, dan Baris Online",
-   "summary": "Balik teks Anda dengan empat cara: setiap karakter, urutan kata, huruf di dalam setiap kata, atau urutan baris."
-  },
-  "text-sorter": {
-   "name": "Pengurut Teks",
-   "title": "Pengurut Teks - Urutkan Baris Sesuai Abjad Online",
-   "summary": "Tempel daftar dan urutkan baris sesuai abjad, urutan alami, angka, panjang, atau secara acak."
-  },
-  "text-to-binary": {
-   "name": "Konverter Teks ke Biner",
-   "title": "Konverter Teks ke Biner - Biner, Heks, dan Desimal",
-   "summary": "Ubah teks menjadi kode biner, heksadesimal, desimal, atau oktal, dan sebaliknya."
-  },
-  "time-zone-converter": {
-   "name": "Konverter Zona Waktu",
-   "title": "Konverter Zona Waktu - Bandingkan Waktu di Seluruh Dunia",
-   "summary": "Masukkan tanggal dan waktu di satu zona waktu dan lihat jam berapa di kota-kota besar dunia, termasuk harinya jika berbeda."
-  },
-  "tip-calculator": {
-   "name": "Kalkulator Tip",
-   "title": "Kalkulator Tip - Bagi Tagihan dan Tip",
-   "summary": "Tambahkan tip ke tagihan Anda, pilih persentasenya, dan bagi total dengan adil untuk semua orang di meja."
-  },
-  "unit-converter": {
-   "name": "Konverter Satuan",
-   "title": "Konverter Satuan - Panjang, Berat, Suhu, dan Lainnya",
-   "summary": "Pilih kategori, masukkan nilai, dan lihat konversi antara satuan metrik, AS, dan Inggris saat Anda mengetik."
-  },
-  "unix-timestamp-converter": {
-   "name": "Konverter Unix Timestamp",
-   "title": "Konverter Unix Timestamp - Epoch ke Tanggal",
-   "summary": "Ubah detik atau milidetik Unix epoch menjadi tanggal, dan tanggal menjadi timestamp. Lihat waktu saat ini secara langsung."
-  },
-  "url-encoder-decoder": {
-   "name": "Enkoder / Dekoder URL",
-   "title": "Enkoder dan Dekoder URL - Percent Encode Online",
-   "summary": "Enkode karakter khusus dalam URL sebagai kode %XX, atau dekode URL kembali menjadi teks yang terbaca."
-  },
-  "url-shortener": {
-   "name": "Pemendek URL",
-   "title": "Pemendek URL - Buat Tautan Pendek Gratis, Tanpa Daftar",
-   "summary": "Tempel tautan panjang dan dapatkan tautan pendek yang mengarahkan orang ke halaman yang sama. Salin dan bagikan di mana saja."
-  },
-  "utm-link-builder": {
-   "name": "Pembuat Tautan UTM",
-   "title": "Pembuat Tautan UTM - Tambah Pelacakan Kampanye ke Tautan",
-   "summary": "Tambahkan tag pelacakan kampanye ke alamat web mana pun agar analitik Anda menunjukkan tautan, email, atau iklan mana yang membawa setiap pengunjung."
-  },
-  "uuid-generator": {
-   "name": "Pembuat UUID",
-   "title": "Pembuat UUID - UUID v4 Acak Online",
-   "summary": "Buat satu atau hingga 1.000 UUID acak (disebut juga GUID) sekaligus dan salin semuanya."
-  },
-  "vat-calculator": {
-   "name": "Kalkulator PPN (VAT)",
-   "title": "Kalkulator PPN (VAT) - Tambah atau Hapus PPN dari Harga",
-   "summary": "Tambahkan PPN ke harga bersih, atau keluarkan PPN dari harga kotor, dan lihat jumlah bersih, PPN, dan totalnya."
-  },
-  "video-compressor": {
-   "name": "Kompresor Video",
-   "title": "Kompresor Video - Perkecil Ukuran File Video",
-   "summary": "Kurangi ukuran video dengan tiga tingkat sederhana, dari ringan hingga kuat. Video Anda tidak pernah diunggah."
-  },
-  "webm-to-mp4": {
-   "name": "Konverter WebM ke MP4",
-   "title": "Konverter WebM ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video WebM dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "webp-converter": {
-   "name": "Konverter WebP",
-   "title": "Konverter WebP - Ubah Gambar ke dan dari WebP",
-   "summary": "Ubah gambar menjadi WebP agar situs web lebih cepat, atau ubah file WebP menjadi JPG atau PNG yang bisa dibuka di mana saja."
-  },
-  "wmv-to-mp4": {
-   "name": "Konverter WMV ke MP4",
-   "title": "Konverter WMV ke MP4 - Gratis, Privat, Tanpa Unggah",
-   "summary": "Pilih video WMV dan dapatkan file MP4. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
-  },
-  "word-counter": {
-   "name": "Penghitung Kata",
-   "title": "Penghitung Kata - Hitung Kata, Karakter, dan Kalimat",
-   "summary": "Tempel atau ketik teks Anda untuk melihat jumlah kata, karakter, kalimat, dan paragraf, beserta waktu baca."
-  },
-  "file-size-calculator": {
-   "name": "Kalkulator Ukuran File",
-   "title": "Kalkulator Ukuran File - Video, Audio, Foto, dan Waktu Unggah",
-   "summary": "Hitung seberapa besar video, lagu, atau gambar, jumlahkan ukuran file Anda, dan lihat berapa lama mengirimnya."
-  },
-  "auto-loan-calculator": {
-   "name": "Kalkulator Kredit Mobil",
-   "title": "Kalkulator Kredit Mobil - Cicilan dengan Pajak dan Tukar Tambah",
-   "summary": "Hitung cicilan mobil dengan uang muka, tukar tambah, pajak, dan biaya."
-  },
-  "payment-calculator": {
-   "name": "Kalkulator Cicilan",
-   "title": "Kalkulator Cicilan - Angsuran Bulanan atau Lama Pelunasan",
-   "summary": "Cari cicilan pinjaman, atau berapa lama cicilan pilihan Anda melunasinya."
-  },
-  "amortization-calculator": {
-   "name": "Kalkulator Amortisasi",
-   "title": "Kalkulator Amortisasi - Jadwal dengan Pembayaran Tambahan",
-   "summary": "Lihat porsi bunga dan pokok tiap cicilan serta hemat dari bayar lebih."
-  },
-  "personal-loan-calculator": {
-   "name": "Kalkulator Pinjaman Pribadi",
-   "title": "Kalkulator Pinjaman Pribadi - Cicilan, Provisi, dan Efektif",
-   "summary": "Lihat cicilan, uang diterima setelah provisi, dan bunga efektifnya."
-  },
-  "business-loan-calculator": {
-   "name": "Kalkulator Pinjaman Usaha",
-   "title": "Kalkulator Pinjaman Usaha - Cicilan, Total Biaya, dan Bunga",
-   "summary": "Perkirakan cicilan dan total biaya pinjaman usaha termasuk biaya awal."
-  },
-  "student-loan-calculator": {
-   "name": "Kalkulator Pinjaman Pendidikan",
-   "title": "Kalkulator Pinjaman Pendidikan - Lama Lunas dan Bayar Lebih",
-   "summary": "Rencanakan pelunasan dan lihat hemat dari pembayaran tambahan."
-  },
-  "finance-calculator": {
-   "name": "Kalkulator Keuangan",
-   "title": "Kalkulator Keuangan - Nilai Masa Depan, Cicilan, dan Bunga",
-   "summary": "Selesaikan nilai waktu uang: nilai masa depan, sekarang, pembayaran, bunga, atau periode."
-  },
-  "interest-rate-calculator": {
-   "name": "Kalkulator Suku Bunga",
-   "title": "Kalkulator Suku Bunga - Cari Bunga Pinjaman Anda",
-   "summary": "Temukan bunga tahunan dari jumlah pinjaman, cicilan, dan jumlah bulan."
-  },
-  "simple-interest-calculator": {
-   "name": "Kalkulator Bunga Sederhana",
-   "title": "Kalkulator Bunga Sederhana - Tahun, Bulan, atau Hari",
-   "summary": "Hitung bunga sederhana dan total untuk tahun, bulan, atau hari."
-  },
-  "apr-calculator": {
-   "name": "Kalkulator APR",
-   "title": "Kalkulator APR - Biaya Tahunan Sebenarnya Pinjaman",
-   "summary": "Ubah bunga dan biaya pinjaman menjadi APR untuk membandingkan tawaran."
-  },
-  "irr-calculator": {
-   "name": "Kalkulator IRR",
-   "title": "Kalkulator IRR - Pengembalian Internal dan NPV",
-   "summary": "Cari IRR dan nilai sekarang bersih dari serangkaian arus kas."
-  },
-  "bond-calculator": {
-   "name": "Kalkulator Obligasi",
-   "title": "Kalkulator Obligasi - Harga, Imbal Hasil, dan Kupon",
-   "summary": "Hitung harga obligasi dari imbal hasil, atau sebaliknya."
-  },
-  "house-affordability-calculator": {
-   "name": "Kalkulator Kemampuan Beli Rumah",
-   "title": "Kalkulator Beli Rumah - Rumah Seharga Berapa?",
-   "summary": "Lihat harga rumah yang sanggup dibeli, termasuk pinjaman, pajak, asuransi."
-  },
-  "rent-calculator": {
-   "name": "Kalkulator Sewa",
-   "title": "Kalkulator Sewa - Berapa Sewa yang Sanggup?",
-   "summary": "Hitung sewa bulanan yang nyaman dari penghasilan dan utang."
-  },
-  "real-estate-calculator": {
-   "name": "Kalkulator Properti",
-   "title": "Kalkulator Properti - Arus Kas dan Cap Rate",
-   "summary": "Nilai properti sewa: arus kas, cap rate, dan imbal hasil."
-  },
-  "lease-calculator": {
-   "name": "Kalkulator Leasing",
-   "title": "Kalkulator Leasing - Cicilan Mobil atau Peralatan",
-   "summary": "Perkirakan cicilan dari harga, nilai akhir, bunga, dan tenor."
-  },
-  "credit-card-payoff-calculator": {
-   "name": "Kalkulator Pelunasan Kartu Kredit",
-   "title": "Kartu Kredit - Waktu dan Bunga Pelunasan",
-   "summary": "Lihat lama pelunasan atau cicilan agar selesai tepat waktu."
-  },
-  "debt-consolidation-calculator": {
-   "name": "Kalkulator Konsolidasi Utang",
-   "title": "Konsolidasi Utang - Satu Pinjaman Lebih Murah?",
-   "summary": "Bandingkan utang Anda dengan satu pinjaman baru beserta biayanya."
-  },
-  "depreciation-calculator": {
-   "name": "Kalkulator Penyusutan",
-   "title": "Kalkulator Penyusutan - Garis Lurus dan Saldo Menurun",
-   "summary": "Hitung penyusutan tahunan dan nilai buku dengan empat metode."
-  },
-  "budget-calculator": {
-   "name": "Kalkulator Anggaran",
-   "title": "Kalkulator Anggaran - Bulanan dan Aturan 50/30/20",
-   "summary": "Rencanakan uang bulanan dan bandingkan dengan patokan 50/30/20."
-  },
-  "cash-back-or-low-interest-calculator": {
-   "name": "Kalkulator Cashback atau Bunga Rendah",
-   "title": "Cashback atau Bunga Rendah? Kalkulator Perbandingan",
-   "summary": "Bandingkan potongan tunai dengan kredit berbunga rendah."
-  },
-  "annuity-payout-calculator": {
-   "name": "Kalkulator Pencairan Anuitas",
-   "title": "Kalkulator Anuitas - Penghasilan Bulanan dari Dana",
-   "summary": "Lihat berapa yang bisa dicairkan per bulan atau berapa lama bertahan."
-  },
-  "roth-ira-calculator": {
-   "name": "Kalkulator Roth IRA",
-   "title": "Kalkulator Roth IRA - Pertumbuhan Bebas Pajak",
-   "summary": "Perkirakan nilai Roth IRA dan bandingkan dengan rekening kena pajak."
+  "privacy": [
+    "Alat ini menyimpan tautan yang Anda perpendek di server kami agar tautan pendek bisa berfungsi. Tidak ada data lain tentang Anda yang disimpan. Lihat kebijakan privasi.",
+    "🔒 Semua dihitung di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Semua dihitung di browser Anda. Tidak ada yang diunggah. Hasilnya hanya perkiraan, bukan nasihat keuangan.",
+    "🔒 Semua dihitung di browser Anda. Tidak ada yang diunggah. Angka pajak adalah perkiraan berdasarkan tarif yang Anda masukkan.",
+    "🔒 Semua dibuat di browser Anda. Tidak ada yang dikirim ke mana pun.",
+    "🔒 Semua dibuat di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Semua berjalan di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Proses hash berjalan di browser Anda. Teks dan file Anda tidak pernah diunggah.",
+    "🔒 Kata sandi dibuat di browser Anda dan tidak pernah dikirim atau disimpan.",
+    "🔒 PDF dibuat di perangkat Anda. Gambar Anda tidak pernah diunggah.",
+    "🔒 File PDF Anda diproses di perangkat Anda. File tidak pernah diunggah.",
+    "🔒 PDF Anda diproses di perangkat Anda. File tidak pernah diunggah.",
+    "🔒 SVG Anda digambar di perangkat Anda. Tidak ada yang diunggah.",
+    "🔒 Jumlah uang Anda tetap di browser Anda. Hanya tabel kurs harian yang diunduh dari ExchangeRate-API.",
+    "🔒 Kode Anda tetap di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Data Anda dikonversi di browser Anda. Tidak ada yang diunggah.",
+    "🔒 File Anda tetap di perangkat Anda. Tidak ada yang diunggah.",
+    "🔒 Gambar Anda dipotong di perangkat Anda. Gambar tidak pernah diunggah.",
+    "🔒 Gambar Anda tetap di perangkat Anda. Tidak ada yang diunggah.",
+    "🔒 Daftar Anda tetap di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Angka Anda tetap di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Kata sandi Anda diperiksa di browser Anda. Tidak pernah dikirim atau disimpan.",
+    "🔒 Foto Anda tetap di perangkat Anda. Tidak ada yang diunggah.",
+    "🔒 Gambar Anda dibaca di perangkat Anda. Tidak pernah diunggah.",
+    "🔒 Teks Anda dikonversi di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Teks Anda diubah menjadi kode QR di browser Anda. Tidak ada yang diunggah atau disimpan.",
+    "🔒 Teks Anda tetap di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Token Anda didekode di browser Anda. Tidak ada yang diunggah.",
+    "🔒 Video Anda tetap di perangkat Anda. Tidak ada yang diunggah.",
+    "🔒 Video Anda tetap di perangkat Anda. Tidak ada yang diunggah. Penggunaan pertama mengunduh sekitar 30 MB kode konverter, yang kemudian disimpan oleh browser Anda."
+  ],
+  "tools": {
+    "3gp-to-mp4": {
+      "name": "Konverter 3GP ke MP4",
+      "title": "Konverter 3GP ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video 3GP dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "add-page-numbers-to-pdf": {
+      "name": "Tambah Nomor Halaman PDF",
+      "title": "Tambah Nomor Halaman PDF - Gratis dan Privat",
+      "summary": "Beri nomor halaman pada PDF di browser Anda. Pilih gaya dan posisi, mulai dari halaman mana pun, lalu unduh hasilnya."
+    },
+    "age-calculator": {
+      "name": "Kalkulator Usia",
+      "title": "Kalkulator Usia - Cari Usia Tepat dalam Tahun dan Hari",
+      "summary": "Masukkan tanggal lahir untuk melihat usia yang tepat, berapa hari Anda sudah hidup, dan kapan ulang tahun berikutnya."
+    },
+    "amazon-fba-calculator": {
+      "name": "Kalkulator Amazon FBA",
+      "title": "Kalkulator Amazon FBA - Laba dan Harga Impas",
+      "summary": "Masukkan harga, biaya produk, dan biaya Amazon untuk melihat laba per unit, margin, ROI, dan harga terendah yang mencapai titik impas."
+    },
+    "average-calculator": {
+      "name": "Kalkulator Rata-Rata",
+      "title": "Kalkulator Rata-Rata - Mean, Median, Modus, Rentang",
+      "summary": "Tempel daftar angka dan dapatkan mean, median, modus, rentang, jumlah, varians, dan simpangan baku."
+    },
+    "avi-to-mp4": {
+      "name": "Konverter AVI ke MP4",
+      "title": "Konverter AVI ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video AVI dan dapatkan file MP4. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "avif-to-jpg": {
+      "name": "Konverter AVIF ke JPG",
+      "title": "Konverter AVIF ke JPG - Gratis, di Perangkat Anda",
+      "summary": "Ubah gambar AVIF menjadi file JPG atau PNG yang bisa dibuka di mana saja, tanpa mengunggahnya ke mana pun."
+    },
+    "barcode-generator": {
+      "name": "Pembuat Barcode",
+      "title": "Pembuat Barcode - Code 128, EAN-13, UPC-A, Code 39",
+      "summary": "Ketik angka atau teks, pilih jenis barcode, lalu unduh barcode sebagai gambar PNG atau SVG."
+    },
+    "base64-encoder-decoder": {
+      "name": "Enkoder / Dekoder Base64",
+      "title": "Enkoder dan Dekoder Base64 - Konversi Teks Online",
+      "summary": "Ubah teks menjadi Base64 atau Base64 kembali menjadi teks. Mendukung huruf beraksen, huruf non-Latin, dan emoji."
+    },
+    "bmi-calculator": {
+      "name": "Kalkulator BMI",
+      "title": "Kalkulator BMI - Indeks Massa Tubuh dalam kg atau lb",
+      "summary": "Masukkan berat dan tinggi badan untuk melihat BMI, kategori BMI dewasa, dan rentang berat badan normal untuk tinggi Anda."
+    },
+    "break-even-calculator": {
+      "name": "Kalkulator Titik Impas",
+      "title": "Kalkulator Titik Impas - Unit dan Penjualan Balik Modal",
+      "summary": "Masukkan biaya tetap, harga, dan biaya variabel per unit untuk melihat berapa unit yang menutup biaya Anda, dan berapa unit untuk mencapai target laba."
+    },
+    "cagr-calculator": {
+      "name": "Kalkulator CAGR",
+      "title": "Kalkulator CAGR - Tingkat Pertumbuhan Tahunan Majemuk",
+      "summary": "Temukan tingkat pertumbuhan tahunan yang stabil yang membawa investasi dari nilai awal ke nilai akhir."
+    },
+    "calorie-calculator": {
+      "name": "Kalkulator Kalori",
+      "title": "Kalkulator Kalori - Kalori Harian untuk Turun atau Naik Berat",
+      "summary": "Cari kebutuhan kalori harian dari usia, jenis kelamin, tinggi, berat, dan tingkat aktivitas, lengkap dengan target untuk menurunkan atau menaikkan berat badan."
+    },
+    "case-converter": {
+      "name": "Pengubah Huruf Besar Kecil",
+      "title": "Pengubah Huruf Besar Kecil - UPPER, lower, Title, camelCase",
+      "summary": "Tempel teks Anda dan ubah ke huruf besar, huruf kecil, huruf judul, huruf kalimat, dan gaya pemrograman seperti camelCase."
+    },
+    "character-counter": {
+      "name": "Penghitung Karakter",
+      "title": "Penghitung Karakter - Hitung Karakter dan Cek Batas",
+      "summary": "Hitung karakter dalam teks Anda dan lihat sisa karakter untuk batas umum seperti postingan, pesan teks, atau deskripsi hasil pencarian."
+    },
+    "color-converter": {
+      "name": "Konverter Warna",
+      "title": "Konverter Warna - HEX, RGB, HSL, dan CMYK",
+      "summary": "Ketik atau pilih warna dan dapatkan nilai HEX, RGB, HSL, dan CMYK sekaligus, siap disalin."
+    },
+    "color-picker": {
+      "name": "Pemilih Warna",
+      "title": "Pemilih Warna dari Gambar - Kode HEX, RGB, HSL",
+      "summary": "Tambahkan gambar, klik di mana saja untuk mendapatkan warna tepatnya sebagai HEX, RGB, dan HSL, dan lihat warna utama dalam gambar."
+    },
+    "compound-interest-calculator": {
+      "name": "Kalkulator Bunga Majemuk",
+      "title": "Kalkulator Bunga Majemuk dengan Setoran Bulanan",
+      "summary": "Masukkan jumlah awal, suku bunga, dan jumlah tahun, dengan setoran bulanan opsional, untuk melihat saldo akhir dan berapa bagian yang berupa bunga."
+    },
+    "countdown-calculator": {
+      "name": "Kalkulator Hitung Mundur",
+      "title": "Hitung Mundur ke Tanggal - Sisa Hari, Jam, dan Menit",
+      "summary": "Pilih tanggal dan waktu untuk melihat hitung mundur langsung dalam hari, jam, menit, dan detik. Setelah waktunya lewat, alat ini menunjukkan sudah berapa lama berlalu."
+    },
+    "css-minifier": {
+      "name": "Minifier CSS",
+      "title": "Minifier CSS - Kompres dan Minify CSS Online",
+      "summary": "Tempel CSS untuk menghapus komentar, baris baru, dan spasi berlebih, sehingga file lebih kecil dan dimuat lebih cepat."
+    },
+    "csv-to-json": {
+      "name": "Konverter CSV ke JSON",
+      "title": "Konverter CSV ke JSON - Gratis dan Privat",
+      "summary": "Tempel CSV, atau ekspor spreadsheet apa pun, dan dapatkan JSON yang rapi. Konversi dilakukan di perangkat Anda."
+    },
+    "currency-converter": {
+      "name": "Konverter Mata Uang",
+      "title": "Konverter Mata Uang - Kurs Terkini 160+ Mata Uang",
+      "summary": "Masukkan jumlah, pilih dua mata uang, dan lihat hasil konversinya menggunakan kurs harian terbaru."
+    },
+    "date-difference-calculator": {
+      "name": "Kalkulator Selisih Tanggal",
+      "title": "Kalkulator Selisih Tanggal - Jumlah Hari Antar Tanggal",
+      "summary": "Pilih dua tanggal untuk melihat selisihnya dalam tahun, bulan, dan hari, total hari dan minggu, serta berapa di antaranya hari kerja."
+    },
+    "dice-roller": {
+      "name": "Pelempar Dadu dan Lempar Koin",
+      "title": "Pelempar Dadu dan Lempar Koin - d20, 2d6, dan Lainnya",
+      "summary": "Lempar dadu dengan notasi standar atau lempar koin. Setiap hasil benar-benar acak dan ditampilkan bersama totalnya."
+    },
+    "discount-calculator": {
+      "name": "Kalkulator Diskon",
+      "title": "Kalkulator Diskon - Harga Jual dan Hemat",
+      "summary": "Lihat harga barang setelah diskon, termasuk diskon kedua dan pajak penjualan, atau hitung besar diskon dari dua harga."
+    },
+    "due-date-calculator": {
+      "name": "Kalkulator Perkiraan Lahir",
+      "title": "Kalkulator Perkiraan Lahir - Hari Lahir dan Usia Kehamilan",
+      "summary": "Perkirakan hari perkiraan lahir dari haid terakhir, lihat usia kehamilan, trimester ke berapa, dan berapa hari lagi."
+    },
+    "ebay-fee-calculator": {
+      "name": "Kalkulator Biaya eBay",
+      "title": "Kalkulator Biaya eBay - Biaya Nilai Akhir dan Laba",
+      "summary": "Masukkan harga, ongkos kirim, dan biaya Anda untuk melihat biaya eBay dan laba Anda. Tarif bisa diubah sesuai kategori Anda."
+    },
+    "email-signature-generator": {
+      "name": "Pembuat Tanda Tangan Email",
+      "title": "Pembuat Tanda Tangan Email - Gratis, Format HTML",
+      "summary": "Isi data Anda, periksa pratinjau, lalu salin tanda tangan email yang profesional."
+    },
+    "etsy-fee-calculator": {
+      "name": "Kalkulator Biaya Etsy",
+      "title": "Kalkulator Biaya Etsy - Hitung Laba per Penjualan",
+      "summary": "Masukkan harga, ongkos kirim, dan biaya Anda untuk melihat semua biaya Etsy dan berapa yang Anda terima. Semua tarif bisa diubah."
+    },
+    "fancy-text-generator": {
+      "name": "Pembuat Teks Unik",
+      "title": "Pembuat Teks Unik - Font Keren untuk Salin dan Tempel",
+      "summary": "Ketik sekali dan lihat teks Anda dalam 19 gaya, masing-masing dengan tombol Salin."
+    },
+    "find-and-replace": {
+      "name": "Cari & Ganti",
+      "title": "Cari dan Ganti Teks Online - Pengganti Teks Gratis",
+      "summary": "Tempel teks Anda, ketik apa yang dicari dan penggantinya, lalu lihat hasil dan jumlah penggantian sekaligus."
+    },
+    "flv-to-mp4": {
+      "name": "Konverter FLV ke MP4",
+      "title": "Konverter FLV ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video FLV dan dapatkan file MP4. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "fraction-calculator": {
+      "name": "Kalkulator Pecahan",
+      "title": "Kalkulator Pecahan - Tambah, Kurang, Kali, Bagi",
+      "summary": "Hitung pecahan, bilangan campuran, bilangan bulat, dan desimal, lalu dapatkan jawaban yang sudah disederhanakan."
+    },
+    "fuel-cost-calculator": {
+      "name": "Kalkulator Biaya BBM",
+      "title": "Kalkulator Biaya BBM - Biaya Perjalanan, MPG, L/100 km",
+      "summary": "Masukkan jarak perjalanan, konsumsi bahan bakar, dan harga BBM untuk melihat berapa BBM yang dibutuhkan dan biaya perjalanannya."
+    },
+    "gpa-calculator": {
+      "name": "Kalkulator IPK dan Nilai Akhir",
+      "title": "Kalkulator IPK dan Nilai Akhir (GPA)",
+      "summary": "Hitung IPK (GPA) dari nilai dan SKS, tambahkan semester baru ke IPK keseluruhan, dan lihat nilai ujian akhir yang Anda butuhkan untuk mencapai nilai yang diinginkan."
+    },
+    "gst-calculator": {
+      "name": "Kalkulator GST",
+      "title": "Kalkulator GST - Tambah atau Hapus GST, dengan CGST dan SGST",
+      "summary": "Tambahkan GST ke harga bersih atau hapus dari harga kotor, dan bagi pajak menjadi CGST dan SGST jika perlu."
+    },
+    "hash-generator": {
+      "name": "Pembuat Hash",
+      "title": "Pembuat Hash - SHA-256, SHA-1, SHA-512 Online",
+      "summary": "Buat hash SHA-1, SHA-256, SHA-384, dan SHA-512 dari teks atau file apa pun, dan cocokkan unduhan dengan checksum yang Anda terima."
+    },
+    "heic-to-jpg": {
+      "name": "HEIC ke JPG",
+      "title": "Konverter HEIC ke JPG - Foto iPhone, Tanpa Unggah",
+      "summary": "Tambahkan foto HEIC dari iPhone dan dapatkan file JPG yang bisa dibuka di perangkat apa pun. Tidak ada yang diunggah."
+    },
+    "html-formatter": {
+      "name": "Pemformat HTML",
+      "title": "Pemformat HTML - Rapikan dan Indentasi HTML Online",
+      "summary": "Tempel HTML dan dapatkan kembali dengan setiap tag di barisnya sendiri dan indentasi yang konsisten."
+    },
+    "image-compressor": {
+      "name": "Kompresor Gambar",
+      "title": "Kompresor Gambar - Perkecil Ukuran JPG, PNG, WebP",
+      "summary": "Perkecil foto dan grafis tanpa mengunggahnya ke mana pun. Semuanya berjalan di dalam browser Anda."
+    },
+    "image-converter": {
+      "name": "Konverter Gambar",
+      "title": "Konverter Gambar - Ubah JPG, PNG, dan WebP",
+      "summary": "Ubah gambar dari satu format ke format lain dalam hitungan detik. Konversi berjalan secara privat di browser Anda."
+    },
+    "image-cropper": {
+      "name": "Pemotong Gambar",
+      "title": "Pemotong Gambar - Potong Foto ke Ukuran atau Rasio Apa Pun",
+      "summary": "Pilih foto, tentukan rasio aspek, geser dan zoom kotak pemotong, lalu unduh gambar hasil potongan."
+    },
+    "image-resizer": {
+      "name": "Pengubah Ukuran Gambar",
+      "title": "Pengubah Ukuran Gambar - Ubah Lebar dan Tinggi",
+      "summary": "Tentukan ukuran persis, skala dengan persentase, atau pilih preset. Perubahan ukuran berjalan secara privat di browser Anda."
+    },
+    "image-rotator": {
+      "name": "Pemutar Gambar",
+      "title": "Putar Gambar Online - Putar dan Balik Foto Gratis",
+      "summary": "Putar foto ke posisi yang benar atau cerminkan. Putar ke kiri atau kanan, balik, dan unduh dalam format yang sama."
+    },
+    "image-to-base64": {
+      "name": "Gambar ke Base64",
+      "title": "Konverter Gambar ke Base64 - Pembuat Data URI",
+      "summary": "Tambahkan gambar dan salin sebagai teks Base64, data URI, tag HTML img, atau latar belakang CSS."
+    },
+    "image-to-pdf": {
+      "name": "Gambar ke PDF",
+      "title": "Gambar ke PDF - Gabungkan JPG dan PNG jadi Satu PDF",
+      "summary": "Tambahkan gambar JPG, PNG, atau WebP, atur urutannya, pilih ukuran halaman, dan unduh satu PDF."
+    },
+    "image-to-text": {
+      "name": "Gambar ke Teks",
+      "title": "Gambar ke Teks - OCR Gratis yang Berjalan di Perangkat",
+      "summary": "Ubah gambar berisi teks menjadi teks yang bisa disalin dan diedit, dalam 14 bahasa. Pembacaan dilakukan di perangkat Anda dan tidak ada yang diunggah."
+    },
+    "invoice-generator": {
+      "name": "Pembuat Faktur",
+      "title": "Pembuat Faktur - Faktur PDF Gratis, Tanpa Daftar",
+      "summary": "Isi siapa menagih siapa, tambahkan item Anda, dan unduh faktur PDF dengan total yang sudah dihitung."
+    },
+    "javascript-minifier": {
+      "name": "Minifier JavaScript",
+      "title": "Minifier JavaScript - Kompres dan Minify JS Online",
+      "summary": "Tempel JavaScript agar lebih kecil dan dimuat lebih cepat. Komentar dan spasi dihapus, dan nama lokal dipersingkat, tanpa mengubah cara kerja kode."
+    },
+    "jpg-to-pdf": {
+      "name": "JPG ke PDF",
+      "title": "Konverter JPG ke PDF - Foto ke PDF, Tanpa Unggah",
+      "summary": "Tambahkan foto JPG, atur urutannya, dan unduh sebagai satu PDF. Tidak ada yang diunggah."
+    },
+    "jpg-to-png": {
+      "name": "JPG ke PNG",
+      "title": "Konverter JPG ke PNG - Gratis, Privat, Tanpa Unggah",
+      "summary": "Tambahkan foto JPG dan dapatkan file PNG. Tidak ada yang diunggah, jadi aman untuk gambar pribadi."
+    },
+    "json-formatter": {
+      "name": "Pemformat JSON",
+      "title": "Pemformat JSON - Format, Rapikan, dan Minify JSON",
+      "summary": "Tempel JSON agar mudah dibaca dengan indentasi, ringkas jadi satu baris, atau urutkan kuncinya. Kesalahan menampilkan baris dan kolomnya."
+    },
+    "json-to-csv": {
+      "name": "Konverter JSON ke CSV",
+      "title": "Konverter JSON ke CSV - Gratis dan Privat",
+      "summary": "Ubah array objek JSON menjadi CSV yang bisa dibuka di spreadsheet, langsung di browser Anda."
+    },
+    "json-validator": {
+      "name": "Validator JSON",
+      "title": "Validator JSON - Cek JSON Online dan Temukan Kesalahan",
+      "summary": "Tempel JSON untuk langsung tahu apakah valid, dan di mana kesalahan pertamanya jika tidak valid."
+    },
+    "jwt-decoder": {
+      "name": "Dekoder JWT",
+      "title": "Dekoder JWT - Baca JSON Web Token Online",
+      "summary": "Dekode JWT untuk melihat header, klaim, dan masa berlakunya. Token Anda tetap di browser Anda."
+    },
+    "loan-emi-calculator": {
+      "name": "Kalkulator Cicilan Pinjaman (EMI)",
+      "title": "Kalkulator Cicilan Pinjaman EMI - Angsuran dan Bunga",
+      "summary": "Masukkan jumlah pinjaman, suku bunga, dan jangka waktu untuk melihat cicilan bulanan, total bunga, dan jadwal pembayaran per cicilan."
+    },
+    "lorem-ipsum-generator": {
+      "name": "Pembuat Lorem Ipsum",
+      "title": "Pembuat Lorem Ipsum - Teks Contoh untuk Desain",
+      "summary": "Buat teks contoh untuk desain dan mockup: pilih paragraf, kalimat, atau kata, lalu salin hasilnya."
+    },
+    "markup-calculator": {
+      "name": "Kalkulator Markup",
+      "title": "Kalkulator Markup - Harga, Laba, dan Margin",
+      "summary": "Ubah biaya menjadi harga jual dengan markup, atau hitung mundur dari harga dan margin, dan lihat laba, markup, dan margin sekaligus."
+    },
+    "mkv-to-avi": {
+      "name": "Konverter MKV ke AVI",
+      "title": "Konverter MKV ke AVI - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MKV dan dapatkan file AVI. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "mkv-to-mp4": {
+      "name": "Konverter MKV ke MP4",
+      "title": "Konverter MKV ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MKV dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "morse-code-translator": {
+      "name": "Penerjemah Kode Morse",
+      "title": "Penerjemah Kode Morse - Teks ke Morse dan Sebaliknya",
+      "summary": "Ubah kata menjadi titik dan garis atau dekode Morse, dan dengarkan dalam bentuk bunyi bip."
+    },
+    "mortgage-calculator": {
+      "name": "Kalkulator KPR",
+      "title": "Kalkulator KPR - Cicilan Bulanan dengan Pajak",
+      "summary": "Lihat cicilan KPR bulanan dari harga rumah, uang muka, suku bunga, dan jangka waktu, dengan pajak properti, asuransi, dan biaya HOA ditambahkan."
+    },
+    "mov-to-gif": {
+      "name": "Konverter MOV ke GIF",
+      "title": "Konverter MOV ke GIF - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MOV dan buat GIF animasi singkat darinya. Anda menentukan awal, durasi, lebar, dan kehalusannya."
+    },
+    "mov-to-mp4": {
+      "name": "Konverter MOV ke MP4",
+      "title": "Konverter MOV ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MOV dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "mp4-to-avi": {
+      "name": "Konverter MP4 ke AVI",
+      "title": "Konverter MP4 ke AVI - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MP4 dan dapatkan file AVI. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "mp4-to-gif": {
+      "name": "Konverter MP4 ke GIF",
+      "title": "Konverter MP4 ke GIF - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MP4 dan buat GIF animasi singkat darinya. Anda menentukan awal, durasi, lebar, dan kehalusannya."
+    },
+    "mp4-to-mov": {
+      "name": "Konverter MP4 ke MOV",
+      "title": "Konverter MP4 ke MOV - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MP4 dan dapatkan file MOV. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "mp4-to-mp3": {
+      "name": "Konverter MP4 ke MP3",
+      "title": "Konverter MP4 ke MP3 - Ekstrak Audio Gratis",
+      "summary": "Ubah audio dari video menjadi file MP3. Pilih kualitasnya dan unduh, tanpa mengunggah video Anda."
+    },
+    "mp4-to-webm": {
+      "name": "Konverter MP4 ke WebM",
+      "title": "Konverter MP4 ke WebM - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MP4 dan dapatkan file WebM. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "mpeg-to-mp4": {
+      "name": "Konverter MPEG ke MP4",
+      "title": "Konverter MPEG ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MPEG dan dapatkan file MP4. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "mts-to-mp4": {
+      "name": "Konverter MTS ke MP4",
+      "title": "Konverter MTS ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video MTS dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "number-base-converter": {
+      "name": "Konverter Basis Bilangan",
+      "title": "Konverter Basis Bilangan - Biner, Desimal, Heks, Oktal",
+      "summary": "Ketik angka dalam satu basis dan lihat dalam biner, oktal, desimal, dan heksadesimal, serta basis lain hingga 36."
+    },
+    "number-to-words": {
+      "name": "Konverter Angka ke Kata",
+      "title": "Konverter Angka ke Kata - Angka dan Nominal Cek",
+      "summary": "Ubah angka menjadi kata, termasuk angka negatif, desimal, dan nominal cek dalam dolar, pound, atau euro."
+    },
+    "online-timer": {
+      "name": "Timer Online",
+      "title": "Timer Online - Timer Hitung Mundur Gratis dengan Alarm",
+      "summary": "Timer hitung mundur sederhana dengan preset cepat, jeda dan lanjutkan, serta bunyi saat waktu habis."
+    },
+    "pace-calculator": {
+      "name": "Kalkulator Pace Lari",
+      "title": "Kalkulator Pace Lari - Pace, Kecepatan, Waktu Lomba",
+      "summary": "Masukkan jarak dan waktu untuk mendapatkan pace dan kecepatan, dan lihat artinya untuk jarak lomba lainnya."
+    },
+    "password-generator": {
+      "name": "Pembuat Kata Sandi",
+      "title": "Pembuat Kata Sandi - Buat Sandi Acak yang Kuat",
+      "summary": "Buat kata sandi acak yang kuat dengan satu klik. Pilih panjang dan jenis karakter yang disertakan."
+    },
+    "password-strength-checker": {
+      "name": "Pemeriksa Kekuatan Kata Sandi",
+      "title": "Pemeriksa Kekuatan Kata Sandi - Seberapa Kuat?",
+      "summary": "Cari tahu seberapa kuat kata sandi Anda dan cara membuatnya lebih kuat. Semua diperiksa di perangkat Anda."
+    },
+    "pdf-compressor": {
+      "name": "Kompresor PDF",
+      "title": "Kompresor PDF - Perkecil Ukuran File PDF Online",
+      "summary": "Pilih PDF, tentukan tingkat kompresi, dan unduh file yang lebih kecil. Paling efektif untuk PDF dari foto dan hasil pindai."
+    },
+    "pdf-merger": {
+      "name": "Gabung PDF",
+      "title": "Gabung PDF - Satukan File PDF Menjadi Satu",
+      "summary": "Tambahkan dua file PDF atau lebih, atur urutannya, dan unduh satu PDF gabungan."
+    },
+    "pdf-metadata-viewer": {
+      "name": "Penampil Metadata PDF",
+      "title": "Penampil Metadata PDF - Lihat Penulis, Tanggal, Produsen",
+      "summary": "Tambahkan PDF untuk melihat properti dokumennya: siapa yang membuat, dengan program apa, kapan, dan berapa halamannya."
+    },
+    "pdf-page-deleter": {
+      "name": "Hapus Halaman PDF",
+      "title": "Hapus Halaman PDF Online - Buang Halaman Gratis",
+      "summary": "Ketik halaman yang tidak Anda inginkan, misalnya 2, 5-7, dan dapatkan PDF baru tanpa halaman tersebut."
+    },
+    "pdf-page-extractor": {
+      "name": "Ekstrak Halaman PDF",
+      "title": "Ekstrak Halaman PDF - Ambil atau Hapus Halaman PDF",
+      "summary": "Pilih PDF, ketik halaman yang ingin disimpan atau dihapus, lalu unduh PDF barunya."
+    },
+    "pdf-rotator": {
+      "name": "Putar PDF",
+      "title": "Putar PDF Online - Putar Halaman PDF Gratis",
+      "summary": "Perbaiki halaman yang miring atau terbalik. Putar semua halaman, atau hanya halaman yang Anda pilih, lalu unduh PDF barunya."
+    },
+    "pdf-splitter": {
+      "name": "Pisah PDF",
+      "title": "Pisah PDF - Pecah PDF per Halaman atau Rentang",
+      "summary": "Pilih PDF dan pecah menjadi tiap halaman, tiap beberapa halaman, atau rentang halaman khusus. Beberapa file disimpan bersama dalam ZIP."
+    },
+    "pdf-to-jpg": {
+      "name": "PDF ke JPG",
+      "title": "Konverter PDF ke JPG - Ubah Halaman PDF Jadi Gambar",
+      "summary": "Ubah setiap halaman PDF menjadi gambar JPG. Pilih resolusi dan kualitas, lalu unduh satu gambar atau ZIP."
+    },
+    "pdf-to-text": {
+      "name": "PDF ke Teks",
+      "title": "PDF ke Teks - Ekstrak Teks dari PDF",
+      "summary": "Ekstrak seluruh teks dari PDF, halaman demi halaman, lalu salin atau unduh sebagai file teks biasa."
+    },
+    "pdf-watermark": {
+      "name": "Watermark PDF",
+      "title": "Tambah Watermark ke PDF Online - Watermark Teks Gratis",
+      "summary": "Cap teks di seluruh halaman PDF. Pilih kata, ukuran, warna, arah, dan seberapa samar tampilannya."
+    },
+    "percentage-calculator": {
+      "name": "Kalkulator Persentase",
+      "title": "Kalkulator Persentase - Persen dari, Perubahan, dan Lainnya",
+      "summary": "Empat perhitungan persentase yang umum di satu tempat, dengan jawaban instan saat Anda mengetik."
+    },
+    "png-to-jpg": {
+      "name": "PNG ke JPG",
+      "title": "Konverter PNG ke JPG - Perkecil File Gratis",
+      "summary": "Tambahkan gambar PNG dan dapatkan file JPG yang lebih kecil, dengan penggeser kualitas. Tidak ada yang diunggah."
+    },
+    "profit-margin-calculator": {
+      "name": "Kalkulator Margin Laba",
+      "title": "Kalkulator Margin Laba - Margin, Markup, dan Harga",
+      "summary": "Masukkan biaya dan harga jual untuk melihat laba, margin, dan markup, atau tetapkan target margin atau markup untuk mencari harga."
+    },
+    "qr-code-generator": {
+      "name": "Pembuat Kode QR",
+      "title": "Pembuat Kode QR - Gratis, Tanpa Daftar, PNG dan SVG",
+      "summary": "Ketik atau tempel tautan atau teks apa pun, dan dapatkan kode QR yang bisa diunduh sebagai PNG atau SVG. Kode dibuat di browser Anda."
+    },
+    "random-number-generator": {
+      "name": "Pembuat Angka Acak",
+      "title": "Pembuat Angka Acak - Pilih Angka Acak dengan Cepat",
+      "summary": "Tentukan angka terkecil dan terbesar serta jumlah yang diinginkan. Aktifkan Tanpa pengulangan untuk undian, seperti nomor lotere atau arisan."
+    },
+    "random-picker-wheel": {
+      "name": "Roda Pemilih Acak",
+      "title": "Roda Pemilih Acak - Putar untuk Memilih Nama",
+      "summary": "Masukkan nama atau pilihan, putar roda, dan biarkan keberuntungan yang menentukan. Hapus pemenang dan putar lagi untuk mengundi beberapa kali."
+    },
+    "remove-duplicate-lines": {
+      "name": "Hapus Baris Duplikat",
+      "title": "Hapus Baris Duplikat - Penghapus Baris Ganda Online",
+      "summary": "Tempel daftar dan dapatkan kembali tanpa baris yang berulang. Salinan pertama setiap baris dipertahankan, dengan urutan aslinya."
+    },
+    "remove-extra-spaces": {
+      "name": "Hapus Spasi Berlebih",
+      "title": "Hapus Spasi Berlebih - Bersihkan Spasi dalam Teks Online",
+      "summary": "Tempel teks dan hapus spasi ganda, spasi di ujung baris, spasi aneh hasil salinan dari web, dan baris kosong yang terlalu banyak."
+    },
+    "reorder-pdf-pages": {
+      "name": "Atur Ulang Halaman PDF",
+      "title": "Atur Ulang Halaman PDF - Pindah dan Hapus Halaman",
+      "summary": "Lihat setiap halaman PDF sebagai gambar kecil, pindahkan halaman ke urutan baru, hapus yang tidak perlu, dan simpan hasilnya."
+    },
+    "roas-break-even-calculator": {
+      "name": "Kalkulator ROAS Impas",
+      "title": "Kalkulator ROAS Impas - ROAS yang Dibutuhkan agar Untung",
+      "summary": "Masukkan harga dan biaya satu pesanan untuk menemukan ROAS saat iklan impas, dan ROAS yang dibutuhkan untuk mencapai target laba."
+    },
+    "roas-calculator": {
+      "name": "Kalkulator ROAS",
+      "title": "Kalkulator ROAS - Return on Ad Spend dan Titik Impas",
+      "summary": "Masukkan biaya iklan dan pendapatan yang dihasilkannya untuk mendapatkan ROAS. Tambahkan margin laba untuk melihat ROAS impas dan laba setelah biaya iklan."
+    },
+    "roi-calculator": {
+      "name": "Kalkulator ROI",
+      "title": "Kalkulator ROI - Return on Investment dan Tingkat Tahunan",
+      "summary": "Masukkan modal yang Anda tanamkan dan nilainya sekarang untuk melihat laba, return on investment, dan, jika Anda menambahkan jumlah tahun, rata-rata return per tahun."
+    },
+    "roman-numeral-converter": {
+      "name": "Konverter Angka Romawi",
+      "title": "Konverter Angka Romawi - Angka ke Romawi dan Sebaliknya",
+      "summary": "Ketik angka atau angka Romawi dan langsung dapatkan padanannya."
+    },
+    "salary-calculator": {
+      "name": "Kalkulator Gaji",
+      "title": "Kalkulator Gaji - Gaji per Jam, Bulan, dan Tahun",
+      "summary": "Masukkan gaji untuk periode mana pun untuk melihatnya per jam, hari, minggu, dua minggu, bulan, dan tahun. Lalu perkirakan gaji bersih Anda."
+    },
+    "sales-tax-calculator": {
+      "name": "Kalkulator Pajak Penjualan",
+      "title": "Kalkulator Pajak Penjualan - Tambah atau Hapus Pajak",
+      "summary": "Tambahkan pajak penjualan ke harga, atau keluarkan dari total, menggunakan tarif gabungan Anda sendiri."
+    },
+    "shipping-cost-calculator": {
+      "name": "Kalkulator Ongkos Kirim",
+      "title": "Kalkulator Ongkos Kirim - Berat Volumetrik dan Berat Tertagih",
+      "summary": "Masukkan ukuran paket, berat, dan tarif kurir Anda untuk melihat berat volumetrik, berat yang ditagih, dan ongkos kirim."
+    },
+    "shopify-profit-calculator": {
+      "name": "Kalkulator Laba Shopify",
+      "title": "Kalkulator Laba Shopify - Laba per Pesanan dan Bulan",
+      "summary": "Masukkan satu pesanan yang umum untuk melihat laba per pesanan, margin, dan laba per bulan setelah biaya Shopify dan biaya Anda."
+    },
+    "sign-pdf": {
+      "name": "Tanda Tangan PDF",
+      "title": "Tanda Tangan PDF Online - Gambar atau Ketik Tanda Tangan",
+      "summary": "Gambar atau ketik tanda tangan Anda, tempatkan di halaman PDF mana pun, dan simpan salinan yang sudah ditandatangani, semuanya di browser Anda."
+    },
+    "slug-generator": {
+      "name": "Pembuat Slug",
+      "title": "Pembuat Slug - Buat Slug URL dari Judul Apa Pun",
+      "summary": "Buat slug URL yang rapi dan ramah pencarian dari judul halaman atau teks apa pun."
+    },
+    "stopwatch": {
+      "name": "Stopwatch",
+      "title": "Stopwatch Online - Stopwatch Gratis dengan Waktu Putaran",
+      "summary": "Catat waktu apa pun dengan stopwatch yang presisi. Rekam putaran dan lihat yang tercepat dan terlambat sekilas."
+    },
+    "storage-calculator": {
+      "name": "Kalkulator Penyimpanan",
+      "title": "Kalkulator Penyimpanan - GB, MB, TB, dan Muat Berapa File",
+      "summary": "Konversi ukuran data antara satuan desimal dan biner, dan hitung berapa file berukuran tertentu yang muat dalam kapasitas penyimpanan tertentu."
+    },
+    "svg-to-png": {
+      "name": "Konverter SVG ke PNG",
+      "title": "Konverter SVG ke PNG - Gratis, di Perangkat Anda",
+      "summary": "Ubah SVG menjadi gambar PNG, JPG, atau WebP yang tajam, dengan ukuran pilihan Anda, tanpa mengunggahnya."
+    },
+    "text-diff-checker": {
+      "name": "Pembanding Teks",
+      "title": "Pembanding Teks - Bandingkan Dua Teks Berdampingan",
+      "summary": "Tempel versi asli dan versi yang diubah untuk melihat baris mana yang ditambah, dihapus, atau dipertahankan, dengan kata yang berubah disorot."
+    },
+    "text-formatter": {
+      "name": "Pemformat Teks",
+      "title": "Pemformat Teks - Hapus Spasi Berlebih dan Baris Kosong",
+      "summary": "Tempel teks Anda dan centang langkah pembersihan yang diperlukan, seperti menghapus spasi berlebih, baris kosong, dan baris duplikat, atau mengurutkan baris."
+    },
+    "text-reverser": {
+      "name": "Pembalik Teks",
+      "title": "Pembalik Teks - Balik Teks, Kata, dan Baris Online",
+      "summary": "Balik teks Anda dengan empat cara: setiap karakter, urutan kata, huruf di dalam setiap kata, atau urutan baris."
+    },
+    "text-sorter": {
+      "name": "Pengurut Teks",
+      "title": "Pengurut Teks - Urutkan Baris Sesuai Abjad Online",
+      "summary": "Tempel daftar dan urutkan baris sesuai abjad, urutan alami, angka, panjang, atau secara acak."
+    },
+    "text-to-binary": {
+      "name": "Konverter Teks ke Biner",
+      "title": "Konverter Teks ke Biner - Biner, Heks, dan Desimal",
+      "summary": "Ubah teks menjadi kode biner, heksadesimal, desimal, atau oktal, dan sebaliknya."
+    },
+    "time-zone-converter": {
+      "name": "Konverter Zona Waktu",
+      "title": "Konverter Zona Waktu - Bandingkan Waktu di Seluruh Dunia",
+      "summary": "Masukkan tanggal dan waktu di satu zona waktu dan lihat jam berapa di kota-kota besar dunia, termasuk harinya jika berbeda."
+    },
+    "tip-calculator": {
+      "name": "Kalkulator Tip",
+      "title": "Kalkulator Tip - Bagi Tagihan dan Tip",
+      "summary": "Tambahkan tip ke tagihan Anda, pilih persentasenya, dan bagi total dengan adil untuk semua orang di meja."
+    },
+    "unit-converter": {
+      "name": "Konverter Satuan",
+      "title": "Konverter Satuan - Panjang, Berat, Suhu, dan Lainnya",
+      "summary": "Pilih kategori, masukkan nilai, dan lihat konversi antara satuan metrik, AS, dan Inggris saat Anda mengetik."
+    },
+    "unix-timestamp-converter": {
+      "name": "Konverter Unix Timestamp",
+      "title": "Konverter Unix Timestamp - Epoch ke Tanggal",
+      "summary": "Ubah detik atau milidetik Unix epoch menjadi tanggal, dan tanggal menjadi timestamp. Lihat waktu saat ini secara langsung."
+    },
+    "url-encoder-decoder": {
+      "name": "Enkoder / Dekoder URL",
+      "title": "Enkoder dan Dekoder URL - Percent Encode Online",
+      "summary": "Enkode karakter khusus dalam URL sebagai kode %XX, atau dekode URL kembali menjadi teks yang terbaca."
+    },
+    "url-shortener": {
+      "name": "Pemendek URL",
+      "title": "Pemendek URL - Buat Tautan Pendek Gratis, Tanpa Daftar",
+      "summary": "Tempel tautan panjang dan dapatkan tautan pendek yang mengarahkan orang ke halaman yang sama. Salin dan bagikan di mana saja."
+    },
+    "utm-link-builder": {
+      "name": "Pembuat Tautan UTM",
+      "title": "Pembuat Tautan UTM - Tambah Pelacakan Kampanye ke Tautan",
+      "summary": "Tambahkan tag pelacakan kampanye ke alamat web mana pun agar analitik Anda menunjukkan tautan, email, atau iklan mana yang membawa setiap pengunjung."
+    },
+    "uuid-generator": {
+      "name": "Pembuat UUID",
+      "title": "Pembuat UUID - UUID v4 Acak Online",
+      "summary": "Buat satu atau hingga 1.000 UUID acak (disebut juga GUID) sekaligus dan salin semuanya."
+    },
+    "vat-calculator": {
+      "name": "Kalkulator PPN (VAT)",
+      "title": "Kalkulator PPN (VAT) - Tambah atau Hapus PPN dari Harga",
+      "summary": "Tambahkan PPN ke harga bersih, atau keluarkan PPN dari harga kotor, dan lihat jumlah bersih, PPN, dan totalnya."
+    },
+    "video-compressor": {
+      "name": "Kompresor Video",
+      "title": "Kompresor Video - Perkecil Ukuran File Video",
+      "summary": "Kurangi ukuran video dengan tiga tingkat sederhana, dari ringan hingga kuat. Video Anda tidak pernah diunggah."
+    },
+    "webm-to-mp4": {
+      "name": "Konverter WebM ke MP4",
+      "title": "Konverter WebM ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video WebM dan dapatkan file MP4. Konversi berjalan di perangkat Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "webp-converter": {
+      "name": "Konverter WebP",
+      "title": "Konverter WebP - Ubah Gambar ke dan dari WebP",
+      "summary": "Ubah gambar menjadi WebP agar situs web lebih cepat, atau ubah file WebP menjadi JPG atau PNG yang bisa dibuka di mana saja."
+    },
+    "wmv-to-mp4": {
+      "name": "Konverter WMV ke MP4",
+      "title": "Konverter WMV ke MP4 - Gratis, Privat, Tanpa Unggah",
+      "summary": "Pilih video WMV dan dapatkan file MP4. FFmpeg berjalan di dalam browser Anda, jadi video Anda tidak pernah diunggah."
+    },
+    "word-counter": {
+      "name": "Penghitung Kata",
+      "title": "Penghitung Kata - Hitung Kata, Karakter, dan Kalimat",
+      "summary": "Tempel atau ketik teks Anda untuk melihat jumlah kata, karakter, kalimat, dan paragraf, beserta waktu baca."
+    },
+    "file-size-calculator": {
+      "name": "Kalkulator Ukuran File",
+      "title": "Kalkulator Ukuran File - Video, Audio, Foto, dan Waktu Unggah",
+      "summary": "Hitung seberapa besar video, lagu, atau gambar, jumlahkan ukuran file Anda, dan lihat berapa lama mengirimnya."
+    },
+    "auto-loan-calculator": {
+      "name": "Kalkulator Kredit Mobil",
+      "title": "Kalkulator Kredit Mobil - Cicilan dengan Pajak dan Tukar Tambah",
+      "summary": "Hitung cicilan mobil dengan uang muka, tukar tambah, pajak, dan biaya."
+    },
+    "payment-calculator": {
+      "name": "Kalkulator Cicilan",
+      "title": "Kalkulator Cicilan - Angsuran Bulanan atau Lama Pelunasan",
+      "summary": "Cari cicilan pinjaman, atau berapa lama cicilan pilihan Anda melunasinya."
+    },
+    "amortization-calculator": {
+      "name": "Kalkulator Amortisasi",
+      "title": "Kalkulator Amortisasi - Jadwal dengan Pembayaran Tambahan",
+      "summary": "Lihat porsi bunga dan pokok tiap cicilan serta hemat dari bayar lebih."
+    },
+    "personal-loan-calculator": {
+      "name": "Kalkulator Pinjaman Pribadi",
+      "title": "Kalkulator Pinjaman Pribadi - Cicilan, Provisi, dan Efektif",
+      "summary": "Lihat cicilan, uang diterima setelah provisi, dan bunga efektifnya."
+    },
+    "business-loan-calculator": {
+      "name": "Kalkulator Pinjaman Usaha",
+      "title": "Kalkulator Pinjaman Usaha - Cicilan, Total Biaya, dan Bunga",
+      "summary": "Perkirakan cicilan dan total biaya pinjaman usaha termasuk biaya awal."
+    },
+    "student-loan-calculator": {
+      "name": "Kalkulator Pinjaman Pendidikan",
+      "title": "Kalkulator Pinjaman Pendidikan - Lama Lunas dan Bayar Lebih",
+      "summary": "Rencanakan pelunasan dan lihat hemat dari pembayaran tambahan."
+    },
+    "finance-calculator": {
+      "name": "Kalkulator Keuangan",
+      "title": "Kalkulator Keuangan - Nilai Masa Depan, Cicilan, dan Bunga",
+      "summary": "Selesaikan nilai waktu uang: nilai masa depan, sekarang, pembayaran, bunga, atau periode."
+    },
+    "interest-rate-calculator": {
+      "name": "Kalkulator Suku Bunga",
+      "title": "Kalkulator Suku Bunga - Cari Bunga Pinjaman Anda",
+      "summary": "Temukan bunga tahunan dari jumlah pinjaman, cicilan, dan jumlah bulan."
+    },
+    "simple-interest-calculator": {
+      "name": "Kalkulator Bunga Sederhana",
+      "title": "Kalkulator Bunga Sederhana - Tahun, Bulan, atau Hari",
+      "summary": "Hitung bunga sederhana dan total untuk tahun, bulan, atau hari."
+    },
+    "apr-calculator": {
+      "name": "Kalkulator APR",
+      "title": "Kalkulator APR - Biaya Tahunan Sebenarnya Pinjaman",
+      "summary": "Ubah bunga dan biaya pinjaman menjadi APR untuk membandingkan tawaran."
+    },
+    "irr-calculator": {
+      "name": "Kalkulator IRR",
+      "title": "Kalkulator IRR - Pengembalian Internal dan NPV",
+      "summary": "Cari IRR dan nilai sekarang bersih dari serangkaian arus kas."
+    },
+    "bond-calculator": {
+      "name": "Kalkulator Obligasi",
+      "title": "Kalkulator Obligasi - Harga, Imbal Hasil, dan Kupon",
+      "summary": "Hitung harga obligasi dari imbal hasil, atau sebaliknya."
+    },
+    "house-affordability-calculator": {
+      "name": "Kalkulator Kemampuan Beli Rumah",
+      "title": "Kalkulator Beli Rumah - Rumah Seharga Berapa?",
+      "summary": "Lihat harga rumah yang sanggup dibeli, termasuk pinjaman, pajak, asuransi."
+    },
+    "rent-calculator": {
+      "name": "Kalkulator Sewa",
+      "title": "Kalkulator Sewa - Berapa Sewa yang Sanggup?",
+      "summary": "Hitung sewa bulanan yang nyaman dari penghasilan dan utang."
+    },
+    "real-estate-calculator": {
+      "name": "Kalkulator Properti",
+      "title": "Kalkulator Properti - Arus Kas dan Cap Rate",
+      "summary": "Nilai properti sewa: arus kas, cap rate, dan imbal hasil."
+    },
+    "lease-calculator": {
+      "name": "Kalkulator Leasing",
+      "title": "Kalkulator Leasing - Cicilan Mobil atau Peralatan",
+      "summary": "Perkirakan cicilan dari harga, nilai akhir, bunga, dan tenor."
+    },
+    "credit-card-payoff-calculator": {
+      "name": "Kalkulator Pelunasan Kartu Kredit",
+      "title": "Kartu Kredit - Waktu dan Bunga Pelunasan",
+      "summary": "Lihat lama pelunasan atau cicilan agar selesai tepat waktu."
+    },
+    "debt-consolidation-calculator": {
+      "name": "Kalkulator Konsolidasi Utang",
+      "title": "Konsolidasi Utang - Satu Pinjaman Lebih Murah?",
+      "summary": "Bandingkan utang Anda dengan satu pinjaman baru beserta biayanya."
+    },
+    "depreciation-calculator": {
+      "name": "Kalkulator Penyusutan",
+      "title": "Kalkulator Penyusutan - Garis Lurus dan Saldo Menurun",
+      "summary": "Hitung penyusutan tahunan dan nilai buku dengan empat metode."
+    },
+    "budget-calculator": {
+      "name": "Kalkulator Anggaran",
+      "title": "Kalkulator Anggaran - Bulanan dan Aturan 50/30/20",
+      "summary": "Rencanakan uang bulanan dan bandingkan dengan patokan 50/30/20."
+    },
+    "cash-back-or-low-interest-calculator": {
+      "name": "Kalkulator Cashback atau Bunga Rendah",
+      "title": "Cashback atau Bunga Rendah? Kalkulator Perbandingan",
+      "summary": "Bandingkan potongan tunai dengan kredit berbunga rendah."
+    },
+    "annuity-payout-calculator": {
+      "name": "Kalkulator Pencairan Anuitas",
+      "title": "Kalkulator Anuitas - Penghasilan Bulanan dari Dana",
+      "summary": "Lihat berapa yang bisa dicairkan per bulan atau berapa lama bertahan."
+    },
+    "roth-ira-calculator": {
+      "name": "Kalkulator Roth IRA",
+      "title": "Kalkulator Roth IRA - Pertumbuhan Bebas Pajak",
+      "summary": "Perkirakan nilai Roth IRA dan bandingkan dengan rekening kena pajak."
+    },
+    "savings-calculator": {
+      "name": "Kalkulator Tabungan",
+      "title": "Kalkulator Tabungan - Lihat Tabungan Anda Tumbuh",
+      "summary": "Lihat tabungan tumbuh dengan setoran bulanan dan bunga."
+    },
+    "savings-goal-calculator": {
+      "name": "Kalkulator Target Tabungan",
+      "title": "Kalkulator Target Tabungan - Berapa per Bulan",
+      "summary": "Cari tahu berapa yang perlu ditabung tiap bulan untuk mencapai target."
+    },
+    "savings-withdrawal-calculator": {
+      "name": "Kalkulator Penarikan Tabungan",
+      "title": "Kalkulator Penarikan - Berapa Lama Uang Bertahan",
+      "summary": "Cari tahu berapa lama tabungan bertahan dengan penarikan tetap."
+    },
+    "how-long-to-save-calculator": {
+      "name": "Kalkulator Lama Menabung",
+      "title": "Berapa Lama Menabung - Waktu Mencapai Target",
+      "summary": "Lihat berapa bulan untuk mencapai target tabungan."
+    },
+    "future-value-calculator": {
+      "name": "Kalkulator Nilai Masa Depan",
+      "title": "Kalkulator Nilai Masa Depan - Uang dari Waktu ke Waktu",
+      "summary": "Hitung nilai uang dan setoran rutin di masa depan."
+    },
+    "investment-calculator": {
+      "name": "Kalkulator Investasi",
+      "title": "Kalkulator Investasi - Pertumbuhan dan Inflasi",
+      "summary": "Perkirakan pertumbuhan investasi dan nilainya setelah inflasi."
+    }
   }
- }
 }

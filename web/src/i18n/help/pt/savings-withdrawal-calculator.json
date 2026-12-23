@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os valores e a taxa anual.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Descubra quanto tempo sua reserva dura com um saque mensal fixo.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Sacar 1,000 por mês de 100,000 a 4% dura 10 anos e 2 meses.",
+    "Sacar 500 por mês faz durar 27 anos e 7 meses."
+  ],
+  "faq": [
+    {
+      "q": "O dinheiro pode durar para sempre?",
+      "a": "Sim, quando os juros do mês são ao menos iguais ao valor sacado."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

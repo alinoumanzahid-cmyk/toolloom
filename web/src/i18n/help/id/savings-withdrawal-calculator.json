@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah dan suku bunga tahunan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Cari tahu berapa lama tabungan bertahan dengan penarikan tetap.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Menarik 1,000 per bulan dari 100,000 dengan 4% bertahan 10 tahun 2 bulan.",
+    "Menarik 500 per bulan bertahan 27 tahun 7 bulan."
+  ],
+  "faq": [
+    {
+      "q": "Bisakah uang bertahan selamanya?",
+      "a": "Bisa, jika bunga bulanan minimal sebesar penarikan."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

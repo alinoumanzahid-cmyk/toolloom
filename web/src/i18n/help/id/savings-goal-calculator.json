@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah dan suku bunga tahunan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Cari tahu berapa yang perlu ditabung tiap bulan untuk mencapai target.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Untuk 20,000 dalam 5 tahun dari 2,000 dengan 4%, tabung 264.83 per bulan.",
+    "Jika 3 tahun, menjadi 464.77 per bulan."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana jika uang sudah cukup?",
+      "a": "Jika uang awal mencapai target sendiri, setoran bulanannya nol."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

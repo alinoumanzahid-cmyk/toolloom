@@ -1,0 +1,80 @@
+{
+  "tool": "savings-goal-calculator",
+  "cases": [
+    {
+      "name": "deposit [20000, 2000, 4, 5]",
+      "input": {
+        "fn": "deposit",
+        "args": [
+          20000,
+          2000,
+          4,
+          5
+        ]
+      },
+      "expected": {
+        "result": 264.83
+      }
+    },
+    {
+      "name": "deposit [20000, 2000, 4, 3]",
+      "input": {
+        "fn": "deposit",
+        "args": [
+          20000,
+          2000,
+          4,
+          3
+        ]
+      },
+      "expected": {
+        "result": 464.77
+      }
+    },
+    {
+      "name": "deposit [1200, 0, 0, 1]",
+      "input": {
+        "fn": "deposit",
+        "args": [
+          1200,
+          0,
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "result": 100
+      }
+    },
+    {
+      "name": "deposit [1000, 2000, 4, 5]",
+      "input": {
+        "fn": "deposit",
+        "args": [
+          1000,
+          2000,
+          4,
+          5
+        ]
+      },
+      "expected": {
+        "result": 0
+      }
+    },
+    {
+      "name": "deposit [2400, 1200, 0, 1]",
+      "input": {
+        "fn": "deposit",
+        "args": [
+          2400,
+          1200,
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "result": 100
+      }
+    }
+  ]
+}

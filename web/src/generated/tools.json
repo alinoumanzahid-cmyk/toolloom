@@ -2665,6 +2665,55 @@
     ]
   },
   {
+    "slug": "future-value-calculator",
+    "name": "Future Value Calculator",
+    "category": "calculators",
+    "title": "Future Value Calculator - Value of Money Over Time",
+    "description": "Work out what money today and regular deposits will be worth later. Free and private.",
+    "summary": "Work out what money today and regular deposits will be worth later.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your amounts and the yearly rate.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Work out what money today and regular deposits will be worth later.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "10,000 plus 100 a month at 5% is worth 31,998.32 after 10 years.",
+      "10,000 alone, added yearly at 5%, becomes 16,288.95."
+    ],
+    "faq": [
+      {
+        "q": "What does compounding frequency mean?",
+        "a": "It is how often interest is added. Your regular deposit is made at the same interval."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "savings-calculator",
+      "savings-goal-calculator",
+      "compound-interest-calculator",
+      "finance-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "gpa-calculator",
     "name": "GPA and Grade Calculator",
     "category": "calculators",
@@ -2940,6 +2989,55 @@
       "loan-emi-calculator",
       "rent-calculator",
       "real-estate-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "how-long-to-save-calculator",
+    "name": "How Long to Save Calculator",
+    "category": "calculators",
+    "title": "How Long to Save Calculator - Time to Reach a Goal",
+    "description": "See how many months it takes to reach your savings goal. Free and private.",
+    "summary": "See how many months it takes to reach your savings goal.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your amounts and the yearly rate.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "See how many months it takes to reach your savings goal.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "From 1,000, saving 300 a month at 4% reaches 10,000 in 2 years 5 months.",
+      "Saving 500 a month reaches it in 1 year 6 months."
+    ],
+    "faq": [
+      {
+        "q": "What if the goal is very far?",
+        "a": "If it would take more than 100 years, the calculator says so."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "savings-calculator",
+      "savings-goal-calculator",
+      "compound-interest-calculator",
+      "finance-calculator"
     ],
     "platforms": [
       "web",
@@ -3531,6 +3629,55 @@
       "loan-emi-calculator",
       "finance-calculator",
       "simple-interest-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "investment-calculator",
+    "name": "Investment Calculator",
+    "category": "calculators",
+    "title": "Investment Calculator - Growth and Value After Inflation",
+    "description": "Estimate investment growth and what it is worth after inflation. Free and private.",
+    "summary": "Estimate investment growth and what it is worth after inflation.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your amounts and the yearly rate.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Estimate investment growth and what it is worth after inflation.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "10,000 plus 500 a month at 7% grows to 300,850.72 in 20 years.",
+      "At 3% inflation that equals 166,573.75 in today’s money."
+    ],
+    "faq": [
+      {
+        "q": "Are these returns guaranteed?",
+        "a": "No. Investments can fall as well as rise. The return you enter is only an assumption."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "savings-calculator",
+      "savings-goal-calculator",
+      "compound-interest-calculator",
+      "finance-calculator"
     ],
     "platforms": [
       "web",
@@ -7110,6 +7257,153 @@
       "vat-calculator",
       "gst-calculator",
       "discount-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "savings-calculator",
+    "name": "Savings Calculator",
+    "category": "calculators",
+    "title": "Savings Calculator - See How Your Savings Grow",
+    "description": "See how your savings grow with monthly deposits and interest. Free and private.",
+    "summary": "See how your savings grow with monthly deposits and interest.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your amounts and the yearly rate.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "See how your savings grow with monthly deposits and interest.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "Saving 200 a month from 5,000 at 4% gives 36,904.12 after 10 years.",
+      "Of that, 29,000.00 is your own money and the rest is interest."
+    ],
+    "faq": [
+      {
+        "q": "When is interest added?",
+        "a": "Interest is added monthly and deposits are made at the end of each month."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "savings-goal-calculator",
+      "savings-withdrawal-calculator",
+      "compound-interest-calculator",
+      "finance-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "savings-goal-calculator",
+    "name": "Savings Goals Calculator",
+    "category": "calculators",
+    "title": "Savings Goal Calculator - How Much to Save a Month",
+    "description": "Find how much to save each month to reach a goal on time. Free and private.",
+    "summary": "Find how much to save each month to reach a goal on time.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your amounts and the yearly rate.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Find how much to save each month to reach a goal on time.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "To reach 20,000 in 5 years from 2,000 at 4%, save 264.83 a month.",
+      "Cutting the time to 3 years raises it to 464.77 a month."
+    ],
+    "faq": [
+      {
+        "q": "What if I already have enough?",
+        "a": "If your starting money grows past the goal by itself, the monthly amount is zero."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "savings-calculator",
+      "savings-withdrawal-calculator",
+      "compound-interest-calculator",
+      "finance-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "savings-withdrawal-calculator",
+    "name": "Savings Withdrawal Calculator",
+    "category": "calculators",
+    "title": "Savings Withdrawal Calculator - How Long Money Lasts",
+    "description": "Find how long your savings last with a fixed monthly withdrawal. Free and private.",
+    "summary": "Find how long your savings last with a fixed monthly withdrawal.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your amounts and the yearly rate.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Find how long your savings last with a fixed monthly withdrawal.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "Taking 1,000 a month from 100,000 at 4% lasts 10 years 2 months.",
+      "Taking 500 a month instead makes it last 27 years 7 months."
+    ],
+    "faq": [
+      {
+        "q": "Can the money last forever?",
+        "a": "Yes, when the monthly interest is at least as large as what you take out."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "savings-calculator",
+      "savings-goal-calculator",
+      "compound-interest-calculator",
+      "finance-calculator"
     ],
     "platforms": [
       "web",

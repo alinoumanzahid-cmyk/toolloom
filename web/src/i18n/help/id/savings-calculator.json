@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah dan suku bunga tahunan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Lihat tabungan tumbuh dengan setoran bulanan dan bunga.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Menabung 200 per bulan dari 5,000 dengan bunga 4% menjadi 36,904.12 dalam 10 tahun.",
+    "Dari jumlah itu 29,000.00 uang Anda, sisanya bunga."
+  ],
+  "faq": [
+    {
+      "q": "Kapan bunga ditambahkan?",
+      "a": "Setiap bulan, dengan setoran di akhir bulan."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

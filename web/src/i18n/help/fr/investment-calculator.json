@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez les montants et le taux annuel.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Estimez la croissance d’un placement et sa valeur après inflation.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "10,000 plus 500 par mois à 7 % donnent 300,850.72 en 20 ans.",
+    "Avec 3 % d’inflation, cela vaut 166,573.75 d’aujourd’hui."
+  ],
+  "faq": [
+    {
+      "q": "Les rendements sont-ils garantis ?",
+      "a": "Non. Un placement peut baisser. Le taux saisi n’est qu’une hypothèse."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

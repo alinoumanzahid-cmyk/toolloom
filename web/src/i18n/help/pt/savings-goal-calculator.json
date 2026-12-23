@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os valores e a taxa anual.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Descubra quanto poupar por mês para atingir a meta no prazo.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Para chegar a 20,000 em 5 anos a partir de 2,000 a 4%, poupe 264.83 por mês.",
+    "Reduzir o prazo para 3 anos sobe para 464.77 por mês."
+  ],
+  "faq": [
+    {
+      "q": "E se eu já tiver o suficiente?",
+      "a": "Se o valor inicial alcançar a meta sozinho, o valor mensal é zero."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

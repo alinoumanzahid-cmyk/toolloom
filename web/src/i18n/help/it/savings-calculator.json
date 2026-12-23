@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci gli importi e il tasso annuo.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Guarda i risparmi crescere con versamenti mensili e interessi.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Con 200 al mese partendo da 5,000 al 4% hai 36,904.12 dopo 10 anni.",
+    "Di questi, 29,000.00 sono tuoi e il resto sono interessi."
+  ],
+  "faq": [
+    {
+      "q": "Quando vengono aggiunti gli interessi?",
+      "a": "Ogni mese, con versamenti a fine mese."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

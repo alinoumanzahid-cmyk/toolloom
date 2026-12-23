@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib die Beträge und den Jahreszins ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Schätze das Wachstum einer Anlage und ihren Wert nach Inflation.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "10,000 plus 500 pro Monat bei 7 % wachsen in 20 Jahren auf 300,850.72.",
+    "Bei 3 % Inflation entspricht das heute 166,573.75."
+  ],
+  "faq": [
+    {
+      "q": "Sind die Renditen garantiert?",
+      "a": "Nein. Anlagen können auch fallen. Der Zinssatz ist nur eine Annahme."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

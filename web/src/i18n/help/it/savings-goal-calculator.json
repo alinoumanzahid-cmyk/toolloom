@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci gli importi e il tasso annuo.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Scopri quanto risparmiare al mese per raggiungere l’obiettivo.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Per 20,000 in 5 anni partendo da 2,000 al 4%, risparmia 264.83 al mese.",
+    "Riducendo a 3 anni servono 464.77 al mese."
+  ],
+  "faq": [
+    {
+      "q": "E se ho già abbastanza?",
+      "a": "Se la somma iniziale basta da sola, il versamento è zero."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

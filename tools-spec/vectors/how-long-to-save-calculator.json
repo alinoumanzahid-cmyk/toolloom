@@ -1,0 +1,80 @@
+{
+  "tool": "how-long-to-save-calculator",
+  "cases": [
+    {
+      "name": "until [10000, 1000, 300, 4]",
+      "input": {
+        "fn": "until",
+        "args": [
+          10000,
+          1000,
+          300,
+          4
+        ]
+      },
+      "expected": {
+        "result": 29
+      }
+    },
+    {
+      "name": "until [10000, 1000, 500, 4]",
+      "input": {
+        "fn": "until",
+        "args": [
+          10000,
+          1000,
+          500,
+          4
+        ]
+      },
+      "expected": {
+        "result": 18
+      }
+    },
+    {
+      "name": "until [1200, 0, 100, 0]",
+      "input": {
+        "fn": "until",
+        "args": [
+          1200,
+          0,
+          100,
+          0
+        ]
+      },
+      "expected": {
+        "result": 12
+      }
+    },
+    {
+      "name": "until [500, 1000, 0, 0]",
+      "input": {
+        "fn": "until",
+        "args": [
+          500,
+          1000,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "result": 0
+      }
+    },
+    {
+      "name": "until [1000, 0, 300, 0]",
+      "input": {
+        "fn": "until",
+        "args": [
+          1000,
+          0,
+          300,
+          0
+        ]
+      },
+      "expected": {
+        "result": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez les montants et le taux annuel.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Trouvez la durée de votre épargne avec un retrait mensuel fixe.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Retirer 1,000 par mois sur 100,000 à 4 % dure 10 ans et 2 mois.",
+    "Retirer 500 par mois fait durer 27 ans et 7 mois."
+  ],
+  "faq": [
+    {
+      "q": "L’argent peut-il durer toujours ?",
+      "a": "Oui, si les intérêts du mois couvrent au moins le retrait."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

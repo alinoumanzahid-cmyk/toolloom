@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez les montants et le taux annuel.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Trouvez la somme à épargner chaque mois pour atteindre votre objectif.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Pour 20,000 en 5 ans à partir de 2,000 à 4 %, épargnez 264.83 par mois.",
+    "Réduire la durée à 3 ans porte la somme à 464.77 par mois."
+  ],
+  "faq": [
+    {
+      "q": "Et si j’ai déjà assez ?",
+      "a": "Si la somme de départ atteint seule l’objectif, le versement est nul."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

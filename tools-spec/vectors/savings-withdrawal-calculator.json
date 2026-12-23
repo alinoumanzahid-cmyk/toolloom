@@ -1,0 +1,75 @@
+{
+  "tool": "savings-withdrawal-calculator",
+  "cases": [
+    {
+      "name": "lasts [100000, 1000, 4]",
+      "input": {
+        "fn": "lasts",
+        "args": [
+          100000,
+          1000,
+          4
+        ]
+      },
+      "expected": {
+        "result": 122
+      }
+    },
+    {
+      "name": "lasts [100000, 500, 4]",
+      "input": {
+        "fn": "lasts",
+        "args": [
+          100000,
+          500,
+          4
+        ]
+      },
+      "expected": {
+        "result": 331
+      }
+    },
+    {
+      "name": "lasts [1200, 100, 0]",
+      "input": {
+        "fn": "lasts",
+        "args": [
+          1200,
+          100,
+          0
+        ]
+      },
+      "expected": {
+        "result": 12
+      }
+    },
+    {
+      "name": "lasts [1000, 300, 0]",
+      "input": {
+        "fn": "lasts",
+        "args": [
+          1000,
+          300,
+          0
+        ]
+      },
+      "expected": {
+        "result": 4
+      }
+    },
+    {
+      "name": "lasts [500, 500, 0]",
+      "input": {
+        "fn": "lasts",
+        "args": [
+          500,
+          500,
+          0
+        ]
+      },
+      "expected": {
+        "result": 1
+      }
+    }
+  ]
+}

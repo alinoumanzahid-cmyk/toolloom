@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan jumlah dan suku bunga tahunan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Hitung nilai uang dan setoran rutin di masa depan.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "10,000 plus 100 per bulan dengan 5% bernilai 31,998.32 setelah 10 tahun.",
+    "10,000 saja, bunga tahunan 5%, menjadi 16,288.95."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu frekuensi bunga majemuk?",
+      "a": "Seberapa sering bunga ditambahkan. Setoran mengikuti jeda yang sama."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "tool": "investment-calculator",
+  "cases": [
+    {
+      "name": "future [10000, 500, 7, 20]",
+      "input": {
+        "fn": "future",
+        "args": [
+          10000,
+          500,
+          7,
+          20
+        ]
+      },
+      "expected": {
+        "result": 300850.72
+      }
+    },
+    {
+      "name": "today [300850.72, 3, 20]",
+      "input": {
+        "fn": "today",
+        "args": [
+          300850.72,
+          3,
+          20
+        ]
+      },
+      "expected": {
+        "result": 166573.75
+      }
+    },
+    {
+      "name": "today [1000, 0, 10]",
+      "input": {
+        "fn": "today",
+        "args": [
+          1000,
+          0,
+          10
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    },
+    {
+      "name": "today [1100, 10, 1]",
+      "input": {
+        "fn": "today",
+        "args": [
+          1100,
+          10,
+          1
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    },
+    {
+      "name": "future [0, 500, 0, 10]",
+      "input": {
+        "fn": "future",
+        "args": [
+          0,
+          500,
+          0,
+          10
+        ]
+      },
+      "expected": {
+        "result": 60000
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutarları ve yıllık oranı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Birikim hedefinize kaç ayda ulaşacağınızı görün.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "1,000 ile başlayıp ayda 300, %4 ile 10,000 tutarına 2 yıl 5 ayda ulaşılır.",
+    "Ayda 500 ile 1 yıl 6 ayda ulaşılır."
+  ],
+  "faq": [
+    {
+      "q": "Hedef çok uzaksa?",
+      "a": "100 yıldan uzun sürecekse hesaplayıcı bunu belirtir."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

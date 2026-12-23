@@ -1,796 +1,826 @@
 {
- "privacy": [
-  "Bu araç, kısa bağlantının çalışabilmesi için kısalttığınız bağlantıyı sunucumuzda saklar. Sizinle ilgili başka hiçbir şey saklanmaz. Gizlilik politikasına bakın.",
-  "🔒 Her şey tarayıcınızda hesaplanır. Hiçbir şey yüklenmez.",
-  "🔒 Her şey tarayıcınızda hesaplanır. Hiçbir şey yüklenmez. Sonuçlar tahminidir, finansal tavsiye değildir.",
-  "🔒 Her şey tarayıcınızda hesaplanır. Hiçbir şey yüklenmez. Vergi tutarları, girdiğiniz oranlara dayanan tahminlerdir.",
-  "🔒 Her şey tarayıcınızda oluşturulur. Hiçbir yere gönderilmez.",
-  "🔒 Her şey tarayıcınızda oluşturulur. Hiçbir şey yüklenmez.",
-  "🔒 Her şey tarayıcınızda çalışır. Hiçbir şey yüklenmez.",
-  "🔒 Karma işlemi tarayıcınızda yapılır. Metinleriniz ve dosyalarınız asla yüklenmez.",
-  "🔒 Parolalar tarayıcınızda oluşturulur, asla gönderilmez veya saklanmaz.",
-  "🔒 PDF cihazınızda oluşturulur. Görselleriniz asla yüklenmez.",
-  "🔒 PDF dosyalarınız cihazınızda işlenir. Asla yüklenmezler.",
-  "🔒 PDF'iniz cihazınızda işlenir. Asla yüklenmez.",
-  "🔒 SVG'niz cihazınızda çizilir. Hiçbir şey yüklenmez.",
-  "🔒 Tutarlarınız tarayıcınızda kalır. ExchangeRate-API'den yalnızca günlük kur tablosu indirilir.",
-  "🔒 Kodunuz tarayıcınızda kalır. Hiçbir şey yüklenmez.",
-  "🔒 Verileriniz tarayıcınızda dönüştürülür. Hiçbir şey yüklenmez.",
-  "🔒 Dosyalarınız cihazınızda kalır. Hiçbir şey yüklenmez.",
-  "🔒 Görseliniz cihazınızda kırpılır. Asla yüklenmez.",
-  "🔒 Görselleriniz cihazınızda kalır. Hiçbir şey yüklenmez.",
-  "🔒 Listeniz tarayıcınızda kalır. Hiçbir şey yüklenmez.",
-  "🔒 Sayılarınız tarayıcınızda kalır. Hiçbir şey yüklenmez.",
-  "🔒 Parolanız tarayıcınızda kontrol edilir. Asla gönderilmez veya kaydedilmez.",
-  "🔒 Fotoğraflarınız cihazınızda kalır. Hiçbir şey yüklenmez.",
-  "🔒 Resminiz cihazınızda okunur. Asla yüklenmez.",
-  "🔒 Metniniz tarayıcınızda dönüştürülür. Hiçbir şey yüklenmez.",
-  "🔒 Metniniz tarayıcınızda QR koda dönüştürülür. Hiçbir şey yüklenmez veya saklanmaz.",
-  "🔒 Metniniz tarayıcınızda kalır. Hiçbir şey yüklenmez.",
-  "🔒 Jetonunuz tarayıcınızda çözülür. Hiçbir şey yüklenmez.",
-  "🔒 Videonuz cihazınızda kalır. Hiçbir şey yüklenmez.",
-  "🔒 Videonuz cihazınızda kalır. Hiçbir şey yüklenmez. İlk kullanımda yaklaşık 30 MB dönüştürücü kodu indirilir ve tarayıcınız bunu saklar."
- ],
- "tools": {
-  "3gp-to-mp4": {
-   "name": "3GP MP4 Dönüştürücü",
-   "title": "3GP MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir 3GP videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
-  },
-  "add-page-numbers-to-pdf": {
-   "name": "PDF'e Sayfa Numarası Ekle",
-   "title": "PDF'e Sayfa Numarası Ekle - Ücretsiz ve Gizli",
-   "summary": "PDF'in sayfalarını tarayıcınızda numaralandırın. Stili ve konumu seçin, istediğiniz sayfadan başlayın ve sonucu indirin."
-  },
-  "age-calculator": {
-   "name": "Yaş Hesaplama",
-   "title": "Yaş Hesaplama - Tam Yaşınızı Yıl ve Gün Olarak Bulun",
-   "summary": "Doğum tarihinizi girerek tam yaşınızı, kaç gündür yaşadığınızı ve bir sonraki doğum gününüzün ne zaman olduğunu görün."
-  },
-  "amazon-fba-calculator": {
-   "name": "Amazon FBA Hesaplayıcı",
-   "title": "Amazon FBA Hesaplayıcı - Kâr ve Başa Baş Fiyatı",
-   "summary": "Fiyatınızı, ürün maliyetinizi ve Amazon ücretlerini girerek birim başına kârı, marjı, ROI'yi ve başa baş noktasındaki en düşük fiyatı görün."
-  },
-  "average-calculator": {
-   "name": "Ortalama Hesaplama",
-   "title": "Ortalama Hesaplama - Ortalama, Medyan, Mod ve Aralık",
-   "summary": "Bir sayı listesi yapıştırın; ortalama, medyan, mod, aralık, toplam, varyans ve standart sapmayı alın."
-  },
-  "avi-to-mp4": {
-   "name": "AVI MP4 Dönüştürücü",
-   "title": "AVI MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir AVI videosu seçin ve MP4 dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
-  },
-  "avif-to-jpg": {
-   "name": "AVIF JPG Dönüştürücü",
-   "title": "AVIF JPG Dönüştürücü - Ücretsiz, Cihazınızda",
-   "summary": "AVIF görsellerini her yerde açılan JPG veya PNG dosyalarına dönüştürün, hiçbir yere yüklemeden."
-  },
-  "barcode-generator": {
-   "name": "Barkod Oluşturucu",
-   "title": "Barkod Oluşturucu - Code 128, EAN-13, UPC-A, Code 39",
-   "summary": "Bir sayı veya metin yazın, barkod türünü seçin ve barkodu PNG veya SVG görseli olarak indirin."
-  },
-  "base64-encoder-decoder": {
-   "name": "Base64 Kodlayıcı / Çözücü",
-   "title": "Base64 Kodlama ve Çözme - Online Metin Dönüştürücü",
-   "summary": "Metni Base64'e veya Base64'ü tekrar metne çevirin. Aksanlı harfleri, Latin olmayan harfleri ve emojileri destekler."
-  },
-  "bmi-calculator": {
-   "name": "Vücut Kitle İndeksi Hesaplama",
-   "title": "VKİ Hesaplama - Vücut Kitle İndeksi (kg veya lb)",
-   "summary": "Kilonuzu ve boyunuzu girerek VKİ değerinizi, yetişkin VKİ kategorinizi ve boyunuz için normal sayılan kilo aralığını görün."
-  },
-  "break-even-calculator": {
-   "name": "Başa Baş Noktası Hesaplama",
-   "title": "Başa Baş Noktası Hesaplama - Maliyeti Karşılayan Satış",
-   "summary": "Sabit giderlerinizi, fiyatınızı ve birim başına değişken maliyeti girerek maliyeti karşılayan ve kâr hedefine ulaşan birim sayısını görün."
-  },
-  "cagr-calculator": {
-   "name": "CAGR Hesaplama",
-   "title": "CAGR Hesaplama - Bileşik Yıllık Büyüme Oranı",
-   "summary": "Bir yatırımı başlangıç değerinden bitiş değerine taşıyan sabit yıllık büyüme oranını bulun."
-  },
-  "calorie-calculator": {
-   "name": "Kalori Hesaplama",
-   "title": "Kalori Hesaplama - Kilo Vermek veya Almak İçin Günlük Kalori",
-   "summary": "Yaşınıza, cinsiyetinize, boyunuza, kilonuza ve aktivite düzeyinize göre günlük kalori ihtiyacınızı, kilo verme veya alma hedefleriyle birlikte bulun."
-  },
-  "case-converter": {
-   "name": "Büyük Küçük Harf Dönüştürücü",
-   "title": "Büyük Küçük Harf Dönüştürücü - BÜYÜK, küçük, camelCase",
-   "summary": "Metninizi yapıştırın ve büyük harf, küçük harf, başlık biçimi, cümle biçimi ve camelCase gibi yazılımcı stilleri arasında geçiş yapın."
-  },
-  "character-counter": {
-   "name": "Karakter Sayacı",
-   "title": "Karakter Sayacı - Karakterleri Sayın, Sınırları Kontrol Edin",
-   "summary": "Metninizdeki karakterleri sayın ve bir gönderi, kısa mesaj veya arama sonucu açıklaması gibi yaygın sınırlara kaç karakter kaldığını görün."
-  },
-  "color-converter": {
-   "name": "Renk Dönüştürücü",
-   "title": "Renk Dönüştürücü - HEX, RGB, HSL ve CMYK",
-   "summary": "Bir renk yazın veya seçin; HEX, RGB, HSL ve CMYK değerlerini aynı anda, kopyalamaya hazır olarak alın."
-  },
-  "color-picker": {
-   "name": "Renk Seçici",
-   "title": "Görselden Renk Seçici - HEX, RGB ve HSL Kodları",
-   "summary": "Bir görsel ekleyin, üzerinde herhangi bir yere tıklayarak tam rengi HEX, RGB ve HSL olarak alın ve resimdeki ana renkleri görün."
-  },
-  "compound-interest-calculator": {
-   "name": "Bileşik Faiz Hesaplama",
-   "title": "Bileşik Faiz Hesaplama - Aylık Katkılarla",
-   "summary": "Başlangıç tutarını, faiz oranını ve yıl sayısını, isterseniz aylık para yatırmayı da girerek son bakiyenizi ve bunun ne kadarının faiz olduğunu görün."
-  },
-  "countdown-calculator": {
-   "name": "Geri Sayım",
-   "title": "Tarihe Geri Sayım - Kalan Gün, Saat ve Dakika",
-   "summary": "Bir tarih ve saat seçerek gün, saat, dakika ve saniye cinsinden canlı geri sayımı görün. Zaman geçtikten sonra üzerinden ne kadar geçtiğini gösterir."
-  },
-  "css-minifier": {
-   "name": "CSS Küçültücü",
-   "title": "CSS Küçültücü - CSS'i Online Sıkıştırın ve Küçültün",
-   "summary": "Yorumları, satır sonlarını ve fazla boşlukları kaldırmak için CSS yapıştırın; dosya küçülür ve daha hızlı yüklenir."
-  },
-  "csv-to-json": {
-   "name": "CSV JSON Dönüştürücü",
-   "title": "CSV JSON Dönüştürücü - Ücretsiz ve Gizli",
-   "summary": "Bir CSV veya herhangi bir elektronik tablo dışa aktarımını yapıştırın ve düzenli JSON alın. Dönüştürme cihazınızda yapılır."
-  },
-  "currency-converter": {
-   "name": "Döviz Çevirici",
-   "title": "Döviz Çevirici - 160'tan Fazla Para Birimi İçin Canlı Kur",
-   "summary": "Bir tutar girin, iki para birimi seçin ve en güncel günlük döviz kurunu kullanarak çevrilen tutarı görün."
-  },
-  "date-difference-calculator": {
-   "name": "Tarih Farkı Hesaplama",
-   "title": "Tarih Farkı Hesaplama - İki Tarih Arasındaki Gün Sayısı",
-   "summary": "İki tarih seçerek aralarındaki süreyi yıl, ay ve gün olarak, toplam gün ve hafta sayısını ve kaçının hafta içi olduğunu görün."
-  },
-  "dice-roller": {
-   "name": "Zar Atma ve Yazı Tura",
-   "title": "Zar Atma ve Yazı Tura - d20, 2d6 ve Daha Fazlası",
-   "summary": "Standart gösterimle zar atın veya yazı tura atın. Her sonuç gerçekten rastgeledir ve toplamla birlikte gösterilir."
-  },
-  "discount-calculator": {
-   "name": "İndirim Hesaplama",
-   "title": "İndirim Hesaplama - İndirimli Fiyat ve Tasarruf",
-   "summary": "Bir ürünün indirimden sonraki fiyatını, ikinci bir indirim ve satış vergisi dahil görün ya da iki fiyattan indirim oranını hesaplayın."
-  },
-  "due-date-calculator": {
-   "name": "Doğum Tarihi Hesaplama",
-   "title": "Doğum Tarihi Hesaplama - Hamilelik Tarihi ve Haftalar",
-   "summary": "Son adet tarihinize göre tahmini doğum tarihinizi, kaçıncı haftada olduğunuzu, hangi trimesterde bulunduğunuzu ve kaç gün kaldığını görün."
-  },
-  "ebay-fee-calculator": {
-   "name": "eBay Ücret Hesaplama",
-   "title": "eBay Ücret Hesaplama - Satış Komisyonu ve Kâr",
-   "summary": "Fiyatınızı, kargo ve maliyetlerinizi girerek eBay ücretlerini ve kârınızı görün. Oranlar kategorinize göre düzenlenebilir."
-  },
-  "email-signature-generator": {
-   "name": "E-posta İmzası Oluşturucu",
-   "title": "E-posta İmzası Oluşturucu - Ücretsiz HTML İmza",
-   "summary": "Bilgilerinizi doldurun, önizlemeyi kontrol edin ve profesyonel bir e-posta imzasını kopyalayın."
-  },
-  "etsy-fee-calculator": {
-   "name": "Etsy Ücret Hesaplama",
-   "title": "Etsy Ücret Hesaplama - Satış Başına Kârınızı Bulun",
-   "summary": "Fiyatınızı, kargo ve maliyetlerinizi girerek tüm Etsy ücretlerini ve elinizde kalanı görün. Tüm oranlar düzenlenebilir."
-  },
-  "fancy-text-generator": {
-   "name": "Süslü Yazı Oluşturucu",
-   "title": "Süslü Yazı Oluşturucu - Kopyala Yapıştır Havalı Fontlar",
-   "summary": "Bir kez yazın ve metninizi 19 stilde görün; her birinde Kopyala düğmesi var."
-  },
-  "find-and-replace": {
-   "name": "Bul ve Değiştir",
-   "title": "Metinde Bul ve Değiştir - Ücretsiz Online Araç",
-   "summary": "Metninizi yapıştırın, neyi bulacağınızı ve yerine neyi koyacağınızı yazın; sonucu ve değiştirme sayısını hemen görün."
-  },
-  "flv-to-mp4": {
-   "name": "FLV MP4 Dönüştürücü",
-   "title": "FLV MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir FLV videosu seçin ve MP4 dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
-  },
-  "fraction-calculator": {
-   "name": "Kesir Hesaplama",
-   "title": "Kesir Hesaplama - Toplama, Çıkarma, Çarpma, Bölme",
-   "summary": "Kesirler, tam sayılı kesirler, tam sayılar ve ondalık sayılarla işlem yapın ve sonucu sadeleştirilmiş olarak alın."
-  },
-  "fuel-cost-calculator": {
-   "name": "Yakıt Maliyeti Hesaplama",
-   "title": "Yakıt Maliyeti Hesaplama - Yolculuk Maliyeti, L/100 km",
-   "summary": "Yolculuk mesafesini, yakıt tüketiminizi ve yakıt fiyatını girerek ne kadar yakıt gerektiğini ve yolculuğun maliyetini görün."
-  },
-  "gpa-calculator": {
-   "name": "GPA ve Not Ortalaması Hesaplama",
-   "title": "GPA Hesaplama ve Final Notu Hesaplama",
-   "summary": "Notlarınız ve kredilerinizden GPA'nizi hesaplayın, genel GPA'nize yeni bir dönem ekleyin ve istediğiniz nota ulaşmak için finalde ne almanız gerektiğini görün."
-  },
-  "gst-calculator": {
-   "name": "GST Hesaplama",
-   "title": "GST Hesaplama - GST Ekle veya Çıkar, CGST ve SGST",
-   "summary": "Net fiyata GST ekleyin veya brüt fiyattan çıkarın; isterseniz vergiyi CGST ve SGST olarak bölün."
-  },
-  "hash-generator": {
-   "name": "Karma (Hash) Oluşturucu",
-   "title": "Hash Oluşturucu - SHA-256, SHA-1, SHA-512 Online",
-   "summary": "Metnin veya herhangi bir dosyanın SHA-1, SHA-256, SHA-384 ve SHA-512 karmalarını oluşturun, indirdiğiniz dosyayı size verilen sağlama toplamıyla karşılaştırın."
-  },
-  "heic-to-jpg": {
-   "name": "HEIC JPG Dönüştürücü",
-   "title": "HEIC JPG Dönüştürücü - iPhone Fotoğrafları, Yükleme Yok",
-   "summary": "iPhone'unuzdan HEIC fotoğrafları ekleyin ve her cihazda açılan JPG dosyaları alın. Hiçbir şey yüklenmez."
-  },
-  "html-formatter": {
-   "name": "HTML Biçimlendirici",
-   "title": "HTML Biçimlendirici - HTML'i Online Düzenleyin ve Girintileyin",
-   "summary": "HTML yapıştırın ve her etiketin ayrı satırda, girintilerin tutarlı olduğu hâlini geri alın."
-  },
-  "image-compressor": {
-   "name": "Görsel Sıkıştırıcı",
-   "title": "Görsel Sıkıştırıcı - JPG, PNG ve WebP Boyutunu Küçültün",
-   "summary": "Fotoğrafları ve grafikleri hiçbir yere yüklemeden küçültün. Her şey tarayıcınızın içinde çalışır."
-  },
-  "image-converter": {
-   "name": "Görsel Dönüştürücü",
-   "title": "Görsel Dönüştürücü - JPG, PNG ve WebP Dönüştürme",
-   "summary": "Bir görseli saniyeler içinde bir biçimden diğerine çevirin. Dönüştürme tarayıcınızda gizlice çalışır."
-  },
-  "image-cropper": {
-   "name": "Görsel Kırpma",
-   "title": "Görsel Kırpma - Fotoğrafları İstediğiniz Boyut ve Oranda Kırpın",
-   "summary": "Bir fotoğraf seçin, en boy oranını belirleyin, kırpma kutusunu taşıyıp yakınlaştırın ve kırpılmış görseli indirin."
-  },
-  "image-resizer": {
-   "name": "Görsel Boyutlandırma",
-   "title": "Görsel Boyutlandırma - Genişlik ve Yüksekliği Değiştirin",
-   "summary": "Tam bir boyut belirleyin, yüzdeyle ölçekleyin veya hazır bir ayar seçin. Boyutlandırma tarayıcınızda gizlice yapılır."
-  },
-  "image-rotator": {
-   "name": "Görsel Döndürme",
-   "title": "Resmi Online Döndür - Fotoğrafları Çevirin ve Yansıtın",
-   "summary": "Fotoğrafları doğru yöne çevirin veya yansıtın. Sola ya da sağa döndürün, ters çevirin ve aynı biçimde indirin."
-  },
-  "image-to-base64": {
-   "name": "Görselden Base64'e",
-   "title": "Görselden Base64'e Dönüştürücü - Data URI Oluşturucu",
-   "summary": "Bir görsel ekleyin ve Base64 metni, data URI, HTML img etiketi veya CSS arka planı olarak kopyalayın."
-  },
-  "image-to-pdf": {
-   "name": "Görselden PDF'e",
-   "title": "Görselden PDF'e - JPG ve PNG'yi Tek PDF'te Birleştirin",
-   "summary": "JPG, PNG veya WebP görselleri ekleyin, sıraya koyun, sayfa boyutunu seçin ve tek bir PDF indirin."
-  },
-  "image-to-text": {
-   "name": "Görselden Metne",
-   "title": "Görselden Metne - Cihazınızda Çalışan Ücretsiz OCR",
-   "summary": "Metin içeren bir resmi, kopyalayıp düzenleyebileceğiniz metne çevirin; 14 dil desteklenir. Okuma cihazınızda yapılır ve hiçbir şey yüklenmez."
-  },
-  "invoice-generator": {
-   "name": "Fatura Oluşturucu",
-   "title": "Fatura Oluşturucu - Ücretsiz PDF Fatura, Üyelik Yok",
-   "summary": "Kimin kime fatura kestiğini yazın, kalemlerinizi ekleyin ve toplamları hesaplanmış bir PDF fatura indirin."
-  },
-  "javascript-minifier": {
-   "name": "JavaScript Küçültücü",
-   "title": "JavaScript Küçültücü - JS'i Online Sıkıştırın ve Küçültün",
-   "summary": "JavaScript yapıştırarak daha küçük ve daha hızlı yüklenen bir dosya elde edin. Yorumlar ve boşluklar kalkar, yerel adlar kısalır; kodun yaptığı iş değişmez."
-  },
-  "jpg-to-pdf": {
-   "name": "JPG PDF Dönüştürücü",
-   "title": "JPG PDF Dönüştürücü - Fotoğraflardan PDF, Yükleme Yok",
-   "summary": "JPG fotoğrafları ekleyin, sıraya koyun ve tek bir PDF olarak indirin. Hiçbir şey yüklenmez."
-  },
-  "jpg-to-png": {
-   "name": "JPG PNG Dönüştürücü",
-   "title": "JPG PNG Dönüştürücü - Ücretsiz, Gizli, Yükleme Yok",
-   "summary": "JPG fotoğrafları ekleyin ve PNG dosyaları alın. Hiçbir şey yüklenmez, bu yüzden kişisel resimler için güvenlidir."
-  },
-  "json-formatter": {
-   "name": "JSON Biçimlendirici",
-   "title": "JSON Biçimlendirici - JSON'u Düzenleyin ve Küçültün",
-   "summary": "JSON yapıştırarak girintilerle okunaklı hâle getirin, tek satıra sıkıştırın veya anahtarlarını sıralayın. Hatalarda satır ve sütun gösterilir."
-  },
-  "json-to-csv": {
-   "name": "JSON CSV Dönüştürücü",
-   "title": "JSON CSV Dönüştürücü - Ücretsiz ve Gizli",
-   "summary": "Nesnelerden oluşan bir JSON dizisini, doğrudan tarayıcınızda bir elektronik tabloda açabileceğiniz CSV'ye çevirin."
-  },
-  "json-validator": {
-   "name": "JSON Doğrulayıcı",
-   "title": "JSON Doğrulayıcı - JSON'u Online Kontrol Edin, Hataları Bulun",
-   "summary": "JSON yapıştırın; geçerli olup olmadığını hemen öğrenin, değilse ilk hatanın nerede olduğunu görün."
-  },
-  "jwt-decoder": {
-   "name": "JWT Çözücü",
-   "title": "JWT Çözücü - JSON Web Token'ı Online Okuyun",
-   "summary": "Bir JWT'yi çözerek başlığını, taleplerini ve geçerlilik süresini görün. Jetonunuz tarayıcınızda kalır."
-  },
-  "loan-emi-calculator": {
-   "name": "Kredi EMI Hesaplama",
-   "title": "Kredi EMI Hesaplama - Aylık Taksit ve Faiz",
-   "summary": "Kredi tutarını, faiz oranını ve vadeyi girerek aylık taksiti, toplam faizi ve taksit taksit ödeme planını görün."
-  },
-  "lorem-ipsum-generator": {
-   "name": "Lorem Ipsum Oluşturucu",
-   "title": "Lorem Ipsum Oluşturucu - Tasarımlar İçin Örnek Metin",
-   "summary": "Tasarımlar ve taslaklar için örnek metin oluşturun: paragraf, cümle veya kelime seçin ve sonucu kopyalayın."
-  },
-  "markup-calculator": {
-   "name": "Kâr Payı (Markup) Hesaplama",
-   "title": "Markup Hesaplama - Fiyat, Kâr ve Marj",
-   "summary": "Maliyeti markup ile satış fiyatına çevirin ya da fiyat ve marjdan geriye doğru hesaplayın; kâr, markup ve marjı birlikte görün."
-  },
-  "mkv-to-avi": {
-   "name": "MKV AVI Dönüştürücü",
-   "title": "MKV AVI Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MKV videosu seçin ve AVI dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
-  },
-  "mkv-to-mp4": {
-   "name": "MKV MP4 Dönüştürücü",
-   "title": "MKV MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MKV videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
-  },
-  "morse-code-translator": {
-   "name": "Mors Alfabesi Çevirici",
-   "title": "Mors Alfabesi Çevirici - Metinden Morsa ve Geri",
-   "summary": "Kelimeleri nokta ve çizgilere çevirin veya Mors kodunu çözün; bip sesleriyle dinleyin."
-  },
-  "mortgage-calculator": {
-   "name": "Konut Kredisi Hesaplama",
-   "title": "Konut Kredisi Hesaplama - Vergili Aylık Ödeme",
-   "summary": "Ev fiyatı, peşinat, faiz oranı ve vadeye göre aylık konut kredisi ödemenizi görün; emlak vergisi, sigorta ve HOA ücretleri de eklenir."
-  },
-  "mov-to-gif": {
-   "name": "MOV GIF Dönüştürücü",
-   "title": "MOV GIF Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MOV videosu seçin ve ondan kısa bir hareketli GIF yapın. Nereden başlayacağını, ne kadar süreceğini, genişliğini ve akıcılığını siz seçersiniz."
-  },
-  "mov-to-mp4": {
-   "name": "MOV MP4 Dönüştürücü",
-   "title": "MOV MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MOV videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
-  },
-  "mp4-to-avi": {
-   "name": "MP4 AVI Dönüştürücü",
-   "title": "MP4 AVI Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MP4 videosu seçin ve AVI dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
-  },
-  "mp4-to-gif": {
-   "name": "MP4 GIF Dönüştürücü",
-   "title": "MP4 GIF Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MP4 videosu seçin ve ondan kısa bir hareketli GIF yapın. Nereden başlayacağını, ne kadar süreceğini, genişliğini ve akıcılığını siz seçersiniz."
-  },
-  "mp4-to-mov": {
-   "name": "MP4 MOV Dönüştürücü",
-   "title": "MP4 MOV Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MP4 videosu seçin ve MOV dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
-  },
-  "mp4-to-mp3": {
-   "name": "MP4 MP3 Dönüştürücü",
-   "title": "MP4 MP3 Dönüştürücü - Sesi Ücretsiz Ayıklayın",
-   "summary": "Bir videonun sesini MP3 dosyasına çevirin. Kaliteyi seçip indirin; videonuz yüklenmez."
-  },
-  "mp4-to-webm": {
-   "name": "MP4 WebM Dönüştürücü",
-   "title": "MP4 WebM Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MP4 videosu seçin ve WebM dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
-  },
-  "mpeg-to-mp4": {
-   "name": "MPEG MP4 Dönüştürücü",
-   "title": "MPEG MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MPEG videosu seçin ve MP4 dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
-  },
-  "mts-to-mp4": {
-   "name": "MTS MP4 Dönüştürücü",
-   "title": "MTS MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir MTS videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
-  },
-  "number-base-converter": {
-   "name": "Sayı Tabanı Dönüştürücü",
-   "title": "Sayı Tabanı Dönüştürücü - İkili, Onlu, Onaltılı, Sekizli",
-   "summary": "Bir sayıyı bir tabanda yazın ve ikili, sekizli, onlu ve onaltılı olarak, ayrıca 36'ya kadar herhangi bir tabanda görün."
-  },
-  "number-to-words": {
-   "name": "Sayıyı Yazıya Çevirme",
-   "title": "Sayıyı Yazıya Çevirme - Sayılar ve Çek Tutarları",
-   "summary": "Sayıları yazıya çevirin; negatif sayılar, ondalıklar ve dolar, sterlin veya euro cinsinden çek tutarları dahil."
-  },
-  "online-timer": {
-   "name": "Online Zamanlayıcı",
-   "title": "Online Zamanlayıcı - Alarmlı Ücretsiz Geri Sayım",
-   "summary": "Hızlı ayarlar, duraklatma ve devam ettirme ile süre dolunca ses çalan basit bir geri sayım zamanlayıcısı."
-  },
-  "pace-calculator": {
-   "name": "Koşu Temposu Hesaplama",
-   "title": "Koşu Temposu Hesaplama - Tempo, Hız ve Yarış Süreleri",
-   "summary": "Bir mesafe ve süre girerek tempo ve hızınızı alın, bunun diğer yarış mesafelerinde ne anlama gelebileceğini görün."
-  },
-  "password-generator": {
-   "name": "Parola Oluşturucu",
-   "title": "Parola Oluşturucu - Güçlü Rastgele Parolalar Oluşturun",
-   "summary": "Tek tıkla güçlü, rastgele bir parola oluşturun. Uzunluğu ve kullanılacak karakter türlerini seçin."
-  },
-  "password-strength-checker": {
-   "name": "Parola Gücü Kontrolü",
-   "title": "Parola Gücü Kontrolü - Parolanız Ne Kadar Güçlü?",
-   "summary": "Parolanızın ne kadar güçlü olduğunu ve nasıl daha güçlü yapabileceğinizi öğrenin. Her şey cihazınızda kontrol edilir."
-  },
-  "pdf-compressor": {
-   "name": "PDF Sıkıştırma",
-   "title": "PDF Sıkıştırma - PDF Dosyalarını Online Küçültün",
-   "summary": "Bir PDF seçin, sıkıştırma düzeyini belirleyin ve daha küçük bir dosya indirin. Fotoğraflardan ve taramalardan oluşan PDF'lerde en iyi sonucu verir."
-  },
-  "pdf-merger": {
-   "name": "PDF Birleştirme",
-   "title": "PDF Birleştirme - PDF Dosyalarını Tek Dosyada Birleştirin",
-   "summary": "İki veya daha fazla PDF dosyası ekleyin, sıraya koyun ve birleştirilmiş tek bir PDF indirin."
-  },
-  "pdf-metadata-viewer": {
-   "name": "PDF Meta Veri Görüntüleyici",
-   "title": "PDF Meta Veri Görüntüleyici - Yazar, Tarih ve Üretici",
-   "summary": "Bir PDF ekleyerek belge özelliklerini görün: kimin, hangi programla, ne zaman oluşturduğu ve kaç sayfa olduğu."
-  },
-  "pdf-page-deleter": {
-   "name": "PDF Sayfa Silme",
-   "title": "PDF Sayfası Sil Online - Sayfaları Ücretsiz Kaldırın",
-   "summary": "İstemediğiniz sayfaları, örneğin 2, 5-7 gibi yazın ve bunlar olmadan yeni bir PDF alın."
-  },
-  "pdf-page-extractor": {
-   "name": "PDF Sayfa Ayıklama",
-   "title": "PDF Sayfa Ayıklama - PDF Sayfalarını Çıkarın veya Silin",
-   "summary": "Bir PDF seçin, tutmak veya silmek istediğiniz sayfaları yazın ve yeni PDF'i indirin."
-  },
-  "pdf-rotator": {
-   "name": "PDF Döndürme",
-   "title": "PDF Döndür Online - PDF Sayfalarını Ücretsiz Çevirin",
-   "summary": "Yan veya ters duran sayfaları düzeltin. Tüm sayfaları ya da yalnızca seçtiklerinizi döndürün ve yeni PDF'i indirin."
-  },
-  "pdf-splitter": {
-   "name": "PDF Bölme",
-   "title": "PDF Bölme - PDF'i Sayfaya veya Aralığa Göre Ayırın",
-   "summary": "Bir PDF seçin ve her sayfaya, birkaç sayfada bir ya da özel sayfa aralıklarına göre bölün. Birden fazla dosya birlikte ZIP olarak kaydedilir."
-  },
-  "pdf-to-jpg": {
-   "name": "PDF JPG Dönüştürücü",
-   "title": "PDF JPG Dönüştürücü - PDF Sayfalarını Görsele Çevirin",
-   "summary": "PDF'in her sayfasını JPG görseline çevirin. Çözünürlüğü ve kaliteyi seçin, ardından tek bir görsel veya ZIP indirin."
-  },
-  "pdf-to-text": {
-   "name": "PDF Metne Dönüştürme",
-   "title": "PDF Metne Dönüştürme - PDF'ten Metin Çıkarın",
-   "summary": "Bir PDF'teki tüm metni sayfa sayfa ayıklayın, ardından kopyalayın veya düz metin dosyası olarak indirin."
-  },
-  "pdf-watermark": {
-   "name": "PDF Filigran Ekleme",
-   "title": "PDF'e Filigran Ekle Online - Ücretsiz Metin Filigranı",
-   "summary": "PDF sayfalarının üzerine metin damgası basın. Sözcükleri, boyutu, rengi, yönü ve ne kadar soluk olacağını seçin."
-  },
-  "percentage-calculator": {
-   "name": "Yüzde Hesaplama",
-   "title": "Yüzde Hesaplama - Yüzdesini Bulma, Değişim ve Dahası",
-   "summary": "Dört yaygın yüzde hesabı tek yerde; siz yazarken anında sonuç verir."
-  },
-  "png-to-jpg": {
-   "name": "PNG JPG Dönüştürücü",
-   "title": "PNG JPG Dönüştürücü - Daha Küçük Dosyalar, Ücretsiz",
-   "summary": "PNG görselleri ekleyin ve kalite kaydırıcısıyla daha küçük JPG dosyaları alın. Hiçbir şey yüklenmez."
-  },
-  "profit-margin-calculator": {
-   "name": "Kâr Marjı Hesaplama",
-   "title": "Kâr Marjı Hesaplama - Marj, Markup ve Fiyat",
-   "summary": "Bir şeyin maliyetini ve satış fiyatını girerek kârı, marjı ve markup'ı görün; ya da hedef marj veya markup belirleyip fiyatı bulun."
-  },
-  "qr-code-generator": {
-   "name": "QR Kod Oluşturucu",
-   "title": "QR Kod Oluşturucu - Ücretsiz, Üyeliksiz, PNG ve SVG",
-   "summary": "Bir bağlantı veya herhangi bir metin yazın ya da yapıştırın; PNG veya SVG olarak indirebileceğiniz bir QR kod alın. Kod tarayıcınızda oluşturulur."
-  },
-  "random-number-generator": {
-   "name": "Rastgele Sayı Üretici",
-   "title": "Rastgele Sayı Üretici - Hızlıca Rastgele Sayı Seçin",
-   "summary": "En küçük ve en büyük sayıyı ve kaç sayı istediğinizi seçin. Çekiliş için, örneğin piyango veya tombala numaraları, Tekrarsız seçeneğini açın."
-  },
-  "random-picker-wheel": {
-   "name": "Rastgele Seçim Çarkı",
-   "title": "Rastgele Seçim Çarkı - Çevirin ve İsim Seçin",
-   "summary": "İsimleri veya seçenekleri girin, çarkı çevirin ve kararı şansa bırakın. Kazananı çıkarıp tekrar çevirerek birkaç kişi seçebilirsiniz."
-  },
-  "remove-duplicate-lines": {
-   "name": "Yinelenen Satırları Kaldırma",
-   "title": "Yinelenen Satırları Kaldır - Ücretsiz Online Araç",
-   "summary": "Bir liste yapıştırın ve tekrar eden her satırın kaldırıldığı hâlini alın. Her satırın ilk kopyası özgün sırasıyla korunur."
-  },
-  "remove-extra-spaces": {
-   "name": "Fazla Boşlukları Kaldırma",
-   "title": "Fazla Boşlukları Kaldır - Metindeki Boşlukları Temizleyin",
-   "summary": "Metin yapıştırın; çift boşlukları, satır sonlarındaki boşlukları, webden kopyalanan tuhaf boşlukları ve fazla boş satırları kaldırın."
-  },
-  "reorder-pdf-pages": {
-   "name": "PDF Sayfalarını Yeniden Sıralama",
-   "title": "PDF Sayfalarını Yeniden Sırala - Taşı ve Sil",
-   "summary": "PDF'inizin her sayfasını küçük resim olarak görün, sayfaları yeni bir sıraya taşıyın, gerekmeyenleri kaldırın ve sonucu kaydedin."
-  },
-  "roas-break-even-calculator": {
-   "name": "ROAS Başa Baş Hesaplama",
-   "title": "Başa Baş ROAS Hesaplama - Kâr İçin Gereken ROAS",
-   "summary": "Tek bir siparişin fiyatını ve maliyetlerini girerek reklamların başa baş olduğu ROAS'ı ve kâr hedefi için gereken ROAS'ı bulun."
-  },
-  "roas-calculator": {
-   "name": "ROAS Hesaplama",
-   "title": "ROAS Hesaplama - Reklam Harcaması Getirisi ve Başa Baş",
-   "summary": "Reklam harcamanızı ve getirdiği geliri girerek ROAS'ı alın. Kâr marjınızı ekleyerek başa baş ROAS'ı ve reklam harcamasından sonraki kârı görün."
-  },
-  "roi-calculator": {
-   "name": "ROI Hesaplama",
-   "title": "ROI Hesaplama - Yatırım Getirisi ve Yıllık Oran",
-   "summary": "Yatırdığınız tutarı ve şimdiki değerini girerek kârı, yatırım getirisini ve yılları da eklerseniz ortalama yıllık getiriyi görün."
-  },
-  "roman-numeral-converter": {
-   "name": "Roma Rakamı Dönüştürücü",
-   "title": "Roma Rakamı Dönüştürücü - Sayıdan Roma Rakamına ve Geri",
-   "summary": "Bir sayı veya Roma rakamı yazın, diğerini hemen alın."
-  },
-  "salary-calculator": {
-   "name": "Maaş Hesaplama",
-   "title": "Maaş Hesaplama - Saatlik, Aylık ve Yıllık Ücret",
-   "summary": "Herhangi bir dönem için ücretinizi girerek saatlik, günlük, haftalık, iki haftalık, aylık ve yıllık karşılığını görün. Ardından net ele geçen ücretinizi tahmin edin."
-  },
-  "sales-tax-calculator": {
-   "name": "Satış Vergisi Hesaplama",
-   "title": "Satış Vergisi Hesaplama - Vergi Ekle veya Çıkar",
-   "summary": "Kendi birleşik oranınızı kullanarak bir fiyata satış vergisi ekleyin ya da toplamdan çıkarın."
-  },
-  "shipping-cost-calculator": {
-   "name": "Kargo Ücreti Hesaplama",
-   "title": "Kargo Ücreti Hesaplama - Hacimsel ve Faturalanan Ağırlık",
-   "summary": "Paket boyutunu, ağırlığını ve kargo firmanızın tarifesini girerek hacimsel ağırlığı, faturalanan ağırlığı ve kargo ücretini görün."
-  },
-  "shopify-profit-calculator": {
-   "name": "Shopify Kâr Hesaplama",
-   "title": "Shopify Kâr Hesaplama - Sipariş ve Aylık Kâr",
-   "summary": "Tipik bir siparişi girerek Shopify ücretleri ve maliyetleriniz sonrasında sipariş başına kârı, marjı ve aylık kârı görün."
-  },
-  "sign-pdf": {
-   "name": "PDF İmzalama",
-   "title": "PDF İmzala Online - İmzanızı Çizin veya Yazın",
-   "summary": "İmzanızı çizin veya yazın, PDF'inizin herhangi bir sayfasına yerleştirin ve imzalı kopyayı kaydedin; hepsi tarayıcınızda."
-  },
-  "slug-generator": {
-   "name": "Slug Oluşturucu",
-   "title": "Slug Oluşturucu - Başlıktan URL Slug'ı Oluşturun",
-   "summary": "Bir sayfa başlığından veya herhangi bir metinden düzenli, aramaya uygun bir URL slug'ı oluşturun."
-  },
-  "stopwatch": {
-   "name": "Kronometre",
-   "title": "Online Kronometre - Tur Süreli Ücretsiz Kronometre",
-   "summary": "Her şeyi hassas bir kronometreyle ölçün. Turları kaydedin ve en hızlı ile en yavaşı bir bakışta görün."
-  },
-  "storage-calculator": {
-   "name": "Depolama Hesaplama",
-   "title": "Depolama Hesaplama - GB, MB, TB ve Kaç Dosya Sığar",
-   "summary": "Veri boyutlarını ondalık ve ikili birimler arasında dönüştürün ve belirli bir depolama alanına belirli boyutta kaç dosya sığacağını hesaplayın."
-  },
-  "svg-to-png": {
-   "name": "SVG PNG Dönüştürücü",
-   "title": "SVG PNG Dönüştürücü - Ücretsiz, Cihazınızda",
-   "summary": "Bir SVG'yi seçtiğiniz boyutta net bir PNG, JPG veya WebP resmine çevirin, yüklemeden."
-  },
-  "text-diff-checker": {
-   "name": "Metin Karşılaştırma",
-   "title": "Metin Karşılaştırma - İki Metni Yan Yana Karşılaştırın",
-   "summary": "Orijinal ve değiştirilmiş bir sürümü yapıştırarak hangi satırların eklendiğini, kaldırıldığını veya korunduğunu, değişen kelimeler vurgulanmış olarak görün."
-  },
-  "text-formatter": {
-   "name": "Metin Biçimlendirici",
-   "title": "Metin Biçimlendirici - Fazla Boşluk ve Satır Sonlarını Silin",
-   "summary": "Metninizi yapıştırın ve fazla boşlukları, boş satırları ve yinelenen satırları kaldırma ya da satırları sıralama gibi ihtiyacınız olan temizlik adımlarını işaretleyin."
-  },
-  "text-reverser": {
-   "name": "Metin Ters Çevirici",
-   "title": "Metin Ters Çevirici - Metni, Kelimeleri ve Satırları Tersine Çevirin",
-   "summary": "Metninizi dört şekilde tersine çevirin: her karakter, kelimelerin sırası, her kelimenin içindeki harfler veya satırların sırası."
-  },
-  "text-sorter": {
-   "name": "Metin Sıralayıcı",
-   "title": "Metin Sıralayıcı - Satırları Online Alfabetik Sıralayın",
-   "summary": "Bir liste yapıştırın ve satırları alfabetik, doğal sıra, sayıya göre, uzunluğa göre veya rastgele sıralayın."
-  },
-  "text-to-binary": {
-   "name": "Metni İkili Koda Dönüştürme",
-   "title": "Metni İkili Koda Dönüştürme - İkili, Hex ve Onlu",
-   "summary": "Metni ikili, onaltılı, onlu veya sekizli kodlara ve geri dönüştürün."
-  },
-  "time-zone-converter": {
-   "name": "Saat Dilimi Dönüştürücü",
-   "title": "Saat Dilimi Dönüştürücü - Dünya Saatlerini Karşılaştırın",
-   "summary": "Bir saat diliminde tarih ve saat girin; dünyanın büyük şehirlerinde saatin kaç olduğunu, gün farklıysa günü de görün."
-  },
-  "tip-calculator": {
-   "name": "Bahşiş Hesaplama",
-   "title": "Bahşiş Hesaplama - Hesabı ve Bahşişi Bölüşün",
-   "summary": "Hesabınıza bahşiş ekleyin, yüzdeyi seçin ve toplamı masadaki herkes arasında adilce bölüşün."
-  },
-  "unit-converter": {
-   "name": "Birim Çevirici",
-   "title": "Birim Çevirici - Uzunluk, Ağırlık, Sıcaklık ve Dahası",
-   "summary": "Bir kategori seçin, değer girin ve siz yazarken metrik, ABD ve İngiliz birimleri arasında çevrildiğini görün."
-  },
-  "unix-timestamp-converter": {
-   "name": "Unix Zaman Damgası Dönüştürücü",
-   "title": "Unix Zaman Damgası Dönüştürücü - Epoch'tan Tarihe",
-   "summary": "Unix epoch saniyelerini veya milisaniyelerini tarihe, tarihi de zaman damgasına çevirin. Güncel saati canlı görün."
-  },
-  "url-encoder-decoder": {
-   "name": "URL Kodlayıcı / Çözücü",
-   "title": "URL Kodlama ve Çözme - Yüzde Kodlama Online",
-   "summary": "Bir URL'deki özel karakterleri %XX kodlarıyla kodlayın veya URL'yi okunabilir metne geri çözün."
-  },
-  "url-shortener": {
-   "name": "URL Kısaltıcı",
-   "title": "URL Kısaltıcı - Ücretsiz Kısa Bağlantı, Üyelik Yok",
-   "summary": "Uzun bir bağlantı yapıştırın ve insanları aynı sayfaya götüren kısa bir bağlantı alın. Kopyalayın ve her yerde paylaşın."
-  },
-  "utm-link-builder": {
-   "name": "UTM Bağlantı Oluşturucu",
-   "title": "UTM Bağlantı Oluşturucu - Bağlantılara Kampanya Takibi Ekleyin",
-   "summary": "Herhangi bir web adresine kampanya takip etiketleri ekleyin; analitik araçlarınız her ziyaretçiyi hangi bağlantının, e-postanın veya reklamın getirdiğini göstersin."
-  },
-  "uuid-generator": {
-   "name": "UUID Oluşturucu",
-   "title": "UUID Oluşturucu - Rastgele v4 UUID'ler Online",
-   "summary": "Tek seferde bir veya 1.000'e kadar rastgele UUID (GUID olarak da bilinir) oluşturun ve hepsini kopyalayın."
-  },
-  "vat-calculator": {
-   "name": "KDV Hesaplama",
-   "title": "KDV Hesaplama - Fiyata KDV Ekle veya Çıkar",
-   "summary": "Net fiyata KDV ekleyin ya da brüt fiyattan KDV'yi çıkarın; net, KDV ve toplam tutarları görün."
-  },
-  "video-compressor": {
-   "name": "Video Sıkıştırıcı",
-   "title": "Video Sıkıştırıcı - Video Dosyasını Küçültün",
-   "summary": "Hafiften güçlüye üç basit düzeyle bir videonun boyutunu azaltın. Videonuz asla yüklenmez."
-  },
-  "webm-to-mp4": {
-   "name": "WebM MP4 Dönüştürücü",
-   "title": "WebM MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir WebM videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
-  },
-  "webp-converter": {
-   "name": "WebP Dönüştürücü",
-   "title": "WebP Dönüştürücü - Görselleri WebP'ye ve WebP'den Çevirin",
-   "summary": "Daha hızlı web siteleri için görselleri WebP'ye çevirin ya da WebP dosyalarını her yerde açılan JPG veya PNG'ye dönüştürün."
-  },
-  "wmv-to-mp4": {
-   "name": "WMV MP4 Dönüştürücü",
-   "title": "WMV MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
-   "summary": "Bir WMV videosu seçin ve MP4 dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
-  },
-  "word-counter": {
-   "name": "Kelime Sayacı",
-   "title": "Kelime Sayacı - Kelime, Karakter ve Cümle Sayın",
-   "summary": "Metninizi yapıştırın veya yazın; kelime, karakter, cümle ve paragraf sayılarını okuma süresiyle birlikte görün."
-  },
-  "file-size-calculator": {
-   "name": "Dosya Boyutu Hesaplayıcı",
-   "title": "Dosya Boyutu Hesaplama - Video, Ses, Fotoğraf ve Yükleme Süresi",
-   "summary": "Bir videonun, şarkının veya resmin ne kadar yer tutacağını hesaplayın, dosyalarınızı toplayın ve gönderme süresini görün."
-  },
-  "auto-loan-calculator": {
-   "name": "Taşıt Kredisi Hesaplama",
-   "title": "Taşıt Kredisi Hesaplama - Vergi ve Takas Dahil Taksit",
-   "summary": "Peşinat, takas, vergi ve masraflarla aylık araç taksitini hesaplayın."
-  },
-  "payment-calculator": {
-   "name": "Taksit Hesaplama",
-   "title": "Taksit Hesaplama - Aylık Ödeme veya Ödeme Süresi",
-   "summary": "Kredinin taksitini ya da seçtiğiniz taksitle ne kadar sürede biteceğini bulun."
-  },
-  "amortization-calculator": {
-   "name": "Amortisman Hesaplayıcı",
-   "title": "Amortisman Hesaplayıcı - Ek Ödemeli Ödeme Planı",
-   "summary": "Her taksitin faiz ve anapara payını ve ek ödemenin kazancını görün."
-  },
-  "personal-loan-calculator": {
-   "name": "İhtiyaç Kredisi Hesaplama",
-   "title": "İhtiyaç Kredisi Hesaplama - Taksit, Ücret ve Maliyet",
-   "summary": "Taksiti, tahsis ücretinden sonra elinize geçen parayı ve maliyet oranını görün."
-  },
-  "business-loan-calculator": {
-   "name": "Ticari Kredi Hesaplama",
-   "title": "Ticari Kredi Hesaplama - Taksit, Toplam Maliyet ve Oran",
-   "summary": "İşletme kredisinin taksitini ve masraflar dahil toplam maliyetini tahmin edin."
-  },
-  "student-loan-calculator": {
-   "name": "Öğrenim Kredisi Hesaplama",
-   "title": "Öğrenim Kredisi Hesaplama - Süre ve Ek Ödeme",
-   "summary": "Geri ödemeyi planlayın; ek ödemenin süreyi ve faizi nasıl azalttığını görün."
-  },
-  "finance-calculator": {
-   "name": "Finans Hesap Makinesi",
-   "title": "Finans Hesaplayıcı - Gelecek Değer, Taksit, Faiz ve Süre",
-   "summary": "Paranın zaman değerini çözün: gelecek, bugünkü değer, ödeme, faiz veya dönem."
-  },
-  "interest-rate-calculator": {
-   "name": "Faiz Oranı Hesaplama",
-   "title": "Faiz Oranı Hesaplama - Kredinizin Faizini Bulun",
-   "summary": "Tutar, taksit ve ay sayısından kredinin yıllık faizini bulun."
-  },
-  "simple-interest-calculator": {
-   "name": "Basit Faiz Hesaplama",
-   "title": "Basit Faiz Hesaplama - Yıl, Ay veya Güne Göre",
-   "summary": "Yıl, ay veya gün için basit faizi ve toplam tutarı hesaplayın."
-  },
-  "apr-calculator": {
-   "name": "APR Hesaplama",
-   "title": "APR Hesaplama - Kredinin Gerçek Yıllık Maliyeti",
-   "summary": "Faiz ve masrafları tek yıllık orana çevirip teklifleri karşılaştırın."
-  },
-  "irr-calculator": {
-   "name": "IRR Hesaplama",
-   "title": "IRR Hesaplama - İç Verim Oranı ve NBD",
-   "summary": "Nakit akışlarının iç verim oranını ve net bugünkü değerini bulun."
-  },
-  "bond-calculator": {
-   "name": "Tahvil Hesaplama",
-   "title": "Tahvil Hesaplama - Fiyat, Getiri ve Kupon",
-   "summary": "Getiriden tahvil fiyatını veya fiyattan vadeye kadar getiriyi bulun."
-  },
-  "house-affordability-calculator": {
-   "name": "Ev Alım Gücü Hesaplama",
-   "title": "Ev Alım Gücü - Ne Kadarlık Ev Alabilirim?",
-   "summary": "Gelirinizin kaldırdığı ev fiyatını kredi, vergi ve sigortayla görün."
-  },
-  "rent-calculator": {
-   "name": "Kira Hesaplama",
-   "title": "Kira Hesaplama - Ne Kadar Kira Ödeyebilirim?",
-   "summary": "Gelir ve borçlarınıza göre rahat bir aylık kira bulun."
-  },
-  "real-estate-calculator": {
-   "name": "Gayrimenkul Hesaplama",
-   "title": "Gayrimenkul Hesaplama - Nakit Akışı ve Getiri",
-   "summary": "Kiralık mülkü nakit akışı, kapitalizasyon ve getiriyle değerlendirin."
-  },
-  "lease-calculator": {
-   "name": "Kiralama Hesaplama",
-   "title": "Leasing Hesaplama - Araç veya Ekipman Aylık Ödemesi",
-   "summary": "Fiyat, dönem sonu değeri, faiz ve süreden aylık ödemeyi tahmin edin."
-  },
-  "credit-card-payoff-calculator": {
-   "name": "Kredi Kartı Borcu Hesaplama",
-   "title": "Kredi Kartı Borcu - Kapatma Süresi ve Faizi",
-   "summary": "Kart borcunun ne kadarda biteceğini veya gereken ödemeyi görün."
-  },
-  "debt-consolidation-calculator": {
-   "name": "Borç Birleştirme Hesaplama",
-   "title": "Borç Birleştirme - Tek Kredi Daha Ucuz mu?",
-   "summary": "Borçlarınızı masrafıyla birlikte yeni bir krediyle karşılaştırın."
-  },
-  "depreciation-calculator": {
-   "name": "Amortisman Hesaplama",
-   "title": "Amortisman Hesaplama - Doğrusal ve Azalan Bakiye",
-   "summary": "Yıllık amortismanı ve defter değerini dört yöntemle hesaplayın."
-  },
-  "budget-calculator": {
-   "name": "Bütçe Hesaplama",
-   "title": "Bütçe Hesaplama - Aylık Bütçe ve 50/30/20",
-   "summary": "Ayınızı planlayın ve 50/30/20 ölçüsüyle karşılaştırın."
-  },
-  "cash-back-or-low-interest-calculator": {
-   "name": "Nakit İade mi Düşük Faiz mi",
-   "title": "Nakit İade mi Düşük Faiz mi? Karşılaştırma Aracı",
-   "summary": "Nakit iadeyi düşük faizli krediyle karşılaştırın."
-  },
-  "annuity-payout-calculator": {
-   "name": "Düzenli Ödeme Hesaplama",
-   "title": "Anüite Ödeme Hesaplama - Birikimden Aylık Gelir",
-   "summary": "Bir tutarın ayda ne ödeyeceğini veya ne kadar süreceğini görün."
-  },
-  "roth-ira-calculator": {
-   "name": "Roth IRA Hesaplama",
-   "title": "Roth IRA Hesaplama - Vergisiz Büyüme Karşılaştırması",
-   "summary": "Roth IRA değerini tahmin edip vergili hesapla karşılaştırın."
+  "privacy": [
+    "Bu araç, kısa bağlantının çalışabilmesi için kısalttığınız bağlantıyı sunucumuzda saklar. Sizinle ilgili başka hiçbir şey saklanmaz. Gizlilik politikasına bakın.",
+    "🔒 Her şey tarayıcınızda hesaplanır. Hiçbir şey yüklenmez.",
+    "🔒 Her şey tarayıcınızda hesaplanır. Hiçbir şey yüklenmez. Sonuçlar tahminidir, finansal tavsiye değildir.",
+    "🔒 Her şey tarayıcınızda hesaplanır. Hiçbir şey yüklenmez. Vergi tutarları, girdiğiniz oranlara dayanan tahminlerdir.",
+    "🔒 Her şey tarayıcınızda oluşturulur. Hiçbir yere gönderilmez.",
+    "🔒 Her şey tarayıcınızda oluşturulur. Hiçbir şey yüklenmez.",
+    "🔒 Her şey tarayıcınızda çalışır. Hiçbir şey yüklenmez.",
+    "🔒 Karma işlemi tarayıcınızda yapılır. Metinleriniz ve dosyalarınız asla yüklenmez.",
+    "🔒 Parolalar tarayıcınızda oluşturulur, asla gönderilmez veya saklanmaz.",
+    "🔒 PDF cihazınızda oluşturulur. Görselleriniz asla yüklenmez.",
+    "🔒 PDF dosyalarınız cihazınızda işlenir. Asla yüklenmezler.",
+    "🔒 PDF'iniz cihazınızda işlenir. Asla yüklenmez.",
+    "🔒 SVG'niz cihazınızda çizilir. Hiçbir şey yüklenmez.",
+    "🔒 Tutarlarınız tarayıcınızda kalır. ExchangeRate-API'den yalnızca günlük kur tablosu indirilir.",
+    "🔒 Kodunuz tarayıcınızda kalır. Hiçbir şey yüklenmez.",
+    "🔒 Verileriniz tarayıcınızda dönüştürülür. Hiçbir şey yüklenmez.",
+    "🔒 Dosyalarınız cihazınızda kalır. Hiçbir şey yüklenmez.",
+    "🔒 Görseliniz cihazınızda kırpılır. Asla yüklenmez.",
+    "🔒 Görselleriniz cihazınızda kalır. Hiçbir şey yüklenmez.",
+    "🔒 Listeniz tarayıcınızda kalır. Hiçbir şey yüklenmez.",
+    "🔒 Sayılarınız tarayıcınızda kalır. Hiçbir şey yüklenmez.",
+    "🔒 Parolanız tarayıcınızda kontrol edilir. Asla gönderilmez veya kaydedilmez.",
+    "🔒 Fotoğraflarınız cihazınızda kalır. Hiçbir şey yüklenmez.",
+    "🔒 Resminiz cihazınızda okunur. Asla yüklenmez.",
+    "🔒 Metniniz tarayıcınızda dönüştürülür. Hiçbir şey yüklenmez.",
+    "🔒 Metniniz tarayıcınızda QR koda dönüştürülür. Hiçbir şey yüklenmez veya saklanmaz.",
+    "🔒 Metniniz tarayıcınızda kalır. Hiçbir şey yüklenmez.",
+    "🔒 Jetonunuz tarayıcınızda çözülür. Hiçbir şey yüklenmez.",
+    "🔒 Videonuz cihazınızda kalır. Hiçbir şey yüklenmez.",
+    "🔒 Videonuz cihazınızda kalır. Hiçbir şey yüklenmez. İlk kullanımda yaklaşık 30 MB dönüştürücü kodu indirilir ve tarayıcınız bunu saklar."
+  ],
+  "tools": {
+    "3gp-to-mp4": {
+      "name": "3GP MP4 Dönüştürücü",
+      "title": "3GP MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir 3GP videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
+    },
+    "add-page-numbers-to-pdf": {
+      "name": "PDF'e Sayfa Numarası Ekle",
+      "title": "PDF'e Sayfa Numarası Ekle - Ücretsiz ve Gizli",
+      "summary": "PDF'in sayfalarını tarayıcınızda numaralandırın. Stili ve konumu seçin, istediğiniz sayfadan başlayın ve sonucu indirin."
+    },
+    "age-calculator": {
+      "name": "Yaş Hesaplama",
+      "title": "Yaş Hesaplama - Tam Yaşınızı Yıl ve Gün Olarak Bulun",
+      "summary": "Doğum tarihinizi girerek tam yaşınızı, kaç gündür yaşadığınızı ve bir sonraki doğum gününüzün ne zaman olduğunu görün."
+    },
+    "amazon-fba-calculator": {
+      "name": "Amazon FBA Hesaplayıcı",
+      "title": "Amazon FBA Hesaplayıcı - Kâr ve Başa Baş Fiyatı",
+      "summary": "Fiyatınızı, ürün maliyetinizi ve Amazon ücretlerini girerek birim başına kârı, marjı, ROI'yi ve başa baş noktasındaki en düşük fiyatı görün."
+    },
+    "average-calculator": {
+      "name": "Ortalama Hesaplama",
+      "title": "Ortalama Hesaplama - Ortalama, Medyan, Mod ve Aralık",
+      "summary": "Bir sayı listesi yapıştırın; ortalama, medyan, mod, aralık, toplam, varyans ve standart sapmayı alın."
+    },
+    "avi-to-mp4": {
+      "name": "AVI MP4 Dönüştürücü",
+      "title": "AVI MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir AVI videosu seçin ve MP4 dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
+    },
+    "avif-to-jpg": {
+      "name": "AVIF JPG Dönüştürücü",
+      "title": "AVIF JPG Dönüştürücü - Ücretsiz, Cihazınızda",
+      "summary": "AVIF görsellerini her yerde açılan JPG veya PNG dosyalarına dönüştürün, hiçbir yere yüklemeden."
+    },
+    "barcode-generator": {
+      "name": "Barkod Oluşturucu",
+      "title": "Barkod Oluşturucu - Code 128, EAN-13, UPC-A, Code 39",
+      "summary": "Bir sayı veya metin yazın, barkod türünü seçin ve barkodu PNG veya SVG görseli olarak indirin."
+    },
+    "base64-encoder-decoder": {
+      "name": "Base64 Kodlayıcı / Çözücü",
+      "title": "Base64 Kodlama ve Çözme - Online Metin Dönüştürücü",
+      "summary": "Metni Base64'e veya Base64'ü tekrar metne çevirin. Aksanlı harfleri, Latin olmayan harfleri ve emojileri destekler."
+    },
+    "bmi-calculator": {
+      "name": "Vücut Kitle İndeksi Hesaplama",
+      "title": "VKİ Hesaplama - Vücut Kitle İndeksi (kg veya lb)",
+      "summary": "Kilonuzu ve boyunuzu girerek VKİ değerinizi, yetişkin VKİ kategorinizi ve boyunuz için normal sayılan kilo aralığını görün."
+    },
+    "break-even-calculator": {
+      "name": "Başa Baş Noktası Hesaplama",
+      "title": "Başa Baş Noktası Hesaplama - Maliyeti Karşılayan Satış",
+      "summary": "Sabit giderlerinizi, fiyatınızı ve birim başına değişken maliyeti girerek maliyeti karşılayan ve kâr hedefine ulaşan birim sayısını görün."
+    },
+    "cagr-calculator": {
+      "name": "CAGR Hesaplama",
+      "title": "CAGR Hesaplama - Bileşik Yıllık Büyüme Oranı",
+      "summary": "Bir yatırımı başlangıç değerinden bitiş değerine taşıyan sabit yıllık büyüme oranını bulun."
+    },
+    "calorie-calculator": {
+      "name": "Kalori Hesaplama",
+      "title": "Kalori Hesaplama - Kilo Vermek veya Almak İçin Günlük Kalori",
+      "summary": "Yaşınıza, cinsiyetinize, boyunuza, kilonuza ve aktivite düzeyinize göre günlük kalori ihtiyacınızı, kilo verme veya alma hedefleriyle birlikte bulun."
+    },
+    "case-converter": {
+      "name": "Büyük Küçük Harf Dönüştürücü",
+      "title": "Büyük Küçük Harf Dönüştürücü - BÜYÜK, küçük, camelCase",
+      "summary": "Metninizi yapıştırın ve büyük harf, küçük harf, başlık biçimi, cümle biçimi ve camelCase gibi yazılımcı stilleri arasında geçiş yapın."
+    },
+    "character-counter": {
+      "name": "Karakter Sayacı",
+      "title": "Karakter Sayacı - Karakterleri Sayın, Sınırları Kontrol Edin",
+      "summary": "Metninizdeki karakterleri sayın ve bir gönderi, kısa mesaj veya arama sonucu açıklaması gibi yaygın sınırlara kaç karakter kaldığını görün."
+    },
+    "color-converter": {
+      "name": "Renk Dönüştürücü",
+      "title": "Renk Dönüştürücü - HEX, RGB, HSL ve CMYK",
+      "summary": "Bir renk yazın veya seçin; HEX, RGB, HSL ve CMYK değerlerini aynı anda, kopyalamaya hazır olarak alın."
+    },
+    "color-picker": {
+      "name": "Renk Seçici",
+      "title": "Görselden Renk Seçici - HEX, RGB ve HSL Kodları",
+      "summary": "Bir görsel ekleyin, üzerinde herhangi bir yere tıklayarak tam rengi HEX, RGB ve HSL olarak alın ve resimdeki ana renkleri görün."
+    },
+    "compound-interest-calculator": {
+      "name": "Bileşik Faiz Hesaplama",
+      "title": "Bileşik Faiz Hesaplama - Aylık Katkılarla",
+      "summary": "Başlangıç tutarını, faiz oranını ve yıl sayısını, isterseniz aylık para yatırmayı da girerek son bakiyenizi ve bunun ne kadarının faiz olduğunu görün."
+    },
+    "countdown-calculator": {
+      "name": "Geri Sayım",
+      "title": "Tarihe Geri Sayım - Kalan Gün, Saat ve Dakika",
+      "summary": "Bir tarih ve saat seçerek gün, saat, dakika ve saniye cinsinden canlı geri sayımı görün. Zaman geçtikten sonra üzerinden ne kadar geçtiğini gösterir."
+    },
+    "css-minifier": {
+      "name": "CSS Küçültücü",
+      "title": "CSS Küçültücü - CSS'i Online Sıkıştırın ve Küçültün",
+      "summary": "Yorumları, satır sonlarını ve fazla boşlukları kaldırmak için CSS yapıştırın; dosya küçülür ve daha hızlı yüklenir."
+    },
+    "csv-to-json": {
+      "name": "CSV JSON Dönüştürücü",
+      "title": "CSV JSON Dönüştürücü - Ücretsiz ve Gizli",
+      "summary": "Bir CSV veya herhangi bir elektronik tablo dışa aktarımını yapıştırın ve düzenli JSON alın. Dönüştürme cihazınızda yapılır."
+    },
+    "currency-converter": {
+      "name": "Döviz Çevirici",
+      "title": "Döviz Çevirici - 160'tan Fazla Para Birimi İçin Canlı Kur",
+      "summary": "Bir tutar girin, iki para birimi seçin ve en güncel günlük döviz kurunu kullanarak çevrilen tutarı görün."
+    },
+    "date-difference-calculator": {
+      "name": "Tarih Farkı Hesaplama",
+      "title": "Tarih Farkı Hesaplama - İki Tarih Arasındaki Gün Sayısı",
+      "summary": "İki tarih seçerek aralarındaki süreyi yıl, ay ve gün olarak, toplam gün ve hafta sayısını ve kaçının hafta içi olduğunu görün."
+    },
+    "dice-roller": {
+      "name": "Zar Atma ve Yazı Tura",
+      "title": "Zar Atma ve Yazı Tura - d20, 2d6 ve Daha Fazlası",
+      "summary": "Standart gösterimle zar atın veya yazı tura atın. Her sonuç gerçekten rastgeledir ve toplamla birlikte gösterilir."
+    },
+    "discount-calculator": {
+      "name": "İndirim Hesaplama",
+      "title": "İndirim Hesaplama - İndirimli Fiyat ve Tasarruf",
+      "summary": "Bir ürünün indirimden sonraki fiyatını, ikinci bir indirim ve satış vergisi dahil görün ya da iki fiyattan indirim oranını hesaplayın."
+    },
+    "due-date-calculator": {
+      "name": "Doğum Tarihi Hesaplama",
+      "title": "Doğum Tarihi Hesaplama - Hamilelik Tarihi ve Haftalar",
+      "summary": "Son adet tarihinize göre tahmini doğum tarihinizi, kaçıncı haftada olduğunuzu, hangi trimesterde bulunduğunuzu ve kaç gün kaldığını görün."
+    },
+    "ebay-fee-calculator": {
+      "name": "eBay Ücret Hesaplama",
+      "title": "eBay Ücret Hesaplama - Satış Komisyonu ve Kâr",
+      "summary": "Fiyatınızı, kargo ve maliyetlerinizi girerek eBay ücretlerini ve kârınızı görün. Oranlar kategorinize göre düzenlenebilir."
+    },
+    "email-signature-generator": {
+      "name": "E-posta İmzası Oluşturucu",
+      "title": "E-posta İmzası Oluşturucu - Ücretsiz HTML İmza",
+      "summary": "Bilgilerinizi doldurun, önizlemeyi kontrol edin ve profesyonel bir e-posta imzasını kopyalayın."
+    },
+    "etsy-fee-calculator": {
+      "name": "Etsy Ücret Hesaplama",
+      "title": "Etsy Ücret Hesaplama - Satış Başına Kârınızı Bulun",
+      "summary": "Fiyatınızı, kargo ve maliyetlerinizi girerek tüm Etsy ücretlerini ve elinizde kalanı görün. Tüm oranlar düzenlenebilir."
+    },
+    "fancy-text-generator": {
+      "name": "Süslü Yazı Oluşturucu",
+      "title": "Süslü Yazı Oluşturucu - Kopyala Yapıştır Havalı Fontlar",
+      "summary": "Bir kez yazın ve metninizi 19 stilde görün; her birinde Kopyala düğmesi var."
+    },
+    "find-and-replace": {
+      "name": "Bul ve Değiştir",
+      "title": "Metinde Bul ve Değiştir - Ücretsiz Online Araç",
+      "summary": "Metninizi yapıştırın, neyi bulacağınızı ve yerine neyi koyacağınızı yazın; sonucu ve değiştirme sayısını hemen görün."
+    },
+    "flv-to-mp4": {
+      "name": "FLV MP4 Dönüştürücü",
+      "title": "FLV MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir FLV videosu seçin ve MP4 dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
+    },
+    "fraction-calculator": {
+      "name": "Kesir Hesaplama",
+      "title": "Kesir Hesaplama - Toplama, Çıkarma, Çarpma, Bölme",
+      "summary": "Kesirler, tam sayılı kesirler, tam sayılar ve ondalık sayılarla işlem yapın ve sonucu sadeleştirilmiş olarak alın."
+    },
+    "fuel-cost-calculator": {
+      "name": "Yakıt Maliyeti Hesaplama",
+      "title": "Yakıt Maliyeti Hesaplama - Yolculuk Maliyeti, L/100 km",
+      "summary": "Yolculuk mesafesini, yakıt tüketiminizi ve yakıt fiyatını girerek ne kadar yakıt gerektiğini ve yolculuğun maliyetini görün."
+    },
+    "gpa-calculator": {
+      "name": "GPA ve Not Ortalaması Hesaplama",
+      "title": "GPA Hesaplama ve Final Notu Hesaplama",
+      "summary": "Notlarınız ve kredilerinizden GPA'nizi hesaplayın, genel GPA'nize yeni bir dönem ekleyin ve istediğiniz nota ulaşmak için finalde ne almanız gerektiğini görün."
+    },
+    "gst-calculator": {
+      "name": "GST Hesaplama",
+      "title": "GST Hesaplama - GST Ekle veya Çıkar, CGST ve SGST",
+      "summary": "Net fiyata GST ekleyin veya brüt fiyattan çıkarın; isterseniz vergiyi CGST ve SGST olarak bölün."
+    },
+    "hash-generator": {
+      "name": "Karma (Hash) Oluşturucu",
+      "title": "Hash Oluşturucu - SHA-256, SHA-1, SHA-512 Online",
+      "summary": "Metnin veya herhangi bir dosyanın SHA-1, SHA-256, SHA-384 ve SHA-512 karmalarını oluşturun, indirdiğiniz dosyayı size verilen sağlama toplamıyla karşılaştırın."
+    },
+    "heic-to-jpg": {
+      "name": "HEIC JPG Dönüştürücü",
+      "title": "HEIC JPG Dönüştürücü - iPhone Fotoğrafları, Yükleme Yok",
+      "summary": "iPhone'unuzdan HEIC fotoğrafları ekleyin ve her cihazda açılan JPG dosyaları alın. Hiçbir şey yüklenmez."
+    },
+    "html-formatter": {
+      "name": "HTML Biçimlendirici",
+      "title": "HTML Biçimlendirici - HTML'i Online Düzenleyin ve Girintileyin",
+      "summary": "HTML yapıştırın ve her etiketin ayrı satırda, girintilerin tutarlı olduğu hâlini geri alın."
+    },
+    "image-compressor": {
+      "name": "Görsel Sıkıştırıcı",
+      "title": "Görsel Sıkıştırıcı - JPG, PNG ve WebP Boyutunu Küçültün",
+      "summary": "Fotoğrafları ve grafikleri hiçbir yere yüklemeden küçültün. Her şey tarayıcınızın içinde çalışır."
+    },
+    "image-converter": {
+      "name": "Görsel Dönüştürücü",
+      "title": "Görsel Dönüştürücü - JPG, PNG ve WebP Dönüştürme",
+      "summary": "Bir görseli saniyeler içinde bir biçimden diğerine çevirin. Dönüştürme tarayıcınızda gizlice çalışır."
+    },
+    "image-cropper": {
+      "name": "Görsel Kırpma",
+      "title": "Görsel Kırpma - Fotoğrafları İstediğiniz Boyut ve Oranda Kırpın",
+      "summary": "Bir fotoğraf seçin, en boy oranını belirleyin, kırpma kutusunu taşıyıp yakınlaştırın ve kırpılmış görseli indirin."
+    },
+    "image-resizer": {
+      "name": "Görsel Boyutlandırma",
+      "title": "Görsel Boyutlandırma - Genişlik ve Yüksekliği Değiştirin",
+      "summary": "Tam bir boyut belirleyin, yüzdeyle ölçekleyin veya hazır bir ayar seçin. Boyutlandırma tarayıcınızda gizlice yapılır."
+    },
+    "image-rotator": {
+      "name": "Görsel Döndürme",
+      "title": "Resmi Online Döndür - Fotoğrafları Çevirin ve Yansıtın",
+      "summary": "Fotoğrafları doğru yöne çevirin veya yansıtın. Sola ya da sağa döndürün, ters çevirin ve aynı biçimde indirin."
+    },
+    "image-to-base64": {
+      "name": "Görselden Base64'e",
+      "title": "Görselden Base64'e Dönüştürücü - Data URI Oluşturucu",
+      "summary": "Bir görsel ekleyin ve Base64 metni, data URI, HTML img etiketi veya CSS arka planı olarak kopyalayın."
+    },
+    "image-to-pdf": {
+      "name": "Görselden PDF'e",
+      "title": "Görselden PDF'e - JPG ve PNG'yi Tek PDF'te Birleştirin",
+      "summary": "JPG, PNG veya WebP görselleri ekleyin, sıraya koyun, sayfa boyutunu seçin ve tek bir PDF indirin."
+    },
+    "image-to-text": {
+      "name": "Görselden Metne",
+      "title": "Görselden Metne - Cihazınızda Çalışan Ücretsiz OCR",
+      "summary": "Metin içeren bir resmi, kopyalayıp düzenleyebileceğiniz metne çevirin; 14 dil desteklenir. Okuma cihazınızda yapılır ve hiçbir şey yüklenmez."
+    },
+    "invoice-generator": {
+      "name": "Fatura Oluşturucu",
+      "title": "Fatura Oluşturucu - Ücretsiz PDF Fatura, Üyelik Yok",
+      "summary": "Kimin kime fatura kestiğini yazın, kalemlerinizi ekleyin ve toplamları hesaplanmış bir PDF fatura indirin."
+    },
+    "javascript-minifier": {
+      "name": "JavaScript Küçültücü",
+      "title": "JavaScript Küçültücü - JS'i Online Sıkıştırın ve Küçültün",
+      "summary": "JavaScript yapıştırarak daha küçük ve daha hızlı yüklenen bir dosya elde edin. Yorumlar ve boşluklar kalkar, yerel adlar kısalır; kodun yaptığı iş değişmez."
+    },
+    "jpg-to-pdf": {
+      "name": "JPG PDF Dönüştürücü",
+      "title": "JPG PDF Dönüştürücü - Fotoğraflardan PDF, Yükleme Yok",
+      "summary": "JPG fotoğrafları ekleyin, sıraya koyun ve tek bir PDF olarak indirin. Hiçbir şey yüklenmez."
+    },
+    "jpg-to-png": {
+      "name": "JPG PNG Dönüştürücü",
+      "title": "JPG PNG Dönüştürücü - Ücretsiz, Gizli, Yükleme Yok",
+      "summary": "JPG fotoğrafları ekleyin ve PNG dosyaları alın. Hiçbir şey yüklenmez, bu yüzden kişisel resimler için güvenlidir."
+    },
+    "json-formatter": {
+      "name": "JSON Biçimlendirici",
+      "title": "JSON Biçimlendirici - JSON'u Düzenleyin ve Küçültün",
+      "summary": "JSON yapıştırarak girintilerle okunaklı hâle getirin, tek satıra sıkıştırın veya anahtarlarını sıralayın. Hatalarda satır ve sütun gösterilir."
+    },
+    "json-to-csv": {
+      "name": "JSON CSV Dönüştürücü",
+      "title": "JSON CSV Dönüştürücü - Ücretsiz ve Gizli",
+      "summary": "Nesnelerden oluşan bir JSON dizisini, doğrudan tarayıcınızda bir elektronik tabloda açabileceğiniz CSV'ye çevirin."
+    },
+    "json-validator": {
+      "name": "JSON Doğrulayıcı",
+      "title": "JSON Doğrulayıcı - JSON'u Online Kontrol Edin, Hataları Bulun",
+      "summary": "JSON yapıştırın; geçerli olup olmadığını hemen öğrenin, değilse ilk hatanın nerede olduğunu görün."
+    },
+    "jwt-decoder": {
+      "name": "JWT Çözücü",
+      "title": "JWT Çözücü - JSON Web Token'ı Online Okuyun",
+      "summary": "Bir JWT'yi çözerek başlığını, taleplerini ve geçerlilik süresini görün. Jetonunuz tarayıcınızda kalır."
+    },
+    "loan-emi-calculator": {
+      "name": "Kredi EMI Hesaplama",
+      "title": "Kredi EMI Hesaplama - Aylık Taksit ve Faiz",
+      "summary": "Kredi tutarını, faiz oranını ve vadeyi girerek aylık taksiti, toplam faizi ve taksit taksit ödeme planını görün."
+    },
+    "lorem-ipsum-generator": {
+      "name": "Lorem Ipsum Oluşturucu",
+      "title": "Lorem Ipsum Oluşturucu - Tasarımlar İçin Örnek Metin",
+      "summary": "Tasarımlar ve taslaklar için örnek metin oluşturun: paragraf, cümle veya kelime seçin ve sonucu kopyalayın."
+    },
+    "markup-calculator": {
+      "name": "Kâr Payı (Markup) Hesaplama",
+      "title": "Markup Hesaplama - Fiyat, Kâr ve Marj",
+      "summary": "Maliyeti markup ile satış fiyatına çevirin ya da fiyat ve marjdan geriye doğru hesaplayın; kâr, markup ve marjı birlikte görün."
+    },
+    "mkv-to-avi": {
+      "name": "MKV AVI Dönüştürücü",
+      "title": "MKV AVI Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MKV videosu seçin ve AVI dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
+    },
+    "mkv-to-mp4": {
+      "name": "MKV MP4 Dönüştürücü",
+      "title": "MKV MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MKV videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
+    },
+    "morse-code-translator": {
+      "name": "Mors Alfabesi Çevirici",
+      "title": "Mors Alfabesi Çevirici - Metinden Morsa ve Geri",
+      "summary": "Kelimeleri nokta ve çizgilere çevirin veya Mors kodunu çözün; bip sesleriyle dinleyin."
+    },
+    "mortgage-calculator": {
+      "name": "Konut Kredisi Hesaplama",
+      "title": "Konut Kredisi Hesaplama - Vergili Aylık Ödeme",
+      "summary": "Ev fiyatı, peşinat, faiz oranı ve vadeye göre aylık konut kredisi ödemenizi görün; emlak vergisi, sigorta ve HOA ücretleri de eklenir."
+    },
+    "mov-to-gif": {
+      "name": "MOV GIF Dönüştürücü",
+      "title": "MOV GIF Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MOV videosu seçin ve ondan kısa bir hareketli GIF yapın. Nereden başlayacağını, ne kadar süreceğini, genişliğini ve akıcılığını siz seçersiniz."
+    },
+    "mov-to-mp4": {
+      "name": "MOV MP4 Dönüştürücü",
+      "title": "MOV MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MOV videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
+    },
+    "mp4-to-avi": {
+      "name": "MP4 AVI Dönüştürücü",
+      "title": "MP4 AVI Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MP4 videosu seçin ve AVI dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
+    },
+    "mp4-to-gif": {
+      "name": "MP4 GIF Dönüştürücü",
+      "title": "MP4 GIF Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MP4 videosu seçin ve ondan kısa bir hareketli GIF yapın. Nereden başlayacağını, ne kadar süreceğini, genişliğini ve akıcılığını siz seçersiniz."
+    },
+    "mp4-to-mov": {
+      "name": "MP4 MOV Dönüştürücü",
+      "title": "MP4 MOV Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MP4 videosu seçin ve MOV dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
+    },
+    "mp4-to-mp3": {
+      "name": "MP4 MP3 Dönüştürücü",
+      "title": "MP4 MP3 Dönüştürücü - Sesi Ücretsiz Ayıklayın",
+      "summary": "Bir videonun sesini MP3 dosyasına çevirin. Kaliteyi seçip indirin; videonuz yüklenmez."
+    },
+    "mp4-to-webm": {
+      "name": "MP4 WebM Dönüştürücü",
+      "title": "MP4 WebM Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MP4 videosu seçin ve WebM dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
+    },
+    "mpeg-to-mp4": {
+      "name": "MPEG MP4 Dönüştürücü",
+      "title": "MPEG MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MPEG videosu seçin ve MP4 dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
+    },
+    "mts-to-mp4": {
+      "name": "MTS MP4 Dönüştürücü",
+      "title": "MTS MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir MTS videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
+    },
+    "number-base-converter": {
+      "name": "Sayı Tabanı Dönüştürücü",
+      "title": "Sayı Tabanı Dönüştürücü - İkili, Onlu, Onaltılı, Sekizli",
+      "summary": "Bir sayıyı bir tabanda yazın ve ikili, sekizli, onlu ve onaltılı olarak, ayrıca 36'ya kadar herhangi bir tabanda görün."
+    },
+    "number-to-words": {
+      "name": "Sayıyı Yazıya Çevirme",
+      "title": "Sayıyı Yazıya Çevirme - Sayılar ve Çek Tutarları",
+      "summary": "Sayıları yazıya çevirin; negatif sayılar, ondalıklar ve dolar, sterlin veya euro cinsinden çek tutarları dahil."
+    },
+    "online-timer": {
+      "name": "Online Zamanlayıcı",
+      "title": "Online Zamanlayıcı - Alarmlı Ücretsiz Geri Sayım",
+      "summary": "Hızlı ayarlar, duraklatma ve devam ettirme ile süre dolunca ses çalan basit bir geri sayım zamanlayıcısı."
+    },
+    "pace-calculator": {
+      "name": "Koşu Temposu Hesaplama",
+      "title": "Koşu Temposu Hesaplama - Tempo, Hız ve Yarış Süreleri",
+      "summary": "Bir mesafe ve süre girerek tempo ve hızınızı alın, bunun diğer yarış mesafelerinde ne anlama gelebileceğini görün."
+    },
+    "password-generator": {
+      "name": "Parola Oluşturucu",
+      "title": "Parola Oluşturucu - Güçlü Rastgele Parolalar Oluşturun",
+      "summary": "Tek tıkla güçlü, rastgele bir parola oluşturun. Uzunluğu ve kullanılacak karakter türlerini seçin."
+    },
+    "password-strength-checker": {
+      "name": "Parola Gücü Kontrolü",
+      "title": "Parola Gücü Kontrolü - Parolanız Ne Kadar Güçlü?",
+      "summary": "Parolanızın ne kadar güçlü olduğunu ve nasıl daha güçlü yapabileceğinizi öğrenin. Her şey cihazınızda kontrol edilir."
+    },
+    "pdf-compressor": {
+      "name": "PDF Sıkıştırma",
+      "title": "PDF Sıkıştırma - PDF Dosyalarını Online Küçültün",
+      "summary": "Bir PDF seçin, sıkıştırma düzeyini belirleyin ve daha küçük bir dosya indirin. Fotoğraflardan ve taramalardan oluşan PDF'lerde en iyi sonucu verir."
+    },
+    "pdf-merger": {
+      "name": "PDF Birleştirme",
+      "title": "PDF Birleştirme - PDF Dosyalarını Tek Dosyada Birleştirin",
+      "summary": "İki veya daha fazla PDF dosyası ekleyin, sıraya koyun ve birleştirilmiş tek bir PDF indirin."
+    },
+    "pdf-metadata-viewer": {
+      "name": "PDF Meta Veri Görüntüleyici",
+      "title": "PDF Meta Veri Görüntüleyici - Yazar, Tarih ve Üretici",
+      "summary": "Bir PDF ekleyerek belge özelliklerini görün: kimin, hangi programla, ne zaman oluşturduğu ve kaç sayfa olduğu."
+    },
+    "pdf-page-deleter": {
+      "name": "PDF Sayfa Silme",
+      "title": "PDF Sayfası Sil Online - Sayfaları Ücretsiz Kaldırın",
+      "summary": "İstemediğiniz sayfaları, örneğin 2, 5-7 gibi yazın ve bunlar olmadan yeni bir PDF alın."
+    },
+    "pdf-page-extractor": {
+      "name": "PDF Sayfa Ayıklama",
+      "title": "PDF Sayfa Ayıklama - PDF Sayfalarını Çıkarın veya Silin",
+      "summary": "Bir PDF seçin, tutmak veya silmek istediğiniz sayfaları yazın ve yeni PDF'i indirin."
+    },
+    "pdf-rotator": {
+      "name": "PDF Döndürme",
+      "title": "PDF Döndür Online - PDF Sayfalarını Ücretsiz Çevirin",
+      "summary": "Yan veya ters duran sayfaları düzeltin. Tüm sayfaları ya da yalnızca seçtiklerinizi döndürün ve yeni PDF'i indirin."
+    },
+    "pdf-splitter": {
+      "name": "PDF Bölme",
+      "title": "PDF Bölme - PDF'i Sayfaya veya Aralığa Göre Ayırın",
+      "summary": "Bir PDF seçin ve her sayfaya, birkaç sayfada bir ya da özel sayfa aralıklarına göre bölün. Birden fazla dosya birlikte ZIP olarak kaydedilir."
+    },
+    "pdf-to-jpg": {
+      "name": "PDF JPG Dönüştürücü",
+      "title": "PDF JPG Dönüştürücü - PDF Sayfalarını Görsele Çevirin",
+      "summary": "PDF'in her sayfasını JPG görseline çevirin. Çözünürlüğü ve kaliteyi seçin, ardından tek bir görsel veya ZIP indirin."
+    },
+    "pdf-to-text": {
+      "name": "PDF Metne Dönüştürme",
+      "title": "PDF Metne Dönüştürme - PDF'ten Metin Çıkarın",
+      "summary": "Bir PDF'teki tüm metni sayfa sayfa ayıklayın, ardından kopyalayın veya düz metin dosyası olarak indirin."
+    },
+    "pdf-watermark": {
+      "name": "PDF Filigran Ekleme",
+      "title": "PDF'e Filigran Ekle Online - Ücretsiz Metin Filigranı",
+      "summary": "PDF sayfalarının üzerine metin damgası basın. Sözcükleri, boyutu, rengi, yönü ve ne kadar soluk olacağını seçin."
+    },
+    "percentage-calculator": {
+      "name": "Yüzde Hesaplama",
+      "title": "Yüzde Hesaplama - Yüzdesini Bulma, Değişim ve Dahası",
+      "summary": "Dört yaygın yüzde hesabı tek yerde; siz yazarken anında sonuç verir."
+    },
+    "png-to-jpg": {
+      "name": "PNG JPG Dönüştürücü",
+      "title": "PNG JPG Dönüştürücü - Daha Küçük Dosyalar, Ücretsiz",
+      "summary": "PNG görselleri ekleyin ve kalite kaydırıcısıyla daha küçük JPG dosyaları alın. Hiçbir şey yüklenmez."
+    },
+    "profit-margin-calculator": {
+      "name": "Kâr Marjı Hesaplama",
+      "title": "Kâr Marjı Hesaplama - Marj, Markup ve Fiyat",
+      "summary": "Bir şeyin maliyetini ve satış fiyatını girerek kârı, marjı ve markup'ı görün; ya da hedef marj veya markup belirleyip fiyatı bulun."
+    },
+    "qr-code-generator": {
+      "name": "QR Kod Oluşturucu",
+      "title": "QR Kod Oluşturucu - Ücretsiz, Üyeliksiz, PNG ve SVG",
+      "summary": "Bir bağlantı veya herhangi bir metin yazın ya da yapıştırın; PNG veya SVG olarak indirebileceğiniz bir QR kod alın. Kod tarayıcınızda oluşturulur."
+    },
+    "random-number-generator": {
+      "name": "Rastgele Sayı Üretici",
+      "title": "Rastgele Sayı Üretici - Hızlıca Rastgele Sayı Seçin",
+      "summary": "En küçük ve en büyük sayıyı ve kaç sayı istediğinizi seçin. Çekiliş için, örneğin piyango veya tombala numaraları, Tekrarsız seçeneğini açın."
+    },
+    "random-picker-wheel": {
+      "name": "Rastgele Seçim Çarkı",
+      "title": "Rastgele Seçim Çarkı - Çevirin ve İsim Seçin",
+      "summary": "İsimleri veya seçenekleri girin, çarkı çevirin ve kararı şansa bırakın. Kazananı çıkarıp tekrar çevirerek birkaç kişi seçebilirsiniz."
+    },
+    "remove-duplicate-lines": {
+      "name": "Yinelenen Satırları Kaldırma",
+      "title": "Yinelenen Satırları Kaldır - Ücretsiz Online Araç",
+      "summary": "Bir liste yapıştırın ve tekrar eden her satırın kaldırıldığı hâlini alın. Her satırın ilk kopyası özgün sırasıyla korunur."
+    },
+    "remove-extra-spaces": {
+      "name": "Fazla Boşlukları Kaldırma",
+      "title": "Fazla Boşlukları Kaldır - Metindeki Boşlukları Temizleyin",
+      "summary": "Metin yapıştırın; çift boşlukları, satır sonlarındaki boşlukları, webden kopyalanan tuhaf boşlukları ve fazla boş satırları kaldırın."
+    },
+    "reorder-pdf-pages": {
+      "name": "PDF Sayfalarını Yeniden Sıralama",
+      "title": "PDF Sayfalarını Yeniden Sırala - Taşı ve Sil",
+      "summary": "PDF'inizin her sayfasını küçük resim olarak görün, sayfaları yeni bir sıraya taşıyın, gerekmeyenleri kaldırın ve sonucu kaydedin."
+    },
+    "roas-break-even-calculator": {
+      "name": "ROAS Başa Baş Hesaplama",
+      "title": "Başa Baş ROAS Hesaplama - Kâr İçin Gereken ROAS",
+      "summary": "Tek bir siparişin fiyatını ve maliyetlerini girerek reklamların başa baş olduğu ROAS'ı ve kâr hedefi için gereken ROAS'ı bulun."
+    },
+    "roas-calculator": {
+      "name": "ROAS Hesaplama",
+      "title": "ROAS Hesaplama - Reklam Harcaması Getirisi ve Başa Baş",
+      "summary": "Reklam harcamanızı ve getirdiği geliri girerek ROAS'ı alın. Kâr marjınızı ekleyerek başa baş ROAS'ı ve reklam harcamasından sonraki kârı görün."
+    },
+    "roi-calculator": {
+      "name": "ROI Hesaplama",
+      "title": "ROI Hesaplama - Yatırım Getirisi ve Yıllık Oran",
+      "summary": "Yatırdığınız tutarı ve şimdiki değerini girerek kârı, yatırım getirisini ve yılları da eklerseniz ortalama yıllık getiriyi görün."
+    },
+    "roman-numeral-converter": {
+      "name": "Roma Rakamı Dönüştürücü",
+      "title": "Roma Rakamı Dönüştürücü - Sayıdan Roma Rakamına ve Geri",
+      "summary": "Bir sayı veya Roma rakamı yazın, diğerini hemen alın."
+    },
+    "salary-calculator": {
+      "name": "Maaş Hesaplama",
+      "title": "Maaş Hesaplama - Saatlik, Aylık ve Yıllık Ücret",
+      "summary": "Herhangi bir dönem için ücretinizi girerek saatlik, günlük, haftalık, iki haftalık, aylık ve yıllık karşılığını görün. Ardından net ele geçen ücretinizi tahmin edin."
+    },
+    "sales-tax-calculator": {
+      "name": "Satış Vergisi Hesaplama",
+      "title": "Satış Vergisi Hesaplama - Vergi Ekle veya Çıkar",
+      "summary": "Kendi birleşik oranınızı kullanarak bir fiyata satış vergisi ekleyin ya da toplamdan çıkarın."
+    },
+    "shipping-cost-calculator": {
+      "name": "Kargo Ücreti Hesaplama",
+      "title": "Kargo Ücreti Hesaplama - Hacimsel ve Faturalanan Ağırlık",
+      "summary": "Paket boyutunu, ağırlığını ve kargo firmanızın tarifesini girerek hacimsel ağırlığı, faturalanan ağırlığı ve kargo ücretini görün."
+    },
+    "shopify-profit-calculator": {
+      "name": "Shopify Kâr Hesaplama",
+      "title": "Shopify Kâr Hesaplama - Sipariş ve Aylık Kâr",
+      "summary": "Tipik bir siparişi girerek Shopify ücretleri ve maliyetleriniz sonrasında sipariş başına kârı, marjı ve aylık kârı görün."
+    },
+    "sign-pdf": {
+      "name": "PDF İmzalama",
+      "title": "PDF İmzala Online - İmzanızı Çizin veya Yazın",
+      "summary": "İmzanızı çizin veya yazın, PDF'inizin herhangi bir sayfasına yerleştirin ve imzalı kopyayı kaydedin; hepsi tarayıcınızda."
+    },
+    "slug-generator": {
+      "name": "Slug Oluşturucu",
+      "title": "Slug Oluşturucu - Başlıktan URL Slug'ı Oluşturun",
+      "summary": "Bir sayfa başlığından veya herhangi bir metinden düzenli, aramaya uygun bir URL slug'ı oluşturun."
+    },
+    "stopwatch": {
+      "name": "Kronometre",
+      "title": "Online Kronometre - Tur Süreli Ücretsiz Kronometre",
+      "summary": "Her şeyi hassas bir kronometreyle ölçün. Turları kaydedin ve en hızlı ile en yavaşı bir bakışta görün."
+    },
+    "storage-calculator": {
+      "name": "Depolama Hesaplama",
+      "title": "Depolama Hesaplama - GB, MB, TB ve Kaç Dosya Sığar",
+      "summary": "Veri boyutlarını ondalık ve ikili birimler arasında dönüştürün ve belirli bir depolama alanına belirli boyutta kaç dosya sığacağını hesaplayın."
+    },
+    "svg-to-png": {
+      "name": "SVG PNG Dönüştürücü",
+      "title": "SVG PNG Dönüştürücü - Ücretsiz, Cihazınızda",
+      "summary": "Bir SVG'yi seçtiğiniz boyutta net bir PNG, JPG veya WebP resmine çevirin, yüklemeden."
+    },
+    "text-diff-checker": {
+      "name": "Metin Karşılaştırma",
+      "title": "Metin Karşılaştırma - İki Metni Yan Yana Karşılaştırın",
+      "summary": "Orijinal ve değiştirilmiş bir sürümü yapıştırarak hangi satırların eklendiğini, kaldırıldığını veya korunduğunu, değişen kelimeler vurgulanmış olarak görün."
+    },
+    "text-formatter": {
+      "name": "Metin Biçimlendirici",
+      "title": "Metin Biçimlendirici - Fazla Boşluk ve Satır Sonlarını Silin",
+      "summary": "Metninizi yapıştırın ve fazla boşlukları, boş satırları ve yinelenen satırları kaldırma ya da satırları sıralama gibi ihtiyacınız olan temizlik adımlarını işaretleyin."
+    },
+    "text-reverser": {
+      "name": "Metin Ters Çevirici",
+      "title": "Metin Ters Çevirici - Metni, Kelimeleri ve Satırları Tersine Çevirin",
+      "summary": "Metninizi dört şekilde tersine çevirin: her karakter, kelimelerin sırası, her kelimenin içindeki harfler veya satırların sırası."
+    },
+    "text-sorter": {
+      "name": "Metin Sıralayıcı",
+      "title": "Metin Sıralayıcı - Satırları Online Alfabetik Sıralayın",
+      "summary": "Bir liste yapıştırın ve satırları alfabetik, doğal sıra, sayıya göre, uzunluğa göre veya rastgele sıralayın."
+    },
+    "text-to-binary": {
+      "name": "Metni İkili Koda Dönüştürme",
+      "title": "Metni İkili Koda Dönüştürme - İkili, Hex ve Onlu",
+      "summary": "Metni ikili, onaltılı, onlu veya sekizli kodlara ve geri dönüştürün."
+    },
+    "time-zone-converter": {
+      "name": "Saat Dilimi Dönüştürücü",
+      "title": "Saat Dilimi Dönüştürücü - Dünya Saatlerini Karşılaştırın",
+      "summary": "Bir saat diliminde tarih ve saat girin; dünyanın büyük şehirlerinde saatin kaç olduğunu, gün farklıysa günü de görün."
+    },
+    "tip-calculator": {
+      "name": "Bahşiş Hesaplama",
+      "title": "Bahşiş Hesaplama - Hesabı ve Bahşişi Bölüşün",
+      "summary": "Hesabınıza bahşiş ekleyin, yüzdeyi seçin ve toplamı masadaki herkes arasında adilce bölüşün."
+    },
+    "unit-converter": {
+      "name": "Birim Çevirici",
+      "title": "Birim Çevirici - Uzunluk, Ağırlık, Sıcaklık ve Dahası",
+      "summary": "Bir kategori seçin, değer girin ve siz yazarken metrik, ABD ve İngiliz birimleri arasında çevrildiğini görün."
+    },
+    "unix-timestamp-converter": {
+      "name": "Unix Zaman Damgası Dönüştürücü",
+      "title": "Unix Zaman Damgası Dönüştürücü - Epoch'tan Tarihe",
+      "summary": "Unix epoch saniyelerini veya milisaniyelerini tarihe, tarihi de zaman damgasına çevirin. Güncel saati canlı görün."
+    },
+    "url-encoder-decoder": {
+      "name": "URL Kodlayıcı / Çözücü",
+      "title": "URL Kodlama ve Çözme - Yüzde Kodlama Online",
+      "summary": "Bir URL'deki özel karakterleri %XX kodlarıyla kodlayın veya URL'yi okunabilir metne geri çözün."
+    },
+    "url-shortener": {
+      "name": "URL Kısaltıcı",
+      "title": "URL Kısaltıcı - Ücretsiz Kısa Bağlantı, Üyelik Yok",
+      "summary": "Uzun bir bağlantı yapıştırın ve insanları aynı sayfaya götüren kısa bir bağlantı alın. Kopyalayın ve her yerde paylaşın."
+    },
+    "utm-link-builder": {
+      "name": "UTM Bağlantı Oluşturucu",
+      "title": "UTM Bağlantı Oluşturucu - Bağlantılara Kampanya Takibi Ekleyin",
+      "summary": "Herhangi bir web adresine kampanya takip etiketleri ekleyin; analitik araçlarınız her ziyaretçiyi hangi bağlantının, e-postanın veya reklamın getirdiğini göstersin."
+    },
+    "uuid-generator": {
+      "name": "UUID Oluşturucu",
+      "title": "UUID Oluşturucu - Rastgele v4 UUID'ler Online",
+      "summary": "Tek seferde bir veya 1.000'e kadar rastgele UUID (GUID olarak da bilinir) oluşturun ve hepsini kopyalayın."
+    },
+    "vat-calculator": {
+      "name": "KDV Hesaplama",
+      "title": "KDV Hesaplama - Fiyata KDV Ekle veya Çıkar",
+      "summary": "Net fiyata KDV ekleyin ya da brüt fiyattan KDV'yi çıkarın; net, KDV ve toplam tutarları görün."
+    },
+    "video-compressor": {
+      "name": "Video Sıkıştırıcı",
+      "title": "Video Sıkıştırıcı - Video Dosyasını Küçültün",
+      "summary": "Hafiften güçlüye üç basit düzeyle bir videonun boyutunu azaltın. Videonuz asla yüklenmez."
+    },
+    "webm-to-mp4": {
+      "name": "WebM MP4 Dönüştürücü",
+      "title": "WebM MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir WebM videosu seçin ve MP4 dosyası alın. Dönüştürme cihazınızda yapılır, bu yüzden videonuz asla yüklenmez."
+    },
+    "webp-converter": {
+      "name": "WebP Dönüştürücü",
+      "title": "WebP Dönüştürücü - Görselleri WebP'ye ve WebP'den Çevirin",
+      "summary": "Daha hızlı web siteleri için görselleri WebP'ye çevirin ya da WebP dosyalarını her yerde açılan JPG veya PNG'ye dönüştürün."
+    },
+    "wmv-to-mp4": {
+      "name": "WMV MP4 Dönüştürücü",
+      "title": "WMV MP4 Dönüştürücü - Ücretsiz, Yükleme Yok",
+      "summary": "Bir WMV videosu seçin ve MP4 dosyası alın. FFmpeg tarayıcınızın içinde çalışır, bu yüzden videonuz asla yüklenmez."
+    },
+    "word-counter": {
+      "name": "Kelime Sayacı",
+      "title": "Kelime Sayacı - Kelime, Karakter ve Cümle Sayın",
+      "summary": "Metninizi yapıştırın veya yazın; kelime, karakter, cümle ve paragraf sayılarını okuma süresiyle birlikte görün."
+    },
+    "file-size-calculator": {
+      "name": "Dosya Boyutu Hesaplayıcı",
+      "title": "Dosya Boyutu Hesaplama - Video, Ses, Fotoğraf ve Yükleme Süresi",
+      "summary": "Bir videonun, şarkının veya resmin ne kadar yer tutacağını hesaplayın, dosyalarınızı toplayın ve gönderme süresini görün."
+    },
+    "auto-loan-calculator": {
+      "name": "Taşıt Kredisi Hesaplama",
+      "title": "Taşıt Kredisi Hesaplama - Vergi ve Takas Dahil Taksit",
+      "summary": "Peşinat, takas, vergi ve masraflarla aylık araç taksitini hesaplayın."
+    },
+    "payment-calculator": {
+      "name": "Taksit Hesaplama",
+      "title": "Taksit Hesaplama - Aylık Ödeme veya Ödeme Süresi",
+      "summary": "Kredinin taksitini ya da seçtiğiniz taksitle ne kadar sürede biteceğini bulun."
+    },
+    "amortization-calculator": {
+      "name": "Amortisman Hesaplayıcı",
+      "title": "Amortisman Hesaplayıcı - Ek Ödemeli Ödeme Planı",
+      "summary": "Her taksitin faiz ve anapara payını ve ek ödemenin kazancını görün."
+    },
+    "personal-loan-calculator": {
+      "name": "İhtiyaç Kredisi Hesaplama",
+      "title": "İhtiyaç Kredisi Hesaplama - Taksit, Ücret ve Maliyet",
+      "summary": "Taksiti, tahsis ücretinden sonra elinize geçen parayı ve maliyet oranını görün."
+    },
+    "business-loan-calculator": {
+      "name": "Ticari Kredi Hesaplama",
+      "title": "Ticari Kredi Hesaplama - Taksit, Toplam Maliyet ve Oran",
+      "summary": "İşletme kredisinin taksitini ve masraflar dahil toplam maliyetini tahmin edin."
+    },
+    "student-loan-calculator": {
+      "name": "Öğrenim Kredisi Hesaplama",
+      "title": "Öğrenim Kredisi Hesaplama - Süre ve Ek Ödeme",
+      "summary": "Geri ödemeyi planlayın; ek ödemenin süreyi ve faizi nasıl azalttığını görün."
+    },
+    "finance-calculator": {
+      "name": "Finans Hesap Makinesi",
+      "title": "Finans Hesaplayıcı - Gelecek Değer, Taksit, Faiz ve Süre",
+      "summary": "Paranın zaman değerini çözün: gelecek, bugünkü değer, ödeme, faiz veya dönem."
+    },
+    "interest-rate-calculator": {
+      "name": "Faiz Oranı Hesaplama",
+      "title": "Faiz Oranı Hesaplama - Kredinizin Faizini Bulun",
+      "summary": "Tutar, taksit ve ay sayısından kredinin yıllık faizini bulun."
+    },
+    "simple-interest-calculator": {
+      "name": "Basit Faiz Hesaplama",
+      "title": "Basit Faiz Hesaplama - Yıl, Ay veya Güne Göre",
+      "summary": "Yıl, ay veya gün için basit faizi ve toplam tutarı hesaplayın."
+    },
+    "apr-calculator": {
+      "name": "APR Hesaplama",
+      "title": "APR Hesaplama - Kredinin Gerçek Yıllık Maliyeti",
+      "summary": "Faiz ve masrafları tek yıllık orana çevirip teklifleri karşılaştırın."
+    },
+    "irr-calculator": {
+      "name": "IRR Hesaplama",
+      "title": "IRR Hesaplama - İç Verim Oranı ve NBD",
+      "summary": "Nakit akışlarının iç verim oranını ve net bugünkü değerini bulun."
+    },
+    "bond-calculator": {
+      "name": "Tahvil Hesaplama",
+      "title": "Tahvil Hesaplama - Fiyat, Getiri ve Kupon",
+      "summary": "Getiriden tahvil fiyatını veya fiyattan vadeye kadar getiriyi bulun."
+    },
+    "house-affordability-calculator": {
+      "name": "Ev Alım Gücü Hesaplama",
+      "title": "Ev Alım Gücü - Ne Kadarlık Ev Alabilirim?",
+      "summary": "Gelirinizin kaldırdığı ev fiyatını kredi, vergi ve sigortayla görün."
+    },
+    "rent-calculator": {
+      "name": "Kira Hesaplama",
+      "title": "Kira Hesaplama - Ne Kadar Kira Ödeyebilirim?",
+      "summary": "Gelir ve borçlarınıza göre rahat bir aylık kira bulun."
+    },
+    "real-estate-calculator": {
+      "name": "Gayrimenkul Hesaplama",
+      "title": "Gayrimenkul Hesaplama - Nakit Akışı ve Getiri",
+      "summary": "Kiralık mülkü nakit akışı, kapitalizasyon ve getiriyle değerlendirin."
+    },
+    "lease-calculator": {
+      "name": "Kiralama Hesaplama",
+      "title": "Leasing Hesaplama - Araç veya Ekipman Aylık Ödemesi",
+      "summary": "Fiyat, dönem sonu değeri, faiz ve süreden aylık ödemeyi tahmin edin."
+    },
+    "credit-card-payoff-calculator": {
+      "name": "Kredi Kartı Borcu Hesaplama",
+      "title": "Kredi Kartı Borcu - Kapatma Süresi ve Faizi",
+      "summary": "Kart borcunun ne kadarda biteceğini veya gereken ödemeyi görün."
+    },
+    "debt-consolidation-calculator": {
+      "name": "Borç Birleştirme Hesaplama",
+      "title": "Borç Birleştirme - Tek Kredi Daha Ucuz mu?",
+      "summary": "Borçlarınızı masrafıyla birlikte yeni bir krediyle karşılaştırın."
+    },
+    "depreciation-calculator": {
+      "name": "Amortisman Hesaplama",
+      "title": "Amortisman Hesaplama - Doğrusal ve Azalan Bakiye",
+      "summary": "Yıllık amortismanı ve defter değerini dört yöntemle hesaplayın."
+    },
+    "budget-calculator": {
+      "name": "Bütçe Hesaplama",
+      "title": "Bütçe Hesaplama - Aylık Bütçe ve 50/30/20",
+      "summary": "Ayınızı planlayın ve 50/30/20 ölçüsüyle karşılaştırın."
+    },
+    "cash-back-or-low-interest-calculator": {
+      "name": "Nakit İade mi Düşük Faiz mi",
+      "title": "Nakit İade mi Düşük Faiz mi? Karşılaştırma Aracı",
+      "summary": "Nakit iadeyi düşük faizli krediyle karşılaştırın."
+    },
+    "annuity-payout-calculator": {
+      "name": "Düzenli Ödeme Hesaplama",
+      "title": "Anüite Ödeme Hesaplama - Birikimden Aylık Gelir",
+      "summary": "Bir tutarın ayda ne ödeyeceğini veya ne kadar süreceğini görün."
+    },
+    "roth-ira-calculator": {
+      "name": "Roth IRA Hesaplama",
+      "title": "Roth IRA Hesaplama - Vergisiz Büyüme Karşılaştırması",
+      "summary": "Roth IRA değerini tahmin edip vergili hesapla karşılaştırın."
+    },
+    "savings-calculator": {
+      "name": "Birikim Hesaplayıcı",
+      "title": "Birikim Hesaplayıcı - Paranızın büyümesini görün",
+      "summary": "Aylık yatırım ve faizle birikiminizin nasıl büyüdüğünü görün."
+    },
+    "savings-goal-calculator": {
+      "name": "Birikim Hedefi Hesaplayıcı",
+      "title": "Birikim Hedefi Hesaplayıcı - Ayda ne kadar biriktirmeli",
+      "summary": "Hedefe zamanında ulaşmak için ayda ne biriktireceğinizi bulun."
+    },
+    "savings-withdrawal-calculator": {
+      "name": "Birikimden Çekim Hesaplayıcı",
+      "title": "Çekim Hesaplayıcı - Paranız ne kadar süre yeter",
+      "summary": "Sabit aylık çekimle birikiminizin ne kadar süreceğini bulun."
+    },
+    "how-long-to-save-calculator": {
+      "name": "Birikim Süresi Hesaplayıcı",
+      "title": "Ne Kadar Sürede Biriktiririm - Hedefe kalan süre",
+      "summary": "Birikim hedefinize kaç ayda ulaşacağınızı görün."
+    },
+    "future-value-calculator": {
+      "name": "Gelecek Değer Hesaplayıcı",
+      "title": "Gelecek Değer Hesaplayıcı - Paranın zaman değeri",
+      "summary": "Bugünkü paranız ve düzenli yatırımların ileride ne edeceğini bulun."
+    },
+    "investment-calculator": {
+      "name": "Yatırım Hesaplayıcı",
+      "title": "Yatırım Hesaplayıcı - Büyüme ve enflasyon sonrası değer",
+      "summary": "Yatırımın büyümesini ve enflasyon sonrası değerini tahmin edin."
+    }
   }
- }
 }

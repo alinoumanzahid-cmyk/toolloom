@@ -1,0 +1,49 @@
+{
+  "slug": "savings-goal-calculator",
+  "name": "Savings Goals Calculator",
+  "category": "calculators",
+  "title": "Savings Goal Calculator - How Much to Save a Month",
+  "description": "Find how much to save each month to reach a goal on time. Free and private.",
+  "summary": "Find how much to save each month to reach a goal on time.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your amounts and the yearly rate.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Find how much to save each month to reach a goal on time.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "To reach 20,000 in 5 years from 2,000 at 4%, save 264.83 a month.",
+    "Cutting the time to 3 years raises it to 464.77 a month."
+  ],
+  "faq": [
+    {
+      "q": "What if I already have enough?",
+      "a": "If your starting money grows past the goal by itself, the monthly amount is zero."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "savings-calculator",
+    "savings-withdrawal-calculator",
+    "compound-interest-calculator",
+    "finance-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

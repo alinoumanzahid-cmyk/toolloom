@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib die Beträge und den Jahreszins ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Berechne, was Geld und regelmäßige Einzahlungen später wert sind.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "10,000 plus 100 pro Monat bei 5 % sind nach 10 Jahren 31,998.32.",
+    "10,000 allein, jährlich mit 5 % verzinst, werden 16,288.95."
+  ],
+  "faq": [
+    {
+      "q": "Was bedeutet Zinsintervall?",
+      "a": "So oft werden Zinsen gutgeschrieben. Eingezahlt wird im selben Abstand."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce los importes y la tasa anual.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Mira cómo crecen tus ahorros con depósitos mensuales e intereses.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Ahorrando 200 al mes desde 5,000 al 4% tienes 36,904.12 en 10 años.",
+    "De esa cantidad, 29,000.00 es tu dinero y el resto son intereses."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuándo se añaden los intereses?",
+      "a": "Los intereses se añaden cada mes y los depósitos se hacen al final del mes."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

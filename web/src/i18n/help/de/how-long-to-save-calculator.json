@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib die Beträge und den Jahreszins ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Sieh, wie viele Monate du bis zu deinem Sparziel brauchst.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "Ab 1,000 erreichst du mit 300 pro Monat bei 4 % die 10,000 in 2 Jahren und 5 Monaten.",
+    "Mit 500 pro Monat dauert es 1 Jahr und 6 Monate."
+  ],
+  "faq": [
+    {
+      "q": "Und wenn das Ziel sehr weit ist?",
+      "a": "Bei mehr als 100 Jahren zeigt der Rechner das an."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

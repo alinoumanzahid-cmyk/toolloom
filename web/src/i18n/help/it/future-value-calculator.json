@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci gli importi e il tasso annuo.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Calcola quanto varranno in futuro denaro e versamenti.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "10,000 più 100 al mese al 5% valgono 31,998.32 dopo 10 anni.",
+    "10,000 da soli, al 5% annuo, diventano 16,288.95."
+  ],
+  "faq": [
+    {
+      "q": "Cos’è la frequenza di capitalizzazione?",
+      "a": "È ogni quanto si aggiungono gli interessi. Il versamento segue lo stesso intervallo."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

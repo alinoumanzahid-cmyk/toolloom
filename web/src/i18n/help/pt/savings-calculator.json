@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os valores e a taxa anual.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Veja sua poupança crescer com depósitos mensais e juros.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Poupando 200 por mês a partir de 5,000 a 4% você tem 36,904.12 em 10 anos.",
+    "Desse total, 29,000.00 é seu dinheiro e o resto são juros."
+  ],
+  "faq": [
+    {
+      "q": "Quando os juros são creditados?",
+      "a": "Os juros entram todo mês e os depósitos são feitos no fim do mês."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

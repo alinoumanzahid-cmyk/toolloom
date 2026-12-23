@@ -791,6 +791,36 @@
       "name": "Calculadora de Roth IRA",
       "title": "Calculadora de Roth IRA - Crecimiento sin impuestos",
       "summary": "Estima el valor de una Roth IRA y compáralo con una cuenta gravada."
+    },
+    "savings-calculator": {
+      "name": "Calculadora de ahorro",
+      "title": "Calculadora de ahorro - Mira cómo crece tu dinero",
+      "summary": "Mira cómo crecen tus ahorros con depósitos mensuales e intereses."
+    },
+    "savings-goal-calculator": {
+      "name": "Calculadora de metas de ahorro",
+      "title": "Calculadora de metas de ahorro - Cuánto ahorrar al mes",
+      "summary": "Calcula cuánto ahorrar cada mes para llegar a tu meta a tiempo."
+    },
+    "savings-withdrawal-calculator": {
+      "name": "Calculadora de retiradas de ahorros",
+      "title": "Calculadora de retiradas - Cuánto dura tu dinero",
+      "summary": "Averigua cuánto duran tus ahorros con una retirada mensual fija."
+    },
+    "how-long-to-save-calculator": {
+      "name": "Calculadora de tiempo de ahorro",
+      "title": "Cuánto tardaré en ahorrar - Tiempo hasta tu meta",
+      "summary": "Mira cuántos meses tardas en alcanzar tu meta de ahorro."
+    },
+    "future-value-calculator": {
+      "name": "Calculadora de valor futuro",
+      "title": "Calculadora de valor futuro - Tu dinero en el tiempo",
+      "summary": "Calcula cuánto valdrán tu dinero y tus depósitos más adelante."
+    },
+    "investment-calculator": {
+      "name": "Calculadora de inversión",
+      "title": "Calculadora de inversión - Crecimiento e inflación",
+      "summary": "Estima el crecimiento de una inversión y su valor tras la inflación."
     }
   }
 }

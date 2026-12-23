@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutarları ve yıllık oranı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Sabit aylık çekimle birikiminizin ne kadar süreceğini bulun.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "100,000 birikimden %4 ile ayda 1,000 çekmek 10 yıl 2 ay sürer.",
+    "Ayda 500 çekerseniz 27 yıl 7 ay sürer."
+  ],
+  "faq": [
+    {
+      "q": "Para sonsuza kadar yeter mi?",
+      "a": "Evet, aylık faiz en az çektiğiniz kadar ise."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}
