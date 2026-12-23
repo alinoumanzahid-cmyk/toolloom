@@ -825,7 +825,7 @@
     "daily-compound-interest-calculator": {
       "name": "Daily Compound Interest Calculator",
       "title": "Daily Compound Interest Calculator - Interest by Day",
-      "summary": "See how money grows when interest is added every day."
+      "summary": "Project daily compound interest with calendar or weekday schedules, recurring deposits and adjustable reinvestment."
     },
     "apy-calculator": {
       "name": "APY Calculator",

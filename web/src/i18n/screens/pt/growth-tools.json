@@ -6,7 +6,6 @@
     "note": "Apenas uma estimativa, não é aconselhamento financeiro.",
     "error.values": "Confira os dados informados.",
     "start": "Valor inicial",
-    "rate": "Taxa anual (%)",
     "years": "Anos",
     "finalBalance": "Saldo final",
     "interest": "Juros ou ganhos",
@@ -57,6 +56,18 @@
     "deposit.months": "Meses adicionais",
     "deposit.frequency": "Frequência do depósito",
     "deposit.month": "Mês",
-    "deposit.assumptions": "A taxa permanece constante. Os saldos mensais usam o rendimento mensal equivalente; créditos e tarifas bancárias podem variar. A frequência de capitalização converte APR em APY ou vice-versa."
+    "deposit.assumptions": "A taxa permanece constante. Os saldos mensais usam o rendimento mensal equivalente; créditos e tarifas bancárias podem variar. A frequência de capitalização converte APR em APY ou vice-versa.",
+    "daily.rate": "Taxa diária (%)",
+    "daily.calendar": "Dias de capitalização",
+    "daily.all": "Todos os dias do calendário",
+    "daily.weekdays": "Apenas dias úteis",
+    "daily.startDate": "Data de início",
+    "daily.reinvest": "Reinvestir ganhos positivos (%)",
+    "daily.interval": "Depositar a cada N dias de capitalização",
+    "daily.paidOut": "Total retirado",
+    "daily.activeDays": "Dias de capitalização",
+    "daily.day": "Dia",
+    "daily.payout": "Retirada",
+    "daily.assumptions": "Taxas anuais nominais usam base de 365 dias (260 para dias úteis). Sábados e domingos são excluídos, mas feriados locais não. Depósitos seguem os dias de capitalização. Ganhos positivos não reinvestidos são retirados; retornos negativos reduzem o saldo."
   }
 }

@@ -6,7 +6,6 @@
     "note": "Hanya perkiraan, bukan nasihat keuangan.",
     "error.values": "Periksa angka yang dimasukkan.",
     "start": "Jumlah awal",
-    "rate": "Suku bunga per tahun (%)",
     "years": "Tahun",
     "finalBalance": "Saldo akhir",
     "interest": "Bunga atau keuntungan",
@@ -57,6 +56,18 @@
     "deposit.months": "Bulan tambahan",
     "deposit.frequency": "Frekuensi setoran",
     "deposit.month": "Bulan",
-    "deposit.assumptions": "Suku bunga dianggap tetap. Saldo bulanan menggunakan imbal hasil bulanan ekuivalen; kredit dan biaya bank sebenarnya dapat berbeda. Frekuensi penggabungan mengonversi APR ke APY atau sebaliknya."
+    "deposit.assumptions": "Suku bunga dianggap tetap. Saldo bulanan menggunakan imbal hasil bulanan ekuivalen; kredit dan biaya bank sebenarnya dapat berbeda. Frekuensi penggabungan mengonversi APR ke APY atau sebaliknya.",
+    "daily.rate": "Tingkat harian (%)",
+    "daily.calendar": "Hari penggabungan",
+    "daily.all": "Setiap hari kalender",
+    "daily.weekdays": "Hanya hari kerja",
+    "daily.startDate": "Tanggal mulai",
+    "daily.reinvest": "Investasikan kembali keuntungan positif (%)",
+    "daily.interval": "Setor setiap N hari penggabungan",
+    "daily.paidOut": "Total pembayaran",
+    "daily.activeDays": "Hari penggabungan",
+    "daily.day": "Hari",
+    "daily.payout": "Pembayaran",
+    "daily.assumptions": "Suku bunga nominal tahunan menggunakan dasar 365 hari (260 untuk hari kerja). Sabtu dan Minggu dikecualikan, hari libur setempat tidak. Setoran mengikuti hari penggabungan. Keuntungan positif yang tidak diinvestasikan kembali dibayarkan, kerugian mengurangi saldo."
   }
 }

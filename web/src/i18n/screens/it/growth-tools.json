@@ -6,7 +6,6 @@
     "note": "Solo una stima, non è consulenza finanziaria.",
     "error.values": "Controlla i dati inseriti.",
     "start": "Importo iniziale",
-    "rate": "Tasso annuo (%)",
     "years": "Anni",
     "finalBalance": "Saldo finale",
     "interest": "Interessi o guadagni",
@@ -57,6 +56,18 @@
     "deposit.months": "Mesi aggiuntivi",
     "deposit.frequency": "Frequenza dei versamenti",
     "deposit.month": "Mese",
-    "deposit.assumptions": "Il tasso rimane costante. I saldi mensili utilizzano il rendimento mensile equivalente; accrediti e commissioni bancarie possono variare. La frequenza di capitalizzazione converte APR in APY o viceversa."
+    "deposit.assumptions": "Il tasso rimane costante. I saldi mensili utilizzano il rendimento mensile equivalente; accrediti e commissioni bancarie possono variare. La frequenza di capitalizzazione converte APR in APY o viceversa.",
+    "daily.rate": "Tasso giornaliero (%)",
+    "daily.calendar": "Giorni di capitalizzazione",
+    "daily.all": "Ogni giorno di calendario",
+    "daily.weekdays": "Solo giorni feriali",
+    "daily.startDate": "Data di inizio",
+    "daily.reinvest": "Reinvestire i guadagni positivi (%)",
+    "daily.interval": "Versare ogni N giorni di capitalizzazione",
+    "daily.paidOut": "Totale prelevato",
+    "daily.activeDays": "Giorni di capitalizzazione",
+    "daily.day": "Giorno",
+    "daily.payout": "Prelievo",
+    "daily.assumptions": "Il tasso annuo nominale usa 365 giorni (260 per i feriali). Sabato e domenica sono esclusi, ma non le festività locali. I versamenti seguono i giorni di capitalizzazione. I guadagni positivi non reinvestiti vengono prelevati; le perdite riducono il saldo."
   }
 }

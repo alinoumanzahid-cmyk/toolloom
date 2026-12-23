@@ -6,7 +6,6 @@
     "note": "Estimation seulement, pas un conseil financier.",
     "error.values": "Vérifiez les données saisies.",
     "start": "Montant de départ",
-    "rate": "Taux annuel (%)",
     "years": "Années",
     "finalBalance": "Solde final",
     "interest": "Intérêts ou gains",
@@ -57,6 +56,18 @@
     "deposit.months": "Mois supplémentaires",
     "deposit.frequency": "Fréquence des versements",
     "deposit.month": "Mois",
-    "deposit.assumptions": "Le taux reste constant. Les soldes mensuels utilisent le rendement mensuel équivalent ; les modalités de crédit et les frais bancaires peuvent varier. La fréquence de capitalisation permet de convertir APR en APY ou l’inverse."
+    "deposit.assumptions": "Le taux reste constant. Les soldes mensuels utilisent le rendement mensuel équivalent ; les modalités de crédit et les frais bancaires peuvent varier. La fréquence de capitalisation permet de convertir APR en APY ou l’inverse.",
+    "daily.rate": "Taux journalier (%)",
+    "daily.calendar": "Jours de capitalisation",
+    "daily.all": "Tous les jours calendaires",
+    "daily.weekdays": "Jours de semaine uniquement",
+    "daily.startDate": "Date de début",
+    "daily.reinvest": "Réinvestir les gains positifs (%)",
+    "daily.interval": "Verser tous les N jours de capitalisation",
+    "daily.paidOut": "Total des retraits",
+    "daily.activeDays": "Jours de capitalisation",
+    "daily.day": "Jour",
+    "daily.payout": "Retrait",
+    "daily.assumptions": "Le taux annuel nominal utilise une base de 365 jours (260 en semaine). Les samedis et dimanches sont exclus, mais pas les jours fériés locaux. Les versements suivent les jours de capitalisation. Les gains positifs non réinvestis sont retirés ; les pertes réduisent le solde."
   }
 }

@@ -6,7 +6,6 @@
     "note": "Yalnızca tahmindir, yatırım tavsiyesi değildir.",
     "error.values": "Girdiğiniz değerleri kontrol edin.",
     "start": "Başlangıç tutarı",
-    "rate": "Yıllık oran (%)",
     "years": "Yıl sayısı",
     "finalBalance": "Son bakiye",
     "interest": "Faiz veya kazanç",
@@ -57,6 +56,18 @@
     "deposit.months": "Ek aylar",
     "deposit.frequency": "Para yatırma sıklığı",
     "deposit.month": "Ay",
-    "deposit.assumptions": "Oran sabit kalır. Aylık bakiyeler eşdeğer aylık getiriyi kullanır; bankanın gerçek faiz ödeme ve ücretleri farklı olabilir. Bileşik sıklığı APR ile APY arasında dönüşüm sağlar."
+    "deposit.assumptions": "Oran sabit kalır. Aylık bakiyeler eşdeğer aylık getiriyi kullanır; bankanın gerçek faiz ödeme ve ücretleri farklı olabilir. Bileşik sıklığı APR ile APY arasında dönüşüm sağlar.",
+    "daily.rate": "Günlük oran (%)",
+    "daily.calendar": "Bileşik getiri günleri",
+    "daily.all": "Her takvim günü",
+    "daily.weekdays": "Yalnızca hafta içi",
+    "daily.startDate": "Başlangıç tarihi",
+    "daily.reinvest": "Pozitif kazancı yeniden yatır (%)",
+    "daily.interval": "Her N bileşik getiri gününde yatır",
+    "daily.paidOut": "Toplam çekilen",
+    "daily.activeDays": "Bileşik getiri günleri",
+    "daily.day": "Gün",
+    "daily.payout": "Çekilen",
+    "daily.assumptions": "Nominal yıllık oran 365 gün (hafta içi için 260) esas alınır. Cumartesi ve pazar hariçtir, yerel tatiller dahil kalır. Yatırımlar bileşik getiri günlerini izler. Yeniden yatırılmayan kazanç ödenir; zararlar bakiyeyi azaltır."
   }
 }

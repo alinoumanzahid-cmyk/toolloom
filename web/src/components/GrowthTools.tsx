@@ -6,11 +6,10 @@ import * as f from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
 
-export type GrowthVariant = 'daily' | 'sip' | 'stock';
+export type GrowthVariant = 'sip' | 'stock';
 type Out = { label: string; main: string; rows: [string, string, string?][] } | null;
 
 const START: Record<GrowthVariant, Record<string, string>> = {
-  daily: { start: '10000', rate: '5', days: '365' },
   sip: { sip: '5000', ret: '12', years: '10' },
   stock: {},
 };
@@ -21,7 +20,7 @@ export function GrowthTools({ variant }: { variant: GrowthVariant }) {
   const [v, setV] = useState(START[variant]);
   const [current, setCurrent] = useState('');
   const [lots, setLots] = useState<Lot[]>([{ shares: '100', price: '50' }, { shares: '50', price: '40' }]);
-  // s('start') s('rate') s('days') s('years') s('sip') s('ret') s('maturity') s('finalBalance')
+  // s('years') s('sip') s('ret') s('maturity') s('finalBalance')
   const keys = Object.keys(START[variant]);
   const n: Record<string, number> = {};
   let ok = true;
@@ -31,15 +30,12 @@ export function GrowthTools({ variant }: { variant: GrowthVariant }) {
     else n[k] = x;
   }
   const inRange = (k: string, lo: number, hi: number) => !(k in n) || (n[k] >= lo && n[k] <= hi);
-  ok &&= inRange('rate', 0, 100) && inRange('ret', 0, 100) && inRange('years', 1, 100) && inRange('days', 1, 36500);
+  ok &&= inRange('ret', 0, 100) && inRange('years', 1, 100);
   let error = !ok && keys.every((k) => v[k].trim() !== '') ? s('error.values') : '';
   const money = formatMoney;
 
   let out: Out = null;
-  if (ok && variant === 'daily') {
-    const total = f.dailyCompound(n.start, n.rate, Math.round(n.days));
-    out = { label: s('finalBalance'), main: money(total), rows: [[s('interest'), money(total - n.start), 'gr-a'], [s('perDay'), money((n.start * n.rate) / 100 / 365), 'gr-b']] };
-  } else if (ok && variant === 'sip') {
+  if (ok && variant === 'sip') {
     const months = Math.round(n.years * 12);
     const value = f.sipValue(n.sip, n.ret, n.years);
     const paid = n.sip * months;

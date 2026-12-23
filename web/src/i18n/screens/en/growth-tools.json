@@ -6,7 +6,6 @@
     "note": "Estimate only, not financial advice.",
     "error.values": "Check the numbers you entered.",
     "start": "Starting amount",
-    "rate": "Rate per year (%)",
     "years": "Years",
     "finalBalance": "Final balance",
     "interest": "Interest or growth earned",
@@ -57,6 +56,18 @@
     "deposit.months": "Additional months",
     "deposit.frequency": "Deposit frequency",
     "deposit.month": "Month",
-    "deposit.assumptions": "The rate stays constant. Monthly balances use the equivalent monthly yield; actual bank crediting and fees may differ. Changing the compounding frequency converts APR to APY or APY to APR."
+    "deposit.assumptions": "The rate stays constant. Monthly balances use the equivalent monthly yield; actual bank crediting and fees may differ. Changing the compounding frequency converts APR to APY or APY to APR.",
+    "daily.rate": "Daily rate (%)",
+    "daily.calendar": "Days to compound",
+    "daily.all": "Every calendar day",
+    "daily.weekdays": "Weekdays only",
+    "daily.startDate": "Start date",
+    "daily.reinvest": "Reinvest positive earnings (%)",
+    "daily.interval": "Deposit every N compounding days",
+    "daily.paidOut": "Total payouts",
+    "daily.activeDays": "Compounding days",
+    "daily.day": "Day",
+    "daily.payout": "Payout",
+    "daily.assumptions": "Annual nominal rates use a 365-day basis (260 for weekdays). Weekdays exclude Saturdays and Sundays; local holidays are not excluded. Deposits follow compounding days. Unreinvested positive earnings are paid out; negative returns reduce the balance."
   }
 }

@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test';
 
 const PAGES: [string, string][] = [
-  ['daily-compound-interest-calculator', '10,512.67'],
+  ['daily-compound-interest-calculator', '$10,512.67'],
   ['apy-calculator', '5.12%'],
   ['money-market-account-calculator', '$25,402.33'],
   ['sip-calculator', '1,161,695.38'],
@@ -75,4 +75,20 @@ test('money market account supports partial years and flexible deposit frequency
   await page.getByLabel('Deposit frequency').selectOption('3');
   await expect(page.getByTestId('gr-main')).toHaveText('$10,400.00');
   await expect(page.getByRole('table').locator('tbody tr')).toHaveCount(6);
+});
+
+test('daily compounding supports weekday calendars and partial reinvestment', async ({page}) => {
+  await page.goto('/daily-compound-interest-calculator');
+  await page.getByLabel('Starting amount').fill('1000');
+  await page.getByLabel('Rate basis').selectOption('daily');
+  await page.getByLabel('Daily rate (%)', {exact: true}).fill('10');
+  await page.getByLabel('Number of days').fill('3');
+  await page.getByLabel('Days to compound').selectOption('weekdays');
+  await page.getByLabel('Start date').fill('2026-12-18');
+  await page.getByLabel('Reinvest positive earnings (%)').fill('50');
+  await expect(page.getByTestId('daily-active-days')).toHaveText('1');
+  await expect(page.getByTestId('gr-main')).toHaveText('$1,050.00');
+  await expect(page.getByTestId('daily-paid-out')).toHaveText('$50.00');
+  await page.getByLabel('Days to compound').selectOption('all');
+  await expect(page.getByTestId('gr-main')).toHaveText('$1,157.63');
 });

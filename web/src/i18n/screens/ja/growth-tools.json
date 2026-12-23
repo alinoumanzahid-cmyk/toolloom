@@ -6,7 +6,6 @@
     "note": "概算であり、投資や融資の助言ではありません。",
     "error.values": "入力した数値を確認してください。",
     "start": "開始金額",
-    "rate": "年利（%）",
     "years": "年数",
     "finalBalance": "最終残高",
     "interest": "利息・運用益",
@@ -57,6 +56,18 @@
     "deposit.months": "追加月数",
     "deposit.frequency": "入金頻度",
     "deposit.month": "月",
-    "deposit.assumptions": "利率は一定と仮定します。月次残高は等価月利で計算し、実際の銀行の利息計上や手数料は異なる場合があります。複利頻度によりAPRとAPYを相互に換算します。"
+    "deposit.assumptions": "利率は一定と仮定します。月次残高は等価月利で計算し、実際の銀行の利息計上や手数料は異なる場合があります。複利頻度によりAPRとAPYを相互に換算します。",
+    "daily.rate": "日利 (%)",
+    "daily.calendar": "複利対象日",
+    "daily.all": "すべての暦日",
+    "daily.weekdays": "平日のみ",
+    "daily.startDate": "開始日",
+    "daily.reinvest": "正の収益を再投資する割合 (%)",
+    "daily.interval": "N複利日ごとに入金",
+    "daily.paidOut": "累計出金額",
+    "daily.activeDays": "複利対象日数",
+    "daily.day": "日",
+    "daily.payout": "出金",
+    "daily.assumptions": "名目年率は365日（平日は260日）を基準とします。土日は除外しますが、地域の祝日は除外しません。入金は複利対象日に行い、再投資しない正の収益は出金され、損失は残高を減らします。"
   }
 }

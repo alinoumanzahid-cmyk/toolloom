@@ -3,19 +3,19 @@
   "name": "Daily Compound Interest Calculator",
   "category": "calculators",
   "title": "Daily Compound Interest Calculator - Interest by Day",
-  "description": "See how money grows when interest is added every day. Free and private.",
-  "summary": "See how money grows when interest is added every day.",
+  "description": "Estimate daily compound interest using annual or daily rates, calendar or weekday options, flexible deposits and reinvestment. Export the full projection.",
+  "summary": "Project daily compound interest with calendar or weekday schedules, recurring deposits and adjustable reinvestment.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
   "howTo": [
-    "Enter your numbers.",
-    "The result updates as you type.",
-    "Compare the figures below the main result."
+    "Select a currency and enter your starting balance and annual or daily rate.",
+    "Set the calendar duration, days to compound, percentage of positive earnings reinvested and optional deposits.",
+    "Review final balance, total interest, payouts and compounding days, then export the schedule."
   ],
   "benefits": [
-    "See how money grows when interest is added every day.",
-    "Private: nothing you type leaves your browser.",
-    "Free, with no sign-up."
+    "Compare full reinvestment with partial payout of your positive earnings.",
+    "Use a weekday-only calendar when weekends should be excluded.",
+    "View daily contributions, accrued interest, payouts and balances, or export as CSV."
   ],
   "examples": [
     "10,000 at 5% a year grows to 10,512.67 after 365 days.",
@@ -23,8 +23,8 @@
   ],
   "faq": [
     {
-      "q": "How long is a year here?",
-      "a": "The yearly rate is divided by 365 and added once for each day."
+      "q": "How is the annual rate converted to a daily rate?",
+      "a": "The nominal annual rate is divided by 365 for every calendar day or by 260 in weekday-only mode. The calendar excludes Saturdays and Sundays when selected. Local holidays are not excluded."
     },
     {
       "q": "Is my data saved?",

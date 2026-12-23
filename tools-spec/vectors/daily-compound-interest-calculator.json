@@ -70,6 +70,42 @@
       "expected": {
         "result": 36501
       }
+    },
+    {
+      "name": "Daily return with half of positive earnings reinvested",
+      "input": {
+        "fn": "reinvest",
+        "args": [
+          1000,
+          10,
+          2,
+          0,
+          1,
+          0,
+          50
+        ]
+      },
+      "expected": {
+        "result": 1102.5
+      }
+    },
+    {
+      "name": "Daily loss with zero reinvestment",
+      "input": {
+        "fn": "reinvest",
+        "args": [
+          1000,
+          -10,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "result": 900
+      }
     }
   ]
 }

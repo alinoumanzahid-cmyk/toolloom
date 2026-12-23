@@ -6,7 +6,6 @@
     "note": "Nur eine Schätzung, keine Finanzberatung.",
     "error.values": "Prüfen Sie Ihre Eingaben.",
     "start": "Startbetrag",
-    "rate": "Zinssatz pro Jahr (%)",
     "years": "Jahre",
     "finalBalance": "Endguthaben",
     "interest": "Zinsen oder Gewinne",
@@ -57,6 +56,18 @@
     "deposit.months": "Zusätzliche Monate",
     "deposit.frequency": "Einzahlungshäufigkeit",
     "deposit.month": "Monat",
-    "deposit.assumptions": "Der Zinssatz bleibt konstant. Monatliche Guthaben nutzen die äquivalente Monatsrendite; tatsächliche Bankgutschriften und Gebühren können abweichen. Die Zinsfrequenz rechnet APR in APY oder umgekehrt um."
+    "deposit.assumptions": "Der Zinssatz bleibt konstant. Monatliche Guthaben nutzen die äquivalente Monatsrendite; tatsächliche Bankgutschriften und Gebühren können abweichen. Die Zinsfrequenz rechnet APR in APY oder umgekehrt um.",
+    "daily.rate": "Tagesrendite (%)",
+    "daily.calendar": "Zinstage",
+    "daily.all": "Jeder Kalendertag",
+    "daily.weekdays": "Nur Wochentage",
+    "daily.startDate": "Startdatum",
+    "daily.reinvest": "Positive Erträge wiederanlegen (%)",
+    "daily.interval": "Einzahlung alle N Zinstage",
+    "daily.paidOut": "Gesamtauszahlungen",
+    "daily.activeDays": "Zinstage",
+    "daily.day": "Tag",
+    "daily.payout": "Auszahlung",
+    "daily.assumptions": "Nominale Jahreszinsen werden auf 365 Tage (260 bei Wochentagen) verteilt. Samstage und Sonntage entfallen, lokale Feiertage nicht. Einzahlungen folgen den Zinstagen. Positive, nicht wiederangelegte Erträge werden ausgezahlt; Verluste mindern das Guthaben."
   }
 }

@@ -1,4 +1,4 @@
-import { GrowthTools } from '@/components/GrowthTools';
+import { DailyGrowthCalculator } from '@/components/DailyGrowthCalculator';
 import { ToolPage } from '@/components/ToolPage';
 import type { LocaleParams } from '@/i18n/seo';
 import { toolMetadata } from '@/lib/metadata';
@@ -9,7 +9,7 @@ export default async function Page({ params }: LocaleParams) {
   const { locale } = await params;
   return (
     <ToolPage slug="daily-compound-interest-calculator" locale={locale}>
-      <GrowthTools variant="daily" />
+      <DailyGrowthCalculator />
     </ToolPage>
   );
 }

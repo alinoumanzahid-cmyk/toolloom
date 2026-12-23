@@ -6,7 +6,6 @@
     "note": "추정치이며 금융 자문이 아닙니다.",
     "error.values": "입력한 숫자를 확인하세요.",
     "start": "시작 금액",
-    "rate": "연이율 (%)",
     "years": "연수",
     "finalBalance": "최종 잔액",
     "interest": "이자 또는 수익",
@@ -57,6 +56,18 @@
     "deposit.months": "추가 개월",
     "deposit.frequency": "입금 빈도",
     "deposit.month": "개월",
-    "deposit.assumptions": "이율이 일정하다고 가정합니다. 월별 잔액에는 등가 월 수익률을 사용하며 실제 은행 이자 지급 및 수수료는 다를 수 있습니다. 복리 주기에 따라 APR과 APY를 상호 변환합니다."
+    "deposit.assumptions": "이율이 일정하다고 가정합니다. 월별 잔액에는 등가 월 수익률을 사용하며 실제 은행 이자 지급 및 수수료는 다를 수 있습니다. 복리 주기에 따라 APR과 APY를 상호 변환합니다.",
+    "daily.rate": "일일 이율 (%)",
+    "daily.calendar": "복리 적용일",
+    "daily.all": "모든 달력 날짜",
+    "daily.weekdays": "평일만",
+    "daily.startDate": "시작 날짜",
+    "daily.reinvest": "양의 수익 재투자 (%)",
+    "daily.interval": "N 복리 적용일마다 입금",
+    "daily.paidOut": "총 인출액",
+    "daily.activeDays": "복리 적용일 수",
+    "daily.day": "일",
+    "daily.payout": "인출액",
+    "daily.assumptions": "명목 연이율은 365일(평일은 260일)을 기준으로 합니다. 토요일과 일요일은 제외하며 현지 공휴일은 제외하지 않습니다. 입금은 복리 적용일에 이루어집니다. 재투자하지 않은 양의 수익은 인출되고 손실은 잔액을 줄입니다."
   }
 }

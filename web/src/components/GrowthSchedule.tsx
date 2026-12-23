@@ -4,12 +4,13 @@ import type { GrowthPeriod } from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
 import { formatAccountMoney } from '@/lib/finance/money';
 
-export function GrowthSchedule({ rows, currency, filename, periodLabel, gainLabel }: {
+export function GrowthSchedule({ rows, currency, filename, periodLabel, gainLabel, showPayouts = false }: {
   rows: GrowthPeriod[];
   currency: string;
   filename: string;
   periodLabel: string;
   gainLabel: string;
+  showPayouts?: boolean;
 }) {
   const { s, locale } = useScreen();
   if (!rows.length) return null;
@@ -20,8 +21,13 @@ export function GrowthSchedule({ rows, currency, filename, periodLabel, gainLabe
   const chartMax = Math.max(1, ...chartRows.map(row => row.balance));
 
   function download() {
-    const lines = ['Period,Contribution,Gain,Total contributed,Balance,Currency', ...rows.map(row =>
-      [row.period, row.contribution.toFixed(2), row.gain.toFixed(2), row.contributed.toFixed(2), row.balance.toFixed(2), currency].join(','))];
+    const columns = ['Period', 'Contribution', 'Gain', 'Total contributed', 'Balance', 'Currency'];
+    if (showPayouts) columns.push('Payout', 'Total payouts');
+    const lines = [columns.join(','), ...rows.map(row => {
+      const values = [row.period, row.contribution.toFixed(2), row.gain.toFixed(2), row.contributed.toFixed(2), row.balance.toFixed(2), currency];
+      if (showPayouts) values.push(row.payout.toFixed(2), row.paidOut.toFixed(2));
+      return values.join(',');
+    })];
     const url = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8' }));
     const link = document.createElement('a');
     link.href = url;
@@ -48,11 +54,11 @@ export function GrowthSchedule({ rows, currency, filename, periodLabel, gainLabe
         <table>
           <thead><tr>
             <th scope="col">{periodLabel}</th><th scope="col">{s('forex.contribution')}</th>
-            <th scope="col">{gainLabel}</th><th scope="col">{s('paidIn')}</th><th scope="col">{s('bal')}</th>
+            <th scope="col">{gainLabel}</th>{showPayouts && <th scope="col">{s('daily.payout')}</th>}<th scope="col">{s('paidIn')}</th><th scope="col">{s('bal')}</th>
           </tr></thead>
           <tbody>{visible.map(row => <tr key={row.period}>
             <th scope="row">{row.period}</th><td>{money(row.contribution)}</td><td>{money(row.gain)}</td>
-            <td>{money(row.contributed)}</td><td>{money(row.balance)}</td>
+            {showPayouts && <td>{money(row.payout)}</td>}<td>{money(row.contributed)}</td><td>{money(row.balance)}</td>
           </tr>)}</tbody>
         </table>
       </div>

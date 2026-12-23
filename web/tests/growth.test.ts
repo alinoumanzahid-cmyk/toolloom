@@ -5,6 +5,7 @@ import * as f from '@/lib/finance/growth';
 const run: Record<string, (a: number[]) => number> = {
   reverseApy: (a) => f.aprFromApy(a[0], a[1]),
   depositProjection: (a) => f.depositProjection(a[0], a[1], a[2], a[3], a[4], Boolean(a[5])).at(-1)!.balance,
+  reinvest: (a) => f.growthProjection(a[0], a[1], a[2], a[3], a[4], Boolean(a[5]), a[6]).at(-1)!.balance,
   daily: (a) => f.dailyCompound(a[0], a[1], a[2]),
   apy: (a) => f.apy(a[0], a[1]),
   mma: (a) => f.mmaBalance(a[0], a[1], a[2], a[3]),
@@ -55,5 +56,20 @@ describe('deposit account projections', () => {
     const rows = f.depositProjection(10000, 0, 6, 200, 3, false);
     expect(rows.map(row => row.contribution)).toEqual([0, 0, 200, 0, 0, 200]);
     expect(rows.at(-1)!.balance).toBe(10400);
+  });
+});
+
+describe('daily compounding calendars and payouts', () => {
+  it('skips weekend calendar days and retains calendar day numbers', () => {
+    expect(f.compoundDays(4, '2026-12-18', true)).toEqual([1, 4]);
+    expect(f.compoundDays(4, '', false)).toEqual([1, 2, 3, 4]);
+    expect(f.compoundDays(2, '2026-12-19', true)).toEqual([]);
+  });
+  it('pays out the unreinvested share of positive earnings', () => {
+    const rows = f.growthProjection(1000, 10, 2, 0, 1, false, 50);
+    expect(rows[0]).toMatchObject({ balance: 1050, payout: 50, paidOut: 50 });
+    expect(rows[1].balance).toBeCloseTo(1102.5);
+    expect(rows[1].paidOut).toBeCloseTo(102.5);
+    expect(f.growthProjection(1000, -10, 1, 0, 1, false, 0)[0]).toMatchObject({balance: 900, payout: 0});
   });
 });

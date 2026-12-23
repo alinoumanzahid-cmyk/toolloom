@@ -35,23 +35,28 @@ export type GrowthPeriod = {
   gain: number;
   contributed: number;
   balance: number;
+  payout: number;
+  paidOut: number;
 };
 
 /** Fixed-return projection. Contributions occur every interval, before or after that period's return. */
 export function growthProjection(
-  start: number, gainPct: number, periods: number, contribution: number, interval: number, beginning: boolean,
+  start: number, gainPct: number, periods: number, contribution: number, interval: number, beginning: boolean, reinvestPct = 100,
 ): GrowthPeriod[] {
   let balance = start;
   let contributed = start;
+  let paidOut = 0;
   const rate = gainPct / 100;
 
   return Array.from({ length: periods }, (_, index) => {
     const period = index + 1;
     const deposit = (beginning ? index : period) % interval === 0 ? contribution : 0;
     const gain = (balance + (beginning ? deposit : 0)) * rate;
+    const payout = Math.max(0, gain) * (1 - reinvestPct / 100);
     contributed += deposit;
-    balance += deposit + gain;
-    return { period, contribution: deposit, gain, contributed, balance };
+    paidOut += payout;
+    balance += deposit + gain - payout;
+    return { period, contribution: deposit, gain, contributed, balance, payout, paidOut };
   });
 }
 
@@ -65,4 +70,16 @@ export function depositProjection(
 ): GrowthPeriod[] {
   const monthlyRate = Math.expm1(Math.log1p(apyPct / 100) / 12) * 100;
   return growthProjection(start, monthlyRate, months, contribution, interval, beginning);
+}
+
+/** Calendar day numbers on which interest accrues. Weekday-only mode uses the supplied UTC date. */
+export function compoundDays(days: number, startDate: string, weekdaysOnly: boolean): number[] {
+  const dayNumbers = Array.from({ length: days }, (_, index) => index + 1);
+  if (!weekdaysOnly) return dayNumbers;
+  const start = new Date(startDate + 'T00:00:00Z').getTime();
+  if (!Number.isFinite(start)) return [];
+  return dayNumbers.filter(day => {
+    const weekday = new Date(start + (day - 1) * 86400000).getUTCDay();
+    return weekday !== 0 && weekday !== 6;
+  });
 }

@@ -6,7 +6,6 @@
     "note": "仅为估算，不构成理财建议。",
     "error.values": "请检查输入的数据。",
     "start": "初始金额",
-    "rate": "年利率（%）",
     "years": "年数",
     "finalBalance": "最终余额",
     "interest": "利息或收益",
@@ -57,6 +56,18 @@
     "deposit.months": "额外月数",
     "deposit.frequency": "存款频率",
     "deposit.month": "月",
-    "deposit.assumptions": "假设利率不变。月末余额使用等效月收益率；银行实际计息方式和费用可能不同。复利频率用于在APR和APY之间换算。"
+    "deposit.assumptions": "假设利率不变。月末余额使用等效月收益率；银行实际计息方式和费用可能不同。复利频率用于在APR和APY之间换算。",
+    "daily.rate": "日收益率（%）",
+    "daily.calendar": "复利日期",
+    "daily.all": "每个日历日",
+    "daily.weekdays": "仅工作日",
+    "daily.startDate": "开始日期",
+    "daily.reinvest": "正收益再投资比例（%）",
+    "daily.interval": "每N个复利日存入",
+    "daily.paidOut": "累计取出金额",
+    "daily.activeDays": "复利天数",
+    "daily.day": "天",
+    "daily.payout": "取出金额",
+    "daily.assumptions": "名义年收益率按365天（仅工作日为260天）计算。排除周六和周日，不排除当地节假日。按复利日存入资金。未再投资的正收益会取出，亏损则减少余额。"
   }
 }
