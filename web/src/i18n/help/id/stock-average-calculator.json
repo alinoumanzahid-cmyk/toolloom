@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Menghitung biaya rata-rata tertimbang saham",
+      "paragraphs": [
+        "Jumlahkan nilai pembelian dan biaya pembelian lalu bagi dengan jumlah saham. Harga dikali kuantitas memberikan bobot yang tepat untuk setiap lot. Harga jual impas juga memasukkan estimasi biaya untuk menjual seluruh posisi."
+      ]
+    },
+    {
+      "heading": "Contoh dengan biaya",
+      "paragraphs": [
+        "100 saham dengan harga 50 dan biaya 10, serta 50 saham dengan harga 40 dan biaya 20, memerlukan 7.030 untuk 150 saham. Rata-rata 46,87; dengan biaya penjualan 15, impas sekitar 46,97. Penjualan di 60 memberi estimasi laba bersih 1.955."
+      ]
+    },
+    {
+      "heading": "Menafsirkan keuntungan dan kerugian",
+      "paragraphs": [
+        "Bandingkan estimasi hasil penjualan bersih dengan total biaya. Persentase imbal hasil membagi laba atau rugi dengan biaya akuisisi. Metode rata-rata ini menggambarkan seluruh posisi; pajak, dividen, dan tindakan korporasi dikecualikan."
+      ]
+    }
   ]
 }

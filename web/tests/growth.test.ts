@@ -6,6 +6,9 @@ const run: Record<string, (a: number[]) => number> = {
   reverseApy: (a) => f.aprFromApy(a[0], a[1]),
   depositProjection: (a) => f.depositProjection(a[0], a[1], a[2], a[3], a[4], Boolean(a[5])).at(-1)!.balance,
   reinvest: (a) => f.growthProjection(a[0], a[1], a[2], a[3], a[4], Boolean(a[5]), a[6]).at(-1)!.balance,
+  sipProjection: (a) => f.sipProjection(a[0], a[1], a[2], a[3], a[4], Boolean(a[5]), a[6]).at(-1)!.balance,
+  costAverage: (a) => f.stockPosition(Array.from({length: a.length / 3}, (_, i) => ({shares:a[i*3], price:a[i*3+1], fee:a[i*3+2]})), 0)!.average,
+  breakEven: (a) => f.stockPosition(Array.from({length: (a.length-1)/3}, (_, i) => ({shares:a[i*3+1], price:a[i*3+2], fee:a[i*3+3]})), a[0])!.breakEven,
   daily: (a) => f.dailyCompound(a[0], a[1], a[2]),
   apy: (a) => f.apy(a[0], a[1]),
   mma: (a) => f.mmaBalance(a[0], a[1], a[2], a[3]),
@@ -71,5 +74,22 @@ describe('daily compounding calendars and payouts', () => {
     expect(rows[1].balance).toBeCloseTo(1102.5);
     expect(rows[1].paidOut).toBeCloseTo(102.5);
     expect(f.growthProjection(1000, -10, 1, 0, 1, false, 0)[0]).toMatchObject({balance: 900, payout: 0});
+  });
+});
+
+describe('SIP step-up projections and fee-inclusive stock costs', () => {
+  it('raises periodic SIP investments once per year', () => {
+    const rows = f.sipProjection(0, 0, 24, 100, 1, true, 10);
+    expect(rows[11].contribution).toBe(100);
+    expect(rows[12].contribution).toBeCloseTo(110);
+    expect(rows.at(-1)!.balance).toBeCloseTo(2520);
+    expect(f.sipProjection(0, 1, 120, 5000, 1, true, 0).at(-1)!.balance).toBeCloseTo(1161695.38, 2);
+  });
+  it('includes acquisition and estimated disposal fees', () => {
+    const position = f.stockPosition([{shares:100,price:50,fee:10},{shares:50,price:40,fee:20}],15)!;
+    expect(position.cost).toBe(7030);
+    expect(position.average).toBeCloseTo(46.866666);
+    expect(position.breakEven).toBeCloseTo(46.966666);
+    expect(position.shares * 60 - position.cost - 15).toBe(1955);
   });
 });

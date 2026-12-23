@@ -3,19 +3,19 @@
   "name": "SIP Calculator",
   "category": "calculators",
   "title": "SIP Calculator - Returns From Monthly Investing",
-  "description": "Estimate what a fixed monthly investment could grow to. Free and private.",
-  "summary": "Estimate what a fixed monthly investment could grow to.",
+  "description": "Explore SIP projections with flexible deposits, annual step-ups, inflation adjustments, schedules and CSV export.",
+  "summary": "Project systematic investments with regular contributions, annual step-ups and inflation-adjusted growth.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
   "howTo": [
-    "Enter your numbers.",
-    "The result updates as you type.",
-    "Compare the figures below the main result."
+    "Choose your currency, starting balance, regular investment and investment frequency.",
+    "Enter an expected annual return, term, deposit timing, optional step-up and inflation.",
+    "Compare total investments, projected gain or loss and purchasing power; download the full schedule."
   ],
   "benefits": [
-    "Estimate what a fixed monthly investment could grow to.",
-    "Private: nothing you type leaves your browser.",
-    "Free, with no sign-up."
+    "Compare regular investing with a higher annual contribution.",
+    "See estimated future value in today’s purchasing power.",
+    "Use the chart and month-by-month schedule to review contributions and returns."
   ],
   "examples": [
     "5,000 a month at 12% for 10 years could become 1,161,695.38.",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How a systematic investment plan grows",
+      "paragraphs": [
+        "A systematic investment plan distributes contributions over time. For a constant monthly return r, an opening balance P grows to P × (1 + r)^n over n months before contributions. For each starting-of-month contribution D, multiply the previous balance plus D by (1 + r). For a contribution at month-end, apply the return first. This calculator uses the nominal annual return divided by 12."
+      ]
+    },
+    {
+      "heading": "Worked example with step-up contributions",
+      "paragraphs": [
+        "If you invest 100 each month with a 10% annual contribution increase, the first 12 payments total 1,200 and the second 12 total 1,320. At a zero return, the final balance is 2,520. With assumed inflation of 5%, that is worth approximately 2,285.71 in today’s purchasing power. Returns above or below zero alter the ending balance."
+      ]
+    },
+    {
+      "heading": "How to compare SIP scenarios",
+      "paragraphs": [
+        "Change deposit timing, contribution frequency, and annual step-up to compare sustainable amounts. Test a lower or negative return as well as your base case. The inflation-adjusted figure uses the estimated final balance divided by (1 + inflation)^years. Investment returns fluctuate, and this projection excludes investment fees and taxes."
+      ]
+    }
   ]
 }

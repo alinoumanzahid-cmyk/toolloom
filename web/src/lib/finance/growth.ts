@@ -41,7 +41,7 @@ export type GrowthPeriod = {
 
 /** Fixed-return projection. Contributions occur every interval, before or after that period's return. */
 export function growthProjection(
-  start: number, gainPct: number, periods: number, contribution: number, interval: number, beginning: boolean, reinvestPct = 100,
+  start: number, gainPct: number, periods: number, contribution: number, interval: number, beginning: boolean, reinvestPct = 100, annualStepPct = 0,
 ): GrowthPeriod[] {
   let balance = start;
   let contributed = start;
@@ -50,7 +50,8 @@ export function growthProjection(
 
   return Array.from({ length: periods }, (_, index) => {
     const period = index + 1;
-    const deposit = (beginning ? index : period) % interval === 0 ? contribution : 0;
+    const deposit = (beginning ? index : period) % interval === 0
+      ? contribution * (1 + annualStepPct / 100) ** Math.floor(index / 12) : 0;
     const gain = (balance + (beginning ? deposit : 0)) * rate;
     const payout = Math.max(0, gain) * (1 - reinvestPct / 100);
     contributed += deposit;
@@ -82,4 +83,21 @@ export function compoundDays(days: number, startDate: string, weekdaysOnly: bool
     const weekday = new Date(start + (day - 1) * 86400000).getUTCDay();
     return weekday !== 0 && weekday !== 6;
   });
+}
+
+/** Monthly investing with a fixed nominal annual return and optional annual step-up. */
+export function sipProjection(
+  initial: number, monthlyRatePct: number, months: number, deposit: number, interval: number,
+  beginning: boolean, annualStepPct: number,
+): GrowthPeriod[] {
+  return growthProjection(initial, monthlyRatePct, months, deposit, interval, beginning, 100, annualStepPct);
+}
+
+export type StockLot = { shares: number; price: number; fee: number };
+
+export function stockPosition(lots: StockLot[], sellFee: number) {
+  const shares = lots.reduce((sum, lot) => sum + lot.shares, 0);
+  const purchaseFees = lots.reduce((sum, lot) => sum + lot.fee, 0);
+  const cost = lots.reduce((sum, lot) => sum + lot.shares * lot.price + lot.fee, 0);
+  return shares > 0 ? { shares, purchaseFees, cost, average: cost / shares, breakEven: (cost + sellFee) / shares } : null;
 }

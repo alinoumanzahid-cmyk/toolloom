@@ -20,10 +20,12 @@ Compare each group's functions before implementation and keep published tools us
 | Group | Target improvements | Progress |
 |---|---|---|
 | Forex compounding | Currency, effective annual or periodic return, daily/trading-day/weekly/monthly/quarterly/yearly frequency, negative return scenarios, deposit intervals and timing, detailed schedule and CSV | Completed |
-| Daily compound interest | Flexible rate basis and time horizon, reinvestment fraction, weekday and calendar-day treatment, cash flows, schedule | Implemented locally, pending release |
-| APY and money market | APR/APY comparison, compounding frequency, flexible duration and deposit timing, contribution and interest breakdown | Implemented locally, pending release |
-| SIP, savings and investment | Step-up contributions, optional inflation, contribution timing, richer projections | Pending |
-| Stock average, CAGR and ROI | Cost basis and fees, break-even and gain/loss measures, useful comparison and documentation | Pending |
+| Daily compound interest | Flexible rate basis and time horizon, reinvestment fraction, weekday and calendar-day treatment, cash flows, schedule | Completed |
+| APY and money market | APR/APY comparison, compounding frequency, flexible duration and deposit timing, contribution and interest breakdown | Completed |
+| SIP | Step-up contributions, optional inflation, contribution timing, richer projections | Implemented, pending release |
+| Savings and investment | Flexible contributions, optional inflation, timing, richer projections | Pending |
+| Stock average | Cost basis and fees, break-even and gain/loss measures, purchase breakdown and documentation | Implemented, pending release |
+| CAGR and ROI | Useful comparisons, assumptions and documentation | Pending |
 | Loans, mortgages and debt | Payment and amortization detail, fees, optional extra payments and realistic limits where applicable | Pending |
 | Business, tax and other finance tools | Clear inputs and region-dependent assumptions, auditable results, relevant breakdowns | Pending |
 | New finance calculators | Apply the release criteria during development | Ongoing |

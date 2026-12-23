@@ -18,7 +18,6 @@
     "perDay": "Interessi del primo giorno",
     "apy": "Rendimento annuo effettivo (APY)",
     "mmaApy": "APY (%)",
-    "sip": "Investimento mensile",
     "ret": "Rendimento annuo atteso (%)",
     "maturity": "Valore finale",
     "shares": "Azioni",
@@ -68,6 +67,18 @@
     "daily.activeDays": "Giorni di capitalizzazione",
     "daily.day": "Giorno",
     "daily.payout": "Prelievo",
-    "daily.assumptions": "Il tasso annuo nominale usa 365 giorni (260 per i feriali). Sabato e domenica sono esclusi, ma non le festività locali. I versamenti seguono i giorni di capitalizzazione. I guadagni positivi non reinvestiti vengono prelevati; le perdite riducono il saldo."
+    "daily.assumptions": "Il tasso annuo nominale usa 365 giorni (260 per i feriali). Sabato e domenica sono esclusi, ma non le festività locali. I versamenti seguono i giorni di capitalizzazione. I guadagni positivi non reinvestiti vengono prelevati; le perdite riducono il saldo.",
+    "sip.investment": "Investimento periodico",
+    "sip.step": "Aumento annuo dell’investimento (%)",
+    "sip.inflation": "Inflazione annua prevista (%)",
+    "sip.real": "Valore in denaro di oggi",
+    "sip.assumptions": "Il rendimento nominale annuo viene diviso per 12. I versamenti aumentano ogni 12 mesi. Il valore reale considera l’inflazione prevista. I rendimenti effettivi variano; imposte e commissioni sono escluse.",
+    "stock.fee": "Commissione di acquisto",
+    "stock.saleFee": "Commissione stimata per vendere tutte le azioni",
+    "stock.purchaseFees": "Totale commissioni di acquisto",
+    "stock.breakEven": "Prezzo di vendita di pareggio per azione",
+    "stock.return": "Rendimento sul costo",
+    "stock.assumptions": "Il costo medio include le commissioni di acquisto. Il pareggio include la commissione di vendita stimata. Imposte, dividendi e frazionamenti sono esclusi.",
+    "stock.schedule": "Costo di ogni acquisto"
   }
 }

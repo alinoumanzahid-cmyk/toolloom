@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Comment croît un plan d’investissement régulier",
+      "paragraphs": [
+        "Sans versement, un capital P croît à P × (1 + r)^n après n mois, r étant le rendement mensuel. Un versement D en début de mois profite du rendement de ce mois ; en fin de mois, il s’ajoute après celui-ci. Le rendement nominal annuel est divisé par 12."
+      ]
+    },
+    {
+      "heading": "Exemple de versements croissants",
+      "paragraphs": [
+        "Avec 100 investis chaque mois et une hausse annuelle de 10 %, les versements totalisent 1 200 la première année et 1 320 la deuxième. À rendement nul, le solde est de 2 520 ; avec 5 % d’inflation, cela vaut environ 2 285,71 en monnaie actuelle."
+      ]
+    },
+    {
+      "heading": "Comparer différents scénarios",
+      "paragraphs": [
+        "Modifiez la fréquence, le moment et la hausse annuelle des versements. Testez un rendement plus faible ou négatif. La valeur réelle divise le solde par (1 + inflation)^années. Les rendements réels varient ; impôts et frais sont exclus."
+      ]
+    }
   ]
 }

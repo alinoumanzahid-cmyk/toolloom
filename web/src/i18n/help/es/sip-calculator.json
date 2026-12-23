@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo crece un plan de inversión sistemática",
+      "paragraphs": [
+        "Con una rentabilidad mensual constante r y sin aportes, un saldo inicial P crece a P × (1 + r)^n tras n meses. Con aporte al inicio, se suma D antes de aplicar el rendimiento; al final, se aplica primero el rendimiento. La calculadora divide la rentabilidad anual nominal entre 12."
+      ]
+    },
+    {
+      "heading": "Ejemplo de aportes crecientes",
+      "paragraphs": [
+        "Si inviertes 100 al mes y aumentas el aporte un 10% cada año, el primer año sumas 1.200 y el segundo 1.320. Con rentabilidad cero, el saldo es 2.520; con inflación del 5%, equivale a unos 2.285,71 de hoy."
+      ]
+    },
+    {
+      "heading": "Comparar escenarios de SIP",
+      "paragraphs": [
+        "Cambia frecuencia, momento y aumento anual de aportes, y prueba una rentabilidad menor o negativa. El valor real divide el saldo final por (1 + inflación)^años. Los resultados reales varían y se excluyen impuestos y comisiones."
+      ]
+    }
   ]
 }

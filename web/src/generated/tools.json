@@ -7916,19 +7916,19 @@
     "name": "SIP Calculator",
     "category": "calculators",
     "title": "SIP Calculator - Returns From Monthly Investing",
-    "description": "Estimate what a fixed monthly investment could grow to. Free and private.",
-    "summary": "Estimate what a fixed monthly investment could grow to.",
+    "description": "Explore SIP projections with flexible deposits, annual step-ups, inflation adjustments, schedules and CSV export.",
+    "summary": "Project systematic investments with regular contributions, annual step-ups and inflation-adjusted growth.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
     "howTo": [
-      "Enter your numbers.",
-      "The result updates as you type.",
-      "Compare the figures below the main result."
+      "Choose your currency, starting balance, regular investment and investment frequency.",
+      "Enter an expected annual return, term, deposit timing, optional step-up and inflation.",
+      "Compare total investments, projected gain or loss and purchasing power; download the full schedule."
     ],
     "benefits": [
-      "Estimate what a fixed monthly investment could grow to.",
-      "Private: nothing you type leaves your browser.",
-      "Free, with no sign-up."
+      "Compare regular investing with a higher annual contribution.",
+      "See estimated future value in today’s purchasing power.",
+      "Use the chart and month-by-month schedule to review contributions and returns."
     ],
     "examples": [
       "5,000 a month at 12% for 10 years could become 1,161,695.38.",
@@ -7958,6 +7958,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How a systematic investment plan grows",
+        "paragraphs": [
+          "A systematic investment plan distributes contributions over time. For a constant monthly return r, an opening balance P grows to P × (1 + r)^n over n months before contributions. For each starting-of-month contribution D, multiply the previous balance plus D by (1 + r). For a contribution at month-end, apply the return first. This calculator uses the nominal annual return divided by 12."
+        ]
+      },
+      {
+        "heading": "Worked example with step-up contributions",
+        "paragraphs": [
+          "If you invest 100 each month with a 10% annual contribution increase, the first 12 payments total 1,200 and the second 12 total 1,320. At a zero return, the final balance is 2,520. With assumed inflation of 5%, that is worth approximately 2,285.71 in today’s purchasing power. Returns above or below zero alter the ending balance."
+        ]
+      },
+      {
+        "heading": "How to compare SIP scenarios",
+        "paragraphs": [
+          "Change deposit timing, contribution frequency, and annual step-up to compare sustainable amounts. Test a lower or negative return as well as your base case. The inflation-adjusted figure uses the estimated final balance divided by (1 + inflation)^years. Investment returns fluctuate, and this projection excludes investment fees and taxes."
+        ]
+      }
     ]
   },
   {
@@ -8020,19 +8040,19 @@
     "name": "Stock Average Calculator",
     "category": "calculators",
     "title": "Stock Average Calculator - Average Price Per Share",
-    "description": "Find your average share price across several purchases. Free and private.",
-    "summary": "Find your average share price across several purchases.",
+    "description": "Calculate average stock cost, purchase and sale fees, break-even price and net gains or losses for multiple share purchases.",
+    "summary": "Find your weighted average share cost, including fees, and estimate a break-even selling price.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
     "howTo": [
-      "Enter your numbers.",
-      "The result updates as you type.",
-      "Compare the figures below the main result."
+      "Select a currency and add your purchases with share quantities, prices and optional fees.",
+      "Enter an optional selling price and estimated fee to sell the whole holding.",
+      "Review average purchase cost, break-even sell price, net gain or loss and purchase costs."
     ],
     "benefits": [
-      "Find your average share price across several purchases.",
-      "Private: nothing you type leaves your browser.",
-      "Free, with no sign-up."
+      "Include purchase commissions in total cost and average share price.",
+      "Compare the fee-adjusted break-even price with a potential selling price.",
+      "Review individual purchase costs and export them to CSV."
     ],
     "examples": [
       "Buying 100 shares at 50 and 50 at 40 gives an average of 46.67.",
@@ -8062,6 +8082,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How weighted average stock cost is calculated",
+        "paragraphs": [
+          "Your average purchase cost per share is the sum of all purchase amounts and acquisition fees divided by the total number of shares purchased. Multiplying quantities by prices before adding them prevents small purchases from getting the same weight as larger ones. The break-even selling price also includes an estimated fee to sell the whole position."
+        ]
+      },
+      {
+        "heading": "Worked example with transaction fees",
+        "paragraphs": [
+          "Buying 100 shares at 50 with a 10 fee and 50 shares at 40 with a 20 fee costs 7,030 for 150 shares. Average cost is approximately 46.87 per share. Including a 15 fee to sell all shares, the break-even selling price is about 46.97. A sale at 60 produces estimated net proceeds of 8,985 and a gain of 1,955."
+        ]
+      },
+      {
+        "heading": "Using cost basis to interpret gains and losses",
+        "paragraphs": [
+          "A current or hypothetical sell price lets you calculate a position’s market value and compare estimated net proceeds with the amount invested. The percentage return divides that gain or loss by total acquisition cost. This weighted-average method is for tracking an entire position; tax rules may require another method and dividends, taxes and corporate actions are excluded."
+        ]
+      }
     ]
   },
   {

@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Calcul du coût moyen pondéré des actions",
+      "paragraphs": [
+        "Additionnez les montants des achats et leurs commissions puis divisez par le nombre total d’actions. La quantité multipliée par le prix donne à chaque lot son poids. Le prix de vente d’équilibre inclut aussi la commission estimée pour vendre la position entière."
+      ]
+    },
+    {
+      "heading": "Exemple avec frais",
+      "paragraphs": [
+        "100 actions à 50 avec 10 de frais, puis 50 à 40 avec 20 de frais, coûtent 7 030 pour 150 actions. Le coût moyen est 46,87 ; avec 15 de frais de vente, le seuil est d’environ 46,97. À 60, le gain net estimé est de 1 955."
+      ]
+    },
+    {
+      "heading": "Interpréter gains et pertes",
+      "paragraphs": [
+        "Comparez le produit net estimé de la vente au coût total. Le rendement en pourcentage divise le gain ou la perte par le coût d’acquisition. Cette moyenne décrit la position complète ; impôts, dividendes et opérations sur titres sont exclus."
+      ]
+    }
   ]
 }

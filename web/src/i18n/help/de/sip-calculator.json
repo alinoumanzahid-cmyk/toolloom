@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Wie ein regelmäßiger Sparplan wächst",
+      "paragraphs": [
+        "Ohne Einzahlungen wächst P in n Monaten bei Monatsrendite r auf P × (1 + r)^n. Eine Einzahlung D zu Monatsbeginn verdient bereits in diesem Monat Rendite, eine Einzahlung am Monatsende erst danach. Der nominale Jahreszins wird durch 12 geteilt."
+      ]
+    },
+    {
+      "heading": "Beispiel mit steigenden Einzahlungen",
+      "paragraphs": [
+        "Bei monatlich 100 und jährlicher Erhöhung um 10 % werden im ersten Jahr 1.200 und im zweiten 1.320 eingezahlt. Ohne Rendite beträgt das Guthaben 2.520; bei 5 % Inflation entspricht es rund 2.285,71 heutiger Kaufkraft."
+      ]
+    },
+    {
+      "heading": "Sparplanszenarien vergleichen",
+      "paragraphs": [
+        "Variieren Sie Intervall, Zeitpunkt und jährliche Erhöhung und testen Sie geringere oder negative Renditen. Der Realwert ist der Endwert geteilt durch (1 + Inflation)^Jahre. Tatsächliche Renditen schwanken; Steuern und Anlagekosten sind ausgeschlossen."
+      ]
+    }
   ]
 }

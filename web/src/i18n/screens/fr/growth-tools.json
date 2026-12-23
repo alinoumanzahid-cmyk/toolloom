@@ -18,7 +18,6 @@
     "perDay": "Intérêts du premier jour",
     "apy": "Rendement annuel effectif (APY)",
     "mmaApy": "APY (%)",
-    "sip": "Investissement mensuel",
     "ret": "Rendement annuel attendu (%)",
     "maturity": "Valeur à la fin",
     "shares": "Actions",
@@ -68,6 +67,18 @@
     "daily.activeDays": "Jours de capitalisation",
     "daily.day": "Jour",
     "daily.payout": "Retrait",
-    "daily.assumptions": "Le taux annuel nominal utilise une base de 365 jours (260 en semaine). Les samedis et dimanches sont exclus, mais pas les jours fériés locaux. Les versements suivent les jours de capitalisation. Les gains positifs non réinvestis sont retirés ; les pertes réduisent le solde."
+    "daily.assumptions": "Le taux annuel nominal utilise une base de 365 jours (260 en semaine). Les samedis et dimanches sont exclus, mais pas les jours fériés locaux. Les versements suivent les jours de capitalisation. Les gains positifs non réinvestis sont retirés ; les pertes réduisent le solde.",
+    "sip.investment": "Investissement régulier",
+    "sip.step": "Augmentation annuelle de l’investissement (%)",
+    "sip.inflation": "Inflation annuelle prévue (%)",
+    "sip.real": "Valeur en monnaie d’aujourd’hui",
+    "sip.assumptions": "Le rendement annuel nominal est divisé par 12. Les versements augmentent tous les 12 mois. La valeur réelle tient compte de l’inflation prévue. Les rendements réels varient ; impôts et frais d’investissement sont exclus.",
+    "stock.fee": "Frais d’achat",
+    "stock.saleFee": "Frais estimés pour vendre toutes les actions",
+    "stock.purchaseFees": "Total des frais d’achat",
+    "stock.breakEven": "Prix de vente à l’équilibre par action",
+    "stock.return": "Rendement sur le coût",
+    "stock.assumptions": "Le coût moyen inclut les frais d’achat. Le seuil de rentabilité inclut les frais de vente estimés. Impôts, dividendes et divisions d’actions sont exclus.",
+    "stock.schedule": "Coût de chaque achat"
   }
 }

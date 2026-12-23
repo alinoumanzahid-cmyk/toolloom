@@ -18,7 +18,6 @@
     "perDay": "Interés del primer día",
     "apy": "Rendimiento anual efectivo (APY)",
     "mmaApy": "APY (%)",
-    "sip": "Inversión mensual",
     "ret": "Rentabilidad anual esperada (%)",
     "maturity": "Valor al final",
     "shares": "Acciones",
@@ -68,6 +67,18 @@
     "daily.activeDays": "Días de capitalización",
     "daily.day": "Día",
     "daily.payout": "Retiro",
-    "daily.assumptions": "Las tasas anuales nominales usan una base de 365 días (260 entre semana). Se excluyen sábados y domingos, pero no festivos locales. Los depósitos siguen los días de capitalización. Las ganancias positivas no reinvertidas se retiran; los rendimientos negativos reducen el saldo."
+    "daily.assumptions": "Las tasas anuales nominales usan una base de 365 días (260 entre semana). Se excluyen sábados y domingos, pero no festivos locales. Los depósitos siguen los días de capitalización. Las ganancias positivas no reinvertidas se retiran; los rendimientos negativos reducen el saldo.",
+    "sip.investment": "Inversión periódica",
+    "sip.step": "Aumento anual de la inversión (%)",
+    "sip.inflation": "Inflación anual prevista (%)",
+    "sip.real": "Valor en dinero de hoy",
+    "sip.assumptions": "La rentabilidad nominal anual se divide entre 12. Los aportes aumentan cada 12 meses. El valor real considera la inflación prevista. Las rentabilidades reales varían; impuestos y comisiones de inversión no incluidos.",
+    "stock.fee": "Comisión de compra",
+    "stock.saleFee": "Comisión estimada por vender todas las acciones",
+    "stock.purchaseFees": "Comisiones de compra totales",
+    "stock.breakEven": "Precio de venta por acción para no perder",
+    "stock.return": "Rentabilidad sobre el coste",
+    "stock.assumptions": "El coste medio incluye comisiones de compra. El punto de equilibrio incluye la comisión de venta estimada. No se incluyen impuestos, dividendos ni desdoblamientos.",
+    "stock.schedule": "Costes de cada compra"
   }
 }

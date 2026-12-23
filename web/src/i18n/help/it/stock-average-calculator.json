@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come calcolare il costo medio ponderato",
+      "paragraphs": [
+        "Somma costi di acquisto e commissioni e dividi per il totale delle azioni. Moltiplicare quantità e prezzo attribuisce il peso corretto ai lotti. Il prezzo di pareggio include anche la commissione stimata di vendita dell’intera posizione."
+      ]
+    },
+    {
+      "heading": "Esempio con commissioni",
+      "paragraphs": [
+        "100 azioni a 50 con commissione 10 e 50 a 40 con commissione 20 costano 7.030 per 150 azioni. La media è 46,87; con 15 di commissione di vendita il pareggio è circa 46,97. Vendendo a 60 il guadagno netto stimato è 1.955."
+      ]
+    },
+    {
+      "heading": "Interpretare profitti e perdite",
+      "paragraphs": [
+        "Confronta i proventi netti stimati con il costo totale. Il rendimento percentuale divide guadagno o perdita per il costo di acquisto. La media descrive tutta la posizione; imposte, dividendi e operazioni societarie sono esclusi."
+      ]
+    }
   ]
 }

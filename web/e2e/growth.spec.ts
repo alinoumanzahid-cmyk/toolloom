@@ -4,8 +4,8 @@ const PAGES: [string, string][] = [
   ['daily-compound-interest-calculator', '$10,512.67'],
   ['apy-calculator', '5.12%'],
   ['money-market-account-calculator', '$25,402.33'],
-  ['sip-calculator', '1,161,695.38'],
-  ['stock-average-calculator', '46.67'],
+  ['sip-calculator', '$1,161,695.38'],
+  ['stock-average-calculator', '$46.67'],
   ['forex-compounding-calculator', '$1,795.86'],
 ];
 
@@ -26,7 +26,7 @@ test('stock purchases can be added', async ({ page }) => {
   await page.getByRole('button', { name: 'Add purchase' }).click();
   await page.getByLabel('Shares').nth(2).fill('150');
   await page.getByLabel('Price per share').nth(2).fill('30');
-  await expect(page.getByTestId('gr-main')).toHaveText('38.33');
+  await expect(page.getByTestId('gr-main')).toHaveText('$38.33');
 });
 
 test('forex projection supports recurring contributions and losses', async ({ page }) => {
@@ -100,4 +100,27 @@ test('finance articles render as localized, visible educational content', async 
   await page.goto('/es/apy-calculator');
   await expect(page.getByRole('heading', {name: 'Qué mide la rentabilidad anual efectiva'})).toBeVisible();
   await expect(page.getByRole('heading', {name: 'Ejemplo de frecuencia de capitalización'})).toBeVisible();
+});
+
+test('SIP supports annual step-ups and purchasing power', async ({page}) => {
+  await page.goto('/sip-calculator');
+  await page.getByLabel('Regular investment').fill('100');
+  await page.getByLabel('Expected return per year (%)').fill('0');
+  await page.getByLabel('Years', {exact:true}).fill('2');
+  await page.getByLabel('Annual increase in investment (%)').fill('10');
+  await expect(page.getByTestId('gr-main')).toHaveText('$2,520.00');
+  await expect(page.getByTestId('sip-paid')).toHaveText('$2,520.00');
+  await page.getByLabel('Expected annual inflation (%)').fill('5');
+  await expect(page.getByTestId('sip-real')).toHaveText('$2,285.71');
+});
+
+test('stock position includes purchase and sale costs', async ({page}) => {
+  await page.goto('/stock-average-calculator');
+  await page.getByLabel('Purchase fee', {exact:true}).nth(0).fill('10');
+  await page.getByLabel('Purchase fee', {exact:true}).nth(1).fill('20');
+  await page.getByLabel('Estimated fee to sell all shares').fill('15');
+  await expect(page.getByTestId('gr-main')).toHaveText('$46.87');
+  await expect(page.getByTestId('stock-break-even')).toHaveText('$46.97');
+  await page.getByLabel('Current price (optional)').fill('60');
+  await expect(page.getByTestId('stock-gain')).toHaveText('$1,955.00');
 });

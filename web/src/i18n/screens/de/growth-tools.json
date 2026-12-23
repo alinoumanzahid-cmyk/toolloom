@@ -18,7 +18,6 @@
     "perDay": "Zinsen am ersten Tag",
     "apy": "Effektivzins pro Jahr (APY)",
     "mmaApy": "APY (%)",
-    "sip": "Monatliche Anlage",
     "ret": "Erwartete Rendite pro Jahr (%)",
     "maturity": "Wert am Ende",
     "shares": "Aktien",
@@ -68,6 +67,18 @@
     "daily.activeDays": "Zinstage",
     "daily.day": "Tag",
     "daily.payout": "Auszahlung",
-    "daily.assumptions": "Nominale Jahreszinsen werden auf 365 Tage (260 bei Wochentagen) verteilt. Samstage und Sonntage entfallen, lokale Feiertage nicht. Einzahlungen folgen den Zinstagen. Positive, nicht wiederangelegte Erträge werden ausgezahlt; Verluste mindern das Guthaben."
+    "daily.assumptions": "Nominale Jahreszinsen werden auf 365 Tage (260 bei Wochentagen) verteilt. Samstage und Sonntage entfallen, lokale Feiertage nicht. Einzahlungen folgen den Zinstagen. Positive, nicht wiederangelegte Erträge werden ausgezahlt; Verluste mindern das Guthaben.",
+    "sip.investment": "Regelmäßige Anlage",
+    "sip.step": "Jährliche Erhöhung der Anlage (%)",
+    "sip.inflation": "Erwartete jährliche Inflation (%)",
+    "sip.real": "Wert in heutiger Kaufkraft",
+    "sip.assumptions": "Die nominale Jahresrendite wird durch 12 geteilt. Einzahlungen steigen nach jeweils 12 Monaten. Der reale Wert berücksichtigt die angenommene Inflation. Tatsächliche Renditen schwanken; Steuern und Anlagegebühren sind ausgeschlossen.",
+    "stock.fee": "Kaufgebühr",
+    "stock.saleFee": "Geschätzte Gebühr beim Verkauf aller Anteile",
+    "stock.purchaseFees": "Kaufgebühren insgesamt",
+    "stock.breakEven": "Kostendeckender Verkaufspreis je Anteil",
+    "stock.return": "Rendite bezogen auf Kosten",
+    "stock.assumptions": "Die Durchschnittskosten enthalten Kaufgebühren. Die Gewinnschwelle berücksichtigt die geschätzte Verkaufsgebühr. Steuern, Dividenden und Aktiensplits sind ausgeschlossen.",
+    "stock.schedule": "Kosten je Kauf"
   }
 }

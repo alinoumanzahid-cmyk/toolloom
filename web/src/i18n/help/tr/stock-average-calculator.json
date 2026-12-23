@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Ağırlıklı ortalama hisse maliyeti",
+      "paragraphs": [
+        "Alış tutarlarını ve ücretleri toplayarak toplam hisse sayısına bölün. Her bir miktarın fiyatla çarpılması doğru ağırlığı verir. Başa baş satış fiyatı tüm pozisyonu satmanın tahmini ücretini de içerir."
+      ]
+    },
+    {
+      "heading": "Ücretli alış örneği",
+      "paragraphs": [
+        "50 fiyattan 100 hisse ve 10 ücret, 40 fiyattan 50 hisse ve 20 ücret ile toplam 150 hissenin maliyeti 7.030 olur. Ortalama 46,87; 15 satış ücretiyle başa baş yaklaşık 46,97. 60 fiyattan satışta tahmini net kazanç 1.955’tir."
+      ]
+    },
+    {
+      "heading": "Kazanç ve kaybı yorumlama",
+      "paragraphs": [
+        "Tahmini net satış gelirini toplam maliyetle karşılaştırın. Yüzde getiri kazanç veya kaybın alış maliyetine bölünmesidir. Yöntem tüm pozisyonu açıklar; vergiler, temettüler ve kurumsal işlemler dahil değildir."
+      ]
+    }
   ]
 }

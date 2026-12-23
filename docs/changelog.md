@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-15 - M0 Foundation
+- 2026-12-24: Upgraded SIP with contribution frequency and timing, annual step-ups, currency selection, inflation-adjusted value and monthly schedule export. Upgraded Stock Average with purchase and sale fees, break-even price, net returns and purchase CSV. Added three original educational sections in all 15 languages for both.
 - 2026-12-24: Added original, indexable educational sections with formulas, worked examples and interpretation guidance to Forex Compounding, APY, Money Market Account and Daily Compound Interest. Every section is available in all 15 languages.
 - 2026-12-24: Expanded daily compounding with annual and daily rate modes, weekday-only calendars, ten currencies, flexible deposits, adjustable reinvestment, cash payout tracking and full CSV schedules.
 - 2026-12-24: Upgraded APY and money market calculators with rate conversion in both directions, ten currencies, additional months, flexible deposit frequency and timing, monthly breakdowns and CSV export. Reused the projection schedule across growth tools.

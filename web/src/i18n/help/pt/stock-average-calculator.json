@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como calcular o custo médio ponderado",
+      "paragraphs": [
+        "Some valores das compras e suas taxas e divida pelo total de ações adquiridas. Multiplicar cada quantidade pelo preço dá o peso correto a cada lote. O preço de equilíbrio também inclui a taxa estimada da venda completa."
+      ]
+    },
+    {
+      "heading": "Exemplo com taxas",
+      "paragraphs": [
+        "100 ações a 50 com taxa de 10 e 50 a 40 com taxa de 20 custam 7.030 por 150 ações. O custo médio é 46,87; com taxa de venda de 15, o equilíbrio é cerca de 46,97. Vendendo a 60, o ganho líquido estimado é 1.955."
+      ]
+    },
+    {
+      "heading": "Interpretar lucros e prejuízos",
+      "paragraphs": [
+        "Compare a receita líquida estimada de venda com o custo total. O retorno percentual divide o ganho ou perda pelo custo de aquisição. O método descreve a posição completa; impostos, dividendos e eventos corporativos ficam de fora."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como um investimento sistemático cresce",
+      "paragraphs": [
+        "Sem aportes, o saldo P cresce a P × (1 + r)^n em n meses, sendo r o retorno mensal. Um aporte D no início recebe rendimento naquele mês; no fim, recebe apenas a partir do mês seguinte. A calculadora divide o retorno nominal anual por 12."
+      ]
+    },
+    {
+      "heading": "Exemplo de aportes crescentes",
+      "paragraphs": [
+        "Investindo 100 por mês com aumento anual de 10%, o primeiro ano soma 1.200 e o segundo 1.320. Com retorno zero, o saldo é 2.520 e com inflação de 5% equivale a cerca de 2.285,71 em dinheiro atual."
+      ]
+    },
+    {
+      "heading": "Comparar cenários de SIP",
+      "paragraphs": [
+        "Altere frequência, momento e aumento anual e teste retorno menor ou negativo. O valor real divide o saldo por (1 + inflação)^anos. Retornos reais variam e impostos e taxas de investimento são excluídos."
+      ]
+    }
   ]
 }

@@ -70,6 +70,42 @@
       "expected": {
         "result": 1280.93
       }
+    },
+    {
+      "name": "Annual SIP step-up at zero return",
+      "input": {
+        "fn": "sipProjection",
+        "args": [
+          0,
+          0,
+          24,
+          100,
+          1,
+          1,
+          10
+        ]
+      },
+      "expected": {
+        "result": 2520
+      }
+    },
+    {
+      "name": "Monthly contribution at beginning with 12% nominal return",
+      "input": {
+        "fn": "sipProjection",
+        "args": [
+          0,
+          1,
+          120,
+          5000,
+          1,
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "result": 1161695.38
+      }
     }
   ]
 }

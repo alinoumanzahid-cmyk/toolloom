@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo calcular el coste medio ponderado",
+      "paragraphs": [
+        "Suma el coste de todas las compras y comisiones y divide entre las acciones adquiridas. Multiplicar cada precio por su cantidad da el peso adecuado a cada lote. El precio de equilibrio incluye también la comisión estimada de vender toda la posición."
+      ]
+    },
+    {
+      "heading": "Ejemplo con comisiones",
+      "paragraphs": [
+        "100 acciones a 50 con comisión de 10 y 50 a 40 con comisión de 20 cuestan 7.030 para 150 acciones. El promedio es 46,87 y, añadiendo comisión de venta de 15, el equilibrio ronda 46,97. A 60, el beneficio neto estimado es 1.955."
+      ]
+    },
+    {
+      "heading": "Interpretar ganancias y pérdidas",
+      "paragraphs": [
+        "El precio de venta permite comparar el valor neto estimado con el coste total. La rentabilidad porcentual divide la ganancia o pérdida por el coste de adquisición. Este promedio describe la posición completa; impuestos, dividendos y operaciones societarias quedan fuera."
+      ]
+    }
   ]
 }

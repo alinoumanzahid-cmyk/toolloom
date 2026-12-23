@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara investasi sistematis berkembang",
+      "paragraphs": [
+        "Tanpa setoran, saldo P dengan imbal hasil bulanan r tumbuh menjadi P × (1 + r)^n setelah n bulan. Setoran D di awal bulan mendapatkan hasil bulan itu; setoran akhir bulan ditambahkan setelah hasil. Tingkat nominal tahunan dibagi 12."
+      ]
+    },
+    {
+      "heading": "Contoh setoran meningkat",
+      "paragraphs": [
+        "Dengan investasi 100 per bulan dan kenaikan tahunan 10%, total tahun pertama 1.200 dan tahun kedua 1.320. Pada hasil nol, saldo 2.520; jika inflasi 5%, nilainya sekitar 2.285,71 dalam daya beli saat ini."
+      ]
+    },
+    {
+      "heading": "Membandingkan skenario SIP",
+      "paragraphs": [
+        "Ubah frekuensi, waktu dan kenaikan tahunan setoran; coba hasil lebih rendah atau negatif. Nilai riil membagi saldo dengan (1 + inflasi)^tahun. Imbal hasil nyata bervariasi; pajak dan biaya investasi tidak disertakan."
+      ]
+    }
   ]
 }

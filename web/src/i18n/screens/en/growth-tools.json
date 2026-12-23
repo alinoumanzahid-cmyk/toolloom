@@ -18,7 +18,6 @@
     "perDay": "Interest on the first day",
     "apy": "Annual percentage yield (APY)",
     "mmaApy": "APY (%)",
-    "sip": "Monthly investment",
     "ret": "Expected return per year (%)",
     "maturity": "Value at the end",
     "shares": "Shares",
@@ -68,6 +67,18 @@
     "daily.activeDays": "Compounding days",
     "daily.day": "Day",
     "daily.payout": "Payout",
-    "daily.assumptions": "Annual nominal rates use a 365-day basis (260 for weekdays). Weekdays exclude Saturdays and Sundays; local holidays are not excluded. Deposits follow compounding days. Unreinvested positive earnings are paid out; negative returns reduce the balance."
+    "daily.assumptions": "Annual nominal rates use a 365-day basis (260 for weekdays). Weekdays exclude Saturdays and Sundays; local holidays are not excluded. Deposits follow compounding days. Unreinvested positive earnings are paid out; negative returns reduce the balance.",
+    "sip.investment": "Regular investment",
+    "sip.step": "Annual increase in investment (%)",
+    "sip.inflation": "Expected annual inflation (%)",
+    "sip.real": "Value in today’s money",
+    "sip.assumptions": "The nominal annual return is divided by 12. Contributions increase after each 12-month interval. Real value adjusts for assumed inflation. Actual returns vary; taxes and investment fees are excluded.",
+    "stock.fee": "Purchase fee",
+    "stock.saleFee": "Estimated fee to sell all shares",
+    "stock.purchaseFees": "Total purchase fees",
+    "stock.breakEven": "Break-even sell price per share",
+    "stock.return": "Return on cost",
+    "stock.assumptions": "Average cost includes purchase fees. Break-even includes the estimated selling fee. The result excludes taxes, dividends and splits.",
+    "stock.schedule": "Purchase-by-purchase costs"
   }
 }

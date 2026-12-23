@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Gewichtete durchschnittliche Aktienkosten berechnen",
+      "paragraphs": [
+        "Addieren Sie Kaufbeträge und Kaufgebühren und teilen Sie durch die Gesamtzahl der Aktien. Menge mal Preis gewichtet jedes Aktienpaket korrekt. Der kostendeckende Verkaufspreis berücksichtigt auch die geschätzte Verkaufsgebühr für die gesamte Position."
+      ]
+    },
+    {
+      "heading": "Beispiel mit Gebühren",
+      "paragraphs": [
+        "100 Aktien zu 50 mit 10 Gebühr und 50 zu 40 mit 20 Gebühr kosten bei 150 Aktien insgesamt 7.030. Durchschnitt 46,87; bei 15 Verkaufsgebühr liegt der Break-even bei etwa 46,97. Ein Verkauf zu 60 ergibt geschätzt 1.955 Nettogewinn."
+      ]
+    },
+    {
+      "heading": "Gewinne und Verluste interpretieren",
+      "paragraphs": [
+        "Vergleichen Sie den geschätzten Nettoverkaufserlös mit den Gesamtkosten. Die prozentuale Rendite ist Gewinn oder Verlust geteilt durch Anschaffungskosten. Die Durchschnittsmethode beschreibt die gesamte Position; Steuern, Dividenden und Kapitalmaßnahmen sind ausgeschlossen."
+      ]
+    }
   ]
 }

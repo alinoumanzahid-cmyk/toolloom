@@ -840,12 +840,12 @@
     "sip-calculator": {
       "name": "SIP Calculator",
       "title": "SIP Calculator - Returns From Monthly Investing",
-      "summary": "Estimate what a fixed monthly investment could grow to."
+      "summary": "Project systematic investments with regular contributions, annual step-ups and inflation-adjusted growth."
     },
     "stock-average-calculator": {
       "name": "Stock Average Calculator",
       "title": "Stock Average Calculator - Average Price Per Share",
-      "summary": "Find your average share price across several purchases."
+      "summary": "Find your weighted average share cost, including fees, and estimate a break-even selling price."
     },
     "forex-compounding-calculator": {
       "name": "Forex Compounding Calculator",

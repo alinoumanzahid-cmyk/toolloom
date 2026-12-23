@@ -75,6 +75,41 @@
       "expected": {
         "result": 5
       }
+    },
+    {
+      "name": "Fee-adjusted stock average",
+      "input": {
+        "fn": "costAverage",
+        "args": [
+          100,
+          50,
+          10,
+          50,
+          40,
+          20
+        ]
+      },
+      "expected": {
+        "result": 46.8666667
+      }
+    },
+    {
+      "name": "Break-even price includes estimated sell fee",
+      "input": {
+        "fn": "breakEven",
+        "args": [
+          15,
+          100,
+          50,
+          10,
+          50,
+          40,
+          20
+        ]
+      },
+      "expected": {
+        "result": 46.9666667
+      }
     }
   ]
 }

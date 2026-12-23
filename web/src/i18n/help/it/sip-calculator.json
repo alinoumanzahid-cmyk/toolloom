@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come cresce un piano di investimento sistematico",
+      "paragraphs": [
+        "Senza versamenti, il capitale P cresce a P × (1 + r)^n in n mesi, con r rendimento mensile. Un versamento D a inizio mese beneficia del rendimento di quel mese; a fine mese viene aggiunto dopo. Il rendimento nominale annuo è diviso per 12."
+      ]
+    },
+    {
+      "heading": "Esempio con versamenti crescenti",
+      "paragraphs": [
+        "Investendo 100 al mese con aumento annuo del 10%, i versamenti sono 1.200 il primo anno e 1.320 il secondo. A rendimento zero il saldo è 2.520, pari a circa 2.285,71 odierni con inflazione del 5%."
+      ]
+    },
+    {
+      "heading": "Confrontare scenari SIP",
+      "paragraphs": [
+        "Cambia frequenza, momento e aumento annuo dei versamenti, e prova rendimenti più bassi o negativi. Il valore reale divide il saldo per (1 + inflazione)^anni. I rendimenti reali variano; imposte e commissioni sono escluse."
+      ]
+    }
   ]
 }

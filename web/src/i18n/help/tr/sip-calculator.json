@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Düzenli yatırım planı nasıl büyür?",
+      "paragraphs": [
+        "Ek katkı olmadan başlangıç P, aylık r getiriyle n ayda P × (1 + r)^n tutarına ulaşır. Ay başında D katkısı önce eklenir, ay sonunda getiri hesaplandıktan sonra eklenir. Nominal yıllık getiri 12’ye bölünür."
+      ]
+    },
+    {
+      "heading": "Artan katkı örneği",
+      "paragraphs": [
+        "Her ay 100 yatırım ve yıllık %10 artışla ilk yıl 1.200, ikinci yıl 1.320 yatırılır. Sıfır getiriyle bakiye 2.520; %5 enflasyonla bugünkü alım gücü yaklaşık 2.285,71 olur."
+      ]
+    },
+    {
+      "heading": "SIP senaryolarını karşılaştırma",
+      "paragraphs": [
+        "Katkı sıklığı, zamanı ve yıllık artışı değiştirin; düşük veya negatif getiri deneyin. Reel değer bakiye / (1 + enflasyon)^yıl ile bulunur. Gerçek getiriler değişir; vergiler ve yatırım ücretleri dahil değildir."
+      ]
+    }
   ]
 }

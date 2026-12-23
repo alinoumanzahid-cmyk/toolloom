@@ -18,7 +18,6 @@
     "perDay": "İlk günün faizi",
     "apy": "Yıllık efektif getiri (APY)",
     "mmaApy": "APY (%)",
-    "sip": "Aylık yatırım",
     "ret": "Beklenen yıllık getiri (%)",
     "maturity": "Sondaki değer",
     "shares": "Hisse adedi",
@@ -68,6 +67,18 @@
     "daily.activeDays": "Bileşik getiri günleri",
     "daily.day": "Gün",
     "daily.payout": "Çekilen",
-    "daily.assumptions": "Nominal yıllık oran 365 gün (hafta içi için 260) esas alınır. Cumartesi ve pazar hariçtir, yerel tatiller dahil kalır. Yatırımlar bileşik getiri günlerini izler. Yeniden yatırılmayan kazanç ödenir; zararlar bakiyeyi azaltır."
+    "daily.assumptions": "Nominal yıllık oran 365 gün (hafta içi için 260) esas alınır. Cumartesi ve pazar hariçtir, yerel tatiller dahil kalır. Yatırımlar bileşik getiri günlerini izler. Yeniden yatırılmayan kazanç ödenir; zararlar bakiyeyi azaltır.",
+    "sip.investment": "Düzenli yatırım",
+    "sip.step": "Yıllık yatırım artışı (%)",
+    "sip.inflation": "Beklenen yıllık enflasyon (%)",
+    "sip.real": "Bugünkü parayla değer",
+    "sip.assumptions": "Nominal yıllık getiri 12’ye bölünür. Katkılar her 12 aylık dönemden sonra artar. Reel değer varsayılan enflasyonu dikkate alır. Gerçek getiriler değişir; vergiler ve yatırım ücretleri hariçtir.",
+    "stock.fee": "Alış ücreti",
+    "stock.saleFee": "Tüm hisseleri satmak için tahmini ücret",
+    "stock.purchaseFees": "Toplam alış ücretleri",
+    "stock.breakEven": "Hisse başına başa baş satış fiyatı",
+    "stock.return": "Maliyete göre getiri",
+    "stock.assumptions": "Ortalama maliyet alış ücretlerini içerir. Başa baş fiyatında tahmini satış ücreti de vardır. Vergi, temettü ve bölünmeler hariçtir.",
+    "stock.schedule": "Alışlara göre maliyet"
   }
 }

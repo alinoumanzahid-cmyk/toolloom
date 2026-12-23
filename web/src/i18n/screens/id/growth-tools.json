@@ -18,7 +18,6 @@
     "perDay": "Bunga hari pertama",
     "apy": "Imbal hasil tahunan efektif (APY)",
     "mmaApy": "APY (%)",
-    "sip": "Investasi bulanan",
     "ret": "Perkiraan imbal hasil per tahun (%)",
     "maturity": "Nilai di akhir",
     "shares": "Jumlah saham",
@@ -68,6 +67,18 @@
     "daily.activeDays": "Hari penggabungan",
     "daily.day": "Hari",
     "daily.payout": "Pembayaran",
-    "daily.assumptions": "Suku bunga nominal tahunan menggunakan dasar 365 hari (260 untuk hari kerja). Sabtu dan Minggu dikecualikan, hari libur setempat tidak. Setoran mengikuti hari penggabungan. Keuntungan positif yang tidak diinvestasikan kembali dibayarkan, kerugian mengurangi saldo."
+    "daily.assumptions": "Suku bunga nominal tahunan menggunakan dasar 365 hari (260 untuk hari kerja). Sabtu dan Minggu dikecualikan, hari libur setempat tidak. Setoran mengikuti hari penggabungan. Keuntungan positif yang tidak diinvestasikan kembali dibayarkan, kerugian mengurangi saldo.",
+    "sip.investment": "Investasi rutin",
+    "sip.step": "Kenaikan investasi tahunan (%)",
+    "sip.inflation": "Perkiraan inflasi tahunan (%)",
+    "sip.real": "Nilai dalam uang saat ini",
+    "sip.assumptions": "Imbal hasil nominal tahunan dibagi 12. Setoran naik setiap 12 bulan. Nilai riil menyesuaikan perkiraan inflasi. Imbal hasil nyata berubah; pajak dan biaya investasi tidak disertakan.",
+    "stock.fee": "Biaya pembelian",
+    "stock.saleFee": "Perkiraan biaya menjual semua saham",
+    "stock.purchaseFees": "Total biaya pembelian",
+    "stock.breakEven": "Harga jual impas per saham",
+    "stock.return": "Imbal hasil atas biaya",
+    "stock.assumptions": "Biaya rata-rata mencakup biaya pembelian. Titik impas mencakup perkiraan biaya penjualan. Pajak, dividen dan pemecahan saham tidak termasuk.",
+    "stock.schedule": "Biaya per pembelian"
   }
 }

@@ -18,7 +18,6 @@
     "perDay": "Juros no primeiro dia",
     "apy": "Rendimento anual efetivo (APY)",
     "mmaApy": "APY (%)",
-    "sip": "Investimento mensal",
     "ret": "Retorno anual esperado (%)",
     "maturity": "Valor no final",
     "shares": "Ações",
@@ -68,6 +67,18 @@
     "daily.activeDays": "Dias de capitalização",
     "daily.day": "Dia",
     "daily.payout": "Retirada",
-    "daily.assumptions": "Taxas anuais nominais usam base de 365 dias (260 para dias úteis). Sábados e domingos são excluídos, mas feriados locais não. Depósitos seguem os dias de capitalização. Ganhos positivos não reinvestidos são retirados; retornos negativos reduzem o saldo."
+    "daily.assumptions": "Taxas anuais nominais usam base de 365 dias (260 para dias úteis). Sábados e domingos são excluídos, mas feriados locais não. Depósitos seguem os dias de capitalização. Ganhos positivos não reinvestidos são retirados; retornos negativos reduzem o saldo.",
+    "sip.investment": "Investimento regular",
+    "sip.step": "Aumento anual do investimento (%)",
+    "sip.inflation": "Inflação anual esperada (%)",
+    "sip.real": "Valor em dinheiro de hoje",
+    "sip.assumptions": "O retorno nominal anual é dividido por 12. Os aportes aumentam a cada 12 meses. O valor real considera a inflação prevista. Os retornos reais variam; impostos e taxas de investimento são excluídos.",
+    "stock.fee": "Taxa de compra",
+    "stock.saleFee": "Taxa estimada para vender todas as ações",
+    "stock.purchaseFees": "Total de taxas de compra",
+    "stock.breakEven": "Preço de venda por ação para equilíbrio",
+    "stock.return": "Retorno sobre o custo",
+    "stock.assumptions": "O custo médio inclui taxas de compra. O ponto de equilíbrio inclui a taxa de venda estimada. Impostos, dividendos e desdobramentos não estão incluídos.",
+    "stock.schedule": "Custos de cada compra"
   }
 }

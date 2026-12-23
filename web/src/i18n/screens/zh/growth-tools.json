@@ -18,7 +18,6 @@
     "perDay": "首日利息",
     "apy": "实际年化收益率（APY）",
     "mmaApy": "APY（%）",
-    "sip": "每月投资额",
     "ret": "预期年收益率（%）",
     "maturity": "期末价值",
     "shares": "股数",
@@ -68,6 +67,18 @@
     "daily.activeDays": "复利天数",
     "daily.day": "天",
     "daily.payout": "取出金额",
-    "daily.assumptions": "名义年收益率按365天（仅工作日为260天）计算。排除周六和周日，不排除当地节假日。按复利日存入资金。未再投资的正收益会取出，亏损则减少余额。"
+    "daily.assumptions": "名义年收益率按365天（仅工作日为260天）计算。排除周六和周日，不排除当地节假日。按复利日存入资金。未再投资的正收益会取出，亏损则减少余额。",
+    "sip.investment": "定期投资金额",
+    "sip.step": "每年投资额增加比例（%）",
+    "sip.inflation": "预期年通胀率（%）",
+    "sip.real": "按当前购买力计算的价值",
+    "sip.assumptions": "名义年收益率除以12。每经过12个月增加投入金额。实际购买力价值按假设通胀调整。实际收益会波动，不包含税费及投资费用。",
+    "stock.fee": "买入手续费",
+    "stock.saleFee": "卖出全部股份的预计手续费",
+    "stock.purchaseFees": "买入手续费合计",
+    "stock.breakEven": "每股盈亏平衡卖出价",
+    "stock.return": "成本收益率",
+    "stock.assumptions": "平均成本包含买入手续费。盈亏平衡价包含预计卖出手续费。不包含税费、股息及股票拆分。",
+    "stock.schedule": "逐笔买入成本"
   }
 }
