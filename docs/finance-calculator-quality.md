@@ -1,0 +1,39 @@
+# Finance calculator quality standard
+
+ToolLoom's finance tools are benchmarked against The Calculator Site and tested independently. The goal is practical improvements in calculation coverage, clarity, speed, and accessibility for each tool.
+
+## Release criteria for existing and new finance tools
+
+- Support the input scenarios users expect for the particular calculator. Include optional inputs when they materially affect results.
+- Provide explicit units, currency choices where relevant, rate bases, contribution timing, and assumptions.
+- Distinguish principal, cash flows, fees, interest or investment returns, and final balances when applicable.
+- Use readable summaries, useful charts or schedules, and CSV export where a schedule or breakdown is valuable.
+- Offer immediate results and useful validation for invalid, extreme, zero and negative inputs where applicable.
+- Explain the calculation with original examples, formulas, assumptions, limitations and appropriate financial information disclosures.
+- Maintain existing URLs, metadata, related tools, mobile layouts, keyboard accessibility and all 15 language versions.
+- Keep calculations local where possible. Test formulas with independently computed examples, boundary cases and browser interactions.
+
+## Upgrade queue
+
+Compare each group's functions before implementation and keep published tools usable while developing in batches.
+
+| Group | Target improvements | Progress |
+|---|---|---|
+| Forex compounding | Currency, effective annual or periodic return, daily/trading-day/weekly/monthly/quarterly/yearly frequency, negative return scenarios, deposit intervals and timing, detailed schedule and CSV | Implemented locally, pending release |
+| Daily compound interest | Flexible rate basis and time horizon, reinvestment fraction, trading-day and calendar-day treatment, cash flows, schedule | Pending |
+| APY and money market | APR/APY comparison, compounding frequency, flexible duration and deposit timing, contribution and interest breakdown | Pending |
+| SIP, savings and investment | Step-up contributions, optional inflation, contribution timing, richer projections | Pending |
+| Stock average, CAGR and ROI | Cost basis and fees, break-even and gain/loss measures, useful comparison and documentation | Pending |
+| Loans, mortgages and debt | Payment and amortization detail, fees, optional extra payments and realistic limits where applicable | Pending |
+| Business, tax and other finance tools | Clear inputs and region-dependent assumptions, auditable results, relevant breakdowns | Pending |
+| New finance calculators | Apply the release criteria during development | Ongoing |
+
+## Reference pages reviewed
+
+- [Forex compounding](https://www.thecalculatorsite.com/finance/calculators/forex-compound-calculator.php)
+- [Daily compound interest](https://www.thecalculatorsite.com/finance/calculators/daily-compound-interest.php)
+- [Compound interest](https://www.thecalculatorsite.com/finance/calculators/compoundinterestcalculator.php)
+- [APY](https://www.thecalculatorsite.com/finance/calculators/apy-calculator.php)
+- [Money market](https://www.thecalculatorsite.com/finance/calculators/money-market-account.php)
+- [SIP](https://www.thecalculatorsite.com/finance/calculators/sip-calculator.php)
+- [Stock average](https://www.thecalculatorsite.com/finance/calculators/stock-average.php)

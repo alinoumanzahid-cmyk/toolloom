@@ -28,3 +28,29 @@ export function stockAverage(lots: { shares: number; price: number }[]): { share
 /** Balance after each period when the whole balance earns the same return every period. */
 export const compounding = (start: number, gainPct: number, periods: number): number[] =>
   Array.from({ length: periods }, (_, k) => round2(start * (1 + gainPct / 100) ** (k + 1)));
+
+export type ForexPeriod = {
+  period: number;
+  contribution: number;
+  gain: number;
+  contributed: number;
+  balance: number;
+};
+
+/** Fixed-return projection. Contributions occur every interval, before or after that period's return. */
+export function forexProjection(
+  start: number, gainPct: number, periods: number, contribution: number, interval: number, beginning: boolean,
+): ForexPeriod[] {
+  let balance = start;
+  let contributed = start;
+  const rate = gainPct / 100;
+
+  return Array.from({ length: periods }, (_, index) => {
+    const period = index + 1;
+    const deposit = (beginning ? index : period) % interval === 0 ? contribution : 0;
+    const gain = (balance + (beginning ? deposit : 0)) * rate;
+    contributed += deposit;
+    balance += deposit + gain;
+    return { period, contribution: deposit, gain, contributed, balance };
+  });
+}

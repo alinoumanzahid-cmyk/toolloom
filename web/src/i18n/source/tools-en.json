@@ -850,7 +850,7 @@
     "forex-compounding-calculator": {
       "name": "Forex Compounding Calculator",
       "title": "Forex Compounding Calculator - Balance Over Periods",
-      "summary": "See how a trading balance compounds at a set return per period."
+      "summary": "Project the effect of compounding on a trading balance with adjustable returns and recurring deposits."
     }
   }
 }

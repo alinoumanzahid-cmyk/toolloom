@@ -6,7 +6,7 @@ const PAGES: [string, string][] = [
   ['money-market-account-calculator', '25,402.33'],
   ['sip-calculator', '1,161,695.38'],
   ['stock-average-calculator', '46.67'],
-  ['forex-compounding-calculator', '1,795.86'],
+  ['forex-compounding-calculator', '$1,795.86'],
 ];
 
 test('growth calculators show results without errors or overflow', async ({ page }) => {
@@ -27,4 +27,30 @@ test('stock purchases can be added', async ({ page }) => {
   await page.getByLabel('Shares').nth(2).fill('150');
   await page.getByLabel('Price per share').nth(2).fill('30');
   await expect(page.getByTestId('gr-main')).toHaveText('38.33');
+});
+
+test('forex projection supports recurring contributions and losses', async ({ page }) => {
+  await page.goto('/forex-compounding-calculator');
+  await page.getByLabel('Return per period (%)', { exact: true }).fill('-10');
+  await page.getByLabel('Number of periods').fill('2');
+  await page.getByLabel('Recurring deposit').fill('100');
+  await expect(page.getByTestId('gr-main')).toHaveText('$1,000.00');
+  await page.getByLabel('Deposit timing').selectOption('start');
+  await expect(page.getByTestId('gr-main')).toHaveText('$981.00');
+  await page.getByLabel('Currency').selectOption('EUR');
+  await expect(page.getByTestId('gr-main')).toHaveText('€981.00');
+});
+
+test('forex annual rate is independent of compounding frequency and export contains the schedule', async ({ page }) => {
+  await page.goto('/forex-compounding-calculator');
+  await page.getByLabel('Rate basis').selectOption('annual');
+  await page.getByLabel('Effective annual return (%)', { exact: true }).fill('12');
+  await expect(page.getByTestId('gr-main')).toHaveText('$1,120.00');
+  await page.getByLabel('Compounding frequency').selectOption('4');
+  await page.getByLabel('Number of periods').fill('4');
+  await expect(page.getByTestId('gr-main')).toHaveText('$1,120.00');
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Download CSV' }).click();
+  expect((await download).suggestedFilename()).toBe('forex-projection.csv');
+  await expect(page.getByRole('table').locator('tbody tr')).toHaveCount(4);
 });

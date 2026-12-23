@@ -40,7 +40,21 @@
     "periods": "Anzahl der Zeiträume",
     "period": "Zeitraum",
     "bal": "Kontostand",
-    "profit": "Gesamtgewinn",
-    "risk": "Renditen sind nie garantiert und beim Forex-Handel kann man mehr verlieren als erwartet."
+    "risk": "Renditen sind nie garantiert und beim Forex-Handel kann man mehr verlieren als erwartet.",
+    "forex.currency": "Währung",
+    "forex.rateBasis": "Zinsbasis",
+    "forex.annualReturn": "Effektive Jahresrendite (%)",
+    "forex.frequency": "Häufigkeit der Wiederanlage",
+    "forex.tradingDays": "Handelstage (252/Jahr)",
+    "forex.weekly": "Wöchentlich",
+    "forex.contribution": "Regelmäßige Einzahlung",
+    "forex.interval": "Einzahlung alle N Perioden",
+    "forex.timing": "Einzahlungszeitpunkt",
+    "forex.end": "Periodenende",
+    "forex.beginning": "Periodenbeginn",
+    "forex.limit": "Die Prognose überschreitet das unterstützte Guthabenlimit. Senken Sie Rendite oder Laufzeit.",
+    "forex.schedule": "Prognose je Periode",
+    "forex.rows": "{count} von {total} Perioden werden angezeigt. Laden Sie die vollständige CSV-Datei herunter.",
+    "forex.explanation": "Die Rendite wird als konstant angenommen. Die Jahresrendite wird in eine äquivalente Periodenrendite umgerechnet. Einzahlungen folgen dem gewählten Intervall und Zeitpunkt. Gebühren, Steuern und Spreads sind ausgeschlossen."
   }
 }

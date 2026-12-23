@@ -6,8 +6,8 @@ import * as f from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
 
-export type GrowthVariant = 'daily' | 'apy' | 'mma' | 'sip' | 'stock' | 'forex';
-type Out = { label: string; main: string; rows: [string, string, string?][]; table?: number[] } | null;
+export type GrowthVariant = 'daily' | 'apy' | 'mma' | 'sip' | 'stock';
+type Out = { label: string; main: string; rows: [string, string, string?][] } | null;
 
 const START: Record<GrowthVariant, Record<string, string>> = {
   daily: { start: '10000', rate: '5', days: '365' },
@@ -15,7 +15,6 @@ const START: Record<GrowthVariant, Record<string, string>> = {
   mma: { start: '10000', monthly: '200', mmaApy: '4', years: '5' },
   sip: { sip: '5000', ret: '12', years: '10' },
   stock: {},
-  forex: { start: '1000', gain: '5', periods: '12' },
 };
 type Lot = { shares: string; price: string };
 
@@ -25,7 +24,7 @@ export function GrowthTools({ variant }: { variant: GrowthVariant }) {
   const [perYear, setPerYear] = useState(12);
   const [current, setCurrent] = useState('');
   const [lots, setLots] = useState<Lot[]>([{ shares: '100', price: '50' }, { shares: '50', price: '40' }]);
-  // s('start') s('rate') s('days') s('amount') s('monthly') s('mmaApy') s('years') s('sip') s('ret') s('gain') s('periods') s('maturity') s('finalBalance')
+  // s('start') s('rate') s('days') s('amount') s('monthly') s('mmaApy') s('years') s('sip') s('ret') s('maturity') s('finalBalance')
   const keys = Object.keys(START[variant]);
   const n: Record<string, number> = {};
   let ok = true;
@@ -35,7 +34,7 @@ export function GrowthTools({ variant }: { variant: GrowthVariant }) {
     else n[k] = x;
   }
   const inRange = (k: string, lo: number, hi: number) => !(k in n) || (n[k] >= lo && n[k] <= hi);
-  ok &&= inRange('rate', 0, 100) && inRange('mmaApy', 0, 100) && inRange('ret', 0, 100) && inRange('gain', 0, 100) && inRange('years', 1, 100) && inRange('days', 1, 36500) && inRange('periods', 1, 600);
+  ok &&= inRange('rate', 0, 100) && inRange('mmaApy', 0, 100) && inRange('ret', 0, 100) && inRange('years', 1, 100) && inRange('days', 1, 36500);
   let error = !ok && keys.every((k) => v[k].trim() !== '') ? s('error.values') : '';
   const money = formatMoney;
   const pct = (x: number) => `${x.toFixed(2)}%`;
@@ -62,10 +61,6 @@ export function GrowthTools({ variant }: { variant: GrowthVariant }) {
       out = { label: s('avg'), main: money(r.average), rows: [[s('totalShares'), r.shares.toLocaleString('en-US'), 'gr-a'], [s('totalCost'), money(r.cost), 'gr-b']] };
       if (now !== null && now >= 0) out.rows.push([s('value'), money(now * r.shares)], [s('pl'), money(now * r.shares - r.cost), 'gr-c']);
     }
-  } else if (ok && variant === 'forex') {
-    const table = f.compounding(n.start, n.gain, Math.round(n.periods));
-    const last = table[table.length - 1];
-    out = { label: s('finalBalance'), main: money(last), rows: [[s('profit'), money(last - n.start), 'gr-a']], table };
   }
 
   const setLot = (i: number, k: keyof Lot, x: string) => setLots(lots.map((l, j) => (j === i ? { ...l, [k]: x } : l)));
@@ -111,20 +106,11 @@ export function GrowthTools({ variant }: { variant: GrowthVariant }) {
             <div role="status" aria-live="polite">
               <p className="calc-result">{out.label} <strong data-testid="gr-main">{out.main}</strong></p>
               <dl className="result-list">{out.rows.map(([label, value, id]) => <div key={label}><dt>{label}</dt><dd data-testid={id}>{value}</dd></div>)}</dl>
-              {variant === 'forex' && <p className="muted note">{s('risk')}</p>}
               <p className="muted note">{s('note')}</p>
             </div>
           ) : <p className="muted">{s('prompt')}</p>}
         </Card>
       </div>
-      {out?.table && (
-        <div className="table-wrap">
-          <table>
-            <thead><tr><th scope="col">{s('period')}</th><th scope="col">{s('bal')}</th></tr></thead>
-            <tbody>{out.table.map((b, i) => <tr key={i}><th scope="row">{i + 1}</th><td>{money(b)}</td></tr>)}</tbody>
-          </table>
-        </div>
-      )}
     </div>
   );
 }

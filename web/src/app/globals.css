@@ -428,3 +428,12 @@ progress { width: 100%; height: 10px; }
 .region-bar label { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
 .region-title { font-size: 1.2rem; font-weight: 700; color: var(--brand-dark); }
 .region-bar select { flex: 1 1 220px; min-height: 48px; padding: 10px 12px; font: inherit; font-size: 1.1rem; font-weight: 600; background: var(--surface); border: 2px solid var(--brand); border-radius: 8px; cursor: pointer; }
+
+.forex-chart { display: grid; gap: 10px; margin: 16px 0; }
+.forex-chart-row { display: grid; grid-template-columns: minmax(75px, auto) minmax(0, 1fr) minmax(90px, auto); gap: 12px; align-items: center; }
+.forex-chart-row progress { width: 100%; height: 12px; accent-color: var(--brand); }
+.forex-chart-row strong { overflow-wrap: anywhere; text-align: end; font-size: 0.9rem; }
+@media (max-width: 480px) {
+  .forex-chart-row { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; }
+  .forex-chart-row progress { grid-column: 1 / -1; grid-row: 2; }
+}

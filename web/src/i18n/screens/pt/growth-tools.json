@@ -40,7 +40,21 @@
     "periods": "Número de períodos",
     "period": "Período",
     "bal": "Saldo",
-    "profit": "Lucro total",
-    "risk": "Retornos nunca são garantidos e no forex você pode perder mais do que espera."
+    "risk": "Retornos nunca são garantidos e no forex você pode perder mais do que espera.",
+    "forex.currency": "Moeda",
+    "forex.rateBasis": "Base da taxa",
+    "forex.annualReturn": "Retorno anual efetivo (%)",
+    "forex.frequency": "Frequência de capitalização",
+    "forex.tradingDays": "Dias de negociação (252/ano)",
+    "forex.weekly": "Semanal",
+    "forex.contribution": "Depósito recorrente",
+    "forex.interval": "Depósito a cada N períodos",
+    "forex.timing": "Momento do depósito",
+    "forex.end": "Fim do período",
+    "forex.beginning": "Início do período",
+    "forex.limit": "A projeção excede o saldo máximo permitido. Reduza a taxa ou a duração.",
+    "forex.schedule": "Projeção por período",
+    "forex.rows": "Exibindo {count} de {total} períodos. Baixe o CSV completo.",
+    "forex.explanation": "O retorno é considerado constante. A taxa anual é convertida em uma taxa equivalente por período. Os depósitos seguem o intervalo e o momento escolhidos. Taxas, impostos e spreads não estão incluídos."
   }
 }

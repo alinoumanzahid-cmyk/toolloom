@@ -40,7 +40,21 @@
     "periods": "期数",
     "period": "期",
     "bal": "余额",
-    "profit": "总收益",
-    "risk": "收益从无保证，外汇交易的亏损可能超出预期。"
+    "risk": "收益从无保证，外汇交易的亏损可能超出预期。",
+    "forex.currency": "货币",
+    "forex.rateBasis": "收益率基准",
+    "forex.annualReturn": "实际年收益率（%）",
+    "forex.frequency": "复利频率",
+    "forex.tradingDays": "交易日（每年252天）",
+    "forex.weekly": "每周",
+    "forex.contribution": "定期存入",
+    "forex.interval": "每N期存入",
+    "forex.timing": "存入时间",
+    "forex.end": "期末",
+    "forex.beginning": "期初",
+    "forex.limit": "预计余额超过支持上限。请降低收益率或缩短期限。",
+    "forex.schedule": "逐期预测",
+    "forex.rows": "显示全部{total}期中的{count}期。下载完整CSV。",
+    "forex.explanation": "假设收益率保持不变。年收益率换算成等效的每期收益率。按所选间隔和时间存入资金。不包含手续费、税费和点差。"
   }
 }

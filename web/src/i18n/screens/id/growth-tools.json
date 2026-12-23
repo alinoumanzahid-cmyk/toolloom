@@ -40,7 +40,21 @@
     "periods": "Jumlah periode",
     "period": "Periode",
     "bal": "Saldo",
-    "profit": "Total keuntungan",
-    "risk": "Imbal hasil tidak pernah dijamin, dan trading forex bisa rugi lebih dari perkiraan."
+    "risk": "Imbal hasil tidak pernah dijamin, dan trading forex bisa rugi lebih dari perkiraan.",
+    "forex.currency": "Mata uang",
+    "forex.rateBasis": "Dasar tingkat imbal hasil",
+    "forex.annualReturn": "Imbal hasil tahunan efektif (%)",
+    "forex.frequency": "Frekuensi penggabungan",
+    "forex.tradingDays": "Hari perdagangan (252/tahun)",
+    "forex.weekly": "Mingguan",
+    "forex.contribution": "Setoran rutin",
+    "forex.interval": "Setoran setiap N periode",
+    "forex.timing": "Waktu setoran",
+    "forex.end": "Akhir periode",
+    "forex.beginning": "Awal periode",
+    "forex.limit": "Proyeksi melebihi batas saldo. Kurangi tingkat imbal hasil atau durasi.",
+    "forex.schedule": "Proyeksi per periode",
+    "forex.rows": "Menampilkan {count} dari {total} periode. Unduh CSV lengkap.",
+    "forex.explanation": "Imbal hasil diasumsikan tetap. Imbal hasil tahunan diubah menjadi tingkat yang setara per periode. Setoran mengikuti interval dan waktu pilihan. Biaya, pajak, dan spread tidak termasuk."
   }
 }

@@ -40,7 +40,21 @@
     "periods": "Number of periods",
     "period": "Period",
     "bal": "Balance",
-    "profit": "Total profit",
-    "risk": "Returns are never guaranteed, and forex trading can lose more than you expect."
+    "risk": "Returns are never guaranteed, and forex trading can lose more than you expect.",
+    "forex.currency": "Currency",
+    "forex.rateBasis": "Rate basis",
+    "forex.annualReturn": "Effective annual return (%)",
+    "forex.frequency": "Compounding frequency",
+    "forex.tradingDays": "Trading days (252/year)",
+    "forex.weekly": "Weekly",
+    "forex.contribution": "Recurring deposit",
+    "forex.interval": "Deposit every N periods",
+    "forex.timing": "Deposit timing",
+    "forex.end": "End of period",
+    "forex.beginning": "Beginning of period",
+    "forex.limit": "The projection exceeds the supported balance limit. Reduce the rate or duration.",
+    "forex.schedule": "Period-by-period projection",
+    "forex.rows": "Showing {count} of {total} periods. Download the CSV for all periods.",
+    "forex.explanation": "The return is assumed constant. Annual returns are converted to an equivalent rate per period. Deposits follow the selected interval and timing. Fees, taxes and trading spreads are excluded."
   }
 }

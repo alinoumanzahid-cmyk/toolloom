@@ -4,6 +4,7 @@ Business: ad-supported utility tools. Web first (Next.js on Vercel + AdSense), F
 
 ## Rules
 - Work milestone by milestone (see `docs/roadmap.md`). Do not skip tests. Keep the repo deployable.
+- For existing and new finance calculators, follow `docs/finance-calculator-quality.md`: benchmark essential use cases, verify maths and assumptions, and deliver useful breakdowns and 15-language interfaces.
 - All user files are processed on-device. Never upload user images or add a server for processing.
 - No new dependency without a clear need. No invented credentials. Never put secrets in frontend code.
 - Never use production ad IDs in development. Never claim AdSense/AdMob approval before Google grants it.

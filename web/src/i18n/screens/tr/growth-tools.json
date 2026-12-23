@@ -40,7 +40,21 @@
     "periods": "Dönem sayısı",
     "period": "Dönem",
     "bal": "Bakiye",
-    "profit": "Toplam kâr",
-    "risk": "Getiri hiçbir zaman garanti değildir; forexte beklediğinizden fazlasını kaybedebilirsiniz."
+    "risk": "Getiri hiçbir zaman garanti değildir; forexte beklediğinizden fazlasını kaybedebilirsiniz.",
+    "forex.currency": "Para birimi",
+    "forex.rateBasis": "Getiri oranının temeli",
+    "forex.annualReturn": "Efektif yıllık getiri (%)",
+    "forex.frequency": "Bileşik getiri sıklığı",
+    "forex.tradingDays": "İşlem günleri (252/yıl)",
+    "forex.weekly": "Haftalık",
+    "forex.contribution": "Düzenli para yatırma",
+    "forex.interval": "Her N dönemde para yatırma",
+    "forex.timing": "Para yatırma zamanı",
+    "forex.end": "Dönem sonu",
+    "forex.beginning": "Dönem başı",
+    "forex.limit": "Tahmin desteklenen bakiye sınırını aşıyor. Oranı veya süreyi azaltın.",
+    "forex.schedule": "Dönemlere göre tahmin",
+    "forex.rows": "{total} dönemden {count} tanesi gösteriliyor. Tam CSV dosyasını indirin.",
+    "forex.explanation": "Getirinin sabit kaldığı varsayılır. Yıllık getiri eşdeğer dönemsel orana dönüştürülür. Para yatırma işlemleri seçilen aralık ve zamana göre yapılır. Ücretler, vergiler ve alış-satış farkları dahil değildir."
   }
 }

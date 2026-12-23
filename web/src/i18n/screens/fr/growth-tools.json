@@ -40,7 +40,21 @@
     "periods": "Nombre de périodes",
     "period": "Période",
     "bal": "Solde",
-    "profit": "Gain total",
-    "risk": "Les gains ne sont jamais garantis et le forex peut coûter plus cher que prévu."
+    "risk": "Les gains ne sont jamais garantis et le forex peut coûter plus cher que prévu.",
+    "forex.currency": "Devise",
+    "forex.rateBasis": "Base du taux",
+    "forex.annualReturn": "Rendement annuel effectif (%)",
+    "forex.frequency": "Fréquence de capitalisation",
+    "forex.tradingDays": "Jours de bourse (252/an)",
+    "forex.weekly": "Hebdomadaire",
+    "forex.contribution": "Versement régulier",
+    "forex.interval": "Verser tous les N intervalles",
+    "forex.timing": "Moment du versement",
+    "forex.end": "Fin de période",
+    "forex.beginning": "Début de période",
+    "forex.limit": "La projection dépasse le solde maximal pris en charge. Réduisez le taux ou la durée.",
+    "forex.schedule": "Projection par période",
+    "forex.rows": "Affichage de {count} périodes sur {total}. Téléchargez le CSV complet.",
+    "forex.explanation": "Le rendement est supposé constant. Le taux annuel est converti en taux équivalent par période. Les versements suivent la fréquence et le moment choisis. Les frais, impôts et écarts de cours sont exclus."
   }
 }

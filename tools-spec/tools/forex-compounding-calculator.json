@@ -3,19 +3,19 @@
   "name": "Forex Compounding Calculator",
   "category": "calculators",
   "title": "Forex Compounding Calculator - Balance Over Periods",
-  "description": "See how a trading balance compounds at a set return per period. Free and private.",
-  "summary": "See how a trading balance compounds at a set return per period.",
+  "description": "Estimate forex compounding under fixed gains or losses, add recurring contributions, compare balances by period and export the projection as CSV.",
+  "summary": "Project the effect of compounding on a trading balance with adjustable returns and recurring deposits.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
   "howTo": [
-    "Enter your numbers.",
-    "The result updates as you type.",
-    "Compare the figures below the main result."
+    "Select a currency and enter a starting balance, return percentage and rate basis.",
+    "Choose the compounding interval and number of periods, then set recurring deposits and their timing if needed.",
+    "Review the total contributed, projected gain or loss and balance schedule. Download the full schedule as CSV."
   ],
   "benefits": [
-    "See how a trading balance compounds at a set return per period.",
-    "Private: nothing you type leaves your browser.",
-    "Free, with no sign-up."
+    "Model either positive or negative returns and adjust contribution timing to compare scenarios.",
+    "Private: calculations and CSV export happen entirely in your browser.",
+    "Compare values using the currency of your account without converting exchange rates."
   ],
   "examples": [
     "1,000 at 5% a period becomes 1,795.86 after 12 periods.",
@@ -23,8 +23,8 @@
   ],
   "faq": [
     {
-      "q": "Can I expect the same return every period?",
-      "a": "No. Trading results vary and most retail forex traders lose money."
+      "q": "What assumptions are used in the forecast?",
+      "a": "Each period uses the same return. Effective annual rates are converted to equivalent period rates; contributions are added at the selected interval. The estimate excludes spreads, fees and taxes. Actual trading returns fluctuate and can involve substantial losses."
     },
     {
       "q": "Is my data saved?",

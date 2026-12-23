@@ -70,6 +70,74 @@
       "expected": {
         "result": 300
       }
+    },
+    {
+      "name": "end-of-period contributions with losses",
+      "input": {
+        "fn": "project",
+        "args": [
+          1000,
+          -10,
+          2,
+          100,
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    },
+    {
+      "name": "start-of-period contributions with losses",
+      "input": {
+        "fn": "project",
+        "args": [
+          1000,
+          -10,
+          2,
+          100,
+          1,
+          1
+        ]
+      },
+      "expected": {
+        "result": 981
+      }
+    },
+    {
+      "name": "contributions every two periods",
+      "input": {
+        "fn": "project",
+        "args": [
+          1000,
+          0,
+          4,
+          50,
+          2,
+          0
+        ]
+      },
+      "expected": {
+        "result": 1100
+      }
+    },
+    {
+      "name": "fixed return with contributions",
+      "input": {
+        "fn": "project",
+        "args": [
+          1000,
+          10,
+          2,
+          100,
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "result": 1420
+      }
     }
   ]
 }

@@ -40,7 +40,21 @@
     "periods": "Numero di periodi",
     "period": "Periodo",
     "bal": "Saldo",
-    "profit": "Profitto totale",
-    "risk": "I rendimenti non sono mai garantiti e nel forex si può perdere più del previsto."
+    "risk": "I rendimenti non sono mai garantiti e nel forex si può perdere più del previsto.",
+    "forex.currency": "Valuta",
+    "forex.rateBasis": "Base del tasso",
+    "forex.annualReturn": "Rendimento annuo effettivo (%)",
+    "forex.frequency": "Frequenza di capitalizzazione",
+    "forex.tradingDays": "Giorni di negoziazione (252/anno)",
+    "forex.weekly": "Settimanale",
+    "forex.contribution": "Versamento ricorrente",
+    "forex.interval": "Versamento ogni N periodi",
+    "forex.timing": "Momento del versamento",
+    "forex.end": "Fine del periodo",
+    "forex.beginning": "Inizio del periodo",
+    "forex.limit": "La proiezione supera il saldo massimo supportato. Riduci il tasso o la durata.",
+    "forex.schedule": "Proiezione per periodo",
+    "forex.rows": "Visualizzati {count} di {total} periodi. Scarica il CSV completo.",
+    "forex.explanation": "Si presume un rendimento costante. Il tasso annuo viene convertito in un tasso equivalente per periodo. I versamenti seguono l’intervallo e il momento scelti. Commissioni, imposte e spread sono esclusi."
   }
 }

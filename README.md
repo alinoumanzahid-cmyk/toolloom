@@ -5,6 +5,9 @@ Ad-supported utility tools. Web first (Next.js on Vercel, AdSense), Android/iOS 
 ## Status
 M0 foundation, M1 website foundation and M2 first two tools (Image Compressor, Image Resizer) are built and tested locally. Next: M3 SEO and launch (needs the domain name, brand name and your approval to deploy). See `docs/roadmap.md`.
 
+## Finance calculators
+Finance tool upgrades are guided by the [finance calculator quality standard](docs/finance-calculator-quality.md), including formula accuracy, clear cash-flow breakdowns, multilingual screens and useful exports.
+
 ## Layout
 - `docs/` architecture, ADRs, tool spec, roadmap, changelog
 - `tools-spec/` tool metadata + shared test vectors (single source of truth for web and, later, mobile)
