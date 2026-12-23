@@ -37,5 +37,19 @@
       "q": "¿El resultado es una oferta de un prestamista?",
       "a": "No. Es una estimación para planificar. Tu prestamista fija la tasa, las comisiones y el seguro reales."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "La cuota de capital e intereses es M = P × i / (1 − (1 + i)^(-n)), con P el precio menos la entrada, i el interés mensual y n los meses. Suma impuestos, seguros y comunidad. Los pagos extra reducen intereses; el seguro se mantiene constante."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio de la vivienda: 250,000; Entrada inicial: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Impuesto a la propiedad: 200; Seguro de la vivienda: 100; Seguro hipotecario mensual: 50; Cuota mensual total ≈ 1,549.10."
+      ]
+    }
   ]
 }

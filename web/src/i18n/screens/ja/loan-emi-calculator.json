@@ -27,6 +27,13 @@
     "col.interest": "利息",
     "col.principal": "元金",
     "col.balance": "残高",
-    "schedule.showAll": "毎月の返済をすべて表示（{n}）"
+    "schedule.showAll": "毎月の返済をすべて表示（{n}）",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他",
+    "extra": "毎月の繰上返済額",
+    "saved": "節約できる利息",
+    "loan.actualPayment": "追加返済込み月額",
+    "loan.monthsSaved": "短縮される月数",
+    "loan.extraError": "追加返済額は負にできません。"
   }
 }

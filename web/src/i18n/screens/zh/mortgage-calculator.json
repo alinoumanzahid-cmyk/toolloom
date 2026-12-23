@@ -19,7 +19,7 @@
     "loanAmount": "贷款金额",
     "loanDetail": "{amount}（首付 {percent}%）",
     "totalInterest": "整个贷款期的利息总额",
-    "pmiNote": "不含按揭保险（PMI）。首付低于 20% 时，贷款机构通常会要求购买。具体金额请咨询贷款机构。",
+    "pmiNote": "输入贷款机构提供的月保险费。估算假设还款期间费用恒定。",
     "hideYears": "隐藏逐年余额",
     "showYears": "显示逐年余额",
     "col.year": "年",
@@ -30,6 +30,10 @@
     "error.negative": "金额不能为负数。",
     "error.downPayment": "首付款必须小于房屋总价。",
     "error.rate": "利率必须在 0% 到 50% 之间。",
-    "error.term": "贷款期限必须在 1 到 {max} 年之间。"
+    "error.term": "贷款期限必须在 1 到 {max} 年之间。",
+    "mort.pmi": "每月房贷保险费",
+    "extra": "每月额外还款",
+    "saved": "节省的利息",
+    "loan.monthsSaved": "节省月数"
   }
 }

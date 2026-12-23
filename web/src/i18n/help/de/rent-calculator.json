@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Das Budget ist das Minimum aus Monatseinkommen mal gewähltem Anteil und Einkommen abzüglich Schuldenraten. Nebenkosten abziehen, mindestens null. Mit Nettoeinkommen und Lebenshaltungskosten vergleichen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Jahreseinkommen brutto: 60,000; Anteil des Einkommens für Miete (%): 30%; Andere monatliche Schuldenraten: 500; Monatliche Nebenkosten: 200; Bezahlbare Monatsmiete = min(1,500; 5,000 − 500) − 200 = 1,300."
+      ]
+    }
   ]
 }

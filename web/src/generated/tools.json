@@ -1807,6 +1807,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Credit card payoff formula and repayment schedule",
+        "paragraphs": [
+          "Monthly interest equals balance times annual APR divided by 1200 when APR is entered as a percentage. The payment first covers interest, then reduces principal. A payment below interest cannot repay the debt. The final payment is adjusted; the schedule assumes a fixed APR and no new purchases."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Card balance: 5,000; Interest rate per year (%): 18%; Monthly payment: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+        ]
+      }
     ]
   },
   {
@@ -2159,6 +2173,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to compare debt consolidation costs",
+        "paragraphs": [
+          "Consolidation compares remaining interest on current debts with interest plus the new fee. A financed fee increases the new principal; paying it upfront reduces borrowing. Compare total cost, payment and term, since a lower monthly payment can extend debt and increase interest."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Loan amount: 10,000; New loan fee (%): 3%; Add fee to new loan: 10,300; Pay fee upfront: 10,000 + 300; New loan rate (%): 6%; New loan term (months): 36."
+        ]
+      }
     ]
   },
   {
@@ -3381,6 +3409,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How much house can you afford?",
+        "paragraphs": [
+          "Monthly housing budget is the smaller of gross monthly income times the housing limit and gross monthly income times the total debt limit minus existing debt payments. Subtract insurance and association fees. The calculator solves for the property price including property tax proportional to price. Compare the estimate with your actual living expenses."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Yearly income before tax: 72,000; Max share of income for housing (%): 30%; Max share of income for all debts (%): 36%; Other monthly debt payments: 500; Monthly housing budget = min(1,800; 2,160 − 500) = 1,660; Monthly association fees: 100."
+        ]
+      }
     ]
   },
   {
@@ -4712,6 +4754,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How lease payments and total cost are calculated",
+        "paragraphs": [
+          "Adjusted capital cost is price minus upfront payment. Monthly depreciation equals capital cost minus residual value, divided by term. Finance charge equals (capital cost + residual) × APR / 2400. Apply payment tax, then add upfront amounts to total lease cost; compare the effective average monthly cost."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Price agreed: 30,000; Paid up front: 3,000; Value at the end of the lease: 15,000; Interest rate (APR, %): 6%; Term (months): 36; Tax on the payment (%): 0%; Monthly lease payment ≈ 438.33; Additional upfront lease fees: 500; Total cost of the lease ≈ 19,279.88."
+        ]
+      }
     ]
   },
   {
@@ -4770,6 +4826,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Loan EMI and extra repayments",
+        "paragraphs": [
+          "The EMI formula is M = P × i / (1 − (1 + i)^(-n)), with P the principal, i the monthly interest rate and n the number of payments. At zero interest M = P/n. Extra payments shorten the schedule and reduce interest; export the monthly figures for comparison."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Extra payment each month: 100; Monthly payment including extra ≈ 465.06."
+        ]
+      }
     ]
   },
   {
@@ -5185,6 +5255,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How mortgage payments are calculated",
+        "paragraphs": [
+          "Monthly principal and interest M = P × i / (1 − (1 + i)^(-n)), where P is the purchase price less the down payment, i is the monthly interest rate and n is the number of months. Add annual property tax and insurance divided by 12, monthly association fees and mortgage insurance. Extra principal reduces future interest; the insurance estimate stays constant."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Home price: 250,000; Down payment: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Property tax: 200; Home insurance: 100; Mortgage insurance per month: 50; Total monthly payment ≈ 1,549.10."
+        ]
+      }
     ]
   },
   {
@@ -7220,6 +7304,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Rental property cash flow and break-even rent",
+        "paragraphs": [
+          "Net operating income (NOI) equals 12 times collected rent after vacancy minus operating expenses. Annual cash flow subtracts mortgage payments; cap rate is NOI divided by price, and cash-on-cash return divides cash flow by initial cash invested. Break-even rent covers expenses and debt service after vacancy. Include repairs and taxes in costs when relevant."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Monthly rent received: 1,500; Empty time (%): 10%; Monthly expenses, without the loan: 400; Monthly loan payment: 800; Net operating income per year = (1,350 − 400) × 12 = 11,400; Monthly cash flow = 150; Break-even monthly rent ≈ 1,333.33."
+        ]
+      }
     ]
   },
   {
@@ -7385,6 +7483,20 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to estimate an affordable monthly rent",
+        "paragraphs": [
+          "Monthly housing budget is the smaller of monthly gross income times the selected percentage and monthly income after debt payments. Subtract utilities to estimate rent; the floor is zero. Compare rent and utility bills with your after-tax budget and other living costs."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Yearly income before tax: 60,000; Share of income for rent (%): 30%; Other monthly debt payments: 500; Monthly utilities: 200; Rent you can afford each month = min(1,500; 5,000 − 500) − 200 = 1,300."
+        ]
+      }
     ]
   },
   {

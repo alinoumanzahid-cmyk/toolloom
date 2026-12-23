@@ -24,7 +24,7 @@
     "rentPct": "임대료에 쓸 소득 비율 (%)",
     "rentAfford": "감당 가능한 월세",
     "yearlyRent": "1년 월세",
-    "leftOver": "월세와 상환 후 매월 남는 돈",
+    "leftOver": "임대료, 공과금 및 부채 상환 후 월 잔액",
     "price": "부동산 가격",
     "closing": "매입·수리 비용",
     "monthlyRent": "월 임대 수입",
@@ -69,6 +69,18 @@
     "oldPayment": "현재 상환액",
     "oldInterest": "부채를 유지할 때 이자",
     "newCost": "새 대출 이자와 수수료",
-    "oldTime": "현재 완납까지 기간"
+    "oldTime": "현재 완납까지 기간",
+    "hoa": "월 관리비",
+    "utilities": "월 공과금",
+    "leaseFees": "추가 선불 리스 비용",
+    "property.monthlyCash": "월 현금 흐름",
+    "property.breakEvenRent": "손익분기 월 임대료",
+    "lease.effective": "초기 비용 포함 평균 월 비용",
+    "debt.newTotal": "새 대출의 총상환액",
+    "debt.feeMode": "채무 통합 수수료 시점",
+    "debt.financed": "수수료를 대출에 포함",
+    "debt.upfront": "수수료 선불",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

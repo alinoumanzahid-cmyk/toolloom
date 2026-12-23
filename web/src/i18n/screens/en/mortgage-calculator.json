@@ -19,7 +19,7 @@
     "loanAmount": "Loan amount",
     "loanDetail": "{amount} ({percent}% down)",
     "totalInterest": "Total interest over the loan",
-    "pmiNote": "Does not include mortgage insurance (PMI), which lenders usually require when the down payment is under 20%. Ask your lender for exact figures.",
+    "pmiNote": "Enter any monthly mortgage insurance quoted by your lender. The estimate assumes it remains constant through repayment.",
     "hideYears": "Hide year-by-year balance",
     "showYears": "Show year-by-year balance",
     "col.year": "Year",
@@ -30,6 +30,10 @@
     "error.negative": "Amounts cannot be negative.",
     "error.downPayment": "The down payment must be less than the home price.",
     "error.rate": "The interest rate must be between 0% and 50%.",
-    "error.term": "The loan term must be between 1 and {max} years."
+    "error.term": "The loan term must be between 1 and {max} years.",
+    "mort.pmi": "Mortgage insurance per month",
+    "extra": "Extra payment each month",
+    "saved": "Interest saved",
+    "loan.monthsSaved": "Months saved"
   }
 }

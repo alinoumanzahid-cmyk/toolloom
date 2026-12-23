@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Vergleichen Sie verbleibende Zinsen mit Zinsen plus neuer Gebühr. Mitfinanzierte Gebühren erhöhen die Kreditsumme, sofort gezahlte Gebühren senken sie. Niedrigere Raten können Laufzeit und Kosten erhöhen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Kreditbetrag: 10,000; Gebühr des neuen Kredits (%): 3%; Gebühr mitfinanzieren: 10,300; Gebühr sofort zahlen: 10,000 + 300; Zins des neuen Kredits (%): 6%; Laufzeit des neuen Kredits (Monate): 36."
+      ]
+    }
   ]
 }

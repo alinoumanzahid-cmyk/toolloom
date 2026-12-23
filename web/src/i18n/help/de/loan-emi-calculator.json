@@ -40,5 +40,19 @@
       "q": "Sind Gebühren, Versicherungen oder Steuern enthalten?",
       "a": "Nein. Es werden nur Tilgung und Zinsen berücksichtigt."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Die Rate M = P × i / (1 − (1 + i)^(-n)) nutzt Kreditbetrag P, Monatszins i und n Raten. Ohne Zins M = P/n. Sondertilgungen verkürzen Laufzeit und reduzieren Zinsen; exportieren Sie den Plan."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Sondertilgung pro Monat: 100; Monatsrate inklusive Sonderbetrag ≈ 465.06."
+      ]
+    }
   ]
 }

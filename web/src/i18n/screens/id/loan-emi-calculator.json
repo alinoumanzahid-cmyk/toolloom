@@ -27,6 +27,13 @@
     "col.interest": "Bunga",
     "col.principal": "Pokok",
     "col.balance": "Sisa pinjaman",
-    "schedule.showAll": "Tampilkan semua angsuran bulanan ({n})"
+    "schedule.showAll": "Tampilkan semua angsuran bulanan ({n})",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya",
+    "extra": "Pembayaran tambahan per bulan",
+    "saved": "Bunga yang dihemat",
+    "loan.actualPayment": "Cicilan termasuk tambahan",
+    "loan.monthsSaved": "Bulan dihemat",
+    "loan.extraError": "Pembayaran ekstra tidak boleh negatif."
   }
 }

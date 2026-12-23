@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Intérêt mensuel = solde × taux annuel en %/1200. La mensualité rembourse intérêts puis capital. Si elle ne couvre pas les intérêts, la dette ne se résorbe pas. Taux fixe et aucun nouvel achat supposés."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Solde de la carte: 5,000; Taux d’intérêt annuel (%): 18%; Paiement mensuel: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+      ]
+    }
   ]
 }

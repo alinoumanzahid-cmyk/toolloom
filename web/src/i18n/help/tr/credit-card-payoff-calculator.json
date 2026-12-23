@@ -26,5 +26,19 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Aylık faiz = bakiye × yıllık yüzde faiz/1200. Ödeme önce faizi sonra anaparayı kapatır. Faizi karşılamazsa borç bitmez. Sabit faiz ve yeni alışveriş olmaması varsayılır."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Kart borcu: 5,000; Yıllık faiz oranı (%): 18%; Aylık ödeme: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+      ]
+    }
   ]
 }

@@ -26,5 +26,19 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "NOI anual = (aluguel após vacância − despesas) × 12. Fluxo de caixa desconta prestações; taxa de capitalização = NOI/preço e retorno sobre caixa = fluxo/investimento inicial. Aluguel de equilíbrio cobre custos e dívida."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Aluguel mensal recebido: 1,500; Tempo vago (%): 10%; Despesas mensais, sem o empréstimo: 400; Parcela mensal do empréstimo: 800; Renda operacional líquida anual = (1,350 − 400) × 12 = 11,400; Fluxo mensal = 150; Aluguel mensal de equilíbrio ≈ 1,333.33."
+      ]
+    }
   ]
 }

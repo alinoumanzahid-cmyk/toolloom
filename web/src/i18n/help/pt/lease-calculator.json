@@ -26,5 +26,19 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Capital = preço menos entrada. Depreciação mensal = (capital − residual)/meses; financiamento = (capital + residual) × taxa anual/2400. Some impostos e taxas iniciais ao custo total."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Preço negociado: 30,000; Pago na entrada: 3,000; Valor no fim do leasing: 15,000; Juros anuais (CET, %): 6%; Prazo (meses): 36; Imposto sobre a parcela (%): 0%; Parcela mensal do leasing ≈ 438.33; Taxas iniciais adicionais do leasing: 500; Custo total do leasing ≈ 19,279.88."
+      ]
+    }
   ]
 }

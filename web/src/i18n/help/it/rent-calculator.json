@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Il budget è il minore tra reddito mensile per la percentuale scelta e reddito meno debiti. Sottrai utenze, minimo zero. Confronta con reddito netto e altre spese."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Reddito annuo lordo: 60,000; Quota del reddito per l’affitto (%): 30%; Altre rate mensili di debiti: 500; Utenze mensili: 200; Affitto mensile sostenibile = min(1,500; 5,000 − 500) − 200 = 1,300."
+      ]
+    }
   ]
 }

@@ -24,7 +24,7 @@
     "rentPct": "Bagian penghasilan untuk sewa (%)",
     "rentAfford": "Sewa bulanan yang terjangkau",
     "yearlyRent": "Sewa setahun",
-    "leftOver": "Sisa per bulan setelah sewa dan utang",
+    "leftOver": "Sisa bulanan setelah sewa, utilitas dan utang",
     "price": "Harga properti",
     "closing": "Biaya pembelian dan renovasi",
     "monthlyRent": "Sewa bulanan diterima",
@@ -69,6 +69,18 @@
     "oldPayment": "Cicilan sekarang",
     "oldInterest": "Bunga jika utang dipertahankan",
     "newCost": "Bunga dan biaya pinjaman baru",
-    "oldTime": "Waktu lunas saat ini"
+    "oldTime": "Waktu lunas saat ini",
+    "hoa": "Iuran asosiasi bulanan",
+    "utilities": "Utilitas bulanan",
+    "leaseFees": "Biaya sewa awal tambahan",
+    "property.monthlyCash": "Arus kas bulanan",
+    "property.breakEvenRent": "Sewa bulanan impas",
+    "lease.effective": "Rata-rata biaya bulanan termasuk biaya awal",
+    "debt.newTotal": "Total pembayaran pinjaman baru",
+    "debt.feeMode": "Waktu biaya konsolidasi",
+    "debt.financed": "Masukkan biaya dalam pinjaman",
+    "debt.upfront": "Bayar biaya di muka",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

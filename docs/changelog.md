@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-15 - M0 Foundation
+- 2026-12-24: Upgraded mortgage, loan EMI, house affordability, rent, rental property, lease, credit card payoff and debt consolidation with extra payments, insurance, association fees, utility budgets, break-even rents, lease fees, fee timing, currency options and CSV where applicable. Added localized formula guides and worked examples in all 15 languages.
 - 2026-12-24: Expanded six loan calculators with additional months, optional currency selection, recurring extra payments and one-time principal payments, interest and time savings, fee-aware costs and repayment CSV exports. Auto Loan supports tax before or after trade-in. Added original 15-language articles on the formulas, examples and loan comparisons.
 - 2026-12-24: Enhanced six finance calculators: time value of money with payment timing, interest rate with effective annual rate, simple interest with missing-variable modes and day-count conventions, APR with cost breakdown, IRR with annualization and sign-change warning, and bond valuation with negative yields and premium/discount. All six have original 15-language educational articles.
 - 2026-12-24: Upgraded Compound Interest with APR/APY, currencies, additional months, contribution intervals and timing, and a monthly schedule alongside annual balances. Added fee- and income-adjusted ROI and partial-year CAGR. All three now include localized formula articles and worked examples.

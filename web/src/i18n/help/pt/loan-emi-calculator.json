@@ -1,4 +1,58 @@
-{"howTo":["Digite o valor do empréstimo.","Digite a taxa de juros anual em porcentagem.","Digite o prazo do empréstimo e escolha anos ou meses.","Veja a parcela mensal, o total de juros e o total pago, e abra o cronograma para ver cada parcela dividida entre juros e principal."],
-"benefits":["Mostra a parcela mensal (EMI) e quanto o empréstimo realmente custa em juros.","Cronograma completo de pagamento, com resumo anual e todas as parcelas mensais.","Compare prazos e taxas rapidamente mudando um só número.","Funciona em qualquer moeda, e seus números nunca saem do navegador."],
-"examples":["Um empréstimo de 100.000 a 6% ao ano por 30 anos tem parcela mensal de 599,55 e custa cerca de 115.838 em juros ao longo do prazo.","Os mesmos 100.000 a 6% em 15 anos custam 843,86 por mês, mas cerca de 51.900 em juros."],
-"faq":[{"q":"O que é EMI?","a":"EMI é a sigla em inglês para parcela mensal fixa: o valor constante que você paga todo mês para quitar um empréstimo com juros ao longo do prazo."},{"q":"Que fórmula a calculadora usa?","a":"EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), em que P é o valor do empréstimo, r é a taxa mensal (a taxa anual dividida por 12) e n é o número de parcelas mensais."},{"q":"Por que um prazo mais longo custa mais no total?","a":"Uma parcela mensal menor é espalhada por mais meses, e os juros incidem sobre o saldo por mais tempo, então o total de juros aumenta."},{"q":"E se a taxa de juros for 0%?","a":"A parcela é simplesmente o valor do empréstimo dividido pelo número de meses."},{"q":"O valor da minha instituição será exatamente igual?","a":"Pode variar um pouco. As instituições podem usar regras diferentes de contagem de dias, tarifas, arredondamento ou datas de pagamento. Trate o resultado como uma estimativa e confirme com a sua instituição. Isto não é aconselhamento financeiro."},{"q":"Inclui tarifas, seguros ou impostos?","a":"Não. Considera apenas o principal e os juros."}]}
+{
+  "howTo": [
+    "Digite o valor do empréstimo.",
+    "Digite a taxa de juros anual em porcentagem.",
+    "Digite o prazo do empréstimo e escolha anos ou meses.",
+    "Veja a parcela mensal, o total de juros e o total pago, e abra o cronograma para ver cada parcela dividida entre juros e principal."
+  ],
+  "benefits": [
+    "Mostra a parcela mensal (EMI) e quanto o empréstimo realmente custa em juros.",
+    "Cronograma completo de pagamento, com resumo anual e todas as parcelas mensais.",
+    "Compare prazos e taxas rapidamente mudando um só número.",
+    "Funciona em qualquer moeda, e seus números nunca saem do navegador."
+  ],
+  "examples": [
+    "Um empréstimo de 100.000 a 6% ao ano por 30 anos tem parcela mensal de 599,55 e custa cerca de 115.838 em juros ao longo do prazo.",
+    "Os mesmos 100.000 a 6% em 15 anos custam 843,86 por mês, mas cerca de 51.900 em juros."
+  ],
+  "faq": [
+    {
+      "q": "O que é EMI?",
+      "a": "EMI é a sigla em inglês para parcela mensal fixa: o valor constante que você paga todo mês para quitar um empréstimo com juros ao longo do prazo."
+    },
+    {
+      "q": "Que fórmula a calculadora usa?",
+      "a": "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), em que P é o valor do empréstimo, r é a taxa mensal (a taxa anual dividida por 12) e n é o número de parcelas mensais."
+    },
+    {
+      "q": "Por que um prazo mais longo custa mais no total?",
+      "a": "Uma parcela mensal menor é espalhada por mais meses, e os juros incidem sobre o saldo por mais tempo, então o total de juros aumenta."
+    },
+    {
+      "q": "E se a taxa de juros for 0%?",
+      "a": "A parcela é simplesmente o valor do empréstimo dividido pelo número de meses."
+    },
+    {
+      "q": "O valor da minha instituição será exatamente igual?",
+      "a": "Pode variar um pouco. As instituições podem usar regras diferentes de contagem de dias, tarifas, arredondamento ou datas de pagamento. Trate o resultado como uma estimativa e confirme com a sua instituição. Isto não é aconselhamento financeiro."
+    },
+    {
+      "q": "Inclui tarifas, seguros ou impostos?",
+      "a": "Não. Considera apenas o principal e os juros."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Prestação EMI M = P × i / (1 − (1 + i)^(-n)), com capital P, taxa mensal i e n prestações. Sem juros M = P/n. Pagamentos extras reduzem prazo e juros; exporte o cronograma."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Pagamento extra por mês: 100; Parcela mensal com adicional ≈ 465.06."
+      ]
+    }
+  ]
+}

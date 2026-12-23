@@ -5,7 +5,10 @@ import { checkMortgage, mortgage } from '@/lib/finance/mortgage';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
 import { Regional, useMoney } from './Regional';
-import { areaOf, type Region } from '@/lib/region';
+import { areaOf, currencyOf, type Region } from '@/lib/region';
+import { run } from '@/lib/finance/loanplus';
+import { yearlySummary } from '@/lib/finance/loan';
+import { LoanScheduleExport } from './LoanScheduleExport';
 
 const ERROR_KEYS: Record<string, string> = {
   'Enter the home price.': 'error.homePrice',
@@ -38,14 +41,19 @@ function Mortgage({ region }: { region: Region }) {
   const [tax, setTax] = useState(d.tax);
   const [ins, setIns] = useState(d.ins);
   const [hoa, setHoa] = useState('');
+  const [extra,setExtra]=useState('0');
+  const [pmi,setPmi]=useState('0');
   const [showYears, setShowYears] = useState(false);
 
   const input = { homePrice: num(price) ?? 0, downPayment: num(down) ?? 0, annualRate: num(rate) ?? -1, years: num(years) ?? 0, propertyTaxPerYear: num(tax) ?? 0, insurancePerYear: num(ins) ?? 0, hoaPerMonth: num(hoa) ?? 0 };
-  const error = checkMortgage(input);
+  const extraAmount=num(extra), mortgageInsurance=num(pmi);
+  const error = checkMortgage(input) || (extraAmount===null || mortgageInsurance===null || extraAmount<0 || mortgageInsurance<0 ? 'Amounts cannot be negative.' : null);
   const termMatch = error?.match(/^The loan term must be between 1 and (\d+) years\.$/);
   // s('error.homePrice') s('error.negative') s('error.downPayment') s('error.rate') s('error.term')
   const errorText = !error ? null : termMatch ? s('error.term', { max: termMatch[1] }) : ERROR_KEYS[error] ? s(ERROR_KEYS[error]) : error;
   const r = error ? null : mortgage(input);
+  const schedule=r?run(r.loanAmount,input.annualRate,r.principalAndInterest+(extraAmount??0),Math.round(input.years*12)):null;
+  const yearly=schedule?yearlySummary(schedule.rows):r?.years??[];
 
   return (
     <div className="calc-grid">
@@ -58,27 +66,32 @@ function Mortgage({ region }: { region: Region }) {
           <Field label={s('tax')} hint={s('hint.optional')} value={tax} onChange={setTax} />
           <Field label={s('insurance')} hint={s('hint.optional')} value={ins} onChange={setIns} />
           <Field label={s('hoaMonthly')} hint={s('hint.optional')} value={hoa} onChange={setHoa} />
+          <Field label={s('extra')} value={extra} onChange={setExtra}/>
+          <Field label={s('mort.pmi')} value={pmi} onChange={setPmi}/>
         </div>
       </Card>
       <Card title={s('monthly')}>
         {error ? <p className="error" role="status">{errorText}</p> : r && (
           <>
             <dl className="result-list" role="status" aria-live="polite">
-              <div><dt>{s('totalMonthly')}</dt><dd data-testid="mort-total"><strong>{formatMoney(r.totalMonthly)}</strong></dd></div>
+              <div><dt>{s('totalMonthly')}</dt><dd data-testid="mort-total"><strong>{formatMoney(r.totalMonthly+(extraAmount??0)+(mortgageInsurance??0))}</strong></dd></div>
               <div><dt>{s('principalInterest')}</dt><dd data-testid="mort-pi">{formatMoney(r.principalAndInterest)}</dd></div>
               {r.tax > 0 && <div><dt>{s('propertyTax')}</dt><dd>{formatMoney(r.tax)}</dd></div>}
               {r.insurance > 0 && <div><dt>{s('homeInsurance')}</dt><dd>{formatMoney(r.insurance)}</dd></div>}
               {r.hoa > 0 && <div><dt>{s('hoa')}</dt><dd>{formatMoney(r.hoa)}</dd></div>}
               <div><dt>{s('loanAmount')}</dt><dd data-testid="mort-loan">{s('loanDetail', { amount: formatMoney(r.loanAmount), percent: String(r.downPercent) })}</dd></div>
-              <div><dt>{s('totalInterest')}</dt><dd data-testid="mort-interest">{formatMoney(r.totalInterest)}</dd></div>
+              {(mortgageInsurance??0)>0 && <div><dt>{s('mort.pmi')}</dt><dd>{formatMoney(mortgageInsurance!)}</dd></div>}
+              <div><dt>{s('totalInterest')}</dt><dd data-testid="mort-interest">{formatMoney(schedule?.totalInterest ?? r.totalInterest)}</dd></div>
+              {(extraAmount??0)>0 && schedule && <><div><dt>{s('extra')}</dt><dd>{formatMoney(extraAmount!)}</dd></div><div><dt>{s('saved')}</dt><dd>{formatMoney(r.totalInterest-schedule.totalInterest)}</dd></div><div><dt>{s('loan.monthsSaved')}</dt><dd>{Math.round(input.years*12)-schedule.months}</dd></div></>}
             </dl>
-            {(region === 'us' || region === 'other') && <p className="muted"><small>{s('pmiNote')}</small></p>}
+            {(region === 'us' || region === 'other' || (mortgageInsurance??0)>0) && <p className="muted"><small>{s('pmiNote')}</small></p>}
+            {schedule && <LoanScheduleExport rows={schedule.rows} currency={currencyOf(region)||''} filename="mortgage-repayment-schedule.csv"/>}
             <div className="actions"><button type="button" className="btn" onClick={() => setShowYears((v) => !v)}>{showYears ? s('hideYears') : s('showYears')}</button></div>
             {showYears && (
               <div className="table-wrap">
                 <table>
                   <thead><tr><th>{s('col.year')}</th><th>{s('col.principal')}</th><th>{s('col.interest')}</th><th>{s('col.balance')}</th></tr></thead>
-                  <tbody>{r.years.map((y) => <tr key={y.year}><td>{y.year}</td><td>{formatMoney(y.principal)}</td><td>{formatMoney(y.interest)}</td><td>{formatMoney(y.balance)}</td></tr>)}</tbody>
+                  <tbody>{yearly.map((y) => <tr key={y.year}><td>{y.year}</td><td>{formatMoney(y.principal)}</td><td>{formatMoney(y.interest)}</td><td>{formatMoney(y.balance)}</td></tr>)}</tbody>
                 </table>
               </div>
             )}

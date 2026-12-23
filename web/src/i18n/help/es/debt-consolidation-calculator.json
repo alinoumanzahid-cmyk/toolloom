@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Compara los intereses restantes con intereses y comisión del nuevo préstamo. Financiar la comisión incrementa capital; pagarla al inicio reduce deuda. Una cuota menor puede alargar plazo y aumentar coste."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Importe del préstamo: 10,000; Comisión del nuevo préstamo (%): 3%; Añadir comisión al préstamo: 10,300; Pagar comisión al inicio: 10,000 + 300; Interés del nuevo préstamo (%): 6%; Plazo del nuevo préstamo (meses): 36."
+      ]
+    }
   ]
 }

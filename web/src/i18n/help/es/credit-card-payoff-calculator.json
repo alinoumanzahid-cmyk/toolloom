@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El interés mensual es saldo × tasa anual porcentual/1200. La cuota cubre interés y luego capital; si no cubre interés, la deuda no se amortiza. Se supone tasa fija y ausencia de nuevas compras."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Saldo de la tarjeta: 5,000; Interés anual (%): 18%; Pago mensual: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+      ]
+    }
   ]
 }

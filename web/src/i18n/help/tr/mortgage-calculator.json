@@ -37,5 +37,19 @@
       "q": "Sonuç bir kredi teklifi mi?",
       "a": "Hayır. Planlama için bir tahmindir. Gerçek faiz oranını, masrafları ve sigortayı kredi veren belirler."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Aylık taksit M = P × i / (1 − (1 + i)^(-n)); P fiyat eksi peşinat, i aylık faiz, n ay sayısıdır. Vergi, sigorta ve aidat eklenir. Ek ödemeler faizi azaltır; sigorta sabit kabul edilir."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Konut fiyatı: 250,000; Peşinat: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Emlak vergisi: 200; Konut sigortası: 100; Aylık ipotek sigortası: 50; Toplam aylık ödeme ≈ 1,549.10."
+      ]
+    }
   ]
 }

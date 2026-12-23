@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le budget logement est le minimum entre le plafond logement et le plafond de dettes moins les mensualités existantes. Déduisez assurance et charges; le prix inclut la taxe proportionnelle. Comparez avec vos dépenses réelles."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Revenu annuel brut: 72,000; Part maximale du revenu pour le logement (%): 30%; Part maximale du revenu pour toutes les dettes (%): 36%; Autres mensualités de dettes: 500; Budget logement mensuel = min(1,800; 2,160 − 500) = 1,660; Charges mensuelles de copropriété: 100."
+      ]
+    }
   ]
 }

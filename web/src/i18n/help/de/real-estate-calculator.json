@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Jährliches NOI = (Miete nach Leerstand − Betriebskosten) × 12. Cashflow zieht Kreditraten ab; Kapitalisierungsrate ist NOI/Preis, Eigenkapitalrendite Cashflow/Anfangskapital. Die kostendeckende Miete deckt Kosten und Kredit."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Monatliche Mieteinnahme: 1,500; Leerstand (%): 10%; Monatliche Kosten ohne Kredit: 400; Monatliche Kreditrate: 800; Nettobetriebsergebnis pro Jahr = (1,350 − 400) × 12 = 11,400; Monatlicher Cashflow = 150; Kostendeckende Monatsmiete ≈ 1,333.33."
+      ]
+    }
   ]
 }

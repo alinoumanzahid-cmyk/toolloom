@@ -19,7 +19,7 @@
     "loanAmount": "Kredi tutarı",
     "loanDetail": "{amount} (%{percent} peşinat)",
     "totalInterest": "Kredi boyunca toplam faiz",
-    "pmiNote": "Peşinat %20’nin altında olduğunda kredi verenlerin genellikle istediği ipotek sigortasını (PMI) içermez. Kesin rakamlar için kredi verene danışın.",
+    "pmiNote": "Kredi verenin belirttiği aylık sigortayı girin. Tahminde geri ödeme boyunca sabit kabul edilir.",
     "hideYears": "Yıl yıl kalan borcu gizle",
     "showYears": "Yıl yıl kalan borcu göster",
     "col.year": "Yıl",
@@ -30,6 +30,10 @@
     "error.negative": "Tutarlar negatif olamaz.",
     "error.downPayment": "Peşinat, konut fiyatından düşük olmalıdır.",
     "error.rate": "Faiz oranı %0 ile %50 arasında olmalıdır.",
-    "error.term": "Kredi vadesi 1 ile {max} yıl arasında olmalıdır."
+    "error.term": "Kredi vadesi 1 ile {max} yıl arasında olmalıdır.",
+    "mort.pmi": "Aylık ipotek sigortası",
+    "extra": "Her ay ek ödeme",
+    "saved": "Kazanılan faiz",
+    "loan.monthsSaved": "Kazanılan ay"
   }
 }

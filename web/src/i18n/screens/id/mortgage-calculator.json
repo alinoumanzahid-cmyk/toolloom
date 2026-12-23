@@ -19,7 +19,7 @@
     "loanAmount": "Jumlah pinjaman",
     "loanDetail": "{amount} (uang muka {percent}%)",
     "totalInterest": "Total bunga selama pinjaman",
-    "pmiNote": "Tidak termasuk asuransi KPR (PMI), yang biasanya diwajibkan pemberi pinjaman jika uang muka di bawah 20%. Tanyakan angka pastinya kepada pemberi pinjaman Anda.",
+    "pmiNote": "Masukkan asuransi bulanan dari pemberi pinjaman. Estimasi menganggapnya tetap selama pelunasan.",
     "hideYears": "Sembunyikan sisa pinjaman per tahun",
     "showYears": "Tampilkan sisa pinjaman per tahun",
     "col.year": "Tahun",
@@ -30,6 +30,10 @@
     "error.negative": "Jumlah tidak boleh negatif.",
     "error.downPayment": "Uang muka harus lebih kecil dari harga rumah.",
     "error.rate": "Suku bunga harus antara 0% dan 50%.",
-    "error.term": "Jangka waktu pinjaman harus antara 1 dan {max} tahun."
+    "error.term": "Jangka waktu pinjaman harus antara 1 dan {max} tahun.",
+    "mort.pmi": "Asuransi hipotek per bulan",
+    "extra": "Pembayaran tambahan per bulan",
+    "saved": "Bunga yang dihemat",
+    "loan.monthsSaved": "Bulan dihemat"
   }
 }

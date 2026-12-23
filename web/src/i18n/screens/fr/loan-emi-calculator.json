@@ -27,6 +27,13 @@
     "col.interest": "Intérêts",
     "col.principal": "Capital",
     "col.balance": "Solde restant",
-    "schedule.showAll": "Afficher toutes les mensualités ({n})"
+    "schedule.showAll": "Afficher toutes les mensualités ({n})",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre",
+    "extra": "Versement supplémentaire par mois",
+    "saved": "Intérêts économisés",
+    "loan.actualPayment": "Mensualité avec supplément",
+    "loan.monthsSaved": "Mois gagnés",
+    "loan.extraError": "Le versement supplémentaire ne peut pas être négatif."
   }
 }

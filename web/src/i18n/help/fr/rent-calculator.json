@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le budget est le minimum entre revenu mensuel multiplié par le pourcentage choisi et revenu moins dettes. Déduisez les charges et limitez à zéro. Comparez au revenu net et aux dépenses."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Revenu annuel brut: 60,000; Part du revenu pour le loyer (%): 30%; Autres mensualités de dettes: 500; Charges mensuelles de services: 200; Loyer mensuel abordable = min(1,500; 5,000 − 500) − 200 = 1,300."
+      ]
+    }
   ]
 }

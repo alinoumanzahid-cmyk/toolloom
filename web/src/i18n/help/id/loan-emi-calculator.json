@@ -40,5 +40,19 @@
       "q": "Apakah sudah termasuk biaya, asuransi, atau pajak?",
       "a": "Tidak. Hanya mencakup pokok dan bunga."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Angsuran EMI M = P × i / (1 − (1 + i)^(-n)), dengan pokok P, bunga bulanan i dan n angsuran. Tanpa bunga M = P/n. Pembayaran ekstra mengurangi tenor dan bunga; ekspor jadwal."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Pembayaran tambahan per bulan: 100; Cicilan termasuk tambahan ≈ 465.06."
+      ]
+    }
   ]
 }

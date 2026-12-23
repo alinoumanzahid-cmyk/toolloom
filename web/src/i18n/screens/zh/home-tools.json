@@ -24,7 +24,7 @@
     "rentPct": "收入中用于房租的比例 (%)",
     "rentAfford": "可负担的月租",
     "yearlyRent": "一年房租",
-    "leftOver": "扣除房租和债务后每月结余",
+    "leftOver": "房租、水电费和债务还款后的每月余额",
     "price": "房产价格",
     "closing": "购置与装修费用",
     "monthlyRent": "每月租金收入",
@@ -69,6 +69,18 @@
     "oldPayment": "目前还款额",
     "oldInterest": "保持现有债务的利息",
     "newCost": "新贷款的利息和手续费",
-    "oldTime": "目前还清债务所需时间"
+    "oldTime": "目前还清债务所需时间",
+    "hoa": "每月物业管理费",
+    "utilities": "每月水电等费用",
+    "leaseFees": "额外预付租赁费用",
+    "property.monthlyCash": "每月现金流",
+    "property.breakEvenRent": "盈亏平衡月租金",
+    "lease.effective": "含预付费用平均每月成本",
+    "debt.newTotal": "新贷款总还款额",
+    "debt.feeMode": "债务整合费用支付时间",
+    "debt.financed": "费用计入新贷款",
+    "debt.upfront": "预先支付费用",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

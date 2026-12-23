@@ -24,7 +24,7 @@
     "rentPct": "Part du revenu pour le loyer (%)",
     "rentAfford": "Loyer mensuel abordable",
     "yearlyRent": "Loyer sur un an",
-    "leftOver": "Reste chaque mois après loyer et dettes",
+    "leftOver": "Reste mensuel après loyer, charges et dettes",
     "price": "Prix du bien",
     "closing": "Frais d’achat et travaux",
     "monthlyRent": "Loyer mensuel perçu",
@@ -69,6 +69,18 @@
     "oldPayment": "Paiements actuels",
     "oldInterest": "Intérêts si vous gardez ces dettes",
     "newCost": "Intérêts et frais du nouveau prêt",
-    "oldTime": "Durée actuelle de remboursement"
+    "oldTime": "Durée actuelle de remboursement",
+    "hoa": "Charges mensuelles de copropriété",
+    "utilities": "Charges mensuelles de services",
+    "leaseFees": "Frais initiaux supplémentaires du leasing",
+    "property.monthlyCash": "Flux mensuel",
+    "property.breakEvenRent": "Loyer mensuel d’équilibre",
+    "lease.effective": "Coût mensuel moyen frais initiaux compris",
+    "debt.newTotal": "Total payé pour le nouveau prêt",
+    "debt.feeMode": "Moment des frais de consolidation",
+    "debt.financed": "Financer les frais",
+    "debt.upfront": "Payer les frais immédiatement",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

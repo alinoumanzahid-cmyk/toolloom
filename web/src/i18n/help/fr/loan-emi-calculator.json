@@ -40,5 +40,19 @@
       "q": "Les frais, l'assurance ou les taxes sont-ils inclus ?",
       "a": "Non. Seuls le capital et les intérêts sont pris en compte."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "La mensualité EMI M = P × i / (1 − (1 + i)^(-n)), avec capital P, taux mensuel i et n échéances. Sans intérêts M = P/n. Les versements supplémentaires réduisent durée et intérêts; exportez le tableau."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Versement supplémentaire par mois: 100; Mensualité avec supplément ≈ 465.06."
+      ]
+    }
   ]
 }

@@ -19,7 +19,7 @@
     "loanAmount": "Importo del mutuo",
     "loanDetail": "{amount} ({percent}% di anticipo)",
     "totalInterest": "Interessi totali sul mutuo",
-    "pmiNote": "Non include l'assicurazione sul mutuo (PMI), che i finanziatori di solito richiedono quando l'anticipo è inferiore al 20%. Chiedi alla tua banca le cifre esatte.",
+    "pmiNote": "Inserisci il premio mensile indicato dal finanziatore. La stima lo assume costante per il rimborso.",
     "hideYears": "Nascondi il saldo anno per anno",
     "showYears": "Mostra il saldo anno per anno",
     "col.year": "Anno",
@@ -30,6 +30,10 @@
     "error.negative": "Gli importi non possono essere negativi.",
     "error.downPayment": "L'anticipo deve essere inferiore al prezzo della casa.",
     "error.rate": "Il tasso di interesse deve essere compreso tra 0 e 50%.",
-    "error.term": "La durata del mutuo deve essere compresa tra 1 e {max} anni."
+    "error.term": "La durata del mutuo deve essere compresa tra 1 e {max} anni.",
+    "mort.pmi": "Assicurazione ipotecaria mensile",
+    "extra": "Versamento extra ogni mese",
+    "saved": "Interessi risparmiati",
+    "loan.monthsSaved": "Mesi risparmiati"
   }
 }

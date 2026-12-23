@@ -27,6 +27,13 @@
     "col.interest": "Проценты",
     "col.principal": "Основной долг",
     "col.balance": "Остаток",
-    "schedule.showAll": "Показать все ежемесячные платежи ({n})"
+    "schedule.showAll": "Показать все ежемесячные платежи ({n})",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой",
+    "extra": "Дополнительный платёж в месяц",
+    "saved": "Сэкономлено на процентах",
+    "loan.actualPayment": "Ежемесячный платёж с доплатой",
+    "loan.monthsSaved": "Сэкономленные месяцы",
+    "loan.extraError": "Дополнительный платёж не может быть отрицательным."
   }
 }

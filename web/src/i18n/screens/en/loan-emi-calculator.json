@@ -27,6 +27,13 @@
     "col.interest": "Interest",
     "col.principal": "Principal",
     "col.balance": "Balance",
-    "schedule.showAll": "Show every monthly payment ({n})"
+    "schedule.showAll": "Show every monthly payment ({n})",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other",
+    "extra": "Extra payment each month",
+    "saved": "Interest saved",
+    "loan.actualPayment": "Monthly payment including extra",
+    "loan.monthsSaved": "Months saved",
+    "loan.extraError": "Extra payment cannot be negative."
   }
 }

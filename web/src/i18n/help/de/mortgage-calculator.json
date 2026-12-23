@@ -37,5 +37,19 @@
       "q": "Ist das Ergebnis ein Angebot eines Kreditgebers?",
       "a": "Nein. Es ist eine Schätzung zur Planung. Zinssatz, Gebühren und Versicherung legt Ihr Kreditgeber fest."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Monatsrate M = P × i / (1 − (1 + i)^(-n)), mit Kaufpreis abzüglich Eigenkapital P, Monatszins i und n Monaten. Steuern, Versicherungen und Hausgeld kommen hinzu. Sondertilgung senkt Zinsen; Versicherungsbetrag bleibt konstant."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Kaufpreis der Immobilie: 250,000; Eigenkapital: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Grundsteuer: 200; Gebäudeversicherung: 100; Monatliche Hypothekenversicherung: 50; Gesamte monatliche Belastung ≈ 1,549.10."
+      ]
+    }
   ]
 }

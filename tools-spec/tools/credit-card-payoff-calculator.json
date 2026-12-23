@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Credit card payoff formula and repayment schedule",
+      "paragraphs": [
+        "Monthly interest equals balance times annual APR divided by 1200 when APR is entered as a percentage. The payment first covers interest, then reduces principal. A payment below interest cannot repay the debt. The final payment is adjusted; the schedule assumes a fixed APR and no new purchases."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Card balance: 5,000; Interest rate per year (%): 18%; Monthly payment: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+      ]
+    }
   ]
 }

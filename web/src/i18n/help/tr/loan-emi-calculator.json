@@ -1,4 +1,58 @@
-{"howTo":["Kredi tutarını girin.","Yıllık faiz oranını yüzde olarak girin.","Kredi vadesini girin ve yıl veya ay seçin.","Aylık taksiti, toplam faizi ve toplam geri ödemeyi okuyun. Her ödemenin faiz ve anaparaya nasıl bölündüğünü görmek için ödeme planını açın."],
-"benefits":["Aylık taksiti (EMI) ve kredinin faiz olarak size gerçekte neye mal olacağını gösterir.","Yıllık özet ve her aylık ödemeyle tam ödeme planı.","Tek bir sayıyı değiştirerek vadeleri ve oranları hızlıca karşılaştırın.","Her para biriminde çalışır, rakamlarınız tarayıcınızdan çıkmaz."],
-"examples":["%6 faizle 30 yıllık 100.000’lik bir kredinin aylık taksiti 599,55’tir ve vade boyunca yaklaşık 115.838 faiz öder.","Aynı 100.000, %6 faizle 15 yıl için ayda 843,86’ya gelir ama toplam faizi yaklaşık 51.900’dür."],
-"faq":[{"q":"EMI nedir?","a":"EMI, eşit aylık taksit demektir: bir krediyi faiziyle birlikte vade boyunca ödemek için her ay ödediğiniz sabit tutar."},{"q":"Hesaplayıcı hangi formülü kullanır?","a":"EMI = P x r x (1 + r)^n / ((1 + r)^n - 1). Burada P kredi tutarı, r aylık oran (yıllık oranın 12’ye bölümü) ve n aylık ödeme sayısıdır."},{"q":"Uzun vade neden toplamda daha pahalıdır?","a":"Daha küçük aylık taksit daha çok aya yayılır ve faiz bakiye üzerinden daha uzun süre işler, bu yüzden toplam faiz artar."},{"q":"Faiz oranı %0 ise ne olur?","a":"Taksit, kredi tutarının ay sayısına bölümüdür."},{"q":"Bankamın rakamı tam olarak aynı çıkar mı?","a":"Biraz farklı olabilir. Bankalar farklı gün sayma kuralları, masraflar, yuvarlama veya ödeme tarihleri kullanabilir. Sonucu tahmin olarak görün ve bankanızla kontrol edin. Bu, finansal tavsiye değildir."},{"q":"Masraf, sigorta veya vergileri içerir mi?","a":"Hayır. Yalnızca anapara ve faizi kapsar."}]}
+{
+  "howTo": [
+    "Kredi tutarını girin.",
+    "Yıllık faiz oranını yüzde olarak girin.",
+    "Kredi vadesini girin ve yıl veya ay seçin.",
+    "Aylık taksiti, toplam faizi ve toplam geri ödemeyi okuyun. Her ödemenin faiz ve anaparaya nasıl bölündüğünü görmek için ödeme planını açın."
+  ],
+  "benefits": [
+    "Aylık taksiti (EMI) ve kredinin faiz olarak size gerçekte neye mal olacağını gösterir.",
+    "Yıllık özet ve her aylık ödemeyle tam ödeme planı.",
+    "Tek bir sayıyı değiştirerek vadeleri ve oranları hızlıca karşılaştırın.",
+    "Her para biriminde çalışır, rakamlarınız tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "%6 faizle 30 yıllık 100.000’lik bir kredinin aylık taksiti 599,55’tir ve vade boyunca yaklaşık 115.838 faiz öder.",
+    "Aynı 100.000, %6 faizle 15 yıl için ayda 843,86’ya gelir ama toplam faizi yaklaşık 51.900’dür."
+  ],
+  "faq": [
+    {
+      "q": "EMI nedir?",
+      "a": "EMI, eşit aylık taksit demektir: bir krediyi faiziyle birlikte vade boyunca ödemek için her ay ödediğiniz sabit tutar."
+    },
+    {
+      "q": "Hesaplayıcı hangi formülü kullanır?",
+      "a": "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1). Burada P kredi tutarı, r aylık oran (yıllık oranın 12’ye bölümü) ve n aylık ödeme sayısıdır."
+    },
+    {
+      "q": "Uzun vade neden toplamda daha pahalıdır?",
+      "a": "Daha küçük aylık taksit daha çok aya yayılır ve faiz bakiye üzerinden daha uzun süre işler, bu yüzden toplam faiz artar."
+    },
+    {
+      "q": "Faiz oranı %0 ise ne olur?",
+      "a": "Taksit, kredi tutarının ay sayısına bölümüdür."
+    },
+    {
+      "q": "Bankamın rakamı tam olarak aynı çıkar mı?",
+      "a": "Biraz farklı olabilir. Bankalar farklı gün sayma kuralları, masraflar, yuvarlama veya ödeme tarihleri kullanabilir. Sonucu tahmin olarak görün ve bankanızla kontrol edin. Bu, finansal tavsiye değildir."
+    },
+    {
+      "q": "Masraf, sigorta veya vergileri içerir mi?",
+      "a": "Hayır. Yalnızca anapara ve faizi kapsar."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "EMI taksiti M = P × i / (1 − (1 + i)^(-n)); P anapara, i aylık faiz, n taksit sayısıdır. Faiz sıfırsa M = P/n. Ek ödemeler süreyi ve faizi azaltır; planı dışa aktarın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Her ay ek ödeme: 100; Ek dahil aylık ödeme ≈ 465.06."
+      ]
+    }
+  ]
+}

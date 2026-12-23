@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El NOI anual es el alquiler cobrado tras vacancia menos gastos, multiplicado por 12. El flujo de caja resta hipoteca; la tasa de capitalización divide NOI por precio y la rentabilidad sobre efectivo divide flujo por inversión inicial. El alquiler de equilibrio cubre gastos y deuda."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Alquiler mensual cobrado: 1,500; Tiempo vacío (%): 10%; Gastos mensuales, sin el préstamo: 400; Cuota mensual del préstamo: 800; Ingreso operativo neto anual = (1,350 − 400) × 12 = 11,400; Flujo mensual = 150; Alquiler mensual de equilibrio ≈ 1,333.33."
+      ]
+    }
   ]
 }

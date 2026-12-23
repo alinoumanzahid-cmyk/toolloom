@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Anggaran adalah nilai terkecil antara pendapatan bulanan kali persentase dan pendapatan dikurangi utang. Kurangi utilitas, minimum nol. Bandingkan pendapatan bersih dan pengeluaran."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Penghasilan kotor per tahun: 60,000; Bagian penghasilan untuk sewa (%): 30%; Cicilan utang lain per bulan: 500; Utilitas bulanan: 200; Sewa bulanan yang terjangkau = min(1,500; 5,000 − 500) − 200 = 1,300."
+      ]
+    }
   ]
 }

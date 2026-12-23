@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to estimate an affordable monthly rent",
+      "paragraphs": [
+        "Monthly housing budget is the smaller of monthly gross income times the selected percentage and monthly income after debt payments. Subtract utilities to estimate rent; the floor is zero. Compare rent and utility bills with your after-tax budget and other living costs."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Yearly income before tax: 60,000; Share of income for rent (%): 30%; Other monthly debt payments: 500; Monthly utilities: 200; Rent you can afford each month = min(1,500; 5,000 − 500) − 200 = 1,300."
+      ]
+    }
   ]
 }

@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Confronta interessi residui con interessi e commissione del nuovo prestito. Finanziare la commissione aumenta capitale; pagarla subito riduce debito. Rate inferiori possono aumentare durata e costi."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Importo del prestito: 10,000; Spese del nuovo prestito (%): 3%; Finanziare la commissione: 10,300; Pagare subito la commissione: 10,000 + 300; Tasso del nuovo prestito (%): 6%; Durata del nuovo prestito (mesi): 36."
+      ]
+    }
   ]
 }

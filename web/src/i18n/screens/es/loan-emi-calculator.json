@@ -27,6 +27,13 @@
     "col.interest": "Interés",
     "col.principal": "Capital",
     "col.balance": "Saldo",
-    "schedule.showAll": "Mostrar todos los pagos mensuales ({n})"
+    "schedule.showAll": "Mostrar todos los pagos mensuales ({n})",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra",
+    "extra": "Pago extra cada mes",
+    "saved": "Intereses ahorrados",
+    "loan.actualPayment": "Cuota mensual con extra",
+    "loan.monthsSaved": "Meses ahorrados",
+    "loan.extraError": "El pago extra no puede ser negativo."
   }
 }

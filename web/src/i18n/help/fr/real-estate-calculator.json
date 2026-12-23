@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le NOI annuel est le loyer encaissé après vacance moins charges, multiplié par 12. Le flux de trésorerie déduit le crédit; le taux de capitalisation divise NOI par prix et le rendement des fonds propres divise flux par apport initial. Le loyer d’équilibre couvre charges et crédit."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Loyer mensuel perçu: 1,500; Vacance locative (%): 10%; Charges mensuelles hors prêt: 400; Mensualité du prêt: 800; Revenu net d’exploitation annuel = (1,350 − 400) × 12 = 11,400; Flux mensuel = 150; Loyer mensuel d’équilibre ≈ 1,333.33."
+      ]
+    }
   ]
 }

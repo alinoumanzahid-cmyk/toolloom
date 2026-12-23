@@ -24,7 +24,7 @@
     "rentPct": "家賃に充てる収入の割合 (%)",
     "rentAfford": "払える毎月の家賃",
     "yearlyRent": "1年分の家賃",
-    "leftOver": "家賃と返済後の毎月の残り",
+    "leftOver": "家賃、光熱費、債務返済後の月額残金",
     "price": "物件価格",
     "closing": "購入・修繕費用",
     "monthlyRent": "毎月の家賃収入",
@@ -69,6 +69,18 @@
     "oldPayment": "現在の返済額",
     "oldInterest": "借り換えない場合の利息",
     "newCost": "新ローンの利息と手数料",
-    "oldTime": "現在の完済までの期間"
+    "oldTime": "現在の完済までの期間",
+    "hoa": "月額管理費",
+    "utilities": "月額光熱費",
+    "leaseFees": "追加リース初期費用",
+    "property.monthlyCash": "月間キャッシュフロー",
+    "property.breakEvenRent": "損益分岐月額賃料",
+    "lease.effective": "初期費用込み平均月額",
+    "debt.newTotal": "新ローンの総支払額",
+    "debt.feeMode": "借り換え手数料の支払時期",
+    "debt.financed": "手数料を借入に組み入れる",
+    "debt.upfront": "手数料を前払いする",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

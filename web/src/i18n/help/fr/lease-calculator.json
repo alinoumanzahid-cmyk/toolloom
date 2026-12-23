@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le coût capitalisé est le prix moins apport. Dépréciation mensuelle = (coût − valeur résiduelle)/mois; financement = (coût + résiduel) × taux annuel/2400. Ajoutez taxes et frais initiaux au coût total."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix convenu: 30,000; Apport initial: 3,000; Valeur en fin de contrat: 15,000; Taux d’intérêt (TAEG, %): 6%; Durée (mois): 36; Taxe sur la mensualité (%): 0%; Loyer mensuel du leasing ≈ 438.33; Frais initiaux supplémentaires du leasing: 500; Coût total du leasing ≈ 19,279.88."
+      ]
+    }
   ]
 }

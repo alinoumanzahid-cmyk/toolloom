@@ -27,6 +27,13 @@
     "col.interest": "سود",
     "col.principal": "اصل رقم",
     "col.balance": "بقایا",
-    "schedule.showAll": "ہر ماہانہ قسط دکھائیں ({n})"
+    "schedule.showAll": "ہر ماہانہ قسط دکھائیں ({n})",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر",
+    "extra": "ہر ماہ اضافی ادائیگی",
+    "saved": "بچایا گیا سود",
+    "loan.actualPayment": "اضافی سمیت ماہانہ ادائیگی",
+    "loan.monthsSaved": "بچے ہوئے مہینے",
+    "loan.extraError": "اضافی ادائیگی منفی نہیں ہو سکتی۔"
   }
 }

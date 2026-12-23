@@ -27,6 +27,13 @@
     "col.interest": "ब्याज",
     "col.principal": "मूलधन",
     "col.balance": "बकाया",
-    "schedule.showAll": "हर मासिक किस्त दिखाएँ ({n})"
+    "schedule.showAll": "हर मासिक किस्त दिखाएँ ({n})",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य",
+    "extra": "हर महीने अतिरिक्त भुगतान",
+    "saved": "बचा हुआ ब्याज",
+    "loan.actualPayment": "अतिरिक्त सहित मासिक भुगतान",
+    "loan.monthsSaved": "बचे हुए महीने",
+    "loan.extraError": "अतिरिक्त भुगतान नकारात्मक नहीं हो सकता।"
   }
 }

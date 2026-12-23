@@ -24,7 +24,7 @@
     "rentPct": "Parte de los ingresos para alquiler (%)",
     "rentAfford": "Alquiler mensual que puedes pagar",
     "yearlyRent": "Alquiler de un año",
-    "leftOver": "Lo que queda al mes tras alquiler y deudas",
+    "leftOver": "Disponible al mes tras alquiler, suministros y deudas",
     "price": "Precio del inmueble",
     "closing": "Gastos de compra y reformas",
     "monthlyRent": "Alquiler mensual cobrado",
@@ -69,6 +69,18 @@
     "oldPayment": "Pagos actuales",
     "oldInterest": "Intereses si mantienes estas deudas",
     "newCost": "Intereses y comisión del nuevo préstamo",
-    "oldTime": "Tiempo actual para saldar las deudas"
+    "oldTime": "Tiempo actual para saldar las deudas",
+    "hoa": "Cuotas mensuales de comunidad",
+    "utilities": "Servicios mensuales",
+    "leaseFees": "Comisiones iniciales adicionales del arrendamiento",
+    "property.monthlyCash": "Flujo mensual",
+    "property.breakEvenRent": "Alquiler mensual de equilibrio",
+    "lease.effective": "Coste mensual medio con costes iniciales",
+    "debt.newTotal": "Total pagado en el nuevo préstamo",
+    "debt.feeMode": "Momento de comisión de consolidación",
+    "debt.financed": "Añadir comisión al préstamo",
+    "debt.upfront": "Pagar comisión al inicio",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

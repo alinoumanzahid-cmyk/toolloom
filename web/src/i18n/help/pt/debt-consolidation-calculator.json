@@ -26,5 +26,19 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Compare juros restantes com juros e tarifa do novo empréstimo. Financiar tarifa aumenta capital; pagar à vista reduz dívida. Prestação menor pode aumentar prazo e custo."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Valor do empréstimo: 10,000; Taxa do novo empréstimo (%): 3%; Adicionar taxa ao empréstimo: 10,300; Pagar taxa antecipadamente: 10,000 + 300; Juros do novo empréstimo (%): 6%; Prazo do novo empréstimo (meses): 36."
+      ]
+    }
   ]
 }

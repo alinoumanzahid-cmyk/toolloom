@@ -5,6 +5,7 @@ import { yearlySummary } from '@/lib/finance/loan';
 import { LOAN_MONTHS_MAX, apr, carLoanAmount, payment, run, type Run } from '@/lib/finance/loanplus';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
+import { LoanScheduleExport } from './LoanScheduleExport';
 import { Regional, useMoney } from './Regional';
 import { areaOf, currencyOf, type Region } from '@/lib/region';
 import { ACCOUNT_CURRENCIES, formatAccountMoney } from '@/lib/finance/money';
@@ -105,15 +106,6 @@ function Loan({ variant, region }: { variant: LoanVariant; region: Region }) {
   const trueRate = result && received !== null ? apr(received, result.rows.map((x) => x.payment)) : null;
   // s('amount') s('price') s('balance') s('fees') s('feePct')
   const duration = (m: number) => s('duration', { years: Math.floor(m / 12), months: m % 12 });
-  function download() {
-    if (!result) return;
-    const lines = ['Month,Payment,Interest,Principal,Balance,Currency', ...result.rows.map(item =>
-      [item.month, item.payment.toFixed(2), item.interest.toFixed(2), item.principal.toFixed(2), item.balance.toFixed(2), currency || currencyOf(region) || ''].join(','))];
-    const url = URL.createObjectURL(new Blob([lines.join('\n')], {type:'text/csv;charset=utf-8'}));
-    const link = document.createElement('a');
-    link.href=url; link.download=variant+'-repayment-schedule.csv'; link.click();
-    setTimeout(()=>URL.revokeObjectURL(url),1000);
-  }
   const row = (label: string, value: string, id?: string) => <div><dt>{label}</dt><dd data-testid={id}>{value}</dd></div>;
 
   return (
@@ -175,7 +167,7 @@ function Loan({ variant, region }: { variant: LoanVariant; region: Region }) {
       {result && !error && (
         <div className="schedule">
           <h2>{s('schedule')}</h2>
-          <div className="actions"><button type="button" className="btn" onClick={download}>{s('common.download')} CSV</button></div>
+          <LoanScheduleExport rows={result.rows} currency={currency || currencyOf(region) || ''} filename={variant+'-repayment-schedule.csv'}/>
           <div className="table-wrap">
             <table>
               <thead><tr><th scope="col">{s('col.year')}</th><th scope="col">{s('col.paid')}</th><th scope="col">{s('col.interest')}</th><th scope="col">{s('col.principal')}</th><th scope="col">{s('col.balance')}</th></tr></thead>

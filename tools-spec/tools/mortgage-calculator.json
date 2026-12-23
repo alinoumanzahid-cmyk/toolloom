@@ -55,5 +55,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How mortgage payments are calculated",
+      "paragraphs": [
+        "Monthly principal and interest M = P × i / (1 − (1 + i)^(-n)), where P is the purchase price less the down payment, i is the monthly interest rate and n is the number of months. Add annual property tax and insurance divided by 12, monthly association fees and mortgage insurance. Extra principal reduces future interest; the insurance estimate stays constant."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Home price: 250,000; Down payment: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Property tax: 200; Home insurance: 100; Mortgage insurance per month: 50; Total monthly payment ≈ 1,549.10."
+      ]
+    }
   ]
 }

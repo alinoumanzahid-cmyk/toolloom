@@ -19,7 +19,7 @@
     "loanAmount": "Montant du prêt",
     "loanDetail": "{amount} ({percent} % d'apport)",
     "totalInterest": "Total des intérêts sur la durée du prêt",
-    "pmiNote": "N'inclut pas l'assurance de prêt (PMI), que les prêteurs exigent souvent quand l'apport est inférieur à 20 %. Demandez les chiffres exacts à votre prêteur.",
+    "pmiNote": "Saisissez l’assurance mensuelle indiquée par le prêteur. Le calcul la suppose constante pendant le remboursement.",
     "hideYears": "Masquer le solde année par année",
     "showYears": "Afficher le solde année par année",
     "col.year": "Année",
@@ -30,6 +30,10 @@
     "error.negative": "Les montants ne peuvent pas être négatifs.",
     "error.downPayment": "L'apport doit être inférieur au prix du bien.",
     "error.rate": "Le taux d'intérêt doit être compris entre 0 et 50 %.",
-    "error.term": "La durée du prêt doit être comprise entre 1 et {max} ans."
+    "error.term": "La durée du prêt doit être comprise entre 1 et {max} ans.",
+    "mort.pmi": "Assurance hypothécaire mensuelle",
+    "extra": "Versement supplémentaire par mois",
+    "saved": "Intérêts économisés",
+    "loan.monthsSaved": "Mois gagnés"
   }
 }

@@ -27,6 +27,13 @@
     "col.interest": "Interessi",
     "col.principal": "Capitale",
     "col.balance": "Debito residuo",
-    "schedule.showAll": "Mostra tutte le rate mensili ({n})"
+    "schedule.showAll": "Mostra tutte le rate mensili ({n})",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro",
+    "extra": "Versamento extra ogni mese",
+    "saved": "Interessi risparmiati",
+    "loan.actualPayment": "Rata mensile con extra",
+    "loan.monthsSaved": "Mesi risparmiati",
+    "loan.extraError": "Il pagamento extra non può essere negativo."
   }
 }

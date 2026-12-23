@@ -27,6 +27,13 @@
     "col.interest": "الفائدة",
     "col.principal": "أصل الدين",
     "col.balance": "الرصيد",
-    "schedule.showAll": "عرض كل الأقساط الشهرية ({n})"
+    "schedule.showAll": "عرض كل الأقساط الشهرية ({n})",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى",
+    "extra": "دفعة إضافية كل شهر",
+    "saved": "الفائدة الموفرة",
+    "loan.actualPayment": "الدفعة الشهرية مع الإضافة",
+    "loan.monthsSaved": "الأشهر الموفرة",
+    "loan.extraError": "لا يمكن أن تكون الدفعة الإضافية سالبة."
   }
 }

@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Il budget è il minimo tra limite abitativo e limite debiti meno rate esistenti. Sottrai assicurazione e condominio; il prezzo include imposte proporzionali. Confronta le spese effettive."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Reddito annuo lordo: 72,000; Quota massima del reddito per la casa (%): 30%; Quota massima del reddito per tutti i debiti (%): 36%; Altre rate mensili di debiti: 500; Budget casa mensile = min(1,800; 2,160 − 500) = 1,660; Spese condominiali mensili: 100."
+      ]
+    }
   ]
 }

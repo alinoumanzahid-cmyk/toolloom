@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Rental property cash flow and break-even rent",
+      "paragraphs": [
+        "Net operating income (NOI) equals 12 times collected rent after vacancy minus operating expenses. Annual cash flow subtracts mortgage payments; cap rate is NOI divided by price, and cash-on-cash return divides cash flow by initial cash invested. Break-even rent covers expenses and debt service after vacancy. Include repairs and taxes in costs when relevant."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Monthly rent received: 1,500; Empty time (%): 10%; Monthly expenses, without the loan: 400; Monthly loan payment: 800; Net operating income per year = (1,350 − 400) × 12 = 11,400; Monthly cash flow = 150; Break-even monthly rent ≈ 1,333.33."
+      ]
+    }
   ]
 }

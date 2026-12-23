@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "NOI annuo = (affitto dopo sfitto − spese) × 12. Il flusso sottrae le rate; rendimento di capitalizzazione = NOI/prezzo, rendimento sul capitale = flusso/investimento iniziale. L’affitto di pareggio copre spese e debito."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Affitto mensile incassato: 1,500; Periodo sfitto (%): 10%; Spese mensili senza il prestito: 400; Rata mensile del prestito: 800; Reddito operativo netto annuo = (1,350 − 400) × 12 = 11,400; Flusso mensile = 150; Canone mensile di pareggio ≈ 1,333.33."
+      ]
+    }
   ]
 }

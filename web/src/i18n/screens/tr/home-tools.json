@@ -24,7 +24,7 @@
     "rentPct": "Gelirin kiraya ayrılan payı (%)",
     "rentAfford": "Ödeyebileceğiniz aylık kira",
     "yearlyRent": "Bir yıllık kira",
-    "leftOver": "Kira ve borçlardan sonra aylık kalan",
+    "leftOver": "Kira, faturalar ve borçlardan sonra aylık kalan",
     "price": "Mülk fiyatı",
     "closing": "Alım ve tadilat masrafları",
     "monthlyRent": "Alınan aylık kira",
@@ -69,6 +69,18 @@
     "oldPayment": "Şimdiki ödemeler",
     "oldInterest": "Borçları korursanız faiz",
     "newCost": "Yeni kredide faiz ve masraf",
-    "oldTime": "Şimdiki borç kapatma süresi"
+    "oldTime": "Şimdiki borç kapatma süresi",
+    "hoa": "Aylık aidat",
+    "utilities": "Aylık hizmet faturaları",
+    "leaseFees": "Ek peşin kiralama ücretleri",
+    "property.monthlyCash": "Aylık nakit akışı",
+    "property.breakEvenRent": "Başa baş aylık kira",
+    "lease.effective": "Peşin maliyet dahil ortalama aylık maliyet",
+    "debt.newTotal": "Yeni kredi toplam ödemesi",
+    "debt.feeMode": "Birleştirme ücreti zamanı",
+    "debt.financed": "Ücreti krediye ekle",
+    "debt.upfront": "Ücreti peşin öde",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

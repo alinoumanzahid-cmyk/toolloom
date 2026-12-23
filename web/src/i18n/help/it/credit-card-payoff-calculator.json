@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Interesse mensile = saldo × tasso annuo percentuale/1200. La rata copre interessi e poi capitale; se non copre interessi il debito non si estingue. Tasso fisso e nessun nuovo acquisto."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Saldo della carta: 5,000; Tasso di interesse annuo (%): 18%; Pagamento mensile: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+      ]
+    }
   ]
 }

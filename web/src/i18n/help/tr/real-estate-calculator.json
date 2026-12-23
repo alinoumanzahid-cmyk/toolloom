@@ -26,5 +26,19 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Yıllık NOI = (boş kalma sonrası kira − gider) × 12. Nakit akışı kredi ödemesini düşer; kapitalizasyon oranı NOI/fiyat, nakit getirisi akış/başlangıç yatırımıdır. Başabaş kira gider ve krediyi karşılar."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Alınan aylık kira: 1,500; Boş kalma (%): 10%; Kredi hariç aylık giderler: 400; Aylık kredi taksidi: 800; Yıllık net işletme geliri = (1,350 − 400) × 12 = 11,400; Aylık nakit akışı = 150; Başa baş aylık kira ≈ 1,333.33."
+      ]
+    }
   ]
 }

@@ -27,6 +27,13 @@
     "col.interest": "Zinsen",
     "col.principal": "Tilgung",
     "col.balance": "Restschuld",
-    "schedule.showAll": "Jede monatliche Rate anzeigen ({n})"
+    "schedule.showAll": "Jede monatliche Rate anzeigen ({n})",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere",
+    "extra": "Sondertilgung pro Monat",
+    "saved": "Gesparte Zinsen",
+    "loan.actualPayment": "Monatsrate inklusive Sonderbetrag",
+    "loan.monthsSaved": "Eingesparte Monate",
+    "loan.extraError": "Sonderzahlungen dürfen nicht negativ sein."
   }
 }

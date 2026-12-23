@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Anggaran rumah adalah nilai terkecil antara batas rumah dan batas utang total dikurangi cicilan yang ada. Kurangi asuransi dan iuran; harga mencakup pajak proporsional. Bandingkan pengeluaran nyata."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Penghasilan kotor per tahun: 72,000; Maks. penghasilan untuk rumah (%): 30%; Maks. penghasilan untuk semua utang (%): 36%; Cicilan utang lain per bulan: 500; Anggaran rumah bulanan = min(1,800; 2,160 − 500) = 1,660; Iuran asosiasi bulanan: 100."
+      ]
+    }
   ]
 }

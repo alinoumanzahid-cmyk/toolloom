@@ -19,7 +19,7 @@
     "loanAmount": "Monto del préstamo",
     "loanDetail": "{amount} ({percent}% de entrada)",
     "totalInterest": "Interés total del préstamo",
-    "pmiNote": "No incluye el seguro hipotecario (PMI), que los prestamistas suelen exigir cuando la entrada es menor al 20%. Pide las cifras exactas a tu prestamista.",
+    "pmiNote": "Introduce el seguro hipotecario mensual indicado por el prestamista. Se supone constante durante el pago.",
     "hideYears": "Ocultar el saldo año por año",
     "showYears": "Mostrar el saldo año por año",
     "col.year": "Año",
@@ -30,6 +30,10 @@
     "error.negative": "Los montos no pueden ser negativos.",
     "error.downPayment": "La entrada debe ser menor que el precio de la vivienda.",
     "error.rate": "La tasa de interés debe estar entre 0% y 50%.",
-    "error.term": "El plazo del préstamo debe estar entre 1 y {max} años."
+    "error.term": "El plazo del préstamo debe estar entre 1 y {max} años.",
+    "mort.pmi": "Seguro hipotecario mensual",
+    "extra": "Pago extra cada mes",
+    "saved": "Intereses ahorrados",
+    "loan.monthsSaved": "Meses ahorrados"
   }
 }

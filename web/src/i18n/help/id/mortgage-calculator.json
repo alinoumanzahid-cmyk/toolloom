@@ -37,5 +37,19 @@
       "q": "Apakah hasilnya penawaran resmi dari pemberi pinjaman?",
       "a": "Bukan. Ini hanya perkiraan untuk perencanaan. Suku bunga, biaya, dan asuransi yang sebenarnya ditentukan oleh pemberi pinjaman Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Angsuran M = P × i / (1 − (1 + i)^(-n)), P harga kurang uang muka, i bunga bulanan, n jumlah bulan. Tambahkan pajak, asuransi dan iuran. Pembayaran tambahan mengurangi bunga; asuransi tetap."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga rumah: 250,000; Uang muka: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Pajak properti: 200; Asuransi rumah: 100; Asuransi hipotek per bulan: 50; Total pembayaran per bulan ≈ 1,549.10."
+      ]
+    }
   ]
 }

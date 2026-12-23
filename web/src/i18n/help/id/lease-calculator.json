@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Modal = harga kurang uang muka. Depresiasi bulanan = (modal − nilai sisa)/bulan; pembiayaan = (modal + nilai sisa) × bunga tahunan/2400. Tambah pajak dan biaya awal ke total."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga disepakati: 30,000; Dibayar di muka: 3,000; Nilai di akhir sewa guna: 15,000; Suku bunga (per tahun, %): 6%; Jangka waktu (bulan): 36; Pajak atas cicilan (%): 0%; Cicilan sewa guna bulanan ≈ 438.33; Biaya sewa awal tambahan: 500; Total biaya sewa guna ≈ 19,279.88."
+      ]
+    }
   ]
 }

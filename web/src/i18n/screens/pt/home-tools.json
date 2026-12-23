@@ -24,7 +24,7 @@
     "rentPct": "Parte da renda para aluguel (%)",
     "rentAfford": "Aluguel mensal que você pode pagar",
     "yearlyRent": "Aluguel em um ano",
-    "leftOver": "Sobra por mês após aluguel e dívidas",
+    "leftOver": "Saldo mensal após aluguel, serviços e dívidas",
     "price": "Preço do imóvel",
     "closing": "Custos de compra e reforma",
     "monthlyRent": "Aluguel mensal recebido",
@@ -69,6 +69,18 @@
     "oldPayment": "Parcelas atuais",
     "oldInterest": "Juros se mantiver essas dívidas",
     "newCost": "Juros e taxa do novo empréstimo",
-    "oldTime": "Tempo atual para quitar as dívidas"
+    "oldTime": "Tempo atual para quitar as dívidas",
+    "hoa": "Taxas mensais de condomínio",
+    "utilities": "Serviços públicos mensais",
+    "leaseFees": "Taxas iniciais adicionais do leasing",
+    "property.monthlyCash": "Fluxo mensal",
+    "property.breakEvenRent": "Aluguel mensal de equilíbrio",
+    "lease.effective": "Custo mensal médio com custos iniciais",
+    "debt.newTotal": "Total pago no novo empréstimo",
+    "debt.feeMode": "Momento da taxa de consolidação",
+    "debt.financed": "Adicionar taxa ao empréstimo",
+    "debt.upfront": "Pagar taxa antecipadamente",
+    "forex.currency": "Moeda",
+    "loan.currencyDefault": "Outra"
   }
 }

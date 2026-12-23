@@ -27,6 +27,13 @@
     "col.interest": "利息",
     "col.principal": "本金",
     "col.balance": "余额",
-    "schedule.showAll": "显示每一期还款（{n}）"
+    "schedule.showAll": "显示每一期还款（{n}）",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他",
+    "extra": "每月额外还款",
+    "saved": "节省的利息",
+    "loan.actualPayment": "含额外还款的月供",
+    "loan.monthsSaved": "节省月数",
+    "loan.extraError": "额外还款不能为负数。"
   }
 }

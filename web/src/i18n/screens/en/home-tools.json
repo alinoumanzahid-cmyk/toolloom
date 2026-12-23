@@ -24,7 +24,7 @@
     "rentPct": "Share of income for rent (%)",
     "rentAfford": "Rent you can afford each month",
     "yearlyRent": "Rent over a year",
-    "leftOver": "Left each month after rent and debts",
+    "leftOver": "Left each month after rent, utilities and debts",
     "price": "Property price",
     "closing": "Closing and repair costs",
     "monthlyRent": "Monthly rent received",
@@ -69,6 +69,18 @@
     "oldPayment": "Payments now",
     "oldInterest": "Interest if you keep these debts",
     "newCost": "Interest and fee on the new loan",
-    "oldTime": "Time to clear your debts now"
+    "oldTime": "Time to clear your debts now",
+    "hoa": "Monthly association fees",
+    "utilities": "Monthly utilities",
+    "leaseFees": "Additional upfront lease fees",
+    "property.monthlyCash": "Monthly cash flow",
+    "property.breakEvenRent": "Break-even monthly rent",
+    "lease.effective": "Average monthly cost including upfront costs",
+    "debt.newTotal": "Total amount paid on new loan",
+    "debt.feeMode": "Consolidation fee timing",
+    "debt.financed": "Add fee to new loan",
+    "debt.upfront": "Pay fee upfront",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

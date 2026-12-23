@@ -26,5 +26,19 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Bütçe, aylık gelirin seçilen yüzdesi ile gelir eksi borçların küçüğüdür. Faturaları çıkarın, en az sıfır. Net gelir ve giderlerle karşılaştırın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Yıllık brüt gelir: 60,000; Gelirin kiraya ayrılan payı (%): 30%; Diğer aylık borç ödemeleri: 500; Aylık hizmet faturaları: 200; Ödeyebileceğiniz aylık kira = min(1,500; 5,000 − 500) − 200 = 1,300."
+      ]
+    }
   ]
 }

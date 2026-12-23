@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How lease payments and total cost are calculated",
+      "paragraphs": [
+        "Adjusted capital cost is price minus upfront payment. Monthly depreciation equals capital cost minus residual value, divided by term. Finance charge equals (capital cost + residual) × APR / 2400. Apply payment tax, then add upfront amounts to total lease cost; compare the effective average monthly cost."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Price agreed: 30,000; Paid up front: 3,000; Value at the end of the lease: 15,000; Interest rate (APR, %): 6%; Term (months): 36; Tax on the payment (%): 0%; Monthly lease payment ≈ 438.33; Additional upfront lease fees: 500; Total cost of the lease ≈ 19,279.88."
+      ]
+    }
   ]
 }

@@ -24,7 +24,7 @@
     "rentPct": "Quota del reddito per l’affitto (%)",
     "rentAfford": "Affitto mensile sostenibile",
     "yearlyRent": "Affitto in un anno",
-    "leftOver": "Resta ogni mese dopo affitto e debiti",
+    "leftOver": "Residuo mensile dopo affitto, utenze e debiti",
     "price": "Prezzo dell’immobile",
     "closing": "Spese di acquisto e lavori",
     "monthlyRent": "Affitto mensile incassato",
@@ -69,6 +69,18 @@
     "oldPayment": "Rate attuali",
     "oldInterest": "Interessi se tieni questi debiti",
     "newCost": "Interessi e spese del nuovo prestito",
-    "oldTime": "Tempo attuale per estinguere i debiti"
+    "oldTime": "Tempo attuale per estinguere i debiti",
+    "hoa": "Spese condominiali mensili",
+    "utilities": "Utenze mensili",
+    "leaseFees": "Costi anticipati aggiuntivi del leasing",
+    "property.monthlyCash": "Flusso mensile",
+    "property.breakEvenRent": "Canone mensile di pareggio",
+    "lease.effective": "Costo mensile medio incluse spese iniziali",
+    "debt.newTotal": "Totale pagato sul nuovo prestito",
+    "debt.feeMode": "Momento della commissione di consolidamento",
+    "debt.financed": "Finanziare la commissione",
+    "debt.upfront": "Pagare subito la commissione",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

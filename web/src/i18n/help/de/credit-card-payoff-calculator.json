@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Monatszins = Restschuld × Jahreszins in Prozent/1200. Die Rate deckt Zins, dann Tilgung. Deckt sie den Zins nicht, wird die Schuld nicht getilgt. Fester Zinssatz und keine neuen Käufe vorausgesetzt."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Kartensaldo: 5,000; Zinssatz pro Jahr (%): 18%; Monatliche Zahlung: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+      ]
+    }
   ]
 }

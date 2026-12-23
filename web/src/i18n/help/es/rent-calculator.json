@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El presupuesto es el menor entre ingresos mensuales por el porcentaje elegido e ingresos menos deudas. Resta suministros y aplica un mínimo de cero. Compara con ingresos netos y otros gastos."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Ingresos anuales brutos: 60,000; Parte de los ingresos para alquiler (%): 30%; Otros pagos mensuales de deudas: 500; Servicios mensuales: 200; Alquiler mensual que puedes pagar = min(1,500; 5,000 − 500) − 200 = 1,300."
+      ]
+    }
   ]
 }

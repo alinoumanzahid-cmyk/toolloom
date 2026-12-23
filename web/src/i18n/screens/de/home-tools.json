@@ -24,7 +24,7 @@
     "rentPct": "Anteil des Einkommens für Miete (%)",
     "rentAfford": "Bezahlbare Monatsmiete",
     "yearlyRent": "Miete pro Jahr",
-    "leftOver": "Monatlich übrig nach Miete und Schulden",
+    "leftOver": "Monatlich übrig nach Miete, Nebenkosten und Schulden",
     "price": "Immobilienpreis",
     "closing": "Kauf- und Renovierungskosten",
     "monthlyRent": "Monatliche Mieteinnahme",
@@ -69,6 +69,18 @@
     "oldPayment": "Heutige Raten",
     "oldInterest": "Zinsen, wenn Sie die Schulden behalten",
     "newCost": "Zinsen und Gebühr des neuen Kredits",
-    "oldTime": "Heutige Dauer bis schuldenfrei"
+    "oldTime": "Heutige Dauer bis schuldenfrei",
+    "hoa": "Monatliche Gemeinschaftsgebühren",
+    "utilities": "Monatliche Nebenkosten",
+    "leaseFees": "Zusätzliche Leasing-Anfangskosten",
+    "property.monthlyCash": "Monatlicher Cashflow",
+    "property.breakEvenRent": "Kostendeckende Monatsmiete",
+    "lease.effective": "Durchschnittliche Monatskosten inklusive Anfangskosten",
+    "debt.newTotal": "Gesamtzahlung neuer Kredit",
+    "debt.feeMode": "Zeitpunkt der Umschuldungsgebühr",
+    "debt.financed": "Gebühr mitfinanzieren",
+    "debt.upfront": "Gebühr sofort zahlen",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

@@ -26,5 +26,19 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Kapitalbetrag = Preis minus Anzahlung. Monatlicher Wertverlust = (Betrag − Restwert)/Monate; Finanzierung = (Betrag + Restwert) × Jahreszins/2400. Steuern und Anfangsgebühren ergeben die Gesamtkosten."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Vereinbarter Preis: 30,000; Sofort bezahlt: 3,000; Restwert am Leasingende: 15,000; Zinssatz (effektiv, %): 6%; Laufzeit (Monate): 36; Steuer auf die Rate (%): 0%; Monatliche Leasingrate ≈ 438.33; Zusätzliche Leasing-Anfangskosten: 500; Gesamtkosten des Leasings ≈ 19,279.88."
+      ]
+    }
   ]
 }

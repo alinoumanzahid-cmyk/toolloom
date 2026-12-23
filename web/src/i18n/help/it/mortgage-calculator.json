@@ -37,5 +37,19 @@
       "q": "Il risultato è un preventivo della banca?",
       "a": "No. È una stima per fare i tuoi piani. Tasso, spese e assicurazione reali li stabilisce la tua banca."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Rata M = P × i / (1 − (1 + i)^(-n)), con prezzo meno anticipo P, tasso mensile i e n mesi. Aggiungi imposte, assicurazioni e condominio. Le rate extra riducono gli interessi; assicurazione costante."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo della casa: 250,000; Anticipo: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Imposta sulla casa: 200; Assicurazione casa: 100; Assicurazione ipotecaria mensile: 50; Rata mensile totale ≈ 1,549.10."
+      ]
+    }
   ]
 }

@@ -30,3 +30,26 @@ describe('home and debt maths', () => {
     expect([r.total, r.fee, r.monthly, r.saving]).toEqual([12000, 360, 404.65, 2547.21]);
   });
 });
+
+describe('additional housing and debt costs', () => {
+  it('deducts utilities from the rent budget', () => {
+    expect(f.rentBudget(60000, 500, 30, 200).rent).toBe(1300);
+    expect(f.rentBudget(60000, 500, 30, 2000).rent).toBe(0);
+  });
+  it('accounts for association fees in affordability', () => {
+    const input = {income: 72000, debts: 500, down: 40000, ratePct: 6, years: 30, taxPct: 1, insurance: 1200, housingPct: 30, totalPct: 36};
+    expect(f.affordability({...input, hoa: 100})!.price).toBeLessThan(f.affordability(input)!.price);
+  });
+  it('calculates break-even rent and includes upfront fees', () => {
+    const property = f.rental({price: 100000, down: 100000, closing: 0, ratePct: 5, years: 30, rent: 1500, vacancyPct: 10, expenses: 400});
+    expect(property.breakEvenRent).toBeCloseTo(444.44, 2);
+    expect(f.lease(30000, 3000, 15000, 6, 36, 0, 500).total).toBe(19279.88);
+  });
+  it('compares fees financed or paid upfront', () => {
+    const debts = [{balance: 10000, ratePct: 18, monthly: 300}];
+    const financed = f.consolidate(debts, 6, 36, 3, true)!;
+    const upfront = f.consolidate(debts, 6, 36, 3, false)!;
+    expect(upfront.monthly).toBeLessThan(financed.monthly);
+    expect(upfront.totalPaid).toBeLessThan(financed.totalPaid);
+  });
+});

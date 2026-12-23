@@ -26,5 +26,19 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Juro mensal = saldo × taxa anual percentual/1200. Pagamento cobre juros e depois principal; sem cobrir juros a dívida não termina. Taxa fixa e nenhuma compra nova."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Saldo do cartão: 5,000; Juros ao ano (%): 18%; Pagamento mensal: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+      ]
+    }
   ]
 }

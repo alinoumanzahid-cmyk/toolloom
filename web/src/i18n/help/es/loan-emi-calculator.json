@@ -40,5 +40,19 @@
       "q": "¿Incluye comisiones, seguros o impuestos?",
       "a": "No. Solo incluye capital e intereses."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "La cuota EMI usa M = P × i / (1 − (1 + i)^(-n)), con capital P, tasa mensual i y n cuotas. Sin interés M = P/n. Los abonos extra reducen plazo e intereses; descarga el calendario."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Pago extra cada mes: 100; Cuota mensual con extra ≈ 465.06."
+      ]
+    }
   ]
 }

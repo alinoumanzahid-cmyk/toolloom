@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Loan EMI and extra repayments",
+      "paragraphs": [
+        "The EMI formula is M = P × i / (1 − (1 + i)^(-n)), with P the principal, i the monthly interest rate and n the number of payments. At zero interest M = P/n. Extra payments shorten the schedule and reduce interest; export the monthly figures for comparison."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Extra payment each month: 100; Monthly payment including extra ≈ 465.06."
+      ]
+    }
   ]
 }

@@ -26,5 +26,19 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Kapital tutar = fiyat − peşinat. Aylık değer kaybı = (tutar − kalıntı değer)/ay; finansman = (tutar + kalıntı) × yıllık faiz/2400. Vergi ve başlangıç masrafları toplam maliyete eklenir."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Anlaşılan fiyat: 30,000; Peşin ödenen: 3,000; Kiralama sonu değeri: 15,000; Faiz oranı (yıllık, %): 6%; Süre (ay): 36; Taksit vergisi (%): 0%; Aylık kiralama ödemesi ≈ 438.33; Ek peşin kiralama ücretleri: 500; Toplam kiralama maliyeti ≈ 19,279.88."
+      ]
+    }
   ]
 }

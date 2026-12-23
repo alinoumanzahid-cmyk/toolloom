@@ -26,5 +26,19 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Konut bütçesi, konut sınırı ile toplam borç sınırından mevcut taksitler çıkarıldıktan sonraki tutarın küçüğüdür. Sigorta ve aidatı çıkarın; fiyat oransal vergiyi içerir. Gerçek giderlerle karşılaştırın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Yıllık brüt gelir: 72,000; Gelirin konuta azami payı (%): 30%; Gelirin tüm borçlara azami payı (%): 36%; Diğer aylık borç ödemeleri: 500; Aylık konut bütçesi = min(1,800; 2,160 − 500) = 1,660; Aylık aidat: 100."
+      ]
+    }
   ]
 }

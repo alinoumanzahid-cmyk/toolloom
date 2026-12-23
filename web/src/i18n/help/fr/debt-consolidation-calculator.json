@@ -26,5 +26,19 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Comparez les intérêts restants aux intérêts et frais du nouveau prêt. Financer les frais augmente le capital; les payer immédiatement réduit l’emprunt. Une mensualité inférieure peut allonger la durée et augmenter le coût."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Montant du prêt: 10,000; Frais du nouveau prêt (%): 3%; Financer les frais: 10,300; Payer les frais immédiatement: 10,000 + 300; Taux du nouveau prêt (%): 6%; Durée du nouveau prêt (mois): 36."
+      ]
+    }
   ]
 }

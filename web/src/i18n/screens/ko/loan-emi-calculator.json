@@ -27,6 +27,13 @@
     "col.interest": "이자",
     "col.principal": "원금",
     "col.balance": "잔액",
-    "schedule.showAll": "월별 상환 내역 모두 보기 ({n})"
+    "schedule.showAll": "월별 상환 내역 모두 보기 ({n})",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타",
+    "extra": "매달 추가 상환액",
+    "saved": "절약한 이자",
+    "loan.actualPayment": "추가 납입 포함 월상환액",
+    "loan.monthsSaved": "단축 개월 수",
+    "loan.extraError": "추가 상환액은 음수일 수 없습니다."
   }
 }

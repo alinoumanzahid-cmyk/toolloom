@@ -19,7 +19,7 @@
     "loanAmount": "대출 금액",
     "loanDetail": "{amount} (자기 자금 {percent}%)",
     "totalInterest": "대출 기간 총 이자",
-    "pmiNote": "주택담보대출 보험(PMI)은 포함되어 있지 않습니다. 계약금이 20% 미만이면 대출기관이 보통 가입을 요구합니다. 정확한 금액은 대출기관에 문의하세요.",
+    "pmiNote": "대출 기관이 제시한 월 보험료를 입력하세요. 상환 기간 동안 일정하다고 가정합니다.",
     "hideYears": "연도별 잔액 숨기기",
     "showYears": "연도별 잔액 보기",
     "col.year": "연차",
@@ -30,6 +30,10 @@
     "error.negative": "금액은 음수일 수 없습니다.",
     "error.downPayment": "계약금은 주택 가격보다 적어야 합니다.",
     "error.rate": "이자율은 0%에서 50% 사이여야 합니다.",
-    "error.term": "대출 기간은 1년에서 {max}년 사이여야 합니다."
+    "error.term": "대출 기간은 1년에서 {max}년 사이여야 합니다.",
+    "mort.pmi": "월 주택담보대출 보험료",
+    "extra": "매달 추가 상환액",
+    "saved": "절약한 이자",
+    "loan.monthsSaved": "단축 개월 수"
   }
 }

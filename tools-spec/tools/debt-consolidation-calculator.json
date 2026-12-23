@@ -45,5 +45,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to compare debt consolidation costs",
+      "paragraphs": [
+        "Consolidation compares remaining interest on current debts with interest plus the new fee. A financed fee increases the new principal; paying it upfront reduces borrowing. Compare total cost, payment and term, since a lower monthly payment can extend debt and increase interest."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Loan amount: 10,000; New loan fee (%): 3%; Add fee to new loan: 10,300; Pay fee upfront: 10,000 + 300; New loan rate (%): 6%; New loan term (months): 36."
+      ]
+    }
   ]
 }

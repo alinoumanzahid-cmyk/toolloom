@@ -26,5 +26,19 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "O orçamento é o menor entre renda mensal vezes percentual e renda menos dívidas. Subtraia serviços públicos, com mínimo zero. Compare com renda líquida e despesas."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Renda anual bruta: 60,000; Parte da renda para aluguel (%): 30%; Outras parcelas de dívidas por mês: 500; Serviços públicos mensais: 200; Aluguel mensal que você pode pagar = min(1,500; 5,000 − 500) − 200 = 1,300."
+      ]
+    }
   ]
 }

@@ -26,5 +26,19 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Capitale = prezzo meno anticipo. Deprezzamento = (capitale − residuo)/mesi; finanziamento = (capitale + residuo) × tasso annuo/2400. Aggiungi imposte e costi iniziali per il costo totale."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo concordato: 30,000; Versato subito: 3,000; Valore a fine leasing: 15,000; Tasso di interesse (TAEG, %): 6%; Durata (mesi): 36; Imposta sulla rata (%): 0%; Canone mensile del leasing ≈ 438.33; Costi anticipati aggiuntivi del leasing: 500; Costo totale del leasing ≈ 19,279.88."
+      ]
+    }
   ]
 }

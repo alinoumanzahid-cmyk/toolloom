@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El presupuesto mensual es el menor límite entre vivienda e ingresos menos otras deudas según el porcentaje total. Descuenta seguros y comunidad; el precio incluye impuestos proporcionales. Compara con tus gastos reales."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Ingresos anuales brutos: 72,000; Máximo de ingresos para vivienda (%): 30%; Máximo de ingresos para todas las deudas (%): 36%; Otros pagos mensuales de deudas: 500; Presupuesto mensual de vivienda = min(1,800; 2,160 − 500) = 1,660; Cuotas mensuales de comunidad: 100."
+      ]
+    }
   ]
 }

@@ -26,5 +26,19 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Bunga bulanan = saldo × persentase bunga tahunan/1200. Cicilan membayar bunga lalu pokok. Bila bunga tidak tertutup, utang tidak lunas. Asumsi bunga tetap dan tanpa transaksi baru."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Saldo kartu: 5,000; Bunga per tahun (%): 18%; Pembayaran bulanan: 200; 5,000 × 18%/12 = 75; 200 − 75 = 125; 5,000 − 125 = 4,875."
+      ]
+    }
   ]
 }

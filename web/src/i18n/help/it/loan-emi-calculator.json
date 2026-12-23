@@ -40,5 +40,19 @@
       "q": "Include commissioni, assicurazione o imposte?",
       "a": "No. Considera solo capitale e interessi."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Rata EMI M = P × i / (1 − (1 + i)^(-n)), con capitale P, tasso mensile i e n rate. Senza interessi M = P/n. Versamenti extra riducono durata e interessi; esporta il piano."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "P = 12,000; i = 6%/12; n = 36; M ≈ 365.06. Versamento extra ogni mese: 100; Rata mensile con extra ≈ 465.06."
+      ]
+    }
   ]
 }

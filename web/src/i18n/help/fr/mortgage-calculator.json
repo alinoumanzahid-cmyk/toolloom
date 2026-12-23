@@ -37,5 +37,19 @@
       "q": "Le résultat est-il une offre de prêt ?",
       "a": "Non. C'est une estimation pour préparer votre projet. Votre prêteur fixe le taux, les frais et l'assurance réels."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "La mensualité M = P × i / (1 − (1 + i)^(-n)), avec P prix moins apport, i taux mensuel et n mois. Ajoutez taxes, assurances et charges. Les remboursements supplémentaires réduisent les intérêts; l’assurance reste constante."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix du bien: 250,000; Apport personnel: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Taxe foncière: 200; Assurance habitation: 100; Assurance hypothécaire mensuelle: 50; Mensualité totale ≈ 1,549.10."
+      ]
+    }
   ]
 }

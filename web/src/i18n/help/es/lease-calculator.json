@@ -26,5 +26,19 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El coste capitalizado es precio menos entrada. Depreciación mensual = (coste − residual)/meses; financiación = (coste + residual) × TAE/2400. Añade impuestos y gastos iniciales para comparar el coste medio mensual."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio acordado: 30,000; Pago inicial: 3,000; Valor al final del leasing: 15,000; Interés anual (TAE, %): 6%; Plazo (meses): 36; Impuesto sobre la cuota (%): 0%; Cuota mensual del leasing ≈ 438.33; Comisiones iniciales adicionales del arrendamiento: 500; Coste total del leasing ≈ 19,279.88."
+      ]
+    }
   ]
 }
