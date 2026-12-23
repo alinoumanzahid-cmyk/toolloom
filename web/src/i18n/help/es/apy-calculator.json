@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Averigua el rendimiento anual efectivo de una tasa de interés.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Un 5% abonado cada mes es un APY del 5.12%.",
+    "Abonado cada día, ese 5% es un APY del 5.13%."
+  ],
+  "faq": [
+    {
+      "q": "¿En qué se diferencia el APY de la tasa?",
+      "a": "El APY incluye el interés que genera interés durante el año."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

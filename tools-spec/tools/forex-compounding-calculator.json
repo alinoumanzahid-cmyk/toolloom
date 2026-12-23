@@ -1,0 +1,49 @@
+{
+  "slug": "forex-compounding-calculator",
+  "name": "Forex Compounding Calculator",
+  "category": "calculators",
+  "title": "Forex Compounding Calculator - Balance Over Periods",
+  "description": "See how a trading balance compounds at a set return per period. Free and private.",
+  "summary": "See how a trading balance compounds at a set return per period.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "See how a trading balance compounds at a set return per period.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "1,000 at 5% a period becomes 1,795.86 after 12 periods.",
+    "After 24 periods it becomes 3,225.10."
+  ],
+  "faq": [
+    {
+      "q": "Can I expect the same return every period?",
+      "a": "No. Trading results vary and most retail forex traders lose money."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "daily-compound-interest-calculator",
+    "apy-calculator",
+    "compound-interest-calculator",
+    "savings-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

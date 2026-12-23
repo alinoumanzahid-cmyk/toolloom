@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Mira cómo crece el dinero cuando el interés se añade cada día.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "10,000 al 5% anual llegan a 10,512.67 tras 365 días.",
+    "Tras 30 días son 10,041.18."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto dura un año aquí?",
+      "a": "La tasa anual se divide entre 365 y se añade una vez por día."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

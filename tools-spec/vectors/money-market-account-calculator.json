@@ -1,0 +1,80 @@
+{
+  "tool": "money-market-account-calculator",
+  "cases": [
+    {
+      "name": "mma [10000, 200, 4, 5]",
+      "input": {
+        "fn": "mma",
+        "args": [
+          10000,
+          200,
+          4,
+          5
+        ]
+      },
+      "expected": {
+        "result": 25402.33
+      }
+    },
+    {
+      "name": "mma [10000, 0, 4, 5]",
+      "input": {
+        "fn": "mma",
+        "args": [
+          10000,
+          0,
+          4,
+          5
+        ]
+      },
+      "expected": {
+        "result": 12166.53
+      }
+    },
+    {
+      "name": "mma [0, 100, 0, 1]",
+      "input": {
+        "fn": "mma",
+        "args": [
+          0,
+          100,
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "result": 1200
+      }
+    },
+    {
+      "name": "mma [1000, 0, 10, 2]",
+      "input": {
+        "fn": "mma",
+        "args": [
+          1000,
+          0,
+          10,
+          2
+        ]
+      },
+      "expected": {
+        "result": 1210
+      }
+    },
+    {
+      "name": "mma [500, 0, 0, 3]",
+      "input": {
+        "fn": "mma",
+        "args": [
+          500,
+          0,
+          0,
+          3
+        ]
+      },
+      "expected": {
+        "result": 500
+      }
+    }
+  ]
+}

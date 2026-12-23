@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Perkirakan hasil investasi bulanan dengan jumlah tetap.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "5,000 per bulan dengan 12% selama 10 tahun bisa menjadi 1,161,695.38.",
+    "Selama 15 tahun bisa 2,522,880.00."
+  ],
+  "faq": [
+    {
+      "q": "Apakah hasilnya dijamin?",
+      "a": "Tidak. Pasar naik turun. Angka yang diisi hanya asumsi."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

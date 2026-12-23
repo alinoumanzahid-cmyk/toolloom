@@ -1,0 +1,80 @@
+{
+  "tool": "stock-average-calculator",
+  "cases": [
+    {
+      "name": "average [100, 50, 50, 40]",
+      "input": {
+        "fn": "average",
+        "args": [
+          100,
+          50,
+          50,
+          40
+        ]
+      },
+      "expected": {
+        "result": 46.67
+      }
+    },
+    {
+      "name": "average [100, 50, 50, 40, 150, 30]",
+      "input": {
+        "fn": "average",
+        "args": [
+          100,
+          50,
+          50,
+          40,
+          150,
+          30
+        ]
+      },
+      "expected": {
+        "result": 38.33
+      }
+    },
+    {
+      "name": "average [10, 20]",
+      "input": {
+        "fn": "average",
+        "args": [
+          10,
+          20
+        ]
+      },
+      "expected": {
+        "result": 20
+      }
+    },
+    {
+      "name": "average [1, 1, 1, 3]",
+      "input": {
+        "fn": "average",
+        "args": [
+          1,
+          1,
+          1,
+          3
+        ]
+      },
+      "expected": {
+        "result": 2
+      }
+    },
+    {
+      "name": "average [5, 0, 5, 10]",
+      "input": {
+        "fn": "average",
+        "args": [
+          5,
+          0,
+          5,
+          10
+        ]
+      },
+      "expected": {
+        "result": 5
+      }
+    }
+  ]
+}

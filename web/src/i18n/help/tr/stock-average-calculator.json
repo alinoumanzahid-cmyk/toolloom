@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Birkaç alımdan sonra ortalama hisse maliyetinizi bulun.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "50’den 100 ve 40’tan 50 hisse ortalama 46.67 eder.",
+    "30’dan 150 hisse eklemek ortalamayı 38.33’e indirir."
+  ],
+  "faq": [
+    {
+      "q": "Komisyonlar dahil mi?",
+      "a": "Ayrıca değil. Saymak isterseniz hisse fiyatına ekleyin."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

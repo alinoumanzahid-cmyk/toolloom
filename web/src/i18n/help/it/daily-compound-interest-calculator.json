@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Guarda i soldi crescere con interessi aggiunti ogni giorno.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "10,000 al 5% annuo diventano 10,512.67 dopo 365 giorni.",
+    "Dopo 30 giorni sono 10,041.18."
+  ],
+  "faq": [
+    {
+      "q": "Quanto dura un anno qui?",
+      "a": "Il tasso annuo è diviso per 365 e aggiunto una volta al giorno."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

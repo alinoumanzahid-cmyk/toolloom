@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Sieh, wie Geld bei täglicher Zinsgutschrift wächst.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "10,000 bei 5 % im Jahr werden nach 365 Tagen 10,512.67.",
+    "Nach 30 Tagen sind es 10,041.18."
+  ],
+  "faq": [
+    {
+      "q": "Wie lang ist hier ein Jahr?",
+      "a": "Der Jahreszins wird durch 365 geteilt und einmal pro Tag gutgeschrieben."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

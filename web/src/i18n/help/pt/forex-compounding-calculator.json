@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Veja um saldo de trading crescer com retorno fixo por período.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "1,000 a 5% por período viram 1,795.86 após 12 períodos.",
+    "Após 24 períodos são 3,225.10."
+  ],
+  "faq": [
+    {
+      "q": "Posso esperar o mesmo retorno sempre?",
+      "a": "Não. Os resultados variam e a maioria dos investidores de varejo perde no forex."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Finde deinen Durchschnittspreis je Aktie nach mehreren Käufen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "100 Aktien zu 50 und 50 zu 40 ergeben im Schnitt 46.67.",
+    "150 weitere zu 30 senken ihn auf 38.33."
+  ],
+  "faq": [
+    {
+      "q": "Sind Gebühren enthalten?",
+      "a": "Nicht einzeln. Rechne sie in den Preis je Aktie ein."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

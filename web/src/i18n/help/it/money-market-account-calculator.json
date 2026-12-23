@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Stima saldo e interessi di un conto del mercato monetario.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "10,000 più 200 al mese al 4% APY diventano 25,402.33 in 5 anni.",
+    "Senza versamenti, 10,000 diventano 12,166.53."
+  ],
+  "faq": [
+    {
+      "q": "Il tasso resta uguale?",
+      "a": "Può cambiare in qualsiasi momento. Il risultato lo considera fisso."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

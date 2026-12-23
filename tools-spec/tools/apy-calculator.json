@@ -1,0 +1,49 @@
+{
+  "slug": "apy-calculator",
+  "name": "APY Calculator",
+  "category": "calculators",
+  "title": "APY Calculator - Turn an Interest Rate Into Yearly Yield",
+  "description": "Find the annual percentage yield behind a stated interest rate. Free and private.",
+  "summary": "Find the annual percentage yield behind a stated interest rate.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Find the annual percentage yield behind a stated interest rate.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "A 5% rate added monthly is an APY of 5.12%.",
+    "Added daily, the same 5% rate is an APY of 5.13%."
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between APY and the interest rate?",
+      "a": "APY includes the effect of interest earning interest during the year."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "daily-compound-interest-calculator",
+    "money-market-account-calculator",
+    "compound-interest-calculator",
+    "savings-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "tool": "forex-compounding-calculator",
+  "cases": [
+    {
+      "name": "grow [1000, 5, 12]",
+      "input": {
+        "fn": "grow",
+        "args": [
+          1000,
+          5,
+          12
+        ]
+      },
+      "expected": {
+        "result": 1795.86
+      }
+    },
+    {
+      "name": "grow [1000, 5, 24]",
+      "input": {
+        "fn": "grow",
+        "args": [
+          1000,
+          5,
+          24
+        ]
+      },
+      "expected": {
+        "result": 3225.1
+      }
+    },
+    {
+      "name": "grow [1000, 0, 5]",
+      "input": {
+        "fn": "grow",
+        "args": [
+          1000,
+          0,
+          5
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    },
+    {
+      "name": "grow [100, 10, 2]",
+      "input": {
+        "fn": "grow",
+        "args": [
+          100,
+          10,
+          2
+        ]
+      },
+      "expected": {
+        "result": 121
+      }
+    },
+    {
+      "name": "grow [200, 50, 1]",
+      "input": {
+        "fn": "grow",
+        "args": [
+          200,
+          50,
+          1
+        ]
+      },
+      "expected": {
+        "result": 300
+      }
+    }
+  ]
+}

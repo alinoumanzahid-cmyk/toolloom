@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Estimez ce qu’un investissement mensuel fixe peut devenir.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "5,000 par mois à 12 % pendant 10 ans peuvent donner 1,161,695.38.",
+    "Sur 15 ans, 2,522,880.00."
+  ],
+  "faq": [
+    {
+      "q": "Le rendement est-il garanti ?",
+      "a": "Non. Les marchés varient et peuvent baisser. Le chiffre est une hypothèse."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

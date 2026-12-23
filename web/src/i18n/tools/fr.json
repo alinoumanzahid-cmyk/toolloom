@@ -821,6 +821,36 @@
       "name": "Calculateur d’investissement",
       "title": "Calculateur d’investissement - Gains et inflation",
       "summary": "Estimez la croissance d’un placement et sa valeur après inflation."
+    },
+    "daily-compound-interest-calculator": {
+      "name": "Calculateur d’intérêts composés quotidiens",
+      "title": "Intérêts composés quotidiens - Calcul par jour",
+      "summary": "Voyez l’argent grandir avec des intérêts ajoutés chaque jour."
+    },
+    "apy-calculator": {
+      "name": "Calculateur APY",
+      "title": "Calculateur APY - Rendement annuel d’un taux",
+      "summary": "Trouvez le rendement annuel effectif d’un taux d’intérêt."
+    },
+    "money-market-account-calculator": {
+      "name": "Calculateur de compte monétaire",
+      "title": "Compte monétaire - Calculateur de solde et intérêts",
+      "summary": "Estimez le solde et les intérêts d’un compte monétaire."
+    },
+    "sip-calculator": {
+      "name": "Calculateur SIP",
+      "title": "Calculateur SIP - Gains d’un placement mensuel",
+      "summary": "Estimez ce qu’un investissement mensuel fixe peut devenir."
+    },
+    "stock-average-calculator": {
+      "name": "Calculateur de prix moyen d’actions",
+      "title": "Prix moyen des actions - Calculateur d’achats",
+      "summary": "Trouvez votre prix moyen par action après plusieurs achats."
+    },
+    "forex-compounding-calculator": {
+      "name": "Calculateur de capitalisation forex",
+      "title": "Capitalisation forex - Solde période par période",
+      "summary": "Voyez un solde de trading croître à un rendement fixe."
     }
   }
 }

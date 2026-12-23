@@ -821,6 +821,36 @@
       "name": "Yatırım Hesaplayıcı",
       "title": "Yatırım Hesaplayıcı - Büyüme ve enflasyon sonrası değer",
       "summary": "Yatırımın büyümesini ve enflasyon sonrası değerini tahmin edin."
+    },
+    "daily-compound-interest-calculator": {
+      "name": "Günlük Bileşik Faiz Hesaplayıcı",
+      "title": "Günlük Bileşik Faiz Hesaplayıcı - Gün gün faiz",
+      "summary": "Faiz her gün eklendiğinde paranın büyümesini görün."
+    },
+    "apy-calculator": {
+      "name": "APY Hesaplayıcı",
+      "title": "APY Hesaplayıcı - Faiz oranının yıllık getirisi",
+      "summary": "Bir faiz oranının yıllık efektif getirisini bulun."
+    },
+    "money-market-account-calculator": {
+      "name": "Para Piyasası Hesabı Hesaplayıcı",
+      "title": "Para Piyasası Hesabı - Bakiye ve faiz hesaplayıcı",
+      "summary": "Para piyasası hesabının bakiyesini ve faizini tahmin edin."
+    },
+    "sip-calculator": {
+      "name": "SIP Hesaplayıcı",
+      "title": "SIP Hesaplayıcı - Aylık düzenli yatırımın getirisi",
+      "summary": "Sabit aylık yatırımın ne olabileceğini tahmin edin."
+    },
+    "stock-average-calculator": {
+      "name": "Hisse Ortalama Maliyet Hesaplayıcı",
+      "title": "Hisse Ortalama Hesaplayıcı - Hisse başı maliyet",
+      "summary": "Birkaç alımdan sonra ortalama hisse maliyetinizi bulun."
+    },
+    "forex-compounding-calculator": {
+      "name": "Forex Bileşik Getiri Hesaplayıcı",
+      "title": "Forex Bileşik Getiri Hesaplayıcı - Dönemlik bakiye",
+      "summary": "Sabit dönem getirisiyle işlem bakiyesinin büyümesini görün."
     }
   }
 }

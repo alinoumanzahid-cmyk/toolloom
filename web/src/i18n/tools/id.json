@@ -821,6 +821,36 @@
       "name": "Kalkulator Investasi",
       "title": "Kalkulator Investasi - Pertumbuhan dan Inflasi",
       "summary": "Perkirakan pertumbuhan investasi dan nilainya setelah inflasi."
+    },
+    "daily-compound-interest-calculator": {
+      "name": "Kalkulator Bunga Majemuk Harian",
+      "title": "Kalkulator Bunga Majemuk Harian - Bunga per Hari",
+      "summary": "Lihat uang tumbuh saat bunga ditambahkan setiap hari."
+    },
+    "apy-calculator": {
+      "name": "Kalkulator APY",
+      "title": "Kalkulator APY - Hasil Tahunan dari Suku Bunga",
+      "summary": "Temukan hasil tahunan efektif dari suatu suku bunga."
+    },
+    "money-market-account-calculator": {
+      "name": "Kalkulator Rekening Pasar Uang",
+      "title": "Kalkulator Rekening Pasar Uang - Saldo dan Bunga",
+      "summary": "Perkirakan saldo dan bunga rekening pasar uang."
+    },
+    "sip-calculator": {
+      "name": "Kalkulator SIP",
+      "title": "Kalkulator SIP - Hasil Investasi Bulanan Rutin",
+      "summary": "Perkirakan hasil investasi bulanan dengan jumlah tetap."
+    },
+    "stock-average-calculator": {
+      "name": "Kalkulator Rata-rata Saham",
+      "title": "Kalkulator Rata-rata Saham - Harga per Saham",
+      "summary": "Cari harga rata-rata saham dari beberapa pembelian."
+    },
+    "forex-compounding-calculator": {
+      "name": "Kalkulator Compounding Forex",
+      "title": "Kalkulator Compounding Forex - Saldo per Periode",
+      "summary": "Lihat saldo trading tumbuh dengan hasil tetap per periode."
     }
   }
 }

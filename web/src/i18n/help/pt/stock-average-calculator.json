@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Descubra seu preço médio por ação após várias compras.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Comprar 100 a 50 e 50 a 40 dá média de 46.67.",
+    "Somar 150 a 30 baixa a média para 38.33."
+  ],
+  "faq": [
+    {
+      "q": "Inclui taxas de corretora?",
+      "a": "Não separadamente. Some-as ao preço por ação se quiser contá-las."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Cari harga rata-rata saham dari beberapa pembelian.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "100 saham di 50 dan 50 di 40 memberi rata-rata 46.67.",
+    "Menambah 150 di 30 menurunkan rata-rata ke 38.33."
+  ],
+  "faq": [
+    {
+      "q": "Apakah biaya broker termasuk?",
+      "a": "Tidak terpisah. Tambahkan ke harga per saham bila ingin dihitung."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

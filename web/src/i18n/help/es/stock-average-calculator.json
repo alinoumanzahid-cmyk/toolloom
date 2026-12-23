@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Calcula tu precio medio por acción tras varias compras.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Comprar 100 a 50 y 50 a 40 da una media de 46.67.",
+    "Añadir 150 a 30 baja la media a 38.33."
+  ],
+  "faq": [
+    {
+      "q": "¿Incluye comisiones?",
+      "a": "No por separado. Súmalas al precio por acción si quieres contarlas."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

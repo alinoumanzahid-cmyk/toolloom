@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Faiz her gün eklendiğinde paranın büyümesini görün.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "10,000, yıllık %5 ile 365 günde 10,512.67 olur.",
+    "30 gün sonra 10,041.18 eder."
+  ],
+  "faq": [
+    {
+      "q": "Burada bir yıl kaç gün?",
+      "a": "Yıllık oran 365’e bölünür ve her gün bir kez eklenir."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

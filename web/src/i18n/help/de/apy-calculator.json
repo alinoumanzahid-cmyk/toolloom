@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Finde den effektiven Jahresertrag hinter einem Zinssatz.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "5 % monatlich gutgeschrieben ergeben 5.12 % APY.",
+    "Täglich gutgeschrieben sind es 5.13 %."
+  ],
+  "faq": [
+    {
+      "q": "Was unterscheidet APY und Zinssatz?",
+      "a": "APY enthält den Zinseszins innerhalb des Jahres."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

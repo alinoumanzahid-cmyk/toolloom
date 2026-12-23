@@ -821,6 +821,36 @@
       "name": "Investment Calculator",
       "title": "Investment Calculator - Growth and Value After Inflation",
       "summary": "Estimate investment growth and what it is worth after inflation."
+    },
+    "daily-compound-interest-calculator": {
+      "name": "Daily Compound Interest Calculator",
+      "title": "Daily Compound Interest Calculator - Interest by Day",
+      "summary": "See how money grows when interest is added every day."
+    },
+    "apy-calculator": {
+      "name": "APY Calculator",
+      "title": "APY Calculator - Turn an Interest Rate Into Yearly Yield",
+      "summary": "Find the annual percentage yield behind a stated interest rate."
+    },
+    "money-market-account-calculator": {
+      "name": "Money Market Account Calculator",
+      "title": "Money Market Account Calculator - Balance and Interest",
+      "summary": "Estimate the balance and interest of a money market account."
+    },
+    "sip-calculator": {
+      "name": "SIP Calculator",
+      "title": "SIP Calculator - Returns From Monthly Investing",
+      "summary": "Estimate what a fixed monthly investment could grow to."
+    },
+    "stock-average-calculator": {
+      "name": "Stock Average Calculator",
+      "title": "Stock Average Calculator - Average Price Per Share",
+      "summary": "Find your average share price across several purchases."
+    },
+    "forex-compounding-calculator": {
+      "name": "Forex Compounding Calculator",
+      "title": "Forex Compounding Calculator - Balance Over Periods",
+      "summary": "See how a trading balance compounds at a set return per period."
     }
   }
 }

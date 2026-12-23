@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Schätze, was eine feste monatliche Anlage werden kann.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "5,000 im Monat bei 12 % über 10 Jahre können 1,161,695.38 werden.",
+    "Über 15 Jahre 2,522,880.00."
+  ],
+  "faq": [
+    {
+      "q": "Ist die Rendite garantiert?",
+      "a": "Nein. Märkte schwanken und können fallen. Die Zahl ist eine Annahme."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

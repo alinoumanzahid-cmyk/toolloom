@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Mira cómo se compone un saldo de trading con una rentabilidad fija.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "1,000 al 5% por periodo son 1,795.86 tras 12 periodos.",
+    "Tras 24 periodos son 3,225.10."
+  ],
+  "faq": [
+    {
+      "q": "¿Puedo esperar la misma rentabilidad siempre?",
+      "a": "No. Los resultados varían y la mayoría de minoristas pierde dinero en forex."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Trouvez le rendement annuel effectif d’un taux d’intérêt.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "5 % versés chaque mois font un APY de 5.12 %.",
+    "Versés chaque jour, ces 5 % font 5.13 %."
+  ],
+  "faq": [
+    {
+      "q": "Quelle différence entre APY et taux ?",
+      "a": "L’APY tient compte des intérêts sur les intérêts dans l’année."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

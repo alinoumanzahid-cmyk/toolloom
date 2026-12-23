@@ -821,6 +821,36 @@
       "name": "Calcolatore di investimenti",
       "title": "Calcolatore di investimenti - Crescita e inflazione",
       "summary": "Stima la crescita di un investimento e il valore dopo l’inflazione."
+    },
+    "daily-compound-interest-calculator": {
+      "name": "Calcolatore interesse composto giornaliero",
+      "title": "Interesse composto giornaliero - Calcolo per giorni",
+      "summary": "Guarda i soldi crescere con interessi aggiunti ogni giorno."
+    },
+    "apy-calculator": {
+      "name": "Calcolatore APY",
+      "title": "Calcolatore APY - Rendimento annuo di un tasso",
+      "summary": "Trova il rendimento annuo effettivo di un tasso di interesse."
+    },
+    "money-market-account-calculator": {
+      "name": "Calcolatore conto monetario",
+      "title": "Conto monetario - Calcolatore di saldo e interessi",
+      "summary": "Stima saldo e interessi di un conto del mercato monetario."
+    },
+    "sip-calculator": {
+      "name": "Calcolatore SIP",
+      "title": "Calcolatore SIP - Rendimento del piano mensile",
+      "summary": "Stima quanto può valere un investimento mensile fisso."
+    },
+    "stock-average-calculator": {
+      "name": "Calcolatore prezzo medio azioni",
+      "title": "Prezzo medio azioni - Calcolatore di più acquisti",
+      "summary": "Trova il prezzo medio per azione dopo vari acquisti."
+    },
+    "forex-compounding-calculator": {
+      "name": "Calcolatore interesse composto forex",
+      "title": "Interesse composto forex - Saldo per periodo",
+      "summary": "Guarda un saldo di trading crescere con rendimento fisso."
     }
   }
 }

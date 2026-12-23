@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Trova il rendimento annuo effettivo di un tasso di interesse.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Il 5% accreditato ogni mese è un APY del 5.12%.",
+    "Accreditato ogni giorno è del 5.13%."
+  ],
+  "faq": [
+    {
+      "q": "Che differenza c’è tra APY e tasso?",
+      "a": "L’APY include gli interessi sugli interessi durante l’anno."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

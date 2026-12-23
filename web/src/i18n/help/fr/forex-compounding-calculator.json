@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Voyez un solde de trading croître à un rendement fixe.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "1,000 à 5 % par période donnent 1,795.86 après 12 périodes.",
+    "Après 24 périodes, 3,225.10."
+  ],
+  "faq": [
+    {
+      "q": "Le rendement sera-t-il toujours le même ?",
+      "a": "Non. Les résultats varient et la plupart des particuliers perdent au forex."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

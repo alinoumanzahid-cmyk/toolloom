@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-15 - M0 Foundation
+- 2026-12-23: Six more calculators (daily compound interest, APY, money market account, SIP, stock average, forex compounding), translated into 14 languages.
 - 2026-12-23: Six savings and investment calculators (savings, savings goals, savings withdrawal, how long to save, future value, investment), translated into 14 languages.
 - 2026-12-23: Region menu on 10 calculators (VAT, GST, sales tax, salary, mortgage, house affordability, rent, auto loan, fuel cost, BMI). Picked from the visitor's country, changeable, remembered. Sets currency, units, example figures and standard VAT rates.
 - Created repo structure, docs, ADRs 0001-0003.

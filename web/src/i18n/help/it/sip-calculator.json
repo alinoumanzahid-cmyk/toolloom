@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Stima quanto può valere un investimento mensile fisso.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "5,000 al mese al 12% per 10 anni possono diventare 1,161,695.38.",
+    "In 15 anni 2,522,880.00."
+  ],
+  "faq": [
+    {
+      "q": "Il rendimento è garantito?",
+      "a": "No. I mercati variano e possono scendere. Il dato è un’ipotesi."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "tool": "daily-compound-interest-calculator",
+  "cases": [
+    {
+      "name": "daily [10000, 5, 365]",
+      "input": {
+        "fn": "daily",
+        "args": [
+          10000,
+          5,
+          365
+        ]
+      },
+      "expected": {
+        "result": 10512.67
+      }
+    },
+    {
+      "name": "daily [10000, 5, 30]",
+      "input": {
+        "fn": "daily",
+        "args": [
+          10000,
+          5,
+          30
+        ]
+      },
+      "expected": {
+        "result": 10041.18
+      }
+    },
+    {
+      "name": "daily [1000, 0, 100]",
+      "input": {
+        "fn": "daily",
+        "args": [
+          1000,
+          0,
+          100
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    },
+    {
+      "name": "daily [0, 5, 10]",
+      "input": {
+        "fn": "daily",
+        "args": [
+          0,
+          5,
+          10
+        ]
+      },
+      "expected": {
+        "result": 0
+      }
+    },
+    {
+      "name": "daily [36500, 1, 1]",
+      "input": {
+        "fn": "daily",
+        "args": [
+          36500,
+          1,
+          1
+        ]
+      },
+      "expected": {
+        "result": 36501
+      }
+    }
+  ]
+}

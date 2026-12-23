@@ -1,0 +1,30 @@
+import { round2 } from './money';
+
+export const dailyCompound = (start: number, ratePct: number, days: number): number => round2(start * (1 + ratePct / 100 / 365) ** days);
+
+/** Annual percentage yield, in %, of a yearly rate added `perYear` times a year. */
+export const apy = (ratePct: number, perYear: number): number => ((1 + ratePct / 100 / perYear) ** perYear - 1) * 100;
+
+/** Money market balance when the bank quotes an APY; deposits are made at the end of each month. */
+export function mmaBalance(start: number, monthly: number, apyPct: number, years: number): number {
+  const n = Math.round(years * 12), i = (1 + apyPct / 100) ** (1 / 12) - 1;
+  const grow = (1 + i) ** n;
+  return round2(start * grow + (i === 0 ? monthly * n : (monthly * (grow - 1)) / i));
+}
+
+/** Systematic investment plan: the same amount at the start of each month. */
+export function sipValue(monthly: number, ratePct: number, years: number): number {
+  const n = Math.round(years * 12), i = ratePct / 100 / 12;
+  return round2(i === 0 ? monthly * n : ((monthly * ((1 + i) ** n - 1)) / i) * (1 + i));
+}
+
+export function stockAverage(lots: { shares: number; price: number }[]): { shares: number; cost: number; average: number } | null {
+  const shares = lots.reduce((t, l) => t + l.shares, 0);
+  if (shares <= 0) return null;
+  const cost = lots.reduce((t, l) => t + l.shares * l.price, 0);
+  return { shares: Math.round(shares * 1e6) / 1e6, cost: round2(cost), average: round2(cost / shares) };
+}
+
+/** Balance after each period when the whole balance earns the same return every period. */
+export const compounding = (start: number, gainPct: number, periods: number): number[] =>
+  Array.from({ length: periods }, (_, k) => round2(start * (1 + gainPct / 100) ** (k + 1)));

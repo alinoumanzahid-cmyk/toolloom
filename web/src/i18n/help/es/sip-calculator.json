@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Estima cuánto puede llegar a valer una inversión mensual fija.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "5,000 al mes al 12% durante 10 años podrían ser 1,161,695.38.",
+    "En 15 años podrían ser 2,522,880.00."
+  ],
+  "faq": [
+    {
+      "q": "¿Está garantizada la rentabilidad?",
+      "a": "No. El mercado varía y puede dar pérdidas. La cifra es una suposición."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

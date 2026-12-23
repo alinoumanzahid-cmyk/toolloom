@@ -1,0 +1,49 @@
+{
+  "slug": "stock-average-calculator",
+  "name": "Stock Average Calculator",
+  "category": "calculators",
+  "title": "Stock Average Calculator - Average Price Per Share",
+  "description": "Find your average share price across several purchases. Free and private.",
+  "summary": "Find your average share price across several purchases.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Find your average share price across several purchases.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "Buying 100 shares at 50 and 50 at 40 gives an average of 46.67.",
+    "Adding 150 shares at 30 lowers the average to 38.33."
+  ],
+  "faq": [
+    {
+      "q": "Are broker fees included?",
+      "a": "Not separately. Add them into the price per share if you want them counted."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "daily-compound-interest-calculator",
+    "apy-calculator",
+    "compound-interest-calculator",
+    "savings-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

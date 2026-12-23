@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Sieh, wie ein Handelskonto bei fester Rendite wächst.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "1,000 bei 5 % je Zeitraum sind nach 12 Zeiträumen 1,795.86.",
+    "Nach 24 Zeiträumen 3,225.10."
+  ],
+  "faq": [
+    {
+      "q": "Ist jede Periode gleich?",
+      "a": "Nein. Ergebnisse schwanken und die meisten Privatanleger verlieren beim Forex."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

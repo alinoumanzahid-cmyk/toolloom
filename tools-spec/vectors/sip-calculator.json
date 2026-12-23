@@ -1,0 +1,75 @@
+{
+  "tool": "sip-calculator",
+  "cases": [
+    {
+      "name": "sip [5000, 12, 10]",
+      "input": {
+        "fn": "sip",
+        "args": [
+          5000,
+          12,
+          10
+        ]
+      },
+      "expected": {
+        "result": 1161695.38
+      }
+    },
+    {
+      "name": "sip [5000, 12, 15]",
+      "input": {
+        "fn": "sip",
+        "args": [
+          5000,
+          12,
+          15
+        ]
+      },
+      "expected": {
+        "result": 2522880
+      }
+    },
+    {
+      "name": "sip [100, 0, 1]",
+      "input": {
+        "fn": "sip",
+        "args": [
+          100,
+          0,
+          1
+        ]
+      },
+      "expected": {
+        "result": 1200
+      }
+    },
+    {
+      "name": "sip [0, 12, 5]",
+      "input": {
+        "fn": "sip",
+        "args": [
+          0,
+          12,
+          5
+        ]
+      },
+      "expected": {
+        "result": 0
+      }
+    },
+    {
+      "name": "sip [100, 12, 1]",
+      "input": {
+        "fn": "sip",
+        "args": [
+          100,
+          12,
+          1
+        ]
+      },
+      "expected": {
+        "result": 1280.93
+      }
+    }
+  ]
+}

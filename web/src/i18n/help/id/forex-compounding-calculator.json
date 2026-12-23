@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Lihat saldo trading tumbuh dengan hasil tetap per periode.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "1,000 dengan 5% per periode menjadi 1,795.86 setelah 12 periode.",
+    "Setelah 24 periode menjadi 3,225.10."
+  ],
+  "faq": [
+    {
+      "q": "Apakah hasilnya selalu sama?",
+      "a": "Tidak. Hasil berbeda-beda dan kebanyakan trader ritel forex merugi."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

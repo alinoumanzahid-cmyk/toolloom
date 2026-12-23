@@ -1,0 +1,70 @@
+{
+  "tool": "apy-calculator",
+  "cases": [
+    {
+      "name": "apy [5, 12]",
+      "input": {
+        "fn": "apy",
+        "args": [
+          5,
+          12
+        ]
+      },
+      "expected": {
+        "result": 5.12
+      }
+    },
+    {
+      "name": "apy [5, 365]",
+      "input": {
+        "fn": "apy",
+        "args": [
+          5,
+          365
+        ]
+      },
+      "expected": {
+        "result": 5.13
+      }
+    },
+    {
+      "name": "apy [5, 1]",
+      "input": {
+        "fn": "apy",
+        "args": [
+          5,
+          1
+        ]
+      },
+      "expected": {
+        "result": 5
+      }
+    },
+    {
+      "name": "apy [0, 12]",
+      "input": {
+        "fn": "apy",
+        "args": [
+          0,
+          12
+        ]
+      },
+      "expected": {
+        "result": 0
+      }
+    },
+    {
+      "name": "apy [10, 2]",
+      "input": {
+        "fn": "apy",
+        "args": [
+          10,
+          2
+        ]
+      },
+      "expected": {
+        "result": 10.25
+      }
+    }
+  ]
+}

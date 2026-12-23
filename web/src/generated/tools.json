@@ -386,6 +386,55 @@
     ]
   },
   {
+    "slug": "apy-calculator",
+    "name": "APY Calculator",
+    "category": "calculators",
+    "title": "APY Calculator - Turn an Interest Rate Into Yearly Yield",
+    "description": "Find the annual percentage yield behind a stated interest rate. Free and private.",
+    "summary": "Find the annual percentage yield behind a stated interest rate.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Find the annual percentage yield behind a stated interest rate.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "A 5% rate added monthly is an APY of 5.12%.",
+      "Added daily, the same 5% rate is an APY of 5.13%."
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between APY and the interest rate?",
+        "a": "APY includes the effect of interest earning interest during the year."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "daily-compound-interest-calculator",
+      "money-market-account-calculator",
+      "compound-interest-calculator",
+      "savings-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "auto-loan-calculator",
     "name": "Auto Loan Calculator",
     "category": "calculators",
@@ -1775,6 +1824,55 @@
     ]
   },
   {
+    "slug": "daily-compound-interest-calculator",
+    "name": "Daily Compound Interest Calculator",
+    "category": "calculators",
+    "title": "Daily Compound Interest Calculator - Interest by Day",
+    "description": "See how money grows when interest is added every day. Free and private.",
+    "summary": "See how money grows when interest is added every day.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "See how money grows when interest is added every day.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "10,000 at 5% a year grows to 10,512.67 after 365 days.",
+      "After 30 days the same money is 10,041.18."
+    ],
+    "faq": [
+      {
+        "q": "How long is a year here?",
+        "a": "The yearly rate is divided by 365 and added once for each day."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "apy-calculator",
+      "money-market-account-calculator",
+      "compound-interest-calculator",
+      "savings-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "date-difference-calculator",
     "name": "Date Difference Calculator",
     "category": "dates",
@@ -2547,6 +2645,55 @@
     ],
     "platforms": [
       "web"
+    ]
+  },
+  {
+    "slug": "forex-compounding-calculator",
+    "name": "Forex Compounding Calculator",
+    "category": "calculators",
+    "title": "Forex Compounding Calculator - Balance Over Periods",
+    "description": "See how a trading balance compounds at a set return per period. Free and private.",
+    "summary": "See how a trading balance compounds at a set return per period.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "See how a trading balance compounds at a set return per period.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "1,000 at 5% a period becomes 1,795.86 after 12 periods.",
+      "After 24 periods it becomes 3,225.10."
+    ],
+    "faq": [
+      {
+        "q": "Can I expect the same return every period?",
+        "a": "No. Trading results vary and most retail forex traders lose money."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "daily-compound-interest-calculator",
+      "apy-calculator",
+      "compound-interest-calculator",
+      "savings-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
     ]
   },
   {
@@ -4535,6 +4682,55 @@
     ],
     "platforms": [
       "web"
+    ]
+  },
+  {
+    "slug": "money-market-account-calculator",
+    "name": "Money Market Account Calculator",
+    "category": "calculators",
+    "title": "Money Market Account Calculator - Balance and Interest",
+    "description": "Estimate the balance and interest of a money market account. Free and private.",
+    "summary": "Estimate the balance and interest of a money market account.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Estimate the balance and interest of a money market account.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "10,000 plus 200 a month at 4% APY becomes 25,402.33 in 5 years.",
+      "Without deposits, 10,000 becomes 12,166.53 in the same time."
+    ],
+    "faq": [
+      {
+        "q": "Does the rate stay the same?",
+        "a": "Money market rates can change at any time. The result assumes it stays fixed."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "daily-compound-interest-calculator",
+      "apy-calculator",
+      "compound-interest-calculator",
+      "savings-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
     ]
   },
   {
@@ -7636,6 +7832,55 @@
     ]
   },
   {
+    "slug": "sip-calculator",
+    "name": "SIP Calculator",
+    "category": "calculators",
+    "title": "SIP Calculator - Returns From Monthly Investing",
+    "description": "Estimate what a fixed monthly investment could grow to. Free and private.",
+    "summary": "Estimate what a fixed monthly investment could grow to.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Estimate what a fixed monthly investment could grow to.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "5,000 a month at 12% for 10 years could become 1,161,695.38.",
+      "Over 15 years it could become 2,522,880.00."
+    ],
+    "faq": [
+      {
+        "q": "Is the return guaranteed?",
+        "a": "No. Market returns vary and can be negative. The figure you enter is an assumption."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "daily-compound-interest-calculator",
+      "apy-calculator",
+      "compound-interest-calculator",
+      "savings-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "slug": "slug-generator",
     "name": "Slug Generator",
     "category": "text",
@@ -7683,6 +7928,55 @@
       "case-converter",
       "url-encoder-decoder",
       "text-formatter"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ]
+  },
+  {
+    "slug": "stock-average-calculator",
+    "name": "Stock Average Calculator",
+    "category": "calculators",
+    "title": "Stock Average Calculator - Average Price Per Share",
+    "description": "Find your average share price across several purchases. Free and private.",
+    "summary": "Find your average share price across several purchases.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Find your average share price across several purchases.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "Buying 100 shares at 50 and 50 at 40 gives an average of 46.67.",
+      "Adding 150 shares at 30 lowers the average to 38.33."
+    ],
+    "faq": [
+      {
+        "q": "Are broker fees included?",
+        "a": "Not separately. Add them into the price per share if you want them counted."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "daily-compound-interest-calculator",
+      "apy-calculator",
+      "compound-interest-calculator",
+      "savings-calculator"
     ],
     "platforms": [
       "web",

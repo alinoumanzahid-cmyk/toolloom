@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Lihat uang tumbuh saat bunga ditambahkan setiap hari.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "10,000 dengan 5% per tahun menjadi 10,512.67 setelah 365 hari.",
+    "Setelah 30 hari menjadi 10,041.18."
+  ],
+  "faq": [
+    {
+      "q": "Berapa lama setahun di sini?",
+      "a": "Bunga tahunan dibagi 365 dan ditambahkan sekali per hari."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

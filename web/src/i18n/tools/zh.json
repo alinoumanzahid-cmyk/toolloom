@@ -821,6 +821,36 @@
       "name": "投资计算器",
       "title": "投资计算器 - 收益增长与通胀后价值",
       "summary": "估算投资增长以及扣除通胀后的价值。"
+    },
+    "daily-compound-interest-calculator": {
+      "name": "每日复利计算器",
+      "title": "每日复利计算器 - 按天计算利息收益",
+      "summary": "查看利息每天计入时资金如何增长。"
+    },
+    "apy-calculator": {
+      "name": "APY计算器",
+      "title": "APY计算器 - 由利率计算实际年化收益率",
+      "summary": "查出标称利率背后的实际年化收益率。"
+    },
+    "money-market-account-calculator": {
+      "name": "货币市场账户计算器",
+      "title": "货币市场账户计算器 - 估算余额与利息",
+      "summary": "估算货币市场账户的余额和利息。"
+    },
+    "sip-calculator": {
+      "name": "SIP定投计算器",
+      "title": "SIP定投计算器 - 每月定期投资的收益",
+      "summary": "估算每月固定投资可能增长到多少。"
+    },
+    "stock-average-calculator": {
+      "name": "股票均价计算器",
+      "title": "股票均价计算器 - 多次买入的平均成本",
+      "summary": "算出多次买入后的每股平均成本。"
+    },
+    "forex-compounding-calculator": {
+      "name": "外汇复利计算器",
+      "title": "外汇复利计算器 - 按期查看账户余额",
+      "summary": "查看交易余额按固定收益率复利增长。"
     }
   }
 }

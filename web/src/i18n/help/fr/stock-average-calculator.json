@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Trouvez votre prix moyen par action après plusieurs achats.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "100 actions à 50 et 50 à 40 donnent une moyenne de 46.67.",
+    "Ajouter 150 à 30 abaisse la moyenne à 38.33."
+  ],
+  "faq": [
+    {
+      "q": "Les frais sont-ils inclus ?",
+      "a": "Pas séparément. Ajoutez-les au prix par action pour les compter."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

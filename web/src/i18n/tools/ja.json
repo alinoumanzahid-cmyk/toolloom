@@ -821,6 +821,36 @@
       "name": "投資計算機",
       "title": "投資シミュレーション計算機 - 成長とインフレ後の価値",
       "summary": "投資の増え方とインフレ後の価値を見積もります。"
+    },
+    "daily-compound-interest-calculator": {
+      "name": "日次複利計算機",
+      "title": "日次複利シミュレーション計算機 - 毎日の利息",
+      "summary": "毎日利息が付くとお金がどう増えるかを確認します。"
+    },
+    "apy-calculator": {
+      "name": "APY計算機",
+      "title": "APY計算機 - 金利から実質年利回りを計算",
+      "summary": "表示金利の実質的な年利回りを調べます。"
+    },
+    "money-market-account-calculator": {
+      "name": "MMA（マネーマーケット口座）計算機",
+      "title": "MMA計算機 - マネーマーケット口座の残高と利息",
+      "summary": "マネーマーケット口座の残高と利息を見積もります。"
+    },
+    "sip-calculator": {
+      "name": "SIP（積立投資）計算機",
+      "title": "SIP積立投資シミュレーション計算機 - 運用成果",
+      "summary": "毎月一定額の投資がいくらになるかを見積もります。"
+    },
+    "stock-average-calculator": {
+      "name": "株式平均取得単価計算機",
+      "title": "株の平均取得単価計算機 - 複数回の購入に対応",
+      "summary": "複数回購入した株の平均取得単価を調べます。"
+    },
+    "forex-compounding-calculator": {
+      "name": "FX複利計算機",
+      "title": "FX複利シミュレーション計算機 - 期間ごとの残高",
+      "summary": "一定の利回りで取引残高が増える様子を確認します。"
     }
   }
 }

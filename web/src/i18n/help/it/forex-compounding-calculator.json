@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Guarda un saldo di trading crescere con rendimento fisso.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "1,000 al 5% per periodo diventano 1,795.86 dopo 12 periodi.",
+    "Dopo 24 periodi 3,225.10."
+  ],
+  "faq": [
+    {
+      "q": "Il rendimento sarà sempre uguale?",
+      "a": "No. I risultati variano e la maggior parte dei privati perde nel forex."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

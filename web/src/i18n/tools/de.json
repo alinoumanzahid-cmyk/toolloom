@@ -821,6 +821,36 @@
       "name": "Anlagerechner",
       "title": "Anlagerechner - Wachstum und Wert nach Inflation",
       "summary": "Schätze das Wachstum einer Anlage und ihren Wert nach Inflation."
+    },
+    "daily-compound-interest-calculator": {
+      "name": "Tageszinseszins-Rechner",
+      "title": "Tageszinseszins - Zinsen Tag für Tag berechnen",
+      "summary": "Sieh, wie Geld bei täglicher Zinsgutschrift wächst."
+    },
+    "apy-calculator": {
+      "name": "APY-Rechner",
+      "title": "APY-Rechner - Effektiver Jahreszins eines Zinssatzes",
+      "summary": "Finde den effektiven Jahresertrag hinter einem Zinssatz."
+    },
+    "money-market-account-calculator": {
+      "name": "Geldmarktkonto-Rechner",
+      "title": "Geldmarktkonto-Rechner - Guthaben und Zinsen",
+      "summary": "Schätze Guthaben und Zinsen eines Geldmarktkontos."
+    },
+    "sip-calculator": {
+      "name": "SIP-Rechner",
+      "title": "SIP-Rechner - Ertrag aus monatlichem Sparplan",
+      "summary": "Schätze, was eine feste monatliche Anlage werden kann."
+    },
+    "stock-average-calculator": {
+      "name": "Aktien-Durchschnittsrechner",
+      "title": "Aktien-Durchschnittspreis berechnen - Mehrere Käufe",
+      "summary": "Finde deinen Durchschnittspreis je Aktie nach mehreren Käufen."
+    },
+    "forex-compounding-calculator": {
+      "name": "Forex-Zinseszins-Rechner",
+      "title": "Forex-Zinseszins-Rechner - Stand je Zeitraum",
+      "summary": "Sieh, wie ein Handelskonto bei fester Rendite wächst."
     }
   }
 }

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Perkirakan saldo dan bunga rekening pasar uang.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "10,000 plus 200 per bulan dengan 4% APY menjadi 25,402.33 dalam 5 tahun.",
+    "Tanpa setoran, 10,000 menjadi 12,166.53."
+  ],
+  "faq": [
+    {
+      "q": "Apakah suku bunganya tetap?",
+      "a": "Bisa berubah kapan saja. Hasil ini menganggapnya tetap."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

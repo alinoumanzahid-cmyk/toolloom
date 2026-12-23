@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Estime quanto um investimento mensal fixo pode render.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "5,000 por mês a 12% por 10 anos podem virar 1,161,695.38.",
+    "Em 15 anos podem virar 2,522,880.00."
+  ],
+  "faq": [
+    {
+      "q": "O retorno é garantido?",
+      "a": "Não. O mercado varia e pode dar prejuízo. O número é uma suposição."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

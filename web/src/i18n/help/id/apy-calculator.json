@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Temukan hasil tahunan efektif dari suatu suku bunga.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Bunga 5% per bulan setara APY 5.12%.",
+    "Jika harian, APY menjadi 5.13%."
+  ],
+  "faq": [
+    {
+      "q": "Apa beda APY dan suku bunga?",
+      "a": "APY memperhitungkan bunga berbunga dalam setahun."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

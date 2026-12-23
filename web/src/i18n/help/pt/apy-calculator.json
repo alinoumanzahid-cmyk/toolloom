@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Descubra o rendimento anual efetivo de uma taxa de juros.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "5% creditados por mês dão um APY de 5.12%.",
+    "Creditados por dia, os mesmos 5% dão 5.13%."
+  ],
+  "faq": [
+    {
+      "q": "Qual a diferença entre APY e a taxa?",
+      "a": "O APY inclui os juros sobre juros ao longo do ano."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

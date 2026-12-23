@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Trova il prezzo medio per azione dopo vari acquisti.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "100 azioni a 50 e 50 a 40 danno una media di 46.67.",
+    "Aggiungendo 150 a 30 la media scende a 38.33."
+  ],
+  "faq": [
+    {
+      "q": "Le commissioni sono incluse?",
+      "a": "Non a parte. Aggiungile al prezzo per azione per contarle."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

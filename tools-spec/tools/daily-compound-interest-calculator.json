@@ -1,0 +1,49 @@
+{
+  "slug": "daily-compound-interest-calculator",
+  "name": "Daily Compound Interest Calculator",
+  "category": "calculators",
+  "title": "Daily Compound Interest Calculator - Interest by Day",
+  "description": "See how money grows when interest is added every day. Free and private.",
+  "summary": "See how money grows when interest is added every day.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "See how money grows when interest is added every day.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "10,000 at 5% a year grows to 10,512.67 after 365 days.",
+    "After 30 days the same money is 10,041.18."
+  ],
+  "faq": [
+    {
+      "q": "How long is a year here?",
+      "a": "The yearly rate is divided by 365 and added once for each day."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "apy-calculator",
+    "money-market-account-calculator",
+    "compound-interest-calculator",
+    "savings-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

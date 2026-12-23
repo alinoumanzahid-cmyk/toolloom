@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Sabit aylık yatırımın ne olabileceğini tahmin edin.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "Ayda 5,000, %12 ile 10 yılda 1,161,695.38 olabilir.",
+    "15 yılda 2,522,880.00 olabilir."
+  ],
+  "faq": [
+    {
+      "q": "Getiri garantili mi?",
+      "a": "Hayır. Piyasalar değişir ve düşebilir. Girdiğiniz oran varsayımdır."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}
