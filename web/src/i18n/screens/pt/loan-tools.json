@@ -41,6 +41,19 @@
     "col.payment": "Parcela",
     "col.interest": "Juros",
     "col.principal": "Amortização",
-    "col.balance": "Saldo"
+    "col.balance": "Saldo",
+    "forex.currency": "Moeda",
+    "deposit.months": "Meses adicionais",
+    "apr.cost": "Custo total do empréstimo",
+    "loan.invalidFee": "As tarifas descontadas do empréstimo devem ser menores que o valor emprestado.",
+    "loan.invalidLump": "Escolha um mês de pagamento extra no prazo do empréstimo.",
+    "loan.taxBasis": "Base do imposto sobre vendas",
+    "loan.afterTrade": "Após troca",
+    "loan.beforeTrade": "Antes da troca",
+    "loan.lump": "Pagamento extraordinário de principal",
+    "loan.lumpMonth": "Mês do pagamento único",
+    "loan.actualPayment": "Parcela mensal com adicional",
+    "loan.monthsSaved": "Meses economizados",
+    "loan.currencyDefault": "Outra"
   }
 }

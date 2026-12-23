@@ -41,6 +41,19 @@
     "col.payment": "قسط",
     "col.interest": "سود",
     "col.principal": "اصل رقم",
-    "col.balance": "بقایا"
+    "col.balance": "بقایا",
+    "forex.currency": "کرنسی",
+    "deposit.months": "اضافی مہینے",
+    "apr.cost": "قرض لینے کی کل لاگت",
+    "loan.invalidFee": "قرض سے کاٹی گئی فیس قرض کی اصل رقم سے کم ہونی چاہیے۔",
+    "loan.invalidLump": "قرض کی مدت کے اندر یکمشت ادائیگی کا مہینہ منتخب کریں۔",
+    "loan.taxBasis": "سیلز ٹیکس کی بنیاد",
+    "loan.afterTrade": "ٹریڈ اِن کے بعد",
+    "loan.beforeTrade": "ٹریڈ اِن سے پہلے",
+    "loan.lump": "یکمشت اضافی اصل رقم کی ادائیگی",
+    "loan.lumpMonth": "یکمشت ادائیگی کا مہینہ",
+    "loan.actualPayment": "اضافی سمیت ماہانہ ادائیگی",
+    "loan.monthsSaved": "بچے ہوئے مہینے",
+    "loan.currencyDefault": "دیگر"
   }
 }

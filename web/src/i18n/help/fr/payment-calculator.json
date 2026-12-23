@@ -26,5 +26,25 @@
       "q": "Ces chiffres sont-ils exacts ?",
       "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Mensualité M = P × i / (1 − (1 + i)^(-n)), avec capital P, taux mensuel i et n échéances. À taux zéro, M = P/n. En mode paiement fixe, on calcule le solde jusqu’au remboursement ou jusqu’à ce que le paiement soit insuffisant."
+      ]
+    },
+    {
+      "heading": "Exemple de prêt",
+      "paragraphs": [
+        "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Total remboursé ≈ 13,537.44."
+      ]
+    },
+    {
+      "heading": "Interpréter les résultats",
+      "paragraphs": [
+        "La mensualité doit couvrir les intérêts et réduire le capital. Comparez le délai selon des échéances réalistes. Les remboursements supplémentaires peuvent accélérer la fin du prêt."
+      ]
+    }
   ]
 }

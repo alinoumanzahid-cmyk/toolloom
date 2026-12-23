@@ -26,5 +26,25 @@
       "q": "Le cifre sono esatte?",
       "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Rata M = P × i / (1 − (1 + i)^(-n)), con P capitale, i tasso mensile, n rate. Senza interessi M = P/n. Con rata fissa si aggiorna il saldo fino a estinzione o pagamento insufficiente."
+      ]
+    },
+    {
+      "heading": "Esempio di prestito",
+      "paragraphs": [
+        "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Totale rimborsato ≈ 13,537.44."
+      ]
+    },
+    {
+      "heading": "Interpretare i risultati",
+      "paragraphs": [
+        "La rata deve coprire gli interessi e ridurre il capitale. Confronta rate sostenibili e tempi di rimborso. Versamenti straordinari possono abbreviare la durata."
+      ]
+    }
   ]
 }

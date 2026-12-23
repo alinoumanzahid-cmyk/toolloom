@@ -26,5 +26,25 @@
       "q": "Apakah angkanya pasti?",
       "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung pinjaman",
+      "paragraphs": [
+        "Cicilan bisnis M = P × i / (1 − (1 + i)^(-n)). Biaya awal tetap mengurangi dana bersih, sementara cicilan berdasarkan pokok pinjaman. Biaya total = pembayaran dikurangi dana bersih."
+      ]
+    },
+    {
+      "heading": "Contoh pinjaman",
+      "paragraphs": [
+        "P = 50,000; i = 8%/12; n = 60; M ≈ 1,013.82. Biaya = 500; Uang yang diterima = 49,500."
+      ]
+    },
+    {
+      "heading": "Membandingkan hasil",
+      "paragraphs": [
+        "Bandingkan cicilan dengan arus kas usaha. Biaya, agunan dan syarat pelunasan dapat mengubah biaya. Model menggunakan pembayaran tetap, bukan pembayaran musiman."
+      ]
+    }
   ]
 }

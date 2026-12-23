@@ -26,5 +26,25 @@
       "q": "Apakah angkanya pasti?",
       "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung pinjaman",
+      "paragraphs": [
+        "Amortisasi memisahkan cicilan menjadi bunga dan pokok. Bunga = saldo × tingkat bulanan i; pokok = cicilan − bunga. Saldo turun sesuai pokok. Cicilan terakhir disesuaikan."
+      ]
+    },
+    {
+      "heading": "Contoh pinjaman",
+      "paragraphs": [
+        "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Bunga (1) ≈ 416.67; Pokok (1) ≈ 643.99."
+      ]
+    },
+    {
+      "heading": "Membandingkan hasil",
+      "paragraphs": [
+        "Bandingkan bunga kumulatif. Pada awal pinjaman, porsi bunga sering lebih besar. Bayar ekstra untuk mengurangi pokok dan bunga masa depan. Ekspor jadwal."
+      ]
+    }
   ]
 }

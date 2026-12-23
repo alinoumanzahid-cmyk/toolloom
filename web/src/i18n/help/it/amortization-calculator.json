@@ -26,5 +26,25 @@
       "q": "Le cifre sono esatte?",
       "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "L’ammortamento separa ogni rata in interessi e capitale. Interessi = saldo × i mensile; capitale = rata − interessi. Il nuovo saldo diminuisce di quel capitale. L’ultima rata viene aggiustata."
+      ]
+    },
+    {
+      "heading": "Esempio di prestito",
+      "paragraphs": [
+        "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Interessi (1) ≈ 416.67; Capitale (1) ≈ 643.99."
+      ]
+    },
+    {
+      "heading": "Interpretare i risultati",
+      "paragraphs": [
+        "Confronta gli interessi cumulati. La quota interessi è spesso superiore all’inizio. Rate extra riducono saldo e interessi futuri; esporta il piano."
+      ]
+    }
   ]
 }

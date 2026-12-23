@@ -26,5 +26,25 @@
       "q": "Sind diese Zahlen exakt?",
       "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Monatsrate M = P × i / (1 − (1 + i)^(-n)), mit Kapital P, Monatszins i und n Raten. Bei Nullzins M = P/n. Bei fester Rate wird der Restbetrag bis zur Tilgung oder unzureichenden Zinsdeckung berechnet."
+      ]
+    },
+    {
+      "heading": "Kreditbeispiel",
+      "paragraphs": [
+        "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Gesamtzahlung ≈ 13,537.44."
+      ]
+    },
+    {
+      "heading": "Kredite vergleichen",
+      "paragraphs": [
+        "Die Rate muss Zinsen decken und Kapital reduzieren. Vergleichen Sie realistische Raten und Tilgungszeiten. Sondertilgungen können die Laufzeit verkürzen."
+      ]
+    }
   ]
 }

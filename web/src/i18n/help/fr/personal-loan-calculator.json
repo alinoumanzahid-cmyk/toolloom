@@ -26,5 +26,25 @@
       "q": "Ces chiffres sont-ils exacts ?",
       "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Prêt personnel P, taux mensuel i et n mensualités : M = P × i / (1 − (1 + i)^(-n)). Les frais d’ouverture en pourcentage sont déduits du montant reçu, et l’APR utilise ce montant net et les mensualités."
+      ]
+    },
+    {
+      "heading": "Exemple de prêt",
+      "paragraphs": [
+        "P = 10,000; i = 9%/12; n = 36; M ≈ 318.00. Frais de dossier (%): 3%; Somme que vous recevez = 10,000 − 300 = 9,700."
+      ]
+    },
+    {
+      "heading": "Interpréter les résultats",
+      "paragraphs": [
+        "Comparez fonds réellement reçus, APR et coût total. Une durée courte peut réduire les intérêts mais augmenter la mensualité. Les frais de remboursement anticipé peuvent compter."
+      ]
+    }
   ]
 }

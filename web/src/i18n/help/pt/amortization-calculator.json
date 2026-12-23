@@ -26,5 +26,25 @@
       "q": "Esses valores são exatos?",
       "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "A amortização divide cada parcela em juros e principal. Juros = saldo × taxa mensal i; principal = parcela − juros. O saldo diminui nesse valor. O último pagamento é ajustado para saldo zero."
+      ]
+    },
+    {
+      "heading": "Exemplo de empréstimo",
+      "paragraphs": [
+        "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Juros (1) ≈ 416.67; Amortização (1) ≈ 643.99."
+      ]
+    },
+    {
+      "heading": "Comparar resultados",
+      "paragraphs": [
+        "Compare juros acumulados. No início geralmente há mais juros. Pagamentos extras reduzem saldo e juros futuros. Exporte o cronograma."
+      ]
+    }
   ]
 }

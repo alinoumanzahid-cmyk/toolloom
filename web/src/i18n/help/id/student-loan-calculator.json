@@ -26,5 +26,25 @@
       "q": "Apakah angkanya pasti?",
       "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung pinjaman",
+      "paragraphs": [
+        "Pinjaman pelajar menambahkan bunga bulanan pada saldo dan mengurangi pokok yang dibayar. M = P × i / (1 − (1 + i)^(-n)). Pembayaran ekstra rutin atau sekali bayar mengurangi pokok lebih cepat."
+      ]
+    },
+    {
+      "heading": "Contoh pinjaman",
+      "paragraphs": [
+        "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Pembayaran tambahan per bulan: 50; Cicilan termasuk tambahan ≈ 368.20."
+      ]
+    },
+    {
+      "heading": "Membandingkan hasil",
+      "paragraphs": [
+        "Periksa akumulasi bunga dan penerapan pembayaran ekstra. Program berdasar pendapatan, penundaan, kapitalisasi setelah masa tenggang, dan pengampunan dikecualikan."
+      ]
+    }
   ]
 }

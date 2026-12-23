@@ -243,7 +243,7 @@
     "name": "Amortization Calculator",
     "category": "calculators",
     "title": "Amortization Calculator - Schedule with Extra Payments",
-    "description": "See how each payment splits into interest and principal, and what extra payments save. Free and private.",
+    "description": "See interest, principal and loan balance by month and year; compare recurring or one-time extra payments and export the schedule.",
     "summary": "See how each payment splits into interest and principal, and what extra payments save.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -285,6 +285,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to calculate a loan amortization schedule",
+        "paragraphs": [
+          "An amortization schedule divides each monthly payment into interest and principal. Interest equals the remaining principal × monthly rate i, principal repaid equals payment minus interest, and the new balance is the old balance less that principal. The final payment is adjusted so the outstanding amount reaches zero."
+        ]
+      },
+      {
+        "heading": "Worked loan example",
+        "paragraphs": [
+          "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Interest (1) ≈ 416.67; Principal (1) ≈ 643.99."
+        ]
+      },
+      {
+        "heading": "What to check when comparing loans",
+        "paragraphs": [
+          "Look at cumulative interest rather than only the payment. Early in a typical amortizing loan, a larger share of payments goes to interest. Extra principal payments reduce future interest and may shorten the term. Export the schedule to compare payoff scenarios."
+        ]
+      }
     ]
   },
   {
@@ -479,7 +499,7 @@
     "name": "Auto Loan Calculator",
     "category": "calculators",
     "title": "Auto Loan Calculator - Car Payment with Tax and Trade-In",
-    "description": "Work out your monthly car payment with down payment, trade-in, sales tax and fees. Free and private.",
+    "description": "Estimate a car loan with trade-in, taxes, fees, extra payments and a detailed repayment schedule with CSV export.",
     "summary": "Work out your monthly car payment with down payment, trade-in, sales tax and fees.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -521,6 +541,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How to calculate an auto loan payment",
+        "paragraphs": [
+          "The amount financed P equals vehicle price plus sales tax and financed fees, less down payment and trade-in. You can select whether sales tax is calculated before or after the trade-in credit. For a fixed-rate monthly loan, payment M = P × i / (1 − (1 + i)^(-n)), where i is the monthly interest rate and n the number of payments. At zero interest, divide P by n."
+        ]
+      },
+      {
+        "heading": "Worked loan example",
+        "paragraphs": [
+          "Car price: 30,000; Down payment: 3,000; Trade-in value: 5,000; Fees: 500; Sales tax (%): 7% (Before trade-in). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+        ]
+      },
+      {
+        "heading": "What to check when comparing loans",
+        "paragraphs": [
+          "A lower monthly payment can result from a longer term and more interest overall. Compare the amount financed, additional principal payments and total repaid. Tax basis and dealer fees are inputs rather than legal advice; actual rules vary by location."
+        ]
+      }
     ]
   },
   {
@@ -1108,7 +1148,7 @@
     "name": "Business Loan Calculator",
     "category": "calculators",
     "title": "Business Loan Calculator - Payment, Total Cost and APR",
-    "description": "Estimate the monthly payment and the full cost of a business loan, including fees. Free and private.",
+    "description": "Estimate business loan repayments, upfront fees, APR, extra payments and total borrowing costs with monthly and yearly schedules.",
     "summary": "Estimate the monthly payment and the full cost of a business loan, including fees.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -1150,6 +1190,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Business loan monthly payment and total borrowing cost",
+        "paragraphs": [
+          "Business loan monthly payment is calculated from financed principal P, monthly rate i and number of payments n: M = P × i / (1 − (1 + i)^(-n)). The upfront fixed fee reduces net proceeds while repayment is based on the borrowed amount. Total borrowing cost is total scheduled payments minus net proceeds."
+        ]
+      },
+      {
+        "heading": "Worked loan example",
+        "paragraphs": [
+          "P = 50,000; i = 8%/12; n = 60; M ≈ 1,013.82. Fees = 500; Money you receive = 49,500."
+        ]
+      },
+      {
+        "heading": "What to check when comparing loans",
+        "paragraphs": [
+          "Compare payment burden with projected cash flow, not merely quoted annual interest. Fees, collateral requirements and early-repayment terms affect real borrowing costs; this estimate models a fixed-rate fully amortizing loan rather than changing or seasonal repayments."
+        ]
+      }
     ]
   },
   {
@@ -6011,7 +6071,7 @@
     "name": "Payment Calculator",
     "category": "calculators",
     "title": "Payment Calculator - Monthly Payment or Pay-Off Time",
-    "description": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it. Free and private.",
+    "description": "Find the monthly payment for a loan or estimate payoff time from a fixed payment, with lump-sum options and full repayment schedule.",
     "summary": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -6053,6 +6113,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "Loan payment formula and payoff time",
+        "paragraphs": [
+          "The loan payment formula is M = P × i / (1 − (1 + i)^(-n)), with principal P, monthly interest i and number of monthly payments n. At zero interest, M = P/n. In payment-first mode, the calculator iterates the balance each month until it is repaid or the payment cannot cover interest."
+        ]
+      },
+      {
+        "heading": "Worked loan example",
+        "paragraphs": [
+          "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Total repaid ≈ 13,537.44."
+        ]
+      },
+      {
+        "heading": "What to check when comparing loans",
+        "paragraphs": [
+          "A monthly payment must cover the interest and reduce principal for debt to fall. Use the time-to-payoff mode to compare feasible payments; extra principal payments reduce the remaining balance and can shorten repayment."
+        ]
+      }
     ]
   },
   {
@@ -6736,7 +6816,7 @@
     "name": "Personal Loan Calculator",
     "category": "calculators",
     "title": "Personal Loan Calculator - Payment, Fees and True APR",
-    "description": "See the monthly payment, the cash you receive after the origination fee, and the APR. Free and private.",
+    "description": "Estimate personal loan payment, origination fees, actual funds received, APR and extra payments with detailed repayment schedules.",
     "summary": "See the monthly payment, the cash you receive after the origination fee, and the APR.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -6778,6 +6858,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How personal loan payments and APR are calculated",
+        "paragraphs": [
+          "Personal loan payments use M = P × i / (1 − (1 + i)^(-n)), where P is borrowed principal, i the monthly fixed interest rate and n the term in months. A percentage origination fee is deducted from money received. Estimated APR uses the smaller net proceeds and the modeled monthly payments."
+        ]
+      },
+      {
+        "heading": "Worked loan example",
+        "paragraphs": [
+          "P = 10,000; i = 9%/12; n = 36; M ≈ 318.00. Origination fee (%): 3%; Money you receive = 10,000 − 300 = 9,700."
+        ]
+      },
+      {
+        "heading": "What to check when comparing loans",
+        "paragraphs": [
+          "Compare the amount you actually receive, estimated APR and total borrowing cost. A shorter term may reduce total interest but require a larger monthly payment. Additional payments and lender prepayment conditions can change the outcome."
+        ]
+      }
     ]
   },
   {
@@ -8525,7 +8625,7 @@
     "name": "Student Loan Calculator",
     "category": "calculators",
     "title": "Student Loan Calculator - Payoff Time and Extra Payments",
-    "description": "Plan student loan repayment and see how extra payments shorten it and save interest. Free and private.",
+    "description": "Estimate student loan repayment time, interest and savings from recurring and one-time extra principal payments, with CSV schedules.",
     "summary": "Plan student loan repayment and see how extra payments shorten it and save interest.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
@@ -8567,6 +8667,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How student loan amortization and extra payments work",
+        "paragraphs": [
+          "Student loan amortization applies monthly interest i to the remaining balance and subtracts principal paid. For a fixed term of n payments, M = P × i / (1 − (1 + i)^(-n)). Recurring or one-time extra payments reduce principal sooner, so future interest is computed on a smaller balance."
+        ]
+      },
+      {
+        "heading": "Worked loan example",
+        "paragraphs": [
+          "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Extra payment each month: 50; Monthly payment including extra ≈ 368.20."
+        ]
+      },
+      {
+        "heading": "What to check when comparing loans",
+        "paragraphs": [
+          "Check whether the loan is accruing interest, and whether a lender applies extra payments to principal or advances future payments. Income-based plans, deferment, capitalization after a grace period and forgiveness programs are not modeled by this fixed payment estimate."
+        ]
+      }
     ]
   },
   {

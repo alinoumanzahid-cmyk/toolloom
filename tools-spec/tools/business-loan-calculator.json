@@ -3,7 +3,7 @@
   "name": "Business Loan Calculator",
   "category": "calculators",
   "title": "Business Loan Calculator - Payment, Total Cost and APR",
-  "description": "Estimate the monthly payment and the full cost of a business loan, including fees. Free and private.",
+  "description": "Estimate business loan repayments, upfront fees, APR, extra payments and total borrowing costs with monthly and yearly schedules.",
   "summary": "Estimate the monthly payment and the full cost of a business loan, including fees.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Business loan monthly payment and total borrowing cost",
+      "paragraphs": [
+        "Business loan monthly payment is calculated from financed principal P, monthly rate i and number of payments n: M = P × i / (1 − (1 + i)^(-n)). The upfront fixed fee reduces net proceeds while repayment is based on the borrowed amount. Total borrowing cost is total scheduled payments minus net proceeds."
+      ]
+    },
+    {
+      "heading": "Worked loan example",
+      "paragraphs": [
+        "P = 50,000; i = 8%/12; n = 60; M ≈ 1,013.82. Fees = 500; Money you receive = 49,500."
+      ]
+    },
+    {
+      "heading": "What to check when comparing loans",
+      "paragraphs": [
+        "Compare payment burden with projected cash flow, not merely quoted annual interest. Fees, collateral requirements and early-repayment terms affect real borrowing costs; this estimate models a fixed-rate fully amortizing loan rather than changing or seasonal repayments."
+      ]
+    }
   ]
 }

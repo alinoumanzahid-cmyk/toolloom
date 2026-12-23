@@ -26,5 +26,25 @@
       "q": "Esses valores são exatos?",
       "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "Empréstimo estudantil aplica juros mensais sobre o saldo e desconta principal pago. M = P × i / (1 − (1 + i)^(-n)). Pagamentos extras regulares ou únicos reduzem o principal mais cedo."
+      ]
+    },
+    {
+      "heading": "Exemplo de empréstimo",
+      "paragraphs": [
+        "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Pagamento extra por mês: 50; Parcela mensal com adicional ≈ 368.20."
+      ]
+    },
+    {
+      "heading": "Comparar resultados",
+      "paragraphs": [
+        "Verifique acréscimo de juros e aplicação de pagamentos extras. Planos baseados em renda, carência, capitalização após adiamento e perdão não estão modelados."
+      ]
+    }
   ]
 }

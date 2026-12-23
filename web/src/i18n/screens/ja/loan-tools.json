@@ -41,6 +41,19 @@
     "col.payment": "返済額",
     "col.interest": "利息",
     "col.principal": "元金",
-    "col.balance": "残高"
+    "col.balance": "残高",
+    "forex.currency": "通貨",
+    "deposit.months": "追加月数",
+    "apr.cost": "借入総費用",
+    "loan.invalidFee": "借入金から差し引く手数料は借入額未満である必要があります。",
+    "loan.invalidLump": "借入期間内の繰上返済月を選んでください。",
+    "loan.taxBasis": "売上税の計算対象",
+    "loan.afterTrade": "下取り後",
+    "loan.beforeTrade": "下取り前",
+    "loan.lump": "一括繰上返済額",
+    "loan.lumpMonth": "一括返済月",
+    "loan.actualPayment": "追加返済込み月額",
+    "loan.monthsSaved": "短縮される月数",
+    "loan.currencyDefault": "その他"
   }
 }

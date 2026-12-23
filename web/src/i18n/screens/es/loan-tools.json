@@ -41,6 +41,19 @@
     "col.payment": "Cuota",
     "col.interest": "Interés",
     "col.principal": "Capital",
-    "col.balance": "Saldo"
+    "col.balance": "Saldo",
+    "forex.currency": "Moneda",
+    "deposit.months": "Meses adicionales",
+    "apr.cost": "Coste total del préstamo",
+    "loan.invalidFee": "Las comisiones deducidas del préstamo deben ser inferiores al importe prestado.",
+    "loan.invalidLump": "Elige un mes de pago extraordinario dentro del plazo.",
+    "loan.taxBasis": "Base del impuesto sobre ventas",
+    "loan.afterTrade": "Después de entregar vehículo",
+    "loan.beforeTrade": "Antes de entregar vehículo",
+    "loan.lump": "Pago extraordinario de principal",
+    "loan.lumpMonth": "Mes del pago extraordinario",
+    "loan.actualPayment": "Cuota mensual con extra",
+    "loan.monthsSaved": "Meses ahorrados",
+    "loan.currencyDefault": "Otra"
   }
 }

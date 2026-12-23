@@ -41,6 +41,19 @@
     "col.payment": "Cicilan",
     "col.interest": "Bunga",
     "col.principal": "Pokok",
-    "col.balance": "Sisa"
+    "col.balance": "Sisa",
+    "forex.currency": "Mata uang",
+    "deposit.months": "Bulan tambahan",
+    "apr.cost": "Total biaya pinjaman",
+    "loan.invalidFee": "Biaya yang dipotong harus lebih kecil dari jumlah pinjaman.",
+    "loan.invalidLump": "Pilih bulan pembayaran satu kali dalam jangka pinjaman.",
+    "loan.taxBasis": "Dasar pajak penjualan",
+    "loan.afterTrade": "Setelah tukar tambah",
+    "loan.beforeTrade": "Sebelum tukar tambah",
+    "loan.lump": "Pembayaran pokok tambahan satu kali",
+    "loan.lumpMonth": "Bulan pembayaran satu kali",
+    "loan.actualPayment": "Cicilan termasuk tambahan",
+    "loan.monthsSaved": "Bulan dihemat",
+    "loan.currencyDefault": "Lainnya"
   }
 }

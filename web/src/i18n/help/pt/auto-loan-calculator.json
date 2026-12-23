@@ -26,5 +26,25 @@
       "q": "Esses valores são exatos?",
       "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "O montante financiado P é preço do veículo mais imposto e custos, menos entrada e valor de troca. Escolha calcular imposto antes ou depois da troca. Parcela M = P × i / (1 − (1 + i)^(-n)), i mensal e n pagamentos; sem juros M = P/n."
+      ]
+    },
+    {
+      "heading": "Exemplo de empréstimo",
+      "paragraphs": [
+        "Preço do carro: 30,000; Entrada: 3,000; Valor do carro na troca: 5,000; Taxas: 500; Imposto sobre venda (%): 7% (Antes da troca). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+      ]
+    },
+    {
+      "heading": "Comparar resultados",
+      "paragraphs": [
+        "Parcela menor pode significar prazo maior e mais juros. Compare principal, pagamentos extras e total pago. Impostos e taxas são entradas; confira regras locais."
+      ]
+    }
   ]
 }

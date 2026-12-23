@@ -26,5 +26,25 @@
       "q": "Rakamlar kesin mi?",
       "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Kredi hesaplama yöntemi",
+      "paragraphs": [
+        "Amortisman her taksidi faiz ve ana paraya ayırır. Faiz = bakiye × aylık i; ana para = taksit − faiz. Yeni bakiye ödenen ana para kadar azalır. Son ödeme sıfırlamak için ayarlanır."
+      ]
+    },
+    {
+      "heading": "Kredi örneği",
+      "paragraphs": [
+        "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Faiz (1) ≈ 416.67; Anapara (1) ≈ 643.99."
+      ]
+    },
+    {
+      "heading": "Sonuçları karşılaştırma",
+      "paragraphs": [
+        "Toplam faizi karşılaştırın. Başlangıçta faiz payı genellikle yüksektir. Ek ödemeler sonraki faizleri azaltır. Ödeme tablosunu indirin."
+      ]
+    }
   ]
 }

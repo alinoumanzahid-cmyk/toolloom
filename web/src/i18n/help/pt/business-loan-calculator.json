@@ -26,5 +26,25 @@
       "q": "Esses valores são exatos?",
       "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "Parcela empresarial M = P × i / (1 − (1 + i)^(-n)). Tarifa fixa inicial reduz os recursos recebidos; parcelas são sobre o empréstimo. Custo total = pagamentos menos recursos líquidos."
+      ]
+    },
+    {
+      "heading": "Exemplo de empréstimo",
+      "paragraphs": [
+        "P = 50,000; i = 8%/12; n = 60; M ≈ 1,013.82. Taxas = 500; Dinheiro que você recebe = 49,500."
+      ]
+    },
+    {
+      "heading": "Comparar resultados",
+      "paragraphs": [
+        "Compare a parcela ao fluxo de caixa. Tarifas, garantias e antecipação podem alterar custos. O modelo é de empréstimo amortizável fixo, sem parcelas sazonais."
+      ]
+    }
   ]
 }

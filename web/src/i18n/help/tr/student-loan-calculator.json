@@ -26,5 +26,25 @@
       "q": "Rakamlar kesin mi?",
       "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Kredi hesaplama yöntemi",
+      "paragraphs": [
+        "Öğrenci kredisi kalan bakiyeye aylık faiz uygular ve ödenen ana parayı çıkarır. Sabit taksit M = P × i / (1 − (1 + i)^(-n)). Ek düzenli veya tek seferlik ödeme ana parayı daha erken azaltır."
+      ]
+    },
+    {
+      "heading": "Kredi örneği",
+      "paragraphs": [
+        "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Her ay ek ödeme: 50; Ek dahil aylık ödeme ≈ 368.20."
+      ]
+    },
+    {
+      "heading": "Sonuçları karşılaştırma",
+      "paragraphs": [
+        "Faiz işleyişini ve ek ödemelerin ana paraya uygulanmasını kontrol edin. Gelire dayalı planlar, erteleme ve af programları modellenmez."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Le cifre sono esatte?",
       "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Importo finanziato P = prezzo veicolo + imposta + spese finanziate − anticipo − permuta. Scegli la base fiscale prima o dopo permuta. Rata M = P × i / (1 − (1 + i)^(-n)), i mensile e n rate; a tasso zero M = P/n."
+      ]
+    },
+    {
+      "heading": "Esempio di prestito",
+      "paragraphs": [
+        "Prezzo dell’auto: 30,000; Anticipo: 3,000; Valore della permuta: 5,000; Spese: 500; Imposta sulle vendite (%): 7% (Prima della permuta). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+      ]
+    },
+    {
+      "heading": "Interpretare i risultati",
+      "paragraphs": [
+        "Una rata inferiore può implicare più mesi e interessi. Confronta capitale, extra e totale pagato. Imposte e spese sono dati inseriti; verifica le regole locali."
+      ]
+    }
   ]
 }

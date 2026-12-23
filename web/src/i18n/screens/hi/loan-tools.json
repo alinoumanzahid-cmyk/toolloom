@@ -41,6 +41,19 @@
     "col.payment": "किस्त",
     "col.interest": "ब्याज",
     "col.principal": "मूलधन",
-    "col.balance": "शेष"
+    "col.balance": "शेष",
+    "forex.currency": "मुद्रा",
+    "deposit.months": "अतिरिक्त महीने",
+    "apr.cost": "कुल उधार लागत",
+    "loan.invalidFee": "ऋण से काटा गया शुल्क ऋण राशि से कम होना चाहिए।",
+    "loan.invalidLump": "ऋण अवधि के भीतर एकमुश्त भुगतान का महीना चुनें।",
+    "loan.taxBasis": "बिक्री कर का आधार",
+    "loan.afterTrade": "ट्रेड-इन के बाद",
+    "loan.beforeTrade": "ट्रेड-इन से पहले",
+    "loan.lump": "एकमुश्त अतिरिक्त मूलधन भुगतान",
+    "loan.lumpMonth": "एकमुश्त भुगतान का महीना",
+    "loan.actualPayment": "अतिरिक्त सहित मासिक भुगतान",
+    "loan.monthsSaved": "बचे हुए महीने",
+    "loan.currencyDefault": "अन्य"
   }
 }

@@ -41,6 +41,19 @@
     "col.payment": "Mensualité",
     "col.interest": "Intérêts",
     "col.principal": "Capital",
-    "col.balance": "Solde"
+    "col.balance": "Solde",
+    "forex.currency": "Devise",
+    "deposit.months": "Mois supplémentaires",
+    "apr.cost": "Coût total de l’emprunt",
+    "loan.invalidFee": "Les frais déduits du prêt doivent être inférieurs au montant emprunté.",
+    "loan.invalidLump": "Choisissez un mois de versement exceptionnel dans la durée du prêt.",
+    "loan.taxBasis": "Base de la taxe de vente",
+    "loan.afterTrade": "Après la reprise",
+    "loan.beforeTrade": "Avant la reprise",
+    "loan.lump": "Remboursement exceptionnel du capital",
+    "loan.lumpMonth": "Mois du versement exceptionnel",
+    "loan.actualPayment": "Mensualité avec supplément",
+    "loan.monthsSaved": "Mois gagnés",
+    "loan.currencyDefault": "Autre"
   }
 }

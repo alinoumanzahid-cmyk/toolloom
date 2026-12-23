@@ -26,5 +26,25 @@
       "q": "Ces chiffres sont-ils exacts ?",
       "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "L’amortissement décompose chaque mensualité en intérêts et capital. Intérêts = solde × taux mensuel i, capital = mensualité − intérêts. Le nouveau solde diminue du capital payé ; la dernière échéance est ajustée."
+      ]
+    },
+    {
+      "heading": "Exemple de prêt",
+      "paragraphs": [
+        "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Intérêts (1) ≈ 416.67; Capital (1) ≈ 643.99."
+      ]
+    },
+    {
+      "heading": "Interpréter les résultats",
+      "paragraphs": [
+        "Comparez les intérêts cumulés. En début de prêt, la part des intérêts est souvent plus élevée. Les versements supplémentaires réduisent capital et intérêts futurs. Exportez le calendrier."
+      ]
+    }
   ]
 }

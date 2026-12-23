@@ -26,5 +26,25 @@
       "q": "Ces chiffres sont-ils exacts ?",
       "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Montant financé P = prix du véhicule + taxe + frais financés − apport − reprise. Choisissez le calcul de taxe avant ou après reprise. Mensualité M = P × i / (1 − (1 + i)^(-n)), i mensuel et n paiements ; à taux zéro M = P/n."
+      ]
+    },
+    {
+      "heading": "Exemple de prêt",
+      "paragraphs": [
+        "Prix de la voiture: 30,000; Apport: 3,000; Valeur de reprise: 5,000; Frais: 500; Taxe de vente (%): 7% (Avant la reprise). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+      ]
+    },
+    {
+      "heading": "Interpréter les résultats",
+      "paragraphs": [
+        "Une mensualité faible peut allonger la durée et les intérêts. Comparez montant financé, suppléments et total payé. Taxes et frais sont des hypothèses ; vérifiez les règles locales."
+      ]
+    }
   ]
 }

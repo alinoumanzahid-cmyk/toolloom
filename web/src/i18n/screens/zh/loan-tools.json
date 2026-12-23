@@ -41,6 +41,19 @@
     "col.payment": "月供",
     "col.interest": "利息",
     "col.principal": "本金",
-    "col.balance": "余额"
+    "col.balance": "余额",
+    "forex.currency": "货币",
+    "deposit.months": "额外月数",
+    "apr.cost": "总借款成本",
+    "loan.invalidFee": "从贷款中扣除的费用必须低于借款额。",
+    "loan.invalidLump": "请选择贷款期限内的一次性还款月份。",
+    "loan.taxBasis": "销售税计税基础",
+    "loan.afterTrade": "以旧换新后",
+    "loan.beforeTrade": "以旧换新前",
+    "loan.lump": "一次性额外还本金",
+    "loan.lumpMonth": "一次性付款月份",
+    "loan.actualPayment": "含额外还款的月供",
+    "loan.monthsSaved": "节省月数",
+    "loan.currencyDefault": "其他"
   }
 }

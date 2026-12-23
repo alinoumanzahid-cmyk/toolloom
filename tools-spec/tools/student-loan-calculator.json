@@ -3,7 +3,7 @@
   "name": "Student Loan Calculator",
   "category": "calculators",
   "title": "Student Loan Calculator - Payoff Time and Extra Payments",
-  "description": "Plan student loan repayment and see how extra payments shorten it and save interest. Free and private.",
+  "description": "Estimate student loan repayment time, interest and savings from recurring and one-time extra principal payments, with CSV schedules.",
   "summary": "Plan student loan repayment and see how extra payments shorten it and save interest.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How student loan amortization and extra payments work",
+      "paragraphs": [
+        "Student loan amortization applies monthly interest i to the remaining balance and subtracts principal paid. For a fixed term of n payments, M = P × i / (1 − (1 + i)^(-n)). Recurring or one-time extra payments reduce principal sooner, so future interest is computed on a smaller balance."
+      ]
+    },
+    {
+      "heading": "Worked loan example",
+      "paragraphs": [
+        "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Extra payment each month: 50; Monthly payment including extra ≈ 368.20."
+      ]
+    },
+    {
+      "heading": "What to check when comparing loans",
+      "paragraphs": [
+        "Check whether the loan is accruing interest, and whether a lender applies extra payments to principal or advances future payments. Income-based plans, deferment, capitalization after a grace period and forgiveness programs are not modeled by this fixed payment estimate."
+      ]
+    }
   ]
 }

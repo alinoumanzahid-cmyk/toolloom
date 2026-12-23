@@ -41,6 +41,19 @@
     "col.payment": "Платёж",
     "col.interest": "Проценты",
     "col.principal": "Основной долг",
-    "col.balance": "Остаток"
+    "col.balance": "Остаток",
+    "forex.currency": "Валюта",
+    "deposit.months": "Дополнительные месяцы",
+    "apr.cost": "Общая стоимость кредита",
+    "loan.invalidFee": "Удержанные комиссии должны быть меньше суммы кредита.",
+    "loan.invalidLump": "Выберите месяц разового платежа в пределах срока.",
+    "loan.taxBasis": "База налога с продаж",
+    "loan.afterTrade": "После зачёта автомобиля",
+    "loan.beforeTrade": "До зачёта автомобиля",
+    "loan.lump": "Разовый дополнительный платёж по основному долгу",
+    "loan.lumpMonth": "Месяц разового платежа",
+    "loan.actualPayment": "Ежемесячный платёж с доплатой",
+    "loan.monthsSaved": "Сэкономленные месяцы",
+    "loan.currencyDefault": "Другой"
   }
 }

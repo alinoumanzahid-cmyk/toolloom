@@ -26,5 +26,25 @@
       "q": "Sind diese Zahlen exakt?",
       "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Beim Studienkredit werden Monatszinsen auf die Restschuld erhoben und getilgtes Kapital abgezogen. Feste Rate M = P × i / (1 − (1 + i)^(-n)). Regelmäßige und einmalige Sonderzahlungen verringern Kapital schneller."
+      ]
+    },
+    {
+      "heading": "Kreditbeispiel",
+      "paragraphs": [
+        "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Sondertilgung pro Monat: 50; Monatsrate inklusive Sonderbetrag ≈ 368.20."
+      ]
+    },
+    {
+      "heading": "Kredite vergleichen",
+      "paragraphs": [
+        "Prüfen Sie Zinsaufbau und Zuordnung von Sonderzahlungen. Einkommensabhängige Rückzahlung, Stundung, Zinskapitalisierung nach Karenzzeit und Erlassprogramme werden nicht modelliert."
+      ]
+    }
   ]
 }

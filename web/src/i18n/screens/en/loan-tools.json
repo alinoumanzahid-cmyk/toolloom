@@ -41,6 +41,19 @@
     "col.payment": "Payment",
     "col.interest": "Interest",
     "col.principal": "Principal",
-    "col.balance": "Balance"
+    "col.balance": "Balance",
+    "forex.currency": "Currency",
+    "deposit.months": "Additional months",
+    "apr.cost": "Total borrowing cost",
+    "loan.invalidFee": "Fees deducted from the loan must be lower than the amount borrowed.",
+    "loan.invalidLump": "Choose a one-time payment month within the loan term.",
+    "loan.taxBasis": "Sales tax basis",
+    "loan.afterTrade": "After trade-in",
+    "loan.beforeTrade": "Before trade-in",
+    "loan.lump": "One-time extra principal payment",
+    "loan.lumpMonth": "Month of one-time payment",
+    "loan.actualPayment": "Monthly payment including extra",
+    "loan.monthsSaved": "Months saved",
+    "loan.currencyDefault": "Other"
   }
 }

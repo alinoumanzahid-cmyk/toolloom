@@ -41,3 +41,17 @@ describe('shared test cases of the loan calculators', () => {
     it.each(cases)(`${slug}: $name`, ({ input, expected }) => expect(payment(...input.args)).toBe(expected.result));
   }
 });
+
+describe('one-time repayments and car tax bases', () => {
+  it('reduces principal and interest with a lump-sum payment', () => {
+    const monthly = payment(12000,5,60);
+    const base = run(12000,5,monthly,60)!;
+    const adjusted = run(12000,5,monthly,60,1000,6)!;
+    expect(adjusted.months).toBeLessThan(base.months);
+    expect(adjusted.totalInterest).toBeLessThan(base.totalInterest);
+    expect(adjusted.rows[5].payment).toBeCloseTo(monthly+1000);
+  });
+  it('supports sales tax on price before or after trade-in', () => {
+    expect(carLoanAmount(30000,3000,5000,7,500,false)).toBe(24600);
+  });
+});

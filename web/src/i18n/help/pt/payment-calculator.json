@@ -26,5 +26,25 @@
       "q": "Esses valores são exatos?",
       "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "A parcela M = P × i / (1 − (1 + i)^(-n)), com principal P, taxa mensal i e n pagamentos. Sem juros M = P/n. No modo de valor fixo, itera-se o saldo até quitar ou o pagamento não cobrir os juros."
+      ]
+    },
+    {
+      "heading": "Exemplo de empréstimo",
+      "paragraphs": [
+        "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Total pago ≈ 13,537.44."
+      ]
+    },
+    {
+      "heading": "Comparar resultados",
+      "paragraphs": [
+        "A parcela deve cobrir juros e reduzir principal. Compare pagamentos viáveis e prazo de quitação. Aportes extras podem reduzir o prazo."
+      ]
+    }
   ]
 }

@@ -27,8 +27,9 @@ Compare each group's functions before implementation and keep published tools us
 | Stock average | Cost basis and fees, break-even and gain/loss measures, purchase breakdown and documentation | Completed |
 | CAGR and ROI | Partial-year duration, fees and additional income, comparison and educational content | Completed |
 | Compound interest | APR/APY, flexible compounding, deposits and timing, annual and monthly balance schedules | Completed |
-| Finance, interest rate, simple interest, APR, IRR and bonds | Flexible modes, payment timing, cost comparisons, effective rates, IRR warning, bond premiums and discounts | Implemented, pending release |
-| Loans, mortgages and debt | Payment and amortization detail, fees, optional extra payments and realistic limits where applicable | Pending |
+| Finance, interest rate, simple interest, APR, IRR and bonds | Flexible modes, payment timing, cost comparisons, effective rates, IRR warning, bond premiums and discounts | Completed |
+| Auto, payment, amortization, personal, business and student loans | Extra and lump-sum payments, costs and time saved, term flexibility, tax basis, CSV and educational articles | Implemented, pending release |
+| Loan EMI, mortgages, housing and debt | Payment and amortization detail, fees, optional extra payments and realistic limits where applicable | Pending |
 | Business, tax and other finance tools | Clear inputs and region-dependent assumptions, auditable results, relevant breakdowns | Pending |
 | New finance calculators | Apply the release criteria during development | Ongoing |
 

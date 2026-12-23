@@ -41,6 +41,19 @@
     "col.payment": "Taksit",
     "col.interest": "Faiz",
     "col.principal": "Anapara",
-    "col.balance": "Kalan"
+    "col.balance": "Kalan",
+    "forex.currency": "Para birimi",
+    "deposit.months": "Ek aylar",
+    "apr.cost": "Toplam borçlanma maliyeti",
+    "loan.invalidFee": "Krediden düşülen ücret, borç tutarından düşük olmalıdır.",
+    "loan.invalidLump": "Kredi süresi içinde tek seferlik ödeme ayı seçin.",
+    "loan.taxBasis": "Satış vergisi matrahı",
+    "loan.afterTrade": "Takas sonrası",
+    "loan.beforeTrade": "Takas öncesi",
+    "loan.lump": "Tek seferlik ek ana para ödemesi",
+    "loan.lumpMonth": "Tek seferlik ödeme ayı",
+    "loan.actualPayment": "Ek dahil aylık ödeme",
+    "loan.monthsSaved": "Kazanılan ay",
+    "loan.currencyDefault": "Diğer"
   }
 }

@@ -26,5 +26,25 @@
       "q": "¿Son exactas estas cifras?",
       "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "La cuota M = P × i / (1 − (1 + i)^(-n)), con principal P, tasa mensual i y n pagos. Sin interés M = P/n. Si eliges la cuota primero, se calcula cada saldo hasta liquidarlo o resultar insuficiente."
+      ]
+    },
+    {
+      "heading": "Ejemplo de préstamo",
+      "paragraphs": [
+        "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Total pagado ≈ 13,537.44."
+      ]
+    },
+    {
+      "heading": "Cómo comparar los resultados",
+      "paragraphs": [
+        "La cuota debe cubrir los intereses y reducir capital. Compara plazos con cuotas viables. Los pagos adicionales de principal pueden acortar el plazo."
+      ]
+    }
   ]
 }

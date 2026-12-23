@@ -26,5 +26,25 @@
       "q": "Apakah angkanya pasti?",
       "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung pinjaman",
+      "paragraphs": [
+        "Cicilan M = P × i / (1 − (1 + i)^(-n)), P pokok, i tingkat bulanan, n cicilan. Tanpa bunga M = P/n. Dalam mode cicilan tetap saldo dihitung sampai lunas atau cicilan tidak cukup."
+      ]
+    },
+    {
+      "heading": "Contoh pinjaman",
+      "paragraphs": [
+        "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Total dibayar ≈ 13,537.44."
+      ]
+    },
+    {
+      "heading": "Membandingkan hasil",
+      "paragraphs": [
+        "Cicilan harus mencakup bunga dan mengurangi pokok. Bandingkan kemampuan cicilan dan waktu pelunasan. Pembayaran pokok ekstra dapat memperpendek durasi."
+      ]
+    }
   ]
 }

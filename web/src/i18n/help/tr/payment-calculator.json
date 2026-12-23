@@ -26,5 +26,25 @@
       "q": "Rakamlar kesin mi?",
       "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Kredi hesaplama yöntemi",
+      "paragraphs": [
+        "Taksit M = P × i / (1 − (1 + i)^(-n)), P ana para, i aylık faiz ve n ödeme. Sıfır faizde M = P/n. Sabit ödeme modunda bakiye kapanana veya ödeme yetmeyene kadar hesaplanır."
+      ]
+    },
+    {
+      "heading": "Kredi örneği",
+      "paragraphs": [
+        "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Toplam geri ödeme ≈ 13,537.44."
+      ]
+    },
+    {
+      "heading": "Sonuçları karşılaştırma",
+      "paragraphs": [
+        "Ödeme faizi karşılayıp ana parayı azaltmalıdır. Ödeyebileceğiniz taksit ve kapanış sürelerini karşılaştırın. Ek ana para ödemeleri vadeyi kısaltabilir."
+      ]
+    }
   ]
 }

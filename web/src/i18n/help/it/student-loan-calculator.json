@@ -26,5 +26,25 @@
       "q": "Le cifre sono esatte?",
       "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Il prestito studentesco applica interessi mensili al saldo e sottrae il capitale pagato. Rata fissa M = P × i / (1 − (1 + i)^(-n)). Pagamenti extra regolari o una tantum riducono prima il debito."
+      ]
+    },
+    {
+      "heading": "Esempio di prestito",
+      "paragraphs": [
+        "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Versamento extra ogni mese: 50; Rata mensile con extra ≈ 368.20."
+      ]
+    },
+    {
+      "heading": "Interpretare i risultati",
+      "paragraphs": [
+        "Verifica se maturano interessi e come vengono applicati i pagamenti extra. Piani legati al reddito, rinvii, capitalizzazione dopo periodi di grazia e condono non sono inclusi."
+      ]
+    }
   ]
 }

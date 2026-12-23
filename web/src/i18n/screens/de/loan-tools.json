@@ -41,6 +41,19 @@
     "col.payment": "Rate",
     "col.interest": "Zinsen",
     "col.principal": "Tilgung",
-    "col.balance": "Restschuld"
+    "col.balance": "Restschuld",
+    "forex.currency": "Währung",
+    "deposit.months": "Zusätzliche Monate",
+    "apr.cost": "Gesamte Kreditkosten",
+    "loan.invalidFee": "Abgezogene Kreditgebühren müssen geringer als der Kreditbetrag sein.",
+    "loan.invalidLump": "Wählen Sie einen Monat für die Sonderzahlung innerhalb der Laufzeit.",
+    "loan.taxBasis": "Bemessungsgrundlage der Verkaufssteuer",
+    "loan.afterTrade": "Nach Inzahlungnahme",
+    "loan.beforeTrade": "Vor Inzahlungnahme",
+    "loan.lump": "Einmalige Sondertilgung",
+    "loan.lumpMonth": "Monat der Sondertilgung",
+    "loan.actualPayment": "Monatsrate inklusive Sonderbetrag",
+    "loan.monthsSaved": "Eingesparte Monate",
+    "loan.currencyDefault": "Andere"
   }
 }

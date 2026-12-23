@@ -26,5 +26,25 @@
       "q": "¿Son exactas estas cifras?",
       "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "La amortización divide cada cuota en intereses y principal. Interés = saldo × i mensual; principal = cuota − interés. El nuevo saldo resta ese principal. Se ajusta la última cuota a cero."
+      ]
+    },
+    {
+      "heading": "Ejemplo de préstamo",
+      "paragraphs": [
+        "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Interés (1) ≈ 416.67; Capital (1) ≈ 643.99."
+      ]
+    },
+    {
+      "heading": "Cómo comparar los resultados",
+      "paragraphs": [
+        "Compara los intereses acumulados. Al inicio, los intereses suelen ser mayores. Los pagos extra reducen el saldo y el interés futuro. Descarga el calendario para comparar."
+      ]
+    }
   ]
 }

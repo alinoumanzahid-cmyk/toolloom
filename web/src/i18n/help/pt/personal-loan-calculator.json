@@ -26,5 +26,25 @@
       "q": "Esses valores são exatos?",
       "a": "São estimativas próximas com juros mensais. Os bancos podem arredondar de outro modo, contar dias ou incluir cobranças não informadas."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como o cálculo funciona",
+      "paragraphs": [
+        "Empréstimo pessoal P, taxa mensal i, n pagamentos: M = P × i / (1 − (1 + i)^(-n)). A tarifa percentual de originação é deduzida do valor recebido. APR usa recursos líquidos e parcelas."
+      ]
+    },
+    {
+      "heading": "Exemplo de empréstimo",
+      "paragraphs": [
+        "P = 10,000; i = 9%/12; n = 36; M ≈ 318.00. Taxa de abertura (%): 3%; Dinheiro que você recebe = 10,000 − 300 = 9,700."
+      ]
+    },
+    {
+      "heading": "Comparar resultados",
+      "paragraphs": [
+        "Compare recursos recebidos, APR e custo total. Prazo menor pode reduzir juros e aumentar parcelas. Pagamentos extras e regras de antecipação influenciam."
+      ]
+    }
   ]
 }

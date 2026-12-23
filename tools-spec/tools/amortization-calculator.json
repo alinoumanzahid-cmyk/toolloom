@@ -3,7 +3,7 @@
   "name": "Amortization Calculator",
   "category": "calculators",
   "title": "Amortization Calculator - Schedule with Extra Payments",
-  "description": "See how each payment splits into interest and principal, and what extra payments save. Free and private.",
+  "description": "See interest, principal and loan balance by month and year; compare recurring or one-time extra payments and export the schedule.",
   "summary": "See how each payment splits into interest and principal, and what extra payments save.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to calculate a loan amortization schedule",
+      "paragraphs": [
+        "An amortization schedule divides each monthly payment into interest and principal. Interest equals the remaining principal × monthly rate i, principal repaid equals payment minus interest, and the new balance is the old balance less that principal. The final payment is adjusted so the outstanding amount reaches zero."
+      ]
+    },
+    {
+      "heading": "Worked loan example",
+      "paragraphs": [
+        "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Interest (1) ≈ 416.67; Principal (1) ≈ 643.99."
+      ]
+    },
+    {
+      "heading": "What to check when comparing loans",
+      "paragraphs": [
+        "Look at cumulative interest rather than only the payment. Early in a typical amortizing loan, a larger share of payments goes to interest. Extra principal payments reduce future interest and may shorten the term. Export the schedule to compare payoff scenarios."
+      ]
+    }
   ]
 }

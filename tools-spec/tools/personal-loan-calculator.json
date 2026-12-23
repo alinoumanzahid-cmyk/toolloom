@@ -3,7 +3,7 @@
   "name": "Personal Loan Calculator",
   "category": "calculators",
   "title": "Personal Loan Calculator - Payment, Fees and True APR",
-  "description": "See the monthly payment, the cash you receive after the origination fee, and the APR. Free and private.",
+  "description": "Estimate personal loan payment, origination fees, actual funds received, APR and extra payments with detailed repayment schedules.",
   "summary": "See the monthly payment, the cash you receive after the origination fee, and the APR.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How personal loan payments and APR are calculated",
+      "paragraphs": [
+        "Personal loan payments use M = P × i / (1 − (1 + i)^(-n)), where P is borrowed principal, i the monthly fixed interest rate and n the term in months. A percentage origination fee is deducted from money received. Estimated APR uses the smaller net proceeds and the modeled monthly payments."
+      ]
+    },
+    {
+      "heading": "Worked loan example",
+      "paragraphs": [
+        "P = 10,000; i = 9%/12; n = 36; M ≈ 318.00. Origination fee (%): 3%; Money you receive = 10,000 − 300 = 9,700."
+      ]
+    },
+    {
+      "heading": "What to check when comparing loans",
+      "paragraphs": [
+        "Compare the amount you actually receive, estimated APR and total borrowing cost. A shorter term may reduce total interest but require a larger monthly payment. Additional payments and lender prepayment conditions can change the outcome."
+      ]
+    }
   ]
 }

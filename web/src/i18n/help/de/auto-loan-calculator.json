@@ -26,5 +26,25 @@
       "q": "Sind diese Zahlen exakt?",
       "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Finanzierungsbetrag P = Fahrzeugpreis + Umsatzsteuer + finanzierte Gebühren − Anzahlung − Inzahlungnahmewert. Wählen Sie die Steuerberechnung vor oder nach Inzahlungnahme. Monatsrate M = P × i / (1 − (1 + i)^(-n)), i Monatszins, n Raten; bei Nullzins M = P/n."
+      ]
+    },
+    {
+      "heading": "Kreditbeispiel",
+      "paragraphs": [
+        "Fahrzeugpreis: 30,000; Anzahlung: 3,000; Wert der Inzahlungnahme: 5,000; Gebühren: 500; Umsatzsteuer (%): 7% (Vor Inzahlungnahme). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+      ]
+    },
+    {
+      "heading": "Kredite vergleichen",
+      "paragraphs": [
+        "Eine geringere Rate kann längere Laufzeit und höhere Zinsen bedeuten. Vergleichen Sie Kreditbetrag, Sondertilgung und Gesamtrückzahlung. Steuer und Gebühren sind Eingaben; regionale Regeln prüfen."
+      ]
+    }
   ]
 }

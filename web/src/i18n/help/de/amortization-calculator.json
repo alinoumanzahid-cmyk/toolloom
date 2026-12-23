@@ -26,5 +26,25 @@
       "q": "Sind diese Zahlen exakt?",
       "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Der Tilgungsplan teilt monatliche Raten in Zins und Tilgung. Zins = Restschuld × Monatszins i; Tilgung = Rate − Zins. Die Restschuld sinkt um die Tilgung. Die letzte Rate wird angepasst."
+      ]
+    },
+    {
+      "heading": "Kreditbeispiel",
+      "paragraphs": [
+        "P = 100,000; i = 5%/12; n = 120; M ≈ 1,060.66. Zinsen (1) ≈ 416.67; Tilgung (1) ≈ 643.99."
+      ]
+    },
+    {
+      "heading": "Kredite vergleichen",
+      "paragraphs": [
+        "Vergleichen Sie kumulierte Zinsen. Zu Beginn ist der Zinsanteil eines typischen Kredits oft höher. Sondertilgungen reduzieren künftige Zinsen. Exportieren Sie den Zeitplan."
+      ]
+    }
   ]
 }

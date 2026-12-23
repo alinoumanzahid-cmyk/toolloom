@@ -26,5 +26,25 @@
       "q": "Rakamlar kesin mi?",
       "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Kredi hesaplama yöntemi",
+      "paragraphs": [
+        "İşletme kredisi taksidi M = P × i / (1 − (1 + i)^(-n)). Peşin sabit ücret net alınan parayı azaltır. Toplam maliyet, taksitlerin toplamından net gelirin çıkarılmasıdır."
+      ]
+    },
+    {
+      "heading": "Kredi örneği",
+      "paragraphs": [
+        "P = 50,000; i = 8%/12; n = 60; M ≈ 1,013.82. Masraflar = 500; Elinize geçen para = 49,500."
+      ]
+    },
+    {
+      "heading": "Sonuçları karşılaştırma",
+      "paragraphs": [
+        "Taksidi nakit akışıyla karşılaştırın. Ücretler, teminat ve erken ödeme maliyeti değiştirebilir. Mevsimsel ödemeler değil sabit amortismanlı kredi modellenir."
+      ]
+    }
   ]
 }

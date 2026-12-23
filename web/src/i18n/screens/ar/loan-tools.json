@@ -41,6 +41,19 @@
     "col.payment": "القسط",
     "col.interest": "الفائدة",
     "col.principal": "أصل الدين",
-    "col.balance": "الرصيد"
+    "col.balance": "الرصيد",
+    "forex.currency": "العملة",
+    "deposit.months": "أشهر إضافية",
+    "apr.cost": "إجمالي تكلفة الاقتراض",
+    "loan.invalidFee": "يجب أن تكون الرسوم المقتطعة من القرض أقل من مبلغ القرض.",
+    "loan.invalidLump": "اختر شهر الدفعة الإضافية ضمن مدة القرض.",
+    "loan.taxBasis": "أساس ضريبة المبيعات",
+    "loan.afterTrade": "بعد الاستبدال",
+    "loan.beforeTrade": "قبل الاستبدال",
+    "loan.lump": "دفعة أصل إضافية لمرة واحدة",
+    "loan.lumpMonth": "شهر الدفعة الإضافية",
+    "loan.actualPayment": "الدفعة الشهرية مع الإضافة",
+    "loan.monthsSaved": "الأشهر الموفرة",
+    "loan.currencyDefault": "أخرى"
   }
 }

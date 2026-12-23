@@ -26,5 +26,25 @@
       "q": "Le cifre sono esatte?",
       "a": "Sono stime vicine con interessi mensili. Le banche possono arrotondare diversamente, contare i giorni o aggiungere costi."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona il calcolo",
+      "paragraphs": [
+        "Rata del prestito aziendale M = P × i / (1 − (1 + i)^(-n)). La commissione fissa iniziale riduce i fondi ricevuti, mentre le rate si calcolano sul capitale preso in prestito. Costo totale = pagamenti meno ricavo netto."
+      ]
+    },
+    {
+      "heading": "Esempio di prestito",
+      "paragraphs": [
+        "P = 50,000; i = 8%/12; n = 60; M ≈ 1,013.82. Spese = 500; Somma che ricevi = 49,500."
+      ]
+    },
+    {
+      "heading": "Interpretare i risultati",
+      "paragraphs": [
+        "Confronta rata e flussi di cassa. Spese, garanzie e condizioni di rimborso anticipato cambiano il costo. Il modello usa rate fisse, non pagamenti stagionali."
+      ]
+    }
   ]
 }

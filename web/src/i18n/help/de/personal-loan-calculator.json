@@ -26,5 +26,25 @@
       "q": "Sind diese Zahlen exakt?",
       "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Beim Privatkredit P mit Monatszins i und n Raten gilt M = P × i / (1 − (1 + i)^(-n)). Eine prozentuale Abschlussgebühr wird vom erhaltenen Kapital abgezogen. APR verwendet Nettoerlös und Raten."
+      ]
+    },
+    {
+      "heading": "Kreditbeispiel",
+      "paragraphs": [
+        "P = 10,000; i = 9%/12; n = 36; M ≈ 318.00. Bearbeitungsgebühr (%): 3%; Auszahlungsbetrag = 10,000 − 300 = 9,700."
+      ]
+    },
+    {
+      "heading": "Kredite vergleichen",
+      "paragraphs": [
+        "Vergleichen Sie erhaltenen Betrag, APR und Gesamtkosten. Kürzere Laufzeit kann Zinsen senken, steigert aber die Rate. Sondertilgungsbedingungen beachten."
+      ]
+    }
   ]
 }

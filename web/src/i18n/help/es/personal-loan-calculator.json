@@ -26,5 +26,25 @@
       "q": "¿Son exactas estas cifras?",
       "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Para préstamo personal P, i mensual y n cuotas, M = P × i / (1 − (1 + i)^(-n)). Se deduce la comisión porcentual de apertura del dinero recibido y el APR se estima con los ingresos netos y cuotas."
+      ]
+    },
+    {
+      "heading": "Ejemplo de préstamo",
+      "paragraphs": [
+        "P = 10,000; i = 9%/12; n = 36; M ≈ 318.00. Comisión de apertura (%): 3%; Dinero que recibes = 10,000 − 300 = 9,700."
+      ]
+    },
+    {
+      "heading": "Cómo comparar los resultados",
+      "paragraphs": [
+        "Compara lo que recibes, APR y coste total. Un plazo corto reduce intereses pero aumenta cuota. Pagos extra y condiciones de amortización anticipada influyen."
+      ]
+    }
   ]
 }

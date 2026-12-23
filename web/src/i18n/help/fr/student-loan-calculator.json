@@ -26,5 +26,25 @@
       "q": "Ces chiffres sont-ils exacts ?",
       "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Le prêt étudiant applique des intérêts mensuels au solde puis retranche le capital versé. Mensualité fixe M = P × i / (1 − (1 + i)^(-n)). Des remboursements supplémentaires réguliers ou uniques réduisent plus vite le capital."
+      ]
+    },
+    {
+      "heading": "Exemple de prêt",
+      "paragraphs": [
+        "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Versement supplémentaire par mois: 50; Mensualité avec supplément ≈ 368.20."
+      ]
+    },
+    {
+      "heading": "Interpréter les résultats",
+      "paragraphs": [
+        "Vérifiez l’accumulation des intérêts et l’affectation des paiements supplémentaires. Les plans selon le revenu, reports, capitalisation après délai de grâce et annulations ne sont pas modélisés."
+      ]
+    }
   ]
 }

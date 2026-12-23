@@ -26,5 +26,25 @@
       "q": "Rakamlar kesin mi?",
       "a": "Aylık faizle yakın tahminlerdir. Bankalar farklı yuvarlayabilir, gün sayabilir veya ek ücret koyabilir."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Kredi hesaplama yöntemi",
+      "paragraphs": [
+        "Finanse edilen P = araç fiyatı + vergi + finanse edilen ücret − peşinat − takas değeri. Vergiyi takastan önce veya sonra hesaplayın. Aylık M = P × i / (1 − (1 + i)^(-n)), i aylık faiz, n ödeme; faizsiz M = P/n."
+      ]
+    },
+    {
+      "heading": "Kredi örneği",
+      "paragraphs": [
+        "Araç fiyatı: 30,000; Peşinat: 3,000; Takas değeri: 5,000; Masraflar: 500; Satış vergisi (%): 7% (Takas öncesi). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+      ]
+    },
+    {
+      "heading": "Sonuçları karşılaştırma",
+      "paragraphs": [
+        "Düşük taksit daha uzun vade ve faiz anlamına gelebilir. Finanse edilen tutarı, ek ödemeyi ve toplamı karşılaştırın. Vergi ve ücretler giriş değerleridir; yerel kuralları kontrol edin."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "¿Son exactas estas cifras?",
       "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El importe financiado P es precio del vehículo más impuesto y gastos, menos entrada y valor de entrega. Selecciona el impuesto antes o después de la entrega. Cuota M = P × i / (1 − (1 + i)^(-n)), i mensual y n pagos; sin interés M = P/n."
+      ]
+    },
+    {
+      "heading": "Ejemplo de préstamo",
+      "paragraphs": [
+        "Precio del coche: 30,000; Entrada: 3,000; Valor del vehículo entregado: 5,000; Comisiones: 500; Impuesto de venta (%): 7% (Antes de entregar vehículo). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+      ]
+    },
+    {
+      "heading": "Cómo comparar los resultados",
+      "paragraphs": [
+        "Una cuota menor puede implicar más meses e intereses. Compara importe financiado, pagos extraordinarios y total. El impuesto y comisiones son datos introducidos; verifica las reglas locales."
+      ]
+    }
   ]
 }

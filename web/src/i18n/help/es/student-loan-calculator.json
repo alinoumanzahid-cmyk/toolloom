@@ -26,5 +26,25 @@
       "q": "¿Son exactas estas cifras?",
       "a": "Son estimaciones cercanas con interés mensual. Las entidades pueden redondear distinto, contar días o añadir cargos que no has indicado."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El préstamo estudiantil aplica interés mensual al saldo y resta el principal pagado. La cuota fija M = P × i / (1 − (1 + i)^(-n)). Los pagos adicionales recurrentes o puntuales reducen antes el saldo."
+      ]
+    },
+    {
+      "heading": "Ejemplo de préstamo",
+      "paragraphs": [
+        "P = 30,000; i = 5%/12; n = 120; M ≈ 318.20. Pago extra cada mes: 50; Cuota mensual con extra ≈ 368.20."
+      ]
+    },
+    {
+      "heading": "Cómo comparar los resultados",
+      "paragraphs": [
+        "Verifica si se acumulan intereses y cómo se aplican los pagos extra. No se modelan planes según ingresos, aplazamientos, capitalización tras carencia ni condonación."
+      ]
+    }
   ]
 }

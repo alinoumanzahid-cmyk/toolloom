@@ -26,5 +26,25 @@
       "q": "Ces chiffres sont-ils exacts ?",
       "a": "Ce sont de bonnes estimations à intérêts mensuels. Un prêteur peut arrondir autrement, compter les jours ou ajouter des frais non saisis."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Fonctionnement du calcul",
+      "paragraphs": [
+        "Mensualité professionnelle M = P × i / (1 − (1 + i)^(-n)). Les frais fixes initiaux réduisent les fonds reçus, et les remboursements portent sur le capital emprunté. Coût total = versements moins fonds nets."
+      ]
+    },
+    {
+      "heading": "Exemple de prêt",
+      "paragraphs": [
+        "P = 50,000; i = 8%/12; n = 60; M ≈ 1,013.82. Frais = 500; Somme que vous recevez = 49,500."
+      ]
+    },
+    {
+      "heading": "Interpréter les résultats",
+      "paragraphs": [
+        "Comparez la charge à votre trésorerie. Les frais, garanties et conditions de remboursement anticipé peuvent modifier le coût. Le modèle suppose un prêt amortissable fixe, sans échéances saisonnières."
+      ]
+    }
   ]
 }

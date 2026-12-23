@@ -26,5 +26,25 @@
       "q": "Sind diese Zahlen exakt?",
       "a": "Es sind gute Schätzungen mit monatlicher Verzinsung. Banken runden teils anders, zählen Tage oder verlangen weitere Kosten."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnungsweise",
+      "paragraphs": [
+        "Firmenkreditrate M = P × i / (1 − (1 + i)^(-n)). Feste Vorabgebühren mindern den erhaltenen Betrag; getilgt wird der geliehene Betrag. Gesamtkosten entsprechen Raten minus Nettoerlös."
+      ]
+    },
+    {
+      "heading": "Kreditbeispiel",
+      "paragraphs": [
+        "P = 50,000; i = 8%/12; n = 60; M ≈ 1,013.82. Gebühren = 500; Auszahlungsbetrag = 49,500."
+      ]
+    },
+    {
+      "heading": "Kredite vergleichen",
+      "paragraphs": [
+        "Vergleichen Sie Ratenlast und Cashflow. Gebühren, Sicherheiten und Vorfälligkeitsregeln beeinflussen Kosten. Das Modell setzt einen festen Tilgungskredit voraus, keine saisonalen Raten."
+      ]
+    }
   ]
 }

@@ -3,7 +3,7 @@
   "name": "Payment Calculator",
   "category": "calculators",
   "title": "Payment Calculator - Monthly Payment or Pay-Off Time",
-  "description": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it. Free and private.",
+  "description": "Find the monthly payment for a loan or estimate payoff time from a fixed payment, with lump-sum options and full repayment schedule.",
   "summary": "Find the monthly payment for a loan, or how long a chosen payment takes to clear it.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Loan payment formula and payoff time",
+      "paragraphs": [
+        "The loan payment formula is M = P × i / (1 − (1 + i)^(-n)), with principal P, monthly interest i and number of monthly payments n. At zero interest, M = P/n. In payment-first mode, the calculator iterates the balance each month until it is repaid or the payment cannot cover interest."
+      ]
+    },
+    {
+      "heading": "Worked loan example",
+      "paragraphs": [
+        "P = 12,000; i = 8%/12; n = 36; M ≈ 376.04. Total repaid ≈ 13,537.44."
+      ]
+    },
+    {
+      "heading": "What to check when comparing loans",
+      "paragraphs": [
+        "A monthly payment must cover the interest and reduce principal for debt to fall. Use the time-to-payoff mode to compare feasible payments; extra principal payments reduce the remaining balance and can shorten repayment."
+      ]
+    }
   ]
 }

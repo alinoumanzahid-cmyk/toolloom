@@ -26,5 +26,25 @@
       "q": "Apakah angkanya pasti?",
       "a": "Ini perkiraan yang dekat dengan bunga bulanan. Pemberi pinjaman bisa membulatkan lain atau menambah biaya."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung pinjaman",
+      "paragraphs": [
+        "Jumlah dibiayai P = harga mobil + pajak + biaya dibiayai − uang muka − tukar tambah. Pilih pajak sebelum atau sesudah tukar tambah. Cicilan M = P × i / (1 − (1 + i)^(-n)), i bulanan dan n pembayaran; tanpa bunga M = P/n."
+      ]
+    },
+    {
+      "heading": "Contoh pinjaman",
+      "paragraphs": [
+        "Harga mobil: 30,000; Uang muka: 3,000; Nilai tukar tambah: 5,000; Biaya: 500; Pajak penjualan (%): 7% (Sebelum tukar tambah). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+      ]
+    },
+    {
+      "heading": "Membandingkan hasil",
+      "paragraphs": [
+        "Cicilan lebih rendah dapat berarti durasi lebih panjang dan bunga lebih banyak. Bandingkan pembiayaan, pembayaran ekstra dan total. Pajak dan biaya adalah masukan; periksa aturan lokal."
+      ]
+    }
   ]
 }

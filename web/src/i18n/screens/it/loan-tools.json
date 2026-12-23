@@ -41,6 +41,19 @@
     "col.payment": "Rata",
     "col.interest": "Interessi",
     "col.principal": "Capitale",
-    "col.balance": "Saldo"
+    "col.balance": "Saldo",
+    "forex.currency": "Valuta",
+    "deposit.months": "Mesi aggiuntivi",
+    "apr.cost": "Costo totale del prestito",
+    "loan.invalidFee": "Le spese trattenute devono essere inferiori all’importo del prestito.",
+    "loan.invalidLump": "Scegli un mese per il pagamento straordinario entro la durata del prestito.",
+    "loan.taxBasis": "Base dell’imposta sulle vendite",
+    "loan.afterTrade": "Dopo permuta",
+    "loan.beforeTrade": "Prima della permuta",
+    "loan.lump": "Rimborso straordinario del capitale",
+    "loan.lumpMonth": "Mese del versamento straordinario",
+    "loan.actualPayment": "Rata mensile con extra",
+    "loan.monthsSaved": "Mesi risparmiati",
+    "loan.currencyDefault": "Altro"
   }
 }

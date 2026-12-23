@@ -3,7 +3,7 @@
   "name": "Auto Loan Calculator",
   "category": "calculators",
   "title": "Auto Loan Calculator - Car Payment with Tax and Trade-In",
-  "description": "Work out your monthly car payment with down payment, trade-in, sales tax and fees. Free and private.",
+  "description": "Estimate a car loan with trade-in, taxes, fees, extra payments and a detailed repayment schedule with CSV export.",
   "summary": "Work out your monthly car payment with down payment, trade-in, sales tax and fees.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to calculate an auto loan payment",
+      "paragraphs": [
+        "The amount financed P equals vehicle price plus sales tax and financed fees, less down payment and trade-in. You can select whether sales tax is calculated before or after the trade-in credit. For a fixed-rate monthly loan, payment M = P × i / (1 − (1 + i)^(-n)), where i is the monthly interest rate and n the number of payments. At zero interest, divide P by n."
+      ]
+    },
+    {
+      "heading": "Worked loan example",
+      "paragraphs": [
+        "Car price: 30,000; Down payment: 3,000; Trade-in value: 5,000; Fees: 500; Sales tax (%): 7% (Before trade-in). P = 30,000 + 2,100 + 500 − 3,000 − 5,000 = 24,600. i = 7%/12; n = 60; M ≈ 487.11."
+      ]
+    },
+    {
+      "heading": "What to check when comparing loans",
+      "paragraphs": [
+        "A lower monthly payment can result from a longer term and more interest overall. Compare the amount financed, additional principal payments and total repaid. Tax basis and dealer fees are inputs rather than legal advice; actual rules vary by location."
+      ]
+    }
   ]
 }
