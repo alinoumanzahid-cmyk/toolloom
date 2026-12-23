@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "What annual percentage yield measures",
+      "paragraphs": [
+        "Annual percentage yield (APY) expresses the rate earned over one year when interest is compounded. For a nominal annual rate r as a decimal and n compounding intervals per year, APY = (1 + r/n)^n − 1. To recover the nominal rate, use r = n × ((1 + APY)^(1/n) − 1). These formulas assume a constant rate."
+      ]
+    },
+    {
+      "heading": "Worked example: same rate, different frequency",
+      "paragraphs": [
+        "Consider two accounts quoting a nominal annual rate of 4.8%. Monthly compounding produces approximately 4.91% APY, while quarterly compounding gives about 4.89% APY. With a 10,000 starting deposit and no additional contributions, that corresponds to approximately 490.70 or 488.71 interest over one year."
+      ]
+    },
+    {
+      "heading": "How to compare savings offers",
+      "paragraphs": [
+        "Compare APY with APY for the same balance and duration. Check whether a quoted rate is promotional, applies only to certain balance tiers, or comes with account fees. Our schedule uses the equivalent monthly growth rate (1 + APY)^(1/12) − 1 and your cash-flow timing to estimate balances. A bank may calculate or credit interest differently."
+      ]
+    }
   ]
 }

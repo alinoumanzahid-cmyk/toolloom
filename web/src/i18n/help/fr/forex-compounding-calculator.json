@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Comment fonctionne la capitalisation du forex",
+      "paragraphs": [
+        "Sans versements, un rendement constant r réinvesti pendant n périodes donne P × (1 + r)^n. P est le solde initial et r le taux décimal. Avec un versement D en fin de période, le nouveau solde vaut l’ancien × (1 + r) + D ; un versement initial bénéficie aussi du rendement de la période."
+      ]
+    },
+    {
+      "heading": "Exemple de projection forex",
+      "paragraphs": [
+        "Avec 2 000 au départ, 2 % par mois et 100 versés en fin de mois pendant six mois, le premier solde atteint 2 140 et le dernier 2 883,14. Les apports totalisent 2 600 et le gain estimé est 283,14."
+      ]
+    },
+    {
+      "heading": "Interpréter les résultats",
+      "paragraphs": [
+        "Testez différents versements et des rendements positifs ou négatifs pour distinguer capital et gains. Le modèle suppose un taux constant, ne simule ni volatilité ni levier et exclut spreads, commissions et impôts. Il ne prédit pas les résultats de trading."
+      ]
+    }
   ]
 }

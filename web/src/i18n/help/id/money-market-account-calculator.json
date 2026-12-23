@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Bagaimana bunga rekening pasar uang tumbuh",
+      "paragraphs": [
+        "APY sudah memperhitungkan penggabungan bunga dan tidak boleh digabung lagi seperti tingkat nominal. Tingkat bulanan ekuivalen adalah (1 + APY)^(1/12) − 1, dengan APY berbentuk desimal."
+      ]
+    },
+    {
+      "heading": "Contoh setoran rutin",
+      "paragraphs": [
+        "Saldo awal 5.000, APY tetap 4,5% dan setoran 100 setiap akhir bulan selama satu tahun menghasilkan estimasi 6.449,55. Total setoran 6.200 dan bunga 249,55. Setoran awal bulan tumbuh satu bulan lebih lama."
+      ]
+    },
+    {
+      "heading": "Yang harus diperiksa saat membandingkan rekening",
+      "paragraphs": [
+        "Tingkat berubah, saldo minimum, biaya dan aturan penarikan memengaruhi hasil nyata. Bandingkan mata uang, interval dan durasi yang sama. Grafik serta CSV menunjukkan proyeksi, bukan laporan rekening bank."
+      ]
+    }
   ]
 }

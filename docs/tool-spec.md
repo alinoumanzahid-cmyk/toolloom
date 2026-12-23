@@ -12,6 +12,7 @@ Each tool has `tools-spec/tools/<slug>.json` and test vectors in `tools-spec/vec
 | `description` | meta description, 70-160 characters |
 | `status` | `draft` or `published` |
 | `faq` | list of `{q, a}`; published tools need at least 3 |
+| `sections` | optional educational article sections, each with a heading and non-empty paragraphs, translated when the tool has translated help |
 | `related` | slugs of other tools; must exist |
 | `platforms` | subset of `web`, `android`, `ios` |
 

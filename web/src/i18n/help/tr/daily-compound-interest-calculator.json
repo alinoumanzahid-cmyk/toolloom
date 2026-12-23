@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Günlük bileşik getiri nasıl hesaplanır?",
+      "paragraphs": [
+        "Yatırım veya çekim olmadan d gün sonunda bakiye P × (1 + r)^d olur; r günlük ondalık orandır. Nominal yıllık oran 365 takvim gününe veya 260 hafta içi gününe bölünür. Günlük oran doğrudan kullanılır."
+      ]
+    },
+    {
+      "heading": "Kısmi yeniden yatırım örneği",
+      "paragraphs": [
+        "1.000 tutarında günde %0,1 getiri 30 gün boyunca tamamen yeniden yatırılırsa 1.030,44 olur. Pozitif kazancın yarısı yeniden yatırılırsa bakiye 1.015,11 ve toplam çekilen yaklaşık 15,11 olur."
+      ]
+    },
+    {
+      "heading": "Takvim ve varsayımlar",
+      "paragraphs": [
+        "Hafta içi ve başlangıç tarihini seçin; cumartesi ve pazar hariç tutulur, yerel tatiller edilmez. Yatırımlar bileşik getiri günlerinde yapılır, kayıplar bakiyeyi azaltır. Tahmini günlük kazançlar garanti değildir."
+      ]
+    }
   ]
 }

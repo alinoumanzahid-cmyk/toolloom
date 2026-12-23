@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How forex compounding works",
+      "paragraphs": [
+        "When a fixed return r is reinvested every period, the balance after n periods with no deposits is P × (1 + r)^n, where P is your starting balance and r is a decimal rate. With an end-of-period deposit D, each new balance is the previous balance × (1 + r) + D. A deposit made at the beginning earns that period’s return as well."
+      ]
+    },
+    {
+      "heading": "A worked forex projection",
+      "paragraphs": [
+        "Start with 2,000, assume a monthly return of 2%, and add 100 at the end of each of six months. The first month ends at 2,140. After six months, the projected balance is 2,883.14. Of that figure, 2,600 is the starting money and contributions, and 283.14 is projected growth."
+      ]
+    },
+    {
+      "heading": "How to read a forex projection",
+      "paragraphs": [
+        "Try a negative return, a lower positive return and alternative deposit amounts. Compare total contributions with the final balance to distinguish new capital from gains. The calculator assumes a constant rate, does not model market volatility or leverage, and excludes spreads, commissions and taxes. It is a mathematical estimate, not a forecast of trading results."
+      ]
+    }
   ]
 }

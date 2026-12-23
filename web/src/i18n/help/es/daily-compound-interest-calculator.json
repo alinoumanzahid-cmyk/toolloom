@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula la capitalización diaria",
+      "paragraphs": [
+        "Sin depósitos ni retiros, el saldo tras d días es P × (1 + r)^d, donde r es la tasa diaria decimal. La tasa nominal anual se divide por 365 días naturales o 260 días laborables. La tasa diaria se usa directamente."
+      ]
+    },
+    {
+      "heading": "Ejemplo con reinversión y retiros",
+      "paragraphs": [
+        "Con 1.000 al 0,1% diario durante 30 días, reinvertir todo da un saldo de 1.030,44. Si reinviertes la mitad de las ganancias positivas, quedan 1.015,11 de saldo y unos 15,11 de retiros acumulados."
+      ]
+    },
+    {
+      "heading": "Calendario y supuestos",
+      "paragraphs": [
+        "Selecciona días laborables y una fecha de inicio para excluir sábados y domingos. No se excluyen festivos locales. Los depósitos se hacen en días de capitalización y las pérdidas reducen el saldo. Las ganancias diarias estimadas no están garantizadas."
+      ]
+    }
   ]
 }

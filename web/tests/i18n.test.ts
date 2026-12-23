@@ -107,6 +107,14 @@ describe('translated tool screens', () => {
         expect(h.benefits).toHaveLength(spec.benefits.length);
         expect(h.examples).toHaveLength(spec.examples.length);
         expect(h.faq).toHaveLength(spec.faq.length);
+        if (spec.sections) {
+          expect(h.sections).toHaveLength(spec.sections.length);
+          h.sections.forEach((section: {heading: string; paragraphs: string[]}, index: number) => {
+            expect(section.heading.trim()).not.toBe('');
+            expect(section.paragraphs).toHaveLength(spec.sections[index].paragraphs.length);
+            expect(section.paragraphs.every(paragraph => paragraph.trim())).toBe(true);
+          });
+        }
       }
       expect(files.length).toBeGreaterThan(1);
     });

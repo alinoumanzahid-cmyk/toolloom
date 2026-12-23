@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Calcolo della capitalizzazione giornaliera",
+      "paragraphs": [
+        "Senza versamenti o prelievi, dopo d giorni il saldo è P × (1 + r)^d, con r tasso giornaliero decimale. Il tasso nominale annuo viene diviso per 365 giorni o 260 giorni feriali. Il tasso giornaliero è usato direttamente."
+      ]
+    },
+    {
+      "heading": "Esempio di reinvestimento parziale",
+      "paragraphs": [
+        "Con 1.000 allo 0,1% al giorno per 30 giorni, reinvestire tutto porta a 1.030,44. Reinvestire metà dei guadagni positivi lascia un saldo di 1.015,11 e prelievi cumulati di circa 15,11."
+      ]
+    },
+    {
+      "heading": "Calendario e ipotesi",
+      "paragraphs": [
+        "Seleziona giorni feriali e data iniziale per escludere sabato e domenica, ma non festività locali. I versamenti seguono i giorni di capitalizzazione. Le perdite riducono il saldo e i guadagni stimati non sono garantiti."
+      ]
+    }
   ]
 }

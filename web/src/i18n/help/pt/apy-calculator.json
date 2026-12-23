@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "O que o rendimento anual efetivo mede",
+      "paragraphs": [
+        "O APY inclui a capitalização ao longo de um ano. Para taxa nominal r em decimal e n períodos anuais, APY = (1 + r/n)^n − 1. A taxa nominal equivalente é r = n × ((1 + APY)^(1/n) − 1), com taxa constante."
+      ]
+    },
+    {
+      "heading": "Exemplo de diferentes frequências",
+      "paragraphs": [
+        "Taxa nominal de 4,8% rende cerca de 4,91% APY com capitalização mensal e 4,89% trimestral. Sobre 10.000 sem outros depósitos, os juros estimados em um ano são 490,70 e 488,71, respectivamente."
+      ]
+    },
+    {
+      "heading": "Como comparar contas",
+      "paragraphs": [
+        "Compare APY com APY, mantendo saldo e prazo iguais. Confira taxas promocionais, faixas de saldo e tarifas. O cronograma usa a taxa mensal equivalente (1 + APY)^(1/12) − 1 e o momento dos depósitos. O banco pode creditar juros de outra maneira."
+      ]
+    }
   ]
 }

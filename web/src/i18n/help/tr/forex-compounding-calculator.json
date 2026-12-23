@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Forex bileşik getirisi nasıl işler?",
+      "paragraphs": [
+        "Para yatırmadan sabit r getirisi n dönem yeniden yatırılırsa bakiye P × (1 + r)^n olur. P başlangıç bakiyesi, r ondalık orandır. D dönem sonu yatırımıyla yeni bakiye önceki × (1 + r) + D olur; dönem başında yatırılan tutar da o dönemin getirisini kazanır."
+      ]
+    },
+    {
+      "heading": "Forex tahmin örneği",
+      "paragraphs": [
+        "2.000 başlangıç, aylık %2 getiri ve altı ay boyunca ay sonunda 100 yatırımla ilk bakiye 2.140, son bakiye 2.883,14 olur. Toplam yatırılan 2.600, tahmini kazanç 283,14 tutarındadır."
+      ]
+    },
+    {
+      "heading": "Tahmini yorumlama",
+      "paragraphs": [
+        "Pozitif ve negatif getirileri, farklı yatırım tutarlarını deneyerek ana parayı kazançtan ayırın. Model sabit getiri varsayar, oynaklık ve kaldıraç modellemez; spread, komisyon ve vergi hariçtir. Bir işlem sonucu tahmini değildir."
+      ]
+    }
   ]
 }

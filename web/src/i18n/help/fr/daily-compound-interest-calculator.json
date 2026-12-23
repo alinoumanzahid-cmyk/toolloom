@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Calcul de la capitalisation quotidienne",
+      "paragraphs": [
+        "Sans versements ni retraits, le solde au bout de d jours vaut P × (1 + r)^d, où r est le taux journalier décimal. Le taux annuel nominal est divisé par 365 jours calendaires ou 260 jours de semaine ; un taux quotidien est utilisé directement."
+      ]
+    },
+    {
+      "heading": "Exemple de réinvestissement partiel",
+      "paragraphs": [
+        "Avec 1 000 à 0,1 % par jour pendant 30 jours, réinvestir tous les gains donne 1 030,44. Réinvestir la moitié des gains positifs laisse 1 015,11 sur le compte et environ 15,11 de retraits cumulés."
+      ]
+    },
+    {
+      "heading": "Calendrier et hypothèses",
+      "paragraphs": [
+        "Choisissez les jours de semaine et la date de début pour exclure samedis et dimanches. Les jours fériés locaux ne sont pas exclus. Les versements suivent les jours de capitalisation et les pertes diminuent le solde. Les gains projetés ne sont pas garantis."
+      ]
+    }
   ]
 }

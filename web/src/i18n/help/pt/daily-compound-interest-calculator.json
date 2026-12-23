@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como calcular a capitalização diária",
+      "paragraphs": [
+        "Sem depósitos ou retiradas, o saldo após d dias é P × (1 + r)^d, sendo r a taxa diária decimal. Dividimos a taxa nominal anual por 365 dias corridos ou 260 dias úteis. A taxa diária é usada diretamente."
+      ]
+    },
+    {
+      "heading": "Exemplo com reinvestimento e retirada",
+      "paragraphs": [
+        "Com 1.000 a 0,1% ao dia por 30 dias, reinvestir tudo resulta em 1.030,44. Reinvestir metade dos ganhos positivos deixa saldo de 1.015,11 e retiradas acumuladas de aproximadamente 15,11."
+      ]
+    },
+    {
+      "heading": "Escolhas de calendário",
+      "paragraphs": [
+        "Selecione dias úteis e data inicial para excluir sábados e domingos; feriados locais não são excluídos. Depósitos seguem dias de capitalização e perdas reduzem o saldo. Ganhos diários projetados não são garantidos."
+      ]
+    }
   ]
 }

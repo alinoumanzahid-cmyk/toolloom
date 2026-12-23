@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Comment les intérêts d’un compte monétaire augmentent",
+      "paragraphs": [
+        "L’APY intègre déjà la capitalisation et ne doit pas être traité comme un taux nominal. Le taux mensuel équivalent est (1 + APY)^(1/12) − 1, avec l’APY en décimal."
+      ]
+    },
+    {
+      "heading": "Exemple de versements réguliers",
+      "paragraphs": [
+        "Avec 5 000 au départ, 4,5 % d’APY constant et 100 versés en fin de mois pendant un an, le solde estimé est de 6 449,55. Les apports sont de 6 200, les intérêts de 249,55. Verser en début de mois donne un mois supplémentaire de croissance à chaque apport."
+      ]
+    },
+    {
+      "heading": "Points à vérifier avant de comparer",
+      "paragraphs": [
+        "Taux variables, solde minimum, frais et règles de retrait peuvent modifier les intérêts réels. Comparez devise, fréquence et durée identiques. Le graphique et le CSV montrent une estimation, pas un relevé bancaire."
+      ]
+    }
   ]
 }

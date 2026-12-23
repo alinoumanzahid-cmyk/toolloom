@@ -26,5 +26,25 @@
       "q": "Est-ce un conseil financier ?",
       "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Ce que mesure le rendement annuel effectif",
+      "paragraphs": [
+        "L’APY inclut la capitalisation sur un an. Avec un taux annuel nominal r en décimal et n capitalisations par an, APY = (1 + r/n)^n − 1. Le taux nominal équivalent est r = n × ((1 + APY)^(1/n) − 1), à taux constant."
+      ]
+    },
+    {
+      "heading": "Exemple de fréquence",
+      "paragraphs": [
+        "Un taux nominal de 4,8 % donne environ 4,91 % d’APY avec capitalisation mensuelle et 4,89 % trimestrielle. Pour 10 000 sans versements supplémentaires, les intérêts annuels estimés sont respectivement 490,70 et 488,71."
+      ]
+    },
+    {
+      "heading": "Comparer des offres d’épargne",
+      "paragraphs": [
+        "Comparez les APY pour le même solde et la même durée. Vérifiez promotions, tranches et frais. Le modèle utilise le taux mensuel équivalent (1 + APY)^(1/12) − 1 et le moment des versements. La banque peut créditer les intérêts autrement."
+      ]
+    }
   ]
 }

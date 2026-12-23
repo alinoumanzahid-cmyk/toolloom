@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona a capitalização no forex",
+      "paragraphs": [
+        "Sem depósitos, reinvestir um retorno fixo r por n períodos dá P × (1 + r)^n. P é o saldo inicial e r a taxa decimal. Com depósito D no fim do período, o novo saldo é o anterior × (1 + r) + D; depósitos no início também rendem naquele período."
+      ]
+    },
+    {
+      "heading": "Exemplo de projeção forex",
+      "paragraphs": [
+        "Comece com 2.000, retorno mensal de 2% e deposite 100 ao fim de cada mês por seis meses. O primeiro saldo é 2.140 e o final 2.883,14. O total aportado é 2.600; o crescimento projetado é 283,14."
+      ]
+    },
+    {
+      "heading": "Como interpretar a projeção",
+      "paragraphs": [
+        "Compare taxas positivas e negativas e diferentes depósitos para separar capital de ganhos. A estimativa pressupõe retorno constante, não simula volatilidade nem alavancagem e exclui spreads, comissões e impostos. Não é previsão de resultados de negociação."
+      ]
+    }
   ]
 }

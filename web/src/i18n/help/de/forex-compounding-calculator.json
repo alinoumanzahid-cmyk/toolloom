@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Wie Forex-Zinseszinsen funktionieren",
+      "paragraphs": [
+        "Wirkt in n Perioden jeweils die konstante Rendite r ohne Einzahlungen, ergibt sich P × (1 + r)^n. P ist das Anfangsguthaben, r die Dezimalrendite. Eine Einzahlung D am Periodenende ergibt als neuen Kontostand den bisherigen × (1 + r) + D; bei Einzahlung zu Beginn verdient D bereits die Periodenrendite."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Mit 2.000 Startguthaben, 2 % Monatsrendite und 100 Einzahlung am Monatsende über sechs Monate beträgt der erste Kontostand 2.140, der letzte 2.883,14. 2.600 sind eigene Einzahlungen, 283,14 prognostizierter Ertrag."
+      ]
+    },
+    {
+      "heading": "Prognose richtig interpretieren",
+      "paragraphs": [
+        "Variieren Sie Einzahlungen sowie positive und negative Renditen. Trennen Sie Kapital und Gewinne. Das Modell nimmt konstante Renditen an, simuliert weder Volatilität noch Hebel und berücksichtigt keine Spreads, Gebühren oder Steuern. Es ist keine Handelsprognose."
+      ]
+    }
   ]
 }

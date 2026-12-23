@@ -13,6 +13,11 @@ export function validateTool(tool, file, vectors, allSlugs) {
   need(typeof tool.description === 'string' && tool.description.length >= 70 && tool.description.length <= 160, 'description must be 70-160 characters');
   need(['draft', 'published'].includes(tool.status), 'status must be draft or published');
   need(Array.isArray(tool.faq) && tool.faq.every((f) => f && f.q && f.a), 'faq entries need q and a');
+  need(tool.sections === undefined || (Array.isArray(tool.sections) && tool.sections.length > 0 &&
+    tool.sections.every(section => typeof section?.heading === 'string' && section.heading.trim() &&
+      Array.isArray(section.paragraphs) && section.paragraphs.length > 0 &&
+      section.paragraphs.every(paragraph => typeof paragraph === 'string' && paragraph.trim()))),
+  'sections need a heading and non-empty paragraphs');
   need(Array.isArray(tool.related) && tool.related.every((s) => allSlugs.includes(s) && s !== tool.slug), 'related must list other existing tool slugs');
   need(Array.isArray(tool.platforms) && tool.platforms.length > 0 && tool.platforms.every((p) => PLATFORMS.includes(p)), 'platforms invalid');
   need(tool.privacy === undefined || (typeof tool.privacy === 'string' && tool.privacy.length > 0), 'privacy must be a non-empty string');

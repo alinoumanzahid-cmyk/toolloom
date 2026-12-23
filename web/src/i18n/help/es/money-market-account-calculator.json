@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo crecen los intereses de una cuenta monetaria",
+      "paragraphs": [
+        "El APY incluye la capitalización, por lo que no debe volver a capitalizarse como tasa nominal. La tasa mensual equivalente es (1 + APY)^(1/12) − 1, usando APY en decimal."
+      ]
+    },
+    {
+      "heading": "Ejemplo con ahorro periódico",
+      "paragraphs": [
+        "Con 5.000, APY constante del 4,5% y 100 al final de cada mes durante un año, el saldo estimado es 6.449,55. Los aportes suman 6.200 y el interés 249,55. Depositar al inicio da un mes adicional de crecimiento a cada aporte."
+      ]
+    },
+    {
+      "heading": "Qué revisar antes de comparar cuentas",
+      "paragraphs": [
+        "Las tasas, saldos mínimos, comisiones y condiciones de retiro pueden cambiar los resultados reales. Compara con la misma moneda, periodicidad y plazo. El gráfico y CSV muestran depósitos, intereses y saldos estimados; no son un extracto bancario."
+      ]
+    }
   ]
 }

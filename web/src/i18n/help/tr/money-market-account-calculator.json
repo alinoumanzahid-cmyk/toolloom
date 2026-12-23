@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Para piyasası hesabında faiz nasıl artar?",
+      "paragraphs": [
+        "APY zaten bileşik faizi içerir ve nominal oranmış gibi tekrar bileşik hesaplanmamalıdır. Eşdeğer aylık oran (1 + APY)^(1/12) − 1 olup APY ondalık olarak kullanılır."
+      ]
+    },
+    {
+      "heading": "Düzenli yatırımlı örnek",
+      "paragraphs": [
+        "Başlangıç 5.000, sabit %4,5 APY ve bir yıl ay sonunda 100 yatırımla tahmini son bakiye 6.449,55 olur. Yatırılan 6.200, faiz 249,55 tutarındadır. Ay başı yatırımları her katkıya ek bir ay kazandırır."
+      ]
+    },
+    {
+      "heading": "Hesap karşılaştırırken kontrol edin",
+      "paragraphs": [
+        "Değişken oran, asgari bakiye, ücret ve çekim koşulları gerçek getiriyi değiştirebilir. Aynı para birimi, sıklık ve vadeyi kullanın. Grafik ve CSV tahmini nakit akışını gösterir, banka ekstresi değildir."
+      ]
+    }
   ]
 }

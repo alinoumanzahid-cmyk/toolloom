@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Tägliche Zinseszinsen berechnen",
+      "paragraphs": [
+        "Ohne Einzahlungen oder Auszahlungen gilt nach d Tagen P × (1 + r)^d, wobei r die Dezimal-Tagesrendite ist. Nominaler Jahreszins wird durch 365 Kalendertage oder 260 Wochentage geteilt. Eine Tagesrate wird direkt genutzt."
+      ]
+    },
+    {
+      "heading": "Beispiel mit teilweiser Wiederanlage",
+      "paragraphs": [
+        "Bei 1.000 und 0,1 % Tagesrendite ergeben 30 Tage volle Wiederanlage 1.030,44. Bei Wiederanlage der Hälfte positiver Erträge bleiben 1.015,11 Guthaben und etwa 15,11 Auszahlungen."
+      ]
+    },
+    {
+      "heading": "Kalender und Annahmen",
+      "paragraphs": [
+        "Wählen Sie Wochentage und Startdatum zum Ausschluss von Samstagen und Sonntagen, nicht jedoch lokalen Feiertagen. Einzahlungen folgen den Zinstagen; Verluste senken das Guthaben. Prognostizierte Tagesrenditen sind nicht garantiert."
+      ]
+    }
   ]
 }

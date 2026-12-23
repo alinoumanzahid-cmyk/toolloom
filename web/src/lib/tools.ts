@@ -1,6 +1,7 @@
 import generated from '@/generated/tools.json';
 
 export type Faq = { q: string; a: string };
+export type ToolSection = { heading: string; paragraphs: string[] };
 export type Tool = {
   slug: string;
   name: string;
@@ -14,6 +15,7 @@ export type Tool = {
   benefits: string[];
   examples: string[];
   faq: Faq[];
+  sections?: ToolSection[];
   related: string[];
   platforms: string[];
 };

@@ -92,3 +92,12 @@ test('daily compounding supports weekday calendars and partial reinvestment', as
   await page.getByLabel('Days to compound').selectOption('all');
   await expect(page.getByTestId('gr-main')).toHaveText('$1,157.63');
 });
+
+test('finance articles render as localized, visible educational content', async ({ page }) => {
+  await page.goto('/forex-compounding-calculator');
+  await expect(page.getByRole('heading', {name: 'How forex compounding works'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'A worked forex projection'})).toBeVisible();
+  await page.goto('/es/apy-calculator');
+  await expect(page.getByRole('heading', {name: 'Qué mide la rentabilidad anual efectiva'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Ejemplo de frecuencia de capitalización'})).toBeVisible();
+});

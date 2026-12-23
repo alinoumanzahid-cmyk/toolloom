@@ -34,6 +34,11 @@ if (process.argv[2] === '--locale') {
     let h; try { h = read(p); } catch (e) { fail(`${code}/${slug}: invalid JSON`); continue; }
     const t = tools[slug];
     for (const f of ['howTo', 'benefits', 'examples']) if (!Array.isArray(h[f]) || h[f].length !== t[f].length || h[f].some((x) => typeof x !== 'string' || !x.trim())) fail(`help/${code}/${slug}: ${f} must have ${t[f].length} non-empty strings`);
+    if (t.sections && (!Array.isArray(h.sections) || h.sections.length !== t.sections.length ||
+      h.sections.some((section, i) => !section?.heading?.trim() ||
+        !Array.isArray(section.paragraphs) || section.paragraphs.length !== t.sections[i].paragraphs.length ||
+        section.paragraphs.some(paragraph => typeof paragraph !== 'string' || !paragraph.trim()))))
+      fail(`help/${code}/${slug}: sections must match the English educational sections`);
     if (!Array.isArray(h.faq) || h.faq.length !== t.faq.length || h.faq.some((x) => !x?.q?.trim() || !x?.a?.trim())) fail(`help/${code}/${slug}: faq must have ${t.faq.length} items with q and a`);
   }
   console.log(bad ? `${bad} problem(s)` : `OK: ${code}`);

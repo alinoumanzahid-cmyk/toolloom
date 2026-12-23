@@ -9,7 +9,7 @@ ToolLoom's finance tools are benchmarked against The Calculator Site and tested 
 - Distinguish principal, cash flows, fees, interest or investment returns, and final balances when applicable.
 - Use readable summaries, useful charts or schedules, and CSV export where a schedule or breakdown is valuable.
 - Offer immediate results and useful validation for invalid, extreme, zero and negative inputs where applicable.
-- Explain the calculation with original examples, formulas, assumptions, limitations and appropriate financial information disclosures.
+- Explain the calculation with original educational sections covering the formula and variables, an independently checked worked example, interpretation of the results and relevant assumptions. Translate these sections to every supported language and render them as indexable text below the calculator.
 - Maintain existing URLs, metadata, related tools, mobile layouts, keyboard accessibility and all 15 language versions.
 - Keep calculations local where possible. Test formulas with independently computed examples, boundary cases and browser interactions.
 

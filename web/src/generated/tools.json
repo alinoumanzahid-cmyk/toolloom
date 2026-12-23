@@ -432,6 +432,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "What annual percentage yield measures",
+        "paragraphs": [
+          "Annual percentage yield (APY) expresses the rate earned over one year when interest is compounded. For a nominal annual rate r as a decimal and n compounding intervals per year, APY = (1 + r/n)^n − 1. To recover the nominal rate, use r = n × ((1 + APY)^(1/n) − 1). These formulas assume a constant rate."
+        ]
+      },
+      {
+        "heading": "Worked example: same rate, different frequency",
+        "paragraphs": [
+          "Consider two accounts quoting a nominal annual rate of 4.8%. Monthly compounding produces approximately 4.91% APY, while quarterly compounding gives about 4.89% APY. With a 10,000 starting deposit and no additional contributions, that corresponds to approximately 490.70 or 488.71 interest over one year."
+        ]
+      },
+      {
+        "heading": "How to compare savings offers",
+        "paragraphs": [
+          "Compare APY with APY for the same balance and duration. Check whether a quoted rate is promotional, applies only to certain balance tiers, or comes with account fees. Our schedule uses the equivalent monthly growth rate (1 + APY)^(1/12) − 1 and your cash-flow timing to estimate balances. A bank may calculate or credit interest differently."
+        ]
+      }
     ]
   },
   {
@@ -1870,6 +1890,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How daily compounding is calculated",
+        "paragraphs": [
+          "Without extra deposits or payouts, the balance after d days is P × (1 + r)^d, where r is the decimal daily rate. If you enter a nominal annual rate, the calculator divides it by 365 for calendar days or 260 for weekdays. If you enter a daily rate, it uses that rate directly."
+        ]
+      },
+      {
+        "heading": "Example: reinvesting earnings or taking payouts",
+        "paragraphs": [
+          "At a starting balance of 1,000 and a constant daily return of 0.1%, full reinvestment for 30 days gives 1,030.44. Reinvesting only half of positive earnings instead leaves a balance of 1,015.11 and accumulated payouts of about 15.11. Reduced reinvestment changes both the future balance and the amount withdrawn."
+        ]
+      },
+      {
+        "heading": "Calendar choices and assumptions",
+        "paragraphs": [
+          "Choose a weekday-only schedule and start date if Saturdays and Sundays should not compound. Local public holidays are not removed; contributions occur only on counted compounding days. A negative return reduces the principal and is never treated as a payout. Actual investment returns fluctuate; projected daily gains should not be viewed as guaranteed."
+        ]
+      }
     ]
   },
   {
@@ -2694,6 +2734,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How forex compounding works",
+        "paragraphs": [
+          "When a fixed return r is reinvested every period, the balance after n periods with no deposits is P × (1 + r)^n, where P is your starting balance and r is a decimal rate. With an end-of-period deposit D, each new balance is the previous balance × (1 + r) + D. A deposit made at the beginning earns that period’s return as well."
+        ]
+      },
+      {
+        "heading": "A worked forex projection",
+        "paragraphs": [
+          "Start with 2,000, assume a monthly return of 2%, and add 100 at the end of each of six months. The first month ends at 2,140. After six months, the projected balance is 2,883.14. Of that figure, 2,600 is the starting money and contributions, and 283.14 is projected growth."
+        ]
+      },
+      {
+        "heading": "How to read a forex projection",
+        "paragraphs": [
+          "Try a negative return, a lower positive return and alternative deposit amounts. Compare total contributions with the final balance to distinguish new capital from gains. The calculator assumes a constant rate, does not model market volatility or leverage, and excludes spreads, commissions and taxes. It is a mathematical estimate, not a forecast of trading results."
+        ]
+      }
     ]
   },
   {
@@ -4731,6 +4791,26 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How money market account interest grows",
+        "paragraphs": [
+          "Money market accounts typically earn interest on the account balance. The quoted APY already reflects compounding, so it should not be compounded again as if it were a nominal rate. For monthly estimates, the equivalent rate is (1 + APY)^(1/12) − 1, with APY expressed as a decimal."
+        ]
+      },
+      {
+        "heading": "Example with recurring savings",
+        "paragraphs": [
+          "Suppose you deposit 5,000, earn a constant 4.5% APY, and add 100 at the end of every month for one year. The estimated final balance is 6,449.55. You contributed 6,200, so the projected interest is 249.55. Switching to beginning-of-month deposits gives each new deposit an extra month to grow."
+        ]
+      },
+      {
+        "heading": "What to check before comparing accounts",
+        "paragraphs": [
+          "Rates can change during the projection. Minimum balances, account fees and withdrawal rules can also affect actual earnings. Use consistent currency, contribution intervals and time horizons when comparing offers. The chart and CSV help you understand the timing of deposits, interest and balances; they do not represent a bank statement."
+        ]
+      }
     ]
   },
   {

@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cosa misura il rendimento annuo effettivo",
+      "paragraphs": [
+        "L’APY include la capitalizzazione annuale. Con tasso nominale r in decimale e n capitalizzazioni annue, APY = (1 + r/n)^n − 1. Il tasso nominale equivalente è r = n × ((1 + APY)^(1/n) − 1), a tasso costante."
+      ]
+    },
+    {
+      "heading": "Esempio di frequenza",
+      "paragraphs": [
+        "Un tasso nominale del 4,8% produce circa 4,91% APY con capitalizzazione mensile e 4,89% trimestrale. Su 10.000 senza altri versamenti, gli interessi annui stimati sono rispettivamente 490,70 e 488,71."
+      ]
+    },
+    {
+      "heading": "Confrontare offerte di risparmio",
+      "paragraphs": [
+        "Confronta APY a parità di saldo e durata. Controlla tassi promozionali, fasce di saldo e costi. La proiezione usa il tasso mensile equivalente (1 + APY)^(1/12) − 1 e il momento dei versamenti. La banca può usare modalità diverse."
+      ]
+    }
   ]
 }

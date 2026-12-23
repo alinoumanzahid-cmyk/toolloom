@@ -1,7 +1,8 @@
 import type { Locale } from './config';
+import type { ToolSection } from '@/lib/tools';
 
 type Dict = Record<string, string>;
-export type Help = { howTo: string[]; benefits: string[]; examples: string[]; faq: { q: string; a: string }[] };
+export type Help = { howTo: string[]; benefits: string[]; examples: string[]; faq: { q: string; a: string }[]; sections?: ToolSection[] };
 
 /**
  * Tools whose screen (labels, buttons, messages) and help text are translated.

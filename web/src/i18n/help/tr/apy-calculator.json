@@ -26,5 +26,25 @@
       "q": "Bu yatırım tavsiyesi mi?",
       "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Efektif yıllık getiri neyi ölçer?",
+      "paragraphs": [
+        "APY bir yıllık bileşik getiriyi gösterir. Ondalık nominal yıllık oran r ve yılda n bileşik dönem için APY = (1 + r/n)^n − 1. Eşdeğer nominal oran r = n × ((1 + APY)^(1/n) − 1) olur. Oran sabit varsayılır."
+      ]
+    },
+    {
+      "heading": "Farklı sıklıklara örnek",
+      "paragraphs": [
+        "%4,8 nominal oran aylık bileşik olarak yaklaşık %4,91 APY, üç aylık olarak %4,89 APY verir. Ek yatırım olmaksızın 10.000 tutarda yıllık tahmini faiz sırasıyla 490,70 ve 488,71 olur."
+      ]
+    },
+    {
+      "heading": "Tasarruf tekliflerini karşılaştırma",
+      "paragraphs": [
+        "Aynı bakiye ve vadede APY değerlerini karşılaştırın. Promosyon oranlarını, bakiye dilimlerini ve ücretleri kontrol edin. Tahmin eşdeğer aylık oranı (1 + APY)^(1/12) − 1 ve yatırma zamanını kullanır. Bankanın faiz kaydı farklı olabilir."
+      ]
+    }
   ]
 }

@@ -98,6 +98,13 @@ export async function ToolPage({ slug, locale: rawLocale = 'en', children }: { s
         <h2>{full ? t(ui, 'tool.examples') : 'Examples'}</h2>
         <ul>{text.examples.map((s) => <li key={s}>{s}</li>)}</ul>
 
+        {text.sections?.map((section) => (
+          <section key={section.heading}>
+            <h2>{section.heading}</h2>
+            {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          </section>
+        ))}
+
         <h2>{full ? t(ui, 'tool.faq') : 'Frequently asked questions'}</h2>
         {text.faq.map((f) => (
           <details key={f.q}>

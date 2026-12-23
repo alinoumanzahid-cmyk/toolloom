@@ -26,5 +26,25 @@
       "q": "Isso é aconselhamento financeiro?",
       "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Como uma conta de mercado monetário rende",
+      "paragraphs": [
+        "O APY já inclui a capitalização e não deve ser capitalizado novamente como taxa nominal. Para estimativas mensais, a taxa equivalente é (1 + APY)^(1/12) − 1, com APY em decimal."
+      ]
+    },
+    {
+      "heading": "Exemplo com depósitos recorrentes",
+      "paragraphs": [
+        "Com 5.000 iniciais, APY de 4,5% e 100 depositados ao fim de cada mês por um ano, o saldo estimado é 6.449,55. Os aportes totalizam 6.200 e os juros 249,55. Depositar no início proporciona um mês extra de crescimento a cada aporte."
+      ]
+    },
+    {
+      "heading": "O que verificar ao comparar contas",
+      "paragraphs": [
+        "Taxas variáveis, saldos mínimos, tarifas e regras de saque podem mudar o resultado real. Use a mesma moeda, frequência e prazo. Gráfico e CSV mostram depósitos, juros e saldos estimados, não um extrato bancário."
+      ]
+    }
   ]
 }

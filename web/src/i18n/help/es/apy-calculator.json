@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Qué mide la rentabilidad anual efectiva",
+      "paragraphs": [
+        "APY expresa el rendimiento anual incluyendo la capitalización. Con una tasa nominal r en decimal y n intervalos al año, APY = (1 + r/n)^n − 1. La fórmula inversa es r = n × ((1 + APY)^(1/n) − 1), suponiendo una tasa constante."
+      ]
+    },
+    {
+      "heading": "Ejemplo de frecuencia de capitalización",
+      "paragraphs": [
+        "Una tasa nominal del 4,8% da aproximadamente 4,91% APY con capitalización mensual y 4,89% trimestral. Con 10.000 iniciales y sin depósitos, los intereses anuales estimados son 490,70 y 488,71 respectivamente."
+      ]
+    },
+    {
+      "heading": "Comparar ofertas de ahorro",
+      "paragraphs": [
+        "Compara APY con APY para el mismo saldo y plazo. Revisa tasas promocionales, tramos y comisiones. La proyección usa la tasa mensual equivalente (1 + APY)^(1/12) − 1 y el momento de los depósitos. El banco puede acreditar intereses de otra forma."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung compounding harian",
+      "paragraphs": [
+        "Tanpa setoran atau penarikan, saldo setelah d hari adalah P × (1 + r)^d, dengan r tingkat desimal harian. Tingkat nominal tahunan dibagi 365 hari kalender atau 260 hari kerja. Tingkat harian digunakan langsung."
+      ]
+    },
+    {
+      "heading": "Contoh reinvestasi sebagian",
+      "paragraphs": [
+        "Saldo 1.000 dengan hasil harian 0,1% selama 30 hari menjadi 1.030,44 jika seluruh hasil diinvestasikan kembali. Reinvestasi setengah keuntungan positif menyisakan saldo 1.015,11 dan penarikan sekitar 15,11."
+      ]
+    },
+    {
+      "heading": "Kalender dan asumsi",
+      "paragraphs": [
+        "Pilih hari kerja dan tanggal mulai untuk mengecualikan Sabtu dan Minggu, bukan hari libur setempat. Setoran mengikuti hari penggabungan dan kerugian mengurangi saldo. Proyeksi keuntungan harian tidak dijamin."
+      ]
+    }
   ]
 }

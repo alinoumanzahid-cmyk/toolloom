@@ -45,5 +45,25 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How daily compounding is calculated",
+      "paragraphs": [
+        "Without extra deposits or payouts, the balance after d days is P × (1 + r)^d, where r is the decimal daily rate. If you enter a nominal annual rate, the calculator divides it by 365 for calendar days or 260 for weekdays. If you enter a daily rate, it uses that rate directly."
+      ]
+    },
+    {
+      "heading": "Example: reinvesting earnings or taking payouts",
+      "paragraphs": [
+        "At a starting balance of 1,000 and a constant daily return of 0.1%, full reinvestment for 30 days gives 1,030.44. Reinvesting only half of positive earnings instead leaves a balance of 1,015.11 and accumulated payouts of about 15.11. Reduced reinvestment changes both the future balance and the amount withdrawn."
+      ]
+    },
+    {
+      "heading": "Calendar choices and assumptions",
+      "paragraphs": [
+        "Choose a weekday-only schedule and start date if Saturdays and Sundays should not compound. Local public holidays are not removed; contributions occur only on counted compounding days. A negative return reduces the principal and is never treated as a payout. Actual investment returns fluctuate; projected daily gains should not be viewed as guaranteed."
+      ]
+    }
   ]
 }

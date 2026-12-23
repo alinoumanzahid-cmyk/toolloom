@@ -26,5 +26,25 @@
       "q": "¿Es asesoramiento financiero?",
       "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona la capitalización en forex",
+      "paragraphs": [
+        "Si se reinvierte una rentabilidad fija r durante n períodos sin depósitos, el saldo es P × (1 + r)^n. P es el saldo inicial y r la tasa decimal. Con un depósito D al final, cada saldo nuevo es el anterior × (1 + r) + D; al inicio, el depósito también gana la rentabilidad del período."
+      ]
+    },
+    {
+      "heading": "Ejemplo de proyección forex",
+      "paragraphs": [
+        "Con 2.000 iniciales, una rentabilidad mensual del 2% y 100 depositados al final de cada mes durante seis meses, el primer saldo es 2.140 y el final 2.883,14. Los aportes suman 2.600; el crecimiento estimado es 283,14."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar los resultados",
+      "paragraphs": [
+        "Prueba tasas positivas y negativas y distintos depósitos. Separa los aportes de las ganancias. La proyección supone una tasa constante, no simula volatilidad ni apalancamiento y excluye diferenciales, comisiones e impuestos. Es una estimación matemática, no una previsión bursátil."
+      ]
+    }
   ]
 }

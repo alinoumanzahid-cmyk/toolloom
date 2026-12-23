@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come funziona la capitalizzazione nel forex",
+      "paragraphs": [
+        "Senza versamenti, reinvestendo un rendimento costante r per n periodi si ottiene P × (1 + r)^n. P è il saldo iniziale e r il tasso decimale. Con un versamento D a fine periodo, il nuovo saldo è il precedente × (1 + r) + D; a inizio periodo D beneficia anche del rendimento."
+      ]
+    },
+    {
+      "heading": "Esempio di proiezione forex",
+      "paragraphs": [
+        "Con 2.000, rendimento mensile del 2% e 100 versati a fine mese per sei mesi, il primo saldo è 2.140 e l’ultimo 2.883,14. I versamenti totali sono 2.600 e la crescita stimata è 283,14."
+      ]
+    },
+    {
+      "heading": "Interpretare la proiezione",
+      "paragraphs": [
+        "Prova rendimenti positivi e negativi e importi diversi per distinguere capitale e guadagni. La stima assume un tasso costante, non simula volatilità o leva ed esclude spread, commissioni e imposte. Non è una previsione di trading."
+      ]
+    }
   ]
 }

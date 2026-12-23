@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Wie Geldmarktkonten Zinsen verdienen",
+      "paragraphs": [
+        "APY berücksichtigt bereits den Zinseszins und darf nicht nochmals wie ein Nominalzins verzinst werden. Der äquivalente Monatszins ist (1 + APY)^(1/12) − 1, mit APY als Dezimalzahl."
+      ]
+    },
+    {
+      "heading": "Beispiel mit Sparraten",
+      "paragraphs": [
+        "Aus 5.000 Anfangsguthaben, konstant 4,5 % APY und 100 am Ende jedes Monats über ein Jahr werden geschätzt 6.449,55. Davon sind 6.200 eigene Einzahlungen und 249,55 Zinsen. Einzahlungen zu Monatsbeginn wachsen jeweils einen Monat länger."
+      ]
+    },
+    {
+      "heading": "Was beim Vergleich zu beachten ist",
+      "paragraphs": [
+        "Variable Zinsen, Mindestguthaben, Gebühren und Abhebungsregeln können den tatsächlichen Ertrag verändern. Nutzen Sie gleiche Währung, Einzahlungsintervalle und Laufzeit. Diagramm und CSV zeigen geschätzte Geldflüsse und Guthaben, keinen Kontoauszug."
+      ]
+    }
   ]
 }

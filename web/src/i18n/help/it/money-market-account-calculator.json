@@ -26,5 +26,25 @@
       "q": "È consulenza finanziaria?",
       "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come maturano gli interessi sul conto monetario",
+      "paragraphs": [
+        "L’APY include già la capitalizzazione e non va capitalizzato di nuovo come tasso nominale. Il tasso mensile equivalente è (1 + APY)^(1/12) − 1, con APY espresso in decimale."
+      ]
+    },
+    {
+      "heading": "Esempio con versamenti regolari",
+      "paragraphs": [
+        "Con 5.000 iniziali, APY costante del 4,5% e 100 versati a fine mese per un anno, il saldo stimato è 6.449,55. Di questi, 6.200 sono versamenti e 249,55 interessi. Versare a inizio mese offre un mese in più di crescita a ciascun versamento."
+      ]
+    },
+    {
+      "heading": "Cosa controllare quando confronti conti",
+      "paragraphs": [
+        "Tassi variabili, saldo minimo, costi e regole di prelievo possono cambiare gli interessi effettivi. Usa stessa valuta, frequenza e durata. Grafico e CSV mostrano una proiezione dei flussi, non un estratto conto."
+      ]
+    }
   ]
 }

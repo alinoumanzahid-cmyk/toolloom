@@ -26,5 +26,25 @@
       "q": "Ist das eine Finanzberatung?",
       "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Was die effektive Jahresrendite misst",
+      "paragraphs": [
+        "APY berücksichtigt den Zinseszins eines Jahres. Bei nominalem Jahreszins r als Dezimalzahl und n Zinsperioden gilt APY = (1 + r/n)^n − 1. Umgekehrt gilt r = n × ((1 + APY)^(1/n) − 1), jeweils bei konstantem Zins."
+      ]
+    },
+    {
+      "heading": "Beispiel: unterschiedliche Zinsperioden",
+      "paragraphs": [
+        "Bei 4,8 % Nominalzins ergibt monatliche Verzinsung etwa 4,91 % APY und vierteljährliche 4,89 %. Auf 10.000 ohne weitere Einzahlungen ergeben sich geschätzt 490,70 bzw. 488,71 Jahreszinsen."
+      ]
+    },
+    {
+      "heading": "Sparangebote vergleichen",
+      "paragraphs": [
+        "Vergleichen Sie APY bei gleichem Guthaben und gleicher Laufzeit. Prüfen Sie Aktionszinsen, Guthabenstufen und Gebühren. Die Prognose nutzt den äquivalenten Monatszins (1 + APY)^(1/12) − 1 sowie Einzahlungszeitpunkte. Banken können Zinsen anders gutschreiben."
+      ]
+    }
   ]
 }

@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara kerja compounding forex",
+      "paragraphs": [
+        "Tanpa setoran, imbal hasil tetap r yang diinvestasikan kembali selama n periode menghasilkan P × (1 + r)^n. P adalah saldo awal dan r tingkat desimal. Jika D disetor di akhir periode, saldo baru adalah saldo sebelumnya × (1 + r) + D; setoran awal turut memperoleh hasil periode itu."
+      ]
+    },
+    {
+      "heading": "Contoh proyeksi forex",
+      "paragraphs": [
+        "Saldo awal 2.000, hasil bulanan 2%, dan setoran 100 di akhir setiap bulan selama enam bulan menghasilkan saldo akhir bulan pertama 2.140 dan akhir 2.883,14. Total setoran 2.600 dan pertumbuhan diproyeksikan 283,14."
+      ]
+    },
+    {
+      "heading": "Menafsirkan proyeksi",
+      "paragraphs": [
+        "Coba imbal hasil positif dan negatif serta setoran berbeda untuk memisahkan modal dari keuntungan. Model menggunakan hasil tetap, tidak memodelkan volatilitas atau leverage dan tidak memasukkan spread, komisi maupun pajak. Ini bukan prediksi hasil perdagangan."
+      ]
+    }
   ]
 }

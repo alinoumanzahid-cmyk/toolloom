@@ -26,5 +26,25 @@
       "q": "Apakah ini nasihat keuangan?",
       "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Apa yang diukur APY",
+      "paragraphs": [
+        "APY memperhitungkan penggabungan hasil selama satu tahun. Untuk tingkat nominal tahunan r berbentuk desimal dan n interval per tahun, APY = (1 + r/n)^n − 1. Tingkat nominal ekuivalen adalah r = n × ((1 + APY)^(1/n) − 1), dengan asumsi tingkat tetap."
+      ]
+    },
+    {
+      "heading": "Contoh frekuensi berbeda",
+      "paragraphs": [
+        "Tingkat nominal 4,8% menghasilkan APY sekitar 4,91% jika bulanan dan 4,89% jika triwulanan. Saldo 10.000 tanpa setoran tambahan menghasilkan estimasi bunga tahunan 490,70 dan 488,71."
+      ]
+    },
+    {
+      "heading": "Membandingkan rekening tabungan",
+      "paragraphs": [
+        "Bandingkan APY pada saldo dan durasi sama. Periksa tingkat promosi, batas saldo dan biaya. Proyeksi menggunakan tingkat bulanan ekuivalen (1 + APY)^(1/12) − 1 serta waktu setoran. Bank mungkin mengkredit bunga secara berbeda."
+      ]
+    }
   ]
 }
