@@ -766,6 +766,31 @@
       "name": "Calculadora de reunificación de deudas",
       "title": "Reunificación de deudas - ¿Sale más barato un préstamo?",
       "summary": "Compara tus deudas con un solo préstamo nuevo, incluida su comisión."
+    },
+    "depreciation-calculator": {
+      "name": "Calculadora de depreciación",
+      "title": "Calculadora de depreciación - Línea recta y saldo decreciente",
+      "summary": "Calcula la depreciación anual y el valor en libros con cuatro métodos."
+    },
+    "budget-calculator": {
+      "name": "Calculadora de presupuesto",
+      "title": "Calculadora de presupuesto - Mensual y regla 50/30/20",
+      "summary": "Planifica tu dinero del mes y compáralo con la guía 50/30/20."
+    },
+    "cash-back-or-low-interest-calculator": {
+      "name": "Calculadora de reembolso o interés bajo",
+      "title": "¿Reembolso o interés bajo? Calculadora comparativa",
+      "summary": "Compara un reembolso con un préstamo barato y ve cuál cuesta menos."
+    },
+    "annuity-payout-calculator": {
+      "name": "Calculadora de cobro de anualidad",
+      "title": "Calculadora de anualidad - Renta mensual de un capital",
+      "summary": "Mira cuánto puede pagar un capital cada mes o cuánto durará."
+    },
+    "roth-ira-calculator": {
+      "name": "Calculadora de Roth IRA",
+      "title": "Calculadora de Roth IRA - Crecimiento sin impuestos",
+      "summary": "Estima el valor de una Roth IRA y compáralo con una cuenta gravada."
     }
   }
 }

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce saldo, aportación anual, rentabilidad, años e impuesto.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Muestra lo ganado por crecer sin impuestos.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "10.000 más 6.000 al año al 7% durante 30 años llegan a 642.887,27.",
+    "En una cuenta gravada al 22% el mismo dinero llega a 480.877,08."
+  ],
+  "faq": [
+    {
+      "q": "¿Los retiros de una Roth IRA están exentos?",
+      "a": "Los cualificados sí. Los anticipados pueden pagar impuestos o multas."
+    },
+    {
+      "q": "¿Cuál es el límite de aportación?",
+      "a": "Cambia según año e ingresos. Consulta la web del IRS."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

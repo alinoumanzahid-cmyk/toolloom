@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci il reddito netto e le spese per gruppo.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Mostra cosa resta e la ripartizione.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Con 5.000 di reddito e 4.250 previsti restano 750,00 al mese.",
+    "In quel budget le necessità sono il 63,0%, oltre il 50%."
+  ],
+  "faq": [
+    {
+      "q": "Cos’è la regola 50/30/20?",
+      "a": "Metà per le necessità, 30% per i desideri, 20% al risparmio."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

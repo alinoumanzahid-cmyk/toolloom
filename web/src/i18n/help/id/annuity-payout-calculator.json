@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan dana, imbal hasil, dan tahun atau pencairan.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Dua arah: jumlah atau lama.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "500.000 pada 5% selama 25 tahun memberi 2.922,95 per bulan.",
+    "500.000 pada 5% dicairkan 3.000 bertahan 23 tahun 9 bulan."
+  ],
+  "faq": [
+    {
+      "q": "Pencairan di awal atau akhir?",
+      "a": "Di akhir setiap periode."
+    },
+    {
+      "q": "Apakah inflasi dihitung?",
+      "a": "Tidak. Kurangi imbal hasil dengan inflasi yang diperkirakan."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

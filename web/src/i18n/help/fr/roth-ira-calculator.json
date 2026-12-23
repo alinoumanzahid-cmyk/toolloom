@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez solde, versement annuel, rendement, années et impôt.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Montre le gain d’une croissance non imposée.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "10 000 plus 6 000 par an à 7 % sur 30 ans donnent 642 887,27.",
+    "Sur un compte imposé à 22 %, la même somme atteint 480 877,08."
+  ],
+  "faq": [
+    {
+      "q": "Les retraits d’un Roth IRA sont-ils exonérés ?",
+      "a": "Les retraits qualifiés oui. Les anticipés peuvent être taxés ou pénalisés."
+    },
+    {
+      "q": "Quel est le plafond de versement ?",
+      "a": "Il change selon l’année et le revenu. Voir le site de l’IRS."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

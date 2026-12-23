@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan penghasilan bersih dan pengeluaran per kelompok.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Menunjukkan sisa dan pembagian belanja.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Penghasilan 5.000 dengan rencana 4.250 menyisakan 750,00 per bulan.",
+    "Di anggaran itu kebutuhan 63,0%, di atas patokan 50%."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu patokan 50/30/20?",
+      "a": "Separuh kebutuhan, 30% keinginan, 20% tabungan."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

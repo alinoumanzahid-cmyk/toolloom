@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Kapital, Rendite und Jahre oder Wunschbetrag ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Rechnet in beide Richtungen: Betrag oder Dauer.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "500.000 zu 5 % über 25 Jahre zahlen 2.922,95 im Monat.",
+    "500.000 zu 5 % reichen bei 3.000 monatlich 23 Jahre 9 Monate."
+  ],
+  "faq": [
+    {
+      "q": "Zahlung am Anfang oder Ende?",
+      "a": "Am Ende jeder Periode."
+    },
+    {
+      "q": "Ist Inflation berücksichtigt?",
+      "a": "Nein. Ziehen Sie die erwartete Inflation von der Rendite ab."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe custo, valor residual, vida útil e método.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Mostra a tabela ano a ano.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "10.000 com residual 1.000 em 5 anos, linear: 1.800,00 por ano.",
+    "O mesmo bem com saldo decrescente em dobro perde 4.000,00 no primeiro ano."
+  ],
+  "faq": [
+    {
+      "q": "O que é valor residual?",
+      "a": "O quanto se espera que o bem valha no fim da vida útil."
+    },
+    {
+      "q": "É a depreciação fiscal?",
+      "a": "Não. As regras fiscais diferem. Fale com seu contador."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

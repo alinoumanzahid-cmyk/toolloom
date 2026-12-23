@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci costo, valore residuo, vita utile e metodo.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Mostra il piano anno per anno.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "10.000 con residuo 1.000 in 5 anni a quote costanti: 1.800,00 l’anno.",
+    "Con il doppio saldo decrescente perde 4.000,00 il primo anno."
+  ],
+  "faq": [
+    {
+      "q": "Cos’è il valore residuo?",
+      "a": "Il valore atteso del bene a fine vita."
+    },
+    {
+      "q": "È l’ammortamento fiscale?",
+      "a": "No. Le regole fiscali differiscono. Senti il commercialista."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

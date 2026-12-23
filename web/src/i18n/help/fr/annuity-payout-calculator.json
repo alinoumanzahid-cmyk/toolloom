@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez capital, rendement et la durée ou le versement voulu.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Fonctionne dans les deux sens : montant ou durée.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "500 000 à 5 % sur 25 ans versent 2 922,95 par mois.",
+    "500 000 à 5 % avec 3 000 par mois durent 23 ans et 9 mois."
+  ],
+  "faq": [
+    {
+      "q": "Versements en début ou fin ?",
+      "a": "À la fin de chaque période."
+    },
+    {
+      "q": "L’inflation est-elle prise en compte ?",
+      "a": "Non. Retranchez l’inflation attendue du rendement."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

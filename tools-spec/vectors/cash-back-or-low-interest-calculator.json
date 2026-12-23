@@ -1,0 +1,75 @@
+{
+  "tool": "cash-back-or-low-interest-calculator",
+  "cases": [
+    {
+      "name": "payment [25000, 7, 60]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          25000,
+          7,
+          60
+        ]
+      },
+      "expected": {
+        "result": 495.03
+      }
+    },
+    {
+      "name": "payment [27000, 1.9, 60]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          27000,
+          1.9,
+          60
+        ]
+      },
+      "expected": {
+        "result": 472.07
+      }
+    },
+    {
+      "name": "payment [22000, 5, 36]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          22000,
+          5,
+          36
+        ]
+      },
+      "expected": {
+        "result": 659.36
+      }
+    },
+    {
+      "name": "payment [25000, 2.9, 36]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          25000,
+          2.9,
+          36
+        ]
+      },
+      "expected": {
+        "result": 725.93
+      }
+    },
+    {
+      "name": "payment [18000, 0, 48]",
+      "input": {
+        "fn": "payment",
+        "args": [
+          18000,
+          0,
+          48
+        ]
+      },
+      "expected": {
+        "result": 375.0
+      }
+    }
+  ]
+}

@@ -766,6 +766,31 @@
    "name": "Borç Birleştirme Hesaplama",
    "title": "Borç Birleştirme - Tek Kredi Daha Ucuz mu?",
    "summary": "Borçlarınızı masrafıyla birlikte yeni bir krediyle karşılaştırın."
+  },
+  "depreciation-calculator": {
+   "name": "Amortisman Hesaplama",
+   "title": "Amortisman Hesaplama - Doğrusal ve Azalan Bakiye",
+   "summary": "Yıllık amortismanı ve defter değerini dört yöntemle hesaplayın."
+  },
+  "budget-calculator": {
+   "name": "Bütçe Hesaplama",
+   "title": "Bütçe Hesaplama - Aylık Bütçe ve 50/30/20",
+   "summary": "Ayınızı planlayın ve 50/30/20 ölçüsüyle karşılaştırın."
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "Nakit İade mi Düşük Faiz mi",
+   "title": "Nakit İade mi Düşük Faiz mi? Karşılaştırma Aracı",
+   "summary": "Nakit iadeyi düşük faizli krediyle karşılaştırın."
+  },
+  "annuity-payout-calculator": {
+   "name": "Düzenli Ödeme Hesaplama",
+   "title": "Anüite Ödeme Hesaplama - Birikimden Aylık Gelir",
+   "summary": "Bir tutarın ayda ne ödeyeceğini veya ne kadar süreceğini görün."
+  },
+  "roth-ira-calculator": {
+   "name": "Roth IRA Hesaplama",
+   "title": "Roth IRA Hesaplama - Vergisiz Büyüme Karşılaştırması",
+   "summary": "Roth IRA değerini tahmin edip vergili hesapla karşılaştırın."
   }
  }
 }

@@ -766,6 +766,31 @@
    "name": "Debt Consolidation Calculator",
    "title": "Debt Consolidation Calculator - Is One Loan Cheaper?",
    "summary": "Compare your current debts with one new loan, including its fee."
+  },
+  "depreciation-calculator": {
+   "name": "Depreciation Calculator",
+   "title": "Depreciation Calculator - Straight Line, Declining Balance",
+   "summary": "Work out yearly depreciation and book value with four common methods."
+  },
+  "budget-calculator": {
+   "name": "Budget Calculator",
+   "title": "Budget Calculator - Monthly Budget and 50/30/20 Check",
+   "summary": "Plan your monthly money and compare it with the 50/30/20 guide."
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "Cash Back or Low Interest Calculator",
+   "title": "Cash Back or Low Interest Calculator - Which Deal Wins?",
+   "summary": "Compare a cash rebate with a low-rate loan and see which costs less."
+  },
+  "annuity-payout-calculator": {
+   "name": "Annuity Payout Calculator",
+   "title": "Annuity Payout Calculator - Monthly Income from a Lump Sum",
+   "summary": "See how much a sum can pay out each month, or how long a payout will last."
+  },
+  "roth-ira-calculator": {
+   "name": "Roth IRA Calculator",
+   "title": "Roth IRA Calculator - Tax-Free Growth Compared",
+   "summary": "Estimate a Roth IRA's value and compare it with a taxed account."
   }
  }
 }

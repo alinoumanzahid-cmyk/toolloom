@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Maliyet, hurda değeri, ömür ve yöntemi girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Yıl yıl tabloyu gösterir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "10.000, hurda 1.000, 5 yıl doğrusal: yılda 1.800,00.",
+    "Çift azalan bakiyeyle aynı varlık ilk yıl 4.000,00 kaybeder."
+  ],
+  "faq": [
+    {
+      "q": "Hurda değeri nedir?",
+      "a": "Ömür sonunda beklenen değerdir."
+    },
+    {
+      "q": "Bu vergi amortismanı mı?",
+      "a": "Hayır. Vergi kuralları farklıdır. Muhasebecinize danışın."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

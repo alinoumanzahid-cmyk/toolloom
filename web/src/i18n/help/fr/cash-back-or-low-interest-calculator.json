@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez prix, apport, remise, les deux taux et la durée.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Réponse claire avec les deux mensualités.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Sur 30 000 avec 3 000 d’apport, 1,9 % bat 2 000 de remise à 7 % de 1 377,60.",
+    "Sur 25 000 en 36 mois, 3 000 de remise à 5 % battent 2,9 % de 2 396,52."
+  ],
+  "faq": [
+    {
+      "q": "Quel choix est souvent le meilleur ?",
+      "a": "Cela dépend du montant, de l’écart de taux et de la durée."
+    },
+    {
+      "q": "Les taxes sont-elles incluses ?",
+      "a": "Non. Ajoutez-les au prix si le prêt les couvre."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

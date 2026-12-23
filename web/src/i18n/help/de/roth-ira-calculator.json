@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Stand, Jahreseinzahlung, Rendite, Jahre und Steuersatz ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Zeigt den Vorteil steuerfreien Wachstums.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "10.000 plus 6.000 jährlich zu 7 % über 30 Jahre ergeben 642.887,27.",
+    "Mit 22 % Steuer erreicht dasselbe Geld 480.877,08."
+  ],
+  "faq": [
+    {
+      "q": "Sind Entnahmen steuerfrei?",
+      "a": "Qualifizierte ja. Vorzeitige können besteuert oder bestraft werden."
+    },
+    {
+      "q": "Wie hoch ist das Limit?",
+      "a": "Es hängt von Jahr und Einkommen ab. Siehe IRS-Website."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

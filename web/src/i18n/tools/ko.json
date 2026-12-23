@@ -766,6 +766,31 @@
    "name": "부채 통합 계산기",
    "title": "부채 통합 계산기 - 한 건의 대출이 더 쌀까?",
    "summary": "현재 부채와 새 대출을 수수료까지 비교합니다."
+  },
+  "depreciation-calculator": {
+   "name": "감가상각 계산기",
+   "title": "감가상각 계산기 - 정액법과 체감법",
+   "summary": "네 가지 방법으로 연간 상각비와 장부가치를 계산합니다."
+  },
+  "budget-calculator": {
+   "name": "예산 계산기",
+   "title": "예산 계산기 - 월 예산과 50/30/20 점검",
+   "summary": "한 달 돈을 계획하고 50/30/20 기준과 비교합니다."
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "캐시백 vs 저금리 계산기",
+   "title": "캐시백 vs 저금리 계산기 - 어느 쪽이 이득?",
+   "summary": "현금 할인과 저금리 대출을 비교합니다."
+  },
+  "annuity-payout-calculator": {
+   "name": "연금 수령 계산기",
+   "title": "연금 수령 계산기 - 목돈으로 매월 받기",
+   "summary": "매월 얼마를 받을 수 있는지, 얼마나 유지되는지 봅니다."
+  },
+  "roth-ira-calculator": {
+   "name": "Roth IRA 계산기",
+   "title": "Roth IRA 계산기 - 비과세 성장 비교",
+   "summary": "Roth IRA 가치를 추정하고 과세 계좌와 비교합니다."
   }
  }
 }

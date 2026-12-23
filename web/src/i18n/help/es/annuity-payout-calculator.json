@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce capital, rentabilidad y los años o el cobro deseado.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Funciona en ambos sentidos: importe o duración.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "500.000 al 5% en 25 años pagan 2.922,95 al mes.",
+    "500.000 al 5% cobrando 3.000 al mes duran 23 años y 9 meses."
+  ],
+  "faq": [
+    {
+      "q": "¿Los cobros son al inicio o al final?",
+      "a": "Al final de cada periodo."
+    },
+    {
+      "q": "¿Incluye la inflación?",
+      "a": "No. Para considerarla, resta la inflación esperada a la rentabilidad."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

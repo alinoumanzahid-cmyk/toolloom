@@ -1,0 +1,80 @@
+{
+  "tool": "depreciation-calculator",
+  "cases": [
+    {
+      "name": "firstYear [10000, 1000, 5, 'straight']",
+      "input": {
+        "fn": "firstYear",
+        "args": [
+          10000,
+          1000,
+          5,
+          "straight"
+        ]
+      },
+      "expected": {
+        "result": 1800.0
+      }
+    },
+    {
+      "name": "firstYear [10000, 1000, 5, 'declining200']",
+      "input": {
+        "fn": "firstYear",
+        "args": [
+          10000,
+          1000,
+          5,
+          "declining200"
+        ]
+      },
+      "expected": {
+        "result": 4000.0
+      }
+    },
+    {
+      "name": "firstYear [10000, 1000, 5, 'declining150']",
+      "input": {
+        "fn": "firstYear",
+        "args": [
+          10000,
+          1000,
+          5,
+          "declining150"
+        ]
+      },
+      "expected": {
+        "result": 3000.0
+      }
+    },
+    {
+      "name": "firstYear [10000, 1000, 5, 'syd']",
+      "input": {
+        "fn": "firstYear",
+        "args": [
+          10000,
+          1000,
+          5,
+          "syd"
+        ]
+      },
+      "expected": {
+        "result": 3000.0
+      }
+    },
+    {
+      "name": "firstYear [25000, 0, 10, 'straight']",
+      "input": {
+        "fn": "firstYear",
+        "args": [
+          25000,
+          0,
+          10,
+          "straight"
+        ]
+      },
+      "expected": {
+        "result": 2500.0
+      }
+    }
+  ]
+}

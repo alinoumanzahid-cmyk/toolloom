@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce tu ingreso neto y lo que gastas en cada grupo.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Muestra lo que sobra y cómo se reparte el gasto.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Con 5.000 de ingreso y 4.250 previstos sobran 750,00 al mes.",
+    "En ese presupuesto las necesidades son el 63,0%, por encima del 50%."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es la guía 50/30/20?",
+      "a": "Mitad a necesidades, 30% a deseos y 20% a ahorro. Es orientativa."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

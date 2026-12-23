@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe saldo, aporte anual, rendimento, anos e imposto.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Mostra o ganho por crescer sem imposto.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "10.000 mais 6.000 por ano a 7% por 30 anos viram 642.887,27.",
+    "Em conta tributada a 22% o mesmo dinheiro chega a 480.877,08."
+  ],
+  "faq": [
+    {
+      "q": "Saques da Roth IRA são isentos?",
+      "a": "Os qualificados sim. Antecipados podem ter imposto ou multa."
+    },
+    {
+      "q": "Qual é o limite de aporte?",
+      "a": "Muda por ano e renda. Consulte o site do IRS."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

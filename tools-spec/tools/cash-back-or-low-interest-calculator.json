@@ -1,0 +1,49 @@
+{
+  "slug": "cash-back-or-low-interest-calculator",
+  "name": "Cash Back or Low Interest Calculator",
+  "category": "calculators",
+  "title": "Cash Back or Low Interest Calculator - Which Deal Wins?",
+  "description": "Compare a cash rebate with a low-rate loan and see which costs less. Free and private.",
+  "summary": "Compare a cash rebate with a low-rate loan and see which costs less.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter price, down payment, cash back, both rates and the term.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Gives a clear answer with both payments.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "On 30,000 with 3,000 down, 1.9% beats 2,000 cash back at 7% by 1,377.60.",
+    "On 25,000 over 36 months, 3,000 cash back at 5% beats 2.9% by 2,396.52."
+  ],
+  "faq": [
+    {
+      "q": "Which is usually better?",
+      "a": "It depends on the amount, rate difference and term, so compare both."
+    },
+    {
+      "q": "Are taxes included?",
+      "a": "No. Add them to the price if your loan includes them."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "compound-interest-calculator",
+    "loan-emi-calculator",
+    "depreciation-calculator",
+    "budget-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

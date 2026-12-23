@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci capitale, rendimento e anni o prelievo desiderato.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Funziona nei due sensi: importo o durata.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "500.000 al 5% in 25 anni pagano 2.922,95 al mese.",
+    "500.000 al 5% con 3.000 al mese durano 23 anni e 9 mesi."
+  ],
+  "faq": [
+    {
+      "q": "Prelievi a inizio o fine?",
+      "a": "Alla fine di ogni periodo."
+    },
+    {
+      "q": "L’inflazione è inclusa?",
+      "a": "No. Sottrai l’inflazione attesa dal rendimento."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

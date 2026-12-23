@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci prezzo, anticipo, cashback, i due tassi e la durata.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Risposta chiara con entrambe le rate.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Su 30.000 con 3.000 di anticipo, l’1,9% batte 2.000 di cashback al 7% di 1.377,60.",
+    "Su 25.000 in 36 mesi, 3.000 di cashback al 5% battono il 2,9% di 2.396,52."
+  ],
+  "faq": [
+    {
+      "q": "Cosa conviene di solito?",
+      "a": "Dipende da importo, differenza di tasso e durata."
+    },
+    {
+      "q": "Sono incluse le tasse?",
+      "a": "No. Aggiungile al prezzo se il prestito le copre."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

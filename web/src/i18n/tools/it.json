@@ -766,6 +766,31 @@
    "name": "Calcolatore consolidamento debiti",
    "title": "Consolidamento debiti - Un solo prestito conviene?",
    "summary": "Confronta i debiti con un nuovo prestito, spese comprese."
+  },
+  "depreciation-calculator": {
+   "name": "Calcolatore di ammortamento beni",
+   "title": "Ammortamento beni - Quote costanti e decrescenti",
+   "summary": "Calcola l’ammortamento annuo e il valore contabile con quattro metodi."
+  },
+  "budget-calculator": {
+   "name": "Calcolatore di budget",
+   "title": "Calcolatore di budget - Mensile e regola 50/30/20",
+   "summary": "Pianifica il mese e confrontalo con la guida 50/30/20."
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "Calcolatore cashback o tasso basso",
+   "title": "Cashback o tasso basso? Calcolatore di confronto",
+   "summary": "Confronta un rimborso immediato con un prestito agevolato."
+  },
+  "annuity-payout-calculator": {
+   "name": "Calcolatore rendita",
+   "title": "Calcolatore rendita - Entrata mensile da un capitale",
+   "summary": "Scopri quanto può pagare un capitale al mese o quanto dura."
+  },
+  "roth-ira-calculator": {
+   "name": "Calcolatore Roth IRA",
+   "title": "Calcolatore Roth IRA - Crescita senza tasse",
+   "summary": "Stima il valore di un Roth IRA e confrontalo con un conto tassato."
   }
  }
 }

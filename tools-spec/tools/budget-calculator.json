@@ -1,0 +1,49 @@
+{
+  "slug": "budget-calculator",
+  "name": "Budget Calculator",
+  "category": "calculators",
+  "title": "Budget Calculator - Monthly Budget and 50/30/20 Check",
+  "description": "Plan your monthly money and compare it with the 50/30/20 guide. Free and private.",
+  "summary": "Plan your monthly money and compare it with the 50/30/20 guide.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your income after tax and what you spend in each group.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Shows what is left and how your spending splits.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "Income of 5,000 with 4,250 planned leaves 750.00 a month.",
+    "In that budget needs take 63.0%, above the 50% guide."
+  ],
+  "faq": [
+    {
+      "q": "What is the 50/30/20 guide?",
+      "a": "Half for needs, 30% for wants and 20% for savings. It is a guide, not a rule."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "compound-interest-calculator",
+    "loan-emi-calculator",
+    "depreciation-calculator",
+    "cash-back-or-low-interest-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Tutar, getiri ve yıl ya da istenen ödemeyi girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "İki yönlü: tutar veya süre.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "%5 ile 25 yılda 500.000 ayda 2.922,95 öder.",
+    "%5 ile ayda 3.000 alınırsa 500.000, 23 yıl 9 ay yeter."
+  ],
+  "faq": [
+    {
+      "q": "Ödemeler başta mı sonda mı?",
+      "a": "Her dönemin sonunda."
+    },
+    {
+      "q": "Enflasyon dahil mi?",
+      "a": "Hayır. Beklenen enflasyonu getiriden düşün."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

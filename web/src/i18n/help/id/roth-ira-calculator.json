@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan saldo, setoran, imbal hasil, tahun, dan pajak.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Menunjukkan keuntungan tumbuh bebas pajak.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "10.000 dan 6.000 per tahun pada 7% selama 30 tahun menjadi 642.887,27.",
+    "Di rekening berpajak 22% uang sama mencapai 480.877,08."
+  ],
+  "faq": [
+    {
+      "q": "Apakah penarikan Roth IRA bebas pajak?",
+      "a": "Yang memenuhi syarat ya. Penarikan dini bisa kena pajak atau denda."
+    },
+    {
+      "q": "Berapa batas setorannya?",
+      "a": "Berubah menurut tahun dan penghasilan. Lihat situs IRS."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

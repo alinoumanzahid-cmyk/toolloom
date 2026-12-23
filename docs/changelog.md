@@ -284,3 +284,4 @@
 - Financial calculators batch 1: auto loan, payment, amortization, personal loan, business loan, student loan, in 15 languages.
 - Financial calculators batch 2: finance, interest rate, simple interest, APR, IRR and bond, in 15 languages.
 - Financial calculators batch 3: house affordability, rent, real estate, lease, credit card payoff and debt consolidation, in 15 languages.
+- Financial calculators batch 4: depreciation, budget, cash back or low interest, annuity payout and Roth IRA, in 15 languages.

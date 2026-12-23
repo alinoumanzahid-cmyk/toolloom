@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan harga, nilai sisa, umur, dan metode.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Menampilkan jadwal tahun demi tahun.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "10.000, sisa 1.000, 5 tahun garis lurus: 1.800,00 per tahun.",
+    "Dengan saldo menurun ganda, tahun pertama susut 4.000,00."
+  ],
+  "faq": [
+    {
+      "q": "Apa itu nilai sisa?",
+      "a": "Perkiraan nilai aset di akhir umurnya."
+    },
+    {
+      "q": "Apakah ini penyusutan pajak?",
+      "a": "Tidak. Aturan pajak berbeda. Tanyakan akuntan."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

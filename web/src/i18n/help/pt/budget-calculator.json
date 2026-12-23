@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe a renda líquida e o gasto em cada grupo.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Mostra o que sobra e como o gasto se divide.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Renda de 5.000 com 4.250 planejados deixa 750,00 por mês.",
+    "Nesse orçamento as necessidades são 63,0%, acima do guia de 50%."
+  ],
+  "faq": [
+    {
+      "q": "O que é o guia 50/30/20?",
+      "a": "Metade para necessidades, 30% para desejos e 20% para poupar."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

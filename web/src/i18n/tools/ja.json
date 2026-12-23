@@ -766,6 +766,31 @@
    "name": "おまとめローン計算機",
    "title": "おまとめローン計算機 - 1本にまとめると得？",
    "summary": "現在の借入と新しいローンを手数料込みで比較します。"
+  },
+  "depreciation-calculator": {
+   "name": "減価償却計算機",
+   "title": "減価償却計算機 - 定額法と定率法",
+   "summary": "4つの方法で年間の償却費と帳簿価額を計算します。"
+  },
+  "budget-calculator": {
+   "name": "家計予算計算機",
+   "title": "家計予算計算機 - 月の予算と50/30/20チェック",
+   "summary": "毎月のお金を計画し、50/30/20の目安と比べます。"
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "キャッシュバックか低金利か計算機",
+   "title": "キャッシュバックと低金利、どちらが得？比較計算機",
+   "summary": "現金値引きと低金利ローンを比べます。"
+  },
+  "annuity-payout-calculator": {
+   "name": "年金受取計算機",
+   "title": "年金受取計算機 - まとまった資金から毎月の収入",
+   "summary": "毎月いくら受け取れるか、何年もつかを確認します。"
+  },
+  "roth-ira-calculator": {
+   "name": "Roth IRA計算機",
+   "title": "Roth IRA計算機 - 非課税運用の比較",
+   "summary": "Roth IRAの評価額を試算し、課税口座と比べます。"
   }
  }
 }

@@ -766,6 +766,31 @@
    "name": "Umschuldungsrechner",
    "title": "Umschuldungsrechner - Ist ein Kredit günstiger?",
    "summary": "Vergleichen Sie Ihre Schulden mit einem neuen Kredit samt Gebühr."
+  },
+  "depreciation-calculator": {
+   "name": "Abschreibungsrechner",
+   "title": "Abschreibungsrechner - Linear und degressiv",
+   "summary": "Berechnen Sie Jahresabschreibung und Buchwert mit vier Methoden."
+  },
+  "budget-calculator": {
+   "name": "Budgetrechner",
+   "title": "Budgetrechner - Monatsbudget und 50/30/20-Check",
+   "summary": "Planen Sie Ihren Monat und vergleichen Sie mit der 50/30/20-Regel."
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "Rabatt-oder-Niedrigzins-Rechner",
+   "title": "Barrabatt oder Niedrigzins? Der Vergleichsrechner",
+   "summary": "Vergleichen Sie Barrabatt und günstigen Kredit und sehen Sie, was weniger kostet."
+  },
+  "annuity-payout-calculator": {
+   "name": "Rentenauszahlungsrechner",
+   "title": "Auszahlplan-Rechner - Monatsrente aus Kapital",
+   "summary": "Sehen Sie, was ein Betrag monatlich zahlt oder wie lange er reicht."
+  },
+  "roth-ira-calculator": {
+   "name": "Roth-IRA-Rechner",
+   "title": "Roth-IRA-Rechner - Steuerfreies Wachstum im Vergleich",
+   "summary": "Schätzen Sie den Wert einer Roth IRA und vergleichen Sie mit Besteuerung."
   }
  }
 }

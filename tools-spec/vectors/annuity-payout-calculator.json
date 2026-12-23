@@ -1,0 +1,80 @@
+{
+  "tool": "annuity-payout-calculator",
+  "cases": [
+    {
+      "name": "annuity [500000, 5, 12, 25]",
+      "input": {
+        "fn": "annuity",
+        "args": [
+          500000,
+          5,
+          12,
+          25
+        ]
+      },
+      "expected": {
+        "result": 2922.95
+      }
+    },
+    {
+      "name": "annuity [200000, 4, 1, 20]",
+      "input": {
+        "fn": "annuity",
+        "args": [
+          200000,
+          4,
+          1,
+          20
+        ]
+      },
+      "expected": {
+        "result": 14716.35
+      }
+    },
+    {
+      "name": "annuity [100000, 0, 12, 10]",
+      "input": {
+        "fn": "annuity",
+        "args": [
+          100000,
+          0,
+          12,
+          10
+        ]
+      },
+      "expected": {
+        "result": 833.33
+      }
+    },
+    {
+      "name": "annuity [750000, 6, 12, 30]",
+      "input": {
+        "fn": "annuity",
+        "args": [
+          750000,
+          6,
+          12,
+          30
+        ]
+      },
+      "expected": {
+        "result": 4496.63
+      }
+    },
+    {
+      "name": "annuity [50000, 3, 1, 5]",
+      "input": {
+        "fn": "annuity",
+        "args": [
+          50000,
+          3,
+          1,
+          5
+        ]
+      },
+      "expected": {
+        "result": 10917.73
+      }
+    }
+  ]
+}

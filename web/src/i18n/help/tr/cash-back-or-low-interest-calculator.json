@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Fiyat, peşinat, iade, iki faiz ve vadeyi girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "İki taksitle net cevap verir.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "30.000 ve 3.000 peşinatta %1,9, %7 ile 2.000 iadeyi 1.377,60 geçer.",
+    "36 ayda 25.000 için %5 ile 3.000 iade, %2,9’u 2.396,52 geçer."
+  ],
+  "faq": [
+    {
+      "q": "Genelde hangisi iyi?",
+      "a": "Tutara, faiz farkına ve vadeye bağlıdır."
+    },
+    {
+      "q": "Vergiler dahil mi?",
+      "a": "Hayır. Kredi kapsıyorsa fiyata ekleyin."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ]
+}

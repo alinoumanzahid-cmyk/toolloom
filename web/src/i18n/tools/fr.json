@@ -766,6 +766,31 @@
       "name": "Calculateur de regroupement de crédits",
       "title": "Regroupement de crédits - Un seul prêt coûte-t-il moins ?",
       "summary": "Comparez vos dettes à un nouveau prêt, frais compris."
+    },
+    "depreciation-calculator": {
+      "name": "Calculateur d’amortissement comptable",
+      "title": "Amortissement comptable - Linéaire et dégressif",
+      "summary": "Calculez l’amortissement annuel et la valeur nette avec quatre méthodes."
+    },
+    "budget-calculator": {
+      "name": "Calculateur de budget",
+      "title": "Calculateur de budget - Mensuel et règle 50/30/20",
+      "summary": "Planifiez votre mois et comparez avec le repère 50/30/20."
+    },
+    "cash-back-or-low-interest-calculator": {
+      "name": "Calculateur remise ou taux réduit",
+      "title": "Remise ou taux réduit ? Calculateur comparatif",
+      "summary": "Comparez une remise en espèces et un prêt à taux bas."
+    },
+    "annuity-payout-calculator": {
+      "name": "Calculateur de rente",
+      "title": "Calculateur de rente - Revenu mensuel d’un capital",
+      "summary": "Voyez ce qu’un capital peut verser par mois ou combien de temps."
+    },
+    "roth-ira-calculator": {
+      "name": "Calculateur Roth IRA",
+      "title": "Calculateur Roth IRA - Croissance sans impôt",
+      "summary": "Estimez un Roth IRA et comparez-le à un compte imposé."
     }
   }
 }

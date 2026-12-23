@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Kosten, Restwert, Nutzungsdauer und Methode ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Zeigt den Plan Jahr für Jahr.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "10.000, Restwert 1.000, 5 Jahre linear: 1.800,00 pro Jahr.",
+    "Doppelt degressiv verliert dasselbe Gut im ersten Jahr 4.000,00."
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Restwert?",
+      "a": "Der erwartete Wert am Ende der Nutzung."
+    },
+    {
+      "q": "Ist das die steuerliche Abschreibung?",
+      "a": "Nein. Steuerregeln weichen ab. Fragen Sie Ihre Steuerberatung."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

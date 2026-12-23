@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce precio, entrada, reembolso, ambos intereses y plazo.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Da una respuesta clara con las dos cuotas.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Con 30.000 y 3.000 de entrada, el 1,9% gana a 2.000 de reembolso al 7% por 1.377,60.",
+    "Con 25.000 a 36 meses, 3.000 de reembolso al 5% ganan al 2,9% por 2.396,52."
+  ],
+  "faq": [
+    {
+      "q": "¿Cuál suele convenir?",
+      "a": "Depende del importe, la diferencia de interés y el plazo."
+    },
+    {
+      "q": "¿Incluye impuestos?",
+      "a": "No. Súmalos al precio si el préstamo los incluye."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

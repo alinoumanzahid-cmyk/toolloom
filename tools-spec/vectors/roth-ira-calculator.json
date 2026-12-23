@@ -1,0 +1,80 @@
+{
+  "tool": "roth-ira-calculator",
+  "cases": [
+    {
+      "name": "roth [10000, 6000, 7, 30]",
+      "input": {
+        "fn": "roth",
+        "args": [
+          10000,
+          6000,
+          7,
+          30
+        ]
+      },
+      "expected": {
+        "result": 642887.27
+      }
+    },
+    {
+      "name": "roth [0, 7000, 6, 20]",
+      "input": {
+        "fn": "roth",
+        "args": [
+          0,
+          7000,
+          6,
+          20
+        ]
+      },
+      "expected": {
+        "result": 257499.14
+      }
+    },
+    {
+      "name": "roth [5000, 0, 5, 10]",
+      "input": {
+        "fn": "roth",
+        "args": [
+          5000,
+          0,
+          5,
+          10
+        ]
+      },
+      "expected": {
+        "result": 8144.47
+      }
+    },
+    {
+      "name": "roth [1000, 500, 0, 8]",
+      "input": {
+        "fn": "roth",
+        "args": [
+          1000,
+          500,
+          0,
+          8
+        ]
+      },
+      "expected": {
+        "result": 5000.0
+      }
+    },
+    {
+      "name": "roth [25000, 7500, 8, 15]",
+      "input": {
+        "fn": "roth",
+        "args": [
+          25000,
+          7500,
+          8,
+          15
+        ]
+      },
+      "expected": {
+        "result": 282945.08
+      }
+    }
+  ]
+}

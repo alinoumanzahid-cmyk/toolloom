@@ -1,0 +1,49 @@
+{
+  "slug": "depreciation-calculator",
+  "name": "Depreciation Calculator",
+  "category": "calculators",
+  "title": "Depreciation Calculator - Straight Line, Declining Balance",
+  "description": "Work out yearly depreciation and book value with four common methods. Free and private.",
+  "summary": "Work out yearly depreciation and book value with four common methods.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the cost, salvage value, life and method.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Shows the full year-by-year schedule.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "10,000 with 1,000 salvage over 5 years straight line is 1,800.00 a year.",
+    "The same asset with double declining balance loses 4,000.00 in the first year."
+  ],
+  "faq": [
+    {
+      "q": "What is salvage value?",
+      "a": "The amount you expect the asset to be worth at the end of its life."
+    },
+    {
+      "q": "Is this the tax depreciation?",
+      "a": "No. Tax rules such as MACRS differ. Ask your accountant."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "compound-interest-calculator",
+    "loan-emi-calculator",
+    "budget-calculator",
+    "cash-back-or-low-interest-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

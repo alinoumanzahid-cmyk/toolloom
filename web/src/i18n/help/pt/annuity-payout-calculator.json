@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe o valor, rendimento e os anos ou o saque desejado.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Funciona nos dois sentidos: valor ou duração.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "500.000 a 5% por 25 anos pagam 2.922,95 por mês.",
+    "500.000 a 5% sacando 3.000 por mês duram 23 anos e 9 meses."
+  ],
+  "faq": [
+    {
+      "q": "Saques no início ou no fim?",
+      "a": "No fim de cada período."
+    },
+    {
+      "q": "Inclui inflação?",
+      "a": "Não. Para considerá-la, subtraia a inflação esperada do rendimento."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}

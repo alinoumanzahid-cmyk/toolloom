@@ -1,0 +1,49 @@
+{
+  "slug": "annuity-payout-calculator",
+  "name": "Annuity Payout Calculator",
+  "category": "calculators",
+  "title": "Annuity Payout Calculator - Monthly Income from a Lump Sum",
+  "description": "See how much a sum can pay out each month, or how long a payout will last. Free and private.",
+  "summary": "See how much a sum can pay out each month, or how long a payout will last.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter the sum, return, and either the years or the payout you want.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Works both ways: amount or duration.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "500,000 at 5% over 25 years pays 2,922.95 a month.",
+    "500,000 at 5% paying 3,000 a month lasts 23 years 9 months."
+  ],
+  "faq": [
+    {
+      "q": "Are payouts at the start or end?",
+      "a": "At the end of each period."
+    },
+    {
+      "q": "Is inflation included?",
+      "a": "No. To allow for it, use your return minus expected inflation."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "compound-interest-calculator",
+    "loan-emi-calculator",
+    "depreciation-calculator",
+    "budget-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Inserisci saldo, versamento annuo, rendimento, anni e imposta.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Mostra il vantaggio della crescita esentasse.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "10.000 più 6.000 l’anno al 7% per 30 anni diventano 642.887,27.",
+    "In un conto tassato al 22% gli stessi soldi arrivano a 480.877,08."
+  ],
+  "faq": [
+    {
+      "q": "I prelievi sono esentasse?",
+      "a": "Quelli qualificati sì. Quelli anticipati possono essere tassati."
+    },
+    {
+      "q": "Qual è il limite di versamento?",
+      "a": "Cambia per anno e reddito. Vedi il sito dell’IRS."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ]
+}

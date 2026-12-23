@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Nettoeinkommen und Ausgaben je Gruppe ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Zeigt den Rest und die Aufteilung.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "Bei 5.000 Einkommen und 4.250 verplant bleiben 750,00 im Monat.",
+    "In diesem Budget sind 63,0 % Bedarf, mehr als die 50 %."
+  ],
+  "faq": [
+    {
+      "q": "Was ist die 50/30/20-Regel?",
+      "a": "Hälfte für Bedarf, 30 % für Wünsche, 20 % zum Sparen."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

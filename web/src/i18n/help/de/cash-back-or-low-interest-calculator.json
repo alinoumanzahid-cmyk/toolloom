@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Geben Sie Preis, Anzahlung, Rabatt, beide Zinsen und Laufzeit ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Klare Antwort mit beiden Raten.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "Bei 30.000 und 3.000 Anzahlung schlägt 1,9 % den Rabatt 2.000 bei 7 % um 1.377,60.",
+    "Bei 25.000 über 36 Monate schlagen 3.000 Rabatt bei 5 % die 2,9 % um 2.396,52."
+  ],
+  "faq": [
+    {
+      "q": "Was ist meist besser?",
+      "a": "Das hängt von Betrag, Zinsunterschied und Laufzeit ab."
+    },
+    {
+      "q": "Sind Steuern enthalten?",
+      "a": "Nein. Rechnen Sie sie zum Preis, wenn der Kredit sie abdeckt."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ]
+}

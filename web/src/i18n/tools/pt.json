@@ -766,6 +766,31 @@
    "name": "Calculadora de consolidação de dívidas",
    "title": "Consolidação de dívidas - Um só empréstimo compensa?",
    "summary": "Compare suas dívidas com um novo empréstimo, incluindo a taxa."
+  },
+  "depreciation-calculator": {
+   "name": "Calculadora de depreciação",
+   "title": "Calculadora de depreciação - Linear e saldo decrescente",
+   "summary": "Calcule a depreciação anual e o valor contábil com quatro métodos."
+  },
+  "budget-calculator": {
+   "name": "Calculadora de orçamento",
+   "title": "Calculadora de orçamento - Mensal e regra 50/30/20",
+   "summary": "Planeje o dinheiro do mês e compare com o guia 50/30/20."
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "Calculadora de cashback ou juros baixos",
+   "title": "Cashback ou juros baixos? Calculadora comparativa",
+   "summary": "Compare um desconto em dinheiro com juros baixos e veja o mais barato."
+  },
+  "annuity-payout-calculator": {
+   "name": "Calculadora de saque de anuidade",
+   "title": "Calculadora de anuidade - Renda mensal de um capital",
+   "summary": "Veja quanto um valor pode pagar por mês ou quanto tempo dura."
+  },
+  "roth-ira-calculator": {
+   "name": "Calculadora de Roth IRA",
+   "title": "Calculadora de Roth IRA - Crescimento sem imposto",
+   "summary": "Estime o valor de uma Roth IRA e compare com uma conta tributada."
   }
  }
 }

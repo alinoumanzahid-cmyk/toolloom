@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Introduce coste, valor residual, vida útil y método.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Muestra el calendario año a año.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "10.000 con 1.000 residual en 5 años en línea recta son 1.800,00 al año.",
+    "El mismo activo con doble saldo decreciente pierde 4.000,00 el primer año."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es el valor residual?",
+      "a": "Lo que esperas que valga el activo al final de su vida."
+    },
+    {
+      "q": "¿Es la depreciación fiscal?",
+      "a": "No. Las normas fiscales difieren. Consulta a tu contable."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ]
+}

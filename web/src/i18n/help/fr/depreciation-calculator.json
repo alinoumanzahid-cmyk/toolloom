@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez coût, valeur résiduelle, durée et méthode.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Affiche le tableau année par année.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "10 000, résiduel 1 000, 5 ans en linéaire : 1 800,00 par an.",
+    "Le même bien en dégressif double perd 4 000,00 la première année."
+  ],
+  "faq": [
+    {
+      "q": "Qu’est-ce que la valeur résiduelle ?",
+      "a": "La valeur attendue du bien à la fin de sa durée."
+    },
+    {
+      "q": "Est-ce l’amortissement fiscal ?",
+      "a": "Non. Les règles fiscales diffèrent. Voyez votre comptable."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

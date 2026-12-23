@@ -766,6 +766,31 @@
    "name": "债务整合计算器",
    "title": "债务整合计算器 - 一笔贷款更划算吗？",
    "summary": "把现有债务与一笔新贷款（含手续费）比较。"
+  },
+  "depreciation-calculator": {
+   "name": "折旧计算器",
+   "title": "折旧计算器 - 直线法与递减法",
+   "summary": "用四种常用方法计算年折旧额和账面价值。"
+  },
+  "budget-calculator": {
+   "name": "预算计算器",
+   "title": "预算计算器 - 月度预算与 50/30/20 检查",
+   "summary": "规划每月资金，并与 50/30/20 参考比例对比。"
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "返现还是低息计算器",
+   "title": "返现还是低息？对比计算器",
+   "summary": "比较现金返还与低利率贷款哪个更划算。"
+  },
+  "annuity-payout-calculator": {
+   "name": "年金领取计算器",
+   "title": "年金领取计算器 - 一笔钱每月能领多少",
+   "summary": "查看一笔钱每月可领多少，或能领多久。"
+  },
+  "roth-ira-calculator": {
+   "name": "Roth IRA 计算器",
+   "title": "Roth IRA 计算器 - 免税增长对比",
+   "summary": "估算 Roth IRA 价值并与应税账户比较。"
   }
  }
 }

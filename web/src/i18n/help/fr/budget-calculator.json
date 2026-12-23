@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Saisissez votre revenu net et vos dépenses par groupe.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Montre le reste et la répartition.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Avec 5 000 de revenu et 4 250 prévus, il reste 750,00 par mois.",
+    "Dans ce budget les besoins font 63,0 %, au-dessus de 50 %."
+  ],
+  "faq": [
+    {
+      "q": "Qu’est-ce que la règle 50/30/20 ?",
+      "a": "Moitié pour les besoins, 30 % pour les envies, 20 % pour l’épargne."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ]
+}

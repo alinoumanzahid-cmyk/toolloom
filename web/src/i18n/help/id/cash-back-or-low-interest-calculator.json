@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Masukkan harga, uang muka, cashback, dua bunga, dan tenor.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Jawaban jelas dengan kedua cicilan.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Harga 30.000, muka 3.000: 1,9% mengalahkan cashback 2.000 pada 7% sebesar 1.377,60.",
+    "25.000 selama 36 bulan: cashback 3.000 pada 5% mengalahkan 2,9% sebesar 2.396,52."
+  ],
+  "faq": [
+    {
+      "q": "Mana yang biasanya lebih baik?",
+      "a": "Tergantung jumlah, selisih bunga, dan tenor."
+    },
+    {
+      "q": "Apakah pajak termasuk?",
+      "a": "Tidak. Tambahkan ke harga bila ikut dibiayai."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ]
+}

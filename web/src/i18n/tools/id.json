@@ -766,6 +766,31 @@
    "name": "Kalkulator Konsolidasi Utang",
    "title": "Konsolidasi Utang - Satu Pinjaman Lebih Murah?",
    "summary": "Bandingkan utang Anda dengan satu pinjaman baru beserta biayanya."
+  },
+  "depreciation-calculator": {
+   "name": "Kalkulator Penyusutan",
+   "title": "Kalkulator Penyusutan - Garis Lurus dan Saldo Menurun",
+   "summary": "Hitung penyusutan tahunan dan nilai buku dengan empat metode."
+  },
+  "budget-calculator": {
+   "name": "Kalkulator Anggaran",
+   "title": "Kalkulator Anggaran - Bulanan dan Aturan 50/30/20",
+   "summary": "Rencanakan uang bulanan dan bandingkan dengan patokan 50/30/20."
+  },
+  "cash-back-or-low-interest-calculator": {
+   "name": "Kalkulator Cashback atau Bunga Rendah",
+   "title": "Cashback atau Bunga Rendah? Kalkulator Perbandingan",
+   "summary": "Bandingkan potongan tunai dengan kredit berbunga rendah."
+  },
+  "annuity-payout-calculator": {
+   "name": "Kalkulator Pencairan Anuitas",
+   "title": "Kalkulator Anuitas - Penghasilan Bulanan dari Dana",
+   "summary": "Lihat berapa yang bisa dicairkan per bulan atau berapa lama bertahan."
+  },
+  "roth-ira-calculator": {
+   "name": "Kalkulator Roth IRA",
+   "title": "Kalkulator Roth IRA - Pertumbuhan Bebas Pajak",
+   "summary": "Perkirakan nilai Roth IRA dan bandingkan dengan rekening kena pajak."
   }
  }
 }

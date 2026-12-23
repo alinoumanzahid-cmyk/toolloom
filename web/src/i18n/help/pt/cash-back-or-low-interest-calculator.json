@@ -1,0 +1,30 @@
+{
+  "howTo": [
+    "Informe preço, entrada, cashback, os dois juros e o prazo.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Dá uma resposta clara com as duas parcelas.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Em 30.000 com 3.000 de entrada, 1,9% vence 2.000 de cashback a 7% por 1.377,60.",
+    "Em 25.000 por 36 meses, 3.000 de cashback a 5% vencem 2,9% por 2.396,52."
+  ],
+  "faq": [
+    {
+      "q": "Qual costuma ser melhor?",
+      "a": "Depende do valor, da diferença de juros e do prazo."
+    },
+    {
+      "q": "Inclui impostos?",
+      "a": "Não. Some ao preço se o empréstimo os incluir."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ]
+}
