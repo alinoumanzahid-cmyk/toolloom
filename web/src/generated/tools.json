@@ -390,19 +390,19 @@
     "name": "APY Calculator",
     "category": "calculators",
     "title": "APY Calculator - Turn an Interest Rate Into Yearly Yield",
-    "description": "Find the annual percentage yield behind a stated interest rate. Free and private.",
-    "summary": "Find the annual percentage yield behind a stated interest rate.",
+    "description": "Compare APR and APY, choose compounding frequency, and estimate account growth with regular deposits and a detailed monthly schedule.",
+    "summary": "Convert a nominal annual rate to APY or work backward from APY, then project interest and deposits.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
     "howTo": [
-      "Enter your numbers.",
-      "The result updates as you type.",
-      "Compare the figures below the main result."
+      "Enter a nominal annual rate or APY and choose the compounding frequency.",
+      "Set an opening deposit, years and months, and optional recurring contributions.",
+      "Compare the equivalent rates and final balance, then download the monthly projection."
     ],
     "benefits": [
-      "Find the annual percentage yield behind a stated interest rate.",
-      "Private: nothing you type leaves your browser.",
-      "Free, with no sign-up."
+      "Convert rates in both directions and model recurring contributions.",
+      "Review your balance, invested amount and interest in a monthly chart and schedule.",
+      "Select the currency of your account and download the results privately as CSV."
     ],
     "examples": [
       "A 5% rate added monthly is an APY of 5.12%.",
@@ -410,8 +410,8 @@
     ],
     "faq": [
       {
-        "q": "What is the difference between APY and the interest rate?",
-        "a": "APY includes the effect of interest earning interest during the year."
+        "q": "How are APR and APY related?",
+        "a": "APY includes the effect of compounding. For nominal annual rate r as a decimal and n compounding periods per year, APY = (1 + r/n)^n - 1. You can also enter APY to find the equivalent nominal rate."
       },
       {
         "q": "Is my data saved?",
@@ -4689,19 +4689,19 @@
     "name": "Money Market Account Calculator",
     "category": "calculators",
     "title": "Money Market Account Calculator - Balance and Interest",
-    "description": "Estimate the balance and interest of a money market account. Free and private.",
-    "summary": "Estimate the balance and interest of a money market account.",
+    "description": "Calculate money market account growth with APY or nominal interest, flexible contribution schedules and currency selection, then export the results.",
+    "summary": "Estimate your money market account balance using APY, flexible deposits and monthly projections.",
     "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
     "status": "published",
     "howTo": [
-      "Enter your numbers.",
-      "The result updates as you type.",
-      "Compare the figures below the main result."
+      "Enter the opening balance, APY or nominal annual interest rate and compounding frequency.",
+      "Choose a duration in years and months and set optional contributions and their timing.",
+      "Review projected balance, total deposits and interest, then download the monthly schedule."
     ],
     "benefits": [
-      "Estimate the balance and interest of a money market account.",
-      "Private: nothing you type leaves your browser.",
-      "Free, with no sign-up."
+      "Plan regular deposits at monthly, quarterly, half-yearly or annual intervals.",
+      "See the opening deposit and contributions separately from earned interest.",
+      "Compare the equivalent APR and APY and download a private CSV projection."
     ],
     "examples": [
       "10,000 plus 200 a month at 4% APY becomes 25,402.33 in 5 years.",
@@ -4709,8 +4709,8 @@
     ],
     "faq": [
       {
-        "q": "Does the rate stay the same?",
-        "a": "Money market rates can change at any time. The result assumes it stays fixed."
+        "q": "Does the interest rate stay the same?",
+        "a": "The projection assumes a constant quoted rate. Monthly balances use the equivalent monthly yield, which may differ from a bank’s actual crediting schedule and fees."
       },
       {
         "q": "Is my data saved?",

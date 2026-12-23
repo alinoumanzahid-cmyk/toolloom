@@ -7,12 +7,10 @@
     "error.values": "Girdiğiniz değerleri kontrol edin.",
     "start": "Başlangıç tutarı",
     "rate": "Yıllık oran (%)",
-    "monthly": "Aylık yatırılan",
     "years": "Yıl sayısı",
     "finalBalance": "Son bakiye",
     "interest": "Faiz veya kazanç",
     "paidIn": "Yatırdığınız toplam",
-    "freq": "Faiz işleme sıklığı",
     "f.365": "Günlük",
     "f.12": "Aylık",
     "f.4": "Üç ayda bir",
@@ -20,8 +18,6 @@
     "days": "Gün sayısı",
     "perDay": "İlk günün faizi",
     "apy": "Yıllık efektif getiri (APY)",
-    "amount": "Tutar",
-    "yearInterest": "Bir yıllık faiz",
     "mmaApy": "APY (%)",
     "sip": "Aylık yatırım",
     "ret": "Beklenen yıllık getiri (%)",
@@ -55,6 +51,12 @@
     "forex.limit": "Tahmin desteklenen bakiye sınırını aşıyor. Oranı veya süreyi azaltın.",
     "forex.schedule": "Dönemlere göre tahmin",
     "forex.rows": "{total} dönemden {count} tanesi gösteriliyor. Tam CSV dosyasını indirin.",
-    "forex.explanation": "Getirinin sabit kaldığı varsayılır. Yıllık getiri eşdeğer dönemsel orana dönüştürülür. Para yatırma işlemleri seçilen aralık ve zamana göre yapılır. Ücretler, vergiler ve alış-satış farkları dahil değildir."
+    "forex.explanation": "Getirinin sabit kaldığı varsayılır. Yıllık getiri eşdeğer dönemsel orana dönüştürülür. Para yatırma işlemleri seçilen aralık ve zamana göre yapılır. Ücretler, vergiler ve alış-satış farkları dahil değildir.",
+    "deposit.halfYear": "Altı ayda bir",
+    "deposit.apr": "Nominal yıllık oran (APR %)",
+    "deposit.months": "Ek aylar",
+    "deposit.frequency": "Para yatırma sıklığı",
+    "deposit.month": "Ay",
+    "deposit.assumptions": "Oran sabit kalır. Aylık bakiyeler eşdeğer aylık getiriyi kullanır; bankanın gerçek faiz ödeme ve ücretleri farklı olabilir. Bileşik sıklığı APR ile APY arasında dönüşüm sağlar."
   }
 }

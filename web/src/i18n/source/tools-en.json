@@ -830,12 +830,12 @@
     "apy-calculator": {
       "name": "APY Calculator",
       "title": "APY Calculator - Turn an Interest Rate Into Yearly Yield",
-      "summary": "Find the annual percentage yield behind a stated interest rate."
+      "summary": "Convert a nominal annual rate to APY or work backward from APY, then project interest and deposits."
     },
     "money-market-account-calculator": {
       "name": "Money Market Account Calculator",
       "title": "Money Market Account Calculator - Balance and Interest",
-      "summary": "Estimate the balance and interest of a money market account."
+      "summary": "Estimate your money market account balance using APY, flexible deposits and monthly projections."
     },
     "sip-calculator": {
       "name": "SIP Calculator",

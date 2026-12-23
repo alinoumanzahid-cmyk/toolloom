@@ -7,12 +7,10 @@
     "error.values": "Prüfen Sie Ihre Eingaben.",
     "start": "Startbetrag",
     "rate": "Zinssatz pro Jahr (%)",
-    "monthly": "Monatliche Einzahlung",
     "years": "Jahre",
     "finalBalance": "Endguthaben",
     "interest": "Zinsen oder Gewinne",
     "paidIn": "Eingezahlt gesamt",
-    "freq": "Zinsgutschrift",
     "f.365": "Täglich",
     "f.12": "Monatlich",
     "f.4": "Vierteljährlich",
@@ -20,8 +18,6 @@
     "days": "Anzahl der Tage",
     "perDay": "Zinsen am ersten Tag",
     "apy": "Effektivzins pro Jahr (APY)",
-    "amount": "Betrag",
-    "yearInterest": "Zinsen in einem Jahr",
     "mmaApy": "APY (%)",
     "sip": "Monatliche Anlage",
     "ret": "Erwartete Rendite pro Jahr (%)",
@@ -55,6 +51,12 @@
     "forex.limit": "Die Prognose überschreitet das unterstützte Guthabenlimit. Senken Sie Rendite oder Laufzeit.",
     "forex.schedule": "Prognose je Periode",
     "forex.rows": "{count} von {total} Perioden werden angezeigt. Laden Sie die vollständige CSV-Datei herunter.",
-    "forex.explanation": "Die Rendite wird als konstant angenommen. Die Jahresrendite wird in eine äquivalente Periodenrendite umgerechnet. Einzahlungen folgen dem gewählten Intervall und Zeitpunkt. Gebühren, Steuern und Spreads sind ausgeschlossen."
+    "forex.explanation": "Die Rendite wird als konstant angenommen. Die Jahresrendite wird in eine äquivalente Periodenrendite umgerechnet. Einzahlungen folgen dem gewählten Intervall und Zeitpunkt. Gebühren, Steuern und Spreads sind ausgeschlossen.",
+    "deposit.halfYear": "Halbjährlich",
+    "deposit.apr": "Nominaler Jahreszins (APR %)",
+    "deposit.months": "Zusätzliche Monate",
+    "deposit.frequency": "Einzahlungshäufigkeit",
+    "deposit.month": "Monat",
+    "deposit.assumptions": "Der Zinssatz bleibt konstant. Monatliche Guthaben nutzen die äquivalente Monatsrendite; tatsächliche Bankgutschriften und Gebühren können abweichen. Die Zinsfrequenz rechnet APR in APY oder umgekehrt um."
   }
 }

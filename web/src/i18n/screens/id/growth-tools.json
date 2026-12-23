@@ -7,12 +7,10 @@
     "error.values": "Periksa angka yang dimasukkan.",
     "start": "Jumlah awal",
     "rate": "Suku bunga per tahun (%)",
-    "monthly": "Setoran bulanan",
     "years": "Tahun",
     "finalBalance": "Saldo akhir",
     "interest": "Bunga atau keuntungan",
     "paidIn": "Total yang disetor",
-    "freq": "Bunga ditambahkan",
     "f.365": "Harian",
     "f.12": "Bulanan",
     "f.4": "Per kuartal",
@@ -20,8 +18,6 @@
     "days": "Jumlah hari",
     "perDay": "Bunga hari pertama",
     "apy": "Imbal hasil tahunan efektif (APY)",
-    "amount": "Jumlah",
-    "yearInterest": "Bunga dalam setahun",
     "mmaApy": "APY (%)",
     "sip": "Investasi bulanan",
     "ret": "Perkiraan imbal hasil per tahun (%)",
@@ -55,6 +51,12 @@
     "forex.limit": "Proyeksi melebihi batas saldo. Kurangi tingkat imbal hasil atau durasi.",
     "forex.schedule": "Proyeksi per periode",
     "forex.rows": "Menampilkan {count} dari {total} periode. Unduh CSV lengkap.",
-    "forex.explanation": "Imbal hasil diasumsikan tetap. Imbal hasil tahunan diubah menjadi tingkat yang setara per periode. Setoran mengikuti interval dan waktu pilihan. Biaya, pajak, dan spread tidak termasuk."
+    "forex.explanation": "Imbal hasil diasumsikan tetap. Imbal hasil tahunan diubah menjadi tingkat yang setara per periode. Setoran mengikuti interval dan waktu pilihan. Biaya, pajak, dan spread tidak termasuk.",
+    "deposit.halfYear": "Setiap enam bulan",
+    "deposit.apr": "Suku bunga tahunan nominal (APR %)",
+    "deposit.months": "Bulan tambahan",
+    "deposit.frequency": "Frekuensi setoran",
+    "deposit.month": "Bulan",
+    "deposit.assumptions": "Suku bunga dianggap tetap. Saldo bulanan menggunakan imbal hasil bulanan ekuivalen; kredit dan biaya bank sebenarnya dapat berbeda. Frekuensi penggabungan mengonversi APR ke APY atau sebaliknya."
   }
 }

@@ -7,12 +7,10 @@
     "error.values": "Controlla i dati inseriti.",
     "start": "Importo iniziale",
     "rate": "Tasso annuo (%)",
-    "monthly": "Versamento mensile",
     "years": "Anni",
     "finalBalance": "Saldo finale",
     "interest": "Interessi o guadagni",
     "paidIn": "Totale versato",
-    "freq": "Accredito interessi",
     "f.365": "Ogni giorno",
     "f.12": "Mensili",
     "f.4": "Ogni trimestre",
@@ -20,8 +18,6 @@
     "days": "Numero di giorni",
     "perDay": "Interessi del primo giorno",
     "apy": "Rendimento annuo effettivo (APY)",
-    "amount": "Importo",
-    "yearInterest": "Interessi in un anno",
     "mmaApy": "APY (%)",
     "sip": "Investimento mensile",
     "ret": "Rendimento annuo atteso (%)",
@@ -55,6 +51,12 @@
     "forex.limit": "La proiezione supera il saldo massimo supportato. Riduci il tasso o la durata.",
     "forex.schedule": "Proiezione per periodo",
     "forex.rows": "Visualizzati {count} di {total} periodi. Scarica il CSV completo.",
-    "forex.explanation": "Si presume un rendimento costante. Il tasso annuo viene convertito in un tasso equivalente per periodo. I versamenti seguono l’intervallo e il momento scelti. Commissioni, imposte e spread sono esclusi."
+    "forex.explanation": "Si presume un rendimento costante. Il tasso annuo viene convertito in un tasso equivalente per periodo. I versamenti seguono l’intervallo e il momento scelti. Commissioni, imposte e spread sono esclusi.",
+    "deposit.halfYear": "Semestrale",
+    "deposit.apr": "Tasso annuo nominale (APR %)",
+    "deposit.months": "Mesi aggiuntivi",
+    "deposit.frequency": "Frequenza dei versamenti",
+    "deposit.month": "Mese",
+    "deposit.assumptions": "Il tasso rimane costante. I saldi mensili utilizzano il rendimento mensile equivalente; accrediti e commissioni bancarie possono variare. La frequenza di capitalizzazione converte APR in APY o viceversa."
   }
 }

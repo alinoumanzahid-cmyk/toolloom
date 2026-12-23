@@ -7,12 +7,10 @@
     "error.values": "Revisa los datos introducidos.",
     "start": "Importe inicial",
     "rate": "Tasa anual (%)",
-    "monthly": "Depósito mensual",
     "years": "Años",
     "finalBalance": "Saldo final",
     "interest": "Intereses o ganancias",
     "paidIn": "Total aportado",
-    "freq": "Abono de intereses",
     "f.365": "Diario",
     "f.12": "Mensuales",
     "f.4": "Trimestral",
@@ -20,8 +18,6 @@
     "days": "Número de días",
     "perDay": "Interés del primer día",
     "apy": "Rendimiento anual efectivo (APY)",
-    "amount": "Importe",
-    "yearInterest": "Interés en un año",
     "mmaApy": "APY (%)",
     "sip": "Inversión mensual",
     "ret": "Rentabilidad anual esperada (%)",
@@ -55,6 +51,12 @@
     "forex.limit": "La proyección supera el saldo máximo admitido. Reduce la tasa o la duración.",
     "forex.schedule": "Proyección por período",
     "forex.rows": "Se muestran {count} de {total} períodos. Descarga el CSV completo.",
-    "forex.explanation": "Se supone una rentabilidad constante. La tasa anual se convierte en una tasa equivalente por período. Los depósitos siguen el intervalo y momento elegidos. No se incluyen comisiones, impuestos ni diferenciales."
+    "forex.explanation": "Se supone una rentabilidad constante. La tasa anual se convierte en una tasa equivalente por período. Los depósitos siguen el intervalo y momento elegidos. No se incluyen comisiones, impuestos ni diferenciales.",
+    "deposit.halfYear": "Semestral",
+    "deposit.apr": "Tasa anual nominal (APR %)",
+    "deposit.months": "Meses adicionales",
+    "deposit.frequency": "Frecuencia de depósito",
+    "deposit.month": "Mes",
+    "deposit.assumptions": "La tasa permanece fija. Los saldos mensuales usan la rentabilidad mensual equivalente; los abonos y comisiones bancarias pueden variar. La frecuencia de capitalización convierte APR en APY o viceversa."
   }
 }

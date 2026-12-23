@@ -7,12 +7,10 @@
     "error.values": "请检查输入的数据。",
     "start": "初始金额",
     "rate": "年利率（%）",
-    "monthly": "每月存入",
     "years": "年数",
     "finalBalance": "最终余额",
     "interest": "利息或收益",
     "paidIn": "累计投入",
-    "freq": "计息频率",
     "f.365": "每日",
     "f.12": "每月",
     "f.4": "每季度",
@@ -20,8 +18,6 @@
     "days": "天数",
     "perDay": "首日利息",
     "apy": "实际年化收益率（APY）",
-    "amount": "金额",
-    "yearInterest": "一年利息",
     "mmaApy": "APY（%）",
     "sip": "每月投资额",
     "ret": "预期年收益率（%）",
@@ -55,6 +51,12 @@
     "forex.limit": "预计余额超过支持上限。请降低收益率或缩短期限。",
     "forex.schedule": "逐期预测",
     "forex.rows": "显示全部{total}期中的{count}期。下载完整CSV。",
-    "forex.explanation": "假设收益率保持不变。年收益率换算成等效的每期收益率。按所选间隔和时间存入资金。不包含手续费、税费和点差。"
+    "forex.explanation": "假设收益率保持不变。年收益率换算成等效的每期收益率。按所选间隔和时间存入资金。不包含手续费、税费和点差。",
+    "deposit.halfYear": "每半年",
+    "deposit.apr": "名义年利率（APR %）",
+    "deposit.months": "额外月数",
+    "deposit.frequency": "存款频率",
+    "deposit.month": "月",
+    "deposit.assumptions": "假设利率不变。月末余额使用等效月收益率；银行实际计息方式和费用可能不同。复利频率用于在APR和APY之间换算。"
   }
 }

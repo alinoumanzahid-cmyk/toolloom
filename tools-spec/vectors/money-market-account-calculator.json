@@ -75,6 +75,57 @@
       "expected": {
         "result": 500
       }
+    },
+    {
+      "name": "Six months with quarterly deposits and zero APY",
+      "input": {
+        "fn": "depositProjection",
+        "args": [
+          10000,
+          0,
+          6,
+          200,
+          3,
+          0
+        ]
+      },
+      "expected": {
+        "result": 10400
+      }
+    },
+    {
+      "name": "Annual yield of 12% for one year without deposits",
+      "input": {
+        "fn": "depositProjection",
+        "args": [
+          10000,
+          12,
+          12,
+          0,
+          1,
+          0
+        ]
+      },
+      "expected": {
+        "result": 11200
+      }
+    },
+    {
+      "name": "Begin-period monthly contributions with zero rate",
+      "input": {
+        "fn": "depositProjection",
+        "args": [
+          1000,
+          0,
+          6,
+          200,
+          1,
+          1
+        ]
+      },
+      "expected": {
+        "result": 2200
+      }
     }
   ]
 }

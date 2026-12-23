@@ -3,7 +3,7 @@ import { round2 } from './money';
 export const dailyCompound = (start: number, ratePct: number, days: number): number => round2(start * (1 + ratePct / 100 / 365) ** days);
 
 /** Annual percentage yield, in %, of a yearly rate added `perYear` times a year. */
-export const apy = (ratePct: number, perYear: number): number => ((1 + ratePct / 100 / perYear) ** perYear - 1) * 100;
+export const apy = (ratePct: number, perYear: number): number => Math.expm1(perYear * Math.log1p(ratePct / 100 / perYear)) * 100;
 
 /** Money market balance when the bank quotes an APY; deposits are made at the end of each month. */
 export function mmaBalance(start: number, monthly: number, apyPct: number, years: number): number {
@@ -29,7 +29,7 @@ export function stockAverage(lots: { shares: number; price: number }[]): { share
 export const compounding = (start: number, gainPct: number, periods: number): number[] =>
   Array.from({ length: periods }, (_, k) => round2(start * (1 + gainPct / 100) ** (k + 1)));
 
-export type ForexPeriod = {
+export type GrowthPeriod = {
   period: number;
   contribution: number;
   gain: number;
@@ -38,9 +38,9 @@ export type ForexPeriod = {
 };
 
 /** Fixed-return projection. Contributions occur every interval, before or after that period's return. */
-export function forexProjection(
+export function growthProjection(
   start: number, gainPct: number, periods: number, contribution: number, interval: number, beginning: boolean,
-): ForexPeriod[] {
+): GrowthPeriod[] {
   let balance = start;
   let contributed = start;
   const rate = gainPct / 100;
@@ -53,4 +53,16 @@ export function forexProjection(
     balance += deposit + gain;
     return { period, contribution: deposit, gain, contributed, balance };
   });
+}
+
+/** Nominal annual rate corresponding to an effective annual yield. */
+export const aprFromApy = (apyPct: number, perYear: number): number =>
+  Math.expm1(Math.log1p(apyPct / 100) / perYear) * perYear * 100;
+
+/** Account growth using an effective annual yield and deposits on exact month boundaries. */
+export function depositProjection(
+  start: number, apyPct: number, months: number, contribution: number, interval: number, beginning: boolean,
+): GrowthPeriod[] {
+  const monthlyRate = Math.expm1(Math.log1p(apyPct / 100) / 12) * 100;
+  return growthProjection(start, monthlyRate, months, contribution, interval, beginning);
 }

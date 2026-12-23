@@ -7,3 +7,9 @@ export const round2 = (n: number): number => {
 export function formatMoney(n: number): string {
   return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
+
+export const ACCOUNT_CURRENCIES = ['USD', 'EUR', 'GBP', 'PKR', 'INR', 'JPY', 'CAD', 'AUD', 'AED', 'SAR'] as const;
+
+export function formatAccountMoney(value: number, locale: string, currency: string): string {
+  return value.toLocaleString(locale, { style: 'currency', currency, minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}

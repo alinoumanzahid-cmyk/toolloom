@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-15 - M0 Foundation
+- 2026-12-24: Upgraded APY and money market calculators with rate conversion in both directions, ten currencies, additional months, flexible deposit frequency and timing, monthly breakdowns and CSV export. Reused the projection schedule across growth tools.
 - 2026-12-24: Expanded forex compounding with currency selection, flexible periodic or annual rates, regular deposits, cash-flow schedule, loss scenarios and CSV export. Added finance calculator quality requirements and upgrade queue.
 - 2026-12-23: Six more calculators (daily compound interest, APY, money market account, SIP, stock average, forex compounding), translated into 14 languages.
 - 2026-12-23: Six savings and investment calculators (savings, savings goals, savings withdrawal, how long to save, future value, investment), translated into 14 languages.

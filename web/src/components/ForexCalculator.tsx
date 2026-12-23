@@ -1,11 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { forexProjection } from '@/lib/finance/growth';
+import { growthProjection } from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
+import { formatAccountMoney, ACCOUNT_CURRENCIES } from '@/lib/finance/money';
 import { Card, Field, num } from './CalcParts';
+import { GrowthSchedule } from './GrowthSchedule';
 
-const CURRENCIES = ['USD', 'EUR', 'GBP', 'PKR', 'INR', 'JPY', 'CAD', 'AUD', 'AED', 'SAR'];
 const FREQUENCIES = [365, 252, 52, 12, 4, 1];
 
 export function ForexCalculator() {
@@ -32,27 +33,11 @@ export function ForexCalculator() {
     contribution !== null && contribution >= 0 && contribution <= 1e12 &&
     every !== null && Number.isInteger(every) && every >= 1 && every <= 36500;
   const periodReturn = gain === null ? 0 : annual ? Math.expm1(Math.log1p(gain / 100) / frequency) * 100 : gain;
-  const projection = valid ? forexProjection(principal, periodReturn, count, contribution, every, beginning) : [];
+  const projection = valid ? growthProjection(principal, periodReturn, count, contribution, every, beginning) : [];
   const last = projection.at(-1);
   const result = last && Number.isFinite(last.balance) && Number.isFinite(last.contributed) &&
     last.balance <= 1e15 ? last : null;
-  const money = (value: number) => value.toLocaleString(locale, { style: 'currency', currency, minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const visible = projection.slice(0, 600);
-  const chartRows = result ? projection.filter((row, index) =>
-    index === 0 || index === projection.length - 1 || index % Math.ceil(projection.length / 6) === 0) : [];
-  const chartMax = Math.max(1, ...chartRows.map(row => row.balance));
-
-  function download() {
-    if (!result) return;
-    const lines = ['Period,Contribution,Gain,Total contributed,Balance,Currency', ...projection.map(row =>
-      [row.period, row.contribution.toFixed(2), row.gain.toFixed(2), row.contributed.toFixed(2), row.balance.toFixed(2), currency].join(','))];
-    const url = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8' }));
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'forex-projection.csv';
-    link.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
+  const money = (value: number) => formatAccountMoney(value, locale, currency);
 
   return (
     <>
@@ -61,7 +46,7 @@ export function ForexCalculator() {
           <div className="controls">
             <label className="field"><span>{s('forex.currency')}</span>
               <select value={currency} onChange={event => setCurrency(event.target.value)}>
-                {CURRENCIES.map(code => <option key={code}>{code}</option>)}
+                {ACCOUNT_CURRENCIES.map(code => <option key={code}>{code}</option>)}
               </select>
             </label>
             <Field label={s('start')} value={start} onChange={setStart} />
@@ -106,34 +91,8 @@ export function ForexCalculator() {
           ) : <p className="muted">{s('prompt')}</p>}
         </Card>
       </div>
-      {result && (
-        <section className="schedule">
-          <h2>{s('forex.schedule')}</h2>
-          <div className="forex-chart" aria-label={s('bal')}>
-            {chartRows.map(row => (
-              <div key={row.period} className="forex-chart-row">
-                <span>{s('period')} {row.period}</span>
-                <progress aria-label={s('bal') + ' ' + row.period} value={row.balance} max={chartMax} />
-                <strong>{money(row.balance)}</strong>
-              </div>
-            ))}
-          </div>
-          <div className="actions"><button type="button" className="btn" onClick={download}>{s('common.download')} CSV</button></div>
-          {projection.length > visible.length && <p className="muted">{s('forex.rows', { count: visible.length, total: projection.length })}</p>}
-          <div className="table-wrap">
-            <table>
-              <thead><tr>
-                <th scope="col">{s('period')}</th><th scope="col">{s('forex.contribution')}</th>
-                <th scope="col">{s('pl')}</th><th scope="col">{s('paidIn')}</th><th scope="col">{s('bal')}</th>
-              </tr></thead>
-              <tbody>{visible.map(row => <tr key={row.period}>
-                <th scope="row">{row.period}</th><td>{money(row.contribution)}</td><td>{money(row.gain)}</td>
-                <td>{money(row.contributed)}</td><td>{money(row.balance)}</td>
-              </tr>)}</tbody>
-            </table>
-          </div>
-        </section>
-      )}
+      {result && <GrowthSchedule rows={projection} currency={currency} filename="forex-projection.csv"
+        periodLabel={s('period')} gainLabel={s('pl')} />}
     </>
   );
 }

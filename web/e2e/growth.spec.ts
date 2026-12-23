@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 const PAGES: [string, string][] = [
   ['daily-compound-interest-calculator', '10,512.67'],
   ['apy-calculator', '5.12%'],
-  ['money-market-account-calculator', '25,402.33'],
+  ['money-market-account-calculator', '$25,402.33'],
   ['sip-calculator', '1,161,695.38'],
   ['stock-average-calculator', '46.67'],
   ['forex-compounding-calculator', '$1,795.86'],
@@ -53,4 +53,26 @@ test('forex annual rate is independent of compounding frequency and export conta
   await page.getByRole('button', { name: 'Download CSV' }).click();
   expect((await download).suggestedFilename()).toBe('forex-projection.csv');
   await expect(page.getByRole('table').locator('tbody tr')).toHaveCount(4);
+});
+
+test('APY converts nominal and effective rates and projects deposits', async ({ page }) => {
+  await page.goto('/apy-calculator');
+  await expect(page.getByTestId('gr-main')).toHaveText('5.12%');
+  await page.getByLabel('Rate basis').selectOption('apy');
+  await page.getByLabel('APY (%)', {exact: true}).fill('12');
+  await expect(page.getByTestId('deposit-apr')).toHaveText('11.39%');
+  await expect(page.getByTestId('deposit-balance')).toHaveText('$11,200.00');
+  await page.getByLabel('Compounding frequency').selectOption('1');
+  await expect(page.getByTestId('deposit-apr')).toHaveText('12.00%');
+  await expect(page.getByTestId('deposit-balance')).toHaveText('$11,200.00');
+});
+
+test('money market account supports partial years and flexible deposit frequency', async ({ page }) => {
+  await page.goto('/money-market-account-calculator');
+  await page.getByLabel('APY (%)', {exact: true}).fill('0');
+  await page.getByLabel('Years', {exact: true}).fill('0');
+  await page.getByLabel('Additional months').fill('6');
+  await page.getByLabel('Deposit frequency').selectOption('3');
+  await expect(page.getByTestId('gr-main')).toHaveText('$10,400.00');
+  await expect(page.getByRole('table').locator('tbody tr')).toHaveCount(6);
 });

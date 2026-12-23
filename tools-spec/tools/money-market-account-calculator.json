@@ -3,19 +3,19 @@
   "name": "Money Market Account Calculator",
   "category": "calculators",
   "title": "Money Market Account Calculator - Balance and Interest",
-  "description": "Estimate the balance and interest of a money market account. Free and private.",
-  "summary": "Estimate the balance and interest of a money market account.",
+  "description": "Calculate money market account growth with APY or nominal interest, flexible contribution schedules and currency selection, then export the results.",
+  "summary": "Estimate your money market account balance using APY, flexible deposits and monthly projections.",
   "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
   "status": "published",
   "howTo": [
-    "Enter your numbers.",
-    "The result updates as you type.",
-    "Compare the figures below the main result."
+    "Enter the opening balance, APY or nominal annual interest rate and compounding frequency.",
+    "Choose a duration in years and months and set optional contributions and their timing.",
+    "Review projected balance, total deposits and interest, then download the monthly schedule."
   ],
   "benefits": [
-    "Estimate the balance and interest of a money market account.",
-    "Private: nothing you type leaves your browser.",
-    "Free, with no sign-up."
+    "Plan regular deposits at monthly, quarterly, half-yearly or annual intervals.",
+    "See the opening deposit and contributions separately from earned interest.",
+    "Compare the equivalent APR and APY and download a private CSV projection."
   ],
   "examples": [
     "10,000 plus 200 a month at 4% APY becomes 25,402.33 in 5 years.",
@@ -23,8 +23,8 @@
   ],
   "faq": [
     {
-      "q": "Does the rate stay the same?",
-      "a": "Money market rates can change at any time. The result assumes it stays fixed."
+      "q": "Does the interest rate stay the same?",
+      "a": "The projection assumes a constant quoted rate. Monthly balances use the equivalent monthly yield, which may differ from a bank’s actual crediting schedule and fees."
     },
     {
       "q": "Is my data saved?",

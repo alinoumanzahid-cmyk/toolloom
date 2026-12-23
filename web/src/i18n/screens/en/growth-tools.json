@@ -7,12 +7,10 @@
     "error.values": "Check the numbers you entered.",
     "start": "Starting amount",
     "rate": "Rate per year (%)",
-    "monthly": "Monthly deposit",
     "years": "Years",
     "finalBalance": "Final balance",
     "interest": "Interest or growth earned",
     "paidIn": "Total you put in",
-    "freq": "Interest added",
     "f.365": "Daily",
     "f.12": "Monthly",
     "f.4": "Quarterly",
@@ -20,8 +18,6 @@
     "days": "Number of days",
     "perDay": "Interest on the first day",
     "apy": "Annual percentage yield (APY)",
-    "amount": "Amount",
-    "yearInterest": "Interest in one year",
     "mmaApy": "APY (%)",
     "sip": "Monthly investment",
     "ret": "Expected return per year (%)",
@@ -55,6 +51,12 @@
     "forex.limit": "The projection exceeds the supported balance limit. Reduce the rate or duration.",
     "forex.schedule": "Period-by-period projection",
     "forex.rows": "Showing {count} of {total} periods. Download the CSV for all periods.",
-    "forex.explanation": "The return is assumed constant. Annual returns are converted to an equivalent rate per period. Deposits follow the selected interval and timing. Fees, taxes and trading spreads are excluded."
+    "forex.explanation": "The return is assumed constant. Annual returns are converted to an equivalent rate per period. Deposits follow the selected interval and timing. Fees, taxes and trading spreads are excluded.",
+    "deposit.halfYear": "Half-yearly",
+    "deposit.apr": "Nominal annual rate (APR %)",
+    "deposit.months": "Additional months",
+    "deposit.frequency": "Deposit frequency",
+    "deposit.month": "Month",
+    "deposit.assumptions": "The rate stays constant. Monthly balances use the equivalent monthly yield; actual bank crediting and fees may differ. Changing the compounding frequency converts APR to APY or APY to APR."
   }
 }

@@ -6,13 +6,11 @@ import * as f from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
 
-export type GrowthVariant = 'daily' | 'apy' | 'mma' | 'sip' | 'stock';
+export type GrowthVariant = 'daily' | 'sip' | 'stock';
 type Out = { label: string; main: string; rows: [string, string, string?][] } | null;
 
 const START: Record<GrowthVariant, Record<string, string>> = {
   daily: { start: '10000', rate: '5', days: '365' },
-  apy: { rate: '5', amount: '10000' },
-  mma: { start: '10000', monthly: '200', mmaApy: '4', years: '5' },
   sip: { sip: '5000', ret: '12', years: '10' },
   stock: {},
 };
@@ -21,10 +19,9 @@ type Lot = { shares: string; price: string };
 export function GrowthTools({ variant }: { variant: GrowthVariant }) {
   const { s } = useScreen();
   const [v, setV] = useState(START[variant]);
-  const [perYear, setPerYear] = useState(12);
   const [current, setCurrent] = useState('');
   const [lots, setLots] = useState<Lot[]>([{ shares: '100', price: '50' }, { shares: '50', price: '40' }]);
-  // s('start') s('rate') s('days') s('amount') s('monthly') s('mmaApy') s('years') s('sip') s('ret') s('maturity') s('finalBalance')
+  // s('start') s('rate') s('days') s('years') s('sip') s('ret') s('maturity') s('finalBalance')
   const keys = Object.keys(START[variant]);
   const n: Record<string, number> = {};
   let ok = true;
@@ -34,23 +31,19 @@ export function GrowthTools({ variant }: { variant: GrowthVariant }) {
     else n[k] = x;
   }
   const inRange = (k: string, lo: number, hi: number) => !(k in n) || (n[k] >= lo && n[k] <= hi);
-  ok &&= inRange('rate', 0, 100) && inRange('mmaApy', 0, 100) && inRange('ret', 0, 100) && inRange('years', 1, 100) && inRange('days', 1, 36500);
+  ok &&= inRange('rate', 0, 100) && inRange('ret', 0, 100) && inRange('years', 1, 100) && inRange('days', 1, 36500);
   let error = !ok && keys.every((k) => v[k].trim() !== '') ? s('error.values') : '';
   const money = formatMoney;
-  const pct = (x: number) => `${x.toFixed(2)}%`;
 
   let out: Out = null;
   if (ok && variant === 'daily') {
     const total = f.dailyCompound(n.start, n.rate, Math.round(n.days));
     out = { label: s('finalBalance'), main: money(total), rows: [[s('interest'), money(total - n.start), 'gr-a'], [s('perDay'), money((n.start * n.rate) / 100 / 365), 'gr-b']] };
-  } else if (ok && variant === 'apy') {
-    const y = f.apy(n.rate, perYear);
-    out = { label: s('apy'), main: pct(y), rows: [[s('yearInterest'), money((n.amount * y) / 100), 'gr-a']] };
-  } else if (ok && (variant === 'mma' || variant === 'sip')) {
+  } else if (ok && variant === 'sip') {
     const months = Math.round(n.years * 12);
-    const value = variant === 'mma' ? f.mmaBalance(n.start, n.monthly, n.mmaApy, n.years) : f.sipValue(n.sip, n.ret, n.years);
-    const paid = variant === 'mma' ? n.start + n.monthly * months : n.sip * months;
-    out = { label: s(variant === 'mma' ? 'finalBalance' : 'maturity'), main: money(value), rows: [[s('paidIn'), money(paid), 'gr-a'], [s('interest'), money(value - paid), 'gr-b']] };
+    const value = f.sipValue(n.sip, n.ret, n.years);
+    const paid = n.sip * months;
+    out = { label: s('maturity'), main: money(value), rows: [[s('paidIn'), money(paid), 'gr-a'], [s('interest'), money(value - paid), 'gr-b']] };
   } else if (variant === 'stock') {
     const list = lots.map((l) => ({ shares: num(l.shares), price: num(l.price) }));
     const valid = list.every((l): l is { shares: number; price: number } => l.shares !== null && l.price !== null && l.shares > 0 && l.price >= 0 && l.shares <= 1e9 && l.price <= 1e9);
@@ -87,16 +80,6 @@ export function GrowthTools({ variant }: { variant: GrowthVariant }) {
           ) : (
             <div className="controls">
               {keys.map((k) => <Field key={k} label={s(k)} value={v[k]} onChange={(x) => setV({ ...v, [k]: x })} />)}
-              {variant === 'apy' && (
-                <label className="field"><span>{s('freq')}</span>
-                  <select value={perYear} onChange={(e) => setPerYear(Number(e.target.value))}>
-                    <option value={365}>{s('f.365')}</option>
-                    <option value={12}>{s('f.12')}</option>
-                    <option value={4}>{s('f.4')}</option>
-                    <option value={1}>{s('f.1')}</option>
-                  </select>
-                </label>
-              )}
             </div>
           )}
           {error && <p className="error" role="status">{error}</p>}

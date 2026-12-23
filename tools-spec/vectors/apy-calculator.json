@@ -65,6 +65,32 @@
       "expected": {
         "result": 10.25
       }
+    },
+    {
+      "name": "Reverse APY at 12% compounded annually",
+      "input": {
+        "fn": "reverseApy",
+        "args": [
+          12,
+          1
+        ]
+      },
+      "expected": {
+        "result": 12
+      }
+    },
+    {
+      "name": "Reverse APY at 12% compounded monthly",
+      "input": {
+        "fn": "reverseApy",
+        "args": [
+          12,
+          12
+        ]
+      },
+      "expected": {
+        "result": 11.3866
+      }
     }
   ]
 }
