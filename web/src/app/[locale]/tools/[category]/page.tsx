@@ -6,6 +6,7 @@ import { asLocale, getUi, t } from '@/i18n';
 import { localeHref } from '@/i18n/config';
 import { alternates } from '@/i18n/seo';
 import { categoryIntro, navGroups } from '@/lib/nav';
+import { categorySections } from '@/lib/category-sections';
 import { SITE_NAME } from '@/lib/site';
 
 type Props = { params: Promise<{ locale: string; category: string }> };
@@ -36,12 +37,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CategoryPage({ params }: Props) {
   const { locale, g } = await find(params);
   const ui = getUi(locale);
+  const sections = categorySections(g, locale);
   return (
     <div className="container category-page">
       <Breadcrumbs label={t(ui, 'crumb.label')} items={[{ name: t(ui, 'crumb.home'), href: localeHref(locale, '/') }, { name: g.label }]} />
       <h1>{g.label}</h1>
       <p className="lead">{categoryIntro(g.category, locale)}</p>
-      <ToolCards tools={g.tools} locale={locale} />
+      {sections.length > 1 && (
+        <nav aria-label={g.label}>
+          <ul className="category-jump-links">
+            {sections.map(section => <li key={section.id}><a href={`#${section.id}`}>{section.label}</a></li>)}
+          </ul>
+        </nav>
+      )}
+      {sections.map(section => (
+        <section className="category-section" key={section.id} aria-labelledby={section.id}>
+          <h2 id={section.id}>{section.label}</h2>
+          <ToolCards tools={section.tools} locale={locale} />
+        </section>
+      ))}
     </div>
   );
 }

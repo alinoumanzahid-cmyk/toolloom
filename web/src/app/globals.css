@@ -333,6 +333,10 @@ h2 { padding-top: 0.2em; }
 .footer-cats { columns: 2; }
 .home-tools h2 { margin-top: 24px; }
 .category-page { padding-bottom: 24px; }
+.category-jump-links { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin-block: 16px 0; }
+.category-jump-links a { display: block; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); }
+.category-section { margin-block-start: 28px; }
+.category-section h2 { margin-block: 0 12px; scroll-margin-block-start: calc(var(--header-h) + 16px); }
 /* Tool page: tool and text, with more of the same category beside it */
 .tool-page { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
 .tool-main { min-width: 0; }

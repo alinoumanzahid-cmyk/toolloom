@@ -1,5 +1,7 @@
 # Changelog
 
+- Grouped tools on all nine category pages and added same-page navigation in all 15 languages.
+
 ## 2026-12-15 - M0 Foundation
 - 2026-12-24: Upgraded nine everyday finance tools with quantities, currencies, annual bonus pay, round-trip and shared fuel costs, tip exclusions, reverse percentages and exchange fee estimates. Added calculation articles and worked examples in all 15 languages.
 - 2026-12-24: Upgraded ten merchant calculators with currency choices, total costs, downloadable calculations, sales-volume and order-cost scenarios, shipment quantities and corrected monthly subscription allocation and shipping weight rounding. Added localized formula guides and examples in all 15 languages.

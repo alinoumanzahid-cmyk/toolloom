@@ -13,6 +13,7 @@ Business: ad-supported utility tools. Web first (Next.js on Vercel + AdSense), F
 - Update README, this file and `docs/` whenever behaviour or structure changes. Commit at meaningful milestones.
 
 ## Layout
+- Category sections are defined in `web/src/lib/category-sections.ts`. Assign new tools to a section and localize any new section labels.
 - `tools-spec/tools/<slug>.json`: tool metadata and page content (single source). `tools-spec/vectors/<slug>.json`: shared test vectors.
 - `web/src/generated/tools.json` is generated from tools-spec: run `node scripts/sync-specs.mjs` after editing a tool spec (CI checks it).
 - `web/src/lib/image/*`, `lib/calc/*`, `lib/text/*`: pure logic (tested against shared vectors). `web/src/components/image/*`: UI. Pages live in `web/src/app/<slug>/page.tsx`.

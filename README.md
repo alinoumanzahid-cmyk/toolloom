@@ -1,5 +1,7 @@
 # Utility Platform
 
+Category pages group tools by purpose with links that jump to each section.
+
 Ad-supported utility tools. Web first (Next.js on Vercel, AdSense), Android/iOS (Flutter, AdMob) later.
 
 ## Status
