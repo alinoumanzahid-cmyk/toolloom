@@ -8,6 +8,7 @@
   "benefits": [
     "Menunjukkan berapa bagian saldo akhir Anda yang berupa bunga, bukan uang yang Anda setor.",
     "Mendukung bunga majemuk tahunan, per semester, per kuartal, dan bulanan.",
+    "Tambahkan penarikan, kenaikan setoran tahunan, inflasi, dan bunga lebih tinggi atau rendah untuk dibandingkan.",
     "Termasuk setoran bulanan opsional dan tabel per tahun.",
     "Privat: apa pun yang Anda masukkan tidak dikirim ke mana pun."
   ],
@@ -35,6 +36,14 @@
     {
       "q": "Mengapa pemajemukan yang lebih sering hanya membantu sedikit?",
       "a": "Beralih dari pemajemukan tahunan ke bulanan hanya menambah sedikit. Suku bunga dan lamanya waktu jauh lebih berpengaruh."
+    },
+    {
+      "q": "Bisakah memasukkan penarikan atau menaikkan setoran tiap tahun?",
+      "a": "Bisa. Buka Opsi lainnya, isi penarikan rutin dan frekuensinya, atau persentase kenaikan setoran per tahun. Penarikan tidak pernah melebihi uang yang ada, dan kalkulator memberi tahu jika uang habis."
+    },
+    {
+      "q": "Apa arti “nilai dalam uang hari ini” dan “uang berlipat dua dalam”?",
+      "a": "Nilai hari ini menyesuaikan saldo akhir dengan inflasi yang Anda isi, untuk menunjukkan daya belinya sekarang. Waktu berlipat adalah lama bunga awal menggandakan uang tanpa setoran atau penarikan."
     }
   ],
   "sections": [

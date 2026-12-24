@@ -38,10 +38,29 @@ test.describe('compound interest calculator', () => {
     await expect(page.getByTestId('ci-final')).toHaveText('$1,647.01');
     await expect(page.getByTestId('ci-contributed')).toHaveText('$1,000.00');
     await expect(page.getByTestId('ci-interest')).toHaveText('$647.01');
-    await page.getByText('Year-by-year balance').click();
     await expect(page.locator('tbody tr')).toHaveCount(10);
     await page.getByLabel(/^Monthly deposit/).fill('100');
     await expect(page.getByTestId('ci-contributed')).toHaveText('$13,000.00');
+  });
+  test('extra options: withdrawals, inflation, rate comparison and doubling time', async ({ page }) => {
+    await page.goto('/compound-interest-calculator');
+    await page.getByLabel('Starting amount').fill('1200');
+    await page.getByLabel(/^Interest rate/).fill('0');
+    await page.getByLabel('Number of years').fill('2');
+    await page.locator('.more-options > summary').click();
+    await page.getByLabel(/^Recurring withdrawal/).fill('100');
+    await expect(page.getByTestId('ci-final')).toHaveText('$0.00');
+    await expect(page.getByTestId('ci-withdrawn')).toHaveText('$1,200.00');
+    await expect(page.getByTestId('ci-empty')).toContainText('1 years 1 months');
+    await page.getByLabel(/^Recurring withdrawal/).fill('');
+    await page.getByLabel(/^Inflation rate/).fill('100');
+    await expect(page.getByTestId('ci-real')).toHaveText('$300.00');
+    await page.getByLabel(/^Interest rate/).fill('7');
+    await expect(page.getByTestId('ci-double')).toHaveText('10 years 0 months');
+    await page.getByLabel(/^Compare rates/).fill('2');
+    await expect(page.locator('dt', { hasText: 'Final balance at 9.00%' })).toBeVisible();
+    await page.getByLabel('Show').selectOption('month');
+    await expect(page.locator('tbody tr')).toHaveCount(24);
   });
   test('validates input', async ({ page }) => {
     await page.goto('/compound-interest-calculator');

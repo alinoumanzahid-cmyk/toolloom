@@ -8,6 +8,7 @@
   "benefits": [
     "Mostra quanto do seu saldo final são juros e não dinheiro que você colocou.",
     "Aceita capitalização anual, semestral, trimestral e mensal.",
+    "Inclua retiradas, aumento anual do depósito, inflação e uma taxa maior ou menor para comparar.",
     "Inclui aportes mensais opcionais e uma tabela ano a ano.",
     "Privado: nada do que você digita é enviado a lugar nenhum."
   ],
@@ -35,6 +36,14 @@
     {
       "q": "Por que capitalizar com mais frequência ajuda só um pouco?",
       "a": "Passar de capitalização anual para mensal acrescenta pouco. A taxa e o tempo importam muito mais."
+    },
+    {
+      "q": "Posso incluir retiradas ou aumentar os depósitos a cada ano?",
+      "a": "Sim. Abra Mais opções e informe uma retirada recorrente e sua frequência, ou um aumento percentual anual do depósito. A retirada nunca supera o dinheiro disponível, e a calculadora avisa se ele acabar."
+    },
+    {
+      "q": "O que significam “valor em dinheiro de hoje” e “o dinheiro dobra em”?",
+      "a": "O valor de hoje ajusta o saldo final pela inflação informada, para mostrar o que ele compraria agora. O tempo para dobrar é quanto a taxa inicial leva para dobrar o dinheiro, sem depósitos nem retiradas."
     }
   ],
   "sections": [

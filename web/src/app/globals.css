@@ -451,3 +451,14 @@ progress { width: 100%; height: 10px; }
 .field, .region-bar label { pointer-events: none; }
 .field > *, .region-bar label > * { pointer-events: auto; }
 .field > span:first-child { align-self: flex-start; }
+
+/* Compound interest: extra options and the yearly chart */
+.more-options > summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+.savings-key { display: flex; flex-wrap: wrap; gap: 16px; }
+.savings-key span::before { content: ''; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-end: 6px; }
+.key-in::before, .bar-in { background: #60a5fa; }
+.key-gain::before, .bar-gain { background: #2dd4bf; }
+.savings-bar { display: grid; grid-template-columns: 4.5rem 1fr 8.5rem; gap: 10px; align-items: center; padding: 3px 0; font-size: 0.9rem; }
+.savings-track { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: rgba(255,255,255,0.06); }
+.schedule .actions { align-items: flex-end; }
+.savings-bar strong { text-align: end; }

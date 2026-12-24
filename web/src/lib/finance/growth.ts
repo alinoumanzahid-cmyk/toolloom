@@ -101,3 +101,46 @@ export function stockPosition(lots: StockLot[], sellFee: number) {
   const cost = lots.reduce((sum, lot) => sum + lot.shares * lot.price + lot.fee, 0);
   return shares > 0 ? { shares, purchaseFees, cost, average: cost / shares, breakEven: (cost + sellFee) / shares } : null;
 }
+
+export type SavingsInput = {
+  start: number; apyPct: number; months: number; deposit: number; depositEvery: number;
+  withdrawal: number; withdrawalEvery: number; beginning: boolean; yearlyIncreasePct: number;
+};
+
+/**
+ * Monthly savings plan with deposits, withdrawals and a yearly rise in the deposit. `payout` holds the amount
+ * withdrawn that month; a withdrawal is never more than the money available.
+ */
+export function savingsPlan(i: SavingsInput): GrowthPeriod[] {
+  const rate = Math.expm1(Math.log1p(i.apyPct / 100) / 12);
+  let balance = i.start, contributed = i.start, paidOut = 0;
+  return Array.from({ length: i.months }, (_, index) => {
+    const period = index + 1;
+    const step = i.beginning ? index : period;
+    const contribution = step % i.depositEvery === 0 ? i.deposit * (1 + i.yearlyIncreasePct / 100) ** Math.floor(index / 12) : 0;
+    const due = step % i.withdrawalEvery === 0 ? i.withdrawal : 0;
+    const early = i.beginning ? Math.min(due, balance + contribution) : 0;
+    const gain = (balance + (i.beginning ? contribution - early : 0)) * rate;
+    const payout = i.beginning ? early : Math.min(due, balance + gain + contribution);
+    contributed += contribution;
+    paidOut += payout;
+    balance += contribution + gain - payout;
+    return { period, contribution, gain, contributed, balance, payout, paidOut };
+  });
+}
+
+/** Months for money to double at a yearly yield, ignoring deposits and withdrawals; null when it never does. */
+export const monthsToDouble = (apyPct: number): number | null => (apyPct > 0 ? Math.ceil((12 * Math.LN2) / Math.log1p(apyPct / 100) - 1e-9) : null);
+
+/** Sums monthly rows into years; the last year may be part of one. */
+export function yearlyRows(rows: GrowthPeriod[]): GrowthPeriod[] {
+  const years: GrowthPeriod[] = [];
+  rows.forEach((row, index) => {
+    if (index % 12 === 0) years.push({ ...row, period: index / 12 + 1 });
+    else {
+      const year = years[years.length - 1];
+      years[years.length - 1] = { ...row, period: year.period, contribution: year.contribution + row.contribution, gain: year.gain + row.gain, payout: year.payout + row.payout };
+    }
+  });
+  return years;
+}

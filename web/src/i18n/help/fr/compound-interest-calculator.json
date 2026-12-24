@@ -8,6 +8,7 @@
   "benefits": [
     "Montre quelle part de votre solde final provient des intérêts plutôt que de l'argent versé.",
     "Prend en charge la capitalisation annuelle, semestrielle, trimestrielle et mensuelle.",
+    "Ajoutez des retraits, une hausse annuelle des versements, l’inflation et un taux plus haut ou plus bas pour comparer.",
     "Inclut des versements mensuels facultatifs et un tableau année par année.",
     "Confidentiel : rien de ce que vous saisissez n'est envoyé."
   ],
@@ -35,6 +36,14 @@
     {
       "q": "Pourquoi une capitalisation plus fréquente n'aide-t-elle que peu ?",
       "a": "Passer d'une capitalisation annuelle à mensuelle ajoute une petite somme. Le taux et la durée comptent bien plus."
+    },
+    {
+      "q": "Puis-je inclure des retraits ou augmenter mes versements chaque année ?",
+      "a": "Oui. Ouvrez Plus d’options et saisissez un retrait régulier et sa fréquence, ou une hausse annuelle du versement en pourcentage. Un retrait ne dépasse jamais l’argent disponible, et le calculateur indique si tout est épuisé."
+    },
+    {
+      "q": "Que signifient « valeur en argent d’aujourd’hui » et « l’argent double en » ?",
+      "a": "La valeur d’aujourd’hui corrige le solde final de l’inflation saisie, pour montrer ce qu’il permettrait d’acheter maintenant. Le délai de doublement est le temps que met le taux de départ à doubler une somme, sans versements ni retraits."
     }
   ],
   "sections": [

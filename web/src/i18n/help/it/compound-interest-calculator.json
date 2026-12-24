@@ -8,6 +8,7 @@
   "benefits": [
     "Mostra quanta parte del saldo finale è fatta di interessi e non di denaro che hai versato tu.",
     "Supporta la capitalizzazione annuale, semestrale, trimestrale e mensile.",
+    "Aggiungi prelievi, un aumento annuo dei versamenti, l’inflazione e un tasso più alto o più basso da confrontare.",
     "Include versamenti mensili facoltativi e una tabella anno per anno.",
     "Riservato: nulla di ciò che inserisci viene inviato da nessuna parte."
   ],
@@ -35,6 +36,14 @@
     {
       "q": "Perché una capitalizzazione più frequente aiuta solo un po'?",
       "a": "Passare dalla capitalizzazione annuale a quella mensile aggiunge poco. Il tasso e la durata contano molto di più."
+    },
+    {
+      "q": "Posso includere prelievi o aumentare i versamenti ogni anno?",
+      "a": "Sì. Apri Altre opzioni e inserisci un prelievo ricorrente con la sua frequenza, o un aumento percentuale annuo del versamento. Un prelievo non supera mai il denaro disponibile e il calcolatore avvisa se si esaurisce."
+    },
+    {
+      "q": "Cosa significano «valore in denaro di oggi» e «il denaro raddoppia in»?",
+      "a": "Il valore di oggi corregge il saldo finale con l’inflazione indicata, per mostrare cosa potrebbe comprare adesso. Il tempo di raddoppio è quanto impiega il tasso iniziale a raddoppiare il denaro, senza versamenti né prelievi."
     }
   ],
   "sections": [

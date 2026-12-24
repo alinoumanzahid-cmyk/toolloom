@@ -8,6 +8,7 @@
   "benefits": [
     "Zeigt, wie viel Ihres Endguthabens Zinsen sind und nicht eingezahltes Geld.",
     "Unterstützt jährliche, halbjährliche, vierteljährliche und monatliche Verzinsung.",
+    "Ergänze Entnahmen, eine jährliche Erhöhung der Einzahlung, Inflation und einen höheren oder niedrigeren Zins zum Vergleich.",
     "Enthält optionale monatliche Einzahlungen und eine Tabelle Jahr für Jahr.",
     "Privat: Nichts, was Sie eingeben, wird irgendwohin gesendet."
   ],
@@ -35,6 +36,14 @@
     {
       "q": "Warum hilft häufigere Verzinsung nur wenig?",
       "a": "Der Wechsel von jährlicher zu monatlicher Verzinsung bringt nur einen kleinen Betrag mehr. Der Zinssatz und die Dauer sind viel wichtiger."
+    },
+    {
+      "q": "Kann ich Entnahmen einrechnen oder die Einzahlungen jährlich erhöhen?",
+      "a": "Ja. Öffne Weitere Optionen und gib eine regelmäßige Entnahme mit Häufigkeit oder eine jährliche prozentuale Erhöhung der Einzahlung ein. Eine Entnahme ist nie höher als das vorhandene Geld, und der Rechner meldet, wenn es aufgebraucht ist."
+    },
+    {
+      "q": "Was bedeuten „Wert in heutiger Kaufkraft“ und „Geld verdoppelt sich in“?",
+      "a": "Die heutige Kaufkraft bereinigt den Endsaldo um die eingegebene Inflation. Die Verdopplungszeit gibt an, wie lange der Ausgangszins braucht, um Geld zu verdoppeln, ohne Einzahlungen oder Entnahmen."
     }
   ],
   "sections": [

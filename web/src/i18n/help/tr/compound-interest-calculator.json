@@ -8,6 +8,7 @@
   "benefits": [
     "Son bakiyenizin ne kadarının, yatırdığınız para değil faiz olduğunu gösterir.",
     "Yıllık, altı aylık, üç aylık ve aylık bileşik faizi destekler.",
+    "Para çekme, yatırımda yıllık artış, enflasyon ve karşılaştırma için daha yüksek veya düşük faiz ekleyin.",
     "İsteğe bağlı aylık yatırımlar ve yıl yıl bir tablo içerir.",
     "Gizli: girdiğiniz hiçbir şey bir yere gönderilmez."
   ],
@@ -35,6 +36,14 @@
     {
       "q": "Daha sık bileşik faiz neden yalnızca biraz yardımcı olur?",
       "a": "Yıllıktan aylık bileşiğe geçmek küçük bir miktar ekler. Oran ve sürenin uzunluğu çok daha önemlidir."
+    },
+    {
+      "q": "Para çekmeyi veya yatırımları her yıl artırmayı ekleyebilir miyim?",
+      "a": "Evet. Diğer seçenekler’i açıp düzenli çekim tutarını ve sıklığını ya da yatırımın yıllık yüzde artışını girin. Çekim hiçbir zaman mevcut parayı aşmaz; para tükenirse hesaplayıcı bildirir."
+    },
+    {
+      "q": "“Bugünkü parayla değeri” ve “ikiye katlanma süresi” ne demek?",
+      "a": "Bugünkü değer, son bakiyeyi girdiğiniz enflasyona göre düzeltir ve bugün neye yeteceğini gösterir. Katlanma süresi, yatırım ve çekim olmadan başlangıç faizinin parayı ikiye katlama süresidir."
     }
   ],
   "sections": [

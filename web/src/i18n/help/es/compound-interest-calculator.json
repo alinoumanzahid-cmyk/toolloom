@@ -8,6 +8,7 @@
   "benefits": [
     "Muestra cuánto de tu saldo final es interés y no dinero que tú aportaste.",
     "Admite capitalización anual, semestral, trimestral y mensual.",
+    "Añade retiros, un aumento anual del depósito, inflación y una tasa mayor o menor para comparar.",
     "Incluye depósitos mensuales opcionales y una tabla año por año.",
     "Privado: nada de lo que introduces se envía a ninguna parte."
   ],
@@ -35,6 +36,14 @@
     {
       "q": "¿Por qué capitalizar con más frecuencia ayuda solo un poco?",
       "a": "Pasar de capitalización anual a mensual añade una cantidad pequeña. La tasa y el tiempo importan mucho más."
+    },
+    {
+      "q": "¿Puedo incluir retiros o aumentar mis depósitos cada año?",
+      "a": "Sí. Abre Más opciones e indica un retiro periódico y su frecuencia, o un aumento porcentual anual del depósito. Un retiro nunca supera el dinero disponible, y la calculadora avisa si se agota."
+    },
+    {
+      "q": "¿Qué significan «valor en dinero de hoy» y «el dinero se duplica en»?",
+      "a": "El valor de hoy ajusta el saldo final con la inflación que indiques, para mostrar lo que podría comprar ahora. El plazo para duplicar es lo que tarda la tasa inicial en duplicar el dinero, sin depósitos ni retiros."
     }
   ],
   "sections": [

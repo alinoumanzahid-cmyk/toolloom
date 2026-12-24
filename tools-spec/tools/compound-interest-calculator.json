@@ -16,6 +16,7 @@
   "benefits": [
     "Shows how much of your final balance is interest rather than money you put in.",
     "Supports annual, half-yearly, quarterly and monthly compounding.",
+    "Add withdrawals, a yearly rise in deposits, inflation and a higher or lower rate to compare.",
     "Includes optional monthly deposits and a year-by-year table.",
     "Private: nothing you enter is sent anywhere."
   ],
@@ -43,6 +44,14 @@
     {
       "q": "Why does more frequent compounding help only a little?",
       "a": "Going from yearly to monthly compounding adds a small amount. The rate and the length of time matter far more."
+    },
+    {
+      "q": "Can I include withdrawals or increase my deposits each year?",
+      "a": "Yes. Open More options, enter a recurring withdrawal and how often you take it, or a yearly percentage increase in your deposit. A withdrawal is never more than the money available, and the calculator tells you if the money runs out."
+    },
+    {
+      "q": "What do \"value in today's money\" and \"money doubles in\" mean?",
+      "a": "Today's money adjusts the final balance for the inflation rate you enter, to show what it could buy now. The doubling time is how long the starting rate takes to double money, without deposits or withdrawals."
     }
   ],
   "related": [
