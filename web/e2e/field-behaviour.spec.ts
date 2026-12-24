@@ -4,7 +4,7 @@ import path from 'path';
 
 const slugs = fs.readdirSync(path.join(__dirname, '../../tools-spec/tools')).map((f) => f.replace('.json', ''));
 
-test('scrolling over a selected number box leaves its value alone', async ({ page, isMobile }) => {
+test('scrolling keeps a number box selected and unchanged, until a click elsewhere', async ({ page, isMobile }) => {
   test.skip(isMobile, 'mouse wheel only');
   await page.goto('/compound-interest-calculator');
   const box = page.locator('main input[type=number]').first();
@@ -13,7 +13,14 @@ test('scrolling over a selected number box leaves its value alone', async ({ pag
   await page.mouse.wheel(0, 100);
   await page.waitForTimeout(200);
   await expect(box).toHaveValue(before);
+  await expect(box).toBeFocused();
+  expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(0);
+  const other = page.locator('main input[type=number]').nth(1);
+  await other.click();
   await expect(box).not.toBeFocused();
+  await expect(other).toBeFocused();
+  await page.locator('main h1').click();
+  await expect(other).not.toBeFocused();
 });
 
 test('empty space around fields does not select them, on any tool page', async ({ page }) => {
