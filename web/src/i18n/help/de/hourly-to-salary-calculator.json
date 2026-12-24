@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Rechne einen Stundenlohn in Jahres-, Monats-, Zweiwochen-, Wochen- und Tageslohn um.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "20 pro Stunde, 40 Stunden und 52 Wochen sind 41,600 im Jahr.",
+    "Das sind 3,466.67 im Monat oder 1,600 alle zwei Wochen."
+  ],
+  "faq": [
+    {
+      "q": "Ist das Ergebnis brutto oder netto?",
+      "a": "Es ist der Bruttolohn vor Steuern und Abzügen."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Das Jahresgehalt ist Stundenlohn mal Wochenstunden mal bezahlte Wochen. Überstunden zählen 1.5-fach. Monatlich ist das Jahresgehalt geteilt durch 12."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Bei 25 pro Stunde, 40 Stunden und 52 Wochen sind es 52,000 im Jahr, 4,333.33 im Monat und 1,000 pro Woche."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Trage bezahlte Wochen ein: weniger als 52, wenn Urlaub unbezahlt ist. Netto ist es weniger."
+      ]
+    }
+  ]
+}

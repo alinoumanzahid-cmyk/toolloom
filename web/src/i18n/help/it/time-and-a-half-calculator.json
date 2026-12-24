@@ -1,0 +1,80 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Trova la tariffa maggiorata del 50% e quanto rendono quelle ore.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "A 18 l’ora, la tariffa maggiorata è 27.",
+    "8 ore maggiorate rendono 216."
+  ],
+  "faq": [
+    {
+      "q": "Come si calcola la maggiorazione del 50%?",
+      "a": "Moltiplica la paga normale per 1.5. Per esempio 20 diventa 30."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "La tariffa maggiorata è la paga normale per 1.5. La paga è quella tariffa per le ore. La tabella mostra tariffe comuni."
+      ],
+      "table": [
+        [
+          "Paga oraria",
+          "Tariffa maggiorata del 50%"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "15",
+          "22.50"
+        ],
+        [
+          "18",
+          "27"
+        ],
+        [
+          "20",
+          "30"
+        ],
+        [
+          "25",
+          "37.50"
+        ],
+        [
+          "30",
+          "45"
+        ]
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "A 18 la tariffa è 27. Otto ore rendono 216, 72 in più della paga normale."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "Il diritto alla maggiorazione dipende da legge e contratto, non dal calcolo."
+      ]
+    }
+  ]
+}

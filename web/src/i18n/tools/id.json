@@ -876,6 +876,31 @@
       "name": "Kalkulator Harga per Kaki Persegi",
       "title": "Harga per Meter dan Kaki Persegi - Bandingkan",
       "summary": "Bandingkan properti berdasarkan harga per kaki atau meter persegi."
+    },
+    "hourly-to-salary-calculator": {
+      "name": "Kalkulator upah per jam ke gaji",
+      "title": "Upah per jam ke gaji tahunan dan bulanan",
+      "summary": "Ubah upah per jam menjadi gaji tahunan, bulanan, dua mingguan, mingguan dan harian."
+    },
+    "salary-to-hourly-calculator": {
+      "name": "Kalkulator gaji ke upah per jam",
+      "title": "Gaji ke upah per jam sebenarnya",
+      "summary": "Ubah gaji tahunan atau bulanan menjadi upah per jam dan per jam kerja nyata."
+    },
+    "overtime-calculator": {
+      "name": "Kalkulator lembur",
+      "title": "Kalkulator lembur - upah normal dan lembur",
+      "summary": "Hitung upah normal, lembur dan ganda seminggu dari upah per jam."
+    },
+    "time-and-a-half-calculator": {
+      "name": "Kalkulator upah tambahan 50%",
+      "title": "Tarif tambahan 50% per jam",
+      "summary": "Temukan tarif dengan tambahan 50% dan upah untuk jam tersebut."
+    },
+    "pay-raise-calculator": {
+      "name": "Kalkulator kenaikan gaji",
+      "title": "Kenaikan gaji - gaji baru Anda",
+      "summary": "Lihat upah baru, tambahan per bulan dan tahun, serta perubahan setelah inflasi."
     }
   }
 }

@@ -876,6 +876,31 @@
       "name": "Calculadora de precio por pie cuadrado",
       "title": "Precio por metro y pie cuadrado - Compara casas",
       "summary": "Compara viviendas por precio por pie cuadrado o metro cuadrado."
+    },
+    "hourly-to-salary-calculator": {
+      "name": "Calculadora de sueldo por hora a anual",
+      "title": "De pago por hora a sueldo anual y mensual",
+      "summary": "Convierte un pago por hora en sueldo anual, mensual, quincenal, semanal y diario, con horas extra."
+    },
+    "salary-to-hourly-calculator": {
+      "name": "Calculadora de salario a pago por hora",
+      "title": "De salario a pago por hora - tu tarifa real",
+      "summary": "Convierte un salario anual o mensual en pago por hora y por hora realmente trabajada."
+    },
+    "overtime-calculator": {
+      "name": "Calculadora de horas extra",
+      "title": "Horas extra - pago normal, extra y doble",
+      "summary": "Calcula el pago normal, extra y doble de una semana a partir de tu pago por hora."
+    },
+    "time-and-a-half-calculator": {
+      "name": "Calculadora de tiempo y medio",
+      "title": "Tiempo y medio - tu tarifa de hora extra",
+      "summary": "Calcula tu tarifa a tiempo y medio y cuánto pagan las horas a esa tarifa."
+    },
+    "pay-raise-calculator": {
+      "name": "Calculadora de aumento de sueldo",
+      "title": "Aumento de sueldo - tu nuevo salario",
+      "summary": "Mira tu nuevo sueldo, el extra mensual y anual y el cambio descontando la inflación."
     }
   }
 }

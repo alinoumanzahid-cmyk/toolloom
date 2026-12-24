@@ -1,0 +1,68 @@
+{
+  "slug": "salary-to-hourly-calculator",
+  "name": "Salary to Hourly Calculator",
+  "category": "calculators",
+  "title": "Salary to Hourly Calculator - Your Real Hourly Rate",
+  "description": "Convert a yearly or monthly salary to an hourly rate, including pay per hour actually worked. Free and private.",
+  "summary": "Turn a yearly or monthly salary into an hourly rate, and see your rate per hour actually worked.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Turn a yearly or monthly salary into an hourly rate, and see your rate per hour actually worked.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "52,000 a year at 40 hours a week is 25.00 an hour.",
+    "With 15 paid days off, each hour actually worked is worth 26.53."
+  ],
+  "faq": [
+    {
+      "q": "Why are there two hourly rates?",
+      "a": "One divides the salary by all paid hours. The other divides it by the hours you really work, after paid days off."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "hourly-to-salary-calculator",
+    "salary-calculator",
+    "pay-raise-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How it is calculated",
+      "paragraphs": [
+        "Hourly pay is the yearly salary divided by hours per week times paid weeks. For the rate per hour worked, paid days off are first taken out of the hours."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "A salary of 60,000 at 40 hours and 52 weeks is 28.85 an hour. With 15 paid days off the hours fall from 2,080 to 1,960, giving 30.61 per hour worked."
+      ]
+    },
+    {
+      "heading": "What the result means",
+      "paragraphs": [
+        "Compare job offers using the same hours. A higher salary with longer hours can mean a lower hourly rate."
+      ]
+    }
+  ]
+}

@@ -876,6 +876,31 @@
       "name": "Quadratfuß-Preisrechner",
       "title": "Preis pro Quadratmeter und -fuß vergleichen",
       "summary": "Vergleiche Immobilien nach Preis pro Quadratfuß oder Quadratmeter."
+    },
+    "hourly-to-salary-calculator": {
+      "name": "Stundenlohn-in-Gehalt-Rechner",
+      "title": "Stundenlohn in Jahres- und Monatsgehalt",
+      "summary": "Rechne einen Stundenlohn in Jahres-, Monats-, Zweiwochen-, Wochen- und Tageslohn um."
+    },
+    "salary-to-hourly-calculator": {
+      "name": "Gehalt-in-Stundenlohn-Rechner",
+      "title": "Gehalt in Stundenlohn - dein echter Satz",
+      "summary": "Rechne ein Jahres- oder Monatsgehalt in den Stundenlohn und den Lohn je gearbeiteter Stunde um."
+    },
+    "overtime-calculator": {
+      "name": "Überstundenrechner",
+      "title": "Überstundenrechner - Lohn mit Zuschlag",
+      "summary": "Berechne regulären Lohn, Überstunden und doppelten Lohn einer Woche."
+    },
+    "time-and-a-half-calculator": {
+      "name": "50-%-Zuschlag-Rechner",
+      "title": "Zuschlag 50 % - dein Überstundensatz",
+      "summary": "Finde deinen Satz mit 50 % Zuschlag und den Lohn für diese Stunden."
+    },
+    "pay-raise-calculator": {
+      "name": "Gehaltserhöhungsrechner",
+      "title": "Gehaltserhöhung - dein neues Gehalt",
+      "summary": "Sieh den neuen Lohn, das Plus pro Monat und Jahr und die Änderung nach Inflation."
     }
   }
 }

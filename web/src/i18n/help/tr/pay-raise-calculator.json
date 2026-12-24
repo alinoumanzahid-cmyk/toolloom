@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Yeni ücreti, aylık ve yıllık farkı ve enflasyondan arındırılmış değişimi görün.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "50,000’e %5 zam 52,500 eder, yılda 2,500 fazla.",
+    "%3 enflasyonla reel artış %1.94’tür."
+  ],
+  "faq": [
+    {
+      "q": "Enflasyondan arındırılmış zam nedir?",
+      "a": "Zammı fiyat artışıyla karşılaştırır. Fiyatlar daha hızlı artarsa alım gücünüz düşer."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Yeni ücret, mevcut ücret × (1 + yüzde) veya mevcut ücret + tutardır. Reel değişim ücret artışını fiyat artışına böler."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "Saatte 20’ye 1.50 zam 21.50 eder, yani %7.5. Haftada 40 saatle yılda 3,120 fazladır."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Teklifi enflasyondan sonraki değişimle değerlendirin. Vergi artışın bir kısmını alabilir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Lihat upah baru, tambahan per bulan dan tahun, serta perubahan setelah inflasi.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Naik 5% dari 50,000 menjadi 52,500, lebih 2,500 setahun.",
+    "Dengan inflasi 3%, kenaikan riil 1.94%."
+  ],
+  "faq": [
+    {
+      "q": "Apa arti kenaikan setelah inflasi?",
+      "a": "Membandingkan kenaikan dengan harga. Jika harga naik lebih cepat, daya beli turun."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Upah baru adalah upah sekarang × (1 + persentase) atau ditambah jumlah. Perubahan riil membagi kenaikan upah dengan kenaikan harga."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "20 per jam naik 1.50 menjadi 21.50, yaitu 7.5%. Dengan 40 jam, lebih 3,120 setahun."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Nilai tawaran setelah inflasi. Pajak bisa mengambil sebagian kenaikan."
+      ]
+    }
+  ]
+}

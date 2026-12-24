@@ -1,0 +1,80 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Trouvez votre taux majoré à 50 % et ce que paient les heures à ce taux.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "À 18 de l’heure, le taux majoré est 27.",
+    "8 heures majorées paient 216."
+  ],
+  "faq": [
+    {
+      "q": "Comment calculer la majoration de 50 % ?",
+      "a": "Multipliez le taux normal par 1.5. Par exemple, 20 devient 30."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "Le taux majoré est le taux normal multiplié par 1.5. La paie est ce taux multiplié par les heures. Le tableau montre des taux courants."
+      ],
+      "table": [
+        [
+          "Taux horaire",
+          "Taux majoré à 50 %"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "15",
+          "22.50"
+        ],
+        [
+          "18",
+          "27"
+        ],
+        [
+          "20",
+          "30"
+        ],
+        [
+          "25",
+          "37.50"
+        ],
+        [
+          "30",
+          "45"
+        ]
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "À 18, le taux est 27. Huit heures paient 216, soit 72 de plus qu’au taux normal."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Le droit à la majoration dépend de la loi et du contrat, pas du calcul."
+      ]
+    }
+  ]
+}

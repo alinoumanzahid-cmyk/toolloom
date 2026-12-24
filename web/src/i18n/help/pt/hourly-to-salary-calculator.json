@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Transforme o valor da hora em salário anual, mensal, quinzenal, semanal e diário, com horas extras.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "20 por hora, 40 horas e 52 semanas são 41,600 por ano.",
+    "São 3,466.67 por mês ou 1,600 a cada duas semanas."
+  ],
+  "faq": [
+    {
+      "q": "O resultado é antes ou depois dos impostos?",
+      "a": "É o salário bruto, antes de impostos e descontos."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "O salário anual é o valor da hora vezes as horas semanais vezes as semanas pagas. Horas extras são multiplicadas por 1.5. O mensal é o anual dividido por 12."
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "A 25 por hora, 40 horas e 52 semanas, são 52,000 por ano, 4,333.33 por mês e 1,000 por semana."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "Use as semanas pagas: se as férias não são pagas, informe menos de 52. O líquido é menor após impostos."
+      ]
+    }
+  ]
+}

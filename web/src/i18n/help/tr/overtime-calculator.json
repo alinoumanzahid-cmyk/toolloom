@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Saatlik ücretinizden haftanın normal, mesai ve iki kat ücretini hesaplayın.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "Saatte 20 ile 40 normal ve 5 mesai saati haftada 950 eder.",
+    "1.5 katsayısıyla mesai saati 30’dur."
+  ],
+  "faq": [
+    {
+      "q": "Kimler fazla mesai ücreti alır?",
+      "a": "Ülkeye ve sözleşmeye bağlıdır. ABD federal yasası muaf olmayanlar için genelde haftada 40 saatten sonra en az 1.5 kat ister. Kendi kurallarınıza bakın."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Normal ücret, saat ücreti × normal saattir. Mesai, ücret × katsayı × mesai saatidir. İki kat saatler iki katı ödenir ve toplanır."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "Saatte 20 ile 40 saat 800, 30’dan 5 saat 150: haftada 950, her hafta aynıysa yılda 49,400."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Tutarlar brüttür. Bazı yerlerde mesai günlük sayılır; bordronuz farklı olabilir."
+      ]
+    }
+  ]
+}

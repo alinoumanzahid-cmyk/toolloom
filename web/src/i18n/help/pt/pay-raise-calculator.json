@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Veja o novo salário, o extra por mês e por ano e a variação após a inflação.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "5% sobre 50,000 dá 52,500, 2,500 a mais por ano.",
+    "Com inflação de 3%, a variação real é de 1.94%."
+  ],
+  "faq": [
+    {
+      "q": "O que é aumento após a inflação?",
+      "a": "Compara o aumento com a alta dos preços. Se os preços sobem mais que o salário, você compra menos."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "O novo salário é o atual vezes um mais o percentual, ou o atual mais o valor. A variação real divide o crescimento do salário pelo dos preços."
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "Uma hora de 20 com aumento de 1.50 passa a 21.50, ou 7.5%. Com 40 horas são 3,120 a mais por ano."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "Avalie uma proposta pela variação após a inflação. Impostos podem levar parte do aumento."
+      ]
+    }
+  ]
+}

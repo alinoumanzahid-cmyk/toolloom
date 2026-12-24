@@ -1,0 +1,68 @@
+{
+  "slug": "overtime-calculator",
+  "name": "Overtime Calculator",
+  "category": "calculators",
+  "title": "Overtime Calculator - Overtime and Double-Time Pay",
+  "description": "Calculate weekly regular, overtime and double-time pay from your hourly rate. Free, private and no sign-up.",
+  "summary": "Work out regular, overtime and double-time pay for a week from your hourly rate.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Work out regular, overtime and double-time pay for a week from your hourly rate.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "20 an hour with 40 regular and 5 overtime hours pays 950 for the week.",
+    "The overtime rate at 1.5 times is 30 an hour."
+  ],
+  "faq": [
+    {
+      "q": "Who is entitled to overtime pay?",
+      "a": "It depends on the country, state and contract. US federal law generally requires at least 1.5 times after 40 hours in a week for non-exempt employees. Check the rules that apply to you."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "time-and-a-half-calculator",
+    "hourly-to-salary-calculator",
+    "salary-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How it is calculated",
+      "paragraphs": [
+        "Regular pay is the hourly rate times regular hours. Overtime pay is the rate times the multiplier times overtime hours. Double-time hours are paid at twice the rate, and the three are added."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "At 20 an hour, 40 regular hours pay 800. Five overtime hours at 30 pay 150, so the week pays 950, or 49,400 if every week is the same."
+      ]
+    },
+    {
+      "heading": "What the result means",
+      "paragraphs": [
+        "The figures are gross pay. Some places also count overtime by the day, so your payslip can differ from a weekly calculation."
+      ]
+    }
+  ]
+}

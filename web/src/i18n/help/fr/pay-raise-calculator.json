@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Voyez le nouveau salaire, le supplément par mois et par an et l’effet de l’inflation.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "5 % sur 50,000 donnent 52,500, soit 2,500 de plus par an.",
+    "Avec 3 % d’inflation, la hausse réelle est de 1.94 %."
+  ],
+  "faq": [
+    {
+      "q": "Qu’est-ce qu’une hausse après inflation ?",
+      "a": "Elle compare l’augmentation à la hausse des prix. Si les prix montent plus vite, vous achetez moins."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "Le nouveau salaire est l’actuel multiplié par un plus le pourcentage, ou l’actuel plus le montant. La variation réelle divise la hausse du salaire par celle des prix."
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "Un taux de 20 augmenté de 1.50 passe à 21.50, soit 7.5 %. À 40 heures, cela fait 3,120 de plus par an."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Jugez une offre après inflation. L’impôt peut prendre une partie de la hausse."
+      ]
+    }
+  ]
+}

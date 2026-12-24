@@ -1,0 +1,80 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Temukan tarif dengan tambahan 50% dan upah untuk jam tersebut.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Pada 18 per jam, tarifnya menjadi 27.",
+    "8 jam pada tarif itu adalah 216."
+  ],
+  "faq": [
+    {
+      "q": "Bagaimana menghitung tambahan 50%?",
+      "a": "Kalikan upah normal dengan 1.5. Misalnya 20 menjadi 30."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Tarifnya adalah upah normal × 1.5. Upah adalah tarif itu × jam. Tabel menunjukkan tarif umum."
+      ],
+      "table": [
+        [
+          "Upah per jam",
+          "Tarif dengan tambahan 50%"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "15",
+          "22.50"
+        ],
+        [
+          "18",
+          "27"
+        ],
+        [
+          "20",
+          "30"
+        ],
+        [
+          "25",
+          "37.50"
+        ],
+        [
+          "30",
+          "45"
+        ]
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Pada 18 tarifnya 27. Delapan jam = 216, lebih 72 dari upah normal."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Hak atas tambahan ini ditentukan hukum dan kontrak, bukan hitungan."
+      ]
+    }
+  ]
+}

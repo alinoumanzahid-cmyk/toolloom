@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Convierte un pago por hora en sueldo anual, mensual, quincenal, semanal y diario, con horas extra.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "20 por hora, 40 horas y 52 semanas son 41,600 al año.",
+    "Son 3,466.67 al mes o 1,600 cada dos semanas."
+  ],
+  "faq": [
+    {
+      "q": "¿El resultado es antes o después de impuestos?",
+      "a": "Es el sueldo bruto, antes de impuestos y deducciones."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "El sueldo anual es el pago por hora por las horas semanales por las semanas pagadas. Las horas extra se multiplican por 1.5. El mensual es el anual entre 12."
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "A 25 por hora, 40 horas y 52 semanas, son 52,000 al año, 4,333.33 al mes y 1,000 a la semana."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "Usa las semanas pagadas: si no cobras las vacaciones, pon menos de 52. El neto es menor tras impuestos."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Sieh den neuen Lohn, das Plus pro Monat und Jahr und die Änderung nach Inflation.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "5 % auf 50,000 ergeben 52,500, also 2,500 mehr im Jahr.",
+    "Bei 3 % Inflation sind es real 1.94 %."
+  ],
+  "faq": [
+    {
+      "q": "Was ist eine Erhöhung nach Inflation?",
+      "a": "Sie vergleicht die Erhöhung mit den Preisen. Steigen die Preise schneller, kannst du weniger kaufen."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Der neue Lohn ist der alte mal eins plus Prozentsatz oder plus Betrag. Die reale Änderung teilt das Lohnwachstum durch das Preiswachstum."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "20 pro Stunde plus 1.50 sind 21.50, also 7.5 %. Bei 40 Stunden sind das 3,120 mehr im Jahr."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Bewerte ein Angebot nach Inflation. Steuern können einen Teil des Plus nehmen."
+      ]
+    }
+  ]
+}

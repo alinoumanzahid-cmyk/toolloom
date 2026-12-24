@@ -876,6 +876,31 @@
       "name": "Price per Square Foot Calculator",
       "title": "Price per Square Foot Calculator - Compare Homes",
       "summary": "Compare properties by price per square foot or square metre."
+    },
+    "hourly-to-salary-calculator": {
+      "name": "Hourly to Salary Calculator",
+      "title": "Hourly to Salary Calculator - Yearly and Monthly Pay",
+      "summary": "Turn an hourly rate into yearly, monthly, biweekly, weekly and daily pay, with overtime if you work it."
+    },
+    "salary-to-hourly-calculator": {
+      "name": "Salary to Hourly Calculator",
+      "title": "Salary to Hourly Calculator - Your Real Hourly Rate",
+      "summary": "Turn a yearly or monthly salary into an hourly rate, and see your rate per hour actually worked."
+    },
+    "overtime-calculator": {
+      "name": "Overtime Calculator",
+      "title": "Overtime Calculator - Overtime and Double-Time Pay",
+      "summary": "Work out regular, overtime and double-time pay for a week from your hourly rate."
+    },
+    "time-and-a-half-calculator": {
+      "name": "Time and a Half Calculator",
+      "title": "Time and a Half Calculator - Your Overtime Rate",
+      "summary": "Find your time and a half rate and what a number of hours at that rate pays."
+    },
+    "pay-raise-calculator": {
+      "name": "Pay Raise Calculator",
+      "title": "Pay Raise Calculator - New Salary After a Raise",
+      "summary": "See your new pay after a raise, the extra per month and year, and the change after inflation."
     }
   }
 }

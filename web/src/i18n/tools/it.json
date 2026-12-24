@@ -876,6 +876,31 @@
       "name": "Calcolatore prezzo al piede quadrato",
       "title": "Prezzo al metro e piede quadrato - Confronta",
       "summary": "Confronta gli immobili per prezzo al piede quadrato o metro quadrato."
+    },
+    "hourly-to-salary-calculator": {
+      "name": "Calcolatore da paga oraria a stipendio",
+      "title": "Da paga oraria a stipendio annuo e mensile",
+      "summary": "Trasforma una paga oraria in stipendio annuo, mensile, quindicinale, settimanale e giornaliero."
+    },
+    "salary-to-hourly-calculator": {
+      "name": "Calcolatore da stipendio a paga oraria",
+      "title": "Da stipendio a paga oraria reale",
+      "summary": "Converti uno stipendio annuo o mensile in paga oraria e per ora realmente lavorata."
+    },
+    "overtime-calculator": {
+      "name": "Calcolatore straordinari",
+      "title": "Straordinari - paga ordinaria, extra e doppia",
+      "summary": "Calcola la paga ordinaria, straordinaria e doppia di una settimana dalla paga oraria."
+    },
+    "time-and-a-half-calculator": {
+      "name": "Calcolatore maggiorazione 50%",
+      "title": "Maggiorazione 50% - la tua tariffa",
+      "summary": "Trova la tariffa maggiorata del 50% e quanto rendono quelle ore."
+    },
+    "pay-raise-calculator": {
+      "name": "Calcolatore aumento di stipendio",
+      "title": "Aumento - il tuo nuovo stipendio",
+      "summary": "Vedi la nuova paga, l’extra mensile e annuo e la variazione al netto dell’inflazione."
     }
   }
 }

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Converta um salário anual ou mensal em valor por hora e por hora realmente trabalhada.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "52,000 por ano com 40 horas semanais são 25.00 por hora.",
+    "Com 15 folgas pagas, cada hora trabalhada vale 26.53."
+  ],
+  "faq": [
+    {
+      "q": "Por que há dois valores por hora?",
+      "a": "Um divide o salário por todas as horas pagas; o outro pelas horas trabalhadas, sem as folgas pagas."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "O valor da hora é o salário anual dividido pelas horas semanais vezes as semanas pagas. Para a hora trabalhada, as folgas pagas são retiradas antes."
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "Um salário de 60,000 com 40 horas e 52 semanas é 28.85 por hora. Com 15 folgas as horas caem de 2,080 para 1,960: 30.61 por hora trabalhada."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "Compare propostas com as mesmas horas. Salário maior com jornada maior pode significar menos por hora."
+      ]
+    }
+  ]
+}

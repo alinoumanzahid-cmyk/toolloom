@@ -9,7 +9,7 @@ const groups = {
     borrowing: 'amortization apr auto-loan business-loan cash-back-or-low-interest credit-card-payoff debt-consolidation finance interest-rate loan-emi loan-payoff payment personal-loan simple-interest student-loan',
     property: 'house-affordability lease mortgage price-per-square-foot real-estate rent',
     selling: 'amazon-fba break-even depreciation ebay-fee etsy-fee markup profit-margin roas-break-even roas shipping-cost shopify-profit',
-    tax: 'gst salary sales-tax vat',
+    tax: 'gst hourly-to-salary overtime pay-raise salary salary-to-hourly sales-tax time-and-a-half vat',
     everyday: 'budget cash-back discount money-counter fuel-cost tip',
     maths: 'average fraction gpa percentage',
     wellness: 'bmi calorie pace',

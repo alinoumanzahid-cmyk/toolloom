@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Berechne regulären Lohn, Überstunden und doppelten Lohn einer Woche.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "20 pro Stunde mit 40 regulären und 5 Überstunden sind 950.",
+    "Der Satz mit Faktor 1.5 ist 30."
+  ],
+  "faq": [
+    {
+      "q": "Wer hat Anspruch auf Überstundenzuschlag?",
+      "a": "Das hängt von Land, Tarif und Vertrag ab. US-Bundesrecht verlangt für nicht befreite Beschäftigte meist mindestens 1.5 ab 40 Wochenstunden. Prüfe deine Regeln."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Regulärer Lohn ist Satz mal reguläre Stunden. Überstundenlohn ist Satz mal Faktor mal Überstunden. Doppelte Stunden zählen zweifach, dann wird addiert."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Bei 20 ergeben 40 Stunden 800, fünf Überstunden zu 30 sind 150: 950 pro Woche, 49,400 bei gleichen Wochen."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Es sind Bruttobeträge. Manche Regeln zählen Überstunden je Tag, die Abrechnung kann abweichen."
+      ]
+    }
+  ]
+}

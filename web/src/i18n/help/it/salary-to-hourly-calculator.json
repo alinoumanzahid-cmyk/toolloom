@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Converti uno stipendio annuo o mensile in paga oraria e per ora realmente lavorata.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "52,000 l’anno a 40 ore settimanali sono 25.00 l’ora.",
+    "Con 15 giorni liberi pagati, ogni ora lavorata vale 26.53."
+  ],
+  "faq": [
+    {
+      "q": "Perché ci sono due paghe orarie?",
+      "a": "Una divide lo stipendio per tutte le ore pagate, l’altra per quelle lavorate, senza i giorni liberi pagati."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "La paga oraria è lo stipendio annuo diviso ore settimanali per settimane pagate. Per l’ora lavorata si tolgono prima i giorni liberi pagati."
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "60,000 a 40 ore e 52 settimane sono 28.85 l’ora. Con 15 giorni liberi le ore scendono da 2,080 a 1,960: 30.61 per ora lavorata."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "Confronta le offerte a parità di ore. Più stipendio con più ore può voler dire meno all’ora."
+      ]
+    }
+  ]
+}

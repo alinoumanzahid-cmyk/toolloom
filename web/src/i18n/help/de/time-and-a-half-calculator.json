@@ -1,0 +1,80 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Finde deinen Satz mit 50 % Zuschlag und den Lohn für diese Stunden.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "Bei 18 pro Stunde sind es mit Zuschlag 27.",
+    "8 Stunden mit Zuschlag bringen 216."
+  ],
+  "faq": [
+    {
+      "q": "Wie berechnet man 50 % Zuschlag?",
+      "a": "Multipliziere den normalen Stundenlohn mit 1.5. Aus 20 wird 30."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Der Zuschlagssatz ist der normale Lohn mal 1.5. Der Lohn ist dieser Satz mal Stunden. Die Tabelle zeigt übliche Sätze."
+      ],
+      "table": [
+        [
+          "Stundenlohn",
+          "Satz mit 50 % Zuschlag"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "15",
+          "22.50"
+        ],
+        [
+          "18",
+          "27"
+        ],
+        [
+          "20",
+          "30"
+        ],
+        [
+          "25",
+          "37.50"
+        ],
+        [
+          "30",
+          "45"
+        ]
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Bei 18 ist der Satz 27. Acht Stunden bringen 216, also 72 mehr als zum Normalsatz."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Ob dir der Zuschlag zusteht, regeln Gesetz und Vertrag, nicht die Rechnung."
+      ]
+    }
+  ]
+}

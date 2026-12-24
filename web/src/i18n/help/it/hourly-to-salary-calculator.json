@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Trasforma una paga oraria in stipendio annuo, mensile, quindicinale, settimanale e giornaliero.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "20 l’ora, 40 ore e 52 settimane fanno 41,600 l’anno.",
+    "Sono 3,466.67 al mese o 1,600 ogni due settimane."
+  ],
+  "faq": [
+    {
+      "q": "Il risultato è lordo o netto?",
+      "a": "È lo stipendio lordo, prima di tasse e trattenute."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Lo stipendio annuo è la paga oraria per le ore settimanali per le settimane pagate. Gli straordinari valgono 1.5. Il mensile è l’annuo diviso 12."
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "A 25 l’ora, 40 ore e 52 settimane sono 52,000 l’anno, 4,333.33 al mese e 1,000 a settimana."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "Indica le settimane pagate: meno di 52 se le ferie non lo sono. Il netto è più basso."
+      ]
+    }
+  ]
+}

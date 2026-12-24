@@ -3608,6 +3608,74 @@
     ]
   },
   {
+    "slug": "hourly-to-salary-calculator",
+    "name": "Hourly to Salary Calculator",
+    "category": "calculators",
+    "title": "Hourly to Salary Calculator - Yearly and Monthly Pay",
+    "description": "Convert an hourly rate to yearly, monthly, biweekly and weekly pay, with overtime. Free, private and no sign-up.",
+    "summary": "Turn an hourly rate into yearly, monthly, biweekly, weekly and daily pay, with overtime if you work it.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Turn an hourly rate into yearly, monthly, biweekly, weekly and daily pay, with overtime if you work it.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "20 an hour at 40 hours a week for 52 weeks is 41,600 a year.",
+      "That is 3,466.67 a month or 1,600 every two weeks."
+    ],
+    "faq": [
+      {
+        "q": "Is the result before or after tax?",
+        "a": "It is gross pay, before tax and deductions."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "salary-to-hourly-calculator",
+      "overtime-calculator",
+      "salary-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "Yearly pay is the hourly rate times hours per week times paid weeks per year. Overtime hours are multiplied by 1.5 before they are added. Monthly pay is the yearly figure divided by 12."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "At 25 an hour, 40 hours a week and 52 weeks, yearly pay is 52,000, which is 4,333.33 a month and 1,000 a week."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "Use paid weeks: if you are not paid for holidays, enter fewer than 52. Take-home pay is lower after tax."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "house-affordability-calculator",
     "name": "House Affordability Calculator",
     "category": "calculators",
@@ -6447,6 +6515,74 @@
     ]
   },
   {
+    "slug": "overtime-calculator",
+    "name": "Overtime Calculator",
+    "category": "calculators",
+    "title": "Overtime Calculator - Overtime and Double-Time Pay",
+    "description": "Calculate weekly regular, overtime and double-time pay from your hourly rate. Free, private and no sign-up.",
+    "summary": "Work out regular, overtime and double-time pay for a week from your hourly rate.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Work out regular, overtime and double-time pay for a week from your hourly rate.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "20 an hour with 40 regular and 5 overtime hours pays 950 for the week.",
+      "The overtime rate at 1.5 times is 30 an hour."
+    ],
+    "faq": [
+      {
+        "q": "Who is entitled to overtime pay?",
+        "a": "It depends on the country, state and contract. US federal law generally requires at least 1.5 times after 40 hours in a week for non-exempt employees. Check the rules that apply to you."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "time-and-a-half-calculator",
+      "hourly-to-salary-calculator",
+      "salary-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "Regular pay is the hourly rate times regular hours. Overtime pay is the rate times the multiplier times overtime hours. Double-time hours are paid at twice the rate, and the three are added."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "At 20 an hour, 40 regular hours pay 800. Five overtime hours at 30 pay 150, so the week pays 950, or 49,400 if every week is the same."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "The figures are gross pay. Some places also count overtime by the day, so your payslip can differ from a weekly calculation."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "pace-calculator",
     "name": "Pace Calculator",
     "category": "calculators",
@@ -6611,6 +6747,74 @@
       "web",
       "android",
       "ios"
+    ]
+  },
+  {
+    "slug": "pay-raise-calculator",
+    "name": "Pay Raise Calculator",
+    "category": "calculators",
+    "title": "Pay Raise Calculator - New Salary After a Raise",
+    "description": "Calculate your new pay after a raise, the extra per month and year, and the change after inflation. Free.",
+    "summary": "See your new pay after a raise, the extra per month and year, and the change after inflation.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "See your new pay after a raise, the extra per month and year, and the change after inflation.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "A 5% raise on 50,000 gives 52,500, which is 2,500 more a year.",
+      "With 3% inflation, the real change is about 1.94%."
+    ],
+    "faq": [
+      {
+        "q": "What is a raise after inflation?",
+        "a": "It compares the raise with rising prices. If prices rise faster than your pay, you can buy less even after a raise."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "salary-calculator",
+      "salary-to-hourly-calculator",
+      "hourly-to-salary-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "New pay is the current pay times one plus the raise percentage, or the current pay plus the raise amount. The change after inflation divides the pay growth by the price growth."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "An hourly rate of 20 raised by 1.50 becomes 21.50, a 7.5% raise. At 40 hours a week that is 3,120 more a year."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "Compare the change after inflation when judging an offer. Tax may take part of the increase."
+        ]
+      }
     ]
   },
   {
@@ -8530,6 +8734,74 @@
     ]
   },
   {
+    "slug": "salary-to-hourly-calculator",
+    "name": "Salary to Hourly Calculator",
+    "category": "calculators",
+    "title": "Salary to Hourly Calculator - Your Real Hourly Rate",
+    "description": "Convert a yearly or monthly salary to an hourly rate, including pay per hour actually worked. Free and private.",
+    "summary": "Turn a yearly or monthly salary into an hourly rate, and see your rate per hour actually worked.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Turn a yearly or monthly salary into an hourly rate, and see your rate per hour actually worked.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "52,000 a year at 40 hours a week is 25.00 an hour.",
+      "With 15 paid days off, each hour actually worked is worth 26.53."
+    ],
+    "faq": [
+      {
+        "q": "Why are there two hourly rates?",
+        "a": "One divides the salary by all paid hours. The other divides it by the hours you really work, after paid days off."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "hourly-to-salary-calculator",
+      "salary-calculator",
+      "pay-raise-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "Hourly pay is the yearly salary divided by hours per week times paid weeks. For the rate per hour worked, paid days off are first taken out of the hours."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "A salary of 60,000 at 40 hours and 52 weeks is 28.85 an hour. With 15 paid days off the hours fall from 2,080 to 1,960, giving 30.61 per hour worked."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "Compare job offers using the same hours. A higher salary with longer hours can mean a lower hourly rate."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "sales-tax-calculator",
     "name": "Sales Tax Calculator",
     "category": "calculators",
@@ -9913,6 +10185,104 @@
       "web",
       "android",
       "ios"
+    ]
+  },
+  {
+    "slug": "time-and-a-half-calculator",
+    "name": "Time and a Half Calculator",
+    "category": "calculators",
+    "title": "Time and a Half Calculator - Your Overtime Rate",
+    "description": "Find your time and a half rate and the pay for those hours, with a table of common rates. Free and private.",
+    "summary": "Find your time and a half rate and what a number of hours at that rate pays.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Find your time and a half rate and what a number of hours at that rate pays.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "At 18 an hour, time and a half is 27 an hour.",
+      "8 hours at time and a half pay 216."
+    ],
+    "faq": [
+      {
+        "q": "How do you calculate time and a half?",
+        "a": "Multiply your normal hourly rate by 1.5. For example, 20 an hour becomes 30 an hour."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "overtime-calculator",
+      "hourly-to-salary-calculator",
+      "salary-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "Time and a half is the normal hourly rate times 1.5. The pay for those hours is that rate times the number of hours. The table shows common rates."
+        ],
+        "table": [
+          [
+            "Hourly rate",
+            "Time and a half rate"
+          ],
+          [
+            "12",
+            "18"
+          ],
+          [
+            "15",
+            "22.50"
+          ],
+          [
+            "18",
+            "27"
+          ],
+          [
+            "20",
+            "30"
+          ],
+          [
+            "25",
+            "37.50"
+          ],
+          [
+            "30",
+            "45"
+          ]
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "At 18 an hour the rate is 27. Eight hours pay 216, which is 72 more than the same hours at normal pay."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "Whether you qualify for time and a half depends on local law and your contract, not on the calculation."
+        ]
+      }
     ]
   },
   {

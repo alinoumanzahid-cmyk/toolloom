@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Vedi la nuova paga, l’extra mensile e annuo e la variazione al netto dell’inflazione.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Il 5% su 50,000 dà 52,500, 2,500 in più l’anno.",
+    "Con inflazione al 3%, l’aumento reale è 1.94%."
+  ],
+  "faq": [
+    {
+      "q": "Cos’è l’aumento al netto dell’inflazione?",
+      "a": "Confronta l’aumento con i prezzi. Se i prezzi salgono di più, compri meno."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "La nuova paga è quella attuale per uno più la percentuale, o più l’importo. La variazione reale divide la crescita della paga per quella dei prezzi."
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "20 l’ora con 1.50 in più diventa 21.50, cioè 7.5%. A 40 ore sono 3,120 in più l’anno."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "Valuta un’offerta al netto dell’inflazione. Le tasse possono prendere parte dell’aumento."
+      ]
+    }
+  ]
+}

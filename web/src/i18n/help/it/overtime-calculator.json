@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Calcola la paga ordinaria, straordinaria e doppia di una settimana dalla paga oraria.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "20 l’ora con 40 ore ordinarie e 5 straordinarie fanno 950.",
+    "La tariffa a 1.5 è 30."
+  ],
+  "faq": [
+    {
+      "q": "Chi ha diritto agli straordinari?",
+      "a": "Dipende da Paese e contratto. La legge federale USA richiede di norma almeno 1.5 oltre 40 ore settimanali per i non esenti. Controlla le tue regole."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "La paga ordinaria è la tariffa per le ore ordinarie. Lo straordinario è tariffa per maggiorazione per ore extra. Le ore doppie valgono due volte, poi si somma."
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "A 20, 40 ore fanno 800 e 5 ore a 30 fanno 150: 950 la settimana, 49,400 se tutte uguali."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "Sono importi lordi. Alcune regole contano gli straordinari al giorno, quindi la busta paga può differire."
+      ]
+    }
+  ]
+}

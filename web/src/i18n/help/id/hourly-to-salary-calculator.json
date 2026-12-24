@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Ubah upah per jam menjadi gaji tahunan, bulanan, dua mingguan, mingguan dan harian.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "20 per jam, 40 jam dan 52 minggu adalah 41,600 setahun.",
+    "Itu 3,466.67 sebulan atau 1,600 tiap dua minggu."
+  ],
+  "faq": [
+    {
+      "q": "Apakah hasilnya sebelum pajak?",
+      "a": "Ya, ini gaji kotor sebelum pajak dan potongan."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Gaji tahunan adalah upah per jam × jam per minggu × minggu dibayar. Jam lembur dikalikan 1.5. Bulanan adalah tahunan dibagi 12."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Pada 25 per jam, 40 jam dan 52 minggu, setahun 52,000, sebulan 4,333.33, seminggu 1,000."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Isi minggu yang dibayar: kurang dari 52 bila cuti tak dibayar. Gaji bersih lebih kecil."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Calcule o pagamento normal, extra e em dobro da semana a partir do valor da hora.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "20 por hora com 40 horas normais e 5 extras são 950 na semana.",
+    "A hora extra a 1.5 vale 30."
+  ],
+  "faq": [
+    {
+      "q": "Quem tem direito a hora extra?",
+      "a": "Depende do país, do estado e do contrato. A lei federal dos EUA em geral exige ao menos 1.5 após 40 horas semanais para não isentos. Confira as suas regras."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "O pagamento normal é a taxa vezes as horas normais. O extra é a taxa vezes o multiplicador vezes as horas extras. Horas em dobro pagam o dobro e tudo é somado."
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "A 20 por hora, 40 horas são 800. Cinco extras a 30 são 150: a semana paga 950, ou 49,400 se todas forem iguais."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "São valores brutos. Alguns lugares contam hora extra por dia, então o holerite pode diferir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Convertissez un taux horaire en salaire annuel, mensuel, bimensuel, hebdomadaire et journalier.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "20 de l’heure, 40 heures et 52 semaines font 41,600 par an.",
+    "Soit 3,466.67 par mois ou 1,600 toutes les deux semaines."
+  ],
+  "faq": [
+    {
+      "q": "Le résultat est-il avant ou après impôt ?",
+      "a": "C’est le salaire brut, avant impôts et retenues."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "Le salaire annuel est le taux horaire multiplié par les heures hebdomadaires et les semaines payées. Les heures supplémentaires comptent 1.5 fois. Le mensuel est l’annuel divisé par 12."
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "À 25 de l’heure, 40 heures et 52 semaines, on obtient 52,000 par an, 4,333.33 par mois et 1,000 par semaine."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Indiquez les semaines payées : moins de 52 si les congés ne le sont pas. Le net est plus faible."
+      ]
+    }
+  ]
+}

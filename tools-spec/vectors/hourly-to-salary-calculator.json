@@ -1,0 +1,80 @@
+{
+  "tool": "hourly-to-salary-calculator",
+  "cases": [
+    {
+      "name": "tosalary [20, 40, 52, 5]",
+      "input": {
+        "fn": "tosalary",
+        "args": [
+          20,
+          40,
+          52,
+          5
+        ]
+      },
+      "expected": {
+        "result": 41600
+      }
+    },
+    {
+      "name": "tosalary [25, 40, 52, 5]",
+      "input": {
+        "fn": "tosalary",
+        "args": [
+          25,
+          40,
+          52,
+          5
+        ]
+      },
+      "expected": {
+        "result": 52000
+      }
+    },
+    {
+      "name": "tosalary [15.5, 37.5, 50, 5]",
+      "input": {
+        "fn": "tosalary",
+        "args": [
+          15.5,
+          37.5,
+          50,
+          5
+        ]
+      },
+      "expected": {
+        "result": 29062.5
+      }
+    },
+    {
+      "name": "tosalary [10, 40, 52, 5]",
+      "input": {
+        "fn": "tosalary",
+        "args": [
+          10,
+          40,
+          52,
+          5
+        ]
+      },
+      "expected": {
+        "result": 20800
+      }
+    },
+    {
+      "name": "tosalary [30, 20, 48, 4]",
+      "input": {
+        "fn": "tosalary",
+        "args": [
+          30,
+          20,
+          48,
+          4
+        ]
+      },
+      "expected": {
+        "result": 28800
+      }
+    }
+  ]
+}

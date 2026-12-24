@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Mira tu nuevo sueldo, el extra mensual y anual y el cambio descontando la inflación.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Un 5% sobre 50,000 da 52,500, 2,500 más al año.",
+    "Con un 3% de inflación, el cambio real es de 1.94%."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es un aumento descontando la inflación?",
+      "a": "Compara el aumento con la subida de precios. Si los precios suben más que tu sueldo, compras menos."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "El nuevo sueldo es el actual por uno más el porcentaje, o el actual más el importe. El cambio real divide el crecimiento del sueldo entre el de los precios."
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "Un pago de 20 por hora que sube 1.50 pasa a 21.50, un 7.5%. Con 40 horas son 3,120 más al año."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "Valora una oferta por el cambio descontando inflación. Los impuestos pueden quedarse parte."
+      ]
+    }
+  ]
+}

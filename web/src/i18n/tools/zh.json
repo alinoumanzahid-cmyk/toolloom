@@ -876,6 +876,31 @@
       "name": "每平方英尺价格计算器",
       "title": "每平方米和每平方英尺价格 - 比较房产",
       "summary": "按每平方英尺或每平方米价格比较房产。"
+    },
+    "hourly-to-salary-calculator": {
+      "name": "时薪换算年薪计算器",
+      "title": "时薪换算年薪和月薪",
+      "summary": "把时薪换算成年薪、月薪、双周、周薪和日薪。"
+    },
+    "salary-to-hourly-calculator": {
+      "name": "年薪换算时薪计算器",
+      "title": "工资换算实际时薪",
+      "summary": "把年薪或月薪换算成时薪及实际工作每小时收入。"
+    },
+    "overtime-calculator": {
+      "name": "加班费计算器",
+      "title": "加班费与双倍工资计算",
+      "summary": "按时薪计算一周的正常工资、加班费和双倍工资。"
+    },
+    "time-and-a-half-calculator": {
+      "name": "1.5倍时薪计算器",
+      "title": "1.5倍加班时薪计算",
+      "summary": "算出您的1.5倍时薪及相应小时的工资。"
+    },
+    "pay-raise-calculator": {
+      "name": "涨薪计算器",
+      "title": "涨薪后工资计算",
+      "summary": "查看新工资、每月和每年多出的金额及扣除通胀后的变化。"
     }
   }
 }

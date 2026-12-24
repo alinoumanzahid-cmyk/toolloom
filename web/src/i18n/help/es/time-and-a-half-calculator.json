@@ -1,0 +1,80 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Calcula tu tarifa a tiempo y medio y cuánto pagan las horas a esa tarifa.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "A 18 por hora, el tiempo y medio es 27.",
+    "8 horas a tiempo y medio son 216."
+  ],
+  "faq": [
+    {
+      "q": "¿Cómo se calcula el tiempo y medio?",
+      "a": "Multiplica tu tarifa normal por 1.5. Por ejemplo, 20 pasa a 30."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "El tiempo y medio es la tarifa normal por 1.5. El pago es esa tarifa por las horas. La tabla muestra tarifas habituales."
+      ],
+      "table": [
+        [
+          "Pago por hora",
+          "Tarifa a tiempo y medio"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "15",
+          "22.50"
+        ],
+        [
+          "18",
+          "27"
+        ],
+        [
+          "20",
+          "30"
+        ],
+        [
+          "25",
+          "37.50"
+        ],
+        [
+          "30",
+          "45"
+        ]
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "A 18 por hora la tarifa es 27. Ocho horas son 216, 72 más que al pago normal."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "Tener derecho a tiempo y medio depende de la ley local y de tu contrato, no del cálculo."
+      ]
+    }
+  ]
+}

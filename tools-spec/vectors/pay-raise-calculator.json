@@ -1,0 +1,70 @@
+{
+  "tool": "pay-raise-calculator",
+  "cases": [
+    {
+      "name": "raise [50000, 5]",
+      "input": {
+        "fn": "raise",
+        "args": [
+          50000,
+          5
+        ]
+      },
+      "expected": {
+        "result": 52500
+      }
+    },
+    {
+      "name": "raise [20, 7.5]",
+      "input": {
+        "fn": "raise",
+        "args": [
+          20,
+          7.5
+        ]
+      },
+      "expected": {
+        "result": 21.5
+      }
+    },
+    {
+      "name": "raise [3000, -10]",
+      "input": {
+        "fn": "raise",
+        "args": [
+          3000,
+          -10
+        ]
+      },
+      "expected": {
+        "result": 2700
+      }
+    },
+    {
+      "name": "raise [60000, 3]",
+      "input": {
+        "fn": "raise",
+        "args": [
+          60000,
+          3
+        ]
+      },
+      "expected": {
+        "result": 61800
+      }
+    },
+    {
+      "name": "raise [45000, 0]",
+      "input": {
+        "fn": "raise",
+        "args": [
+          45000,
+          0
+        ]
+      },
+      "expected": {
+        "result": 45000
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Hitung upah normal, lembur dan ganda seminggu dari upah per jam.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "20 per jam dengan 40 jam normal dan 5 jam lembur adalah 950.",
+    "Tarif lembur 1.5 kali adalah 30."
+  ],
+  "faq": [
+    {
+      "q": "Siapa yang berhak atas upah lembur?",
+      "a": "Tergantung negara dan kontrak. Hukum federal AS umumnya mewajibkan minimal 1.5 kali setelah 40 jam seminggu bagi pekerja non-exempt. Cek aturan Anda."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Upah normal adalah tarif × jam normal. Lembur adalah tarif × pengali × jam lembur. Jam ganda dibayar dua kali, lalu dijumlahkan."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Pada 20, 40 jam = 800 dan 5 jam pada 30 = 150: seminggu 950, setahun 49,400 bila sama terus."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Ini angka kotor. Sebagian aturan, termasuk di Indonesia, memakai cara hitung berbeda, jadi slip gaji bisa lain."
+      ]
+    }
+  ]
+}

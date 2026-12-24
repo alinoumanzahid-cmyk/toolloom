@@ -1,0 +1,68 @@
+{
+  "slug": "hourly-to-salary-calculator",
+  "name": "Hourly to Salary Calculator",
+  "category": "calculators",
+  "title": "Hourly to Salary Calculator - Yearly and Monthly Pay",
+  "description": "Convert an hourly rate to yearly, monthly, biweekly and weekly pay, with overtime. Free, private and no sign-up.",
+  "summary": "Turn an hourly rate into yearly, monthly, biweekly, weekly and daily pay, with overtime if you work it.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Turn an hourly rate into yearly, monthly, biweekly, weekly and daily pay, with overtime if you work it.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "20 an hour at 40 hours a week for 52 weeks is 41,600 a year.",
+    "That is 3,466.67 a month or 1,600 every two weeks."
+  ],
+  "faq": [
+    {
+      "q": "Is the result before or after tax?",
+      "a": "It is gross pay, before tax and deductions."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "salary-to-hourly-calculator",
+    "overtime-calculator",
+    "salary-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How it is calculated",
+      "paragraphs": [
+        "Yearly pay is the hourly rate times hours per week times paid weeks per year. Overtime hours are multiplied by 1.5 before they are added. Monthly pay is the yearly figure divided by 12."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "At 25 an hour, 40 hours a week and 52 weeks, yearly pay is 52,000, which is 4,333.33 a month and 1,000 a week."
+      ]
+    },
+    {
+      "heading": "What the result means",
+      "paragraphs": [
+        "Use paid weeks: if you are not paid for holidays, enter fewer than 52. Take-home pay is lower after tax."
+      ]
+    }
+  ]
+}

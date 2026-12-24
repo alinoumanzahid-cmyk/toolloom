@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Calculez la paie normale, majorée et double d’une semaine à partir de votre taux horaire.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "À 20 de l’heure, 40 heures et 5 supplémentaires font 950.",
+    "Le taux majoré à 1.5 est de 30."
+  ],
+  "faq": [
+    {
+      "q": "Qui a droit aux heures supplémentaires ?",
+      "a": "Cela dépend du pays et du contrat. La loi fédérale américaine exige en général au moins 1.5 au-delà de 40 heures par semaine pour les non-exemptés ; les seuils et majorations diffèrent ailleurs. Vérifiez vos règles."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "La paie normale est le taux multiplié par les heures normales. La paie majorée est le taux fois le coefficient fois les heures supplémentaires. Les heures doubles sont payées deux fois, puis on additionne."
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "À 20, 40 heures paient 800 et 5 heures à 30 paient 150 : 950 la semaine, soit 49,400 si toutes se ressemblent."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Ce sont des montants bruts. Le décompte peut suivre d’autres règles et différer de votre fiche de paie."
+      ]
+    }
+  ]
+}

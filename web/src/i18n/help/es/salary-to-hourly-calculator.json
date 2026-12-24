@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Convierte un salario anual o mensual en pago por hora y por hora realmente trabajada.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "52,000 al año con 40 horas semanales son 25.00 por hora.",
+    "Con 15 días libres pagados, cada hora trabajada vale 26.53."
+  ],
+  "faq": [
+    {
+      "q": "¿Por qué hay dos tarifas por hora?",
+      "a": "Una divide el salario entre todas las horas pagadas; la otra entre las horas trabajadas, sin los días libres pagados."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "El pago por hora es el salario anual entre las horas semanales por las semanas pagadas. Para la hora trabajada se restan antes los días libres pagados."
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "Un salario de 60,000 con 40 horas y 52 semanas son 28.85 por hora. Con 15 días libres las horas bajan de 2,080 a 1,960: 30.61 por hora trabajada."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "Compara ofertas con las mismas horas. Más salario con más horas puede significar menos por hora."
+      ]
+    }
+  ]
+}

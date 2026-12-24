@@ -1,0 +1,85 @@
+{
+  "tool": "salary-to-hourly-calculator",
+  "cases": [
+    {
+      "name": "tohourly [52000, 40, 52, 5, 0]",
+      "input": {
+        "fn": "tohourly",
+        "args": [
+          52000,
+          40,
+          52,
+          5,
+          0
+        ]
+      },
+      "expected": {
+        "result": 25
+      }
+    },
+    {
+      "name": "tohourly [60000, 40, 52, 5, 0]",
+      "input": {
+        "fn": "tohourly",
+        "args": [
+          60000,
+          40,
+          52,
+          5,
+          0
+        ]
+      },
+      "expected": {
+        "result": 28.85
+      }
+    },
+    {
+      "name": "tohourly [52000, 40, 52, 5, 15]",
+      "input": {
+        "fn": "tohourly",
+        "args": [
+          52000,
+          40,
+          52,
+          5,
+          15
+        ]
+      },
+      "expected": {
+        "result": 26.53
+      }
+    },
+    {
+      "name": "tohourly [75000, 37.5, 52, 5, 0]",
+      "input": {
+        "fn": "tohourly",
+        "args": [
+          75000,
+          37.5,
+          52,
+          5,
+          0
+        ]
+      },
+      "expected": {
+        "result": 38.46
+      }
+    },
+    {
+      "name": "tohourly [30000, 20, 50, 4, 0]",
+      "input": {
+        "fn": "tohourly",
+        "args": [
+          30000,
+          20,
+          50,
+          4,
+          0
+        ]
+      },
+      "expected": {
+        "result": 30
+      }
+    }
+  ]
+}

@@ -876,6 +876,31 @@
       "name": "Calculadora de preço por pé quadrado",
       "title": "Preço por metro e pé quadrado - Compare imóveis",
       "summary": "Compare imóveis pelo preço por pé quadrado ou metro quadrado."
+    },
+    "hourly-to-salary-calculator": {
+      "name": "Calculadora de hora para salário",
+      "title": "De valor por hora a salário anual e mensal",
+      "summary": "Transforme o valor da hora em salário anual, mensal, quinzenal, semanal e diário, com horas extras."
+    },
+    "salary-to-hourly-calculator": {
+      "name": "Calculadora de salário para hora",
+      "title": "De salário a valor por hora - sua taxa real",
+      "summary": "Converta um salário anual ou mensal em valor por hora e por hora realmente trabalhada."
+    },
+    "overtime-calculator": {
+      "name": "Calculadora de horas extras",
+      "title": "Horas extras - pagamento normal, extra e em dobro",
+      "summary": "Calcule o pagamento normal, extra e em dobro da semana a partir do valor da hora."
+    },
+    "time-and-a-half-calculator": {
+      "name": "Calculadora de hora com 50% a mais",
+      "title": "Hora com 50% - seu valor de hora extra",
+      "summary": "Descubra o valor da hora com 50% a mais e quanto pagam as horas nesse valor."
+    },
+    "pay-raise-calculator": {
+      "name": "Calculadora de aumento salarial",
+      "title": "Aumento salarial - seu novo salário",
+      "summary": "Veja o novo salário, o extra por mês e por ano e a variação após a inflação."
     }
   }
 }

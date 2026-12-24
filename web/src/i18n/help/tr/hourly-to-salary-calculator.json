@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Saatlik ücreti yıllık, aylık, iki haftalık, haftalık ve günlük ücrete çevirin.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "Saatte 20, haftada 40 saat ve 52 hafta yılda 41,600 eder.",
+    "Bu ayda 3,466.67 veya iki haftada 1,600’dır."
+  ],
+  "faq": [
+    {
+      "q": "Sonuç vergiden önce mi?",
+      "a": "Brüt ücrettir; vergi ve kesintilerden öncedir."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Yıllık ücret, saatlik ücret × haftalık saat × ücretli haftadır. Mesai saatleri 1.5 ile çarpılır. Aylık, yıllığın 12’ye bölümüdür."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "Saatte 25, 40 saat ve 52 haftada yıllık 52,000, aylık 4,333.33, haftalık 1,000 olur."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Ücretli haftaları girin: izin ücretsizse 52’den az yazın. Net ücret daha düşüktür."
+      ]
+    }
+  ]
+}

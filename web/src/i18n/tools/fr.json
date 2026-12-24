@@ -876,6 +876,31 @@
       "name": "Calculateur de prix au pied carré",
       "title": "Prix au mètre et au pied carré - Comparer",
       "summary": "Comparez des biens au prix du pied carré ou du mètre carré."
+    },
+    "hourly-to-salary-calculator": {
+      "name": "Calculateur taux horaire vers salaire",
+      "title": "Du taux horaire au salaire annuel et mensuel",
+      "summary": "Convertissez un taux horaire en salaire annuel, mensuel, bimensuel, hebdomadaire et journalier."
+    },
+    "salary-to-hourly-calculator": {
+      "name": "Calculateur salaire vers taux horaire",
+      "title": "Du salaire au taux horaire réel",
+      "summary": "Convertissez un salaire annuel ou mensuel en taux horaire et par heure réellement travaillée."
+    },
+    "overtime-calculator": {
+      "name": "Calculateur d’heures supplémentaires",
+      "title": "Heures supplémentaires - paie normale et majorée",
+      "summary": "Calculez la paie normale, majorée et double d’une semaine à partir de votre taux horaire."
+    },
+    "time-and-a-half-calculator": {
+      "name": "Calculateur d’heures majorées à 50 %",
+      "title": "Majoration de 50 % - votre taux",
+      "summary": "Trouvez votre taux majoré à 50 % et ce que paient les heures à ce taux."
+    },
+    "pay-raise-calculator": {
+      "name": "Calculateur d’augmentation de salaire",
+      "title": "Augmentation - votre nouveau salaire",
+      "summary": "Voyez le nouveau salaire, le supplément par mois et par an et l’effet de l’inflation."
     }
   }
 }

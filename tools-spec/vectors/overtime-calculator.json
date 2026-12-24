@@ -1,0 +1,85 @@
+{
+  "tool": "overtime-calculator",
+  "cases": [
+    {
+      "name": "overtime [20, 40, 5, 1.5, 0]",
+      "input": {
+        "fn": "overtime",
+        "args": [
+          20,
+          40,
+          5,
+          1.5,
+          0
+        ]
+      },
+      "expected": {
+        "result": 950
+      }
+    },
+    {
+      "name": "overtime [18, 40, 10, 1.5, 2]",
+      "input": {
+        "fn": "overtime",
+        "args": [
+          18,
+          40,
+          10,
+          1.5,
+          2
+        ]
+      },
+      "expected": {
+        "result": 1062
+      }
+    },
+    {
+      "name": "overtime [20, 38, 0, 1.5, 0]",
+      "input": {
+        "fn": "overtime",
+        "args": [
+          20,
+          38,
+          0,
+          1.5,
+          0
+        ]
+      },
+      "expected": {
+        "result": 760
+      }
+    },
+    {
+      "name": "overtime [15, 40, 8, 1.5, 0]",
+      "input": {
+        "fn": "overtime",
+        "args": [
+          15,
+          40,
+          8,
+          1.5,
+          0
+        ]
+      },
+      "expected": {
+        "result": 780
+      }
+    },
+    {
+      "name": "overtime [22, 40, 4, 2, 0]",
+      "input": {
+        "fn": "overtime",
+        "args": [
+          22,
+          40,
+          4,
+          2,
+          0
+        ]
+      },
+      "expected": {
+        "result": 1056
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Convertissez un salaire annuel ou mensuel en taux horaire et par heure réellement travaillée.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "52,000 par an à 40 heures par semaine font 25.00 de l’heure.",
+    "Avec 15 jours de congé payés, l’heure travaillée vaut 26.53."
+  ],
+  "faq": [
+    {
+      "q": "Pourquoi deux taux horaires ?",
+      "a": "L’un divise le salaire par toutes les heures payées, l’autre par les heures travaillées hors congés payés."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "Le taux horaire est le salaire annuel divisé par les heures hebdomadaires multipliées par les semaines payées. Pour l’heure travaillée, les congés payés sont d’abord retirés."
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "60,000 à 40 heures et 52 semaines font 28.85 de l’heure. Avec 15 jours de congé, on passe de 2,080 à 1,960 heures : 30.61 par heure travaillée."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Comparez les offres à horaires égaux. Un salaire plus élevé avec plus d’heures peut valoir moins."
+      ]
+    }
+  ]
+}

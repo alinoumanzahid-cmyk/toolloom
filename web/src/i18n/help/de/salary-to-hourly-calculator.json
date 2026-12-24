@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Rechne ein Jahres- oder Monatsgehalt in den Stundenlohn und den Lohn je gearbeiteter Stunde um.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "52,000 im Jahr bei 40 Wochenstunden sind 25.00 pro Stunde.",
+    "Mit 15 bezahlten freien Tagen ist jede Arbeitsstunde 26.53 wert."
+  ],
+  "faq": [
+    {
+      "q": "Warum gibt es zwei Stundenlöhne?",
+      "a": "Einer teilt das Gehalt durch alle bezahlten Stunden, der andere durch die gearbeiteten ohne bezahlte freie Tage."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Der Stundenlohn ist das Jahresgehalt geteilt durch Wochenstunden mal bezahlte Wochen. Für die Arbeitsstunde werden freie Tage vorher abgezogen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "60,000 bei 40 Stunden und 52 Wochen sind 28.85 pro Stunde. Mit 15 freien Tagen sinken 2,080 auf 1,960 Stunden: 30.61 je Arbeitsstunde."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Vergleiche Angebote bei gleichen Stunden. Mehr Gehalt bei mehr Stunden kann weniger pro Stunde sein."
+      ]
+    }
+  ]
+}

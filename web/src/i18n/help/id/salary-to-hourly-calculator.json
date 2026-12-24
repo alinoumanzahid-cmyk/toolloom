@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Ubah gaji tahunan atau bulanan menjadi upah per jam dan per jam kerja nyata.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "52,000 setahun dengan 40 jam seminggu adalah 25.00 per jam.",
+    "Dengan 15 hari libur dibayar, tiap jam kerja bernilai 26.53."
+  ],
+  "faq": [
+    {
+      "q": "Mengapa ada dua upah per jam?",
+      "a": "Satu membagi gaji dengan semua jam dibayar, satu lagi dengan jam kerja tanpa hari libur dibayar."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Upah per jam adalah gaji tahunan dibagi jam per minggu × minggu dibayar. Untuk jam kerja nyata, libur dibayar dikurangkan dulu."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "60,000 dengan 40 jam dan 52 minggu adalah 28.85 per jam. Dengan 15 hari libur, jam turun dari 2,080 ke 1,960: 30.61."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Bandingkan tawaran dengan jam yang sama. Gaji lebih besar dengan jam lebih panjang bisa berarti upah lebih kecil."
+      ]
+    }
+  ]
+}

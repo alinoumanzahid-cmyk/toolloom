@@ -1,0 +1,68 @@
+{
+  "slug": "pay-raise-calculator",
+  "name": "Pay Raise Calculator",
+  "category": "calculators",
+  "title": "Pay Raise Calculator - New Salary After a Raise",
+  "description": "Calculate your new pay after a raise, the extra per month and year, and the change after inflation. Free.",
+  "summary": "See your new pay after a raise, the extra per month and year, and the change after inflation.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "See your new pay after a raise, the extra per month and year, and the change after inflation.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "A 5% raise on 50,000 gives 52,500, which is 2,500 more a year.",
+    "With 3% inflation, the real change is about 1.94%."
+  ],
+  "faq": [
+    {
+      "q": "What is a raise after inflation?",
+      "a": "It compares the raise with rising prices. If prices rise faster than your pay, you can buy less even after a raise."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "salary-calculator",
+    "salary-to-hourly-calculator",
+    "hourly-to-salary-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How it is calculated",
+      "paragraphs": [
+        "New pay is the current pay times one plus the raise percentage, or the current pay plus the raise amount. The change after inflation divides the pay growth by the price growth."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "An hourly rate of 20 raised by 1.50 becomes 21.50, a 7.5% raise. At 40 hours a week that is 3,120 more a year."
+      ]
+    },
+    {
+      "heading": "What the result means",
+      "paragraphs": [
+        "Compare the change after inflation when judging an offer. Tax may take part of the increase."
+      ]
+    }
+  ]
+}

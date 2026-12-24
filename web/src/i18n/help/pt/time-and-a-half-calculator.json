@@ -1,0 +1,80 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Descubra o valor da hora com 50% a mais e quanto pagam as horas nesse valor.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "A 18 por hora, com 50% a mais são 27.",
+    "8 horas com 50% a mais pagam 216."
+  ],
+  "faq": [
+    {
+      "q": "Como calcular a hora com 50% a mais?",
+      "a": "Multiplique o valor normal por 1.5. Por exemplo, 20 vira 30."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "O valor com 50% a mais é a hora normal vezes 1.5. O pagamento é esse valor vezes as horas. A tabela mostra valores comuns."
+      ],
+      "table": [
+        [
+          "Valor por hora",
+          "Valor com 50% a mais"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "15",
+          "22.50"
+        ],
+        [
+          "18",
+          "27"
+        ],
+        [
+          "20",
+          "30"
+        ],
+        [
+          "25",
+          "37.50"
+        ],
+        [
+          "30",
+          "45"
+        ]
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "A 18 por hora o valor é 27. Oito horas pagam 216, 72 a mais que no valor normal."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "Ter direito a esse adicional depende da lei local e do contrato, não do cálculo."
+      ]
+    }
+  ]
+}

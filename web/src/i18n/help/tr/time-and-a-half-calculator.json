@@ -1,0 +1,80 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "%50 zamlı saat ücretinizi ve bu saatlerin getirisini bulun.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "Saatte 18 için zamlı ücret 27’dir.",
+    "8 zamlı saat 216 eder."
+  ],
+  "faq": [
+    {
+      "q": "%50 zamlı ücret nasıl hesaplanır?",
+      "a": "Normal saat ücretini 1.5 ile çarpın. 20, 30 olur."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Zamlı ücret, normal ücret × 1.5’tir. Ödeme bu ücret × saattir. Tabloda yaygın ücretler vardır."
+      ],
+      "table": [
+        [
+          "Saatlik ücret",
+          "%50 zamlı saat ücreti"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "15",
+          "22.50"
+        ],
+        [
+          "18",
+          "27"
+        ],
+        [
+          "20",
+          "30"
+        ],
+        [
+          "25",
+          "37.50"
+        ],
+        [
+          "30",
+          "45"
+        ]
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "18 için zamlı ücret 27’dir. 8 saat 216 eder, normalden 72 fazla."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Zamma hak kazanmanız hesaba değil yasaya ve sözleşmeye bağlıdır."
+      ]
+    }
+  ]
+}

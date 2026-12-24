@@ -1,0 +1,70 @@
+{
+  "tool": "time-and-a-half-calculator",
+  "cases": [
+    {
+      "name": "half [18, 8]",
+      "input": {
+        "fn": "half",
+        "args": [
+          18,
+          8
+        ]
+      },
+      "expected": {
+        "result": 216
+      }
+    },
+    {
+      "name": "half [25, 4]",
+      "input": {
+        "fn": "half",
+        "args": [
+          25,
+          4
+        ]
+      },
+      "expected": {
+        "result": 150
+      }
+    },
+    {
+      "name": "half [15.25, 3]",
+      "input": {
+        "fn": "half",
+        "args": [
+          15.25,
+          3
+        ]
+      },
+      "expected": {
+        "result": 68.64
+      }
+    },
+    {
+      "name": "half [20, 10]",
+      "input": {
+        "fn": "half",
+        "args": [
+          20,
+          10
+        ]
+      },
+      "expected": {
+        "result": 300
+      }
+    },
+    {
+      "name": "half [12.5, 8]",
+      "input": {
+        "fn": "half",
+        "args": [
+          12.5,
+          8
+        ]
+      },
+      "expected": {
+        "result": 150
+      }
+    }
+  ]
+}

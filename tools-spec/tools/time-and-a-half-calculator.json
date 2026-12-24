@@ -1,0 +1,98 @@
+{
+  "slug": "time-and-a-half-calculator",
+  "name": "Time and a Half Calculator",
+  "category": "calculators",
+  "title": "Time and a Half Calculator - Your Overtime Rate",
+  "description": "Find your time and a half rate and the pay for those hours, with a table of common rates. Free and private.",
+  "summary": "Find your time and a half rate and what a number of hours at that rate pays.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Find your time and a half rate and what a number of hours at that rate pays.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "At 18 an hour, time and a half is 27 an hour.",
+    "8 hours at time and a half pay 216."
+  ],
+  "faq": [
+    {
+      "q": "How do you calculate time and a half?",
+      "a": "Multiply your normal hourly rate by 1.5. For example, 20 an hour becomes 30 an hour."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "overtime-calculator",
+    "hourly-to-salary-calculator",
+    "salary-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How it is calculated",
+      "paragraphs": [
+        "Time and a half is the normal hourly rate times 1.5. The pay for those hours is that rate times the number of hours. The table shows common rates."
+      ],
+      "table": [
+        [
+          "Hourly rate",
+          "Time and a half rate"
+        ],
+        [
+          "12",
+          "18"
+        ],
+        [
+          "15",
+          "22.50"
+        ],
+        [
+          "18",
+          "27"
+        ],
+        [
+          "20",
+          "30"
+        ],
+        [
+          "25",
+          "37.50"
+        ],
+        [
+          "30",
+          "45"
+        ]
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "At 18 an hour the rate is 27. Eight hours pay 216, which is 72 more than the same hours at normal pay."
+      ]
+    },
+    {
+      "heading": "What the result means",
+      "paragraphs": [
+        "Whether you qualify for time and a half depends on local law and your contract, not on the calculation."
+      ]
+    }
+  ]
+}

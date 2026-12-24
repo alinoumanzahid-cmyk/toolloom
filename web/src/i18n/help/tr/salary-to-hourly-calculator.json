@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Yıllık veya aylık maaşı saatlik ücrete ve fiilen çalışılan saat ücretine çevirin.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "Haftada 40 saatle yılda 52,000, saatte 25.00 eder.",
+    "15 gün ücretli izinle çalışılan her saat 26.53 eder."
+  ],
+  "faq": [
+    {
+      "q": "Neden iki saatlik ücret var?",
+      "a": "Biri maaşı tüm ücretli saatlere, diğeri izin günleri çıkarılmış çalışılan saatlere böler."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Saatlik ücret, yıllık maaşın haftalık saat × ücretli haftaya bölümüdür. Çalışılan saat için önce ücretli izinler çıkarılır."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "60,000, 40 saat ve 52 haftada saatte 28.85’tir. 15 gün izinle saat 2,080’den 1,960’a iner: 30.61."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Teklifleri aynı saatlerle karşılaştırın. Daha uzun mesaiyle yüksek maaş, saatte daha az olabilir."
+      ]
+    }
+  ]
+}
