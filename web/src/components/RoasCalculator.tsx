@@ -40,7 +40,7 @@ export function RoasCalculator() {
       </Card>
       <Card title={s('yourResults')}>
         {r ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('roas')}</dt><dd data-testid="roas-roas"><strong>{f2(r.roas)}x</strong></dd></div>
             <div><dt>{s('return')}</dt><dd data-testid="roas-return">{f2(r.returnPercent)}%</dd></div>
             {orderCount!==null && <div><dt>{s('merchant.cpa')}</dt><dd>{formatMoney(sp!/orderCount)}</dd></div>}

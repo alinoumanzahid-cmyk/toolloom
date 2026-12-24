@@ -28,7 +28,7 @@ export function NumberBase() {
         </label>
       </div>
       {!parsed.ok ? <p className={text.trim() ? 'error' : 'muted'} role="status">{parsed.error}</p> : (
-        <dl className="result-list" role="status" aria-live="polite">
+        <dl className="result-list" aria-live="polite" aria-atomic="true">
           {BASES.map((b) => { const v = toBase(parsed.value, b); return <div key={b}><dt>{baseLabel(b)}</dt><dd><code data-testid={`base-${b}`}>{v}</code> <CopyButton value={v} /></dd></div>; })}
           <div><dt>{s('numberBase.another')}</dt><dd>
             <input type="number" min={2} max={36} value={custom} onChange={(e) => setCustom(e.target.value)} aria-label={s('numberBase.customAria')} className="mini-input" data-testid="base-custom-n" />{' '}

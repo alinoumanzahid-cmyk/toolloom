@@ -59,7 +59,7 @@ function SimpleCalc({ groups, compute, note, emptyText, example = {} }: { groups
       <Card title={s('results')}>
         {error && <p className="error" role="status">{error}</p>}
         {rows ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             {rows.map((r) => <div key={r.id}><dt>{r.label}</dt><dd data-testid={`r-${r.id}`}>{r.strong ? <strong>{r.value}</strong> : r.value}</dd></div>)}
           </dl>
         ) : !error && <p className="muted">{emptyText ?? s('empty')}</p>}
@@ -337,7 +337,7 @@ function TaxCalculator({ kind, presets, splitLabels, defaultRate }: { kind: 'vat
       </Card>
       <Card title={s('tax.card.results')}>
         {res ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('tax.priceWithout', { tax: taxName })}</dt><dd data-testid="r-net">{money(res.net)}</dd></div>
             <div><dt>{s('tax.taxAmount', { tax: taxName })}</dt><dd data-testid="r-tax">{money(res.tax)}</dd></div>
             {halves && splitLabels && <><div><dt>{splitLabels[0]}</dt><dd data-testid="r-half1">{money(halves.half1)}</dd></div><div><dt>{splitLabels[1]}</dt><dd data-testid="r-half2">{money(halves.half2)}</dd></div></>}
@@ -426,7 +426,7 @@ export function ShippingCostCalculator() {
       <Card title={s('results')}>
         {error && <p className="error" role="status">{error}</p>}
         {r ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('row.dim')}</dt><dd data-testid="r-dim">{s('weightValue', { value: r.dimWeight, unit: u })}</dd></div>
             <div><dt>{s('row.chargeable')}</dt><dd data-testid="r-chargeable">{r.usesDimensional ? s('chargeable.volumetric', { value: r.chargeable, unit: u }) : s('chargeable.actual', { value: r.chargeable, unit: u })}</dd></div>
             <div><dt>{s('row.billable')}</dt><dd data-testid="r-billable">{s('weightValue', { value: r.billable, unit: u })}</dd></div>

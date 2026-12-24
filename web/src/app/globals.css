@@ -462,3 +462,4 @@ progress { width: 100%; height: 10px; }
 .savings-track { display: flex; height: 14px; border-radius: 4px; overflow: hidden; background: rgba(255,255,255,0.06); }
 .schedule .actions { align-items: flex-end; }
 .savings-bar strong { text-align: end; }
+.category-about { margin-top: 32px; max-width: 70ch; color: var(--muted); line-height: 1.7; }

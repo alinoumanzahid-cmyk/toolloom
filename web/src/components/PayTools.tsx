@@ -32,7 +32,7 @@ function Results({ rows, file }: { rows: Rows; file: string }) {
     <Card title={s('results')}>
       {rows ? (
         <>
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             {rows.map(([id, label, value], i) => <div key={id}><dt>{label}</dt><dd data-testid={'pay-' + id}>{i === 0 ? <strong>{value}</strong> : value}</dd></div>)}
           </dl>
           <div className="actions"><button type="button" className="btn" onClick={() => downloadCsv(file, rows.map(([, label, value]) => [label, value]))}>{s('common.download')} CSV</button></div>

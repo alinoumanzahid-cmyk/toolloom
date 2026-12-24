@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: 'Terms and Conditions',
   description: `The terms for using ${SITE_NAME}, including acceptable use, disclaimers and limits of liability.`,
   alternates: { canonical: '/terms' },
+  openGraph: { images: ['/opengraph-image'] },
 };
 
 export default async function Terms({ params }: LocaleParams) {

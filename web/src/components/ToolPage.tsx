@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { jsonLd } from '@/lib/json-ld';
 import type { ReactNode } from 'react';
 import { asLocale, getUi, localizeTool, t } from '@/i18n';
 import { ScreenProvider } from '@/i18n/Screen';
@@ -10,11 +11,6 @@ import { getTool, relatedTools } from '@/lib/tools';
 import { AdSlot } from './AdSlot';
 import { Breadcrumbs } from './Breadcrumbs';
 import { navGroups } from '@/lib/nav';
-
-function jsonLd(data: unknown) {
-  // "<" is escaped so the data can never close the script tag.
-  return JSON.stringify(data).replace(/</g, '\\u003c');
-}
 
 export async function ToolPage({ slug, locale: rawLocale = 'en', children }: { slug: string; locale?: string; children: ReactNode }) {
   const locale = asLocale(rawLocale);

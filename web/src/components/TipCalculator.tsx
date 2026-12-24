@@ -43,7 +43,7 @@ export function TipCalculator() {
       </Card>
       <Card title={s('result')}>
         {error ? <p className="error" role="status">{error}</p> : r ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('tip')}</dt><dd data-testid="tip-amount">{formatMoney(r.tip)}</dd></div>
             <div><dt>{s('total')}</dt><dd data-testid="tip-total">{formatMoney(r.total)}</dd></div>
             <div><dt>{s('eachPays')}</dt><dd data-testid="tip-each"><strong>{formatMoney(r.perPerson)}</strong></dd></div>

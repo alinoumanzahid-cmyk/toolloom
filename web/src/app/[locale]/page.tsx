@@ -4,16 +4,25 @@ import { CategorySidebar } from '@/components/CategorySidebar';
 import { CategoryIcon } from '@/components/CategoryIcon';
 import { ToolCards } from '@/components/ToolCards';
 import { asLocale, getUi, t } from '@/i18n';
-import { localeHref } from '@/i18n/config';
+import { localeHref, OG_LOCALES } from '@/i18n/config';
 import { alternates, type LocaleParams } from '@/i18n/seo';
+import { jsonLd } from '@/lib/json-ld';
 import { categoryIntro, navGroups, navTools } from '@/lib/nav';
-import { SITE_NAME } from '@/lib/site';
+import { SITE_NAME, SITE_URL } from '@/lib/site';
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
   const locale = asLocale((await params).locale);
   const ui = getUi(locale);
   const title = `${SITE_NAME}: ${t(ui, 'site.tagline')}`;
-  return { title: { absolute: title }, description: t(ui, 'home.description'), alternates: alternates('/', locale) };
+  const description = t(ui, 'home.description');
+  const alt = alternates('/', locale);
+  return {
+    title: { absolute: title },
+    description,
+    alternates: alt,
+    openGraph: { type: 'website', title, description, url: alt.canonical, siteName: SITE_NAME, locale: OG_LOCALES[locale], images: ['/opengraph-image'] },
+    twitter: { card: 'summary_large_image', title, description, images: ['/opengraph-image'] },
+  };
 }
 
 // Our pick until there is visitor data to rank by.
@@ -29,6 +38,10 @@ export default async function Home({ params }: LocaleParams) {
   const [before, em, after] = t(ui, 'home.h1').split(/\[\[|\]\]/);
   return (
     <div className="home-layout">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({ '@context': 'https://schema.org', '@graph': [
+        { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL, logo: `${SITE_URL}/icon.svg` },
+        { '@type': 'WebSite', '@id': `${SITE_URL}/#website`, name: SITE_NAME, url: SITE_URL, inLanguage: locale, publisher: { '@id': `${SITE_URL}/#organization` } },
+      ] }) }} />
       <CategorySidebar groups={groups} />
       <section className="hero">
         <p className="hero-kicker">{t(ui, 'home.kicker')}</p>

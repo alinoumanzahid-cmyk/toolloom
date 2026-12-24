@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: `How ${SITE_NAME} handles your data. Our tools process images on your device and never upload them.`,
   alternates: { canonical: '/privacy' },
+  openGraph: { images: ['/opengraph-image'] },
 };
 
 export default async function Privacy({ params }: LocaleParams) {

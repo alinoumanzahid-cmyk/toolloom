@@ -30,7 +30,7 @@ export function AverageCalculator() {
       </Card>
       <Card title={s('results.title')}>
         {st ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('mean')}</dt><dd data-testid="avg-mean"><strong>{r6(st.mean)}</strong></dd></div>
             <div><dt>{s('median')}</dt><dd data-testid="avg-median">{r6(st.median)}</dd></div>
             <div><dt>{s('mode')}</dt><dd data-testid="avg-mode">{st.modes.length ? st.modes.map(r6).join(', ') : s('mode.none')}</dd></div>
@@ -76,7 +76,7 @@ export function FractionCalculator() {
       </Card>
       <Card title={s('answer.title')}>
         {err ? <p className="error" role="status">{err}</p> : res && res.ok ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('fraction')}</dt><dd data-testid="fr-result"><strong>{res.fraction}</strong></dd></div>
             {res.mixed && <div><dt>{s('mixed')}</dt><dd data-testid="fr-mixed">{res.mixed}</dd></div>}
             <div><dt>{s('decimal')}</dt><dd data-testid="fr-decimal">{r6(res.decimal)}</dd></div>
@@ -117,7 +117,7 @@ export function MarkupCalculator() {
       </Card>
       <Card title={s('result.title')}>
         {error && a !== null && b !== null ? <p className="error" role="status">{error}</p> : r ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('sellingPrice')}</dt><dd data-testid="mk-price"><strong>{money(r.price)}</strong></dd></div>
             <div><dt>{s('cost')}</dt><dd data-testid="mk-cost">{money(r.cost)}</dd></div>
             <div><dt>{s('profit')}</dt><dd data-testid="mk-profit">{money(r.profit)}</dd></div>

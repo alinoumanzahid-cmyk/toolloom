@@ -1,0 +1,167 @@
+{
+  "en": {
+    "calculators": "These calculators cover loans and mortgages, savings and investing, pay and tax, selling fees, health and school maths. Enter your figures and the result updates as you type. Many show the working, a schedule or a chart you can download. Treat money and health results as estimates, and check important decisions with a professional.",
+    "converters": "Change one format or unit into another: video and audio files, currencies, measurement units, storage sizes, number systems and colours. Pick the converter that matches what you have, add your file or value and take the result. Video files are converted on your own device, so large ones take longer on older phones and computers.",
+    "dates": "Work out an exact age, count the days between two dates, estimate a due date, compare time zones or run a timer and stopwatch. These tools save you counting on a calendar, especially across months of different lengths and leap years.",
+    "developer": "Small tools for everyday coding work: format and validate JSON, tidy HTML, minify CSS and JavaScript, encode or decode Base64 and URLs, read a JWT, convert CSV and JSON, and create UUIDs. Paste your text and copy the result. It is processed in your browser, which matters when the data is private.",
+    "generators": "Create things you need to share or print: QR codes and barcodes, invoices, email signatures, tracking links and short links. You can also roll dice, draw random numbers or spin a picker wheel when a group cannot decide.",
+    "images": "Prepare pictures for websites, forms and social posts. Make files smaller, resize to exact pixels, crop, rotate, remove a background, switch between JPG, PNG, WebP, HEIC and AVIF, or read the text in a photo. Your pictures are processed on your device and are not uploaded.",
+    "pdf": "Handle everyday PDF jobs without installing software: merge, split, compress, rotate, reorder or delete pages, sign, watermark, number pages, extract text, and turn images into PDF or PDF into images. Your documents stay on your device, which is useful for contracts, statements and ID copies.",
+    "security": "Create strong, random passwords, check how strong a password is, and make a hash to confirm that text or a file has not changed. Everything happens in your browser, so passwords are not sent anywhere. Use a different password for every account and keep them in a password manager.",
+    "text": "Count words and characters, change letter case, remove duplicate lines or extra spaces, sort, compare two versions, find and replace, and create web address slugs or filler text. Paste your text to get an instant result, which is handy before sending an essay, post or product description."
+  },
+  "es": {
+    "calculators": "Estas calculadoras abarcan préstamos e hipotecas, ahorro e inversión, sueldo e impuestos, comisiones de venta, salud y matemáticas escolares. Escribe tus cifras y el resultado se actualiza al momento. Muchas muestran el cálculo, una tabla o un gráfico descargable. Los resultados de dinero y salud son estimaciones: consulta las decisiones importantes con un profesional.",
+    "converters": "Convierte un formato o una unidad en otra: archivos de vídeo y audio, divisas, unidades de medida, tamaños de almacenamiento, sistemas numéricos y colores. Elige el conversor, añade tu archivo o valor y obtén el resultado. Los vídeos se convierten en tu dispositivo, así que los grandes tardan más en equipos antiguos.",
+    "dates": "Calcula una edad exacta, cuenta los días entre dos fechas, estima una fecha de parto, compara zonas horarias o usa un temporizador y un cronómetro. Evitan contar en el calendario, sobre todo con meses de distinta duración y años bisiestos.",
+    "developer": "Pequeñas utilidades para programar: formatear y validar JSON, ordenar HTML, minificar CSS y JavaScript, codificar Base64 y URL, leer un JWT, convertir CSV y JSON y crear UUID. Pega tu texto y copia el resultado. Se procesa en tu navegador, algo importante con datos privados.",
+    "generators": "Crea lo que necesitas compartir o imprimir: códigos QR y de barras, facturas, firmas de correo, enlaces con seguimiento y enlaces cortos. También puedes tirar dados, sacar números al azar o girar una ruleta cuando un grupo no se decide.",
+    "images": "Prepara imágenes para webs, formularios y redes: reduce el peso, ajusta el tamaño en píxeles, recorta, gira, quita el fondo, cambia entre JPG, PNG, WebP, HEIC y AVIF o lee el texto de una foto. Se procesan en tu dispositivo y no se suben.",
+    "pdf": "Resuelve tareas habituales con PDF sin instalar programas: unir, dividir, comprimir, girar, reordenar o borrar páginas, firmar, poner marca de agua o números, extraer texto y pasar de imagen a PDF y al revés. Tus documentos no salen de tu dispositivo.",
+    "security": "Crea contraseñas seguras y aleatorias, comprueba su fortaleza y genera un hash para confirmar que un texto o archivo no ha cambiado. Todo ocurre en tu navegador. Usa una contraseña distinta en cada cuenta y guárdalas en un gestor.",
+    "text": "Cuenta palabras y caracteres, cambia mayúsculas, quita líneas repetidas o espacios, ordena, compara dos versiones, busca y reemplaza y crea slugs o texto de relleno. Pega tu texto y obtén el resultado al instante, útil antes de enviar un trabajo o una publicación."
+  },
+  "pt": {
+    "calculators": "Estas calculadoras cobrem empréstimos e financiamentos, poupança e investimentos, salário e impostos, taxas de venda, saúde e matemática escolar. Digite os valores e o resultado muda na hora. Muitas mostram o cálculo, uma tabela ou um gráfico para baixar. Resultados de dinheiro e saúde são estimativas: confirme decisões importantes com um profissional.",
+    "converters": "Converta um formato ou unidade em outro: vídeos e áudios, moedas, unidades de medida, tamanhos de armazenamento, sistemas numéricos e cores. Escolha o conversor, adicione o arquivo ou valor e pegue o resultado. Vídeos são convertidos no seu aparelho, então os grandes demoram mais em aparelhos antigos.",
+    "dates": "Calcule a idade exata, conte os dias entre duas datas, estime a data do parto, compare fusos horários ou use temporizador e cronômetro. Assim você não precisa contar no calendário, especialmente com meses diferentes e anos bissextos.",
+    "developer": "Pequenas ferramentas para programar: formatar e validar JSON, organizar HTML, minificar CSS e JavaScript, codificar Base64 e URL, ler um JWT, converter CSV e JSON e criar UUIDs. Cole o texto e copie o resultado. Tudo é processado no navegador, o que importa com dados privados.",
+    "generators": "Crie o que precisa compartilhar ou imprimir: QR codes e códigos de barras, faturas, assinaturas de e-mail, links rastreáveis e links curtos. Também dá para rolar dados, sortear números ou girar uma roleta quando o grupo não decide.",
+    "images": "Prepare imagens para sites, formulários e redes: reduza o tamanho, redimensione em pixels, corte, gire, remova o fundo, alterne entre JPG, PNG, WebP, HEIC e AVIF ou leia o texto de uma foto. As imagens são processadas no aparelho e não são enviadas.",
+    "pdf": "Faça tarefas comuns com PDF sem instalar programas: juntar, dividir, comprimir, girar, reordenar ou excluir páginas, assinar, colocar marca-d’água ou numeração, extrair texto e converter imagem em PDF e vice-versa. Seus documentos ficam no seu aparelho.",
+    "security": "Crie senhas fortes e aleatórias, teste a força de uma senha e gere um hash para confirmar que um texto ou arquivo não mudou. Tudo acontece no navegador. Use uma senha diferente em cada conta e guarde-as em um gerenciador.",
+    "text": "Conte palavras e caracteres, mude maiúsculas, remova linhas repetidas ou espaços, ordene, compare duas versões, localize e substitua e crie slugs ou texto de preenchimento. Cole o texto e veja o resultado na hora, útil antes de enviar um trabalho ou publicação."
+  },
+  "fr": {
+    "calculators": "Ces calculatrices couvrent les prêts et crédits immobiliers, l’épargne et l’investissement, le salaire et les taxes, les frais de vente, la santé et les maths scolaires. Saisissez vos chiffres : le résultat s’actualise aussitôt. Beaucoup affichent le détail, un tableau ou un graphique à télécharger. Ce sont des estimations : validez les décisions importantes avec un professionnel.",
+    "converters": "Passez d’un format ou d’une unité à l’autre : fichiers vidéo et audio, devises, unités de mesure, tailles de stockage, systèmes de numération et couleurs. Choisissez le convertisseur, ajoutez votre fichier ou valeur et récupérez le résultat. Les vidéos sont converties sur votre appareil, donc plus lentement sur les machines anciennes.",
+    "dates": "Calculez un âge exact, comptez les jours entre deux dates, estimez un terme de grossesse, comparez des fuseaux horaires ou lancez un minuteur et un chronomètre. Plus besoin de compter sur le calendrier, même avec les années bissextiles.",
+    "developer": "Des petits outils pour le code : formater et valider du JSON, nettoyer du HTML, minifier CSS et JavaScript, encoder en Base64 ou URL, lire un JWT, convertir CSV et JSON et créer des UUID. Collez le texte, copiez le résultat. Le traitement se fait dans votre navigateur.",
+    "generators": "Créez ce que vous devez partager ou imprimer : QR codes et codes-barres, factures, signatures d’e-mail, liens de suivi et liens courts. Vous pouvez aussi lancer des dés, tirer des nombres ou faire tourner une roue quand un groupe hésite.",
+    "images": "Préparez des images pour le web, les formulaires et les réseaux : réduisez leur poids, redimensionnez, recadrez, pivotez, supprimez le fond, passez entre JPG, PNG, WebP, HEIC et AVIF ou lisez le texte d’une photo. Elles restent sur votre appareil.",
+    "pdf": "Gérez les tâches PDF courantes sans logiciel : fusionner, diviser, compresser, pivoter, réorganiser ou supprimer des pages, signer, ajouter filigrane ou numéros, extraire le texte et convertir images et PDF. Vos documents restent sur votre appareil.",
+    "security": "Créez des mots de passe forts et aléatoires, testez leur solidité et générez un hachage pour vérifier qu’un texte ou un fichier n’a pas changé. Tout se passe dans votre navigateur. Utilisez un mot de passe différent par compte, rangé dans un gestionnaire.",
+    "text": "Comptez mots et caractères, changez la casse, supprimez doublons et espaces, triez, comparez deux versions, cherchez et remplacez, créez des slugs ou du faux texte. Collez votre texte pour un résultat immédiat, pratique avant d’envoyer un devoir ou une publication."
+  },
+  "de": {
+    "calculators": "Diese Rechner decken Kredite und Baufinanzierung, Sparen und Anlegen, Gehalt und Steuern, Verkaufsgebühren, Gesundheit und Schulmathematik ab. Gib deine Zahlen ein, das Ergebnis passt sich sofort an. Viele zeigen den Rechenweg, eine Tabelle oder ein Diagramm zum Herunterladen. Geld- und Gesundheitswerte sind Schätzungen: Wichtige Entscheidungen mit Fachleuten prüfen.",
+    "converters": "Wandle ein Format oder eine Einheit in eine andere um: Video- und Audiodateien, Währungen, Maßeinheiten, Speichergrößen, Zahlensysteme und Farben. Wähle den Konverter, füge Datei oder Wert ein und übernimm das Ergebnis. Videos werden auf deinem Gerät umgewandelt, große dauern auf älteren Geräten länger.",
+    "dates": "Berechne ein genaues Alter, zähle die Tage zwischen zwei Daten, schätze einen Geburtstermin, vergleiche Zeitzonen oder nutze Timer und Stoppuhr. Das erspart das Abzählen im Kalender, auch bei Schaltjahren.",
+    "developer": "Kleine Helfer für den Programmieralltag: JSON formatieren und prüfen, HTML aufräumen, CSS und JavaScript minifizieren, Base64 und URLs kodieren, JWT lesen, CSV und JSON umwandeln und UUIDs erzeugen. Text einfügen, Ergebnis kopieren. Alles läuft im Browser.",
+    "generators": "Erstelle, was du teilen oder drucken willst: QR- und Barcodes, Rechnungen, E-Mail-Signaturen, Tracking-Links und Kurzlinks. Außerdem kannst du würfeln, Zufallszahlen ziehen oder ein Glücksrad drehen, wenn sich eine Gruppe nicht entscheiden kann.",
+    "images": "Bereite Bilder für Websites, Formulare und soziale Netze vor: verkleinern, auf Pixel skalieren, zuschneiden, drehen, Hintergrund entfernen, zwischen JPG, PNG, WebP, HEIC und AVIF wechseln oder Text aus Fotos lesen. Die Bilder bleiben auf deinem Gerät.",
+    "pdf": "Erledige typische PDF-Aufgaben ohne Installation: zusammenfügen, teilen, komprimieren, drehen, Seiten ordnen oder löschen, unterschreiben, Wasserzeichen und Seitenzahlen setzen, Text auslesen sowie Bilder und PDF umwandeln. Deine Dokumente bleiben auf dem Gerät.",
+    "security": "Erzeuge starke Zufallspasswörter, prüfe ihre Stärke und bilde einen Hash, um zu bestätigen, dass Text oder Datei unverändert sind. Alles passiert im Browser. Nutze für jedes Konto ein eigenes Passwort und speichere es in einem Passwortmanager.",
+    "text": "Zähle Wörter und Zeichen, ändere Groß- und Kleinschreibung, entferne doppelte Zeilen oder Leerzeichen, sortiere, vergleiche zwei Fassungen, suche und ersetze, erstelle Slugs oder Blindtext. Text einfügen und sofort das Ergebnis sehen."
+  },
+  "it": {
+    "calculators": "Queste calcolatrici coprono prestiti e mutui, risparmio e investimenti, stipendio e tasse, commissioni di vendita, salute e matematica scolastica. Inserisci i dati e il risultato si aggiorna subito. Molte mostrano il calcolo, una tabella o un grafico da scaricare. Sono stime: verifica le decisioni importanti con un professionista.",
+    "converters": "Converti un formato o un’unità in un’altra: file video e audio, valute, unità di misura, spazio di archiviazione, sistemi numerici e colori. Scegli il convertitore, aggiungi file o valore e prendi il risultato. I video si convertono sul tuo dispositivo, quindi quelli grandi richiedono più tempo sui modelli vecchi.",
+    "dates": "Calcola un’età esatta, conta i giorni tra due date, stima la data del parto, confronta fusi orari o usa timer e cronometro. Eviti di contare sul calendario, anche con anni bisestili.",
+    "developer": "Piccoli strumenti per programmare: formattare e validare JSON, riordinare HTML, minificare CSS e JavaScript, codificare Base64 e URL, leggere un JWT, convertire CSV e JSON e creare UUID. Incolla il testo e copia il risultato. Tutto avviene nel browser.",
+    "generators": "Crea ciò che devi condividere o stampare: codici QR e a barre, fatture, firme e-mail, link tracciati e link brevi. Puoi anche lanciare dadi, estrarre numeri o girare una ruota quando un gruppo non decide.",
+    "images": "Prepara immagini per siti, moduli e social: riduci il peso, ridimensiona in pixel, ritaglia, ruota, rimuovi lo sfondo, passa tra JPG, PNG, WebP, HEIC e AVIF o leggi il testo di una foto. Restano sul tuo dispositivo.",
+    "pdf": "Gestisci i PDF senza installare programmi: unisci, dividi, comprimi, ruota, riordina o elimina pagine, firma, aggiungi filigrana o numeri, estrai testo e converti immagini e PDF. I documenti restano sul tuo dispositivo.",
+    "security": "Crea password robuste e casuali, controllane la forza e genera un hash per verificare che un testo o file non sia cambiato. Tutto avviene nel browser. Usa una password diversa per ogni account e conservala in un gestore.",
+    "text": "Conta parole e caratteri, cambia maiuscole, rimuovi righe doppie o spazi, ordina, confronta due versioni, trova e sostituisci, crea slug o testo segnaposto. Incolla il testo e ottieni subito il risultato."
+  },
+  "tr": {
+    "calculators": "Bu hesaplayıcılar kredi ve konut kredisi, birikim ve yatırım, maaş ve vergi, satış komisyonları, sağlık ve okul matematiğini kapsar. Rakamları girin, sonuç anında güncellensin. Birçoğu hesabı, tabloyu veya indirilebilir grafiği gösterir. Para ve sağlık sonuçları tahmindir; önemli kararları bir uzmanla doğrulayın.",
+    "converters": "Bir biçimi veya birimi diğerine çevirin: video ve ses dosyaları, para birimleri, ölçü birimleri, depolama boyutları, sayı sistemleri ve renkler. Dönüştürücüyü seçin, dosyayı veya değeri ekleyin. Videolar cihazınızda dönüştürülür; büyük dosyalar eski cihazlarda daha uzun sürer.",
+    "dates": "Tam yaşı hesaplayın, iki tarih arasındaki günleri sayın, tahmini doğum tarihini bulun, saat dilimlerini karşılaştırın veya zamanlayıcı ve kronometre kullanın. Takvimde tek tek saymanıza gerek kalmaz.",
+    "developer": "Kod işleri için küçük araçlar: JSON biçimlendirme ve doğrulama, HTML düzenleme, CSS ve JavaScript küçültme, Base64 ve URL kodlama, JWT okuma, CSV ile JSON dönüştürme ve UUID üretme. Metni yapıştırın, sonucu kopyalayın. İşlem tarayıcınızda yapılır.",
+    "generators": "Paylaşacağınız veya basacağınız şeyleri oluşturun: karekod ve barkod, fatura, e-posta imzası, izleme bağlantısı ve kısa bağlantı. Grup karar veremediğinde zar atabilir, rastgele sayı çekebilir veya çark çevirebilirsiniz.",
+    "images": "Görselleri web, form ve sosyal medya için hazırlayın: küçültün, piksele göre boyutlandırın, kırpın, döndürün, arka planı kaldırın, JPG, PNG, WebP, HEIC ve AVIF arasında çevirin veya fotoğraftaki metni okuyun. Görseller cihazınızda kalır.",
+    "pdf": "Program kurmadan PDF işlerinizi yapın: birleştirme, bölme, sıkıştırma, döndürme, sayfa sıralama veya silme, imzalama, filigran ve sayfa numarası, metin çıkarma ve görsel–PDF dönüştürme. Belgeleriniz cihazınızda kalır.",
+    "security": "Güçlü rastgele şifreler oluşturun, şifre gücünü ölçün ve bir metnin veya dosyanın değişmediğini doğrulamak için özet üretin. Her şey tarayıcınızda olur. Her hesapta farklı şifre kullanın ve bir şifre yöneticisinde saklayın.",
+    "text": "Kelime ve karakter sayın, büyük–küçük harf değiştirin, yinelenen satır ve boşlukları silin, sıralayın, iki metni karşılaştırın, bul–değiştir yapın, slug veya örnek metin üretin. Metni yapıştırın, sonucu hemen görün."
+  },
+  "ru": {
+    "calculators": "Калькуляторы для кредитов и ипотеки, накоплений и инвестиций, зарплаты и налогов, комиссий продавца, здоровья и школьной математики. Введите цифры — результат обновится сразу. Многие показывают расчёт, таблицу или диаграмму для скачивания. Денежные и медицинские результаты приблизительны: важные решения проверяйте со специалистом.",
+    "converters": "Переводите один формат или единицу в другие: видео и аудио, валюты, единицы измерения, объёмы памяти, системы счисления и цвета. Выберите конвертер, добавьте файл или значение и получите результат. Видео обрабатывается на вашем устройстве, поэтому на старых — дольше.",
+    "dates": "Узнайте точный возраст, посчитайте дни между датами, оцените срок родов, сравните часовые пояса или запустите таймер и секундомер. Не нужно считать по календарю, даже с високосными годами.",
+    "developer": "Небольшие инструменты для кода: форматирование и проверка JSON, HTML, сжатие CSS и JavaScript, Base64 и URL, чтение JWT, преобразование CSV и JSON, генерация UUID. Вставьте текст и скопируйте результат. Всё обрабатывается в браузере.",
+    "generators": "Создавайте то, чем делитесь или печатаете: QR- и штрихкоды, счета, подписи для писем, ссылки с метками и короткие ссылки. Можно бросить кубики, выбрать случайное число или крутить колесо выбора.",
+    "images": "Готовьте изображения для сайтов, анкет и соцсетей: сжимайте, меняйте размер, обрезайте, поворачивайте, удаляйте фон, переводите между JPG, PNG, WebP, HEIC и AVIF или распознавайте текст. Файлы остаются на устройстве.",
+    "pdf": "Обычные задачи с PDF без установки программ: объединить, разделить, сжать, повернуть, переставить или удалить страницы, подписать, добавить водяной знак и номера, извлечь текст, преобразовать картинки и PDF. Документы остаются у вас.",
+    "security": "Создавайте надёжные случайные пароли, проверяйте их стойкость и вычисляйте хеш, чтобы убедиться, что текст или файл не изменён. Всё происходит в браузере. Для каждого аккаунта используйте свой пароль и менеджер паролей.",
+    "text": "Считайте слова и символы, меняйте регистр, убирайте повторы строк и лишние пробелы, сортируйте, сравнивайте версии, ищите и заменяйте, создавайте слаги и текст-рыбу. Вставьте текст и сразу получите результат."
+  },
+  "id": {
+    "calculators": "Kalkulator ini mencakup pinjaman dan KPR, tabungan dan investasi, gaji dan pajak, biaya jualan, kesehatan, serta matematika sekolah. Masukkan angka dan hasil langsung berubah. Banyak yang menampilkan rincian, tabel, atau grafik untuk diunduh. Hasil uang dan kesehatan adalah perkiraan; periksa keputusan penting dengan ahli.",
+    "converters": "Ubah satu format atau satuan ke yang lain: berkas video dan audio, mata uang, satuan ukur, ukuran penyimpanan, sistem bilangan, dan warna. Pilih konverter, masukkan berkas atau nilai, lalu ambil hasilnya. Video diproses di perangkat Anda, jadi berkas besar lebih lama di perangkat lama.",
+    "dates": "Hitung usia tepat, jumlah hari antara dua tanggal, perkiraan tanggal lahir, bandingkan zona waktu, atau jalankan timer dan stopwatch. Tak perlu menghitung di kalender, termasuk tahun kabisat.",
+    "developer": "Alat kecil untuk pemrograman: format dan validasi JSON, rapikan HTML, perkecil CSS dan JavaScript, sandi Base64 dan URL, baca JWT, ubah CSV dan JSON, serta buat UUID. Tempel teks lalu salin hasilnya. Semua diproses di peramban.",
+    "generators": "Buat yang perlu dibagikan atau dicetak: kode QR dan barcode, faktur, tanda tangan email, tautan pelacakan, dan tautan pendek. Anda juga bisa melempar dadu, mengundi angka, atau memutar roda pilihan.",
+    "images": "Siapkan gambar untuk situs, formulir, dan media sosial: kecilkan, ubah ukuran piksel, pangkas, putar, hapus latar, ubah antara JPG, PNG, WebP, HEIC, dan AVIF, atau baca teks dari foto. Gambar tetap di perangkat Anda.",
+    "pdf": "Kerjakan urusan PDF tanpa memasang aplikasi: gabung, pisah, kompres, putar, urutkan atau hapus halaman, tanda tangan, beri tanda air dan nomor, ambil teks, serta ubah gambar ke PDF dan sebaliknya. Dokumen tetap di perangkat.",
+    "security": "Buat kata sandi acak yang kuat, cek kekuatannya, dan buat hash untuk memastikan teks atau berkas tidak berubah. Semua terjadi di peramban. Pakai sandi berbeda untuk tiap akun dan simpan di pengelola sandi.",
+    "text": "Hitung kata dan karakter, ubah huruf besar-kecil, hapus baris ganda atau spasi berlebih, urutkan, bandingkan dua versi, cari dan ganti, buat slug atau teks contoh. Tempel teks dan lihat hasilnya seketika."
+  },
+  "hi": {
+    "calculators": "ये कैलकुलेटर लोन और होम लोन, बचत और निवेश, वेतन और टैक्स, बिक्री शुल्क, सेहत और स्कूल गणित के लिए हैं। अपने आँकड़े भरें, नतीजा तुरंत बदलता है। कई टूल हिसाब, तालिका या डाउनलोड होने वाला चार्ट दिखाते हैं। पैसे और सेहत के नतीजे अनुमान हैं; बड़े फ़ैसले किसी विशेषज्ञ से जाँचें।",
+    "converters": "एक फ़ॉर्मेट या इकाई को दूसरी में बदलें: वीडियो और ऑडियो फ़ाइलें, मुद्राएँ, माप की इकाइयाँ, स्टोरेज साइज़, संख्या पद्धतियाँ और रंग। कन्वर्टर चुनें, फ़ाइल या मान डालें और नतीजा लें। वीडियो आपके डिवाइस पर ही बदलते हैं, इसलिए पुराने डिवाइस पर बड़ी फ़ाइल में समय लगता है।",
+    "dates": "सही उम्र निकालें, दो तारीख़ों के बीच के दिन गिनें, प्रसव की अनुमानित तारीख़ जानें, समय क्षेत्र मिलाएँ या टाइमर और स्टॉपवॉच चलाएँ। कैलेंडर पर गिनने की ज़रूरत नहीं।",
+    "developer": "कोडिंग के छोटे टूल: JSON फ़ॉर्मेट और जाँच, HTML साफ़ करना, CSS और JavaScript छोटा करना, Base64 और URL एन्कोडिंग, JWT पढ़ना, CSV और JSON बदलना और UUID बनाना। टेक्स्ट चिपकाएँ और नतीजा कॉपी करें। सब ब्राउज़र में होता है।",
+    "generators": "साझा करने या छापने की चीज़ें बनाएँ: QR कोड और बारकोड, इनवॉइस, ईमेल सिग्नेचर, ट्रैकिंग लिंक और छोटे लिंक। पासा फेंकें, रैंडम संख्या निकालें या चुनाव के लिए पहिया घुमाएँ।",
+    "images": "वेबसाइट, फ़ॉर्म और सोशल मीडिया के लिए तस्वीरें तैयार करें: साइज़ घटाएँ, पिक्सेल बदलें, काटें, घुमाएँ, बैकग्राउंड हटाएँ, JPG, PNG, WebP, HEIC और AVIF में बदलें या फ़ोटो का टेक्स्ट पढ़ें। तस्वीरें आपके डिवाइस पर रहती हैं।",
+    "pdf": "बिना सॉफ़्टवेयर के PDF के काम करें: जोड़ना, बाँटना, छोटा करना, घुमाना, पन्ने क्रम में लगाना या हटाना, साइन, वॉटरमार्क और पेज नंबर, टेक्स्ट निकालना और तस्वीर से PDF बनाना। दस्तावेज़ आपके डिवाइस पर रहते हैं।",
+    "security": "मज़बूत रैंडम पासवर्ड बनाएँ, पासवर्ड की मज़बूती जाँचें और हैश बनाकर पक्का करें कि टेक्स्ट या फ़ाइल बदली नहीं है। सब ब्राउज़र में होता है। हर खाते का अलग पासवर्ड रखें और पासवर्ड मैनेजर इस्तेमाल करें।",
+    "text": "शब्द और अक्षर गिनें, केस बदलें, दोहराई पंक्तियाँ या अतिरिक्त स्पेस हटाएँ, क्रम लगाएँ, दो संस्करण मिलाएँ, खोजें और बदलें, स्लग या नमूना टेक्स्ट बनाएँ। टेक्स्ट चिपकाएँ और तुरंत नतीजा देखें।"
+  },
+  "ar": {
+    "calculators": "تغطي هذه الحاسبات القروض والتمويل العقاري، والادخار والاستثمار، والراتب والضرائب، ورسوم البيع، والصحة، ورياضيات المدرسة. أدخل أرقامك لتتحدث النتيجة فورًا. يعرض كثير منها طريقة الحساب أو جدولًا أو رسمًا يمكن تنزيله. نتائج المال والصحة تقديرية، فراجع القرارات المهمة مع مختص.",
+    "converters": "حوّل صيغة أو وحدة إلى أخرى: ملفات الفيديو والصوت، والعملات، ووحدات القياس، وأحجام التخزين، وأنظمة الأعداد، والألوان. اختر المحوّل وأضف الملف أو القيمة وخذ النتيجة. يُحوَّل الفيديو على جهازك، لذا تستغرق الملفات الكبيرة وقتًا أطول على الأجهزة القديمة.",
+    "dates": "احسب العمر بدقة، وعدّ الأيام بين تاريخين، وقدّر موعد الولادة، وقارن المناطق الزمنية، أو شغّل مؤقتًا وساعة إيقاف دون الحاجة إلى العد على التقويم.",
+    "developer": "أدوات صغيرة للبرمجة: تنسيق JSON والتحقق منه، وترتيب HTML، وتصغير CSS وJavaScript، وترميز Base64 والروابط، وقراءة JWT، والتحويل بين CSV وJSON، وإنشاء UUID. الصق النص وانسخ النتيجة، والمعالجة تتم في متصفحك.",
+    "generators": "أنشئ ما تحتاج إلى مشاركته أو طباعته: رموز QR والباركود، والفواتير، وتوقيعات البريد، وروابط التتبع والروابط القصيرة. ويمكنك رمي النرد أو سحب رقم عشوائي أو تدوير عجلة الاختيار.",
+    "images": "جهّز الصور للمواقع والنماذج ووسائل التواصل: صغّر حجمها، وغيّر أبعادها، وقصّها ودوّرها، وأزل الخلفية، وحوّل بين JPG وPNG وWebP وHEIC وAVIF، أو اقرأ النص من صورة. تبقى الصور على جهازك.",
+    "pdf": "أنجز مهام PDF دون تثبيت برامج: الدمج والتقسيم والضغط والتدوير وإعادة ترتيب الصفحات أو حذفها والتوقيع والعلامة المائية وترقيم الصفحات واستخراج النص وتحويل الصور إلى PDF والعكس. تبقى مستنداتك على جهازك.",
+    "security": "أنشئ كلمات مرور قوية وعشوائية، وافحص قوتها، وولّد قيمة تجزئة للتأكد من أن النص أو الملف لم يتغير. كل ذلك في متصفحك. استخدم كلمة مرور مختلفة لكل حساب واحفظها في مدير كلمات المرور.",
+    "text": "عدّ الكلمات والأحرف، وغيّر حالة الأحرف، واحذف الأسطر المكررة والمسافات الزائدة، ورتّب، وقارن نسختين، وابحث واستبدل، وأنشئ عناوين روابط أو نصًا تجريبيًا. الصق نصك لترى النتيجة فورًا."
+  },
+  "ur": {
+    "calculators": "یہ کیلکولیٹر قرض اور ہوم لون، بچت اور سرمایہ کاری، تنخواہ اور ٹیکس، فروخت کی فیس، صحت اور اسکول کی ریاضی کے لیے ہیں۔ اپنے اعداد لکھیں، نتیجہ فوراً بدلتا ہے۔ کئی ٹول حساب، جدول یا ڈاؤن لوڈ ہونے والا چارٹ دکھاتے ہیں۔ رقم اور صحت کے نتائج اندازے ہیں؛ اہم فیصلے کسی ماہر سے جانچیں۔",
+    "converters": "ایک فارمیٹ یا اکائی کو دوسری میں بدلیں: ویڈیو اور آڈیو فائلیں، کرنسیاں، پیمائش کی اکائیاں، اسٹوریج سائز، اعداد کے نظام اور رنگ۔ کنورٹر چنیں، فائل یا قدر ڈالیں اور نتیجہ لیں۔ ویڈیو آپ کے آلے پر ہی بدلتی ہے، اس لیے پرانے آلے پر بڑی فائل میں وقت لگتا ہے۔",
+    "dates": "درست عمر معلوم کریں، دو تاریخوں کے درمیان دن گنیں، زچگی کی متوقع تاریخ جانیں، ٹائم زون ملائیں یا ٹائمر اور اسٹاپ واچ چلائیں۔ کیلنڈر پر گننے کی ضرورت نہیں۔",
+    "developer": "کوڈنگ کے چھوٹے ٹول: JSON فارمیٹ اور جانچ، HTML کی ترتیب، CSS اور JavaScript کو چھوٹا کرنا، Base64 اور URL انکوڈنگ، JWT پڑھنا، CSV اور JSON بدلنا اور UUID بنانا۔ متن چسپاں کریں اور نتیجہ کاپی کریں۔ سب براؤزر میں ہوتا ہے۔",
+    "generators": "شیئر یا پرنٹ کرنے کی چیزیں بنائیں: QR کوڈ اور بارکوڈ، انوائس، ای میل دستخط، ٹریکنگ لنک اور مختصر لنک۔ پانسہ پھینکیں، بے ترتیب عدد نکالیں یا انتخاب کا پہیہ گھمائیں۔",
+    "images": "ویب سائٹ، فارم اور سوشل میڈیا کے لیے تصاویر تیار کریں: سائز گھٹائیں، پکسل بدلیں، کاٹیں، گھمائیں، پس منظر ہٹائیں، JPG، PNG، WebP، HEIC اور AVIF میں بدلیں یا تصویر کا متن پڑھیں۔ تصاویر آپ کے آلے پر رہتی ہیں۔",
+    "pdf": "بغیر سافٹ ویئر کے PDF کے کام کریں: جوڑنا، تقسیم، چھوٹا کرنا، گھمانا، صفحات کی ترتیب یا حذف، دستخط، واٹر مارک اور صفحہ نمبر، متن نکالنا اور تصویر سے PDF بنانا۔ دستاویزات آپ کے آلے پر رہتی ہیں۔",
+    "security": "مضبوط بے ترتیب پاس ورڈ بنائیں، پاس ورڈ کی مضبوطی جانچیں اور ہیش بنا کر تصدیق کریں کہ متن یا فائل بدلی نہیں۔ سب براؤزر میں ہوتا ہے۔ ہر اکاؤنٹ کا الگ پاس ورڈ رکھیں اور پاس ورڈ مینیجر استعمال کریں۔",
+    "text": "الفاظ اور حروف گنیں، حروف کا کیس بدلیں، دہرائی گئی سطریں یا اضافی اسپیس ہٹائیں، ترتیب دیں، دو نسخوں کا موازنہ کریں، تلاش کر کے بدلیں، سلگ یا نمونہ متن بنائیں۔ متن چسپاں کریں اور فوراً نتیجہ دیکھیں۔"
+  },
+  "ja": {
+    "calculators": "住宅ローンやローン、貯蓄と投資、給与と税金、販売手数料、健康、学校の計算をまとめています。数値を入力すると結果がすぐ更新されます。計算の内訳や表、ダウンロードできるグラフを表示するものもあります。お金や健康の結果は目安です。大切な判断は専門家に確認してください。",
+    "converters": "動画・音声ファイル、通貨、単位、記憶容量、記数法、色など、ある形式や単位を別のものに変換します。コンバーターを選び、ファイルや値を入れるだけです。動画はお使いの端末で変換するため、古い端末では大きなファイルに時間がかかります。",
+    "dates": "正確な年齢、2つの日付の間の日数、出産予定日、時差の確認、タイマーやストップウォッチが使えます。月の長さの違いやうるう年を気にせず計算できます。",
+    "developer": "開発でよく使う小さなツール集です。JSONの整形と検証、HTMLの整理、CSSとJavaScriptの圧縮、Base64とURLのエンコード、JWTの確認、CSVとJSONの変換、UUIDの生成ができます。処理はブラウザ内で行います。",
+    "generators": "共有や印刷に使うものを作れます。QRコードとバーコード、請求書、メール署名、計測用リンク、短縮リンクなど。サイコロや乱数、ルーレットで決めごともできます。",
+    "images": "ウェブや申請書、SNS向けの画像づくりに。容量の圧縮、サイズ変更、切り抜き、回転、背景の削除、JPG・PNG・WebP・HEIC・AVIFの変換、写真の文字読み取りができます。画像は端末内で処理されます。",
+    "pdf": "ソフトを入れずにPDFの作業ができます。結合、分割、圧縮、回転、ページの並べ替えや削除、署名、透かし、ページ番号、文字の抽出、画像との相互変換に対応。書類は端末から出ません。",
+    "security": "強力なランダムパスワードの作成、強度の確認、テキストやファイルが変わっていないかを確かめるハッシュ生成ができます。すべてブラウザ内で処理します。アカウントごとに別のパスワードを使いましょう。",
+    "text": "文字数と単語数のカウント、大文字小文字の変換、重複行や余分な空白の削除、並べ替え、2つの文章の比較、検索と置換、スラッグやダミー文の作成ができます。貼り付けるとすぐ結果が出ます。"
+  },
+  "ko": {
+    "calculators": "대출과 주택담보대출, 저축과 투자, 급여와 세금, 판매 수수료, 건강, 학교 수학 계산기를 모았습니다. 숫자를 입력하면 결과가 바로 바뀝니다. 계산 과정, 표, 내려받을 수 있는 그래프를 보여 주는 것도 많습니다. 돈과 건강 결과는 추정치이니 중요한 결정은 전문가와 확인하세요.",
+    "converters": "동영상과 오디오 파일, 통화, 측정 단위, 저장 용량, 진법, 색상 등 한 형식이나 단위를 다른 것으로 바꿉니다. 변환기를 고르고 파일이나 값을 넣으면 됩니다. 동영상은 내 기기에서 변환하므로 오래된 기기에서는 큰 파일이 더 오래 걸립니다.",
+    "dates": "정확한 나이, 두 날짜 사이의 일수, 출산 예정일, 시간대 비교, 타이머와 스톱워치를 사용할 수 있습니다. 달력에서 하나씩 세지 않아도 윤년까지 계산됩니다.",
+    "developer": "코딩에 자주 쓰는 작은 도구입니다. JSON 정리와 검사, HTML 정리, CSS·JavaScript 압축, Base64·URL 인코딩, JWT 확인, CSV와 JSON 변환, UUID 생성이 가능합니다. 모두 브라우저에서 처리됩니다.",
+    "generators": "공유하거나 인쇄할 것을 만드세요. QR 코드와 바코드, 청구서, 이메일 서명, 추적 링크, 짧은 링크를 지원합니다. 주사위, 난수, 돌림판으로 결정할 수도 있습니다.",
+    "images": "웹사이트, 서류, SNS용 이미지를 준비하세요. 용량 줄이기, 크기 조정, 자르기, 회전, 배경 제거, JPG·PNG·WebP·HEIC·AVIF 변환, 사진 속 글자 읽기가 가능합니다. 이미지는 내 기기에서 처리됩니다.",
+    "pdf": "프로그램 설치 없이 PDF 작업을 합니다. 합치기, 나누기, 압축, 회전, 페이지 정렬과 삭제, 서명, 워터마크, 쪽 번호, 텍스트 추출, 이미지와 PDF 변환을 지원합니다. 문서는 내 기기에 남습니다.",
+    "security": "강력한 무작위 비밀번호를 만들고 강도를 확인하며, 해시로 텍스트나 파일이 바뀌지 않았는지 확인합니다. 모두 브라우저에서 이뤄집니다. 계정마다 다른 비밀번호를 쓰고 비밀번호 관리자에 보관하세요.",
+    "text": "단어와 글자 수 세기, 대소문자 변환, 중복 줄과 여분의 공백 제거, 정렬, 두 글 비교, 찾아 바꾸기, 슬러그나 예시 텍스트 만들기가 가능합니다. 붙여 넣으면 바로 결과가 나옵니다."
+  },
+  "zh": {
+    "calculators": "这里汇集了贷款与房贷、储蓄与投资、工资与税费、卖家费用、健康和学校数学等计算器。输入数字，结果即时更新。许多工具还会显示计算过程、表格或可下载的图表。涉及金钱和健康的结果仅为估算，重要决定请咨询专业人士。",
+    "converters": "把一种格式或单位换成另一种：视频与音频文件、货币、计量单位、存储容量、进制和颜色。选择转换器，添加文件或数值即可得到结果。视频在您的设备上转换，旧设备处理大文件会更慢。",
+    "dates": "计算准确年龄、两个日期之间的天数、预产期、对比时区，或使用计时器和秒表。无需翻日历逐天数，闰年也能正确计算。",
+    "developer": "日常开发的小工具：格式化与校验 JSON、整理 HTML、压缩 CSS 和 JavaScript、Base64 与网址编码、解读 JWT、CSV 与 JSON 互转、生成 UUID。粘贴文本并复制结果，全部在浏览器中处理。",
+    "generators": "制作需要分享或打印的内容：二维码和条形码、发票、邮件签名、跟踪链接和短链接。大家拿不定主意时，还可以掷骰子、抽随机数或转动转盘。",
+    "images": "为网站、表单和社交平台准备图片：压缩体积、按像素调整尺寸、裁剪、旋转、去除背景、在 JPG、PNG、WebP、HEIC、AVIF 之间转换，或识别照片中的文字。图片在您的设备上处理。",
+    "pdf": "无需安装软件即可处理 PDF：合并、拆分、压缩、旋转、调整或删除页面、签名、加水印和页码、提取文字，以及图片与 PDF 互转。文件不会离开您的设备。",
+    "security": "生成高强度随机密码、检测密码强度，并通过哈希值确认文本或文件未被改动。一切在浏览器中完成。每个账户请使用不同的密码，并用密码管理器保存。",
+    "text": "统计字数和字符、转换大小写、删除重复行或多余空格、排序、对比两个版本、查找替换、生成网址别名或占位文本。粘贴文字即可立即看到结果。"
+  }
+}

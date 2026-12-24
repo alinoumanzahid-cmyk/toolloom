@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: 'Open source software we use',
   description: `The open-source software behind ${SITE_NAME}, with licences and links to the source code.`,
   alternates: { canonical: '/open-source' },
+  openGraph: { images: ['/opengraph-image'] },
 };
 
 const LIST: { name: string; use: string; licence: string; href: string }[] = [

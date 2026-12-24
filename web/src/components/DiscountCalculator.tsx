@@ -49,7 +49,7 @@ export function DiscountCalculator() {
         {error ? (
           <p className="error" role="status">{error}</p>
         ) : r ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('result.salePrice')}</dt><dd data-testid="disc-after">{formatMoney(r.afterDiscount)}</dd></div>
             <div><dt>{s('result.save')}</dt><dd data-testid="disc-saved">{s('result.saveValue', { amount: formatMoney(r.saved), percent: pct(r.effectivePercent) })}</dd></div>
             {(t??0) > 0 && <div><dt>{s('result.tax')}</dt><dd data-testid="disc-tax">{formatMoney(r.tax)}</dd></div>}

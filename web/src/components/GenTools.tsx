@@ -305,7 +305,7 @@ export function InvoiceGenerator() {
       </div>
       <label className="field"><span>{s('notes')}</span><textarea rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} placeholder={s('notesPlaceholder')} /></label>
       {t && (
-        <dl className="result-list" role="status" aria-live="polite">
+        <dl className="result-list" aria-live="polite" aria-atomic="true">
           <div><dt>{s('subtotal')}</dt><dd data-testid="inv-subtotal">{formatMoney(t.subtotal)}</dd></div>
           {dp > 0 && <div><dt>{s('discount')}</dt><dd data-testid="inv-discount">-{formatMoney(t.discount)}</dd></div>}
           {tp > 0 && <div><dt>{taxLabel || s('tax')}</dt><dd data-testid="inv-tax">{formatMoney(t.tax)}</dd></div>}

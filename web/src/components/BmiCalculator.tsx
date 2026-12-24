@@ -58,7 +58,7 @@ function Bmi({ region }: { region: Region }) {
       <Card title={s('card.bmi')}>
         {r ? (
           <>
-            <dl className="result-list" role="status" aria-live="polite">
+            <dl className="result-list" aria-live="polite" aria-atomic="true">
               <div><dt>{s('result.bmi')}</dt><dd data-testid="bmi-value"><strong>{r.bmi}</strong></dd></div>
               <div><dt>{s('result.category')}</dt><dd data-testid="bmi-category">{categoryLabels[r.category] ?? r.category}</dd></div>
               <div><dt>{s('result.range')}</dt><dd data-testid="bmi-range">{range}</dd></div>

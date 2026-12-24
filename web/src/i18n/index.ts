@@ -1,3 +1,4 @@
+import suffixes from './description-suffix.json';
 import ar from './ui/ar.json';
 import de from './ui/de.json';
 import en from './ui/en.json';
@@ -53,6 +54,12 @@ const DEFAULT_PRIVACY = '🔒 Your files stay on your device. Nothing is uploade
 
 type Localizable = { slug: string; name: string; title: string; description: string; summary: string; privacy?: string };
 
+/** Search results show the description; a very short one gets a second, translated sentence. */
+function describe(summary: string, locale: Locale) {
+  const suffix = (suffixes as Partial<Record<Locale, string>>)[locale];
+  return suffix && summary.length < 70 ? `${summary} ${suffix}` : summary;
+}
+
 /** The tool with its name, title, summary, description and privacy line in the visitor's language. */
 export function localizeTool<T extends Localizable>(tool: T, locale: Locale): T {
   if (locale === DEFAULT_LOCALE) return tool;
@@ -60,7 +67,7 @@ export function localizeTool<T extends Localizable>(tool: T, locale: Locale): T 
   const x = file?.tools[tool.slug];
   if (!x) return tool;
   const idx = source.privacy.indexOf(tool.privacy ?? DEFAULT_PRIVACY);
-  return { ...tool, name: x.name, title: x.title, summary: x.summary, description: x.summary, privacy: idx >= 0 && file.privacy[idx] ? file.privacy[idx] : tool.privacy };
+  return { ...tool, name: x.name, title: x.title, summary: x.summary, description: describe(x.summary, locale), privacy: idx >= 0 && file.privacy[idx] ? file.privacy[idx] : tool.privacy };
 }
 
 /** Every language a tool page is available in. */

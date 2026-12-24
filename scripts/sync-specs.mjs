@@ -4,6 +4,7 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { updateLastmod } from './lastmod.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dir = join(root, 'tools-spec', 'tools');
@@ -20,5 +21,6 @@ if (process.argv.includes('--check')) {
 } else {
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, text);
+  updateLastmod(root, tools);
   console.log(`Wrote ${tools.length} tool(s) to web/src/generated/tools.json`);
 }

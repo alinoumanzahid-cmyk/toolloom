@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   title: 'Contact Us',
   description: `Contact ${SITE_NAME} with questions, bug reports, feedback or tool requests.`,
   alternates: { canonical: '/contact' },
+  openGraph: { images: ['/opengraph-image'] },
 };
 
 export default async function Contact({ params }: LocaleParams) {

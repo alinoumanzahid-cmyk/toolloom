@@ -87,7 +87,7 @@ function FuelCost({ region }: { region: Region }) {
       </Card>
       <Card title={s('tripCost')}>
         {r ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('fuelNeeded')}</dt><dd data-testid="fuel-litres">{s('litres', { n: r.litres.toLocaleString('en-US') })}</dd></div>
             <div><dt>{s('totalCost')}</dt><dd data-testid="fuel-cost"><strong>{formatMoney(r.cost)}</strong></dd></div>
             <div><dt>{s('everyday.perTraveller')}</dt><dd>{formatMoney(r.cost/(people??1))}</dd></div>

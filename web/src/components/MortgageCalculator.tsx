@@ -73,7 +73,7 @@ function Mortgage({ region }: { region: Region }) {
       <Card title={s('monthly')}>
         {error ? <p className="error" role="status">{errorText}</p> : r && (
           <>
-            <dl className="result-list" role="status" aria-live="polite">
+            <dl className="result-list" aria-live="polite" aria-atomic="true">
               <div><dt>{s('totalMonthly')}</dt><dd data-testid="mort-total"><strong>{formatMoney(r.totalMonthly+(extraAmount??0)+(mortgageInsurance??0))}</strong></dd></div>
               <div><dt>{s('principalInterest')}</dt><dd data-testid="mort-pi">{formatMoney(r.principalAndInterest)}</dd></div>
               {r.tax > 0 && <div><dt>{s('propertyTax')}</dt><dd>{formatMoney(r.tax)}</dd></div>}

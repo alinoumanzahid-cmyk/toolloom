@@ -69,7 +69,7 @@ function Salary({ region }: { region: Region }) {
         </Card>
         <Card title={s('everyPeriodTitle')}>
           {r ? (
-            <dl className="result-list" role="status" aria-live="polite">
+            <dl className="result-list" aria-live="polite" aria-atomic="true">
               <div><dt>{s('hourly')}</dt><dd data-testid="sal-hourly">{formatMoney(r.hourly)}</dd></div>
               <div><dt>{s('daily')}</dt><dd data-testid="sal-daily">{formatMoney(r.daily)}</dd></div>
               <div><dt>{s('weekly')}</dt><dd data-testid="sal-weekly">{formatMoney(r.weekly)}</dd></div>
@@ -94,7 +94,7 @@ function Salary({ region }: { region: Region }) {
         </Card>
         <Card title={s('takeHomeTitle')}>
           {th ? (
-            <dl className="result-list" role="status" aria-live="polite">
+            <dl className="result-list" aria-live="polite" aria-atomic="true">
               <div><dt>{s('tax')}</dt><dd data-testid="take-tax">{formatMoney(th.tax)}</dd></div>
               <div><dt>{s('otherDeductions')}</dt><dd data-testid="take-deductions">{formatMoney(th.deductions)}</dd></div>
               <div><dt>{s('takeHomeYear')}</dt><dd data-testid="take-net"><strong>{formatMoney(th.net)}</strong></dd></div>

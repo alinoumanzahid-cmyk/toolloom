@@ -4,6 +4,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ToolCards } from '@/components/ToolCards';
 import { asLocale, getUi, t } from '@/i18n';
 import { localeHref } from '@/i18n/config';
+import about from '@/i18n/category-about.json';
 import { alternates } from '@/i18n/seo';
 import { categoryIntro, navGroups } from '@/lib/nav';
 import { categorySections } from '@/lib/category-sections';
@@ -56,6 +57,7 @@ export default async function CategoryPage({ params }: Props) {
           <ToolCards tools={section.tools} locale={locale} />
         </section>
       ))}
+      <p className="category-about">{(about[locale] as Record<string, string>)[g.category]}</p>
     </div>
   );
 }

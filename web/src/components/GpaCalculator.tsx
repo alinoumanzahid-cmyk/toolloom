@@ -58,7 +58,7 @@ export function GpaCalculator() {
             <Field label={s('gpa.creditsSoFar')} value={curCredits} onChange={setCurCredits} />
           </div>
         </details>
-        <dl className="result-list" role="status" aria-live="polite">
+        <dl className="result-list" aria-live="polite" aria-atomic="true">
           <div><dt>{s('gpa.resultSem')}</dt><dd data-testid="gpa-sem"><strong>{sem ? sem.gpa.toFixed(2) : '—'}</strong></dd></div>
           <div><dt>{s('gpa.resultCredits')}</dt><dd>{sem ? sem.credits : 0}</dd></div>
           {overall !== null && <div><dt>{s('gpa.resultOverall')}</dt><dd data-testid="gpa-overall"><strong>{overall.toFixed(2)}</strong></dd></div>}

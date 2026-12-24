@@ -61,7 +61,7 @@ export function HashGenerator() {
       )}
       {error && <p className="error" role="alert">{error.k === 'read' ? s('error.read') : s('error.tooBig', { name: error.name })}</p>}
       {hashes && (
-        <dl className="result-list" role="status" aria-live="polite">
+        <dl className="result-list" aria-live="polite" aria-atomic="true">
           {ALGORITHMS.map((a) => (
             <div key={a}>
               <dt>{a}</dt>

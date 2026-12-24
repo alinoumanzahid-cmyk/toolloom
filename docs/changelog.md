@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-25: SEO fixes: sitemap "last changed" dates, category introductions in 15 languages, home page preview image and site data, longer translated descriptions, and calculator results read as a list by screen readers.
 - 2026-12-24: Five pay calculators: hourly to salary, salary to hourly, overtime, time and a half, and pay raise, in 15 languages.
 - 2026-12-24: Compound interest calculator: withdrawals, yearly deposit increase, inflation, rate comparison, time to double, return on money put in, stacked yearly chart and a by-year or by-month table, in 15 languages.
 - 2026-12-24: Scrolling no longer changes the value in a number box (the box stays selected and the page scrolls), and clicking empty space beside a field no longer selects it. Applies to every tool.

@@ -44,7 +44,7 @@ export function ProfitCalculator() {
         {err1 ? (
           <p className="error" role="status">{err1}</p>
         ) : r1 ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('profit')}</dt><dd data-testid="pf-profit">{formatMoney(r1.profit)}</dd></div>
             <div><dt>{s('merchant.expectedProfit')}</dt><dd>{formatMoney(r1.profit*(qty??1))}</dd></div>
             <div><dt>{s('profitMargin')}</dt><dd data-testid="pf-margin">{r1.margin === null ? s('notDefined') : `${pct(r1.margin)}%`}</dd></div>
@@ -69,7 +69,7 @@ export function ProfitCalculator() {
         {err2 ? (
           <p className="error" role="status">{err2}</p>
         ) : r2 ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('sellingPrice')}</dt><dd data-testid="pt-price"><strong>{formatMoney(r2.price)}</strong></dd></div>
             <div><dt>{s('profit')}</dt><dd data-testid="pt-profit">{formatMoney(r2.profit)}</dd></div>
           </dl>

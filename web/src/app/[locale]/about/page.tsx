@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: 'About Us',
   description: `Learn what ${SITE_NAME} is, why our tools run privately in your browser, and how we keep them free.`,
   alternates: { canonical: '/about' },
+  openGraph: { images: ['/opengraph-image'] },
 };
 
 export default async function About({ params }: LocaleParams) {

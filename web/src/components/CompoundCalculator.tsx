@@ -109,7 +109,7 @@ export function CompoundCalculator() {
         <Card title={s('card.balance')}>
           {res ? (
             <>
-              <dl className="result-list" role="status" aria-live="polite">
+              <dl className="result-list" aria-live="polite" aria-atomic="true">
                 <div><dt>{s('result.final')}</dt><dd data-testid="ci-final"><strong>{money(res.balance)}</strong></dd></div>
                 <div><dt>{s('result.contributed')}</dt><dd data-testid="ci-contributed">{money(res.contributed)}</dd></div>
                 {res.paidOut > 0 && <div><dt>{s('totalWithdrawn')}</dt><dd data-testid="ci-withdrawn">{money(res.paidOut)}</dd></div>}

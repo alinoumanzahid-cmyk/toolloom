@@ -48,7 +48,7 @@ export function RoiCalculator() {
       </Card>
       <Card title={s('return.title')}>
         {r ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('result.profit')}</dt><dd data-testid="roi-profit">{money(r.profit)}</dd></div>
             <div><dt>{s('result.roi')}</dt><dd data-testid="roi-roi"><strong>{pct(r.roi)}%</strong></dd></div>
             <div><dt>{s('roi.cost')}</dt><dd>{money(cost!)}</dd></div>

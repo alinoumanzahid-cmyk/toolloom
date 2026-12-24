@@ -55,7 +55,7 @@ export function TimestampConverter() {
           <input type="text" inputMode="numeric" value={input} onChange={(e) => setInput(e.target.value)} spellCheck={false} />
         </label>
         {input.trim() === '' ? <p className="muted">{s('toDate.empty')}</p> : !parsed ? <p className="error" role="status">{s('toDate.invalid')}</p> : (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('readAs')}</dt><dd data-testid="ts-unit">{s(parsed.unit === 'seconds' ? 'unit.seconds' : 'unit.milliseconds')}</dd></div>
             <div><dt>{s('utcIso')}</dt><dd data-testid="ts-iso">{isoUtc(parsed.date)}</dd></div>
             <div><dt>{s('utc')}</dt><dd>{utcString(parsed.date)}</dd></div>
@@ -75,7 +75,7 @@ export function TimestampConverter() {
         </fieldset>
         <div className="actions"><button type="button" className="btn" onClick={() => setWhen(toLocalInput(new Date()))}>{s('toTs.now')}</button></div>
         {back ? (
-          <dl className="result-list" role="status" aria-live="polite">
+          <dl className="result-list" aria-live="polite" aria-atomic="true">
             <div><dt>{s('seconds')}</dt><dd data-testid="ts-back-s"><strong>{Math.floor(back.getTime() / 1000)}</strong></dd></div>
             <div><dt>{s('milliseconds')}</dt><dd data-testid="ts-back-ms">{back.getTime()}</dd></div>
           </dl>
