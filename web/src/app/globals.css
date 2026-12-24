@@ -446,3 +446,8 @@ progress { width: 100%; height: 10px; }
 .info-table table { width: 100%; border-collapse: collapse; }
 .info-table th, .info-table td { text-align: start; vertical-align: top; padding: 0.55rem 0.75rem; border-top: 1px solid rgba(255,255,255,0.08); }
 .info-table thead th { border-top: 0; }
+
+/* Only a field's title and box react to clicks, not the empty space around them. */
+.field, .region-bar label { pointer-events: none; }
+.field > *, .region-bar label > * { pointer-events: auto; }
+.field > span:first-child { align-self: flex-start; }

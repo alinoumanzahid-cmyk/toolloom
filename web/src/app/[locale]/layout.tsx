@@ -5,6 +5,7 @@ import { AdSenseScript } from '@/components/AdSense';
 import { Analytics } from '@/components/Analytics';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
+import { NumberScrollGuard } from '@/components/NumberScrollGuard';
 import { asLocale, getUi, t } from '@/i18n';
 import { I18nProvider } from '@/i18n/I18n';
 import { LOCALE_CODES, OG_LOCALES, isLocale, isRtl } from '@/i18n/config';
@@ -42,6 +43,7 @@ export default async function RootLayout({ children, params }: { children: React
           <Footer locale={locale} />
           <AdSenseScript />
           <Analytics />
+          <NumberScrollGuard />
         </I18nProvider>
       </body>
     </html>
