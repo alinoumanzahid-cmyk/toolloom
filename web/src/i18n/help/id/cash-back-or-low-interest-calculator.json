@@ -37,7 +37,7 @@
     {
       "heading": "Contoh perhitungan",
       "paragraphs": [
-        "Harga mobil atau barang: 30,000; Uang muka: 3,000; Cashback yang ditawarkan: 2,000; Biaya opsi cashback: 0; Biaya opsi bunga rendah: 0; Bunga normal (%): 7%; Bunga rendah (%): 1.9%; Tenor (bulan): 60; P = 25,000 / 27,000."
+        "Mobil 30,000 dengan uang muka 3,000 selama 60 bulan tanpa biaya lain. Dengan cashback 2,000 pada 7%, Anda meminjam 25,000 dan membayar 495.03 per bulan. Dengan bunga 1.9%, meminjam 27,000 dan membayar 472.07 per bulan. Bunga rendah lebih murah 1,377.60 secara total."
       ]
     }
   ]

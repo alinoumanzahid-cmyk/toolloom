@@ -25,6 +25,6 @@
     "row.breakEven": "Prezzo di pareggio",
     "merchant.totalCost": "Costi totali",
     "forex.currency": "Valuta",
-    "loan.currencyDefault": "Altro"
+    "loan.currencyDefault": "Predefinita"
   }
 }

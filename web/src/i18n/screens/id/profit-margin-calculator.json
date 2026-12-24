@@ -21,6 +21,6 @@
     "merchant.quantityError": "Masukkan bilangan bulat dari 1 hingga 1.000.000.",
     "merchant.expectedProfit": "Laba pada volume ini",
     "forex.currency": "Mata uang",
-    "loan.currencyDefault": "Lainnya"
+    "loan.currencyDefault": "Bawaan"
   }
 }

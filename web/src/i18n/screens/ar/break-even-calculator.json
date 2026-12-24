@@ -23,6 +23,6 @@
     "merchant.expectedUnits": "الوحدات المتوقع بيعها",
     "merchant.expectedProfit": "الربح عند هذا الحجم",
     "forex.currency": "العملة",
-    "loan.currencyDefault": "أخرى"
+    "loan.currencyDefault": "الافتراضية"
   }
 }

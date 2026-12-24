@@ -29,7 +29,7 @@
     "col.balance": "Solde restant",
     "schedule.showAll": "Afficher toutes les mensualités ({n})",
     "forex.currency": "Devise",
-    "loan.currencyDefault": "Autre",
+    "loan.currencyDefault": "Par défaut",
     "extra": "Versement supplémentaire par mois",
     "saved": "Intérêts économisés",
     "loan.actualPayment": "Mensualité avec supplément",

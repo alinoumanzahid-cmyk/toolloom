@@ -30,6 +30,6 @@
     "row.margin": "利润率",
     "merchant.totalCost": "总成本",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

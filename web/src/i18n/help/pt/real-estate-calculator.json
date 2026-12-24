@@ -37,7 +37,7 @@
     {
       "heading": "Exemplo numérico",
       "paragraphs": [
-        "Aluguel mensal recebido: 1,500; Tempo vago (%): 10%; Despesas mensais, sem o empréstimo: 400; Parcela mensal do empréstimo: 800; Renda operacional líquida anual = (1,350 − 400) × 12 = 11,400; Fluxo mensal = 150; Aluguel mensal de equilíbrio ≈ 1,333.33."
+        "Suponha aluguel de 1,500 por mês, imóvel vazio 10% do tempo, despesas mensais de 400 e, pelo preço, entrada, taxa e prazo, uma parcela de 800. A receita operacional líquida anual é (1,350 − 400) × 12 = 11,400. O fluxo de caixa mensal é 1,350 − 400 − 800 = 150 e o aluguel mensal de equilíbrio é cerca de 1,333.33."
       ]
     }
   ]

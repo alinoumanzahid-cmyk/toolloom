@@ -6,7 +6,7 @@
     "error.number": "{label}: bir sayı girin.",
     "error.negative": "{label} negatif olamaz.",
     "error.max": "{label} en fazla {max} olabilir.",
-    "note": "Varsayılanlar, eBay’in Aralık 2026’da yayımladığı ve çoğu kategori için geçerli standart ABD oranıdır. Oranlar kategoriye ve Store aboneliğine göre değişir, bu yüzden eBay’in ücret sayfasına bakın ve alanları düzenleyin. Reklam ücreti ürün fiyatı üzerinden hesaplanır.",
+    "note": "Varsayılanlar, eBay’in Aralık 2026’da yayımladığı ve çoğu kategori için geçerli standart ABD oranıdır. Oranlar kategoriye ve Store aboneliğine göre değişir, bu yüzden eBay’in ücret sayfasına bakın ve alanları düzenleyin. Reklam ücreti, kargo ve satış vergisi dahil toplam satış üzerinden hesaplanır.",
     "group.sale": "Satışınız",
     "group.rates": "eBay ücret oranları",
     "field.price": "Ürün fiyatı",
@@ -30,6 +30,6 @@
     "row.margin": "Kâr marjı",
     "merchant.totalCost": "Toplam maliyetler",
     "forex.currency": "Para birimi",
-    "loan.currencyDefault": "Diğer"
+    "loan.currencyDefault": "Varsayılan"
   }
 }

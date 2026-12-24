@@ -30,6 +30,6 @@
     "row.monthly": "Ganancia al mes",
     "merchant.totalCost": "Costes totales",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

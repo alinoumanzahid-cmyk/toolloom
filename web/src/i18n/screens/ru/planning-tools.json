@@ -83,7 +83,7 @@
     "planning.finalPayment": "Последняя частичная выплата",
     "planning.fullPayments": "Полные выплаты",
     "forex.currency": "Валюта",
-    "loan.currencyDefault": "Другой",
+    "loan.currencyDefault": "По умолчанию",
     "planning.timing": "Момент пополнения",
     "planning.end": "Конец периода",
     "planning.start": "Начало периода"

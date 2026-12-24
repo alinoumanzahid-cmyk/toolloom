@@ -30,6 +30,6 @@
     "row.margin": "Margen de ganancia",
     "merchant.totalCost": "Costes totales",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

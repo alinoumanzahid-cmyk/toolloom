@@ -19,6 +19,6 @@
     "everyday.excluded": "チップ対象外の請求額",
     "everyday.excludeError": "対象外の金額は0から請求総額までです。",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

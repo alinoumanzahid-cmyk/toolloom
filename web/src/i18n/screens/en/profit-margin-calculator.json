@@ -21,6 +21,6 @@
     "merchant.quantityError": "Enter a whole number from 1 to 1,000,000.",
     "merchant.expectedProfit": "Profit at this volume",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

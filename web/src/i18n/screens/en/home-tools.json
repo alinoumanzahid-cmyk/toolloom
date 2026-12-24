@@ -81,6 +81,6 @@
     "debt.financed": "Add fee to new loan",
     "debt.upfront": "Pay fee upfront",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

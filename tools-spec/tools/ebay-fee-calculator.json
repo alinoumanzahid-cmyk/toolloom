@@ -38,7 +38,7 @@
     },
     {
       "q": "How is the ad fee worked out?",
-      "a": "As a percentage of the item price, which is an approximation. Leave it at 0 if you do not promote the listing."
+      "a": "As a percentage of the total sale amount, including shipping and the sales tax you enter. Leave it at 0 if you do not promote the listing."
     },
     {
       "q": "Is my data uploaded?",
@@ -59,7 +59,7 @@
     {
       "heading": "How eBay fees affect seller profit",
       "paragraphs": [
-        "The final-value fee applies to the buyer total, including shipping and the entered sales tax, with a separate rate above the threshold. Ad fees in this model use the item price. Subtract all fees, item cost and shipping from the seller revenue; compare the result with your actual invoice."
+        "The final-value fee applies to the buyer total, including shipping and the entered sales tax, with a separate rate above the threshold. The ad fee is worked out on the whole sale, including shipping and sales tax. Subtract all fees, item cost and shipping from the seller revenue; compare the result with your actual invoice."
       ]
     },
     {

@@ -20,6 +20,6 @@
     "marginDef": "Margem (lucro sobre o preço)",
     "note": "Markup é o lucro dividido pelo custo. Margem é o lucro dividido pelo preço de venda, por isso é sempre menor.",
     "forex.currency": "Moeda",
-    "loan.currencyDefault": "Outra"
+    "loan.currencyDefault": "Padrão"
   }
 }

@@ -44,6 +44,6 @@
     "enterPayFirst": "먼저 급여를 입력하세요.",
     "everyday.bonus": "연간 상여금 또는 추가 급여",
     "forex.currency": "통화",
-    "loan.currencyDefault": "기타"
+    "loan.currencyDefault": "기본값"
   }
 }

@@ -54,6 +54,6 @@
     "loan.lumpMonth": "一次性付款月份",
     "loan.actualPayment": "含额外还款的月供",
     "loan.monthsSaved": "节省月数",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Tek seferlik ödeme ayı",
     "loan.actualPayment": "Ek dahil aylık ödeme",
     "loan.monthsSaved": "Kazanılan ay",
-    "loan.currencyDefault": "Diğer"
+    "loan.currencyDefault": "Varsayılan"
   }
 }

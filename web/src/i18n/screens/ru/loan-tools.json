@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Месяц разового платежа",
     "loan.actualPayment": "Ежемесячный платёж с доплатой",
     "loan.monthsSaved": "Сэкономленные месяцы",
-    "loan.currencyDefault": "Другой"
+    "loan.currencyDefault": "По умолчанию"
   }
 }

@@ -24,6 +24,6 @@
     "row.targetRoas": "ROAS needed for {pct}% profit",
     "row.targetCpa": "Highest cost per order for that profit",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

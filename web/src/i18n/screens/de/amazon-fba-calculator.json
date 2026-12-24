@@ -25,6 +25,6 @@
     "row.breakEven": "Preis an der Gewinnschwelle",
     "merchant.totalCost": "Gesamtkosten",
     "forex.currency": "Währung",
-    "loan.currencyDefault": "Andere"
+    "loan.currencyDefault": "Standard"
   }
 }

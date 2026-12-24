@@ -20,6 +20,6 @@
     "marginDef": "마진 (판매가 대비 이익)",
     "note": "마크업은 이익을 원가로 나눈 값이고, 마진은 이익을 판매가로 나눈 값입니다. 그래서 마진은 항상 마크업보다 낮습니다.",
     "forex.currency": "통화",
-    "loan.currencyDefault": "기타"
+    "loan.currencyDefault": "기본값"
   }
 }

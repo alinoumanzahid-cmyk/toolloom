@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Mes del pago extraordinario",
     "loan.actualPayment": "Cuota mensual con extra",
     "loan.monthsSaved": "Meses ahorrados",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

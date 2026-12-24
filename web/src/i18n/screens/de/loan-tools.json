@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Monat der Sondertilgung",
     "loan.actualPayment": "Monatsrate inklusive Sonderbetrag",
     "loan.monthsSaved": "Eingesparte Monate",
-    "loan.currencyDefault": "Andere"
+    "loan.currencyDefault": "Standard"
   }
 }

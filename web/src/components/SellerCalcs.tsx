@@ -1,5 +1,7 @@
 'use client';
 
+import { downloadCsv } from '@/lib/csv';
+import { csvHeadings } from '@/lib/csv-headings';
 import { useState } from 'react';
 import { ACCOUNT_CURRENCIES, formatAccountMoney, formatMoney } from '@/lib/finance/money';
 import {
@@ -40,11 +42,7 @@ function SimpleCalc({ groups, compute, note, emptyText, example = {} }: { groups
   if (res && res.error) error = res.error;
   const rows = res && !res.error ? res.rows : null;
   function download() {
-    const quote = (value: string) => '"' + value.replaceAll('"','""') + '"';
-    const csv = [['Metric','Value'], ...((rows ?? []).map(row=>[row.label,row.value]))].map(row=>row.map(quote).join(',')).join('\n');
-    const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
-    const link=document.createElement('a'); link.href=url; link.download='calculation.csv'; link.click();
-    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    downloadCsv('calculation.csv', [csvHeadings(locale, 'metric', 'value'), ...((rows ?? []).map(row=>[row.label,row.value]))]);
   }
   return (
     <div className="calc-grid">

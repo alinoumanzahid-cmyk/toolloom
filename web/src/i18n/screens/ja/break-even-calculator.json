@@ -23,6 +23,6 @@
     "merchant.expectedUnits": "予想販売数",
     "merchant.expectedProfit": "この販売数での利益",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

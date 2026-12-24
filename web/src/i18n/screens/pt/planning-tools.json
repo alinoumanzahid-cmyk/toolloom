@@ -83,7 +83,7 @@
     "planning.finalPayment": "Último pagamento parcial",
     "planning.fullPayments": "Pagamentos completos",
     "forex.currency": "Moeda",
-    "loan.currencyDefault": "Outra",
+    "loan.currencyDefault": "Padrão",
     "planning.timing": "Momento do depósito",
     "planning.end": "Fim do período",
     "planning.start": "Início do período"

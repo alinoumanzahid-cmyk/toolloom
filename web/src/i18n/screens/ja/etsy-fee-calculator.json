@@ -30,6 +30,6 @@
     "row.margin": "利益率",
     "merchant.totalCost": "総費用",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

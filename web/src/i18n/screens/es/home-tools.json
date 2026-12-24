@@ -81,6 +81,6 @@
     "debt.financed": "Añadir comisión al préstamo",
     "debt.upfront": "Pagar comisión al inicio",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

@@ -19,6 +19,6 @@
     "everyday.excluded": "جزء الفاتورة المستبعد من الإكرامية",
     "everyday.excludeError": "يجب أن يكون المبلغ المستبعد بين صفر وإجمالي الفاتورة.",
     "forex.currency": "العملة",
-    "loan.currencyDefault": "أخرى"
+    "loan.currencyDefault": "الافتراضية"
   }
 }

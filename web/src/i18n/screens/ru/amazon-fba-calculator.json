@@ -25,6 +25,6 @@
     "row.breakEven": "Цена безубыточности",
     "merchant.totalCost": "Общие затраты",
     "forex.currency": "Валюта",
-    "loan.currencyDefault": "Другой"
+    "loan.currencyDefault": "По умолчанию"
   }
 }

@@ -37,7 +37,7 @@
     {
       "heading": "Örnek hesaplama",
       "paragraphs": [
-        "Araç veya ürün fiyatı: 30,000; Peşinat: 3,000; Sunulan nakit iade: 2,000; Nakit iade seçeneği ücretleri: 0; Düşük faiz seçeneği ücretleri: 0; Normal faiz oranı (%): 7%; Düşük faiz oranı (%): 1.9%; Vade (ay): 60; P = 25,000 / 27,000."
+        "30,000’lik araç, 3,000 peşinat, 60 ay, ek ücret yok. %7 ile 2,000 nakit indirim alırsanız 25,000 borçlanır, ayda 495.03 ödersiniz. %1.9 faizi seçerseniz 27,000 borçlanır, ayda 472.07 ödersiniz. Düşük faiz toplamda 1,377.60 daha ucuzdur."
       ]
     }
   ]

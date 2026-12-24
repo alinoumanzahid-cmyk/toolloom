@@ -6,7 +6,7 @@
     "error.number": "{label}: digite um número.",
     "error.negative": "{label} não pode ser negativo.",
     "error.max": "{label} não pode ser maior que {max}.",
-    "note": "Os valores padrão são a taxa padrão dos EUA do eBay para a maioria das categorias, conforme divulgada em dezembro de 2026. As taxas variam por categoria e assinatura de Loja, então confira a página de taxas do eBay e edite os campos. A taxa de anúncio é calculada sobre o preço do item.",
+    "note": "Os valores padrão são a taxa padrão dos EUA do eBay para a maioria das categorias, conforme divulgada em dezembro de 2026. As taxas variam por categoria e assinatura de Loja, então confira a página de taxas do eBay e edite os campos. A taxa de anúncio é calculada sobre a venda inteira, incluindo frete e imposto sobre vendas.",
     "group.sale": "Sua venda",
     "group.rates": "Taxas do eBay",
     "field.price": "Preço do item",
@@ -30,6 +30,6 @@
     "row.margin": "Margem de lucro",
     "merchant.totalCost": "Custos totais",
     "forex.currency": "Moeda",
-    "loan.currencyDefault": "Outra"
+    "loan.currencyDefault": "Padrão"
   }
 }

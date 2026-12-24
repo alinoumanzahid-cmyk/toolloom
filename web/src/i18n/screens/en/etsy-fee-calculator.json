@@ -30,6 +30,6 @@
     "row.margin": "Profit margin",
     "merchant.totalCost": "Total costs",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

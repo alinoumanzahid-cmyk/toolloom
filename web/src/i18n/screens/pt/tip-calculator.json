@@ -19,6 +19,6 @@
     "everyday.excluded": "Valor da conta excluído da gorjeta",
     "everyday.excludeError": "O valor excluído deve estar entre zero e o total.",
     "forex.currency": "Moeda",
-    "loan.currencyDefault": "Outra"
+    "loan.currencyDefault": "Padrão"
   }
 }

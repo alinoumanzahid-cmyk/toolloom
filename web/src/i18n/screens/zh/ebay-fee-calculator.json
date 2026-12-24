@@ -6,7 +6,7 @@
     "error.number": "{label}：请输入数字。",
     "error.negative": "{label}不能为负数。",
     "error.max": "{label}不能超过 {max}。",
-    "note": "默认值为 eBay 在 2026 年 12 月公布的大多数类目的美国标准费率。费率因类目和店铺订阅而异，请查看 eBay 的费用页面并修改相应字段。广告费按商品价格计算。",
+    "note": "默认值为 eBay 在 2026 年 12 月公布的大多数类目的美国标准费率。费率因类目和店铺订阅而异，请查看 eBay 的费用页面并修改相应字段。广告费按整笔交易金额计算，包括运费和销售税。",
     "group.sale": "你的销售",
     "group.rates": "eBay 费率",
     "field.price": "商品价格",
@@ -30,6 +30,6 @@
     "row.margin": "利润率",
     "merchant.totalCost": "总成本",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

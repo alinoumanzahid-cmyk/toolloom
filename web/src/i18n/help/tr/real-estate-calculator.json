@@ -37,7 +37,7 @@
     {
       "heading": "Örnek hesaplama",
       "paragraphs": [
-        "Alınan aylık kira: 1,500; Boş kalma (%): 10%; Kredi hariç aylık giderler: 400; Aylık kredi taksidi: 800; Yıllık net işletme geliri = (1,350 − 400) × 12 = 11,400; Aylık nakit akışı = 150; Başa baş aylık kira ≈ 1,333.33."
+        "Kiranın ayda 1,500, mülkün zamanın %10’unda boş, aylık giderlerin 400 olduğunu ve fiyat, peşinat, faiz ve vadenize göre taksitin 800 çıktığını varsayın. Yıllık net işletme geliri (1,350 − 400) × 12 = 11,400 olur. Aylık nakit akışı 1,350 − 400 − 800 = 150, başabaş aylık kira yaklaşık 1,333.33’tür."
       ]
     }
   ]

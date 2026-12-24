@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Mês do pagamento único",
     "loan.actualPayment": "Parcela mensal com adicional",
     "loan.monthsSaved": "Meses economizados",
-    "loan.currencyDefault": "Outra"
+    "loan.currencyDefault": "Padrão"
   }
 }

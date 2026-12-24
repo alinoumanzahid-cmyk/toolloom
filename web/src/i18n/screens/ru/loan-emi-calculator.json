@@ -29,7 +29,7 @@
     "col.balance": "Остаток",
     "schedule.showAll": "Показать все ежемесячные платежи ({n})",
     "forex.currency": "Валюта",
-    "loan.currencyDefault": "Другой",
+    "loan.currencyDefault": "По умолчанию",
     "extra": "Дополнительный платёж в месяц",
     "saved": "Сэкономлено на процентах",
     "loan.actualPayment": "Ежемесячный платёж с доплатой",

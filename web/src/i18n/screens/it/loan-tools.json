@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Mese del versamento straordinario",
     "loan.actualPayment": "Rata mensile con extra",
     "loan.monthsSaved": "Mesi risparmiati",
-    "loan.currencyDefault": "Altro"
+    "loan.currencyDefault": "Predefinita"
   }
 }

@@ -30,6 +30,6 @@
     "row.monthly": "Прибыль за месяц",
     "merchant.totalCost": "Общие затраты",
     "forex.currency": "Валюта",
-    "loan.currencyDefault": "Другой"
+    "loan.currencyDefault": "По умолчанию"
   }
 }

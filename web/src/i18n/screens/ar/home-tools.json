@@ -81,6 +81,6 @@
     "debt.financed": "إضافة الرسوم للقرض",
     "debt.upfront": "دفع الرسوم مقدمًا",
     "forex.currency": "العملة",
-    "loan.currencyDefault": "أخرى"
+    "loan.currencyDefault": "الافتراضية"
   }
 }

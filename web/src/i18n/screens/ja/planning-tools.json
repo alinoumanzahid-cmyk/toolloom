@@ -83,7 +83,7 @@
     "planning.finalPayment": "最終端数受取額",
     "planning.fullPayments": "全額受取回数",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他",
+    "loan.currencyDefault": "指定なし",
     "planning.timing": "入金のタイミング",
     "planning.end": "期間の終了時",
     "planning.start": "期間の開始時"

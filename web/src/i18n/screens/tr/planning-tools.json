@@ -83,7 +83,7 @@
     "planning.finalPayment": "Son kısmi ödeme",
     "planning.fullPayments": "Tam ödemeler",
     "forex.currency": "Para birimi",
-    "loan.currencyDefault": "Diğer",
+    "loan.currencyDefault": "Varsayılan",
     "planning.timing": "Para yatırma zamanı",
     "planning.end": "Dönem sonu",
     "planning.start": "Dönem başı"

@@ -32,6 +32,6 @@
     "everyday.perTraveller": "Coste por viajero",
     "merchant.quantityError": "Introduce un entero de 1 a 1.000.000.",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

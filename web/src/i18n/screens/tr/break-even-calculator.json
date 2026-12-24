@@ -23,6 +23,6 @@
     "merchant.expectedUnits": "Beklenen satış adedi",
     "merchant.expectedProfit": "Bu hacimde kâr",
     "forex.currency": "Para birimi",
-    "loan.currencyDefault": "Diğer"
+    "loan.currencyDefault": "Varsayılan"
   }
 }

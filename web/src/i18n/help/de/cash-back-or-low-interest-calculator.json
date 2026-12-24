@@ -37,7 +37,7 @@
     {
       "heading": "Rechenbeispiel",
       "paragraphs": [
-        "Preis des Autos oder Artikels: 30,000; Anzahlung: 3,000; Angebotener Barrabatt: 2,000; Gebühren bei Cashback: 0; Gebühren beim Niedrigzins: 0; Normaler Zinssatz (%): 7%; Niedriger Zinssatz (%): 1.9%; Laufzeit (Monate): 60; P = 25,000 / 27,000."
+        "Ein Auto für 30,000 mit 3,000 Anzahlung über 60 Monate ohne weitere Gebühren. Mit 2,000 Rabatt zu 7 % leihst du 25,000 und zahlst 495.03 im Monat. Mit dem Zins von 1.9 % leihst du 27,000 und zahlst 472.07 im Monat. Der niedrige Zins kostet insgesamt 1,377.60 weniger."
       ]
     }
   ]

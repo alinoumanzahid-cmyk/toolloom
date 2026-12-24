@@ -19,6 +19,6 @@
     "everyday.excluded": "不计小费的账单金额",
     "everyday.excludeError": "排除金额必须介于零和账单总额之间。",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

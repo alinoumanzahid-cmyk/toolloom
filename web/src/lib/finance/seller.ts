@@ -22,7 +22,7 @@ export function ebayProfit(i: EbayInput) {
   const buyerTotal = round2(revenue * (1 + i.taxPct / 100)); // eBay charges its percentage on the buyer's total, tax included
   const finalValue = round2((Math.min(buyerTotal, i.tierAbove) * i.fvfPct) / 100 + (Math.max(0, buyerTotal - i.tierAbove) * i.tierPct) / 100);
   const perOrder = buyerTotal <= 10 ? i.perOrderLow : i.perOrderHigh;
-  const ads = round2((i.price * i.adPct) / 100);
+  const ads = round2((buyerTotal * i.adPct) / 100) // eBay's ad fee covers the whole sale, shipping and tax included;
   const totalFees = round2(finalValue + perOrder + ads);
   const profit = round2(revenue - totalFees - i.itemCost - i.shipCost);
   return { revenue, buyerTotal, finalValue, perOrder, ads, totalFees, profit, totalCost: round2(revenue-profit), margin: pct(profit, revenue) };

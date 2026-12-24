@@ -32,6 +32,6 @@
     "everyday.perTraveller": "प्रति यात्री लागत",
     "merchant.quantityError": "1 से 1,000,000 तक पूर्णांक दर्ज करें।",
     "forex.currency": "मुद्रा",
-    "loan.currencyDefault": "अन्य"
+    "loan.currencyDefault": "डिफ़ॉल्ट"
   }
 }

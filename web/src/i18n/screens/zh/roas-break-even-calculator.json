@@ -24,6 +24,6 @@
     "row.targetRoas": "达到 {pct}% 利润所需的 ROAS",
     "row.targetCpa": "该利润下的最高单笔订单成本",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

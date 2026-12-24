@@ -37,7 +37,7 @@
     {
       "heading": "Exemplo numérico",
       "paragraphs": [
-        "Preço do carro ou item: 30,000; Entrada: 3,000; Cashback oferecido: 2,000; Taxas com cashback: 0; Taxas com juros baixos: 0; Juros normais (%): 7%; Juros reduzidos (%): 1.9%; Prazo (meses): 60; P = 25,000 / 27,000."
+        "Um carro de 30,000 com 3,000 de entrada em 60 meses, sem outras tarifas. Com 2,000 de cashback a 7%, você financia 25,000 e paga 495.03 por mês. Com a taxa de 1.9%, financia 27,000 e paga 472.07 por mês. A taxa baixa custa 1,377.60 a menos no total."
       ]
     }
   ]

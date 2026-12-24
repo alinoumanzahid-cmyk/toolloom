@@ -54,6 +54,6 @@
     "loan.lumpMonth": "일회성 상환 월",
     "loan.actualPayment": "추가 납입 포함 월상환액",
     "loan.monthsSaved": "단축 개월 수",
-    "loan.currencyDefault": "기타"
+    "loan.currencyDefault": "기본값"
   }
 }

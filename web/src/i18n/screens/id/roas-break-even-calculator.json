@@ -24,6 +24,6 @@
     "row.targetRoas": "ROAS yang dibutuhkan untuk laba {pct}%",
     "row.targetCpa": "Biaya per pesanan tertinggi untuk laba itu",
     "forex.currency": "Mata uang",
-    "loan.currencyDefault": "Lainnya"
+    "loan.currencyDefault": "Bawaan"
   }
 }

@@ -19,6 +19,6 @@
     "everyday.excluded": "Jumlah tagihan yang dikecualikan dari tip",
     "everyday.excludeError": "Jumlah yang dikecualikan harus antara nol dan total tagihan.",
     "forex.currency": "Mata uang",
-    "loan.currencyDefault": "Lainnya"
+    "loan.currencyDefault": "Bawaan"
   }
 }

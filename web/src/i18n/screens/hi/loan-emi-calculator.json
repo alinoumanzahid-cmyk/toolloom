@@ -29,7 +29,7 @@
     "col.balance": "बकाया",
     "schedule.showAll": "हर मासिक किस्त दिखाएँ ({n})",
     "forex.currency": "मुद्रा",
-    "loan.currencyDefault": "अन्य",
+    "loan.currencyDefault": "डिफ़ॉल्ट",
     "extra": "हर महीने अतिरिक्त भुगतान",
     "saved": "बचा हुआ ब्याज",
     "loan.actualPayment": "अतिरिक्त सहित मासिक भुगतान",

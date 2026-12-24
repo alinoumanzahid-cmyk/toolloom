@@ -19,6 +19,6 @@
     "merchant.cpa": "注文当たり費用",
     "merchant.quantityError": "1〜1,000,000の整数を入力してください。",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

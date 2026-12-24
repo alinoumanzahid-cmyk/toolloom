@@ -37,7 +37,7 @@
     {
       "heading": "Contoh perhitungan",
       "paragraphs": [
-        "Jumlah pinjaman: 10,000; Biaya pinjaman baru (%): 3%; Masukkan biaya dalam pinjaman: 10,300; Bayar biaya di muka: 10,000 + 300; Bunga pinjaman baru (%): 6%; Tenor pinjaman baru (bulan): 36."
+        "Dua utang: 6,000 berbunga 24% dicicil 200 per bulan, dan 4,000 berbunga 20% dicicil 150. Pindahkan ke pinjaman 6% selama 36 bulan dengan biaya 3% ditambahkan. Cicilan baru 313.35 alih-alih 350, bunga dan biaya 1,280.43 alih-alih 4,589.04, sehingga hemat 3,308.61."
       ]
     }
   ]

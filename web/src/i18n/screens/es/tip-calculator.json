@@ -19,6 +19,6 @@
     "everyday.excluded": "Importe de la cuenta excluido de propina",
     "everyday.excludeError": "El importe excluido debe estar entre cero y el total.",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

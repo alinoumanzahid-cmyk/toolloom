@@ -24,6 +24,6 @@
     "merchant.quantity": "مقدار",
     "merchant.quantityError": "1 سے 1,000,000 تک مکمل عدد داخل کریں۔",
     "forex.currency": "کرنسی",
-    "loan.currencyDefault": "دیگر"
+    "loan.currencyDefault": "طے شدہ"
   }
 }

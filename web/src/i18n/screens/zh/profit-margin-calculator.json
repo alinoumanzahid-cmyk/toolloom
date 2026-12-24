@@ -21,6 +21,6 @@
     "merchant.quantityError": "请输入1至1,000,000的整数。",
     "merchant.expectedProfit": "此销量下的利润",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

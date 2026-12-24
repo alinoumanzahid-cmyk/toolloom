@@ -11,5 +11,6 @@ export function formatMoney(n: number): string {
 export const ACCOUNT_CURRENCIES = ['USD', 'EUR', 'GBP', 'PKR', 'INR', 'JPY', 'CAD', 'AUD', 'AED', 'SAR'] as const;
 
 export function formatAccountMoney(value: number, locale: string, currency: string): string {
-  return value.toLocaleString(locale, { style: 'currency', currency, minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const digits = currency === 'JPY' ? 0 : 2; // yen has no smaller unit
+  return value.toLocaleString(locale, { style: 'currency', currency, minimumFractionDigits: digits, maximumFractionDigits: digits });
 }

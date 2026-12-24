@@ -6,7 +6,7 @@
     "error.number": "{label}: 숫자를 입력하세요.",
     "error.negative": "{label}은(는) 음수일 수 없습니다.",
     "error.max": "{label}은(는) {max}을(를) 넘을 수 없습니다.",
-    "note": "기본값은 2026년 12월에 공개된 대부분의 카테고리에 적용되는 eBay 미국 표준 요율입니다. 요율은 카테고리와 스토어 구독에 따라 다르므로 eBay 수수료 페이지를 확인하고 항목을 직접 수정하세요. 광고 수수료는 상품 가격 기준으로 계산합니다. 참고용 추정치입니다.",
+    "note": "기본값은 2026년 12월에 공개된 대부분의 카테고리에 적용되는 eBay 미국 표준 요율입니다. 요율은 카테고리와 스토어 구독에 따라 다르므로 eBay 수수료 페이지를 확인하고 항목을 직접 수정하세요. 광고 수수료는 배송비와 판매세를 포함한 전체 판매 금액 기준으로 계산합니다. 참고용 추정치입니다.",
     "group.sale": "판매 정보",
     "group.rates": "eBay 수수료율",
     "field.price": "상품 가격",
@@ -30,6 +30,6 @@
     "row.margin": "수익률",
     "merchant.totalCost": "총비용",
     "forex.currency": "통화",
-    "loan.currencyDefault": "기타"
+    "loan.currencyDefault": "기본값"
   }
 }

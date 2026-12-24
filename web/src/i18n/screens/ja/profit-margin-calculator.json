@@ -21,6 +21,6 @@
     "merchant.quantityError": "1〜1,000,000の整数を入力してください。",
     "merchant.expectedProfit": "この販売数での利益",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

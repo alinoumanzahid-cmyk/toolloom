@@ -30,7 +30,7 @@
     },
     {
       "q": "¿Cómo se calcula la tarifa de publicidad?",
-      "a": "Como un porcentaje del precio del artículo, que es una aproximación. Déjala en 0 si no promocionas la publicación."
+      "a": "Como porcentaje del importe total de la venta, incluidos el envío y el impuesto que indiques. Déjalo en 0 si no promocionas el anuncio."
     },
     {
       "q": "¿Se suben mis datos?",
@@ -41,7 +41,7 @@
     {
       "heading": "Cómo funciona el cálculo",
       "paragraphs": [
-        "La comisión sobre venta usa el total del comprador con envío e impuesto, con otra tasa sobre el umbral. El anuncio se calcula sobre el precio. Resta comisiones, producto y envío de tus ingresos; compara con la factura."
+        "La comisión sobre venta usa el total del comprador con envío e impuesto, con otra tasa sobre el umbral. La tarifa de publicidad se calcula sobre toda la venta, incluidos el envío y el impuesto sobre las ventas. Resta comisiones, producto y envío de tus ingresos; compara con la factura."
       ]
     },
     {

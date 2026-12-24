@@ -20,6 +20,6 @@
     "marginDef": "Kâr marjı (fiyat üzerinden kâr)",
     "note": "Kâr payı, kârın maliyete bölünmesiyle bulunur. Kâr marjı ise kârın satış fiyatına bölünmesiyle bulunur, bu yüzden her zaman daha düşüktür.",
     "forex.currency": "Para birimi",
-    "loan.currencyDefault": "Diğer"
+    "loan.currencyDefault": "Varsayılan"
   }
 }

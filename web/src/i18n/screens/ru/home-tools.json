@@ -81,6 +81,6 @@
     "debt.financed": "Включить комиссию в кредит",
     "debt.upfront": "Оплатить комиссию сразу",
     "forex.currency": "Валюта",
-    "loan.currencyDefault": "Другой"
+    "loan.currencyDefault": "По умолчанию"
   }
 }

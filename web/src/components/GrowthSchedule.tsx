@@ -1,5 +1,7 @@
 'use client';
 
+import { downloadCsv } from '@/lib/csv';
+import { csvHeadings } from '@/lib/csv-headings';
 import type { GrowthPeriod } from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
 import { formatAccountMoney } from '@/lib/finance/money';
@@ -22,19 +24,13 @@ export function GrowthSchedule({ rows, currency, filename, periodLabel, gainLabe
   const chartMax = Math.max(1, ...chartRows.map(row => row.balance));
 
   function download() {
-    const columns = ['Period', 'Contribution', 'Gain', 'Total contributed', 'Balance', 'Currency'];
-    if (showPayouts) columns.push('Payout', 'Total payouts');
-    const lines = [columns.join(','), ...rows.map(row => {
+    const columns = csvHeadings(locale, 'period', 'contribution', 'gain', 'totalContributed', 'balance', 'currency');
+    if (showPayouts) columns.push(...csvHeadings(locale, 'payout', 'totalPayouts'));
+    downloadCsv(filename, [columns, ...rows.map(row => {
       const values = [row.period, row.contribution.toFixed(2), row.gain.toFixed(2), row.contributed.toFixed(2), row.balance.toFixed(2), currency];
       if (showPayouts) values.push(row.payout.toFixed(2), row.paidOut.toFixed(2));
-      return values.join(',');
-    })];
-    const url = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8' }));
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = filename;
-    link.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+      return values;
+    })]);
   }
 
   return (

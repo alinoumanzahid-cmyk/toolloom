@@ -30,7 +30,7 @@
     },
     {
       "q": "Comment les frais de publicité sont-ils calculés ?",
-      "a": "En pourcentage du prix de l'article, ce qui est une approximation. Laissez 0 si vous ne promouvez pas l'annonce."
+      "a": "En pourcentage du montant total de la vente, livraison et taxe saisie comprises. Laissez 0 si vous ne sponsorisez pas l’annonce."
     },
     {
       "q": "Mes données sont-elles envoyées quelque part ?",
@@ -41,7 +41,7 @@
     {
       "heading": "Méthode de calcul",
       "paragraphs": [
-        "La commission utilise le total acheteur avec port et taxe, avec un taux distinct au-delà du seuil. La publicité utilise le prix. Déduisez frais, produit et port du revenu; comparez à la facture."
+        "La commission utilise le total acheteur avec port et taxe, avec un taux distinct au-delà du seuil. Les frais de publicité sont calculés sur la vente entière, livraison et taxe de vente comprises. Déduisez frais, produit et port du revenu; comparez à la facture."
       ]
     },
     {

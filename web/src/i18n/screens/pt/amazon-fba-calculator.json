@@ -25,6 +25,6 @@
     "row.breakEven": "Preço de equilíbrio",
     "merchant.totalCost": "Custos totais",
     "forex.currency": "Moeda",
-    "loan.currencyDefault": "Outra"
+    "loan.currencyDefault": "Padrão"
   }
 }

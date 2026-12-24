@@ -81,6 +81,6 @@
     "debt.financed": "Masukkan biaya dalam pinjaman",
     "debt.upfront": "Bayar biaya di muka",
     "forex.currency": "Mata uang",
-    "loan.currencyDefault": "Lainnya"
+    "loan.currencyDefault": "Bawaan"
   }
 }

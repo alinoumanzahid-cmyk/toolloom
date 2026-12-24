@@ -29,7 +29,7 @@
     "col.balance": "Restschuld",
     "schedule.showAll": "Jede monatliche Rate anzeigen ({n})",
     "forex.currency": "Währung",
-    "loan.currencyDefault": "Andere",
+    "loan.currencyDefault": "Standard",
     "extra": "Sondertilgung pro Monat",
     "saved": "Gesparte Zinsen",
     "loan.actualPayment": "Monatsrate inklusive Sonderbetrag",

@@ -37,7 +37,7 @@
     {
       "heading": "Esempio numerico",
       "paragraphs": [
-        "Prezzo dell’auto o articolo: 30,000; Anticipo: 3,000; Cashback offerto: 2,000; Spese con rimborso: 0; Spese con tasso basso: 0; Tasso normale (%): 7%; Tasso agevolato (%): 1.9%; Durata (mesi): 60; P = 25,000 / 27,000."
+        "Un’auto da 30,000 con 3,000 di anticipo in 60 mesi, senza altre spese. Con 2,000 di rimborso al 7% finanzi 25,000 e paghi 495.03 al mese. Con il tasso all’1.9% finanzi 27,000 e paghi 472.07 al mese. Il tasso basso costa 1,377.60 in meno in totale."
       ]
     }
   ]

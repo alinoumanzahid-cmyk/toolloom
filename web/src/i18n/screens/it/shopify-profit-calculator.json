@@ -30,6 +30,6 @@
     "row.monthly": "Profitto al mese",
     "merchant.totalCost": "Costi totali",
     "forex.currency": "Valuta",
-    "loan.currencyDefault": "Altro"
+    "loan.currencyDefault": "Predefinita"
   }
 }

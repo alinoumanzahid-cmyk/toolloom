@@ -19,6 +19,6 @@
     "everyday.excluded": "Сумма счёта без начисления чаевых",
     "everyday.excludeError": "Исключённая сумма должна быть от нуля до суммы счёта.",
     "forex.currency": "Валюта",
-    "loan.currencyDefault": "Другой"
+    "loan.currencyDefault": "По умолчанию"
   }
 }

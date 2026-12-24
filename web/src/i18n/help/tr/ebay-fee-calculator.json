@@ -30,7 +30,7 @@
     },
     {
       "q": "Reklam ücreti nasıl hesaplanır?",
-      "a": "Ürün fiyatının yüzdesi olarak, bu bir yaklaşıklıktır. İlanı öne çıkarmıyorsanız 0’da bırakın."
+      "a": "Kargo ve girdiğiniz satış vergisi dahil toplam satış tutarının yüzdesi olarak. İlanı öne çıkarmıyorsanız 0 bırakın."
     },
     {
       "q": "Verilerim yükleniyor mu?",
@@ -41,7 +41,7 @@
     {
       "heading": "Hesaplama nasıl yapılır",
       "paragraphs": [
-        "Satış komisyonu kargo ve vergi dahil alıcı toplamına uygulanır; eşik üstü oran ayrıdır. Reklam ürün fiyatına dayanır. Ücretleri, ürünü ve kargoyu gelirden çıkarın; faturayı kontrol edin."
+        "Satış komisyonu kargo ve vergi dahil alıcı toplamına uygulanır; eşik üstü oran ayrıdır. Reklam ücreti, kargo ve satış vergisi dahil toplam satış üzerinden hesaplanır. Ücretleri, ürünü ve kargoyu gelirden çıkarın; faturayı kontrol edin."
       ]
     },
     {

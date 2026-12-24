@@ -83,7 +83,7 @@
     "planning.finalPayment": "Pembayaran sebagian terakhir",
     "planning.fullPayments": "Pembayaran penuh",
     "forex.currency": "Mata uang",
-    "loan.currencyDefault": "Lainnya",
+    "loan.currencyDefault": "Bawaan",
     "planning.timing": "Waktu setoran",
     "planning.end": "Akhir periode",
     "planning.start": "Awal periode"

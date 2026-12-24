@@ -44,6 +44,6 @@
     "enterPayFirst": "先に給与を入力してください。",
     "everyday.bonus": "年間賞与または追加給与",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

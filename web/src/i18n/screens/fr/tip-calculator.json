@@ -19,6 +19,6 @@
     "everyday.excluded": "Montant de la facture exclu du pourboire",
     "everyday.excludeError": "Le montant exclu doit être entre zéro et le total.",
     "forex.currency": "Devise",
-    "loan.currencyDefault": "Autre"
+    "loan.currencyDefault": "Par défaut"
   }
 }

@@ -30,6 +30,6 @@
     "row.margin": "Marge bénéficiaire",
     "merchant.totalCost": "Coûts totaux",
     "forex.currency": "Devise",
-    "loan.currencyDefault": "Autre"
+    "loan.currencyDefault": "Par défaut"
   }
 }

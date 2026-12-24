@@ -37,7 +37,7 @@
     {
       "heading": "Esempio numerico",
       "paragraphs": [
-        "Affitto mensile incassato: 1,500; Periodo sfitto (%): 10%; Spese mensili senza il prestito: 400; Rata mensile del prestito: 800; Reddito operativo netto annuo = (1,350 − 400) × 12 = 11,400; Flusso mensile = 150; Canone mensile di pareggio ≈ 1,333.33."
+        "Supponi un affitto di 1,500 al mese, l’immobile sfitto il 10% del tempo, spese mensili di 400 e, in base a prezzo, anticipo, tasso e durata, una rata di 800. Il reddito operativo netto annuo è (1,350 − 400) × 12 = 11,400. Il flusso di cassa mensile è 1,350 − 400 − 800 = 150 e l’affitto di pareggio è circa 1,333.33."
       ]
     }
   ]

@@ -24,6 +24,6 @@
     "row.targetRoas": "ROAS necessário para {pct}% de lucro",
     "row.targetCpa": "Maior custo por pedido para esse lucro",
     "forex.currency": "Moeda",
-    "loan.currencyDefault": "Outra"
+    "loan.currencyDefault": "Padrão"
   }
 }

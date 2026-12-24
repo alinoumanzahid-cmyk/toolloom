@@ -6,7 +6,7 @@
     "error.number": "{label}: escribe un número.",
     "error.negative": "{label} no puede ser negativo.",
     "error.max": "{label} no puede ser mayor que {max}.",
-    "note": "Los valores predeterminados son la tarifa estándar de eBay en EE. UU. para la mayoría de las categorías, según lo publicado en diciembre de 2026. Las tarifas varían según la categoría y la suscripción a Store, así que revisa la página de tarifas de eBay y edita los campos. La tarifa de publicidad se calcula sobre el precio del artículo.",
+    "note": "Los valores predeterminados son la tarifa estándar de eBay en EE. UU. para la mayoría de las categorías, según lo publicado en diciembre de 2026. Las tarifas varían según la categoría y la suscripción a Store, así que revisa la página de tarifas de eBay y edita los campos. La tarifa de publicidad se calcula sobre toda la venta, incluidos el envío y el impuesto sobre las ventas.",
     "group.sale": "Tu venta",
     "group.rates": "Tarifas de eBay",
     "field.price": "Precio del artículo",
@@ -30,6 +30,6 @@
     "row.margin": "Margen de ganancia",
     "merchant.totalCost": "Costes totales",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

@@ -54,6 +54,6 @@
     "loan.lumpMonth": "一括返済月",
     "loan.actualPayment": "追加返済込み月額",
     "loan.monthsSaved": "短縮される月数",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

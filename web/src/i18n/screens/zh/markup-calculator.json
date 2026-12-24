@@ -20,6 +20,6 @@
     "marginDef": "利润率（利润占售价的比例）",
     "note": "加价率是利润除以成本。利润率是利润除以售价，所以数值总是更低。",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

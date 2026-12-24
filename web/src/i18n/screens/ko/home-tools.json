@@ -81,6 +81,6 @@
     "debt.financed": "수수료를 대출에 포함",
     "debt.upfront": "수수료 선불",
     "forex.currency": "통화",
-    "loan.currencyDefault": "기타"
+    "loan.currencyDefault": "기본값"
   }
 }

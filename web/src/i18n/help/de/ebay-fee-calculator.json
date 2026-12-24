@@ -30,7 +30,7 @@
     },
     {
       "q": "Wie wird die Werbegebühr berechnet?",
-      "a": "Als Prozentsatz des Artikelpreises, was eine Näherung ist. Lassen Sie es bei 0, wenn Sie das Angebot nicht bewerben."
+      "a": "Als Prozentsatz des gesamten Verkaufsbetrags, einschließlich Versand und der eingegebenen Umsatzsteuer. Lass 0, wenn du das Angebot nicht bewirbst."
     },
     {
       "q": "Werden meine Daten hochgeladen?",
@@ -41,7 +41,7 @@
     {
       "heading": "Berechnung und Annahmen",
       "paragraphs": [
-        "Die Verkaufsprovision nutzt den Käufergesamtbetrag inklusive Versand und Steuer, mit gesondertem Satz oberhalb der Grenze. Werbung basiert auf Artikelpreis. Gebühren, Produkt und Versand vom Umsatz abziehen; Rechnung vergleichen."
+        "Die Verkaufsprovision nutzt den Käufergesamtbetrag inklusive Versand und Steuer, mit gesondertem Satz oberhalb der Grenze. Die Werbegebühr wird auf den gesamten Verkauf berechnet, einschließlich Versand und Umsatzsteuer. Gebühren, Produkt und Versand vom Umsatz abziehen; Rechnung vergleichen."
       ]
     },
     {

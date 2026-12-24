@@ -37,3 +37,20 @@ test('break-even shows profit only once units are entered', async ({ page }) => 
   await page.getByLabel('Expected units sold').fill('400');
   await expect(page.getByTestId('r-expectedProfit')).toHaveText('1,000.00');
 });
+
+import fs from 'fs';
+
+test('annuity payout of zero shows a message', async ({ page }) => {
+  await page.goto('/annuity-payout-calculator');
+  await page.getByLabel('What to find').selectOption('time');
+  await page.getByLabel('Return per year (%)').fill('0');
+  await page.getByLabel('Amount you want each time').fill('0');
+  await expect(page.getByText('Check the numbers you entered.')).toBeVisible();
+});
+
+test('CSV download has translated headings and a byte-order mark', async ({ page }) => {
+  await page.goto('/de/depreciation-calculator');
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /CSV/ }).click()]);
+  const text = fs.readFileSync(await download.path(), 'utf8');
+  expect(text.startsWith('\uFEFFJahr,Abschreibung')).toBe(true);
+});

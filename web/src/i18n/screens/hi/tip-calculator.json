@@ -19,6 +19,6 @@
     "everyday.excluded": "टिप से बाहर बिल राशि",
     "everyday.excludeError": "बाहर रखी गई राशि शून्य और कुल बिल के बीच होनी चाहिए।",
     "forex.currency": "मुद्रा",
-    "loan.currencyDefault": "अन्य"
+    "loan.currencyDefault": "डिफ़ॉल्ट"
   }
 }

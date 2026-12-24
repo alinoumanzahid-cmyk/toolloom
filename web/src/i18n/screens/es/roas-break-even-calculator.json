@@ -24,6 +24,6 @@
     "row.targetRoas": "ROAS necesario para una ganancia del {pct}%",
     "row.targetCpa": "Costo por pedido máximo para esa ganancia",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

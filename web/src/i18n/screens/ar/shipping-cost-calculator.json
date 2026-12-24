@@ -46,6 +46,6 @@
     "merchant.quantityError": "أدخل عدداً صحيحاً من 1 إلى 1,000,000.",
     "merchant.shipmentTotal": "إجمالي تكلفة الشحنة",
     "forex.currency": "العملة",
-    "loan.currencyDefault": "أخرى"
+    "loan.currencyDefault": "الافتراضية"
   }
 }

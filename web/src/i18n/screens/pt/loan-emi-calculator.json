@@ -29,7 +29,7 @@
     "col.balance": "Saldo devedor",
     "schedule.showAll": "Mostrar todas as parcelas mensais ({n})",
     "forex.currency": "Moeda",
-    "loan.currencyDefault": "Outra",
+    "loan.currencyDefault": "Padrão",
     "extra": "Pagamento extra por mês",
     "saved": "Juros economizados",
     "loan.actualPayment": "Parcela mensal com adicional",

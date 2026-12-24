@@ -30,7 +30,7 @@
     },
     {
       "q": "Como a taxa de anúncio é calculada?",
-      "a": "Como um percentual do preço do item, o que é uma aproximação. Deixe em 0 se você não promove o anúncio."
+      "a": "Como porcentagem do valor total da venda, incluindo frete e o imposto informado. Deixe 0 se não promover o anúncio."
     },
     {
       "q": "Meus dados são enviados?",
@@ -41,7 +41,7 @@
     {
       "heading": "Como funciona o cálculo",
       "paragraphs": [
-        "A comissão usa o total do comprador com frete e imposto, com taxa distinta acima do limite. Anúncios usam preço do item. Subtraia taxas, produto e frete da receita; confira a fatura."
+        "A comissão usa o total do comprador com frete e imposto, com taxa distinta acima do limite. A taxa de anúncio é calculada sobre a venda inteira, incluindo frete e imposto sobre vendas. Subtraia taxas, produto e frete da receita; confira a fatura."
       ]
     },
     {

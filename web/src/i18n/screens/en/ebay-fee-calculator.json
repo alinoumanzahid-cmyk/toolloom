@@ -6,7 +6,7 @@
     "error.number": "{label}: enter a number.",
     "error.negative": "{label} cannot be negative.",
     "error.max": "{label} cannot be more than {max}.",
-    "note": "The defaults are eBay's standard US rate for most categories as listed in December 2026. Rates vary by category and Store subscription, so check eBay's fee page and edit the fields. The ad fee is worked out on the item price.",
+    "note": "The defaults are eBay's standard US rate for most categories as listed in December 2026. Rates vary by category and Store subscription, so check eBay's fee page and edit the fields. The ad fee is worked out on the whole sale, including shipping and sales tax.",
     "group.sale": "Your sale",
     "group.rates": "eBay fee rates",
     "field.price": "Item price",
@@ -30,6 +30,6 @@
     "row.margin": "Profit margin",
     "merchant.totalCost": "Total costs",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

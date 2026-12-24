@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-24: Fixes from review: eBay ad fee now on the whole sale (shipping and tax included); annuity zero payout shows a message; yen without decimals; all CSV downloads have translated headings and open correctly in Excel; currency menu says "Default"; four clearer worked examples.
 - 2026-12-24: Storage Calculator: in-depth guide with file-size and capacity tables, worked example, backup time and two more questions, in 15 languages. Tool page sections can now include a table.
 - 2026-12-24: Five more calculators (cash back, loan payoff, money counter, million to billion, price per square foot) with educational sections, in 15 languages.
 - 2026-12-24: Review fixes: mortgage worked example (yearly tax and insurance) in 15 languages; empty optional boxes count as 0; loan APR no longer changes with extra payments; an empty stock purchase row is ignored; break-even shows expected profit only once units are entered.

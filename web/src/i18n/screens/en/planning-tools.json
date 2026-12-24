@@ -83,7 +83,7 @@
     "planning.finalPayment": "Final partial payout",
     "planning.fullPayments": "Full payouts",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other",
+    "loan.currencyDefault": "Default",
     "planning.timing": "Deposit timing",
     "planning.end": "End of period",
     "planning.start": "Beginning of period"

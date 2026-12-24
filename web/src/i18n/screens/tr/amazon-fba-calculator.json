@@ -25,6 +25,6 @@
     "row.breakEven": "Başabaş fiyatı",
     "merchant.totalCost": "Toplam maliyetler",
     "forex.currency": "Para birimi",
-    "loan.currencyDefault": "Diğer"
+    "loan.currencyDefault": "Varsayılan"
   }
 }

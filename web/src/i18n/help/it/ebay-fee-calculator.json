@@ -30,7 +30,7 @@
     },
     {
       "q": "Come si calcola la commissione pubblicitaria?",
-      "a": "Come percentuale del prezzo dell'articolo, che è un'approssimazione. Lasciala a 0 se non promuovi l'inserzione."
+      "a": "In percentuale sull’importo totale della vendita, compresi spedizione e imposta inserita. Lascia 0 se non promuovi l’inserzione."
     },
     {
       "q": "I miei dati vengono caricati?",
@@ -41,7 +41,7 @@
     {
       "heading": "Come si calcola",
       "paragraphs": [
-        "La commissione usa il totale del compratore con spedizione e imposta, con tasso diverso oltre soglia. Gli annunci usano il prezzo. Sottrai commissioni, prodotto e spedizione dal ricavo; verifica la fattura."
+        "La commissione usa il totale del compratore con spedizione e imposta, con tasso diverso oltre soglia. La commissione pubblicitaria è calcolata sull’intera vendita, compresi spedizione e imposta sulle vendite. Sottrai commissioni, prodotto e spedizione dal ricavo; verifica la fattura."
       ]
     },
     {

@@ -37,7 +37,7 @@
     {
       "heading": "Ejemplo práctico",
       "paragraphs": [
-        "Precio del coche o artículo: 30,000; Entrada: 3,000; Reembolso ofrecido: 2,000; Comisiones con devolución: 0; Comisiones con tasa baja: 0; Interés normal (%): 7%; Interés reducido (%): 1.9%; Plazo (meses): 60; P = 25,000 / 27,000."
+        "Un coche de 30,000 con 3,000 de entrada a 60 meses, sin otros cargos. Con 2,000 de reembolso al 7% pides 25,000 y pagas 495.03 al mes. Con el tipo del 1.9% pides 27,000 y pagas 472.07 al mes. El tipo bajo cuesta 1,377.60 menos en total."
       ]
     }
   ]

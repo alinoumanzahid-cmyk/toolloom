@@ -37,7 +37,7 @@
     {
       "heading": "Örnek hesaplama",
       "paragraphs": [
-        "Kredi tutarı: 10,000; Yeni kredinin masrafı (%): 3%; Ücreti krediye ekle: 10,300; Ücreti peşin öde: 10,000 + 300; Yeni kredinin faizi (%): 6%; Yeni kredinin vadesi (ay): 36."
+        "İki borç: %24 faizli 6,000, ayda 200 ödeniyor; %20 faizli 4,000, ayda 150. Bunları %3 ücreti eklenmiş, %6 faizli 36 aylık krediye taşıyın. Yeni taksit 350 yerine 313.35, faiz ve ücret 4,589.04 yerine 1,280.43 olur ve 3,308.61 tasarruf edersiniz."
       ]
     }
   ]

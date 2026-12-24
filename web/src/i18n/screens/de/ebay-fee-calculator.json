@@ -6,7 +6,7 @@
     "error.number": "{label}: Geben Sie eine Zahl ein.",
     "error.negative": "{label} darf nicht negativ sein.",
     "error.max": "{label} darf nicht größer als {max} sein.",
-    "note": "Die Voreinstellungen sind der übliche US-Satz von eBay für die meisten Kategorien, wie im Dezember 2026 veröffentlicht. Die Sätze hängen von Kategorie und Shop-Abonnement ab. Prüfen Sie daher die Gebührenseite von eBay und passen Sie die Felder an. Die Werbegebühr wird auf den Artikelpreis berechnet.",
+    "note": "Die Voreinstellungen sind der übliche US-Satz von eBay für die meisten Kategorien, wie im Dezember 2026 veröffentlicht. Die Sätze hängen von Kategorie und Shop-Abonnement ab. Prüfen Sie daher die Gebührenseite von eBay und passen Sie die Felder an. Die Werbegebühr wird auf den gesamten Verkauf berechnet, einschließlich Versand und Umsatzsteuer.",
     "group.sale": "Ihr Verkauf",
     "group.rates": "eBay-Gebührensätze",
     "field.price": "Artikelpreis",
@@ -30,6 +30,6 @@
     "row.margin": "Gewinnmarge",
     "merchant.totalCost": "Gesamtkosten",
     "forex.currency": "Währung",
-    "loan.currencyDefault": "Andere"
+    "loan.currencyDefault": "Standard"
   }
 }

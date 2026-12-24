@@ -37,7 +37,7 @@
     {
       "heading": "Exemple chiffré",
       "paragraphs": [
-        "Loyer mensuel perçu: 1,500; Vacance locative (%): 10%; Charges mensuelles hors prêt: 400; Mensualité du prêt: 800; Revenu net d’exploitation annuel = (1,350 − 400) × 12 = 11,400; Flux mensuel = 150; Loyer mensuel d’équilibre ≈ 1,333.33."
+        "Supposons un loyer de 1,500 par mois, un bien vide 10 % du temps, 400 de dépenses mensuelles et, selon le prix, l’apport, le taux et la durée, une mensualité de 800. Le revenu net d’exploitation annuel est (1,350 − 400) × 12 = 11,400. Le flux mensuel est 1,350 − 400 − 800 = 150 et le loyer d’équilibre est d’environ 1,333.33."
       ]
     }
   ]

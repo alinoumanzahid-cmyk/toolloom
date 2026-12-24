@@ -29,7 +29,7 @@
     "col.balance": "Saldo",
     "schedule.showAll": "Mostrar todos los pagos mensuales ({n})",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra",
+    "loan.currencyDefault": "Predeterminada",
     "extra": "Pago extra cada mes",
     "saved": "Intereses ahorrados",
     "loan.actualPayment": "Cuota mensual con extra",

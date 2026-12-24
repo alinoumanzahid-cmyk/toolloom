@@ -37,7 +37,7 @@
     {
       "heading": "Exemple chiffré",
       "paragraphs": [
-        "Montant du prêt: 10,000; Frais du nouveau prêt (%): 3%; Financer les frais: 10,300; Payer les frais immédiatement: 10,000 + 300; Taux du nouveau prêt (%): 6%; Durée du nouveau prêt (mois): 36."
+        "Deux dettes : 6,000 à 24 % avec 200 par mois, et 4,000 à 20 % avec 150. Elles passent sur un prêt à 6 % sur 36 mois avec 3 % de frais ajoutés. La mensualité devient 313.35 au lieu de 350, intérêts et frais font 1,280.43 au lieu de 4,589.04, soit 3,308.61 d’économie."
       ]
     }
   ]

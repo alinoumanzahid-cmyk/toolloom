@@ -81,6 +81,6 @@
     "debt.financed": "费用计入新贷款",
     "debt.upfront": "预先支付费用",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

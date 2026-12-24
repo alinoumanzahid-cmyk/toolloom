@@ -29,7 +29,7 @@
     "col.balance": "残高",
     "schedule.showAll": "毎月の返済をすべて表示（{n}）",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他",
+    "loan.currencyDefault": "指定なし",
     "extra": "毎月の繰上返済額",
     "saved": "節約できる利息",
     "loan.actualPayment": "追加返済込み月額",

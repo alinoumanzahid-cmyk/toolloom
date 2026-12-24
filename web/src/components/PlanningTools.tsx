@@ -1,5 +1,7 @@
 'use client';
 
+import { downloadCsv } from '@/lib/csv';
+import { csvHeadings } from '@/lib/csv-headings';
 import { useState } from 'react';
 import { ACCOUNT_CURRENCIES, formatAccountMoney, formatMoney } from '@/lib/finance/money';
 import * as f from '@/lib/finance/planning';
@@ -72,7 +74,9 @@ export function PlanningTools({ variant }: { variant: PlanningVariant }) {
       const p = f.annuityPayment(n.sum, n.rate, per, n.years);
       const total = p * Math.round(n.years * per);
       out = { label: s(perYear === '12' ? 'perMonth' : 'perYearOut'), main: money(p), rows: [[s('totalOut'), money(total), 'pl-a'], [s('growth'), money(total - n.sum), 'pl-b']] };
-    } else if (n.payout > 0) {
+    } else if (n.payout === 0) {
+      error = s('error.values');
+    } else {
       const periods = f.payoutPeriods(n.sum, n.rate, per, n.payout);
       if (periods === null) out = { label: s('lasts'), main: s('forever'), rows: [] };
       else {
@@ -88,12 +92,10 @@ export function PlanningTools({ variant }: { variant: PlanningVariant }) {
 
   if (ok && variant === 'cashback' && !out) error = s('error.values');
   const exportRows = () => {
-    const headings = out?.table ? ['Year','Depreciation','Accumulated','Book value','Currency'] : ['Year','Roth IRA','Taxed account','Paid in','Currency'];
+    const headings = out?.table ? csvHeadings(locale, 'year', 'depreciation', 'accumulated', 'bookValue', 'currency') : csvHeadings(locale, 'year', 'rothIra', 'taxedAccount', 'paidIn', 'currency');
     const rows = out?.table?.map(row => [row.year,row.expense,row.accumulated,row.value,currency]) ??
       out?.rothRows?.map(row => [row.year,row.roth,row.taxed,row.paidIn,currency]) ?? [];
-    const url = URL.createObjectURL(new Blob([[headings,...rows].map(row=>row.join(',')).join('\n')],{type:'text/csv;charset=utf-8'}));
-    const link=document.createElement('a'); link.href=url; link.download=variant+'-schedule.csv'; link.click();
-    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    downloadCsv(variant+'-schedule.csv', [headings, ...rows]);
   };
   return (
     <div>

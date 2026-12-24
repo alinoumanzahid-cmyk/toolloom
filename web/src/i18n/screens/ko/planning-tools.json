@@ -83,7 +83,7 @@
     "planning.finalPayment": "최종 일부 지급액",
     "planning.fullPayments": "전액 지급 횟수",
     "forex.currency": "통화",
-    "loan.currencyDefault": "기타",
+    "loan.currencyDefault": "기본값",
     "planning.timing": "입금 시점",
     "planning.end": "기간 종료",
     "planning.start": "기간 시작"

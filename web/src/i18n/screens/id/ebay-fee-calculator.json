@@ -6,7 +6,7 @@
     "error.number": "{label}: masukkan angka.",
     "error.negative": "{label} tidak boleh negatif.",
     "error.max": "{label} tidak boleh lebih dari {max}.",
-    "note": "Nilai awalnya adalah tarif standar eBay AS untuk sebagian besar kategori seperti yang dicantumkan pada Desember 2026. Tarif berbeda menurut kategori dan langganan Store, jadi cek halaman biaya eBay lalu ubah kolomnya. Biaya iklan dihitung dari harga barang.",
+    "note": "Nilai awalnya adalah tarif standar eBay AS untuk sebagian besar kategori seperti yang dicantumkan pada Desember 2026. Tarif berbeda menurut kategori dan langganan Store, jadi cek halaman biaya eBay lalu ubah kolomnya. Biaya iklan dihitung dari seluruh nilai penjualan, termasuk ongkos kirim dan pajak penjualan.",
     "group.sale": "Penjualan Anda",
     "group.rates": "Tarif biaya eBay",
     "field.price": "Harga barang",
@@ -30,6 +30,6 @@
     "row.margin": "Margin laba",
     "merchant.totalCost": "Total biaya",
     "forex.currency": "Mata uang",
-    "loan.currencyDefault": "Lainnya"
+    "loan.currencyDefault": "Bawaan"
   }
 }

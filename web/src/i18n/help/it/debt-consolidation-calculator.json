@@ -37,7 +37,7 @@
     {
       "heading": "Esempio numerico",
       "paragraphs": [
-        "Importo del prestito: 10,000; Spese del nuovo prestito (%): 3%; Finanziare la commissione: 10,300; Pagare subito la commissione: 10,000 + 300; Tasso del nuovo prestito (%): 6%; Durata del nuovo prestito (mesi): 36."
+        "Due debiti: 6,000 al 24% con 200 al mese e 4,000 al 20% con 150. Li sposti su un prestito al 6% in 36 mesi con una commissione del 3% aggiunta. La nuova rata è 313.35 invece di 350, interessi e commissione sono 1,280.43 invece di 4,589.04 e risparmi 3,308.61."
       ]
     }
   ]

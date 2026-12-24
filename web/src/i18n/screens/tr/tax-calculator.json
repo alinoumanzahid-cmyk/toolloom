@@ -24,6 +24,6 @@
     "merchant.quantity": "Adet",
     "merchant.quantityError": "1 ile 1.000.000 arasında tam sayı girin.",
     "forex.currency": "Para birimi",
-    "loan.currencyDefault": "Diğer"
+    "loan.currencyDefault": "Varsayılan"
   }
 }

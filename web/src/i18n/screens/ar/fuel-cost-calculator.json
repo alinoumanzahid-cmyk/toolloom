@@ -32,6 +32,6 @@
     "everyday.perTraveller": "التكلفة لكل مسافر",
     "merchant.quantityError": "أدخل عدداً صحيحاً من 1 إلى 1,000,000.",
     "forex.currency": "العملة",
-    "loan.currencyDefault": "أخرى"
+    "loan.currencyDefault": "الافتراضية"
   }
 }

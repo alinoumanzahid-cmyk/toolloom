@@ -83,7 +83,7 @@
     "planning.finalPayment": "Ultimo pagamento parziale",
     "planning.fullPayments": "Pagamenti interi",
     "forex.currency": "Valuta",
-    "loan.currencyDefault": "Altro",
+    "loan.currencyDefault": "Predefinita",
     "planning.timing": "Momento del versamento",
     "planning.end": "Fine del periodo",
     "planning.start": "Inizio del periodo"

@@ -37,7 +37,7 @@
     {
       "heading": "Exemplo numérico",
       "paragraphs": [
-        "Valor do empréstimo: 10,000; Taxa do novo empréstimo (%): 3%; Adicionar taxa ao empréstimo: 10,300; Pagar taxa antecipadamente: 10,000 + 300; Juros do novo empréstimo (%): 6%; Prazo do novo empréstimo (meses): 36."
+        "Duas dívidas: 6,000 a 24% pagando 200 por mês e 4,000 a 20% pagando 150. Elas passam para um empréstimo a 6% em 36 meses com taxa de 3% somada. A nova parcela é 313.35 em vez de 350, juros e taxa somam 1,280.43 em vez de 4,589.04 e você economiza 3,308.61."
       ]
     }
   ]

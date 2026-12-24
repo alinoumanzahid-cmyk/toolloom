@@ -1,5 +1,7 @@
 'use client';
 
+import { downloadCsv } from '@/lib/csv';
+import { csvHeadings } from '@/lib/csv-headings';
 import { useState } from 'react';
 import { stockPosition, type StockLot } from '@/lib/finance/growth';
 import { ACCOUNT_CURRENCIES, formatAccountMoney } from '@/lib/finance/money';
@@ -33,14 +35,8 @@ export function StockAverageCalculator() {
   const setLot = (i: number, k: keyof LotInput, value: string) => setLots(lots.map((lot, j) => j === i ? { ...lot, [k]: value } : lot));
 
   function download() {
-    const lines = ['Purchase,Shares,Price per share,Purchase fee,Total cost,Currency', ...(parsed as StockLot[]).map((lot, index) =>
-      [index + 1, lot.shares, lot.price.toFixed(8), lot.fee.toFixed(2), (lot.shares * lot.price + lot.fee).toFixed(2), currency].join(','))];
-    const url = URL.createObjectURL(new Blob([lines.join('\n')], {type: 'text/csv;charset=utf-8'}));
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = 'stock-purchases.csv';
-    link.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    downloadCsv('stock-purchases.csv', [csvHeadings(locale, 'purchase', 'shares', 'pricePerShare', 'purchaseFee', 'totalCost', 'currency'), ...(parsed as StockLot[]).map((lot, index) =>
+      [index + 1, lot.shares, lot.price.toFixed(8), lot.fee.toFixed(2), (lot.shares * lot.price + lot.fee).toFixed(2), currency])]);
   }
 
   return (

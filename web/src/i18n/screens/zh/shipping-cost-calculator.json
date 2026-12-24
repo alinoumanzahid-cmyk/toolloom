@@ -46,6 +46,6 @@
     "merchant.quantityError": "请输入1至1,000,000的整数。",
     "merchant.shipmentTotal": "总运输成本",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Month of one-time payment",
     "loan.actualPayment": "Monthly payment including extra",
     "loan.monthsSaved": "Months saved",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

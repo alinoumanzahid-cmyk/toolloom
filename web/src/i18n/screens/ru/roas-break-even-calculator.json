@@ -24,6 +24,6 @@
     "row.targetRoas": "ROAS для прибыли {pct}%",
     "row.targetCpa": "Максимальная стоимость заказа для такой прибыли",
     "forex.currency": "Валюта",
-    "loan.currencyDefault": "Другой"
+    "loan.currencyDefault": "По умолчанию"
   }
 }

@@ -23,6 +23,6 @@
     "merchant.expectedUnits": "预计销售件数",
     "merchant.expectedProfit": "此销量下的利润",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

@@ -44,6 +44,6 @@
     "enterPayFirst": "请先输入你的薪资。",
     "everyday.bonus": "年度奖金或额外收入",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他"
+    "loan.currencyDefault": "默认"
   }
 }

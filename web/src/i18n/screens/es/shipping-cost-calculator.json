@@ -46,6 +46,6 @@
     "merchant.quantityError": "Introduce un entero de 1 a 1.000.000.",
     "merchant.shipmentTotal": "Coste total del envío",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

@@ -21,6 +21,6 @@
     "merchant.quantityError": "Introduce un entero de 1 a 1.000.000.",
     "merchant.expectedProfit": "Beneficio a este volumen",
     "forex.currency": "Moneda",
-    "loan.currencyDefault": "Otra"
+    "loan.currencyDefault": "Predeterminada"
   }
 }

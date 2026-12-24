@@ -29,7 +29,7 @@
     "col.balance": "Sisa pinjaman",
     "schedule.showAll": "Tampilkan semua angsuran bulanan ({n})",
     "forex.currency": "Mata uang",
-    "loan.currencyDefault": "Lainnya",
+    "loan.currencyDefault": "Bawaan",
     "extra": "Pembayaran tambahan per bulan",
     "saved": "Bunga yang dihemat",
     "loan.actualPayment": "Cicilan termasuk tambahan",

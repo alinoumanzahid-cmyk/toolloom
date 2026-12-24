@@ -19,6 +19,6 @@
     "everyday.excluded": "Bill amount excluded from tip",
     "everyday.excludeError": "Excluded amount must be between zero and the bill total.",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

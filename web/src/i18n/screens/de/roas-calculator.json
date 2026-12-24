@@ -19,6 +19,6 @@
     "merchant.cpa": "Kosten pro Bestellung",
     "merchant.quantityError": "Geben Sie eine ganze Zahl von 1 bis 1.000.000 ein.",
     "forex.currency": "Währung",
-    "loan.currencyDefault": "Andere"
+    "loan.currencyDefault": "Standard"
   }
 }

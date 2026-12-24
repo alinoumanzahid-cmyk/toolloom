@@ -23,6 +23,6 @@
     "merchant.expectedUnits": "Expected units sold",
     "merchant.expectedProfit": "Profit at this volume",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

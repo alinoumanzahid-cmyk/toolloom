@@ -81,6 +81,6 @@
     "debt.financed": "Ücreti krediye ekle",
     "debt.upfront": "Ücreti peşin öde",
     "forex.currency": "Para birimi",
-    "loan.currencyDefault": "Diğer"
+    "loan.currencyDefault": "Varsayılan"
   }
 }

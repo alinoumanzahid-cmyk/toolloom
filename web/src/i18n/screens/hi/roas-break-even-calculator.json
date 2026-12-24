@@ -24,6 +24,6 @@
     "row.targetRoas": "{pct}% मुनाफ़े के लिए ज़रूरी ROAS",
     "row.targetCpa": "उस मुनाफ़े के लिए प्रति ऑर्डर अधिकतम लागत",
     "forex.currency": "मुद्रा",
-    "loan.currencyDefault": "अन्य"
+    "loan.currencyDefault": "डिफ़ॉल्ट"
   }
 }

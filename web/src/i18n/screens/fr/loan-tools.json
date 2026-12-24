@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Mois du versement exceptionnel",
     "loan.actualPayment": "Mensualité avec supplément",
     "loan.monthsSaved": "Mois gagnés",
-    "loan.currencyDefault": "Autre"
+    "loan.currencyDefault": "Par défaut"
   }
 }

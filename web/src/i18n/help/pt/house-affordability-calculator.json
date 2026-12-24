@@ -37,7 +37,7 @@
     {
       "heading": "Exemplo numérico",
       "paragraphs": [
-        "Renda anual bruta: 72,000; Máximo da renda para moradia (%): 30%; Máximo da renda para todas as dívidas (%): 36%; Outras parcelas de dívidas por mês: 500; Orçamento mensal de moradia = min(1,800; 2,160 − 500) = 1,660; Taxas mensais de condomínio: 100."
+        "Renda de 72,000 por ano, outras dívidas de 500 por mês, limites de 30% e 36% e condomínio de 100. O orçamento de moradia é 1,660, sobrando 1,560 para o financiamento. Com 40,000 de entrada, 6.5% em 30 anos e sem imposto nem seguro, dá para comprar um imóvel de cerca de 286,808.88."
       ]
     }
   ]

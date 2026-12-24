@@ -19,6 +19,6 @@
     "merchant.cpa": "Custo por pedido",
     "merchant.quantityError": "Insira um inteiro de 1 a 1.000.000.",
     "forex.currency": "Moeda",
-    "loan.currencyDefault": "Outra"
+    "loan.currencyDefault": "Padrão"
   }
 }

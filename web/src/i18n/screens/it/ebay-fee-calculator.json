@@ -6,7 +6,7 @@
     "error.number": "{label}: inserisci un numero.",
     "error.negative": "{label} non può essere negativo.",
     "error.max": "{label} non può essere superiore a {max}.",
-    "note": "I valori predefiniti sono la tariffa standard USA di eBay per la maggior parte delle categorie, come indicata a dicembre 2026. Le tariffe variano in base alla categoria e all'abbonamento Store, quindi controlla la pagina delle commissioni di eBay e modifica i campi. La commissione pubblicitaria è calcolata sul prezzo dell'articolo.",
+    "note": "I valori predefiniti sono la tariffa standard USA di eBay per la maggior parte delle categorie, come indicata a dicembre 2026. Le tariffe variano in base alla categoria e all'abbonamento Store, quindi controlla la pagina delle commissioni di eBay e modifica i campi. La commissione pubblicitaria è calcolata sull’intera vendita, compresi spedizione e imposta sulle vendite.",
     "group.sale": "La tua vendita",
     "group.rates": "Tariffe eBay",
     "field.price": "Prezzo dell'articolo",
@@ -30,6 +30,6 @@
     "row.margin": "Margine di profitto",
     "merchant.totalCost": "Costi totali",
     "forex.currency": "Valuta",
-    "loan.currencyDefault": "Altro"
+    "loan.currencyDefault": "Predefinita"
   }
 }

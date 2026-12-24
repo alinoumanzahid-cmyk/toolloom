@@ -83,7 +83,7 @@
     "planning.finalPayment": "الدفعة الجزئية الأخيرة",
     "planning.fullPayments": "الدفعات الكاملة",
     "forex.currency": "العملة",
-    "loan.currencyDefault": "أخرى",
+    "loan.currencyDefault": "الافتراضية",
     "planning.timing": "توقيت الإيداع",
     "planning.end": "نهاية الفترة",
     "planning.start": "بداية الفترة"

@@ -24,6 +24,6 @@
     "row.targetRoas": "ROAS المطلوب لربح {pct}%",
     "row.targetCpa": "أعلى تكلفة للطلب لتحقيق هذا الربح",
     "forex.currency": "العملة",
-    "loan.currencyDefault": "أخرى"
+    "loan.currencyDefault": "الافتراضية"
   }
 }

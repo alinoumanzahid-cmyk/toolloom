@@ -83,7 +83,7 @@
     "planning.finalPayment": "最后部分款项",
     "planning.fullPayments": "全额支付次数",
     "forex.currency": "货币",
-    "loan.currencyDefault": "其他",
+    "loan.currencyDefault": "默认",
     "planning.timing": "存入时间",
     "planning.end": "期末",
     "planning.start": "期初"

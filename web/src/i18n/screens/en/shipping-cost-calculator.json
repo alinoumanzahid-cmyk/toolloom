@@ -46,6 +46,6 @@
     "merchant.quantityError": "Enter a whole number from 1 to 1,000,000.",
     "merchant.shipmentTotal": "Total shipment cost",
     "forex.currency": "Currency",
-    "loan.currencyDefault": "Other"
+    "loan.currencyDefault": "Default"
   }
 }

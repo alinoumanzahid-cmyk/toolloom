@@ -23,6 +23,6 @@
     "merchant.expectedUnits": "Erwartete Absatzmenge",
     "merchant.expectedProfit": "Gewinn bei dieser Menge",
     "forex.currency": "Währung",
-    "loan.currencyDefault": "Andere"
+    "loan.currencyDefault": "Standard"
   }
 }

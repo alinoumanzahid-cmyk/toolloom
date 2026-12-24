@@ -81,6 +81,6 @@
     "debt.financed": "手数料を借入に組み入れる",
     "debt.upfront": "手数料を前払いする",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

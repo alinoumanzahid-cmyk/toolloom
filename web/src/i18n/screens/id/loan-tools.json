@@ -54,6 +54,6 @@
     "loan.lumpMonth": "Bulan pembayaran satu kali",
     "loan.actualPayment": "Cicilan termasuk tambahan",
     "loan.monthsSaved": "Bulan dihemat",
-    "loan.currencyDefault": "Lainnya"
+    "loan.currencyDefault": "Bawaan"
   }
 }

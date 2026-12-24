@@ -25,6 +25,6 @@
     "row.breakEven": "損益分岐価格",
     "merchant.totalCost": "総費用",
     "forex.currency": "通貨",
-    "loan.currencyDefault": "その他"
+    "loan.currencyDefault": "指定なし"
   }
 }

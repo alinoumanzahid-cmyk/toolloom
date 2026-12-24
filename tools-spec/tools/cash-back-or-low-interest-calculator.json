@@ -56,7 +56,7 @@
     {
       "heading": "Worked example",
       "paragraphs": [
-        "Car or item price: 30,000; Down payment: 3,000; Cash back offered: 2,000; Fees with cash back: 0; Fees with low rate: 0; Normal interest rate (%): 7%; Low interest rate (%): 1.9%; Loan term (months): 60; P = 25,000 / 27,000."
+        "A 30,000 car with 3,000 down over 60 months, no extra fees. Taking 2,000 cash back at 7% means borrowing 25,000 and paying 495.03 a month. Taking the 1.9% rate means borrowing 27,000 and paying 472.07 a month. The low rate costs 1,377.60 less in total."
       ]
     }
   ]

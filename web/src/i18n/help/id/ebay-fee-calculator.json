@@ -30,7 +30,7 @@
     },
     {
       "q": "Bagaimana biaya iklan dihitung?",
-      "a": "Sebagai persentase dari harga barang, yang merupakan perkiraan. Biarkan di 0 jika Anda tidak mempromosikan listing."
+      "a": "Sebagai persentase dari total nilai penjualan, termasuk ongkos kirim dan pajak yang Anda isi. Biarkan 0 jika iklan tidak dipromosikan."
     },
     {
       "q": "Apakah data saya diunggah?",
@@ -41,7 +41,7 @@
     {
       "heading": "Cara menghitung",
       "paragraphs": [
-        "Biaya akhir memakai total pembeli termasuk pengiriman dan pajak, dengan tarif lain di atas ambang. Iklan memakai harga barang. Kurangi biaya, produk dan ongkir dari pendapatan; periksa tagihan."
+        "Biaya akhir memakai total pembeli termasuk pengiriman dan pajak, dengan tarif lain di atas ambang. Biaya iklan dihitung dari seluruh nilai penjualan, termasuk ongkos kirim dan pajak penjualan. Kurangi biaya, produk dan ongkir dari pendapatan; periksa tagihan."
       ]
     },
     {

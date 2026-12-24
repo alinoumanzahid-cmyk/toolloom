@@ -20,6 +20,6 @@
     "marginDef": "Marge (bénéfice sur le prix)",
     "note": "La majoration est le bénéfice divisé par le coût. La marge est le bénéfice divisé par le prix de vente, elle est donc toujours plus faible.",
     "forex.currency": "Devise",
-    "loan.currencyDefault": "Autre"
+    "loan.currencyDefault": "Par défaut"
   }
 }

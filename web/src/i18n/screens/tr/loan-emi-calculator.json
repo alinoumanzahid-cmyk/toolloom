@@ -29,7 +29,7 @@
     "col.balance": "Kalan borç",
     "schedule.showAll": "Tüm aylık ödemeleri göster ({n})",
     "forex.currency": "Para birimi",
-    "loan.currencyDefault": "Diğer",
+    "loan.currencyDefault": "Varsayılan",
     "extra": "Her ay ek ödeme",
     "saved": "Kazanılan faiz",
     "loan.actualPayment": "Ek dahil aylık ödeme",

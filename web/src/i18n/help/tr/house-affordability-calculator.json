@@ -37,7 +37,7 @@
     {
       "heading": "Örnek hesaplama",
       "paragraphs": [
-        "Yıllık brüt gelir: 72,000; Gelirin konuta azami payı (%): 30%; Gelirin tüm borçlara azami payı (%): 36%; Diğer aylık borç ödemeleri: 500; Aylık konut bütçesi = min(1,800; 2,160 − 500) = 1,660; Aylık aidat: 100."
+        "Yıllık gelir 72,000, diğer borçlar ayda 500, sınırlar %30 ve %36, aidat 100. Konut bütçesi 1,660’tır; krediye 1,560 kalır. 40,000 peşinat, 30 yıl %6.5 ve vergi ile sigorta olmadan yaklaşık 286,808.88 değerinde ev alabilirsiniz."
       ]
     }
   ]

@@ -23,6 +23,6 @@
     "merchant.expectedUnits": "Perkiraan unit terjual",
     "merchant.expectedProfit": "Laba pada volume ini",
     "forex.currency": "Mata uang",
-    "loan.currencyDefault": "Lainnya"
+    "loan.currencyDefault": "Bawaan"
   }
 }

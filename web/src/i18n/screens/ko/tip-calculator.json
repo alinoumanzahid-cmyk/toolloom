@@ -19,6 +19,6 @@
     "everyday.excluded": "팁 계산에서 제외할 청구액",
     "everyday.excludeError": "제외 금액은 0과 청구 총액 사이여야 합니다.",
     "forex.currency": "통화",
-    "loan.currencyDefault": "기타"
+    "loan.currencyDefault": "기본값"
   }
 }

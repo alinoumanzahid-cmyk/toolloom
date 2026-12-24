@@ -21,6 +21,6 @@
     "merchant.quantityError": "أدخل عدداً صحيحاً من 1 إلى 1,000,000.",
     "merchant.expectedProfit": "الربح عند هذا الحجم",
     "forex.currency": "العملة",
-    "loan.currencyDefault": "أخرى"
+    "loan.currencyDefault": "الافتراضية"
   }
 }
