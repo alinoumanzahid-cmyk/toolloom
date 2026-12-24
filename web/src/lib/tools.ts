@@ -1,7 +1,7 @@
 import generated from '@/generated/tools.json';
 
 export type Faq = { q: string; a: string };
-export type ToolSection = { heading: string; paragraphs: string[] };
+export type ToolSection = { heading: string; paragraphs: string[]; table?: string[][] };
 export type Tool = {
   slug: string;
   name: string;

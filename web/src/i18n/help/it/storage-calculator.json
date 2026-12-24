@@ -37,8 +37,120 @@
       "a": "No. Usa l'intera capacità che inserisci. Lascia un po' di spazio libero per il sistema e per gli usi futuri."
     },
     {
+      "q": "Quanti minuti di video 4K entrano in 128 GB?",
+      "a": "A 175 MB al minuto, al massimo circa 730 minuti, cioè 12 ore, senza altro salvato. Più fotogrammi e ProRes occupano molto di più."
+    },
+    {
+      "q": "Come trovo la dimensione delle mie foto o video?",
+      "a": "Apri i dettagli del file: il pulsante info nell’app foto o le proprietà sul computer. Usa un valore tipico, non il massimo."
+    },
+    {
       "q": "I miei dati vengono salvati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quanto pesano i file più comuni?",
+      "paragraphs": [
+        "Per usare il contatore serve la dimensione di un file. Il dato più preciso è il tuo: apri i dettagli di alcune foto o video recenti e prendine uno tipico. In mancanza, i valori qui sotto sono un buon punto di partenza."
+      ],
+      "table": [
+        [
+          "File",
+          "Dimensione da inserire",
+          "Da dove viene il dato"
+        ],
+        [
+          "Foto da telefono, circa 12 megapixel",
+          "4 MB",
+          "Stima comune. Le foto reali vanno spesso da 2 a 8 MB."
+        ],
+        [
+          "Video 4K a 30 fps (HEVC), 1 minuto",
+          "175 MB",
+          "Apple indica che un minuto può occupare di più."
+        ],
+        [
+          "Video 4K a 30 fps (ProRes 422 HQ), 1 minuto",
+          "6.6 GB",
+          "Apple indica che un minuto può occupare di più."
+        ],
+        [
+          "Brano di 4 minuti a 320 kbps",
+          "9.6 MB",
+          "Calcolato dal bitrate."
+        ],
+        [
+          "Brano di 4 minuti a 128 kbps",
+          "3.8 MB",
+          "Calcolato dal bitrate."
+        ]
+      ]
+    },
+    {
+      "heading": "Cosa entra da 64 GB a 1 TB?",
+      "paragraphs": [
+        "Ogni colonna presume che il supporto contenga solo quel tipo di file, con foto da 4 MB, 175 MB al minuto di video 4K e brani da 9.6 MB. Lo spazio reale è minore, quindi sono limiti massimi."
+      ],
+      "table": [
+        [
+          "Capacità",
+          "Foto",
+          "Ore di video 4K",
+          "Brani"
+        ],
+        [
+          "64 GB",
+          "16,000",
+          "6",
+          "6,600"
+        ],
+        [
+          "128 GB",
+          "32,000",
+          "12",
+          "13,300"
+        ],
+        [
+          "256 GB",
+          "64,000",
+          "24",
+          "26,600"
+        ],
+        [
+          "512 GB",
+          "128,000",
+          "48",
+          "53,300"
+        ],
+        [
+          "1 TB",
+          "250,000",
+          "95",
+          "104,000"
+        ]
+      ]
+    },
+    {
+      "heading": "Perché lo spazio è meno di quello sulla scatola",
+      "paragraphs": [
+        "I produttori contano 1 GB come 1,000,000,000 byte. Windows conta a passi di 1,024 ma scrive sempre GB, perciò 1 TB appare come circa 931 GB. Sono gli stessi byte misurati con un’unità più grande. Le versioni recenti di macOS contano come la scatola.",
+        "C’è anche spazio davvero occupato: il file system ne ha bisogno, e telefono o computer contengono già sistema e app. Per vedere lo spazio libero apri Impostazioni, Generali, Spazio iPhone su iPhone, Impostazioni, Archiviazione sulla maggior parte degli Android, o le proprietà del disco sul computer."
+      ]
+    },
+    {
+      "heading": "Quanto spazio ti serve? Un esempio",
+      "paragraphs": [
+        "Conta ciò che conservi, moltiplica per la dimensione e somma. 5,000 foto da 4 MB sono 20 GB. Un’ora di video 4K a 175 MB al minuto sono 10.5 GB. 1,000 brani da 9.6 MB sono 9.6 GB. In totale circa 40 GB.",
+        "Poi lascia margine per crescere. Aggiungendo circa un terzo si arriva a 53 GB: una scheda da 64 GB basterebbe con poco avanzo. Un telefono da 64 GB sarebbe stretto, perché sistema e app occupano spazio, e 128 GB è più sicuro. Il terzo in più è un nostro consiglio, non una regola."
+      ]
+    },
+    {
+      "heading": "Quanto dura un backup",
+      "paragraphs": [
+        "La velocità di internet è in megabit e le dimensioni in byte, e un byte ha 8 bit. Per stimare il tempo in secondi moltiplica i GB per 8,000 e dividi per la velocità in Mbps. Caricare 100 GB a 20 Mbps richiede circa 40,000 secondi, cioè 11 ore. I backup cloud usano l’upload, spesso molto più lento del download."
+      ]
     }
   ]
 }

@@ -1,44 +1,156 @@
 {
- "howTo": [
-  "Para converter, digite um tamanho e escolha a unidade que você tem e a que você quer.",
-  "Para planejar o armazenamento, digite a capacidade do disco, do celular ou do cartão.",
-  "Digite o tamanho típico de um arquivo, como 5 MB para uma foto.",
-  "Veja quantos arquivos cabem."
- ],
- "benefits": [
-  "Lida com unidades decimais (GB, usadas pelos fabricantes de discos) e binárias (GiB, usadas por muitos sistemas operacionais).",
-  "Explica por que um disco de 512 GB aparece como cerca de 477 GiB em alguns computadores.",
-  "Calcula quantas fotos, músicas ou vídeos cabem antes de você comprar um cartão ou um disco.",
-  "Privado e instantâneo: nada sai do seu navegador."
- ],
- "examples": [
-  "512 GB são 476,837 GiB, e é por isso que um disco novo parece menor que o anunciado.",
-  "Um cartão de 64 GB comporta 12.800 fotos de 5 MB cada."
- ],
- "faq": [
-  {
-   "q": "Qual é a diferença entre GB e GiB?",
-   "a": "Um gigabyte (GB) são 1.000.000.000 de bytes. Um gibibyte (GiB) são 1.073.741.824 bytes. Os fabricantes de discos usam GB, enquanto alguns sistemas operacionais mostram GiB mas escrevem GB, e por isso o disco parece menor."
-  },
-  {
-   "q": "Por que meu disco novo mostra menos espaço do que o anunciado?",
-   "a": "O fabricante conta 1 GB como 1.000.000.000 de bytes, enquanto o seu computador pode contar em passos de 1.024. Anunciados 512 GB aparecem como cerca de 477 GiB. A formatação usa um pouco mais."
-  },
-  {
-   "q": "Quantas fotos cabem em um cartão de 64 GB?",
-   "a": "Depende do tamanho da foto. Com 5 MB cada, um cartão de 64 GB comporta cerca de 12.800 fotos. Use a segunda calculadora para testar o tamanho do seu arquivo."
-  },
-  {
-   "q": "1 KB são 1.000 ou 1.024 bytes?",
-   "a": "Os dois são usados. Pela regra, KB significa 1.000 bytes e KiB significa 1.024 bytes. Esta calculadora deixa você escolher qualquer um."
-  },
-  {
-   "q": "A contagem de arquivos reserva espaço para o sistema?",
-   "a": "Não. Ela usa toda a capacidade que você informar. Deixe um pouco de espaço livre para o sistema e para uso futuro."
-  },
-  {
-   "q": "Meus dados são guardados?",
-   "a": "Não. Tudo é calculado no seu navegador."
-  }
- ]
+  "howTo": [
+    "Para converter, digite um tamanho e escolha a unidade que você tem e a que você quer.",
+    "Para planejar o armazenamento, digite a capacidade do disco, do celular ou do cartão.",
+    "Digite o tamanho típico de um arquivo, como 5 MB para uma foto.",
+    "Veja quantos arquivos cabem."
+  ],
+  "benefits": [
+    "Lida com unidades decimais (GB, usadas pelos fabricantes de discos) e binárias (GiB, usadas por muitos sistemas operacionais).",
+    "Explica por que um disco de 512 GB aparece como cerca de 477 GiB em alguns computadores.",
+    "Calcula quantas fotos, músicas ou vídeos cabem antes de você comprar um cartão ou um disco.",
+    "Privado e instantâneo: nada sai do seu navegador."
+  ],
+  "examples": [
+    "512 GB são 476,837 GiB, e é por isso que um disco novo parece menor que o anunciado.",
+    "Um cartão de 64 GB comporta 12.800 fotos de 5 MB cada."
+  ],
+  "faq": [
+    {
+      "q": "Qual é a diferença entre GB e GiB?",
+      "a": "Um gigabyte (GB) são 1.000.000.000 de bytes. Um gibibyte (GiB) são 1.073.741.824 bytes. Os fabricantes de discos usam GB, enquanto alguns sistemas operacionais mostram GiB mas escrevem GB, e por isso o disco parece menor."
+    },
+    {
+      "q": "Por que meu disco novo mostra menos espaço do que o anunciado?",
+      "a": "O fabricante conta 1 GB como 1.000.000.000 de bytes, enquanto o seu computador pode contar em passos de 1.024. Anunciados 512 GB aparecem como cerca de 477 GiB. A formatação usa um pouco mais."
+    },
+    {
+      "q": "Quantas fotos cabem em um cartão de 64 GB?",
+      "a": "Depende do tamanho da foto. Com 5 MB cada, um cartão de 64 GB comporta cerca de 12.800 fotos. Use a segunda calculadora para testar o tamanho do seu arquivo."
+    },
+    {
+      "q": "1 KB são 1.000 ou 1.024 bytes?",
+      "a": "Os dois são usados. Pela regra, KB significa 1.000 bytes e KiB significa 1.024 bytes. Esta calculadora deixa você escolher qualquer um."
+    },
+    {
+      "q": "A contagem de arquivos reserva espaço para o sistema?",
+      "a": "Não. Ela usa toda a capacidade que você informar. Deixe um pouco de espaço livre para o sistema e para uso futuro."
+    },
+    {
+      "q": "Quantos minutos de vídeo 4K cabem em 128 GB?",
+      "a": "A 175 MB por minuto, no máximo cerca de 730 minutos, ou 12 horas, sem mais nada guardado. Mais quadros por segundo e ProRes usam muito mais."
+    },
+    {
+      "q": "Como descubro o tamanho das minhas fotos ou vídeos?",
+      "a": "Abra os detalhes do arquivo: o botão de informação no app de fotos ou as propriedades no computador. Use um valor típico, não o maior."
+    },
+    {
+      "q": "Meus dados são guardados?",
+      "a": "Não. Tudo é calculado no seu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qual o tamanho dos arquivos comuns?",
+      "paragraphs": [
+        "Para usar o contador você precisa do tamanho de um arquivo. O número mais exato é o seu: abra os detalhes de algumas fotos ou vídeos recentes e escolha um típico. Se ainda não tiver, os valores abaixo são um bom ponto de partida."
+      ],
+      "table": [
+        [
+          "Arquivo",
+          "Tamanho a informar",
+          "Origem do número"
+        ],
+        [
+          "Foto de celular, cerca de 12 megapixels",
+          "4 MB",
+          "Estimativa comum. Fotos reais costumam ter de 2 a 8 MB."
+        ],
+        [
+          "Vídeo 4K a 30 fps (HEVC), 1 minuto",
+          "175 MB",
+          "A Apple informa que um minuto pode usar mais que isso."
+        ],
+        [
+          "Vídeo 4K a 30 fps (ProRes 422 HQ), 1 minuto",
+          "6.6 GB",
+          "A Apple informa que um minuto pode usar mais que isso."
+        ],
+        [
+          "Música de 4 minutos a 320 kbps",
+          "9.6 MB",
+          "Calculado pela taxa de bits."
+        ],
+        [
+          "Música de 4 minutos a 128 kbps",
+          "3.8 MB",
+          "Calculado pela taxa de bits."
+        ]
+      ]
+    },
+    {
+      "heading": "Quanto cabe de 64 GB a 1 TB?",
+      "paragraphs": [
+        "Cada coluna supõe que o drive guarda só aquele tipo de arquivo, com fotos de 4 MB, 175 MB por minuto de vídeo 4K e músicas de 9.6 MB. O espaço real é menor, portanto são limites máximos."
+      ],
+      "table": [
+        [
+          "Capacidade",
+          "Fotos",
+          "Horas de vídeo 4K",
+          "Músicas"
+        ],
+        [
+          "64 GB",
+          "16,000",
+          "6",
+          "6,600"
+        ],
+        [
+          "128 GB",
+          "32,000",
+          "12",
+          "13,300"
+        ],
+        [
+          "256 GB",
+          "64,000",
+          "24",
+          "26,600"
+        ],
+        [
+          "512 GB",
+          "128,000",
+          "48",
+          "53,300"
+        ],
+        [
+          "1 TB",
+          "250,000",
+          "95",
+          "104,000"
+        ]
+      ]
+    },
+    {
+      "heading": "Por que há menos espaço do que a caixa diz",
+      "paragraphs": [
+        "Os fabricantes contam 1 GB como 1,000,000,000 bytes. O Windows conta de 1,024 em 1,024, mas continua escrevendo GB, e um drive de 1 TB aparece com cerca de 931 GB. São os mesmos bytes medidos com uma unidade maior. Versões recentes do macOS contam como a caixa.",
+        "Há também espaço realmente usado: o sistema de arquivos precisa de espaço, e um celular ou computador já traz o sistema e os apps. Para ver o que está livre, abra Ajustes, Geral, Armazenamento do iPhone no iPhone, Configurações, Armazenamento na maioria dos Android, ou as propriedades do disco no computador."
+      ]
+    },
+    {
+      "heading": "De quanto espaço você precisa? Um exemplo",
+      "paragraphs": [
+        "Conte o que você guarda, multiplique pelo tamanho de cada um e some. 5,000 fotos de 4 MB são 20 GB. Uma hora de vídeo 4K a 175 MB por minuto são 10.5 GB. 1,000 músicas de 9.6 MB são 9.6 GB. Juntos, cerca de 40 GB.",
+        "Depois deixe folga para crescer. Somar cerca de um terço dá uns 53 GB, então um cartão de 64 GB guardaria os arquivos com pouca sobra. Um celular de 64 GB ficaria apertado, pois o sistema e os apps também ocupam, e 128 GB é mais seguro. O terço extra é uma sugestão nossa, não uma regra."
+      ]
+    },
+    {
+      "heading": "Quanto demora um backup",
+      "paragraphs": [
+        "A velocidade da internet é dada em megabits e o tamanho em bytes, e um byte tem 8 bits. Para estimar o tempo em segundos, multiplique os GB por 8,000 e divida pela velocidade em Mbps. Enviar 100 GB a 20 Mbps leva cerca de 40,000 segundos, ou 11 horas. Backups na nuvem usam a velocidade de envio, muitas vezes bem menor que a de download."
+      ]
+    }
+  ]
 }

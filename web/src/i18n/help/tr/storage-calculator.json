@@ -37,8 +37,120 @@
       "a": "Hayır. Girdiğiniz kapasitenin tamamını kullanır. Sistem ve ileride kullanım için biraz boş yer bırakın."
     },
     {
+      "q": "128 GB’a kaç dakika 4K video sığar?",
+      "a": "Dakikası 175 MB ile, başka bir şey yoksa en fazla yaklaşık 730 dakika, yani 12 saat. Yüksek kare hızı ve ProRes çok daha fazla yer ister."
+    },
+    {
+      "q": "Fotoğraf veya videolarımın boyutunu nasıl bulurum?",
+      "a": "Dosya ayrıntılarını açın: fotoğraf uygulamasındaki bilgi düğmesi veya bilgisayarda özellikler. En büyüğü değil, tipik bir değeri alın."
+    },
+    {
       "q": "Verilerim saklanıyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Yaygın dosyalar ne kadar yer kaplar?",
+      "paragraphs": [
+        "Sayacı kullanmak için bir dosyanın boyutu gerekir. En doğru değer kendinizinkidir: son fotoğraf veya videolarınızın ayrıntılarını açıp tipik birini alın. Henüz yoksa aşağıdaki değerler iyi bir başlangıçtır."
+      ],
+      "table": [
+        [
+          "Dosya",
+          "Girilecek boyut",
+          "Değerin kaynağı"
+        ],
+        [
+          "Telefon fotoğrafı, yaklaşık 12 megapiksel",
+          "4 MB",
+          "Yaygın tahmin. Gerçek fotoğraflar çoğunlukla 2–8 MB’tır."
+        ],
+        [
+          "30 fps 4K video (HEVC), 1 dakika",
+          "175 MB",
+          "Apple’a göre bir dakika bundan fazlasını kaplayabilir."
+        ],
+        [
+          "30 fps 4K video (ProRes 422 HQ), 1 dakika",
+          "6.6 GB",
+          "Apple’a göre bir dakika bundan fazlasını kaplayabilir."
+        ],
+        [
+          "320 kbps 4 dakikalık şarkı",
+          "9.6 MB",
+          "Bit hızından hesaplandı."
+        ],
+        [
+          "128 kbps 4 dakikalık şarkı",
+          "3.8 MB",
+          "Bit hızından hesaplandı."
+        ]
+      ]
+    },
+    {
+      "heading": "64 GB ile 1 TB arasına ne sığar?",
+      "paragraphs": [
+        "Her sütun sürücüde yalnızca o tür dosya olduğunu varsayar: 4 MB fotoğraf, 4K videonun dakikası 175 MB ve 9.6 MB şarkı. Gerçek alan daha azdır, bunlar üst sınırdır."
+      ],
+      "table": [
+        [
+          "Kapasite",
+          "Fotoğraf",
+          "4K video (saat)",
+          "Şarkı"
+        ],
+        [
+          "64 GB",
+          "16,000",
+          "6",
+          "6,600"
+        ],
+        [
+          "128 GB",
+          "32,000",
+          "12",
+          "13,300"
+        ],
+        [
+          "256 GB",
+          "64,000",
+          "24",
+          "26,600"
+        ],
+        [
+          "512 GB",
+          "128,000",
+          "48",
+          "53,300"
+        ],
+        [
+          "1 TB",
+          "250,000",
+          "95",
+          "104,000"
+        ]
+      ]
+    },
+    {
+      "heading": "Neden kutuda yazandan az yer var",
+      "paragraphs": [
+        "Üreticiler 1 GB’ı 1,000,000,000 bayt sayar. Windows 1,024’lük adımlarla sayar ama yine GB yazar; bu yüzden 1 TB’lık sürücü yaklaşık 931 GB görünür. Aynı baytlar daha büyük bir birimle ölçülmüştür. Yeni macOS sürümleri kutu gibi sayar.",
+        "Bir kısım alan gerçekten kullanılır: dosya sistemi yer ister, telefon veya bilgisayarda işletim sistemi ve uygulamalar zaten vardır. Boş alanı görmek için iPhone’da Ayarlar, Genel, iPhone Saklama Alanı, çoğu Android’de Ayarlar, Depolama, bilgisayarda disk özelliklerini açın."
+      ]
+    },
+    {
+      "heading": "Ne kadar depolamaya ihtiyacınız var? Bir örnek",
+      "paragraphs": [
+        "Sakladıklarınızı sayın, her birinin boyutuyla çarpıp toplayın. 4 MB’lık 5,000 fotoğraf 20 GB eder. Dakikası 175 MB olan bir saatlik 4K video 10.5 GB. 9.6 MB’lık 1,000 şarkı 9.6 GB. Toplam yaklaşık 40 GB.",
+        "Sonra büyüme payı bırakın. Yaklaşık üçte bir eklemek 53 GB eder; 64 GB kart dosyaları az bir boşlukla alır. 64 GB telefon dar kalır, çünkü sistem ve uygulamalar da yer kaplar; 128 GB daha güvenlidir. Bu pay bizim önerimizdir, kesin kural değildir."
+      ]
+    },
+    {
+      "heading": "Yedekleme ne kadar sürer",
+      "paragraphs": [
+        "İnternet hızı megabit, dosya boyutu bayt olarak verilir ve bir bayt 8 bittir. Süreyi saniye olarak bulmak için GB’ı 8,000 ile çarpıp Mbps hızına bölün. 100 GB’ı 20 Mbps yükleme hızıyla yedeklemek yaklaşık 40,000 saniye, yani 11 saat sürer. Bulut yedekleri yükleme hızını kullanır; bu çoğu zaman indirmeden çok yavaştır."
+      ]
     }
   ]
 }

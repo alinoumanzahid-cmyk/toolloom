@@ -37,8 +37,120 @@
       "a": "No. Usa toda la capacidad que ingreses. Deja algo de espacio libre para el sistema y para el futuro."
     },
     {
+      "q": "¿Cuántos minutos de vídeo 4K caben en 128 GB?",
+      "a": "A 175 MB por minuto, como máximo unos 730 minutos, o 12 horas, si no hay nada más. Más fotogramas y ProRes ocupan mucho más."
+    },
+    {
+      "q": "¿Cómo sé cuánto ocupan mis fotos o vídeos?",
+      "a": "Abre los detalles del archivo: el botón de información en la app de fotos, o las propiedades en un ordenador. Usa un valor típico, no el mayor."
+    },
+    {
       "q": "¿Se guardan mis datos?",
       "a": "No. Todo se calcula en tu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "¿Cuánto ocupan los archivos habituales?",
+      "paragraphs": [
+        "Para usar el contador necesitas el tamaño de un archivo. La cifra más exacta es la tuya: abre los detalles o propiedades de algunas fotos o vídeos recientes y toma uno típico. Si aún no tienes, estas cifras son un buen punto de partida."
+      ],
+      "table": [
+        [
+          "Archivo",
+          "Tamaño a introducir",
+          "De dónde sale la cifra"
+        ],
+        [
+          "Foto de móvil, unos 12 megapíxeles",
+          "4 MB",
+          "Estimación común. Las fotos reales suelen ir de 2 a 8 MB."
+        ],
+        [
+          "Vídeo 4K a 30 fps (HEVC), 1 minuto",
+          "175 MB",
+          "Apple indica que un minuto puede ocupar más."
+        ],
+        [
+          "Vídeo 4K a 30 fps (ProRes 422 HQ), 1 minuto",
+          "6.6 GB",
+          "Apple indica que un minuto puede ocupar más."
+        ],
+        [
+          "Canción de 4 minutos a 320 kbps",
+          "9.6 MB",
+          "Calculado a partir de la tasa de bits."
+        ],
+        [
+          "Canción de 4 minutos a 128 kbps",
+          "3.8 MB",
+          "Calculado a partir de la tasa de bits."
+        ]
+      ]
+    },
+    {
+      "heading": "¿Cuánto cabe en 64 GB a 1 TB?",
+      "paragraphs": [
+        "Cada columna supone que la unidad solo guarda ese tipo de archivo, con fotos de 4 MB, 175 MB por minuto de vídeo 4K y canciones de 9.6 MB. El espacio real es menor, así que son límites máximos."
+      ],
+      "table": [
+        [
+          "Capacidad",
+          "Fotos",
+          "Horas de vídeo 4K",
+          "Canciones"
+        ],
+        [
+          "64 GB",
+          "16,000",
+          "6",
+          "6,600"
+        ],
+        [
+          "128 GB",
+          "32,000",
+          "12",
+          "13,300"
+        ],
+        [
+          "256 GB",
+          "64,000",
+          "24",
+          "26,600"
+        ],
+        [
+          "512 GB",
+          "128,000",
+          "48",
+          "53,300"
+        ],
+        [
+          "1 TB",
+          "250,000",
+          "95",
+          "104,000"
+        ]
+      ]
+    },
+    {
+      "heading": "Por qué tienes menos espacio del que dice la caja",
+      "paragraphs": [
+        "Los fabricantes cuentan 1 GB como 1,000,000,000 bytes. Windows cuenta de 1,024 en 1,024 pero sigue escribiendo GB, así que una unidad de 1 TB aparece como unos 931 GB. Son los mismos bytes medidos con una unidad mayor. Las versiones recientes de macOS cuentan como la caja.",
+        "Además hay espacio realmente ocupado: el sistema de archivos necesita sitio para organizar los datos, y un teléfono u ordenador ya contiene su sistema operativo y sus apps. Para ver lo que queda libre, abre Ajustes, General, Almacenamiento del iPhone en un iPhone, Ajustes, Almacenamiento en la mayoría de Android, o las propiedades del disco en un ordenador."
+      ]
+    },
+    {
+      "heading": "¿Cuánto espacio necesitas? Un ejemplo",
+      "paragraphs": [
+        "Cuenta lo que guardas, multiplica por el tamaño de cada uno y súmalo. 5,000 fotos de 4 MB son 20 GB. Una hora de vídeo 4K a 175 MB por minuto son 10.5 GB. 1,000 canciones de 9.6 MB son 9.6 GB. En total, unos 40 GB.",
+        "Después deja margen para crecer. Sumar cerca de un tercio da unos 53 GB, así que una tarjeta de 64 GB guardaría los archivos con algo de sobra. Un teléfono de 64 GB iría justo, porque el sistema y las apps también ocupan, y 128 GB es la opción más segura. El tercio extra es una sugerencia nuestra, no una regla."
+      ]
+    },
+    {
+      "heading": "Cuánto tarda una copia de seguridad",
+      "paragraphs": [
+        "La velocidad de internet se da en megabits y el tamaño de archivo en bytes, y un byte tiene 8 bits. Para estimar el tiempo en segundos, multiplica los GB por 8,000 y divide entre la velocidad en Mbps. Copiar 100 GB con 20 Mbps de subida tarda unos 40,000 segundos, unas 11 horas. Las copias en la nube usan la velocidad de subida, a menudo mucho menor que la de bajada."
+      ]
     }
   ]
 }

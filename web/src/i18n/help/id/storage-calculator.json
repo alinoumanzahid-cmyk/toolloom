@@ -37,8 +37,120 @@
       "a": "Tidak. Alat ini memakai seluruh kapasitas yang Anda masukkan. Sisakan ruang kosong untuk sistem dan keperluan mendatang."
     },
     {
+      "q": "Berapa menit video 4K muat di 128 GB?",
+      "a": "Dengan 175 MB per menit, paling banyak sekitar 730 menit atau 12 jam bila tak ada data lain. Frame rate tinggi dan ProRes jauh lebih besar."
+    },
+    {
+      "q": "Bagaimana melihat ukuran foto atau video saya?",
+      "a": "Buka detail file: tombol info di aplikasi foto atau properti di komputer. Pakai nilai yang umum, bukan yang terbesar."
+    },
+    {
       "q": "Apakah data saya disimpan?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Seberapa besar file yang umum?",
+      "paragraphs": [
+        "Untuk memakai penghitung, Anda perlu ukuran satu file. Angka paling akurat adalah milik Anda: buka detail beberapa foto atau video terbaru dan ambil yang umum. Jika belum ada, angka di bawah bisa jadi awal yang baik."
+      ],
+      "table": [
+        [
+          "File",
+          "Ukuran yang diisi",
+          "Asal angka"
+        ],
+        [
+          "Foto ponsel, sekitar 12 megapiksel",
+          "4 MB",
+          "Perkiraan umum. Foto asli sering 2 sampai 8 MB."
+        ],
+        [
+          "Video 4K 30 fps (HEVC), 1 menit",
+          "175 MB",
+          "Menurut Apple, satu menit bisa lebih dari ini."
+        ],
+        [
+          "Video 4K 30 fps (ProRes 422 HQ), 1 menit",
+          "6.6 GB",
+          "Menurut Apple, satu menit bisa lebih dari ini."
+        ],
+        [
+          "Lagu 4 menit pada 320 kbps",
+          "9.6 MB",
+          "Dihitung dari bitrate."
+        ],
+        [
+          "Lagu 4 menit pada 128 kbps",
+          "3.8 MB",
+          "Dihitung dari bitrate."
+        ]
+      ]
+    },
+    {
+      "heading": "Apa yang muat di 64 GB sampai 1 TB?",
+      "paragraphs": [
+        "Tiap kolom menganggap drive hanya berisi jenis file itu: foto 4 MB, 175 MB per menit video 4K dan lagu 9.6 MB. Ruang nyata lebih kecil, jadi ini batas atas."
+      ],
+      "table": [
+        [
+          "Kapasitas",
+          "Foto",
+          "Jam video 4K",
+          "Lagu"
+        ],
+        [
+          "64 GB",
+          "16,000",
+          "6",
+          "6,600"
+        ],
+        [
+          "128 GB",
+          "32,000",
+          "12",
+          "13,300"
+        ],
+        [
+          "256 GB",
+          "64,000",
+          "24",
+          "26,600"
+        ],
+        [
+          "512 GB",
+          "128,000",
+          "48",
+          "53,300"
+        ],
+        [
+          "1 TB",
+          "250,000",
+          "95",
+          "104,000"
+        ]
+      ]
+    },
+    {
+      "heading": "Mengapa ruangnya lebih kecil dari tulisan di kotak",
+      "paragraphs": [
+        "Produsen menghitung 1 GB sebagai 1,000,000,000 byte. Windows menghitung per 1,024 tetapi tetap menulis GB, sehingga drive 1 TB tampak sekitar 931 GB. Byte-nya sama, hanya diukur dengan satuan lebih besar. macOS versi baru menghitung seperti di kotak.",
+        "Sebagian ruang memang terpakai: sistem file butuh tempat, dan ponsel atau komputer sudah berisi sistem operasi dan aplikasi. Untuk melihat ruang kosong, buka Pengaturan, Umum, Penyimpanan iPhone di iPhone, Setelan, Penyimpanan di kebanyakan Android, atau properti drive di komputer."
+      ]
+    },
+    {
+      "heading": "Berapa penyimpanan yang Anda butuhkan? Contoh",
+      "paragraphs": [
+        "Hitung yang Anda simpan, kalikan dengan ukurannya, lalu jumlahkan. 5,000 foto 4 MB adalah 20 GB. Satu jam video 4K 175 MB per menit adalah 10.5 GB. 1,000 lagu 9.6 MB adalah 9.6 GB. Total sekitar 40 GB.",
+        "Lalu sisakan ruang untuk tambahan. Menambah kira-kira sepertiga menjadi 53 GB, jadi kartu 64 GB cukup dengan sedikit sisa. Ponsel 64 GB akan sempit karena sistem dan aplikasi juga butuh ruang, 128 GB lebih aman. Sepertiga tambahan itu saran kami, bukan aturan."
+      ]
+    },
+    {
+      "heading": "Berapa lama pencadangan",
+      "paragraphs": [
+        "Kecepatan internet ditulis dalam megabit, ukuran file dalam byte, dan satu byte 8 bit. Untuk memperkirakan waktu dalam detik, kalikan GB dengan 8,000 lalu bagi dengan kecepatan Mbps. Mencadangkan 100 GB pada unggah 20 Mbps butuh sekitar 40,000 detik atau 11 jam. Cadangan cloud memakai kecepatan unggah yang sering jauh lebih lambat dari unduh."
+      ]
     }
   ]
 }

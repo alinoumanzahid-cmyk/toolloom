@@ -102,6 +102,10 @@ export async function ToolPage({ slug, locale: rawLocale = 'en', children }: { s
           <section key={section.heading}>
             <h2>{section.heading}</h2>
             {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {section.table && <div className="table-wrap info-table"><table>
+              <thead><tr>{section.table[0].map((cell) => <th key={cell} scope="col">{cell}</th>)}</tr></thead>
+              <tbody>{section.table.slice(1).map((row) => <tr key={row[0]}><th scope="row">{row[0]}</th>{row.slice(1).map((cell, i) => <td key={i}>{cell}</td>)}</tr>)}</tbody>
+            </table></div>}
           </section>
         ))}
 

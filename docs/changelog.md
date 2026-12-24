@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-24: Storage Calculator: in-depth guide with file-size and capacity tables, worked example, backup time and two more questions, in 15 languages. Tool page sections can now include a table.
 - 2026-12-24: Five more calculators (cash back, loan payoff, money counter, million to billion, price per square foot) with educational sections, in 15 languages.
 - 2026-12-24: Review fixes: mortgage worked example (yearly tax and insurance) in 15 languages; empty optional boxes count as 0; loan APR no longer changes with extra payments; an empty stock purchase row is ignored; break-even shows expected profit only once units are entered.
 - Grouped tools on all nine category pages and added same-page navigation in all 15 languages.

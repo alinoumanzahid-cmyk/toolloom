@@ -9366,6 +9366,14 @@
         "a": "No. It uses the full capacity you enter. Leave some free space for the system and for future use."
       },
       {
+        "q": "How many minutes of 4K video fit in 128 GB?",
+        "a": "At 175 MB a minute, at most about 730 minutes, or 12 hours, if nothing else is stored. Higher frame rates and ProRes use far more."
+      },
+      {
+        "q": "How do I find the size of my own photos or videos?",
+        "a": "Open a file’s details: the info button in your phone’s photo app, or the properties window on a computer. Use a typical value rather than the largest."
+      },
+      {
         "q": "Is my data stored?",
         "a": "No. Everything is calculated in your browser."
       }
@@ -9378,6 +9386,110 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How big are common files?",
+        "paragraphs": [
+          "To use the file counter you need the size of one file. The most accurate figure is your own: open the details or properties of a few recent photos or videos and take a typical one. If you do not have any yet, the figures below are reasonable starting points."
+        ],
+        "table": [
+          [
+            "File",
+            "Size to enter",
+            "Where the figure comes from"
+          ],
+          [
+            "Phone photo, about 12 megapixels",
+            "4 MB",
+            "A common estimate. Real photos often range from about 2 to 8 MB."
+          ],
+          [
+            "4K video at 30 fps (HEVC), 1 minute",
+            "175 MB",
+            "Apple says a minute may use more than this."
+          ],
+          [
+            "4K video at 30 fps (ProRes 422 HQ), 1 minute",
+            "6.6 GB",
+            "Apple says a minute may use more than this."
+          ],
+          [
+            "Song, 4 minutes at 320 kbps",
+            "9.6 MB",
+            "Calculated from the bitrate."
+          ],
+          [
+            "Song, 4 minutes at 128 kbps",
+            "3.8 MB",
+            "Calculated from the bitrate."
+          ]
+        ]
+      },
+      {
+        "heading": "How much fits on 64 GB to 1 TB?",
+        "paragraphs": [
+          "Each column assumes the drive holds only that one kind of file, using 4 MB photos, 175 MB per minute of 4K video and 9.6 MB songs. Real space is smaller, so treat these as upper limits."
+        ],
+        "table": [
+          [
+            "Capacity",
+            "Photos",
+            "Hours of 4K video",
+            "Songs"
+          ],
+          [
+            "64 GB",
+            "16,000",
+            "6",
+            "6,600"
+          ],
+          [
+            "128 GB",
+            "32,000",
+            "12",
+            "13,300"
+          ],
+          [
+            "256 GB",
+            "64,000",
+            "24",
+            "26,600"
+          ],
+          [
+            "512 GB",
+            "128,000",
+            "48",
+            "53,300"
+          ],
+          [
+            "1 TB",
+            "250,000",
+            "95",
+            "104,000"
+          ]
+        ]
+      },
+      {
+        "heading": "Why you get less space than the box says",
+        "paragraphs": [
+          "Drive and phone makers count 1 GB as 1,000,000,000 bytes. Windows counts in steps of 1,024 but still writes GB, so a 1 TB drive appears as about 931 GB. Those are the same bytes measured with a bigger unit. Recent versions of macOS count the same way the box does.",
+          "Some space is also really used up: the file system needs room to keep track of files, and a phone or computer already holds its operating system and built-in apps. To see what is actually free, open Settings, General, iPhone Storage on an iPhone, Settings, Storage on most Android phones, or the drive properties on a computer."
+        ]
+      },
+      {
+        "heading": "How much storage do you need? A worked example",
+        "paragraphs": [
+          "Count what you keep, multiply by the size of one, then add it up. 5,000 photos at 4 MB are 20 GB. One hour of 4K video at 175 MB a minute is 10.5 GB. 1,000 songs at 9.6 MB are 9.6 GB. Together that is about 40 GB.",
+          "Then leave room to grow. Adding about a third gives roughly 53 GB, so a 64 GB card would hold the files with a little to spare. A 64 GB phone would be tight, because the system and apps need space too, and 128 GB is the safer choice. The extra third is our suggestion, not a fixed rule."
+        ]
+      },
+      {
+        "heading": "How long a backup takes",
+        "paragraphs": [
+          "Internet speed is given in megabits and file size in bytes, and there are 8 bits in a byte. To estimate the time in seconds, multiply the size in GB by 8,000 and divide by the speed in Mbps. Backing up 100 GB at an upload speed of 20 Mbps takes about 40,000 seconds, or 11 hours. Cloud backups use your upload speed, which is often much slower than your download speed."
+        ]
+      }
     ]
   },
   {

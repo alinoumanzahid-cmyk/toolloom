@@ -18,6 +18,9 @@ export function validateTool(tool, file, vectors, allSlugs) {
       Array.isArray(section.paragraphs) && section.paragraphs.length > 0 &&
       section.paragraphs.every(paragraph => typeof paragraph === 'string' && paragraph.trim()))),
   'sections need a heading and non-empty paragraphs');
+  need((tool.sections ?? []).every(({ table }) => table === undefined || (Array.isArray(table) && table.length > 1 &&
+    table.every(row => Array.isArray(row) && row.length === table[0].length && row.every(cell => typeof cell === 'string' && cell.trim())))),
+  'section tables need a header row and rows of the same width');
   need(Array.isArray(tool.related) && tool.related.every((s) => allSlugs.includes(s) && s !== tool.slug), 'related must list other existing tool slugs');
   need(Array.isArray(tool.platforms) && tool.platforms.length > 0 && tool.platforms.every((p) => PLATFORMS.includes(p)), 'platforms invalid');
   need(tool.privacy === undefined || (typeof tool.privacy === 'string' && tool.privacy.length > 0), 'privacy must be a non-empty string');

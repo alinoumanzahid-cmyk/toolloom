@@ -37,8 +37,120 @@
       "a": "Non. Il utilise toute la capacité que vous saisissez. Gardez de l'espace libre pour le système et pour plus tard."
     },
     {
+      "q": "Combien de minutes de vidéo 4K dans 128 GB ?",
+      "a": "À 175 MB par minute, au plus environ 730 minutes, soit 12 heures, sans rien d’autre. Plus d’images par seconde et le ProRes prennent bien plus."
+    },
+    {
+      "q": "Comment connaître la taille de mes photos ou vidéos ?",
+      "a": "Ouvrez les détails du fichier : le bouton d’information de l’application photo, ou les propriétés sur ordinateur. Prenez une valeur typique, pas la plus grande."
+    },
+    {
       "q": "Mes données sont-elles enregistrées ?",
       "a": "Non. Tout est calculé dans votre navigateur."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quelle taille font les fichiers courants ?",
+      "paragraphs": [
+        "Pour utiliser le compteur, il faut la taille d’un fichier. Le chiffre le plus juste est le vôtre : ouvrez les détails de quelques photos ou vidéos récentes et prenez-en une typique. Sinon, les valeurs ci-dessous sont un bon point de départ."
+      ],
+      "table": [
+        [
+          "Fichier",
+          "Taille à saisir",
+          "Origine du chiffre"
+        ],
+        [
+          "Photo de téléphone, environ 12 mégapixels",
+          "4 MB",
+          "Estimation courante. Les photos réelles vont souvent de 2 à 8 MB."
+        ],
+        [
+          "Vidéo 4K à 30 i/s (HEVC), 1 minute",
+          "175 MB",
+          "Apple indique qu’une minute peut dépasser ce chiffre."
+        ],
+        [
+          "Vidéo 4K à 30 i/s (ProRes 422 HQ), 1 minute",
+          "6.6 GB",
+          "Apple indique qu’une minute peut dépasser ce chiffre."
+        ],
+        [
+          "Morceau de 4 minutes à 320 kbps",
+          "9.6 MB",
+          "Calculé à partir du débit."
+        ],
+        [
+          "Morceau de 4 minutes à 128 kbps",
+          "3.8 MB",
+          "Calculé à partir du débit."
+        ]
+      ]
+    },
+    {
+      "heading": "Que contiennent 64 Go à 1 To ?",
+      "paragraphs": [
+        "Chaque colonne suppose que le support ne contient que ce type de fichier, avec des photos de 4 MB, 175 MB par minute de vidéo 4K et des morceaux de 9.6 MB. L’espace réel est plus petit : ce sont des maximums."
+      ],
+      "table": [
+        [
+          "Capacité",
+          "Photos",
+          "Heures de vidéo 4K",
+          "Morceaux"
+        ],
+        [
+          "64 GB",
+          "16,000",
+          "6",
+          "6,600"
+        ],
+        [
+          "128 GB",
+          "32,000",
+          "12",
+          "13,300"
+        ],
+        [
+          "256 GB",
+          "64,000",
+          "24",
+          "26,600"
+        ],
+        [
+          "512 GB",
+          "128,000",
+          "48",
+          "53,300"
+        ],
+        [
+          "1 TB",
+          "250,000",
+          "95",
+          "104,000"
+        ]
+      ]
+    },
+    {
+      "heading": "Pourquoi l’espace est inférieur à celui de la boîte",
+      "paragraphs": [
+        "Les fabricants comptent 1 GB comme 1,000,000,000 octets. Windows compte par 1,024 tout en écrivant GB, si bien qu’un disque de 1 TB affiche environ 931 GB. Ce sont les mêmes octets mesurés avec une unité plus grande. Les versions récentes de macOS comptent comme la boîte.",
+        "De l’espace est aussi réellement occupé : le système de fichiers en a besoin, et un téléphone ou un ordinateur contient déjà son système et ses applications. Pour voir l’espace libre, ouvrez Réglages, Général, Stockage iPhone sur un iPhone, Paramètres, Stockage sur la plupart des Android, ou les propriétés du disque sur un ordinateur."
+      ]
+    },
+    {
+      "heading": "De combien d’espace avez-vous besoin ? Un exemple",
+      "paragraphs": [
+        "Comptez ce que vous gardez, multipliez par la taille de chacun et additionnez. 5,000 photos de 4 MB font 20 GB. Une heure de vidéo 4K à 175 MB par minute fait 10.5 GB. 1,000 morceaux de 9.6 MB font 9.6 GB. Au total environ 40 GB.",
+        "Prévoyez ensuite de la marge. Ajouter environ un tiers donne 53 GB : une carte de 64 GB contiendrait les fichiers avec un peu de reste. Un téléphone de 64 GB serait juste, car le système et les applications prennent de la place, et 128 GB est plus sûr. Ce tiers est notre conseil, pas une règle."
+      ]
+    },
+    {
+      "heading": "Combien de temps prend une sauvegarde",
+      "paragraphs": [
+        "Le débit est donné en mégabits et la taille en octets, et un octet vaut 8 bits. Pour estimer la durée en secondes, multipliez les GB par 8,000 et divisez par le débit en Mbps. Envoyer 100 GB à 20 Mbps prend environ 40,000 secondes, soit 11 heures. Les sauvegardes en ligne utilisent le débit montant, souvent bien plus lent que le descendant."
+      ]
     }
   ]
 }

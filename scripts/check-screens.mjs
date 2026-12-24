@@ -39,6 +39,9 @@ if (process.argv[2] === '--locale') {
         !Array.isArray(section.paragraphs) || section.paragraphs.length !== t.sections[i].paragraphs.length ||
         section.paragraphs.some(paragraph => typeof paragraph !== 'string' || !paragraph.trim()))))
       fail(`help/${code}/${slug}: sections must match the English educational sections`);
+    if (t.sections?.some((section, i) => section.table && !(h.sections?.[i]?.table?.length === section.table.length &&
+      h.sections[i].table.every((row, r) => row.length === section.table[r].length && row.every((cell) => cell.trim())))))
+      fail(`help/${code}/${slug}: tables must match the English ones`);
     if (!Array.isArray(h.faq) || h.faq.length !== t.faq.length || h.faq.some((x) => !x?.q?.trim() || !x?.a?.trim())) fail(`help/${code}/${slug}: faq must have ${t.faq.length} items with q and a`);
   }
   console.log(bad ? `${bad} problem(s)` : `OK: ${code}`);
