@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { POPULAR, convertCurrency, loadRates, type RateTable } from '@/lib/currency/rates';
-import { Card, num } from './CalcParts';
+import { Card, num, numOrZero } from './CalcParts';
 import { useScreen } from '@/i18n/Screen';
 
 const fmt = (n: number) => n.toLocaleString('en-US', { maximumFractionDigits: Math.abs(n) >= 1 ? 2 : 6 });
@@ -36,7 +36,7 @@ export function CurrencyConverter() {
   }, [table]);
 
   const a = num(amount);
-  const feePct=num(fee);
+  const feePct=numOrZero(fee);
   const feeError=feePct===null || feePct<0 || feePct>100;
   const result = table && a !== null && a >= 0 ? convertCurrency(a, from, to, table.rates) : null;
   const rate = table ? convertCurrency(1, from, to, table.rates) : null;

@@ -48,7 +48,7 @@
     {
       "heading": "Contoh perhitungan",
       "paragraphs": [
-        "Harga rumah: 250,000; Uang muka: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Pajak properti: 200; Asuransi rumah: 100; Asuransi hipotek per bulan: 50; Total pembayaran per bulan ≈ 1,549.10."
+        "Harga rumah: 250,000; Uang muka: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Pajak properti (per tahun): 2,400; Asuransi rumah (per tahun): 1,200; Asuransi hipotek per bulan: 50; Total pembayaran per bulan ≈ 1,549.10."
       ]
     }
   ]

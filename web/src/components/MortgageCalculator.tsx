@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { checkMortgage, mortgage } from '@/lib/finance/mortgage';
 import { useScreen } from '@/i18n/Screen';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 import { Regional, useMoney } from './Regional';
 import { areaOf, currencyOf, type Region } from '@/lib/region';
 import { run } from '@/lib/finance/loanplus';
@@ -46,7 +46,7 @@ function Mortgage({ region }: { region: Region }) {
   const [showYears, setShowYears] = useState(false);
 
   const input = { homePrice: num(price) ?? 0, downPayment: num(down) ?? 0, annualRate: num(rate) ?? -1, years: num(years) ?? 0, propertyTaxPerYear: num(tax) ?? 0, insurancePerYear: num(ins) ?? 0, hoaPerMonth: num(hoa) ?? 0 };
-  const extraAmount=num(extra), mortgageInsurance=num(pmi);
+  const extraAmount=numOrZero(extra), mortgageInsurance=numOrZero(pmi);
   const error = checkMortgage(input) || (extraAmount===null || mortgageInsurance===null || extraAmount<0 || mortgageInsurance<0 ? 'Amounts cannot be negative.' : null);
   const termMatch = error?.match(/^The loan term must be between 1 and (\d+) years\.$/);
   // s('error.homePrice') s('error.negative') s('error.downPayment') s('error.rate') s('error.term')

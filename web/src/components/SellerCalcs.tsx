@@ -244,7 +244,7 @@ export function BreakEvenCalculator() {
         { key: 'price', label: s('field.price'), required: true },
         { key: 'variable', label: s('field.variable'), hint: s('field.variable.hint'), required: true },
         { key: 'target', label: s('field.target'), hint: s('field.target.hint') },
-        { key: 'expectedUnits', label: s('merchant.expectedUnits'), def: '0' },
+        { key: 'expectedUnits', label: s('merchant.expectedUnits') },
       ] }]}
       compute={(v,m) => {
         const r = breakEven(v.fixed, v.price, v.variable, v.target);
@@ -254,7 +254,7 @@ export function BreakEvenCalculator() {
           { id: 'revenue', label: s('row.revenue'), value: m(r.revenue) },
           { id: 'contribution', label: s('row.contribution'), value: m(r.contribution) },
           { id: 'contributionPct', label: s('row.contributionPct'), value: pct(r.contributionPct) },
-          { id: 'expectedProfit',label:s('merchant.expectedProfit'),value:m(r.contribution*Math.floor(v.expectedUnits)-v.fixed) },
+          ...(v.expectedUnits >= 1 ? [{ id: 'expectedProfit', label: s('merchant.expectedProfit'), value: m(r.contribution * Math.floor(v.expectedUnits) - v.fixed) }] : []),
         ] };
       }}
     />

@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { apy, aprFromApy, depositProjection } from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
 import { formatAccountMoney, ACCOUNT_CURRENCIES } from '@/lib/finance/money';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 import { GrowthSchedule } from './GrowthSchedule';
 
 const FREQUENCIES = [365, 52, 12, 4, 2, 1];
@@ -25,7 +25,7 @@ export function DepositGrowthCalculator({ variant }: { variant: 'apy' | 'mma' })
     365: s('f.365'), 52: s('forex.weekly'), 12: s('f.12'), 4: s('f.4'), 2: s('deposit.halfYear'), 1: s('f.1'),
   };
   const amountNumber = num(amount), rateNumber = num(rate), yearNumber = num(years);
-  const monthNumber = num(months), depositNumber = num(deposit);
+  const monthNumber = numOrZero(months), depositNumber = numOrZero(deposit);
   const length = (yearNumber ?? 0) * 12 + (monthNumber ?? 0);
   const valid = amountNumber !== null && amountNumber >= 0 && amountNumber <= 1e12 &&
     rateNumber !== null && rateNumber >= 0 && rateNumber <= 100 &&

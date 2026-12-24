@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useScreen } from '@/i18n/Screen';
 import { ACCOUNT_CURRENCIES, formatAccountMoney } from '@/lib/finance/money';
 import { roi } from '@/lib/finance/roi';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 
 const pct = (x: number) => x.toLocaleString('en-US', { maximumFractionDigits: 2 });
 
@@ -19,7 +19,7 @@ export function RoiCalculator() {
   const [years, setYears] = useState('');
 
   const i = num(invested), f = num(finalValue), y = num(years);
-  const purchase = num(purchaseFee), sale = num(saleFee), cash = num(income);
+  const purchase = numOrZero(purchaseFee), sale = numOrZero(saleFee), cash = numOrZero(income);
   let error = '';
   if (i !== null && i <= 0) error = s('error.amountPositive');
   else if (f !== null && f < 0) error = s('error.finalNegative');

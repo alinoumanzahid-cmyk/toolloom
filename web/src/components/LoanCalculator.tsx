@@ -6,7 +6,7 @@ import { run } from '@/lib/finance/loanplus';
 import { LoanScheduleExport } from './LoanScheduleExport';
 import { MAX_MONTHS, loan, yearlySummary } from '@/lib/finance/loan';
 import { useScreen } from '@/i18n/Screen';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 
 export function LoanCalculator() {
   const { s, locale } = useScreen();
@@ -18,7 +18,7 @@ export function LoanCalculator() {
   const [term, setTerm] = useState('30');
   const [unit, setUnit] = useState<'years' | 'months'>('years');
 
-  const a = num(amount), r = num(rate), t = num(term), extraAmount = num(extra);
+  const a = num(amount), r = num(rate), t = num(term), extraAmount = numOrZero(extra);
   const months = t === null ? null : Math.round(unit === 'years' ? t * 12 : t);
   let error = '';
   if (a !== null && a <= 0) error = s('error.amountZero');

@@ -48,7 +48,7 @@
     {
       "heading": "Örnek hesaplama",
       "paragraphs": [
-        "Konut fiyatı: 250,000; Peşinat: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Emlak vergisi: 200; Konut sigortası: 100; Aylık ipotek sigortası: 50; Toplam aylık ödeme ≈ 1,549.10."
+        "Konut fiyatı: 250,000; Peşinat: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Emlak vergisi (yıllık): 2,400; Konut sigortası (yıllık): 1,200; Aylık ipotek sigortası: 50; Toplam aylık ödeme ≈ 1,549.10."
       ]
     }
   ]

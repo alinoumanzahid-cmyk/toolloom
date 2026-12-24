@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { sipProjection } from '@/lib/finance/growth';
 import { ACCOUNT_CURRENCIES, formatAccountMoney } from '@/lib/finance/money';
 import { useScreen } from '@/i18n/Screen';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 import { GrowthSchedule } from './GrowthSchedule';
 
 export function SipCalculator() {
@@ -20,8 +20,8 @@ export function SipCalculator() {
   const [interval, setInterval] = useState(1);
   const [beginning, setBeginning] = useState(true);
 
-  const principal = num(initial), contribution = num(deposit), annualReturn = num(rate);
-  const yearCount = num(years), monthCount = num(months), step = num(stepUp), inflationRate = num(inflation);
+  const principal = numOrZero(initial), contribution = num(deposit), annualReturn = num(rate);
+  const yearCount = num(years), monthCount = numOrZero(months), step = numOrZero(stepUp), inflationRate = numOrZero(inflation);
   const duration = (yearCount ?? 0) * 12 + (monthCount ?? 0);
   const valid = principal !== null && principal >= 0 && principal <= 1e12 &&
     contribution !== null && contribution >= 0 && contribution <= 1e12 &&

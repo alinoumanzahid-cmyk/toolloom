@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { growthProjection } from '@/lib/finance/growth';
 import { useScreen } from '@/i18n/Screen';
 import { formatAccountMoney, ACCOUNT_CURRENCIES } from '@/lib/finance/money';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 import { GrowthSchedule } from './GrowthSchedule';
 
 const FREQUENCIES = [365, 252, 52, 12, 4, 1];
@@ -26,7 +26,7 @@ export function ForexCalculator() {
     12: s('f.12'), 4: s('f.4'), 1: s('f.1'),
   };
   const principal = num(start), gain = num(rate), count = num(periods);
-  const contribution = num(deposit), every = num(interval);
+  const contribution = numOrZero(deposit), every = num(interval);
   const valid = principal !== null && principal >= 0 && principal <= 1e12 &&
     gain !== null && gain >= -100 && gain <= 100 &&
     count !== null && Number.isInteger(count) && count >= 1 && count <= 36500 &&

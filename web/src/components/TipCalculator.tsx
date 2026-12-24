@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useScreen } from '@/i18n/Screen';
 import { tipSplit } from '@/lib/calc/tip';
 import { ACCOUNT_CURRENCIES,formatAccountMoney,formatMoney as plainMoney } from '@/lib/finance/money';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 
 const PRESETS = [10, 15, 18, 20, 25];
 
@@ -18,7 +18,7 @@ export function TipCalculator() {
   const [people, setPeople] = useState('1');
   const [roundUp, setRoundUp] = useState(false);
 
-  const b = num(bill), t = num(tip), p = num(people), excludedAmount=num(excluded);
+  const b = num(bill), t = num(tip), p = num(people), excludedAmount=numOrZero(excluded);
   let error = '';
   if (b !== null && b < 0) error = s('error.billNegative');
   else if (excludedAmount===null || excludedAmount<0 || (b!==null && excludedAmount>b)) error=s('everyday.excludeError');

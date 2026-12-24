@@ -7,7 +7,7 @@ import { checkMarkup, fromMargin, fromMarkup, fromPrice } from '@/lib/calc/marku
 import { cagr, checkCagr, futureValue } from '@/lib/finance/cagr';
 import { KM_PER_MILE, RACES, checkPace, formatDuration, pace, predictTime } from '@/lib/calc/pace';
 import { formatMoney, formatAccountMoney, ACCOUNT_CURRENCIES } from '@/lib/finance/money';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 import { useScreen } from '@/i18n/Screen';
 
 const r6 = (n: number) => String(Math.round(n * 1e6) / 1e6);
@@ -143,7 +143,7 @@ export function CagrCalculator() {
     'The ending value cannot be negative.': s('error.end'),
     'The number of years must be more than 0.': s('error.years'),
   };
-  const sv = num(start), e = num(end), yearNumber = num(years), extraMonths = num(months);
+  const sv = num(start), e = num(end), yearNumber = num(years), extraMonths = numOrZero(months);
   const y = yearNumber !== null && extraMonths !== null && yearNumber >= 0 && extraMonths >= 0 && extraMonths <= 11 && Number.isInteger(extraMonths) ? yearNumber + extraMonths / 12 : null;
   const checked = sv === null || e === null || y === null ? '' : checkCagr(sv, e, y);
   const error = sv === null || e === null || y === null ? s('error.all') : (errs[checked] ?? checked);

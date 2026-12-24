@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { ACCOUNT_CURRENCIES, formatAccountMoney } from '@/lib/finance/money';
 import { PERIODS, salary, takeHome, type Period } from '@/lib/finance/salary';
 import { useScreen } from '@/i18n/Screen';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 import { Regional, useMoney } from './Regional';
 import { areaOf, type Region } from '@/lib/region';
 
@@ -30,7 +30,7 @@ function Salary({ region }: { region: Region }) {
   const [fixed, setFixed] = useState('');
 
   // s('period.hour') s('period.day') s('period.week') s('period.fortnight') s('period.month') s('period.year')
-  const a = num(amount), h = num(hours), d = num(days), w = num(weeks), annualBonus = num(bonus);
+  const a = num(amount), h = num(hours), d = num(days), w = num(weeks), annualBonus = numOrZero(bonus);
   let error = '';
   if (annualBonus===null || annualBonus<0 || annualBonus>1e12) error=s('error.negative');
   else if (a !== null && a < 0) error = s('error.negative');

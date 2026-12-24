@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { yearlySummary } from '@/lib/finance/loan';
 import { LOAN_MONTHS_MAX, apr, carLoanAmount, payment, run, type Run } from '@/lib/finance/loanplus';
 import { useScreen } from '@/i18n/Screen';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 import { LoanScheduleExport } from './LoanScheduleExport';
 import { Regional, useMoney } from './Regional';
 import { areaOf, currencyOf, type Region } from '@/lib/region';
@@ -65,7 +65,7 @@ function Loan({ variant, region }: { variant: LoanVariant; region: Region }) {
   const e = hasExtra ? num(extra) ?? 0 : 0;
   const oneTime = hasExtra ? num(lump) ?? 0 : 0;
   const oneTimeMonth = hasExtra ? num(lumpMonth) : 1;
-  const addedMonths = num(extraMonths);
+  const addedMonths = numOrZero(extraMonths);
   const f = hasFee ? num(fee) ?? 0 : 0;
   const car = variant === 'auto' ? [num(down) ?? 0, num(trade) ?? 0, num(tax) ?? 0] : [0, 0, 0];
   const months = y === null || addedMonths === null ? null : Math.round(y * 12) + addedMonths;
@@ -103,7 +103,8 @@ function Loan({ variant, region }: { variant: LoanVariant; region: Region }) {
 
   // Fees come out of a personal or business loan, so the true yearly cost is higher than the rate.
   const received = principal !== null && (variant === 'personal' || variant === 'business') ? principal - (variant === 'personal' ? (principal * f) / 100 : f) : null;
-  const trueRate = result && received !== null ? apr(received, result.rows.map((x) => x.payment)) : null;
+  // Uses the agreed schedule, so paying extra does not change the quoted APR.
+  const trueRate = result && received !== null ? apr(received, (base ?? result).rows.map((x) => x.payment)) : null;
   // s('amount') s('price') s('balance') s('fees') s('feePct')
   const duration = (m: number) => s('duration', { years: Math.floor(m / 12), months: m % 12 });
   const row = (label: string, value: string, id?: string) => <div><dt>{label}</dt><dd data-testid={id}>{value}</dd></div>;

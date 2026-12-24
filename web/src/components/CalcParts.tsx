@@ -19,3 +19,5 @@ export function Card({ title, children }: { title: string; children: ReactNode }
 }
 
 export const num = (s: string): number | null => (s.trim() === '' || !Number.isFinite(Number(s)) ? null : Number(s));
+/** For optional fields: an empty box counts as 0; text that is not a number is still an error. */
+export const numOrZero = (s: string): number | null => (s.trim() === '' ? 0 : num(s));

@@ -48,7 +48,7 @@
     {
       "heading": "Ejemplo práctico",
       "paragraphs": [
-        "Precio de la vivienda: 250,000; Entrada inicial: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Impuesto a la propiedad: 200; Seguro de la vivienda: 100; Seguro hipotecario mensual: 50; Cuota mensual total ≈ 1,549.10."
+        "Precio de la vivienda: 250,000; Entrada inicial: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; Impuesto a la propiedad (anual): 2,400; Seguro de la vivienda (anual): 1,200; Seguro hipotecario mensual: 50; Cuota mensual total ≈ 1,549.10."
       ]
     }
   ]

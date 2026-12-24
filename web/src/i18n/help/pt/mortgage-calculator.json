@@ -48,7 +48,7 @@
     {
       "heading": "Exemplo numérico",
       "paragraphs": [
-        "Valor do imóvel: 250,000; Entrada: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; IPTU: 200; Seguro residencial: 100; Seguro hipotecário mensal: 50; Parcela mensal total ≈ 1,549.10."
+        "Valor do imóvel: 250,000; Entrada: 50,000; P = 200,000; i = 6%/12; n = 360; M ≈ 1,199.10; IPTU (por ano): 2,400; Seguro residencial (por ano): 1,200; Seguro hipotecário mensal: 50; Parcela mensal total ≈ 1,549.10."
       ]
     }
   ]

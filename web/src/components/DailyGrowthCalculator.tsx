@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { compoundDays, growthProjection } from '@/lib/finance/growth';
 import { formatAccountMoney, ACCOUNT_CURRENCIES } from '@/lib/finance/money';
 import { useScreen } from '@/i18n/Screen';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 import { GrowthSchedule } from './GrowthSchedule';
 
 export function DailyGrowthCalculator() {
@@ -22,7 +22,7 @@ export function DailyGrowthCalculator() {
   const [beginning, setBeginning] = useState(false);
 
   const principal = num(start), annualOrDailyRate = num(rate), length = num(days);
-  const reinvestPct = num(reinvest), contribution = num(deposit), every = num(interval);
+  const reinvestPct = num(reinvest), contribution = numOrZero(deposit), every = num(interval);
   const valid = principal !== null && principal >= 0 && principal <= 1e12 &&
     annualOrDailyRate !== null && annualOrDailyRate >= -100 && annualOrDailyRate <= 100 &&
     length !== null && Number.isInteger(length) && length >= 1 && length <= 36500 &&

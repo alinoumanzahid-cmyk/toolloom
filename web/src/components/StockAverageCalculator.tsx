@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { stockPosition, type StockLot } from '@/lib/finance/growth';
 import { ACCOUNT_CURRENCIES, formatAccountMoney } from '@/lib/finance/money';
 import { useScreen } from '@/i18n/Screen';
-import { Card, Field, num } from './CalcParts';
+import { Card, Field, num, numOrZero } from './CalcParts';
 
 type LotInput = { shares: string; price: string; fee: string };
 
@@ -15,13 +15,14 @@ export function StockAverageCalculator() {
   const [current, setCurrent] = useState('');
   const [saleFee, setSaleFee] = useState('0');
 
-  const parsed = lots.map(lot => ({ shares: num(lot.shares), price: num(lot.price), fee: num(lot.fee) }));
+  const filled = lots.filter(lot => lot.shares.trim() || lot.price.trim());
+  const parsed = (filled.length ? filled : lots).map(lot => ({ shares: num(lot.shares), price: num(lot.price), fee: numOrZero(lot.fee) }));
   const valid = parsed.every((lot): lot is StockLot =>
     lot.shares !== null && lot.shares > 0 && lot.shares <= 1e9 &&
     lot.price !== null && lot.price >= 0 && lot.price <= 1e9 &&
     lot.fee !== null && lot.fee >= 0 && lot.fee <= 1e9);
   const currentPrice = current.trim() === '' ? null : num(current);
-  const sellingFee = num(saleFee);
+  const sellingFee = numOrZero(saleFee);
   const validPrice = current.trim() === '' || (currentPrice !== null && currentPrice >= 0 && currentPrice <= 1e9);
   const validFee = sellingFee !== null && sellingFee >= 0 && sellingFee <= 1e9;
   const raw = valid && validPrice && validFee ? stockPosition(parsed as StockLot[], sellingFee) : null;
