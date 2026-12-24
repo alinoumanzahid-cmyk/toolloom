@@ -12,3 +12,5 @@ auto-loan, salary, vat, credit-card-payoff, business-loan
 
 ## Next (check first, request if missing)
 interest-rate, finance, simple-interest, apr, irr, bond, real-estate, lease, budget, depreciation, annuity-payout, cash-back-or-low-interest, sales-tax, gst, fuel-cost, bmi
+
+- 2026-12-24: Re-indexing of /storage-calculator (new guide) refused, daily quota used up. Already indexed; try again another day.
