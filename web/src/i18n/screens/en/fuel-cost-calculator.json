@@ -26,6 +26,12 @@
     "costPerKm": "Cost per kilometre",
     "costPerMile": "Cost per mile",
     "enterAll": "Enter the distance, fuel economy and fuel price.",
-    "note": "An estimate. Real fuel use varies with speed, traffic and load."
+    "note": "An estimate. Real fuel use varies with speed, traffic and load.",
+    "everyday.roundTrip": "Round trip",
+    "everyday.travellers": "Number of travellers",
+    "everyday.perTraveller": "Cost per traveller",
+    "merchant.quantityError": "Enter a whole number from 1 to 1,000,000.",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

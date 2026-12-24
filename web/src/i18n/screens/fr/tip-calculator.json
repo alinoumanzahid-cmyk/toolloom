@@ -15,6 +15,10 @@
     "total": "Total",
     "eachPays": "Chaque personne paie",
     "tipPerPerson": "Pourboire par personne",
-    "empty": "Saisissez l'addition, le pourboire et le nombre de personnes."
+    "empty": "Saisissez l'addition, le pourboire et le nombre de personnes.",
+    "everyday.excluded": "Montant de la facture exclu du pourboire",
+    "everyday.excludeError": "Le montant exclu doit être entre zéro et le total.",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

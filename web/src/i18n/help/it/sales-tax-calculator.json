@@ -36,5 +36,19 @@
       "q": "I miei dati vengono caricati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Moltiplica prezzo unitario per quantità. Imposta = subtotale × aliquota, totale = subtotale più imposta. Se inclusa, dividi lordo per uno più aliquota. Usa l’aliquota locale."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo: 25; Quantità: 4; Aliquota imposta sulle vendite (%): 8%; Prezzo senza imposta sulle vendite = 100; Importo imposta sulle vendite = 100 × 8% = 8; Prezzo con imposta sulle vendite = 108."
+      ]
+    }
   ]
 }

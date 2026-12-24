@@ -37,5 +37,19 @@
       "q": "Ist eine Servicegebühr enthalten?",
       "a": "Nein. Steht bereits eine Servicegebühr auf der Rechnung, müssen Sie womöglich kein zusätzliches Trinkgeld geben."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Trinkgeld = (Rechnung − ausgeschlossener Betrag) × Prozentsatz. Gesamt durch Personen teilen. Aufrunden erhöht das tatsächliche Trinkgeld. Centbeträge können leicht unterschiedlich verteilt werden."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Rechnungsbetrag: 110; Vom Trinkgeld ausgeschlossener Rechnungsbetrag: 10; Trinkgeld (%): 20%; Trinkgeld = (110 − 10) × 20% = 20; Gesamt = 130; Anzahl der Personen: 2; Jede Person zahlt = 65."
+      ]
+    }
   ]
 }

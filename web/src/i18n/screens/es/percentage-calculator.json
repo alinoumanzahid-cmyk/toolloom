@@ -16,6 +16,7 @@
     "oldValueX": "Valor anterior (X)",
     "newValueY": "Valor nuevo (Y)",
     "error.divideByZero": "No se puede dividir entre cero.",
-    "error.fromZero": "Un cambio a partir de cero no se puede expresar como porcentaje."
+    "error.fromZero": "Un cambio a partir de cero no se puede expresar como porcentaje.",
+    "everyday.reverse": "Valor original antes de un cambio porcentual"
   }
 }

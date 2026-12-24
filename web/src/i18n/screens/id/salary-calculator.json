@@ -41,6 +41,9 @@
     "takeHomeYear": "Gaji bersih per tahun",
     "takeHomeMonth": "Gaji bersih per bulan",
     "takeHomeWeek": "Gaji bersih per minggu",
-    "enterPayFirst": "Masukkan gaji Anda terlebih dahulu."
+    "enterPayFirst": "Masukkan gaji Anda terlebih dahulu.",
+    "everyday.bonus": "Bonus tahunan atau gaji tambahan",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

@@ -20,6 +20,10 @@
     "tax.priceWithout": "Harga tanpa {tax}",
     "tax.taxAmount": "Jumlah {tax}",
     "tax.priceWith": "Harga dengan {tax}",
-    "tax.enterAmount": "Masukkan jumlah."
+    "tax.enterAmount": "Masukkan jumlah.",
+    "merchant.quantity": "Jumlah",
+    "merchant.quantityError": "Masukkan bilangan bulat dari 1 hingga 1.000.000.",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

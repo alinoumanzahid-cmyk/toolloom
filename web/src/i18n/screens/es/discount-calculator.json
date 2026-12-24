@@ -20,6 +20,10 @@
     "prompt.enterPrice": "Introduce un precio y un descuento.",
     "prompt.enterBoth": "Introduce ambos precios",
     "found.increase": "Aumento de precio de {value}",
-    "found.off": "{value} de descuento"
+    "found.off": "{value} de descuento",
+    "merchant.quantity": "Cantidad",
+    "merchant.quantityError": "Introduce un entero de 1 a 1.000.000.",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

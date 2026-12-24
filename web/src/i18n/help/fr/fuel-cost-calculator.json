@@ -40,5 +40,19 @@
       "q": "Mes données sont-elles enregistrées ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "En litres aux 100 km, carburant = kilomètres × consommation/100. Multipliez par prix au litre. Convertissez miles et gallons en unités compatibles. L’aller-retour double la distance; partagez le coût entre voyageurs."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Distance: 300 km; Litres aux 100 km: 7; Prix du carburant: 1.60/L; Carburant nécessaire = 300 × 7/100 = 21 L; Coût total = 33.60; Aller-retour = 67.20; Nombre de voyageurs: 2; Coût par voyageur = 33.60."
+      ]
+    }
   ]
 }

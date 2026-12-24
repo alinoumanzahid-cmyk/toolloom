@@ -37,5 +37,19 @@
       "q": "Le calculateur inclut-il le service ?",
       "a": "Non. Si le service est déjà compris dans l'addition, vous n'avez peut-être pas besoin de laisser un pourboire en plus."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Pourboire = (facture − montant exclu) × pourcentage. Additionnez et divisez par personnes. Arrondir au supérieur augmente le pourboire réel. La répartition des centimes peut varier légèrement."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Montant de l'addition: 110; Montant de la facture exclu du pourboire: 10; Pourboire (%): 20%; Pourboire = (110 − 10) × 20% = 20; Total = 130; Nombre de personnes: 2; Chaque personne paie = 65."
+      ]
+    }
   ]
 }

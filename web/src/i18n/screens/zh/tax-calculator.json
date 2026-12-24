@@ -20,6 +20,10 @@
     "tax.priceWithout": "不含{tax}的价格",
     "tax.taxAmount": "{tax}金额",
     "tax.priceWith": "含{tax}的价格",
-    "tax.enterAmount": "请输入金额。"
+    "tax.enterAmount": "请输入金额。",
+    "merchant.quantity": "数量",
+    "merchant.quantityError": "请输入1至1,000,000的整数。",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

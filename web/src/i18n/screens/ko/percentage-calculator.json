@@ -16,6 +16,7 @@
     "oldValueX": "이전 값 (X)",
     "newValueY": "새 값 (Y)",
     "error.divideByZero": "0으로 나눌 수 없습니다.",
-    "error.fromZero": "0에서의 변화는 퍼센트로 나타낼 수 없습니다."
+    "error.fromZero": "0에서의 변화는 퍼센트로 나타낼 수 없습니다.",
+    "everyday.reverse": "백분율 변화 전 원래 값 구하기"
   }
 }

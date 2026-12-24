@@ -36,5 +36,19 @@
       "q": "Werden meine Daten hochgeladen?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Mehrwertsteuer = Nettopreis × Steuersatz. Vorher Stückpreis mit Menge multiplizieren. Enthaltene Steuer entfernen: Brutto durch eins plus Satz teilen und Netto abziehen. Sätze variieren nach Ort und Produkt."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Preis: 100; Menge: 3; Satz für MwSt. (%): 20%; Preis ohne MwSt. = 300; Betrag der MwSt. = 300 × 20% = 60; Preis mit MwSt. = 360."
+      ]
+    }
   ]
 }

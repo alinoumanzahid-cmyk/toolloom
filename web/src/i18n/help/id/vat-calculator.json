@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "PPN = harga bersih × tarif. Kalikan harga satuan dan jumlah. Untuk mengeluarkan PPN, bagi harga bruto dengan satu tambah tarif dan kurangi harga bersih. Tarif berbeda menurut lokasi dan produk."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga: 100; Jumlah: 3; Tarif PPN (%): 20%; Harga tanpa PPN = 300; Jumlah PPN = 300 × 20% = 60; Harga dengan PPN = 360."
+      ]
+    }
   ]
 }

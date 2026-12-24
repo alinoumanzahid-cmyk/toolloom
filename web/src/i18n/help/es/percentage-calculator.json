@@ -41,5 +41,19 @@
       "q": "¿Cuántos decimales se muestran?",
       "a": "Los resultados se redondean a un máximo de 4 decimales."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Porcentaje de valor = valor × tasa/100. Cambio = (nuevo − original)/valor absoluto original × 100. Para recuperar el precio inicial, divide el final por uno menos descuento o uno más aumento. Cambio desde cero indefinido."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Valor nuevo (Y): 80; Porcentaje (%): 20%; Disminución; Valor anterior (X) = 80/(1 − 0.2) = 100."
+      ]
+    }
   ]
 }

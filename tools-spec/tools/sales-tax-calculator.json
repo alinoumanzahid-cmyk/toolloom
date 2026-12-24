@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How sales tax affects the final purchase price",
+      "paragraphs": [
+        "Multiply the unit price by quantity to estimate the taxable subtotal. Sales tax equals subtotal times rate; total equals subtotal plus tax. If tax is already included, divide total by one plus rate and subtract the untaxed amount. Enter the actual local rate and taxable amount."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Price: 25; Quantity: 4; sales tax rate (%): 8%; Price without sales tax = 100; sales tax amount = 100 × 8% = 8; Price with sales tax = 108."
+      ]
+    }
   ]
 }

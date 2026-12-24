@@ -10,6 +10,10 @@
     "staleNote": "Se usan los tipos de cambio guardados de tu última visita porque no se pudieron cargar los más recientes. ",
     "updated": "Tipos de cambio actualizados: {when}. Solo informativos, no para operaciones reales.",
     "unknown": "desconocido",
-    "credit": "Tipos de cambio por Exchange Rate API"
+    "credit": "Tipos de cambio por Exchange Rate API",
+    "everyday.fxFee": "Comisión estimada de conversión (%)",
+    "everyday.fxFeeError": "La comisión debe estar entre 0% y 100%.",
+    "everyday.fxNet": "Importe estimado tras comisiones",
+    "everyday.loadError": "No se pudieron cargar los tipos de cambio. Comprueba la conexión."
   }
 }

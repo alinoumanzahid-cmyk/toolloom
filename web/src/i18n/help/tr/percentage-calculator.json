@@ -1,4 +1,59 @@
-{"howTo":["Sorunuza uyan hesaplayıcıyı seçin, örneğin Y sayısının %X’i kaçtır.","İki sayınızı yazın. Cevap hemen görünür.","Başka bir durumu denemek için bir sayıyı değiştirin. Ondalıklı sayılar kullanılabilir.","Eski ve yeni bir değeri karşılaştırmak için yüzde değişim hesaplayıcısını kullanın."],
-"benefits":["Tek sayfada dört hesaplayıcı: sayının yüzdesi, yüzde kaç, yüzde değişim, artırma veya azaltma.","Basılacak düğme yok, sonuçlar anında gelir.","Ondalıkları ve negatif değerleri destekler, sıfıra bölme gibi yapılamayan hesaplarda sizi uyarır.","Gizli ve ücretsiz, üyelik gerekmez."],
-"examples":["200’ün %15’i kaçtır? Cevap 30, bahşiş ve indirimler için işe yarar.","Bir fiyat 80’den 100’e çıkıyor. Bu %25 artıştır.","150’lik bir fiyattan %20 indirim: 150’yi %20 azaltınca 120 bulunur."],
-"faq":[{"q":"Bir sayının yüzdesini nasıl hesaplarım?","a":"Sayıyı yüzdeyle çarpın ve 100’e bölün. Örneğin 200’ün %15’i, 200 x 15 / 100 = 30’dur."},{"q":"Yüzde değişimi nasıl bulurum?","a":"Yeni değerden eski değeri çıkarın, eski değere bölün, sonra 100 ile çarpın. Pozitif sonuç artış, negatif sonuç azalıştır."},{"q":"Yüzde değişim neden sıfırdan hesaplanamaz?","a":"Formül başlangıç değerine böler ve sıfıra bölmenin cevabı yoktur. Sıfırdan başlayan her değişim yüzde olarak tanımsızdır."},{"q":"Yüzde ile yüzde puanı arasındaki fark nedir?","a":"Bir oran %10’dan %15’e çıkarsa 5 yüzde puanı artmıştır, bu da oranda %50’lik bir artıştır."},{"q":"Bir fiyattan indirimi nasıl düşerim?","a":"Azaltma hesaplayıcısını kullanın: fiyatı ve indirim yüzdesini girin. Sonuç, indirimden sonraki fiyattır."},{"q":"Kaç ondalık basamak gösterilir?","a":"Sonuçlar en fazla 4 ondalık basamağa yuvarlanır."}]}
+{
+  "howTo": [
+    "Sorunuza uyan hesaplayıcıyı seçin, örneğin Y sayısının %X’i kaçtır.",
+    "İki sayınızı yazın. Cevap hemen görünür.",
+    "Başka bir durumu denemek için bir sayıyı değiştirin. Ondalıklı sayılar kullanılabilir.",
+    "Eski ve yeni bir değeri karşılaştırmak için yüzde değişim hesaplayıcısını kullanın."
+  ],
+  "benefits": [
+    "Tek sayfada dört hesaplayıcı: sayının yüzdesi, yüzde kaç, yüzde değişim, artırma veya azaltma.",
+    "Basılacak düğme yok, sonuçlar anında gelir.",
+    "Ondalıkları ve negatif değerleri destekler, sıfıra bölme gibi yapılamayan hesaplarda sizi uyarır.",
+    "Gizli ve ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "200’ün %15’i kaçtır? Cevap 30, bahşiş ve indirimler için işe yarar.",
+    "Bir fiyat 80’den 100’e çıkıyor. Bu %25 artıştır.",
+    "150’lik bir fiyattan %20 indirim: 150’yi %20 azaltınca 120 bulunur."
+  ],
+  "faq": [
+    {
+      "q": "Bir sayının yüzdesini nasıl hesaplarım?",
+      "a": "Sayıyı yüzdeyle çarpın ve 100’e bölün. Örneğin 200’ün %15’i, 200 x 15 / 100 = 30’dur."
+    },
+    {
+      "q": "Yüzde değişimi nasıl bulurum?",
+      "a": "Yeni değerden eski değeri çıkarın, eski değere bölün, sonra 100 ile çarpın. Pozitif sonuç artış, negatif sonuç azalıştır."
+    },
+    {
+      "q": "Yüzde değişim neden sıfırdan hesaplanamaz?",
+      "a": "Formül başlangıç değerine böler ve sıfıra bölmenin cevabı yoktur. Sıfırdan başlayan her değişim yüzde olarak tanımsızdır."
+    },
+    {
+      "q": "Yüzde ile yüzde puanı arasındaki fark nedir?",
+      "a": "Bir oran %10’dan %15’e çıkarsa 5 yüzde puanı artmıştır, bu da oranda %50’lik bir artıştır."
+    },
+    {
+      "q": "Bir fiyattan indirimi nasıl düşerim?",
+      "a": "Azaltma hesaplayıcısını kullanın: fiyatı ve indirim yüzdesini girin. Sonuç, indirimden sonraki fiyattır."
+    },
+    {
+      "q": "Kaç ondalık basamak gösterilir?",
+      "a": "Sonuçlar en fazla 4 ondalık basamağa yuvarlanır."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Yüzde = değer × oran/100. Değişim = (yeni − eski)/eskinin mutlak değeri × 100. İlk değer = son/(1 − indirim) veya /(1 + artış). Sıfırdan değişim tanımsızdır."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Yeni değer (Y): 80; Yüzde (%): 20%; Azalt; Eski değer (X) = 80/(1 − 0.2) = 100."
+      ]
+    }
+  ]
+}

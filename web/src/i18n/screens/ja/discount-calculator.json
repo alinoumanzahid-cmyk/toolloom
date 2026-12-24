@@ -20,6 +20,10 @@
     "prompt.enterPrice": "価格と割引率を入力してください。",
     "prompt.enterBoth": "両方の価格を入力してください",
     "found.increase": "{value}の値上がり",
-    "found.off": "{value}オフ"
+    "found.off": "{value}オフ",
+    "merchant.quantity": "数量",
+    "merchant.quantityError": "1〜1,000,000の整数を入力してください。",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

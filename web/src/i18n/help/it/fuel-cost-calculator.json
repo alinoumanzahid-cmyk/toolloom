@@ -40,5 +40,19 @@
       "q": "I miei dati vengono salvati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Con litri per 100 km, carburante = km × consumo/100. Moltiplica per prezzo al litro. Converti miglia e galloni in unità compatibili. Andata e ritorno raddoppia distanza; dividi costo tra viaggiatori."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Distanza: 300 km; Litri ogni 100 km: 7; Prezzo del carburante: 1.60/L; Carburante necessario = 300 × 7/100 = 21 L; Costo totale = 33.60; Andata e ritorno = 67.20; Numero di viaggiatori: 2; Costo per viaggiatore = 33.60."
+      ]
+    }
   ]
 }

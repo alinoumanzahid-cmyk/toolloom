@@ -1,4 +1,24 @@
-{"strings":{
-"error.billNegative":"A conta não pode ser negativa.","error.tipRange":"A gorjeta deve estar entre 0% e 100%.","error.people":"O número de pessoas deve ser um número inteiro de 1 a 100.",
-"billAndTip":"Conta e gorjeta","billAmount":"Valor da conta","tipPercent":"Gorjeta (%)","numberOfPeople":"Número de pessoas","presets":"Gorjetas rápidas","percentValue":"{n}%","roundUp":"Arredondar a parte de cada pessoa para cima, para um valor inteiro",
-"result":"Resultado","tip":"Gorjeta","total":"Total","eachPays":"Cada pessoa paga","tipPerPerson":"Gorjeta por pessoa","empty":"Digite a conta, a gorjeta e o número de pessoas."}}
+{
+  "strings": {
+    "error.billNegative": "A conta não pode ser negativa.",
+    "error.tipRange": "A gorjeta deve estar entre 0% e 100%.",
+    "error.people": "O número de pessoas deve ser um número inteiro de 1 a 100.",
+    "billAndTip": "Conta e gorjeta",
+    "billAmount": "Valor da conta",
+    "tipPercent": "Gorjeta (%)",
+    "numberOfPeople": "Número de pessoas",
+    "presets": "Gorjetas rápidas",
+    "percentValue": "{n}%",
+    "roundUp": "Arredondar a parte de cada pessoa para cima, para um valor inteiro",
+    "result": "Resultado",
+    "tip": "Gorjeta",
+    "total": "Total",
+    "eachPays": "Cada pessoa paga",
+    "tipPerPerson": "Gorjeta por pessoa",
+    "empty": "Digite a conta, a gorjeta e o número de pessoas.",
+    "everyday.excluded": "Valor da conta excluído da gorjeta",
+    "everyday.excludeError": "O valor excluído deve estar entre zero e o total.",
+    "forex.currency": "Moeda",
+    "loan.currencyDefault": "Outra"
+  }
+}

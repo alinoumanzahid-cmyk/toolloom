@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { ACCOUNT_CURRENCIES,formatAccountMoney } from '@/lib/finance/money';
 import { fuelTrip, type DistanceUnit, type EfficiencyUnit, type PriceUnit } from '@/lib/units/fuel';
 import { Card, Field, num } from './CalcParts';
 import { Regional, useMoney } from './Regional';
@@ -23,8 +24,12 @@ export function FuelCostCalculator() {
 }
 
 function FuelCost({ region }: { region: Region }) {
-  const { s } = useScreen();
-  const formatMoney = useMoney();
+  const { s,locale } = useScreen();
+  const regionalMoney = useMoney();
+  const [currency,setCurrency]=useState('');
+  const [roundTrip,setRoundTrip]=useState(false);
+  const [travellers,setTravellers]=useState('1');
+  const formatMoney=(value:number)=>currency?formatAccountMoney(value,locale,currency):regionalMoney(value);
   const start = START[areaOf(region)];
   const [distance, setDistance] = useState(start.distance);
   const [dUnit, setDUnit] = useState<DistanceUnit>(start.dUnit);
@@ -33,19 +38,23 @@ function FuelCost({ region }: { region: Region }) {
   const [price, setPrice] = useState(start.price);
   const [pUnit, setPUnit] = useState<PriceUnit>(start.pUnit);
 
-  const d = num(distance), e = num(eff), p = num(price);
+  const d = num(distance), e = num(eff), p = num(price), people=num(travellers);
   let error = '';
-  if (d !== null && d <= 0) error = s('error.distance');
+  if (people===null || !Number.isInteger(people) || people<1 || people>1e6) error=s('merchant.quantityError');
+  else if (d !== null && d <= 0) error = s('error.distance');
   else if (e !== null && e <= 0) error = s('error.economy');
   else if (p !== null && p < 0) error = s('error.price');
   const r = d !== null && e !== null && p !== null && !error
-    ? fuelTrip({ distance: d, distanceUnit: dUnit, efficiency: e, efficiencyUnit: eUnit, price: p, priceUnit: pUnit })
+    ? fuelTrip({ distance: d*(roundTrip?2:1), distanceUnit: dUnit, efficiency: e, efficiencyUnit: eUnit, price: p, priceUnit: pUnit })
     : null;
 
   return (
     <div className="calc-grid">
       <Card title={s('tripDetails')}>
         <div className="controls">
+          <label className="field"><span>{s('forex.currency')}</span><select value={currency} onChange={event=>setCurrency(event.target.value)}><option value="">{s('loan.currencyDefault')}</option>{ACCOUNT_CURRENCIES.map(code=><option key={code}>{code}</option>)}</select></label>
+          <label className="check"><input type="checkbox" checked={roundTrip} onChange={event=>setRoundTrip(event.target.checked)}/>{s('everyday.roundTrip')}</label>
+          <Field label={s('everyday.travellers')} value={travellers} onChange={setTravellers}/>
           <Field label={s('distance')} value={distance} onChange={setDistance} />
           <label className="field">
             <span>{s('distanceUnit')}</span>
@@ -81,6 +90,7 @@ function FuelCost({ region }: { region: Region }) {
           <dl className="result-list" role="status" aria-live="polite">
             <div><dt>{s('fuelNeeded')}</dt><dd data-testid="fuel-litres">{s('litres', { n: r.litres.toLocaleString('en-US') })}</dd></div>
             <div><dt>{s('totalCost')}</dt><dd data-testid="fuel-cost"><strong>{formatMoney(r.cost)}</strong></dd></div>
+            <div><dt>{s('everyday.perTraveller')}</dt><dd>{formatMoney(r.cost/(people??1))}</dd></div>
             <div><dt>{dUnit === 'km' ? s('costPerKm') : s('costPerMile')}</dt><dd data-testid="fuel-per">{formatMoney(r.costPerDistance)}</dd></div>
           </dl>
         ) : (

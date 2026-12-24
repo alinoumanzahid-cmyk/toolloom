@@ -37,5 +37,19 @@
       "q": "Hesaplayıcı servis ücretini içeriyor mu?",
       "a": "Hayır. Hesapta zaten servis ücreti varsa ayrıca bahşiş vermeniz gerekmeyebilir."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Bahşiş = (hesap − hariç tutulan tutar) × oran. Toplayıp kişilere bölün. Yukarı yuvarlama gerçek bahşişi artırır. Kuruşlar kişiler arasında biraz farklı dağılabilir."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Hesap tutarı: 110; Bahşiş dışında tutulan hesap tutarı: 10; Bahşiş (%): 20%; Bahşiş = (110 − 10) × 20% = 20; Toplam = 130; Kişi sayısı: 2; Kişi başı ödeme = 65."
+      ]
+    }
   ]
 }

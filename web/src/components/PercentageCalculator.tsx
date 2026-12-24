@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
-import { applyPercent, formatResult, percentChange, percentOf, whatPercent } from '@/lib/calc/percentage';
+import { applyPercent, formatResult, percentChange, percentOf, whatPercent, reversePercent } from '@/lib/calc/percentage';
 
 function ResultCard({ title, result, unit, error, children }: { title: string; result: string; unit?: string; error?: string; children: React.ReactNode }) {
   const { s } = useScreen();
@@ -27,6 +27,9 @@ export function PercentageCalculator() {
   const [a2, setA2] = useState('30'); const [b2, setB2] = useState('120');
   const [a3, setA3] = useState('80'); const [b3, setB3] = useState('100');
   const [a4, setA4] = useState('200'); const [b4, setB4] = useState('15');
+  const [reverse,setReverse] = useState('');
+  const [reverseRate,setReverseRate] = useState('');
+  const [reverseDir,setReverseDir] = useState<'increase' | 'decrease'>('decrease');
   const [dir, setDir] = useState<'increase' | 'decrease'>('increase');
 
   const [n1, m1, n2, m2, n3, m3, n4, m4] = [a1, b1, a2, b2, a3, b3, a4, b4].map(num);
@@ -35,6 +38,8 @@ export function PercentageCalculator() {
   const p3 = n3 !== null && m3 !== null ? percentChange(n3, m3) : null;
   const r4 = n4 !== null && m4 !== null ? formatResult(applyPercent(m4, n4, dir)) : '';
 
+  const rv=num(reverse), rr=num(reverseRate);
+  const original=rv!==null && rr!==null?reversePercent(rv,rr,reverseDir):null;
   return (
     <div className="calc-grid">
       <ResultCard title={s('card.percentOf.title')} result={r1}>
@@ -59,6 +64,11 @@ export function PercentageCalculator() {
             <option value="decrease">{s('decrease')}</option>
           </select>
         </label>
+      </ResultCard>
+      <ResultCard title={s('everyday.reverse')} result={formatResult(original)} error={rv!==null && rr!==null && original===null?s('error.divideByZero'):undefined}>
+        <Field label={s('newValueY')} value={reverse} onChange={setReverse}/>
+        <Field label={s('percent')} value={reverseRate} onChange={setReverseRate}/>
+        <label className="field"><span>{s('direction')}</span><select value={reverseDir} onChange={event=>setReverseDir(event.target.value as 'increase'|'decrease')}><option value="increase">{s('increase')}</option><option value="decrease">{s('decrease')}</option></select></label>
       </ResultCard>
     </div>
   );

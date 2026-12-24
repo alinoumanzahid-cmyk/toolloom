@@ -10,6 +10,10 @@
     "staleNote": "Kurs tersimpan dari kunjungan terakhir Anda digunakan karena kurs terbaru tidak dapat dimuat. ",
     "updated": "Kurs terakhir diperbarui: {when}. Hanya sebagai informasi, bukan untuk transaksi sebenarnya.",
     "unknown": "tidak diketahui",
-    "credit": "Kurs oleh Exchange Rate API"
+    "credit": "Kurs oleh Exchange Rate API",
+    "everyday.fxFee": "Perkiraan biaya konversi (%)",
+    "everyday.fxFeeError": "Biaya harus antara 0% dan 100%.",
+    "everyday.fxNet": "Perkiraan jumlah setelah biaya",
+    "everyday.loadError": "Kurs tidak dapat dimuat. Periksa koneksi Anda."
   }
 }

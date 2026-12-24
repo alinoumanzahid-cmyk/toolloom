@@ -26,6 +26,12 @@
     "costPerKm": "킬로미터당 비용",
     "costPerMile": "마일당 비용",
     "enterAll": "거리, 연비, 연료 가격을 입력하세요.",
-    "note": "추정치입니다. 실제 연료 사용량은 속도, 교통 상황, 짐의 무게에 따라 달라집니다."
+    "note": "추정치입니다. 실제 연료 사용량은 속도, 교통 상황, 짐의 무게에 따라 달라집니다.",
+    "everyday.roundTrip": "왕복",
+    "everyday.travellers": "여행자 수",
+    "everyday.perTraveller": "여행자당 비용",
+    "merchant.quantityError": "1부터 1,000,000까지 정수를 입력하세요.",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

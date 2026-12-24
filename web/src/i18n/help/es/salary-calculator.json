@@ -36,5 +36,19 @@
       "q": "¿Qué moneda usa?",
       "a": "Cualquiera. La herramienta no convierte monedas, así que los resultados están en la moneda que hayas introducido."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El salario anual es pago por período por períodos trabajados más pago anual adicional. Divide por 12 para mensual o por horas para salario horario. El neto resta impuestos planos y deducciones. El neto semanal usa 52 semanas."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Monto del pago: 60,000 (Año); Bono anual o pago adicional: 3,000; Anual = 63,000; Mensual = 5,250; Tasa de impuestos (%): 20%; Neto por año = 50,400; Neto por mes = 4,200."
+      ]
+    }
   ]
 }

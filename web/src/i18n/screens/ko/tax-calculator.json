@@ -20,6 +20,10 @@
     "tax.priceWithout": "{tax} 제외 가격",
     "tax.taxAmount": "{tax} 금액",
     "tax.priceWith": "{tax} 포함 가격",
-    "tax.enterAmount": "금액을 입력하세요."
+    "tax.enterAmount": "금액을 입력하세요.",
+    "merchant.quantity": "수량",
+    "merchant.quantityError": "1부터 1,000,000까지 정수를 입력하세요.",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

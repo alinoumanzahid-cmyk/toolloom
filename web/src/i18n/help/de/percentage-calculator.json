@@ -41,5 +41,19 @@
       "q": "Wie viele Dezimalstellen werden angezeigt?",
       "a": "Die Ergebnisse werden auf höchstens 4 Dezimalstellen gerundet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Prozentwert = Wert × Satz/100. Veränderung = (neu − alt)/Absolutwert alt × 100. Ursprungswert = Endwert/(1 − Rabatt) oder /(1 + Erhöhung). Änderung ab null ist undefiniert."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Neuer Wert (Y): 80; Prozent (%): 20%; Verringerung; Alter Wert (X) = 80/(1 − 0.2) = 100."
+      ]
+    }
   ]
 }

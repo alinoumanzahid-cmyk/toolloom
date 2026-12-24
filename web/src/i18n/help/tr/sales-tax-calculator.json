@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Birim fiyatı adetle çarpın. Vergi = ara toplam × oran, toplam = ara toplam + vergi. Vergi dahilse brütü bir artı orana bölün. Yerel oranı girin."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Fiyat: 25; Adet: 4; satış vergisi oranı (%): 8%; satış vergisi hariç fiyat = 100; satış vergisi tutarı = 100 × 8% = 8; satış vergisi dahil fiyat = 108."
+      ]
+    }
   ]
 }

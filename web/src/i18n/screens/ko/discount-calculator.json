@@ -20,6 +20,10 @@
     "prompt.enterPrice": "가격과 할인율을 입력하세요.",
     "prompt.enterBoth": "두 가격을 모두 입력하세요",
     "found.increase": "{value} 인상",
-    "found.off": "{value} 할인"
+    "found.off": "{value} 할인",
+    "merchant.quantity": "수량",
+    "merchant.quantityError": "1부터 1,000,000까지 정수를 입력하세요.",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

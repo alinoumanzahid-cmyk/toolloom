@@ -40,5 +40,19 @@
       "q": "Verilerim saklanıyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "100 km başına litre için yakıt = km × tüketim/100. Litre fiyatıyla çarpın. Mil ve galonları uyumlu birimlere çevirin. Gidiş dönüş mesafeyi ikiye katlar; maliyeti yolculara bölün."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Mesafe: 300 km; 100 km’de litre: 7; Yakıt fiyatı: 1.60/L; Gereken yakıt = 300 × 7/100 = 21 L; Toplam maliyet = 33.60; Gidiş dönüş = 67.20; Yolcu sayısı: 2; Yolcu başına maliyet = 33.60."
+      ]
+    }
   ]
 }

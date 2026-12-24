@@ -40,5 +40,19 @@
       "q": "Apakah berfungsi secara offline?",
       "a": "Hanya dengan kurs yang tersimpan dari kunjungan baru-baru ini. Kurs disimpan di perangkat Anda selama enam jam sebelum halaman mencoba mengunduh yang baru."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Konversi = jumlah/kurs asal × kurs tujuan berdasarkan mata uang dasar bersama. Kurs terbalik menukar mata uang. Biaya persentase memperkirakan nilai bersih; kurs dan biaya nyata bisa berbeda."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Jumlah: 100 USD; 1 USD = 0.90 EUR; 100 × 0.90 = 90 EUR; Perkiraan biaya konversi (%): 2%; Perkiraan jumlah setelah biaya = 90 × 0.98 = 88.20 EUR."
+      ]
+    }
   ]
 }

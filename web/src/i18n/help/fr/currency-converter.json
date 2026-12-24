@@ -40,5 +40,19 @@
       "q": "Fonctionne-t-il hors ligne ?",
       "a": "Seulement avec les taux enregistrés lors d'une visite récente. Ils sont conservés sur votre appareil pendant six heures avant que la page essaie d'en télécharger de nouveaux."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Conversion = montant/taux source × taux destination, par rapport à une base commune. Le taux inverse échange les devises. Des frais en pourcentage estiment le montant reçu; les frais et taux réels varient."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Montant: 100 USD; 1 USD = 0.90 EUR; 100 × 0.90 = 90 EUR; Frais de conversion estimés (%): 2%; Montant estimé après frais = 90 × 0.98 = 88.20 EUR."
+      ]
+    }
   ]
 }

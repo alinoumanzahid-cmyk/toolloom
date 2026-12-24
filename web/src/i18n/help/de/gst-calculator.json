@@ -36,5 +36,19 @@
       "q": "Werden meine Daten hochgeladen?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "GST = Nettobetrag × Satz; enthaltene GST durch Brutto/(1 + Satz) entfernen. Die optionale Teilung ergibt zwei Beträge, die zusammen die Steuer ergeben. Nur bei entsprechender Steueraufteilung nutzen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Preis: 1000; Menge: 2; Satz für GST (%): 18%; Preis ohne GST = 2000; Betrag der GST = 2000 × 18% = 360; Preis mit GST = 2360. CGST = 180; SGST = 180."
+      ]
+    }
   ]
 }

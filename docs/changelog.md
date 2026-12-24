@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2026-12-15 - M0 Foundation
+- 2026-12-24: Upgraded nine everyday finance tools with quantities, currencies, annual bonus pay, round-trip and shared fuel costs, tip exclusions, reverse percentages and exchange fee estimates. Added calculation articles and worked examples in all 15 languages.
 - 2026-12-24: Upgraded ten merchant calculators with currency choices, total costs, downloadable calculations, sales-volume and order-cost scenarios, shipment quantities and corrected monthly subscription allocation and shipping weight rounding. Added localized formula guides and examples in all 15 languages.
 - 2026-12-24: Improved five planning calculators with currencies, depreciation and Roth schedules and CSV, budget expense breakdowns, financed fees for competing offers, and final partial annuity payments. Added original 15-language calculation guides.
 - 2026-12-24: Upgraded mortgage, loan EMI, house affordability, rent, rental property, lease, credit card payoff and debt consolidation with extra payments, insurance, association fees, utility budgets, break-even rents, lease fees, fee timing, currency options and CSV where applicable. Added localized formula guides and worked examples in all 15 languages.

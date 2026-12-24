@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Kalikan harga satuan dengan jumlah. Pajak = subtotal × tarif, total = subtotal + pajak. Jika termasuk pajak, bagi bruto dengan satu tambah tarif. Masukkan tarif setempat."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga: 25; Jumlah: 4; Tarif pajak penjualan (%): 8%; Harga tanpa pajak penjualan = 100; Jumlah pajak penjualan = 100 × 8% = 8; Harga dengan pajak penjualan = 108."
+      ]
+    }
   ]
 }

@@ -1,4 +1,59 @@
-{"howTo":["Digite o preço original e o percentual de desconto.","Se quiser, adicione um segundo desconto, como um cupom extra, e um percentual de imposto sobre vendas ou IVA.","Veja o preço promocional, o valor economizado, o imposto e o total final.","Para comparar dois preços, use a segunda calculadora: digite o preço original e o promocional para obter o percentual de desconto."],
-"benefits":["Mostra o preço final, a economia e o desconto efetivo de uma vez.","Soma dois descontos corretamente: o segundo percentual incide sobre o preço já reduzido.","Adiciona imposto sobre vendas ou IVA depois do desconto, como a maioria das lojas faz.","Funciona em qualquer moeda, e nada do que você digita sai do navegador."],
-"examples":["Um item de 200 com 25% de desconto custa 150 e economiza 50.","Um item de 200 com 25% de desconto e mais 10% de cupom custa 135. São 32,5% de desconto no total, não 35%.","Um casaco que baixou de 80 para 60 tem 25% de desconto."],
-"faq":[{"q":"Como calculo um desconto?","a":"Multiplique o preço pelo percentual de desconto e divida por 100 para obter a economia, depois subtraia do preço. Para 25% de desconto em 200, a economia é 50 e o novo preço é 150."},{"q":"Por que 20% de desconto mais 10% de desconto não dá 30%?","a":"O segundo desconto incide sobre o preço reduzido, não sobre o original. 20% e depois 10% sobre 100 dá 100 x 0,8 x 0,9 = 72, ou seja, 28% de desconto."},{"q":"O imposto é somado antes ou depois do desconto?","a":"Na maioria dos lugares o imposto é cobrado sobre o preço com desconto. A calculadora aplica o percentual de imposto depois do desconto."},{"q":"Como descubro o percentual de desconto a partir de dois preços?","a":"Subtraia o preço promocional do original, divida pelo original e multiplique por 100. A segunda calculadora faz isso para você."},{"q":"E se o preço promocional for maior que o original?","a":"O resultado mostra um desconto negativo, o que significa que o preço subiu."},{"q":"Como os valores são arredondados?","a":"O dinheiro é arredondado para duas casas decimais a cada etapa, para que os números na tela fechem."}]}
+{
+  "howTo": [
+    "Digite o preço original e o percentual de desconto.",
+    "Se quiser, adicione um segundo desconto, como um cupom extra, e um percentual de imposto sobre vendas ou IVA.",
+    "Veja o preço promocional, o valor economizado, o imposto e o total final.",
+    "Para comparar dois preços, use a segunda calculadora: digite o preço original e o promocional para obter o percentual de desconto."
+  ],
+  "benefits": [
+    "Mostra o preço final, a economia e o desconto efetivo de uma vez.",
+    "Soma dois descontos corretamente: o segundo percentual incide sobre o preço já reduzido.",
+    "Adiciona imposto sobre vendas ou IVA depois do desconto, como a maioria das lojas faz.",
+    "Funciona em qualquer moeda, e nada do que você digita sai do navegador."
+  ],
+  "examples": [
+    "Um item de 200 com 25% de desconto custa 150 e economiza 50.",
+    "Um item de 200 com 25% de desconto e mais 10% de cupom custa 135. São 32,5% de desconto no total, não 35%.",
+    "Um casaco que baixou de 80 para 60 tem 25% de desconto."
+  ],
+  "faq": [
+    {
+      "q": "Como calculo um desconto?",
+      "a": "Multiplique o preço pelo percentual de desconto e divida por 100 para obter a economia, depois subtraia do preço. Para 25% de desconto em 200, a economia é 50 e o novo preço é 150."
+    },
+    {
+      "q": "Por que 20% de desconto mais 10% de desconto não dá 30%?",
+      "a": "O segundo desconto incide sobre o preço reduzido, não sobre o original. 20% e depois 10% sobre 100 dá 100 x 0,8 x 0,9 = 72, ou seja, 28% de desconto."
+    },
+    {
+      "q": "O imposto é somado antes ou depois do desconto?",
+      "a": "Na maioria dos lugares o imposto é cobrado sobre o preço com desconto. A calculadora aplica o percentual de imposto depois do desconto."
+    },
+    {
+      "q": "Como descubro o percentual de desconto a partir de dois preços?",
+      "a": "Subtraia o preço promocional do original, divida pelo original e multiplique por 100. A segunda calculadora faz isso para você."
+    },
+    {
+      "q": "E se o preço promocional for maior que o original?",
+      "a": "O resultado mostra um desconto negativo, o que significa que o preço subiu."
+    },
+    {
+      "q": "Como os valores são arredondados?",
+      "a": "O dinheiro é arredondado para duas casas decimais a cada etapa, para que os números na tela fechem."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Cada desconto incide no preço restante: final = original × (1 − d1) × (1 − d2). Multiplique pela quantidade e adicione imposto. Desconto efetivo = um menos final/original."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Preço original: 80; Desconto (%): 25%; Desconto extra (%): 10%; Quantidade: 2; Preço promocional = 80 × 0.75 × 0.9 × 2 = 108; Imposto sobre vendas ou IVA (%): 5%; Total a pagar = 113.40."
+      ]
+    }
+  ]
+}

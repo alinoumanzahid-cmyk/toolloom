@@ -36,5 +36,19 @@
       "q": "Welche Währung wird verwendet?",
       "a": "Jede. Das Tool rechnet keine Währungen um, die Ergebnisse stehen also in der Währung, die Sie eingegeben haben."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Jahresgehalt = Periodenlohn × Arbeitsperioden plus Jahresbonus. Für Monatslohn durch 12, für Stundenlohn durch Arbeitsstunden teilen. Netto zieht Pauschalsteuer und Abzüge ab; Wochen-Netto nutzt 52 Wochen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Betrag: 60,000 (Jahr); Jährlicher Bonus oder Zusatzlohn: 3,000; Pro Jahr = 63,000; Pro Monat = 5,250; Steuersatz (%): 20%; Netto pro Jahr = 50,400; Netto pro Monat = 4,200."
+      ]
+    }
   ]
 }

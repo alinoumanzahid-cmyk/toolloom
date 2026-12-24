@@ -20,6 +20,10 @@
     "tax.priceWithout": "{tax} hariç fiyat",
     "tax.taxAmount": "{tax} tutarı",
     "tax.priceWith": "{tax} dahil fiyat",
-    "tax.enterAmount": "Bir tutar girin."
+    "tax.enterAmount": "Bir tutar girin.",
+    "merchant.quantity": "Adet",
+    "merchant.quantityError": "1 ile 1.000.000 arasında tam sayı girin.",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

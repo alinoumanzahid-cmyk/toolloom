@@ -15,6 +15,10 @@
     "total": "总计",
     "eachPays": "每人支付",
     "tipPerPerson": "每人小费",
-    "empty": "请输入账单金额、小费和人数。"
+    "empty": "请输入账单金额、小费和人数。",
+    "everyday.excluded": "不计小费的账单金额",
+    "everyday.excludeError": "排除金额必须介于零和账单总额之间。",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

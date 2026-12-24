@@ -15,6 +15,10 @@
     "total": "Toplam",
     "eachPays": "Kişi başı ödeme",
     "tipPerPerson": "Kişi başı bahşiş",
-    "empty": "Hesabı, bahşişi ve kişi sayısını girin."
+    "empty": "Hesabı, bahşişi ve kişi sayısını girin.",
+    "everyday.excluded": "Bahşiş dışında tutulan hesap tutarı",
+    "everyday.excludeError": "Hariç tutulan tutar sıfır ile hesap toplamı arasında olmalıdır.",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

@@ -20,6 +20,10 @@
     "tax.priceWithout": "{tax} के बिना कीमत",
     "tax.taxAmount": "{tax} की राशि",
     "tax.priceWith": "{tax} सहित कीमत",
-    "tax.enterAmount": "राशि डालें।"
+    "tax.enterAmount": "राशि डालें।",
+    "merchant.quantity": "मात्रा",
+    "merchant.quantityError": "1 से 1,000,000 तक पूर्णांक दर्ज करें।",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

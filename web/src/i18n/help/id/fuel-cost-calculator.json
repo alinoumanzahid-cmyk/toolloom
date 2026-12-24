@@ -40,5 +40,19 @@
       "q": "Apakah data saya disimpan?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Untuk liter per 100 km, bahan bakar = km × konsumsi/100. Kalikan harga per liter. Konversi mil dan galon ke satuan sesuai. Pulang pergi menggandakan jarak; bagi biaya dengan pelancong."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Jarak: 300 km; Liter per 100 km: 7; Harga bahan bakar: 1.60/L; Bahan bakar yang dibutuhkan = 300 × 7/100 = 21 L; Total biaya = 33.60; Pulang pergi = 67.20; Jumlah pelancong: 2; Biaya per pelancong = 33.60."
+      ]
+    }
   ]
 }

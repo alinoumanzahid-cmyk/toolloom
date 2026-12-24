@@ -20,6 +20,10 @@
     "prompt.enterPrice": "Masukkan harga dan diskon.",
     "prompt.enterBoth": "Masukkan kedua harga",
     "found.increase": "Harga naik {value}",
-    "found.off": "Diskon {value}"
+    "found.off": "Diskon {value}",
+    "merchant.quantity": "Jumlah",
+    "merchant.quantityError": "Masukkan bilangan bulat dari 1 hingga 1.000.000.",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

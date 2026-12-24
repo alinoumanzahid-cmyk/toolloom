@@ -15,6 +15,10 @@
     "total": "Gesamt",
     "eachPays": "Jede Person zahlt",
     "tipPerPerson": "Trinkgeld pro Person",
-    "empty": "Geben Sie Rechnung, Trinkgeld und Personenzahl ein."
+    "empty": "Geben Sie Rechnung, Trinkgeld und Personenzahl ein.",
+    "everyday.excluded": "Vom Trinkgeld ausgeschlossener Rechnungsbetrag",
+    "everyday.excludeError": "Der ausgeschlossene Betrag muss zwischen null und dem Rechnungsbetrag liegen.",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

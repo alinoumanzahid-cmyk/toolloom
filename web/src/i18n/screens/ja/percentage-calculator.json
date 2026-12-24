@@ -16,6 +16,7 @@
     "oldValueX": "元の値（X）",
     "newValueY": "新しい値（Y）",
     "error.divideByZero": "0で割ることはできません。",
-    "error.fromZero": "0からの変化はパーセントで表せません。"
+    "error.fromZero": "0からの変化はパーセントで表せません。",
+    "everyday.reverse": "割合変化前の元の値"
   }
 }

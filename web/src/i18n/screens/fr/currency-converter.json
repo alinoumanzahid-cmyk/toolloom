@@ -10,6 +10,10 @@
     "staleNote": "Les taux enregistrés lors de votre dernière visite sont utilisés, car les plus récents n'ont pas pu être chargés. ",
     "updated": "Taux mis à jour le : {when}. À titre indicatif uniquement, pas pour de vraies transactions.",
     "unknown": "inconnu",
-    "credit": "Taux fournis par Exchange Rate API"
+    "credit": "Taux fournis par Exchange Rate API",
+    "everyday.fxFee": "Frais de conversion estimés (%)",
+    "everyday.fxFeeError": "Les frais doivent être entre 0% et 100%.",
+    "everyday.fxNet": "Montant estimé après frais",
+    "everyday.loadError": "Impossible de charger les taux de change. Vérifiez votre connexion."
   }
 }

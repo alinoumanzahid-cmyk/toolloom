@@ -41,5 +41,19 @@
       "q": "Quanti decimali vengono mostrati?",
       "a": "I risultati sono arrotondati a un massimo di 4 cifre decimali."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Percentuale = valore × tasso/100. Variazione = (nuovo − iniziale)/valore assoluto iniziale × 100. Valore iniziale = finale/(1 − sconto) o /(1 + aumento). Variazione da zero indefinita."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Valore nuovo (Y): 80; Percentuale (%): 20%; Diminuzione; Valore vecchio (X) = 80/(1 − 0.2) = 100."
+      ]
+    }
   ]
 }

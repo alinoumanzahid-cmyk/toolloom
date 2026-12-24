@@ -20,6 +20,10 @@
     "tax.priceWithout": "Price without {tax}",
     "tax.taxAmount": "{tax} amount",
     "tax.priceWith": "Price with {tax}",
-    "tax.enterAmount": "Enter an amount."
+    "tax.enterAmount": "Enter an amount.",
+    "merchant.quantity": "Quantity",
+    "merchant.quantityError": "Enter a whole number from 1 to 1,000,000.",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

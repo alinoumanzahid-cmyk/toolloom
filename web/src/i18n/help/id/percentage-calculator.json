@@ -41,5 +41,19 @@
       "q": "Berapa banyak desimal yang ditampilkan?",
       "a": "Hasil dibulatkan hingga paling banyak 4 angka desimal."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Persentase = nilai × tarif/100. Perubahan = (baru − awal)/nilai mutlak awal × 100. Nilai awal = akhir/(1 − diskon) atau /(1 + kenaikan). Perubahan dari nol tidak terdefinisi."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Nilai baru (Y): 80; Persen (%): 20%; Turun; Nilai lama (X) = 80/(1 − 0.2) = 100."
+      ]
+    }
   ]
 }

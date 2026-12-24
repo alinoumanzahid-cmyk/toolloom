@@ -16,6 +16,7 @@
     "oldValueX": "Alter Wert (X)",
     "newValueY": "Neuer Wert (Y)",
     "error.divideByZero": "Durch null kann nicht geteilt werden.",
-    "error.fromZero": "Eine Veränderung von null kann nicht als Prozentwert dargestellt werden."
+    "error.fromZero": "Eine Veränderung von null kann nicht als Prozentwert dargestellt werden.",
+    "everyday.reverse": "Ursprungswert vor Prozentänderung"
   }
 }

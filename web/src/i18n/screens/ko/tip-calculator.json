@@ -15,6 +15,10 @@
     "total": "합계",
     "eachPays": "1인당 금액",
     "tipPerPerson": "1인당 팁",
-    "empty": "금액, 팁, 인원 수를 입력하세요."
+    "empty": "금액, 팁, 인원 수를 입력하세요.",
+    "everyday.excluded": "팁 계산에서 제외할 청구액",
+    "everyday.excludeError": "제외 금액은 0과 청구 총액 사이여야 합니다.",
+    "forex.currency": "통화",
+    "loan.currencyDefault": "기타"
   }
 }

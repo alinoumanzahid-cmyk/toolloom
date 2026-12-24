@@ -55,5 +55,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Percentage formulas for everyday finance",
+      "paragraphs": [
+        "Percentage of a value equals value × rate / 100. Percentage change equals (new − original) / absolute original × 100; change from zero is undefined. To recover an original price after a decrease, divide the final price by one minus the decimal discount, or divide by one plus the decimal increase. This is useful for sale prices and salary changes."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "New value (Y): 80; Percent (%): 20%; Decrease; Old value (X) = 80/(1 − 0.2) = 100."
+      ]
+    }
   ]
 }

@@ -41,6 +41,9 @@
     "takeHomeYear": "سالانہ ہاتھ میں آنے والی رقم",
     "takeHomeMonth": "ماہانہ ہاتھ میں آنے والی رقم",
     "takeHomeWeek": "ہفتہ وار ہاتھ میں آنے والی رقم",
-    "enterPayFirst": "پہلے اپنی تنخواہ درج کریں۔"
+    "enterPayFirst": "پہلے اپنی تنخواہ درج کریں۔",
+    "everyday.bonus": "سالانہ بونس یا اضافی تنخواہ",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

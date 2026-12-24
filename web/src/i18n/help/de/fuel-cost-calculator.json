@@ -40,5 +40,19 @@
       "q": "Werden meine Daten gespeichert?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Bei Litern pro 100 km gilt Kraftstoff = Kilometer × Verbrauch/100. Mit Literpreis multiplizieren. Meilen und Gallonen passend umrechnen. Hin- und Rückfahrt verdoppelt Entfernung; durch Reisende teilen."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Strecke: 300 km; Liter pro 100 km: 7; Kraftstoffpreis: 1.60/L; Benötigter Kraftstoff = 300 × 7/100 = 21 L; Gesamtkosten = 33.60; Hin- und Rückfahrt = 67.20; Anzahl Reisende: 2; Kosten pro Reisendem = 33.60."
+      ]
+    }
   ]
 }

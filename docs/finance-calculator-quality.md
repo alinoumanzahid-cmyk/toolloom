@@ -32,8 +32,12 @@ Compare each group's functions before implementation and keep published tools us
 | Loan EMI, mortgages, housing and debt | Payment and amortization detail, fees, optional extra payments and realistic limits where applicable | Completed |
 | Depreciation, budget, cash back or low rate, annuity payout, Roth IRA | Currency, cost breakdown, fee comparisons, contribution timing, final payout and CSV | Completed |
 | Merchant and business tools | Currency, total costs, CSV, quantity scenarios, order costs, shipping weights and fees | Completed |
-| Tax and other everyday finance tools | Clear inputs and region-dependent assumptions, auditable results, relevant breakdowns | Pending |
+| Tax and other everyday finance tools | Quantity, currency, annual bonuses, shared trips, tipping exclusions, reverse percentages and exchange estimates | Completed |
 | New finance calculators | Apply the release criteria during development | Ongoing |
+
+## Upgrade coverage
+
+The existing finance upgrade covers 58 calculator pages and the currency converter, including the finance-related percentage and fuel cost tools. All 59 have translated educational sections in each of the 15 supported languages.
 
 ## Reference pages reviewed
 

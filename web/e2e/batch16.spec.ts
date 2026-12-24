@@ -37,10 +37,10 @@ test.describe('calculators', () => {
     await expect(page.getByTestId('tip-total')).toHaveText('100.30');
     await page.getByRole('button', { name: '20%', exact: true }).click();
     await expect(page.getByLabel('Tip (%)')).toHaveValue('20');
-    await page.getByLabel('Bill amount').fill('120');
+    await page.getByLabel('Bill amount', { exact: true }).fill('120');
     await page.getByLabel('Number of people').fill('4');
     await expect(page.getByTestId('tip-each')).toHaveText('36.00');
-    await page.getByLabel('Bill amount').fill('85');
+    await page.getByLabel('Bill amount', { exact: true }).fill('85');
     await page.getByLabel('Tip (%)').fill('18');
     await page.getByLabel('Number of people').fill('3');
     await page.getByLabel(/Round each person/).check();

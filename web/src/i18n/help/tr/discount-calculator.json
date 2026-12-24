@@ -1,4 +1,59 @@
-{"howTo":["Etiket fiyatını ve indirim yüzdesini girin.","İsterseniz ikinci bir indirim, örneğin ek bir kupon ve bir KDV veya satış vergisi yüzdesi ekleyin.","İndirimli fiyatı, tasarruf tutarını, vergiyi ve son toplamı okuyun.","Bunun yerine iki fiyatı karşılaştırmak için ikinci hesaplayıcıyı kullanın: indirim yüzdesini bulmak için etiket fiyatını ve indirimli fiyatı girin."],
-"benefits":["Son fiyatı, tasarrufu ve gerçek indirimi tek seferde gösterir.","İki indirimi doğru şekilde birleştirir: ikinci yüzde, zaten indirilmiş fiyata uygulanır.","Çoğu mağazada olduğu gibi KDV veya satış vergisini indirimden sonra ekler.","Her para biriminde çalışır ve yazdığınız hiçbir şey tarayıcınızdan çıkmaz."],
-"examples":["%25 indirimli 200’lük bir ürün 150’ye gelir ve 50 tasarruf sağlar.","%25 indirimli ve ek %10 kuponlu 200’lük bir ürün 135’e gelir. Bu, %35 değil toplamda %32,5 indirimdir.","80’den 60’a düşürülen bir palto %25 indirimlidir."],
-"faq":[{"q":"İndirimi nasıl hesaplarım?","a":"Tasarrufu bulmak için fiyatı indirim yüzdesiyle çarpıp 100’e bölün, sonra fiyattan çıkarın. 200’ün %25 indiriminde tasarruf 50, yeni fiyat 150’dir."},{"q":"%20 indirim artı %10 indirim neden %30 indirim değil?","a":"İkinci indirim, etiket fiyatına değil indirilmiş fiyata uygulanır. 100’den önce %20, sonra %10 indirim 100 x 0,8 x 0,9 = 72 eder, bu da %28 indirimdir."},{"q":"Vergi indirimden önce mi sonra mı eklenir?","a":"Çoğu yerde vergi indirimli fiyat üzerinden alınır. Hesaplayıcı vergi yüzdesini indirimden sonra uygular."},{"q":"İki fiyattan indirim yüzdesini nasıl bulurum?","a":"İndirimli fiyatı etiket fiyatından çıkarın, etiket fiyatına bölün ve 100 ile çarpın. İkinci hesaplayıcı bunu sizin için yapar."},{"q":"İndirimli fiyat etiket fiyatından yüksekse ne olur?","a":"Sonuç negatif bir indirim gösterir, yani fiyat artmıştır."},{"q":"Tutarlar nasıl yuvarlanır?","a":"Ekrandaki sayıların toplamı tutsun diye para her adımda iki ondalık basamağa yuvarlanır."}]}
+{
+  "howTo": [
+    "Etiket fiyatını ve indirim yüzdesini girin.",
+    "İsterseniz ikinci bir indirim, örneğin ek bir kupon ve bir KDV veya satış vergisi yüzdesi ekleyin.",
+    "İndirimli fiyatı, tasarruf tutarını, vergiyi ve son toplamı okuyun.",
+    "Bunun yerine iki fiyatı karşılaştırmak için ikinci hesaplayıcıyı kullanın: indirim yüzdesini bulmak için etiket fiyatını ve indirimli fiyatı girin."
+  ],
+  "benefits": [
+    "Son fiyatı, tasarrufu ve gerçek indirimi tek seferde gösterir.",
+    "İki indirimi doğru şekilde birleştirir: ikinci yüzde, zaten indirilmiş fiyata uygulanır.",
+    "Çoğu mağazada olduğu gibi KDV veya satış vergisini indirimden sonra ekler.",
+    "Her para biriminde çalışır ve yazdığınız hiçbir şey tarayıcınızdan çıkmaz."
+  ],
+  "examples": [
+    "%25 indirimli 200’lük bir ürün 150’ye gelir ve 50 tasarruf sağlar.",
+    "%25 indirimli ve ek %10 kuponlu 200’lük bir ürün 135’e gelir. Bu, %35 değil toplamda %32,5 indirimdir.",
+    "80’den 60’a düşürülen bir palto %25 indirimlidir."
+  ],
+  "faq": [
+    {
+      "q": "İndirimi nasıl hesaplarım?",
+      "a": "Tasarrufu bulmak için fiyatı indirim yüzdesiyle çarpıp 100’e bölün, sonra fiyattan çıkarın. 200’ün %25 indiriminde tasarruf 50, yeni fiyat 150’dir."
+    },
+    {
+      "q": "%20 indirim artı %10 indirim neden %30 indirim değil?",
+      "a": "İkinci indirim, etiket fiyatına değil indirilmiş fiyata uygulanır. 100’den önce %20, sonra %10 indirim 100 x 0,8 x 0,9 = 72 eder, bu da %28 indirimdir."
+    },
+    {
+      "q": "Vergi indirimden önce mi sonra mı eklenir?",
+      "a": "Çoğu yerde vergi indirimli fiyat üzerinden alınır. Hesaplayıcı vergi yüzdesini indirimden sonra uygular."
+    },
+    {
+      "q": "İki fiyattan indirim yüzdesini nasıl bulurum?",
+      "a": "İndirimli fiyatı etiket fiyatından çıkarın, etiket fiyatına bölün ve 100 ile çarpın. İkinci hesaplayıcı bunu sizin için yapar."
+    },
+    {
+      "q": "İndirimli fiyat etiket fiyatından yüksekse ne olur?",
+      "a": "Sonuç negatif bir indirim gösterir, yani fiyat artmıştır."
+    },
+    {
+      "q": "Tutarlar nasıl yuvarlanır?",
+      "a": "Ekrandaki sayıların toplamı tutsun diye para her adımda iki ondalık basamağa yuvarlanır."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Her indirim kalan fiyata uygulanır: son fiyat = ilk × (1 − d1) × (1 − d2). Adetle çarpıp vergiyi ekleyin. Etkin indirim = bir eksi son/ilk."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Etiket fiyatı: 80; İndirim (%): 25%; Ek indirim (%): 10%; Adet: 2; İndirimli fiyat = 80 × 0.75 × 0.9 × 2 = 108; KDV veya satış vergisi (%): 5%; Ödenecek toplam = 113.40."
+      ]
+    }
+  ]
+}

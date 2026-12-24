@@ -26,6 +26,12 @@
     "costPerKm": "每公里费用",
     "costPerMile": "每英里费用",
     "enterAll": "请输入距离、油耗和油价。",
-    "note": "仅为估算。实际油耗会因车速、路况和载重而不同。"
+    "note": "仅为估算。实际油耗会因车速、路况和载重而不同。",
+    "everyday.roundTrip": "往返",
+    "everyday.travellers": "旅客人数",
+    "everyday.perTraveller": "每位旅客费用",
+    "merchant.quantityError": "请输入1至1,000,000的整数。",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

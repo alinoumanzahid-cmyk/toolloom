@@ -40,5 +40,19 @@
       "q": "Funktioniert es offline?",
       "a": "Nur mit Kursen, die bei einem kürzlichen Besuch gespeichert wurden. Sie bleiben sechs Stunden auf Ihrem Gerät, bevor die Seite versucht, neue herunterzuladen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Umrechnung = Betrag/Quellkurs × Zielkurs, bezogen auf gemeinsame Basis. Der Kehrwert tauscht Währungen. Prozentgebühr schätzt Auszahlungsbetrag; tatsächliche Kurse und Gebühren variieren."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Betrag: 100 USD; 1 USD = 0.90 EUR; 100 × 0.90 = 90 EUR; Geschätzte Umrechnungsgebühr (%): 2%; Geschätzter Betrag nach Gebühren = 90 × 0.98 = 88.20 EUR."
+      ]
+    }
   ]
 }

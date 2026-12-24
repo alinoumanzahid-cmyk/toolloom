@@ -36,5 +36,19 @@
       "q": "Hangi para birimini kullanır?",
       "a": "Herhangi birini. Araç para birimi dönüşümü yapmaz, bu yüzden sonuçlar girdiğiniz para biriminde olur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "Yıllık maaş = dönem ücreti × çalışılan dönem + yıllık ikramiye. Aylık için 12’ye, saatlik için çalışma saatlerine bölün. Netten sabit vergi ve kesintiler düşülür; haftalık net 52 hafta kullanır."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Ücret tutarı: 60,000 (Yıl); Yıllık ikramiye veya ek ücret: 3,000; Yıllık = 63,000; Aylık = 5,250; Vergi oranı (%): 20%; Yıllık net ücret = 50,400; Aylık net ücret = 4,200."
+      ]
+    }
   ]
 }

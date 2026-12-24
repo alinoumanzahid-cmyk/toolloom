@@ -55,5 +55,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How stacked discounts and sales tax work",
+      "paragraphs": [
+        "Apply each discount to the remaining price: sale price = original price × (1 − d1) × (1 − d2), where discounts are decimals. Multiply by quantity for the subtotal, then add tax. Effective discount equals one minus the sale price divided by original price. This explains why stacked discounts are multiplicative."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Original price: 80; Discount (%): 25%; Extra discount (%): 10%; Quantity: 2; Sale price = 80 × 0.75 × 0.9 × 2 = 108; Sales tax or VAT (%): 5%; Total to pay = 113.40."
+      ]
+    }
   ]
 }

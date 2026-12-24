@@ -10,6 +10,10 @@
     "staleNote": "Saved rates from your last visit are being used because the latest could not be loaded. ",
     "updated": "Rates last updated: {when}. For information only, not for real transactions.",
     "unknown": "unknown",
-    "credit": "Rates By Exchange Rate API"
+    "credit": "Rates By Exchange Rate API",
+    "everyday.fxFee": "Estimated conversion fee (%)",
+    "everyday.fxFeeError": "Fee must be between 0% and 100%.",
+    "everyday.fxNet": "Estimated amount after fees",
+    "everyday.loadError": "Exchange rates could not be loaded. Check your connection."
   }
 }

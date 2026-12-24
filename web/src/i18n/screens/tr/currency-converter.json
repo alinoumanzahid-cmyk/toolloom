@@ -1,13 +1,19 @@
-{"strings":{
-"title":"Para birimi çevir",
-"loading":"Güncel döviz kurları yükleniyor…",
-"amount":"Tutar",
-"from":"Çevrilecek",
-"to":"Çevrilen",
-"swap":"Para birimlerini değiştir",
-"enterAmount":"Sıfır veya daha büyük bir tutar girin.",
-"staleNote":"Son kurlar yüklenemediği için son ziyaretinizde kaydedilen kurlar kullanılıyor. ",
-"updated":"Kurların son güncellenme zamanı: {when}. Yalnızca bilgi amaçlıdır, gerçek işlemler için kullanılamaz.",
-"unknown":"bilinmiyor",
-"credit":"Kurlar: Exchange Rate API"
-}}
+{
+  "strings": {
+    "title": "Para birimi çevir",
+    "loading": "Güncel döviz kurları yükleniyor…",
+    "amount": "Tutar",
+    "from": "Çevrilecek",
+    "to": "Çevrilen",
+    "swap": "Para birimlerini değiştir",
+    "enterAmount": "Sıfır veya daha büyük bir tutar girin.",
+    "staleNote": "Son kurlar yüklenemediği için son ziyaretinizde kaydedilen kurlar kullanılıyor. ",
+    "updated": "Kurların son güncellenme zamanı: {when}. Yalnızca bilgi amaçlıdır, gerçek işlemler için kullanılamaz.",
+    "unknown": "bilinmiyor",
+    "credit": "Kurlar: Exchange Rate API",
+    "everyday.fxFee": "Tahmini dönüşüm ücreti (%)",
+    "everyday.fxFeeError": "Ücret %0 ile %100 arasında olmalıdır.",
+    "everyday.fxNet": "Ücretler sonrası tahmini tutar",
+    "everyday.loadError": "Kurlar yüklenemedi. Bağlantınızı kontrol edin."
+  }
+}

@@ -20,6 +20,10 @@
     "tax.priceWithout": "{tax} کے بغیر قیمت",
     "tax.taxAmount": "{tax} کی رقم",
     "tax.priceWith": "{tax} کے ساتھ قیمت",
-    "tax.enterAmount": "رقم درج کریں۔"
+    "tax.enterAmount": "رقم درج کریں۔",
+    "merchant.quantity": "مقدار",
+    "merchant.quantityError": "1 سے 1,000,000 تک مکمل عدد داخل کریں۔",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

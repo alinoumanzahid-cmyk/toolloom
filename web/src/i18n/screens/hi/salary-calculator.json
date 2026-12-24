@@ -41,6 +41,9 @@
     "takeHomeYear": "सालाना हाथ में",
     "takeHomeMonth": "महीने में हाथ में",
     "takeHomeWeek": "हफ़्ते में हाथ में",
-    "enterPayFirst": "पहले अपना वेतन डालें।"
+    "enterPayFirst": "पहले अपना वेतन डालें।",
+    "everyday.bonus": "वार्षिक बोनस या अतिरिक्त वेतन",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

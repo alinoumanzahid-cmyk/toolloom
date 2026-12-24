@@ -36,5 +36,19 @@
       "q": "¿Se suben mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Multiplica precio unitario por cantidad. El impuesto es subtotal por tasa y total es subtotal más impuesto. Si está incluido, divide bruto por uno más la tasa. Introduce la tasa local aplicable."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio: 25; Cantidad: 4; Tasa de impuesto sobre las ventas (%): 8%; Precio sin impuesto sobre las ventas = 100; Monto de impuesto sobre las ventas = 100 × 8% = 8; Precio con impuesto sobre las ventas = 108."
+      ]
+    }
   ]
 }

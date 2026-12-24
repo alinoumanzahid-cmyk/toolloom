@@ -9,7 +9,7 @@ export const PERIODS: { id: Period; label: string }[] = [
 export type SalaryResult = { hourly: number; daily: number; weekly: number; fortnightly: number; monthly: number; yearly: number };
 
 /** Pay for one period turned into every other period. All three schedule values must be above zero. */
-export function salary(amount: number, period: Period, hoursPerWeek: number, daysPerWeek: number, weeksPerYear: number): SalaryResult {
+export function salary(amount: number, period: Period, hoursPerWeek: number, daysPerWeek: number, weeksPerYear: number, additionalAnnual = 0): SalaryResult {
   const annual = {
     hour: amount * hoursPerWeek * weeksPerYear,
     day: amount * daysPerWeek * weeksPerYear,
@@ -17,7 +17,7 @@ export function salary(amount: number, period: Period, hoursPerWeek: number, day
     fortnight: amount * (weeksPerYear / 2),
     month: amount * 12,
     year: amount,
-  }[period];
+  }[period] + additionalAnnual;
   return {
     hourly: round2(annual / (hoursPerWeek * weeksPerYear)),
     daily: round2(annual / (daysPerWeek * weeksPerYear)),

@@ -15,6 +15,10 @@
     "total": "कुल",
     "eachPays": "हर व्यक्ति देगा",
     "tipPerPerson": "प्रति व्यक्ति टिप",
-    "empty": "बिल, टिप और लोगों की संख्या डालें।"
+    "empty": "बिल, टिप और लोगों की संख्या डालें।",
+    "everyday.excluded": "टिप से बाहर बिल राशि",
+    "everyday.excludeError": "बाहर रखी गई राशि शून्य और कुल बिल के बीच होनी चाहिए।",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

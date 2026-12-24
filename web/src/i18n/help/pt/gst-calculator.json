@@ -1,4 +1,54 @@
-{"howTo":["Escolha Adicionar GST ou Remover GST.","Digite o preço e a alíquota do GST.","Marque a opção de divisão se precisar de CGST e SGST.","Veja o preço líquido, o GST e o total."],
-"benefits":["Funciona nos dois sentidos.","Metades CGST e SGST opcionais.","Qualquer alíquota, com botões rápidos.","Privado: nada é enviado."],
-"examples":["Adicione 18% de GST a 1.000 para obter 1.180.","Remova o GST de 1.180 e divida o imposto em CGST e SGST."],
-"faq":[{"q":"Qual alíquota de GST devo usar?","a":"A que vale para os seus bens ou serviços no seu país. As alíquotas mudam, então confira as atuais. Os botões são só atalhos."},{"q":"O que são CGST e SGST?","a":"Na Índia, o GST sobre vendas dentro de um mesmo estado é dividido em uma parte central e uma parte estadual, que normalmente são iguais. A opção de divisão separa o imposto em duas."},{"q":"E se o imposto tiver um número ímpar de paise ou centavos?","a":"As metades são arredondadas para que, juntas, batam exatamente com o imposto total."},{"q":"Posso usar fora da Índia?","a":"Sim. Qualquer país com GST, como Austrália, Canadá ou Nova Zelândia, pode usar sem a divisão."},{"q":"Meus dados são enviados?","a":"Não. Tudo é calculado no seu navegador."}]}
+{
+  "howTo": [
+    "Escolha Adicionar GST ou Remover GST.",
+    "Digite o preço e a alíquota do GST.",
+    "Marque a opção de divisão se precisar de CGST e SGST.",
+    "Veja o preço líquido, o GST e o total."
+  ],
+  "benefits": [
+    "Funciona nos dois sentidos.",
+    "Metades CGST e SGST opcionais.",
+    "Qualquer alíquota, com botões rápidos.",
+    "Privado: nada é enviado."
+  ],
+  "examples": [
+    "Adicione 18% de GST a 1.000 para obter 1.180.",
+    "Remova o GST de 1.180 e divida o imposto em CGST e SGST."
+  ],
+  "faq": [
+    {
+      "q": "Qual alíquota de GST devo usar?",
+      "a": "A que vale para os seus bens ou serviços no seu país. As alíquotas mudam, então confira as atuais. Os botões são só atalhos."
+    },
+    {
+      "q": "O que são CGST e SGST?",
+      "a": "Na Índia, o GST sobre vendas dentro de um mesmo estado é dividido em uma parte central e uma parte estadual, que normalmente são iguais. A opção de divisão separa o imposto em duas."
+    },
+    {
+      "q": "E se o imposto tiver um número ímpar de paise ou centavos?",
+      "a": "As metades são arredondadas para que, juntas, batam exatamente com o imposto total."
+    },
+    {
+      "q": "Posso usar fora da Índia?",
+      "a": "Sim. Qualquer país com GST, como Austrália, Canadá ou Nova Zelândia, pode usar sem a divisão."
+    },
+    {
+      "q": "Meus dados são enviados?",
+      "a": "Não. Tudo é calculado no seu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "GST = valor líquido × alíquota; para retirar, divida bruto por um mais alíquota. A divisão opcional gera dois valores que somam o imposto; use quando aplicável."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Preço: 1000; Quantidade: 2; Alíquota de GST (%): 18%; Preço sem GST = 2000; Valor de GST = 2000 × 18% = 360; Preço com GST = 2360. CGST = 180; SGST = 180."
+      ]
+    }
+  ]
+}

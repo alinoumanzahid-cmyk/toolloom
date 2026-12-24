@@ -15,6 +15,10 @@
     "total": "Total",
     "eachPays": "Tiap orang membayar",
     "tipPerPerson": "Tip per orang",
-    "empty": "Masukkan tagihan, tip, dan jumlah orang."
+    "empty": "Masukkan tagihan, tip, dan jumlah orang.",
+    "everyday.excluded": "Jumlah tagihan yang dikecualikan dari tip",
+    "everyday.excludeError": "Jumlah yang dikecualikan harus antara nol dan total tagihan.",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

@@ -18,3 +18,9 @@ export function formatResult(n: number | null): string {
   if (n === null || !Number.isFinite(n)) return '';
   return n.toLocaleString('en-US', { maximumFractionDigits: 4 });
 }
+
+/** Recover the starting value after a percentage increase or decrease. */
+export function reversePercent(value: number, percent: number, direction: 'increase' | 'decrease'): number | null {
+  const factor = 1 + (direction === 'increase' ? percent : -percent) / 100;
+  return factor === 0 ? null : round4(value / factor);
+}

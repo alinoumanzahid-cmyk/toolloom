@@ -26,6 +26,12 @@
     "costPerKm": "Biaya per kilometer",
     "costPerMile": "Biaya per mil",
     "enterAll": "Masukkan jarak, konsumsi bahan bakar, dan harga bahan bakar.",
-    "note": "Hanya perkiraan. Pemakaian bahan bakar sebenarnya berbeda menurut kecepatan, lalu lintas, dan beban."
+    "note": "Hanya perkiraan. Pemakaian bahan bakar sebenarnya berbeda menurut kecepatan, lalu lintas, dan beban.",
+    "everyday.roundTrip": "Pulang pergi",
+    "everyday.travellers": "Jumlah pelancong",
+    "everyday.perTraveller": "Biaya per pelancong",
+    "merchant.quantityError": "Masukkan bilangan bulat dari 1 hingga 1.000.000.",
+    "forex.currency": "Mata uang",
+    "loan.currencyDefault": "Lainnya"
   }
 }

@@ -36,5 +36,19 @@
       "q": "I miei dati vengono caricati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "GST = importo netto × aliquota; per scorporarla dividi lordo per uno più aliquota. La divisione opzionale produce due importi che sommano all’imposta; usala se applicabile."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo: 1000; Quantità: 2; Aliquota GST (%): 18%; Prezzo senza GST = 2000; Importo GST = 2000 × 18% = 360; Prezzo con GST = 2360. CGST = 180; SGST = 180."
+      ]
+    }
   ]
 }

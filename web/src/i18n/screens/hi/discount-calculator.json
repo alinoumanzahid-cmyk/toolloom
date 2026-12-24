@@ -20,6 +20,10 @@
     "prompt.enterPrice": "कीमत और छूट डालें।",
     "prompt.enterBoth": "दोनों कीमतें डालें",
     "found.increase": "कीमत में {value} की बढ़ोतरी",
-    "found.off": "{value} की छूट"
+    "found.off": "{value} की छूट",
+    "merchant.quantity": "मात्रा",
+    "merchant.quantityError": "1 से 1,000,000 तक पूर्णांक दर्ज करें।",
+    "forex.currency": "मुद्रा",
+    "loan.currencyDefault": "अन्य"
   }
 }

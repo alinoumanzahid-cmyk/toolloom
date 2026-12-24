@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées en ligne ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Multipliez prix unitaire et quantité. Taxe = sous-total × taux, total = sous-total + taxe. Si elle est incluse, divisez le brut par un plus le taux. Saisissez le taux local applicable."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix: 25; Quantité: 4; Taux de taxe de vente (%): 8%; Prix hors taxe de vente = 100; Montant de taxe de vente = 100 × 8% = 8; Prix avec taxe de vente = 108."
+      ]
+    }
   ]
 }

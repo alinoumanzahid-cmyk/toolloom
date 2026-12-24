@@ -41,6 +41,9 @@
     "takeHomeYear": "税后年收入",
     "takeHomeMonth": "税后月收入",
     "takeHomeWeek": "税后周收入",
-    "enterPayFirst": "请先输入你的薪资。"
+    "enterPayFirst": "请先输入你的薪资。",
+    "everyday.bonus": "年度奖金或额外收入",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

@@ -40,5 +40,19 @@
       "q": "¿Se guardan mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Con litros por 100 km, combustible = kilómetros × consumo/100. Multiplica por precio por litro. Convierte millas y galones a unidades compatibles. Ida y vuelta duplica distancia; divide coste entre viajeros."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Distancia: 300 km; Litros por 100 km: 7; Precio del combustible: 1.60/L; Combustible necesario = 300 × 7/100 = 21 L; Costo total = 33.60; Ida y vuelta = 67.20; Número de viajeros: 2; Coste por viajero = 33.60."
+      ]
+    }
   ]
 }

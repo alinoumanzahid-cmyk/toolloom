@@ -20,6 +20,10 @@
     "prompt.enterPrice": "Введите цену и скидку.",
     "prompt.enterBoth": "Введите обе цены",
     "found.increase": "Цена выросла на {value}",
-    "found.off": "Скидка {value}"
+    "found.off": "Скидка {value}",
+    "merchant.quantity": "Количество",
+    "merchant.quantityError": "Введите целое число от 1 до 1 000 000.",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

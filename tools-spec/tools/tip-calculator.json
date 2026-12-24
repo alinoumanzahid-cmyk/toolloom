@@ -55,5 +55,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to calculate and split a tip",
+      "paragraphs": [
+        "Tip equals the bill less any excluded amount, multiplied by the tip percentage. Total is bill plus tip, then divided by the number of people. If you opt to round each share up to a whole currency unit, the extra money is included in the actual tip. When dividing cents, individual shares can vary slightly."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Bill amount: 110; Bill amount excluded from tip: 10; Tip (%): 20%; Tip = (110 − 10) × 20% = 20; Total = 130; Number of people: 2; Each person pays = 65."
+      ]
+    }
   ]
 }

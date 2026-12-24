@@ -22,7 +22,7 @@ test.describe('currency converter', () => {
     await expect(page.getByRole('link', { name: 'Rates By Exchange Rate API' })).toHaveAttribute('href', 'https://www.exchangerate-api.com');
     await page.getByRole('button', { name: 'Swap currencies' }).click();
     await expect(page.getByTestId('fx-result')).toContainText('100 PKR = 0.357143 USD');
-    await page.locator('input[type=number]').fill('');
+    await page.getByLabel('Amount',{exact:true}).fill('');
     await expect(page.getByTestId('fx-result')).toContainText('Enter an amount');
   });
   test('shows a clear message when rates cannot be loaded', async ({ page }) => {

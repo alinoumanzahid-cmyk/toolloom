@@ -36,5 +36,19 @@
       "q": "Quelle devise utilise-t-il ?",
       "a": "N'importe laquelle. L'outil ne fait aucune conversion de devise, donc les résultats sont dans la devise que vous avez saisie."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Le salaire annuel est rémunération par période × périodes travaillées plus prime annuelle. Divisez par 12 pour le mois ou par heures pour le taux horaire. Le net déduit impôt forfaitaire et prélèvements. Le net hebdomadaire utilise 52 semaines."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Montant de la rémunération: 60,000 (An); Prime annuelle ou rémunération supplémentaire: 3,000; Par an = 63,000; Par mois = 5,250; Taux d'imposition (%): 20%; Net par an = 50,400; Net par mois = 4,200."
+      ]
+    }
   ]
 }

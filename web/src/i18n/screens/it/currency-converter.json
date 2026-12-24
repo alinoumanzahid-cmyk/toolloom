@@ -10,6 +10,10 @@
     "staleNote": "Vengono usati i tassi salvati dalla tua ultima visita perché non è stato possibile caricare quelli più recenti. ",
     "updated": "Ultimo aggiornamento dei tassi: {when}. Solo a scopo informativo, non per operazioni reali.",
     "unknown": "sconosciuto",
-    "credit": "Tassi forniti da Exchange Rate API"
+    "credit": "Tassi forniti da Exchange Rate API",
+    "everyday.fxFee": "Commissione di cambio stimata (%)",
+    "everyday.fxFeeError": "La commissione deve essere tra 0% e 100%.",
+    "everyday.fxNet": "Importo stimato dopo le commissioni",
+    "everyday.loadError": "Impossibile caricare i tassi di cambio. Controlla la connessione."
   }
 }

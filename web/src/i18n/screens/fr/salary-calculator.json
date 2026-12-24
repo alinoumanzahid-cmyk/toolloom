@@ -41,6 +41,9 @@
     "takeHomeYear": "Net par an",
     "takeHomeMonth": "Net par mois",
     "takeHomeWeek": "Net par semaine",
-    "enterPayFirst": "Saisissez d'abord votre rémunération."
+    "enterPayFirst": "Saisissez d'abord votre rémunération.",
+    "everyday.bonus": "Prime annuelle ou rémunération supplémentaire",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

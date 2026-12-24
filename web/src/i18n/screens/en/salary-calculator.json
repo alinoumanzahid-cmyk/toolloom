@@ -41,6 +41,9 @@
     "takeHomeYear": "Take-home per year",
     "takeHomeMonth": "Take-home per month",
     "takeHomeWeek": "Take-home per week",
-    "enterPayFirst": "Enter your pay first."
+    "enterPayFirst": "Enter your pay first.",
+    "everyday.bonus": "Annual bonus or additional pay",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

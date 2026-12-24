@@ -20,6 +20,10 @@
     "tax.priceWithout": "Цена без налога ({tax})",
     "tax.taxAmount": "Сумма налога ({tax})",
     "tax.priceWith": "Цена с налогом ({tax})",
-    "tax.enterAmount": "Введите сумму."
+    "tax.enterAmount": "Введите сумму.",
+    "merchant.quantity": "Количество",
+    "merchant.quantityError": "Введите целое число от 1 до 1 000 000.",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

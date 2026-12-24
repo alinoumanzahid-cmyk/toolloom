@@ -36,5 +36,19 @@
       "q": "¿Se suben mis datos?",
       "a": "No. Todo se calcula en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "El GST es importe neto por tasa; para extraerlo divide bruto por uno más la tasa. La división opcional produce dos importes que suman el impuesto; úsala cuando corresponda."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Precio: 1000; Cantidad: 2; Tasa de GST (%): 18%; Precio sin GST = 2000; Monto de GST = 2000 × 18% = 360; Precio con GST = 2360. CGST = 180; SGST = 180."
+      ]
+    }
   ]
 }

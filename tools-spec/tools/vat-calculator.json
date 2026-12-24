@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to add or remove VAT from a price",
+      "paragraphs": [
+        "VAT is the net price multiplied by the rate. For several items, multiply unit price by quantity before adding VAT. To remove included VAT, divide the gross amount by 1 plus the rate and subtract the net price from gross. Taxable goods and rates vary by jurisdiction."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Price: 100; Quantity: 3; VAT rate (%): 20%; Price without VAT = 300; VAT amount = 300 × 20% = 60; Price with VAT = 360."
+      ]
+    }
   ]
 }

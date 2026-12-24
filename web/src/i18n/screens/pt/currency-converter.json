@@ -1,4 +1,19 @@
-{"strings":{
-"title":"Converter moeda","loading":"Carregando as cotações mais recentes…","amount":"Valor","from":"De","to":"Para","swap":"Inverter moedas","enterAmount":"Digite um valor igual ou maior que zero.",
-"staleNote":"Estamos usando as cotações salvas da sua última visita porque não foi possível carregar as mais recentes. ",
-"updated":"Cotações atualizadas em: {when}. Apenas para informação, não para transações reais.","unknown":"desconhecido","credit":"Cotações por Exchange Rate API"}}
+{
+  "strings": {
+    "title": "Converter moeda",
+    "loading": "Carregando as cotações mais recentes…",
+    "amount": "Valor",
+    "from": "De",
+    "to": "Para",
+    "swap": "Inverter moedas",
+    "enterAmount": "Digite um valor igual ou maior que zero.",
+    "staleNote": "Estamos usando as cotações salvas da sua última visita porque não foi possível carregar as mais recentes. ",
+    "updated": "Cotações atualizadas em: {when}. Apenas para informação, não para transações reais.",
+    "unknown": "desconhecido",
+    "credit": "Cotações por Exchange Rate API",
+    "everyday.fxFee": "Taxa de conversão estimada (%)",
+    "everyday.fxFeeError": "A taxa deve ficar entre 0% e 100%.",
+    "everyday.fxNet": "Valor estimado após taxas",
+    "everyday.loadError": "Não foi possível carregar as taxas de câmbio. Verifique a conexão."
+  }
+}

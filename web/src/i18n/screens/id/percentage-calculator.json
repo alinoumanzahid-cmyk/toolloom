@@ -16,6 +16,7 @@
     "oldValueX": "Nilai lama (X)",
     "newValueY": "Nilai baru (Y)",
     "error.divideByZero": "Tidak dapat dibagi dengan nol.",
-    "error.fromZero": "Perubahan dari nol tidak dapat ditampilkan sebagai persentase."
+    "error.fromZero": "Perubahan dari nol tidak dapat ditampilkan sebagai persentase.",
+    "everyday.reverse": "Cari nilai awal sebelum perubahan persentase"
   }
 }

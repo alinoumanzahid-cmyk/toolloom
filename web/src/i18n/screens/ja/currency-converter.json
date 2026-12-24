@@ -10,6 +10,10 @@
     "staleNote": "最新のレートを読み込めなかったため、前回保存したレートを使用しています。",
     "updated": "レート最終更新：{when}。情報提供のみを目的としており、実際の取引には使えません。",
     "unknown": "不明",
-    "credit": "為替レート提供：Exchange Rate API"
+    "credit": "為替レート提供：Exchange Rate API",
+    "everyday.fxFee": "推定両替手数料 (%)",
+    "everyday.fxFeeError": "手数料は0%〜100%です。",
+    "everyday.fxNet": "手数料後の推定金額",
+    "everyday.loadError": "為替レートを読み込めませんでした。接続を確認してください。"
   }
 }

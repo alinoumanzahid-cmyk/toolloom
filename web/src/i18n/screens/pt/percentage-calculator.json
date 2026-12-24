@@ -1,4 +1,22 @@
-{"strings":{
-"enterBoth":"Digite os dois números","percent":"Porcentagem (%)","ofNumber":"Do número","number":"Número","direction":"Direção","increase":"Aumentar","decrease":"Diminuir",
-"card.percentOf.title":"Quanto é X% de Y?","card.whatPercent.title":"X é quantos por cento de Y?","card.change.title":"Variação percentual de X para Y","card.adjust.title":"Aumentar ou diminuir um número em uma porcentagem",
-"numberX":"Número (X)","totalY":"Total (Y)","oldValueX":"Valor antigo (X)","newValueY":"Valor novo (Y)","error.divideByZero":"Não é possível dividir por zero.","error.fromZero":"Uma variação a partir de zero não pode ser mostrada como porcentagem."}}
+{
+  "strings": {
+    "enterBoth": "Digite os dois números",
+    "percent": "Porcentagem (%)",
+    "ofNumber": "Do número",
+    "number": "Número",
+    "direction": "Direção",
+    "increase": "Aumentar",
+    "decrease": "Diminuir",
+    "card.percentOf.title": "Quanto é X% de Y?",
+    "card.whatPercent.title": "X é quantos por cento de Y?",
+    "card.change.title": "Variação percentual de X para Y",
+    "card.adjust.title": "Aumentar ou diminuir um número em uma porcentagem",
+    "numberX": "Número (X)",
+    "totalY": "Total (Y)",
+    "oldValueX": "Valor antigo (X)",
+    "newValueY": "Valor novo (Y)",
+    "error.divideByZero": "Não é possível dividir por zero.",
+    "error.fromZero": "Uma variação a partir de zero não pode ser mostrada como porcentagem.",
+    "everyday.reverse": "Valor original antes da variação percentual"
+  }
+}

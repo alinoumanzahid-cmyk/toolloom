@@ -26,6 +26,12 @@
     "costPerKm": "Costo por kilómetro",
     "costPerMile": "Costo por milla",
     "enterAll": "Introduce la distancia, el rendimiento y el precio del combustible.",
-    "note": "Es una estimación. El consumo real varía según la velocidad, el tráfico y la carga."
+    "note": "Es una estimación. El consumo real varía según la velocidad, el tráfico y la carga.",
+    "everyday.roundTrip": "Ida y vuelta",
+    "everyday.travellers": "Número de viajeros",
+    "everyday.perTraveller": "Coste por viajero",
+    "merchant.quantityError": "Introduce un entero de 1 a 1.000.000.",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

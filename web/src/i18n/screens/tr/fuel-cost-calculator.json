@@ -26,6 +26,12 @@
     "costPerKm": "Kilometre başına maliyet",
     "costPerMile": "Mil başına maliyet",
     "enterAll": "Mesafeyi, yakıt tüketimini ve yakıt fiyatını girin.",
-    "note": "Bir tahmindir. Gerçek yakıt kullanımı hıza, trafiğe ve yüke göre değişir."
+    "note": "Bir tahmindir. Gerçek yakıt kullanımı hıza, trafiğe ve yüke göre değişir.",
+    "everyday.roundTrip": "Gidiş dönüş",
+    "everyday.travellers": "Yolcu sayısı",
+    "everyday.perTraveller": "Yolcu başına maliyet",
+    "merchant.quantityError": "1 ile 1.000.000 arasında tam sayı girin.",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

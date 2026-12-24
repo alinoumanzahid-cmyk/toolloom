@@ -40,5 +40,19 @@
       "q": "¿Funciona sin conexión?",
       "a": "Solo con los tipos de cambio guardados de una visita reciente. Se conservan en tu dispositivo durante seis horas antes de que la página intente descargar otros nuevos."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "Conversión = importe/tasa de origen × tasa de destino, ambas relativas a una base común. La tasa inversa invierte los pares. La comisión porcentual estima lo recibido; pueden variar comisiones y tasas reales."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Cantidad: 100 USD; 1 USD = 0.90 EUR; 100 × 0.90 = 90 EUR; Comisión estimada de conversión (%): 2%; Importe estimado tras comisiones = 90 × 0.98 = 88.20 EUR."
+      ]
+    }
   ]
 }

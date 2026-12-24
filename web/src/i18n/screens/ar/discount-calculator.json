@@ -20,6 +20,10 @@
     "prompt.enterPrice": "أدخل السعر ونسبة الخصم.",
     "prompt.enterBoth": "أدخل السعرين",
     "found.increase": "زيادة في السعر بمقدار {value}",
-    "found.off": "خصم {value}"
+    "found.off": "خصم {value}",
+    "merchant.quantity": "الكمية",
+    "merchant.quantityError": "أدخل عدداً صحيحاً من 1 إلى 1,000,000.",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

@@ -37,5 +37,19 @@
       "q": "Il calcolatore include il servizio?",
       "a": "No. Se nel conto è già compreso il servizio, forse non serve lasciare anche la mancia."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Mancia = (conto − importo escluso) × percentuale. Somma e dividi per persone. Arrotondare per eccesso aumenta la mancia effettiva. Le quote in centesimi possono variare."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Importo del conto: 110; Importo del conto escluso dalla mancia: 10; Mancia (%): 20%; Mancia = (110 − 10) × 20% = 20; Totale = 130; Numero di persone: 2; Ognuno paga = 65."
+      ]
+    }
   ]
 }

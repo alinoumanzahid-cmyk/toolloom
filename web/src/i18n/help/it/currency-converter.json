@@ -40,5 +40,19 @@
       "q": "Funziona offline?",
       "a": "Solo con i tassi salvati da una visita recente. Restano sul tuo dispositivo per sei ore prima che la pagina provi a scaricarne di nuovi."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Conversione = importo/tasso origine × tasso destinazione, rispetto a una base comune. Tasso inverso scambia le valute. Commissione percentuale stima il netto; tassi e costi reali possono variare."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Importo: 100 USD; 1 USD = 0.90 EUR; 100 × 0.90 = 90 EUR; Commissione di cambio stimata (%): 2%; Importo stimato dopo le commissioni = 90 × 0.98 = 88.20 EUR."
+      ]
+    }
   ]
 }

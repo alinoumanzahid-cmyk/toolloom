@@ -1,4 +1,55 @@
-{"howTo":["Digite o valor da conta.","Escolha a gorjeta nos botões rápidos (10%, 15%, 18%, 20%, 25%) ou digite a sua porcentagem.","Digite quantas pessoas vão dividir a conta.","Veja a gorjeta, o total e quanto cada pessoa paga. Marque a caixa para arredondar a parte de cada um para um valor inteiro."],
-"benefits":["Divide a conta e a gorjeta de uma vez.","Botões rápidos para as porcentagens de gorjeta mais comuns.","Arredondamento opcional para cima, para que todos paguem um valor redondo.","Funciona em qualquer moeda e não envia seus números a lugar nenhum."],
-"examples":["Uma conta de 85 com gorjeta de 18% dá 15,30 de gorjeta e 100,30 no total.","Uma conta de 120 com gorjeta de 20% dividida por 4 pessoas dá 36 para cada um.","Uma conta de 47,50 com gorjeta de 15%, arredondada para cima, fica em 55 a pagar."],
-"faq":[{"q":"Quanto devo deixar de gorjeta?","a":"Depende do país. Nos EUA, 15% a 20% é comum em restaurantes, no Reino Unido 10% a 12,5%, e em muitos outros países a gorjeta é pequena ou opcional. No Brasil, é comum a taxa de serviço de 10% já vir na conta. Veja o costume local."},{"q":"Como calculo a gorjeta de cabeça?","a":"Multiplique a conta pela porcentagem e divida por 100. Para 18% de 85, é 85 vezes 18 dividido por 100, ou seja, 15,30."},{"q":"A gorjeta é sobre o valor antes ou depois dos impostos?","a":"Muita gente calcula sobre o valor antes dos impostos, mas calcular sobre o total também é comum. Digite o valor que você quer usar como base."},{"q":"O que o arredondamento para cima faz?","a":"Ele arredonda a parte de cada pessoa para o próximo valor inteiro, então a gorjeta fica um pouco maior e ninguém precisa de troco."},{"q":"A calculadora inclui a taxa de serviço?","a":"Não. Se a taxa de serviço já estiver na conta, talvez você não precise dar gorjeta além dela."}]}
+{
+  "howTo": [
+    "Digite o valor da conta.",
+    "Escolha a gorjeta nos botões rápidos (10%, 15%, 18%, 20%, 25%) ou digite a sua porcentagem.",
+    "Digite quantas pessoas vão dividir a conta.",
+    "Veja a gorjeta, o total e quanto cada pessoa paga. Marque a caixa para arredondar a parte de cada um para um valor inteiro."
+  ],
+  "benefits": [
+    "Divide a conta e a gorjeta de uma vez.",
+    "Botões rápidos para as porcentagens de gorjeta mais comuns.",
+    "Arredondamento opcional para cima, para que todos paguem um valor redondo.",
+    "Funciona em qualquer moeda e não envia seus números a lugar nenhum."
+  ],
+  "examples": [
+    "Uma conta de 85 com gorjeta de 18% dá 15,30 de gorjeta e 100,30 no total.",
+    "Uma conta de 120 com gorjeta de 20% dividida por 4 pessoas dá 36 para cada um.",
+    "Uma conta de 47,50 com gorjeta de 15%, arredondada para cima, fica em 55 a pagar."
+  ],
+  "faq": [
+    {
+      "q": "Quanto devo deixar de gorjeta?",
+      "a": "Depende do país. Nos EUA, 15% a 20% é comum em restaurantes, no Reino Unido 10% a 12,5%, e em muitos outros países a gorjeta é pequena ou opcional. No Brasil, é comum a taxa de serviço de 10% já vir na conta. Veja o costume local."
+    },
+    {
+      "q": "Como calculo a gorjeta de cabeça?",
+      "a": "Multiplique a conta pela porcentagem e divida por 100. Para 18% de 85, é 85 vezes 18 dividido por 100, ou seja, 15,30."
+    },
+    {
+      "q": "A gorjeta é sobre o valor antes ou depois dos impostos?",
+      "a": "Muita gente calcula sobre o valor antes dos impostos, mas calcular sobre o total também é comum. Digite o valor que você quer usar como base."
+    },
+    {
+      "q": "O que o arredondamento para cima faz?",
+      "a": "Ele arredonda a parte de cada pessoa para o próximo valor inteiro, então a gorjeta fica um pouco maior e ninguém precisa de troco."
+    },
+    {
+      "q": "A calculadora inclui a taxa de serviço?",
+      "a": "Não. Se a taxa de serviço já estiver na conta, talvez você não precise dar gorjeta além dela."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Gorjeta = (conta − valor excluído) × percentual. Some e divida pelas pessoas. Arredondar para cima aumenta a gorjeta real. Centavos podem variar entre pessoas."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Valor da conta: 110; Valor da conta excluído da gorjeta: 10; Gorjeta (%): 20%; Gorjeta = (110 − 10) × 20% = 20; Total = 130; Número de pessoas: 2; Cada pessoa paga = 65."
+      ]
+    }
+  ]
+}

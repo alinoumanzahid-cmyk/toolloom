@@ -1,5 +1,29 @@
-{"strings":{
-"card.after":"Preço com desconto","card.find":"Descubra o percentual de desconto","field.originalPrice":"Preço original","field.discount":"Desconto (%)","field.extraDiscount":"Desconto extra (%)","field.tax":"Imposto sobre vendas ou IVA (%)","field.salePrice":"Preço promocional","hint.optional":"opcional",
-"error.negative":"O preço não pode ser negativo.","error.discountRange":"Os descontos devem estar entre 0 e 100%.","error.taxRange":"O imposto deve estar entre 0 e 100%.","error.originalZero":"O preço original deve ser maior que zero.",
-"result.salePrice":"Preço promocional","result.save":"Você economiza","result.saveValue":"{amount} ({percent}%)","result.tax":"Imposto","result.total":"Total a pagar",
-"prompt.enterPrice":"Digite um preço e um desconto.","prompt.enterBoth":"Digite os dois preços","found.increase":"Aumento de preço de {value}","found.off":"{value} de desconto"}}
+{
+  "strings": {
+    "card.after": "Preço com desconto",
+    "card.find": "Descubra o percentual de desconto",
+    "field.originalPrice": "Preço original",
+    "field.discount": "Desconto (%)",
+    "field.extraDiscount": "Desconto extra (%)",
+    "field.tax": "Imposto sobre vendas ou IVA (%)",
+    "field.salePrice": "Preço promocional",
+    "hint.optional": "opcional",
+    "error.negative": "O preço não pode ser negativo.",
+    "error.discountRange": "Os descontos devem estar entre 0 e 100%.",
+    "error.taxRange": "O imposto deve estar entre 0 e 100%.",
+    "error.originalZero": "O preço original deve ser maior que zero.",
+    "result.salePrice": "Preço promocional",
+    "result.save": "Você economiza",
+    "result.saveValue": "{amount} ({percent}%)",
+    "result.tax": "Imposto",
+    "result.total": "Total a pagar",
+    "prompt.enterPrice": "Digite um preço e um desconto.",
+    "prompt.enterBoth": "Digite os dois preços",
+    "found.increase": "Aumento de preço de {value}",
+    "found.off": "{value} de desconto",
+    "merchant.quantity": "Quantidade",
+    "merchant.quantityError": "Insira um inteiro de 1 a 1.000.000.",
+    "forex.currency": "Moeda",
+    "loan.currencyDefault": "Outra"
+  }
+}

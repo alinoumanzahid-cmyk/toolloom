@@ -41,6 +41,9 @@
     "takeHomeYear": "На руки в год",
     "takeHomeMonth": "На руки в месяц",
     "takeHomeWeek": "На руки в неделю",
-    "enterPayFirst": "Сначала введите вашу оплату."
+    "enterPayFirst": "Сначала введите вашу оплату.",
+    "everyday.bonus": "Годовая премия или дополнительный доход",
+    "forex.currency": "Валюта",
+    "loan.currencyDefault": "Другой"
   }
 }

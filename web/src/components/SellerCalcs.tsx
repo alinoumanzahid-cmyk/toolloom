@@ -298,20 +298,24 @@ export function RoasBreakEvenCalculator() {
 
 /** Used by the VAT, sales tax and GST pages: add tax to a price, or take it out of a price that already includes it. */
 function TaxCalculator({ kind, presets, splitLabels, defaultRate }: { kind: 'vat' | 'salesTax' | 'gst'; presets: number[]; splitLabels?: [string, string]; defaultRate: string }) {
-  const { s } = useScreen();
+  const { s,locale } = useScreen();
+  const [currency,setCurrency] = useState('');
+  const [quantity,setQuantity] = useState('1');
   // s('tax.name.vat') s('tax.name.salesTax') s('tax.name.gst')
   const taxName = s(`tax.name.${kind}`);
-  const money = useMoney();
+  const regionalMoney = useMoney();
+  const money = (value:number)=>currency?formatAccountMoney(value,locale,currency):regionalMoney(value);
   const amountLabel = s('tax.price');
   const [mode, setMode] = useState<TaxMode>('add');
   const [amount, setAmount] = useState('100');
   const [rate, setRate] = useState(defaultRate);
   const [split, setSplit] = useState(false);
-  const a = num(amount), r = num(rate);
+  const a = num(amount), r = num(rate), qty = num(quantity);
   let error = '';
-  if (a !== null && a < 0) error = s('tax.error.negative');
+  if (qty===null || !Number.isInteger(qty) || qty<1 || qty>1e6) error = s('merchant.quantityError');
+  else if (a !== null && a < 0) error = s('tax.error.negative');
   else if (rate.trim() !== '' && (r === null || r < 0 || r > 100)) error = s('tax.error.rate', { tax: taxName });
-  const res = a !== null && r !== null && !error ? taxCalc(a, r, mode) : null;
+  const res = a !== null && r !== null && !error ? taxCalc(a * qty!, r, mode) : null;
   const halves = res && splitLabels && split ? splitTax(res.tax) : null;
   return (
     <div className="calc-grid">
@@ -321,6 +325,8 @@ function TaxCalculator({ kind, presets, splitLabels, defaultRate }: { kind: 'vat
           <label className="check"><input type="radio" name="tax-mode" checked={mode === 'remove'} onChange={() => setMode('remove')} /> {s('tax.mode.remove', { tax: taxName })}</label>
         </fieldset>
         <div className="controls">
+          <label className="field"><span>{s('forex.currency')}</span><select value={currency} onChange={event=>setCurrency(event.target.value)}><option value="">{s('loan.currencyDefault')}</option>{ACCOUNT_CURRENCIES.map(code=><option key={code}>{code}</option>)}</select></label>
+          <Field label={s('merchant.quantity')} value={quantity} onChange={setQuantity}/>
           <Field label={mode === 'add' ? s('tax.amountWithout', { label: amountLabel, tax: taxName }) : s('tax.amountWith', { label: amountLabel, tax: taxName })} value={amount} onChange={setAmount} />
           <Field label={s('tax.rate', { tax: taxName })} value={rate} onChange={setRate} />
         </div>

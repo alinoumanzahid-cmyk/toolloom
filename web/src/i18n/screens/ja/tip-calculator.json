@@ -15,6 +15,10 @@
     "total": "合計",
     "eachPays": "1人あたりの支払い",
     "tipPerPerson": "1人あたりのチップ",
-    "empty": "会計金額、チップ、人数を入力してください。"
+    "empty": "会計金額、チップ、人数を入力してください。",
+    "everyday.excluded": "チップ対象外の請求額",
+    "everyday.excludeError": "対象外の金額は0から請求総額までです。",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

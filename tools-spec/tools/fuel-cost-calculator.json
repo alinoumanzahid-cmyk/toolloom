@@ -56,5 +56,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to calculate fuel cost for a trip",
+      "paragraphs": [
+        "For litres per 100 km, fuel in litres equals kilometres × consumption / 100. Multiply fuel by price per litre. Miles per gallon calculations convert distance and fuel to compatible units, including distinct US and UK gallons. Round trips double distance; divide total cost by travellers for a shared budget."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Distance: 300 km; Litres per 100 km: 7; Fuel price: 1.60/L; Fuel needed = 300 × 7/100 = 21 L; Total cost = 33.60; Round trip = 67.20; Number of travellers: 2; Cost per traveller = 33.60."
+      ]
+    }
   ]
 }

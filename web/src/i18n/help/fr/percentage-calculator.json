@@ -41,5 +41,19 @@
       "q": "Combien de décimales sont affichées ?",
       "a": "Les résultats sont arrondis à 4 décimales au maximum."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Pourcentage = valeur × taux/100. Variation = (nouveau − initial)/valeur absolue initiale × 100. Pour retrouver le prix initial, divisez le final par un moins remise ou un plus hausse. Variation depuis zéro indéfinie."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Nouvelle valeur (Y): 80; Pourcentage (%): 20%; Diminution; Ancienne valeur (X) = 80/(1 − 0.2) = 100."
+      ]
+    }
   ]
 }

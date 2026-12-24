@@ -53,5 +53,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How to convert salary and estimate take-home pay",
+      "paragraphs": [
+        "Annual gross salary is pay per period multiplied by the corresponding worked periods, plus any additional annual pay. Divide annual gross by 12 for average monthly pay, or by work hours for hourly pay. Estimated net subtracts the entered flat tax, other percentage deductions and fixed annual deductions. Weekly take-home uses 52 calendar weeks. Actual payroll depends on tax bands and allowances."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Pay amount: 60,000 (Year); Annual bonus or additional pay: 3,000; Yearly = 63,000; Monthly = 5,250; Tax rate (%): 20%; Take-home per year = 50,400; Take-home per month = 4,200."
+      ]
+    }
   ]
 }

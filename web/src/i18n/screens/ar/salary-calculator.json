@@ -41,6 +41,9 @@
     "takeHomeYear": "الصافي في السنة",
     "takeHomeMonth": "الصافي في الشهر",
     "takeHomeWeek": "الصافي في الأسبوع",
-    "enterPayFirst": "أدخل أجرك أولًا."
+    "enterPayFirst": "أدخل أجرك أولًا.",
+    "everyday.bonus": "مكافأة سنوية أو أجر إضافي",
+    "forex.currency": "العملة",
+    "loan.currencyDefault": "أخرى"
   }
 }

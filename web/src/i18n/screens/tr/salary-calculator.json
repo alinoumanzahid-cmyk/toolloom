@@ -41,6 +41,9 @@
     "takeHomeYear": "Yıllık net ücret",
     "takeHomeMonth": "Aylık net ücret",
     "takeHomeWeek": "Haftalık net ücret",
-    "enterPayFirst": "Önce ücretinizi girin."
+    "enterPayFirst": "Önce ücretinizi girin.",
+    "everyday.bonus": "Yıllık ikramiye veya ek ücret",
+    "forex.currency": "Para birimi",
+    "loan.currencyDefault": "Diğer"
   }
 }

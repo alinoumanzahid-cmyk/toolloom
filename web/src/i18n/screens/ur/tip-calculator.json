@@ -15,6 +15,10 @@
     "total": "کل",
     "eachPays": "ہر شخص ادا کرے گا",
     "tipPerPerson": "فی کس ٹپ",
-    "empty": "بل، ٹپ اور افراد کی تعداد درج کریں۔"
+    "empty": "بل، ٹپ اور افراد کی تعداد درج کریں۔",
+    "everyday.excluded": "ٹپ سے خارج بل کی رقم",
+    "everyday.excludeError": "خارج رقم صفر اور کل بل کے درمیان ہونی چاہیے۔",
+    "forex.currency": "کرنسی",
+    "loan.currencyDefault": "دیگر"
   }
 }

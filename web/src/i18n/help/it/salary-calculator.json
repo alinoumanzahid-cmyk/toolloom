@@ -36,5 +36,19 @@
       "q": "Quale valuta usa?",
       "a": "Qualsiasi. Lo strumento non converte valute, quindi i risultati sono nella valuta che hai inserito."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Retribuzione annua = paga per periodo × periodi lavorati più premio annuale. Dividi per 12 o per ore di lavoro. Il netto sottrae imposta piatta e trattenute; il netto settimanale usa 52 settimane."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Importo della retribuzione: 60,000 (Anno); Premio annuale o retribuzione extra: 3,000; Annuale = 63,000; Mensile = 5,250; Aliquota fiscale (%): 20%; Netto all'anno = 50,400; Netto al mese = 4,200."
+      ]
+    }
   ]
 }

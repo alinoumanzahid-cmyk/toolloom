@@ -41,5 +41,19 @@
       "q": "Come vengono arrotondati gli importi?",
       "a": "Gli importi in denaro sono arrotondati a due decimali a ogni passaggio, così i numeri a schermo tornano."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Ogni sconto si applica al prezzo residuo: finale = iniziale × (1 − d1) × (1 − d2). Moltiplica per quantità, poi aggiungi imposta. Sconto effettivo = uno meno finale/iniziale."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo originale: 80; Sconto (%): 25%; Sconto extra (%): 10%; Quantità: 2; Prezzo scontato = 80 × 0.75 × 0.9 × 2 = 108; IVA o imposta sulle vendite (%): 5%; Totale da pagare = 113.40."
+      ]
+    }
   ]
 }

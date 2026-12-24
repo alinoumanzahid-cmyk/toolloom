@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées en ligne ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "La TVA est le prix HT multiplié par le taux. Multipliez prix unitaire par quantité avant ajout. Pour extraire une TVA incluse, divisez le TTC par un plus le taux et soustrayez le HT. Taux variables selon lieu et produit."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix: 100; Quantité: 3; Taux de TVA (%): 20%; Prix hors TVA = 300; Montant de TVA = 300 × 20% = 60; Prix avec TVA = 360."
+      ]
+    }
   ]
 }

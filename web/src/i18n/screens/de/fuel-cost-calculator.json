@@ -26,6 +26,12 @@
     "costPerKm": "Kosten pro Kilometer",
     "costPerMile": "Kosten pro Meile",
     "enterAll": "Geben Sie Strecke, Kraftstoffverbrauch und Kraftstoffpreis ein.",
-    "note": "Eine Schätzung. Der tatsächliche Verbrauch hängt von Geschwindigkeit, Verkehr und Beladung ab."
+    "note": "Eine Schätzung. Der tatsächliche Verbrauch hängt von Geschwindigkeit, Verkehr und Beladung ab.",
+    "everyday.roundTrip": "Hin- und Rückfahrt",
+    "everyday.travellers": "Anzahl Reisende",
+    "everyday.perTraveller": "Kosten pro Reisendem",
+    "merchant.quantityError": "Geben Sie eine ganze Zahl von 1 bis 1.000.000 ein.",
+    "forex.currency": "Währung",
+    "loan.currencyDefault": "Andere"
   }
 }

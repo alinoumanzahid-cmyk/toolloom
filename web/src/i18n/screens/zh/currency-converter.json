@@ -10,6 +10,10 @@
     "staleNote": "无法加载最新汇率，正在使用你上次访问时保存的汇率。",
     "updated": "汇率最后更新时间：{when}。仅供参考，不适用于实际交易。",
     "unknown": "未知",
-    "credit": "汇率由 Exchange Rate API 提供"
+    "credit": "汇率由 Exchange Rate API 提供",
+    "everyday.fxFee": "预计兑换手续费 (%)",
+    "everyday.fxFeeError": "手续费必须介于0%至100%。",
+    "everyday.fxNet": "扣除手续费后的预计金额",
+    "everyday.loadError": "无法加载汇率，请检查网络连接。"
   }
 }

@@ -37,5 +37,19 @@
       "q": "¿La calculadora incluye el cargo por servicio?",
       "a": "No. Si la cuenta ya trae un cargo por servicio, quizá no necesites dejar propina además."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el cálculo",
+      "paragraphs": [
+        "La propina es cuenta menos importe excluido por porcentaje. Suma al total y divide por personas. Redondear hacia arriba incluye el extra en la propina. Los céntimos pueden repartirse de forma ligeramente desigual."
+      ]
+    },
+    {
+      "heading": "Ejemplo práctico",
+      "paragraphs": [
+        "Monto de la cuenta: 110; Importe de la cuenta excluido de propina: 10; Propina (%): 20%; Propina = (110 − 10) × 20% = 20; Total = 130; Número de personas: 2; Cada persona paga = 65."
+      ]
+    }
   ]
 }

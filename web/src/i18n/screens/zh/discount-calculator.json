@@ -20,6 +20,10 @@
     "prompt.enterPrice": "请输入价格和折扣。",
     "prompt.enterBoth": "请输入两个价格",
     "found.increase": "涨价 {value}",
-    "found.off": "优惠 {value}"
+    "found.off": "优惠 {value}",
+    "merchant.quantity": "数量",
+    "merchant.quantityError": "请输入1至1,000,000的整数。",
+    "forex.currency": "货币",
+    "loan.currencyDefault": "其他"
   }
 }

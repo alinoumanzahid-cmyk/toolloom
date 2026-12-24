@@ -36,5 +36,19 @@
       "q": "Mata uang apa yang dipakai?",
       "a": "Mata uang apa pun. Alat ini tidak melakukan konversi mata uang, jadi hasilnya dalam mata uang yang Anda masukkan."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Gaji tahunan = gaji per periode × periode kerja ditambah bonus tahunan. Bagi 12 untuk bulanan atau jam kerja untuk per jam. Bersih dikurangi pajak tetap dan potongan; bersih mingguan memakai 52 minggu."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Jumlah gaji: 60,000 (Tahun); Bonus tahunan atau gaji tambahan: 3,000; Per tahun = 63,000; Per bulan = 5,250; Tarif pajak (%): 20%; Gaji bersih per tahun = 50,400; Gaji bersih per bulan = 4,200."
+      ]
+    }
   ]
 }

@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "KDV = net fiyat × oran. Önce birim fiyatı adetle çarpın. Dahil KDV için brütü bir artı orana bölüp neti çıkarın. Oran yer ve ürüne göre değişir."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Fiyat: 100; Adet: 3; KDV oranı (%): 20%; KDV hariç fiyat = 300; KDV tutarı = 300 × 20% = 60; KDV dahil fiyat = 360."
+      ]
+    }
   ]
 }

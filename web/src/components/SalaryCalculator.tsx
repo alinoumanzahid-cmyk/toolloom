@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { ACCOUNT_CURRENCIES, formatAccountMoney } from '@/lib/finance/money';
 import { PERIODS, salary, takeHome, type Period } from '@/lib/finance/salary';
 import { useScreen } from '@/i18n/Screen';
 import { Card, Field, num } from './CalcParts';
@@ -14,8 +15,11 @@ export function SalaryCalculator() {
 }
 
 function Salary({ region }: { region: Region }) {
-  const { s } = useScreen();
-  const formatMoney = useMoney();
+  const { s,locale } = useScreen();
+  const regionalMoney = useMoney();
+  const [currency,setCurrency] = useState('');
+  const [bonus,setBonus] = useState('0');
+  const formatMoney = (value:number)=>currency?formatAccountMoney(value,locale,currency):regionalMoney(value);
   const [amount, setAmount] = useState(START_PAY[areaOf(region)]);
   const [period, setPeriod] = useState<Period>('year');
   const [hours, setHours] = useState('40');
@@ -26,13 +30,14 @@ function Salary({ region }: { region: Region }) {
   const [fixed, setFixed] = useState('');
 
   // s('period.hour') s('period.day') s('period.week') s('period.fortnight') s('period.month') s('period.year')
-  const a = num(amount), h = num(hours), d = num(days), w = num(weeks);
+  const a = num(amount), h = num(hours), d = num(days), w = num(weeks), annualBonus = num(bonus);
   let error = '';
-  if (a !== null && a < 0) error = s('error.negative');
+  if (annualBonus===null || annualBonus<0 || annualBonus>1e12) error=s('error.negative');
+  else if (a !== null && a < 0) error = s('error.negative');
   else if (h === null || h <= 0 || h > 168) error = s('error.hours');
   else if (d === null || d <= 0 || d > 7) error = s('error.days');
   else if (w === null || w <= 0 || w > 52) error = s('error.weeks');
-  const r = a !== null && !error ? salary(a, period, h!, d!, w!) : null;
+  const r = a !== null && !error ? salary(a, period, h!, d!, w!, annualBonus!) : null;
 
   const t = tax.trim() === '' ? 0 : num(tax), dd = ded.trim() === '' ? 0 : num(ded), fx = fixed.trim() === '' ? 0 : num(fixed);
   let takeError = '';
@@ -47,6 +52,8 @@ function Salary({ region }: { region: Region }) {
       <div className="calc-grid">
         <Card title={s('payTitle')}>
           <div className="controls">
+            <label className="field"><span>{s('forex.currency')}</span><select value={currency} onChange={event=>setCurrency(event.target.value)}><option value="">{s('loan.currencyDefault')}</option>{ACCOUNT_CURRENCIES.map(code=><option key={code}>{code}</option>)}</select></label>
+            <Field label={s('everyday.bonus')} value={bonus} onChange={setBonus}/>
             <Field label={s('payAmount')} value={amount} onChange={setAmount} />
             <label className="field">
               <span>{s('per')}</span>

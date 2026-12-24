@@ -20,6 +20,10 @@
     "prompt.enterPrice": "Saisissez un prix et une remise.",
     "prompt.enterBoth": "Saisissez les deux prix",
     "found.increase": "Hausse de prix de {value}",
-    "found.off": "{value} de remise"
+    "found.off": "{value} de remise",
+    "merchant.quantity": "Quantité",
+    "merchant.quantityError": "Saisissez un entier de 1 à 1 000 000.",
+    "forex.currency": "Devise",
+    "loan.currencyDefault": "Autre"
   }
 }

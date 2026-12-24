@@ -36,5 +36,19 @@
       "q": "Verilerim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda hesaplanır."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Hesaplama nasıl yapılır",
+      "paragraphs": [
+        "GST = net tutar × oran; dahil vergiyi çıkarmak için brütü bir artı orana bölün. İsteğe bağlı bölme vergiye eşit iki tutar verir; geçerli olduğunda kullanın."
+      ]
+    },
+    {
+      "heading": "Örnek hesaplama",
+      "paragraphs": [
+        "Fiyat: 1000; Adet: 2; GST oranı (%): 18%; GST hariç fiyat = 2000; GST tutarı = 2000 × 18% = 360; GST dahil fiyat = 2360. CGST = 180; SGST = 180."
+      ]
+    }
   ]
 }

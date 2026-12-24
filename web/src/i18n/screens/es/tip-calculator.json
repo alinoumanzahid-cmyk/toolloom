@@ -15,6 +15,10 @@
     "total": "Total",
     "eachPays": "Cada persona paga",
     "tipPerPerson": "Propina por persona",
-    "empty": "Introduce la cuenta, la propina y el número de personas."
+    "empty": "Introduce la cuenta, la propina y el número de personas.",
+    "everyday.excluded": "Importe de la cuenta excluido de propina",
+    "everyday.excludeError": "El importe excluido debe estar entre cero y el total.",
+    "forex.currency": "Moneda",
+    "loan.currencyDefault": "Otra"
   }
 }

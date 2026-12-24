@@ -41,5 +41,19 @@
       "q": "Wie werden Beträge gerundet?",
       "a": "Geldbeträge werden bei jedem Schritt auf zwei Dezimalstellen gerundet, damit die Zahlen auf dem Bildschirm zusammenpassen."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Jeder Rabatt gilt auf den Restpreis: Endpreis = Ausgangspreis × (1 − d1) × (1 − d2). Mit Menge multiplizieren, dann Steuer addieren. Effektiver Rabatt = eins minus Endpreis/Ausgangspreis."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Originalpreis: 80; Rabatt (%): 25%; Zusätzlicher Rabatt (%): 10%; Menge: 2; Angebotspreis = 80 × 0.75 × 0.9 × 2 = 108; Umsatzsteuer / MwSt. (%): 5%; Gesamtbetrag = 113.40."
+      ]
+    }
   ]
 }

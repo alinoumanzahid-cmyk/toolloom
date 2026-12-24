@@ -15,6 +15,10 @@
     "total": "Totale",
     "eachPays": "Ognuno paga",
     "tipPerPerson": "Mancia a persona",
-    "empty": "Inserisci il conto, la mancia e il numero di persone."
+    "empty": "Inserisci il conto, la mancia e il numero di persone.",
+    "everyday.excluded": "Importo del conto escluso dalla mancia",
+    "everyday.excludeError": "L’importo escluso deve essere fra zero e il totale.",
+    "forex.currency": "Valuta",
+    "loan.currencyDefault": "Altro"
   }
 }

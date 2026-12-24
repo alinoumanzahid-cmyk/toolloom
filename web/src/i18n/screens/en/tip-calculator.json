@@ -15,6 +15,10 @@
     "total": "Total",
     "eachPays": "Each person pays",
     "tipPerPerson": "Tip per person",
-    "empty": "Enter the bill, the tip and the number of people."
+    "empty": "Enter the bill, the tip and the number of people.",
+    "everyday.excluded": "Bill amount excluded from tip",
+    "everyday.excludeError": "Excluded amount must be between zero and the bill total.",
+    "forex.currency": "Currency",
+    "loan.currencyDefault": "Other"
   }
 }

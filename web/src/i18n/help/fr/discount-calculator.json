@@ -41,5 +41,19 @@
       "q": "Comment les montants sont-ils arrondis ?",
       "a": "Les montants sont arrondis à deux décimales à chaque étape, pour que les chiffres affichés s'additionnent correctement."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "Chaque remise s’applique au prix restant: prix final = initial × (1 − d1) × (1 − d2). Multipliez par quantité puis ajoutez taxe. La remise effective est un moins final/initial."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix initial: 80; Remise (%): 25%; Remise supplémentaire (%): 10%; Quantité: 2; Prix soldé = 80 × 0.75 × 0.9 × 2 = 108; TVA ou taxe de vente (%): 5%; Total à payer = 113.40."
+      ]
+    }
   ]
 }

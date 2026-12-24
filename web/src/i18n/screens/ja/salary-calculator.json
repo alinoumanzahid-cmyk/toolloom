@@ -41,6 +41,9 @@
     "takeHomeYear": "年間の手取り",
     "takeHomeMonth": "月間の手取り",
     "takeHomeWeek": "週間の手取り",
-    "enterPayFirst": "先に給与を入力してください。"
+    "enterPayFirst": "先に給与を入力してください。",
+    "everyday.bonus": "年間賞与または追加給与",
+    "forex.currency": "通貨",
+    "loan.currencyDefault": "その他"
   }
 }

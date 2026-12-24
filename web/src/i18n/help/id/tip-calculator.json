@@ -37,5 +37,19 @@
       "q": "Apakah kalkulator ini memperhitungkan biaya layanan?",
       "a": "Tidak. Jika biaya layanan sudah ada di tagihan, Anda mungkin tidak perlu memberi tip lagi."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Tip = (tagihan − jumlah dikecualikan) × persentase. Tambahkan lalu bagi orang. Pembulatan ke atas menambah tip aktual. Selisih sen bisa dibagi sedikit berbeda."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Jumlah tagihan: 110; Jumlah tagihan yang dikecualikan dari tip: 10; Tip (%): 20%; Tip = (110 − 10) × 20% = 20; Total = 130; Jumlah orang: 2; Tiap orang membayar = 65."
+      ]
+    }
   ]
 }

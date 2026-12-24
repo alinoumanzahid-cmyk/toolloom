@@ -36,5 +36,19 @@
       "q": "Apakah data saya diunggah?",
       "a": "Tidak. Semuanya dihitung di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "GST = nilai bersih × tarif; untuk mengeluarkan, bagi bruto dengan satu tambah tarif. Pembagian opsional menghasilkan dua jumlah yang sama dengan total pajak; gunakan bila berlaku."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Harga: 1000; Jumlah: 2; Tarif GST (%): 18%; Harga tanpa GST = 2000; Jumlah GST = 2000 × 18% = 360; Harga dengan GST = 2360. CGST = 180; SGST = 180."
+      ]
+    }
   ]
 }

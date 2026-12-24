@@ -54,5 +54,19 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How GST is calculated and split",
+      "paragraphs": [
+        "GST is calculated on a pre-tax amount multiplied by the selected rate; to extract included GST, divide gross by one plus the rate. The optional split divides tax into two rounded amounts that add to the original tax. Use it only when the applicable tax is split that way, and enter the relevant rate."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "Price: 1000; Quantity: 2; GST rate (%): 18%; Price without GST = 2000; GST amount = 2000 × 18% = 360; Price with GST = 2360. CGST = 180; SGST = 180."
+      ]
+    }
   ]
 }

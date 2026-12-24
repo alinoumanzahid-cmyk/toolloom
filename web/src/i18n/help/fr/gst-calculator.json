@@ -36,5 +36,19 @@
       "q": "Mes données sont-elles envoyées en ligne ?",
       "a": "Non. Tout est calculé dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Méthode de calcul",
+      "paragraphs": [
+        "La GST est montant net × taux; pour la retirer, divisez le brut par un plus le taux. L’option de partage donne deux montants totalisant la taxe; utilisez-la lorsqu’elle s’applique."
+      ]
+    },
+    {
+      "heading": "Exemple chiffré",
+      "paragraphs": [
+        "Prix: 1000; Quantité: 2; Taux de GST (%): 18%; Prix hors GST = 2000; Montant de GST = 2000 × 18% = 360; Prix avec GST = 2360. CGST = 180; SGST = 180."
+      ]
+    }
   ]
 }

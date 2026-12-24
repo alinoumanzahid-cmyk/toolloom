@@ -36,5 +36,19 @@
       "q": "I miei dati vengono caricati?",
       "a": "No. Tutto viene calcolato nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "IVA = prezzo netto × aliquota. Moltiplica prezzo unitario per quantità. Per scorporare IVA inclusa dividi lordo per uno più aliquota e sottrai netto. Aliquote variano per luogo e prodotto."
+      ]
+    },
+    {
+      "heading": "Esempio numerico",
+      "paragraphs": [
+        "Prezzo: 100; Quantità: 3; Aliquota IVA (%): 20%; Prezzo senza IVA = 300; Importo IVA = 300 × 20% = 60; Prezzo con IVA = 360."
+      ]
+    }
   ]
 }

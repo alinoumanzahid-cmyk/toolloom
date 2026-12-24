@@ -1,4 +1,58 @@
-{"howTo":["Digite o valor que você quer converter.","Escolha a moeda que você tem e a moeda que você quer.","Veja o valor convertido e a taxa de câmbio.","Use o botão de inverter para converter no sentido contrário."],
-"benefits":["Mais de 160 moedas, incluindo dólar americano, euro, libra, rupia paquistanesa, rupia indiana, dirham dos Emirados, riyal saudita e iene.","As cotações são atualizadas uma vez por dia, e a página mostra quando foram atualizadas pela última vez.","Seus valores nunca são enviados a lugar nenhum. Apenas a tabela de cotações é baixada e depois guardada no seu dispositivo por algumas horas.","Instantâneo: o conversor funciona enquanto você digita."],
-"examples":["100 dólares americanos a uma taxa de 276,80 são cerca de 27.680 rupias paquistanesas.","1 euro vale cerca de 0,85 libra esterlina quando a taxa é 0,85."],
-"faq":[{"q":"Com que frequência as cotações são atualizadas?","a":"As cotações são atualizadas uma vez por dia. A página mostra o horário da última atualização. Não são cotações de mercado em tempo real, então podem ser diferentes do que um banco ou casa de câmbio oferece."},{"q":"Posso usar essas cotações em uma transação real?","a":"Não. São cotações de referência do mercado, apenas para informação. Bancos, empresas de cartão e casas de câmbio cobram tarifas e usam suas próprias cotações."},{"q":"De onde vêm as cotações?","a":"Do ExchangeRate-API, um serviço de dados de moedas. A página tem um link para eles, como exigem os termos de uso."},{"q":"Quais dados saem do meu dispositivo?","a":"Apenas um pedido da tabela de cotações, como em qualquer visita a um site. Esse pedido revela o seu endereço IP ao ExchangeRate-API. Os valores e as moedas que você escolhe nunca são enviados."},{"q":"Por que aparece que as cotações não puderam ser carregadas?","a":"O serviço de cotações pode estar fora do ar ou você pode estar sem internet. Se você usou o conversor recentemente, as cotações salvas da sua última visita são usadas e claramente indicadas."},{"q":"Funciona offline?","a":"Somente com cotações salvas de uma visita recente. Elas ficam no seu dispositivo por seis horas antes de a página tentar baixar novas."}]}
+{
+  "howTo": [
+    "Digite o valor que você quer converter.",
+    "Escolha a moeda que você tem e a moeda que você quer.",
+    "Veja o valor convertido e a taxa de câmbio.",
+    "Use o botão de inverter para converter no sentido contrário."
+  ],
+  "benefits": [
+    "Mais de 160 moedas, incluindo dólar americano, euro, libra, rupia paquistanesa, rupia indiana, dirham dos Emirados, riyal saudita e iene.",
+    "As cotações são atualizadas uma vez por dia, e a página mostra quando foram atualizadas pela última vez.",
+    "Seus valores nunca são enviados a lugar nenhum. Apenas a tabela de cotações é baixada e depois guardada no seu dispositivo por algumas horas.",
+    "Instantâneo: o conversor funciona enquanto você digita."
+  ],
+  "examples": [
+    "100 dólares americanos a uma taxa de 276,80 são cerca de 27.680 rupias paquistanesas.",
+    "1 euro vale cerca de 0,85 libra esterlina quando a taxa é 0,85."
+  ],
+  "faq": [
+    {
+      "q": "Com que frequência as cotações são atualizadas?",
+      "a": "As cotações são atualizadas uma vez por dia. A página mostra o horário da última atualização. Não são cotações de mercado em tempo real, então podem ser diferentes do que um banco ou casa de câmbio oferece."
+    },
+    {
+      "q": "Posso usar essas cotações em uma transação real?",
+      "a": "Não. São cotações de referência do mercado, apenas para informação. Bancos, empresas de cartão e casas de câmbio cobram tarifas e usam suas próprias cotações."
+    },
+    {
+      "q": "De onde vêm as cotações?",
+      "a": "Do ExchangeRate-API, um serviço de dados de moedas. A página tem um link para eles, como exigem os termos de uso."
+    },
+    {
+      "q": "Quais dados saem do meu dispositivo?",
+      "a": "Apenas um pedido da tabela de cotações, como em qualquer visita a um site. Esse pedido revela o seu endereço IP ao ExchangeRate-API. Os valores e as moedas que você escolhe nunca são enviados."
+    },
+    {
+      "q": "Por que aparece que as cotações não puderam ser carregadas?",
+      "a": "O serviço de cotações pode estar fora do ar ou você pode estar sem internet. Se você usou o conversor recentemente, as cotações salvas da sua última visita são usadas e claramente indicadas."
+    },
+    {
+      "q": "Funciona offline?",
+      "a": "Somente com cotações salvas de uma visita recente. Elas ficam no seu dispositivo por seis horas antes de a página tentar baixar novas."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como funciona o cálculo",
+      "paragraphs": [
+        "Conversão = valor/taxa origem × taxa destino, relativas à mesma base. A taxa inversa troca as moedas. A tarifa percentual estima o líquido; tarifas e taxas reais variam."
+      ]
+    },
+    {
+      "heading": "Exemplo numérico",
+      "paragraphs": [
+        "Valor: 100 USD; 1 USD = 0.90 EUR; 100 × 0.90 = 90 EUR; Taxa de conversão estimada (%): 2%; Valor estimado após taxas = 90 × 0.98 = 88.20 EUR."
+      ]
+    }
+  ]
+}

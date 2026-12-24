@@ -36,5 +36,19 @@
       "q": "Werden meine Daten hochgeladen?",
       "a": "Nein. Alles wird in Ihrem Browser berechnet."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Berechnung und Annahmen",
+      "paragraphs": [
+        "Stückpreis mit Menge multiplizieren. Steuer = Zwischensumme × Satz, Gesamt = Zwischensumme plus Steuer. Enthaltene Steuer durch Division durch eins plus Satz herausrechnen. Lokalen Satz eingeben."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Preis: 25; Menge: 4; Satz für Umsatzsteuer (%): 8%; Preis ohne Umsatzsteuer = 100; Betrag der Umsatzsteuer = 100 × 8% = 8; Preis mit Umsatzsteuer = 108."
+      ]
+    }
   ]
 }
