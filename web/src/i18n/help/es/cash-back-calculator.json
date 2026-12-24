@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Calcula cuánto te da de verdad una tarjeta con reembolso tras su cuota.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "500 al mes al 3% y 1,000 al 1% dan 300 al año, o 205 tras una cuota de 95.",
+    "Un bono de 200 sube el primer año a 405."
+  ],
+  "faq": [
+    {
+      "q": "¿Incluye intereses?",
+      "a": "No. Los intereses de un saldo sin pagar pueden costar más que el reembolso."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "Cada categoría gana su gasto mensual por su porcentaje. Se suman los importes, se multiplican por 12 y se resta la cuota anual. El bono cuenta solo el primer año."
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "Gastar 500 al mes al 3% da 15 y 1,000 al 1% da 10: 25 al mes o 300 al año. Tras una cuota de 95 quedan 205, un porcentaje efectivo de cerca del 1.14% sobre 18,000 de gasto."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "El porcentaje efectivo permite comparar tarjetas con cuotas distintas. Si gastas menos que el punto de equilibrio, la cuota cuesta más que los premios. No se incluyen topes ni compras excluidas."
+      ]
+    }
+  ]
+}

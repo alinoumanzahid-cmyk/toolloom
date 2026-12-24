@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Conta banconote e monete per valore e ottieni subito il totale.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "Tre banconote da 100, cinque da 20 e otto monete da 0.25 fanno 402.00.",
+    "Tre monete da 0.10 fanno esattamente 0.30."
+  ],
+  "faq": [
+    {
+      "q": "Quali valute ci sono?",
+      "a": "Dollaro USA, euro, sterlina, rupie pakistana e indiana, dollari canadese e australiano, dirham, riyal e yen."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È gratis?",
+      "a": "Sì. È gratis e senza registrazione."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Ogni valore è moltiplicato per la quantità contata e i risultati si sommano. Il calcolo usa l’unità più piccola, senza errori di arrotondamento sulle monete."
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "Tre banconote da 100 sono 300, cinque da 20 sono 100 e otto monete da 0.25 sono 2. Il totale è 402.00, con 8 banconote e 8 monete."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "Usa il totale per controllare una cassa, un versamento o i risparmi. L’elenco mostra i tagli comuni; possono mancare emissioni vecchie o commemorative."
+      ]
+    }
+  ]
+}

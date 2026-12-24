@@ -851,6 +851,31 @@
       "name": "Calcolatore interesse composto forex",
       "title": "Interesse composto forex - Saldo per periodo",
       "summary": "Guarda un saldo di trading crescere con rendimento fisso."
+    },
+    "cash-back-calculator": {
+      "name": "Calcolatore cashback",
+      "title": "Calcolatore cashback - Guadagno dopo la quota",
+      "summary": "Scopri quanto rende davvero una carta con cashback dopo la quota annuale."
+    },
+    "loan-payoff-calculator": {
+      "name": "Calcolatore estinzione prestito",
+      "title": "Estinzione prestito - Quando finisci di pagare",
+      "summary": "Scopri in quanto tempo estingui un prestito e quanto risparmi con gli extra."
+    },
+    "money-counter-calculator": {
+      "name": "Contasoldi",
+      "title": "Contasoldi - Somma banconote e monete",
+      "summary": "Conta banconote e monete per valore e ottieni subito il totale."
+    },
+    "million-to-billion-converter": {
+      "name": "Convertitore milioni in miliardi",
+      "title": "Convertitore milioni in miliardi, lakh e crore",
+      "summary": "Converti tra migliaia, lakh, milioni, crore, miliardi e bilioni."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "Calcolatore prezzo al piede quadrato",
+      "title": "Prezzo al metro e piede quadrato - Confronta",
+      "summary": "Confronta gli immobili per prezzo al piede quadrato o metro quadrato."
     }
   }
 }

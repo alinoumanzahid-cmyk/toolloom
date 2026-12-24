@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Scopri in quanto tempo estingui un prestito e quanto risparmi con gli extra.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "10,000 al 12% con 300 al mese si estinguono in 41 mesi.",
+    "Con 100 in più al mese bastano 29 mesi."
+  ],
+  "faq": [
+    {
+      "q": "Include le penali?",
+      "a": "No. Controlla il contratto: una penale può ridurre il risparmio."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Ogni mese gli interessi sono il saldo per il tasso annuo diviso 12. Il resto della rata riduce il saldo. Si ripete fino a zero, quindi l’ultima rata può essere più bassa."
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "Un saldo di 10,000 al 12% con 300 al mese richiede 41 mesi e 2,224.96 di interessi. Con 100 in più bastano 29 mesi e 1,564.88, circa 660 di risparmio."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "Mesi e interessi risparmiati confrontano il tuo piano con la sola rata. Se la rata non copre gli interessi di un mese, il debito non si estingue mai."
+      ]
+    }
+  ]
+}

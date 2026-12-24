@@ -851,6 +851,31 @@
       "name": "Calculadora de juros compostos forex",
       "title": "Juros compostos forex - Saldo por período",
       "summary": "Veja um saldo de trading crescer com retorno fixo por período."
+    },
+    "cash-back-calculator": {
+      "name": "Calculadora de cashback",
+      "title": "Calculadora de cashback - Ganho após a anuidade",
+      "summary": "Veja quanto um cartão com cashback rende de verdade após a anuidade."
+    },
+    "loan-payoff-calculator": {
+      "name": "Calculadora de quitação de empréstimo",
+      "title": "Quitação de empréstimo - Quando termina",
+      "summary": "Descubra em quanto tempo quita um empréstimo e o que os extras poupam."
+    },
+    "money-counter-calculator": {
+      "name": "Contador de dinheiro",
+      "title": "Contador de dinheiro - Some notas e moedas",
+      "summary": "Conte notas e moedas por valor e veja o total na hora."
+    },
+    "million-to-billion-converter": {
+      "name": "Conversor de milhão para bilhão",
+      "title": "Conversor de milhão para bilhão, lakh e crore",
+      "summary": "Converta entre mil, lakh, milhão, crore, bilhão e trilhão."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "Calculadora de preço por pé quadrado",
+      "title": "Preço por metro e pé quadrado - Compare imóveis",
+      "summary": "Compare imóveis pelo preço por pé quadrado ou metro quadrado."
     }
   }
 }

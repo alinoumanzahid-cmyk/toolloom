@@ -851,6 +851,31 @@
       "name": "Forex-Zinseszins-Rechner",
       "title": "Forex-Zinseszins-Rechner - Stand je Zeitraum",
       "summary": "Sieh, wie ein Handelskonto bei fester Rendite wächst."
+    },
+    "cash-back-calculator": {
+      "name": "Cashback-Rechner",
+      "title": "Cashback-Rechner - Ertrag nach der Jahresgebühr",
+      "summary": "Berechne, was eine Cashback-Karte nach der Jahresgebühr wirklich bringt."
+    },
+    "loan-payoff-calculator": {
+      "name": "Kredit-Tilgungsrechner",
+      "title": "Kredit abbezahlen - Wann bist du schuldenfrei?",
+      "summary": "Finde heraus, wie lange die Tilgung dauert und was Sonderzahlungen sparen."
+    },
+    "money-counter-calculator": {
+      "name": "Geldzähler",
+      "title": "Geldzähler - Scheine und Münzen zusammenrechnen",
+      "summary": "Zähle Scheine und Münzen nach Wert und sieh sofort die Summe."
+    },
+    "million-to-billion-converter": {
+      "name": "Million-in-Milliarde-Umrechner",
+      "title": "Million in Milliarde umrechnen - auch Lakh",
+      "summary": "Rechne zwischen Tausend, Lakh, Million, Crore, Milliarde und Billion um."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "Quadratfuß-Preisrechner",
+      "title": "Preis pro Quadratmeter und -fuß vergleichen",
+      "summary": "Vergleiche Immobilien nach Preis pro Quadratfuß oder Quadratmeter."
     }
   }
 }

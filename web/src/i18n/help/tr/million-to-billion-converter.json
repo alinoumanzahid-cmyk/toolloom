@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Bin, lakh, milyon, crore, milyar ve trilyon arasında dönüştürün.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "2.5 milyon 0.0025 milyardır.",
+    "150 lakh 15 milyondur."
+  ],
+  "faq": [
+    {
+      "q": "Bir milyar her zaman bin milyon mu?",
+      "a": "Evet. İngilizcedeki “billion” Türkçede milyardır."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Ücretsiz mi?",
+      "a": "Evet. Ücretsizdir ve kayıt gerekmez."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Sayı önce kaynak birimin büyüklüğüyle çarpılarak birlere çevrilir, sonra hedef birime bölünür. Bir lakh 100,000, bir crore 10,000,000’dur."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "1 milyarı milyon cinsinden yazmak için 1,000,000,000, 1,000,000’a bölünür: 1,000 milyon. Aynı şekilde 1 crore 10 milyon, 1 milyon 10 lakhtır."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Tablo aynı tutarı tüm birimlerde gösterir; farklı sistemli raporları karşılaştırmaya yarar. Hassasiyet yaklaşık 15 basamaktır."
+      ]
+    }
+  ]
+}

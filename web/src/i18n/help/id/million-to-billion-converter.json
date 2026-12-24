@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Ubah antara ribu, lakh, juta, crore, miliar dan triliun.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "2.5 juta adalah 0.0025 miliar.",
+    "150 lakh adalah 15 juta."
+  ],
+  "faq": [
+    {
+      "q": "Apakah semiliar selalu 1,000 juta?",
+      "a": "Ya. “Billion” dalam bahasa Inggris berarti miliar."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah gratis?",
+      "a": "Ya. Gratis dan tanpa daftar."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Angka diubah ke satuan dasar dengan mengalikan ukuran satuan asal, lalu dibagi ukuran satuan tujuan. Satu lakh 100,000 dan satu crore 10,000,000."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Untuk menulis 1 miliar dalam juta, 1,000,000,000 dibagi 1,000,000 menjadi 1,000 juta. Begitu pula 1 crore adalah 10 juta dan 1 juta adalah 10 lakh."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Tabel menampilkan jumlah yang sama dalam semua satuan, berguna untuk membandingkan laporan. Ketelitian sekitar 15 angka penting."
+      ]
+    }
+  ]
+}

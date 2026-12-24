@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Voyez ce qu’une carte à remise rapporte vraiment après sa cotisation.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "500 par mois à 3 % et 1,000 à 1 % rapportent 300 par an, soit 205 après 95 de cotisation.",
+    "Un bonus de 200 porte la première année à 405."
+  ],
+  "faq": [
+    {
+      "q": "Les intérêts sont-ils inclus ?",
+      "a": "Non. Les intérêts d’un solde impayé peuvent dépasser la remise."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "Chaque catégorie rapporte la dépense mensuelle multipliée par son taux. On additionne, on multiplie par 12, puis on retire la cotisation. Le bonus ne compte que la première année."
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "500 par mois à 3 % donnent 15 et 1,000 à 1 % donnent 10, soit 25 par mois ou 300 par an. Après 95 de cotisation il reste 205, un taux effectif d’environ 1.14 % sur 18,000 dépensés."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Le taux effectif permet de comparer des cartes aux cotisations différentes. Sous le seuil d’équilibre, la cotisation coûte plus que les remises. Plafonds et achats exclus ne sont pas pris en compte."
+      ]
+    }
+  ]
+}

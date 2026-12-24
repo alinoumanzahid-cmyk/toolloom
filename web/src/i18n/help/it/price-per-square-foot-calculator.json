@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Confronta gli immobili per prezzo al piede quadrato o metro quadrato.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "300,000 per 1,500 piedi quadrati sono 200.00 al piede quadrato.",
+    "Circa 2,152.78 al metro quadrato."
+  ],
+  "faq": [
+    {
+      "q": "Quale superficie uso?",
+      "a": "La stessa misura per entrambi, ad esempio la superficie abitabile."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Il prezzo si divide per la superficie. Un metro quadrato è circa 10.7639 piedi quadrati, quindi il prezzo al metro è quello al piede per questo numero."
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "Una casa da 300,000 di 1,500 piedi quadrati costa 200.00 al piede quadrato, circa 2,152.78 al metro quadrato."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "Un valore più basso dà più spazio per la spesa, ma non considera posizione, stato, età e terreno. Confronta immobili simili e come sono stati misurati."
+      ]
+    }
+  ]
+}

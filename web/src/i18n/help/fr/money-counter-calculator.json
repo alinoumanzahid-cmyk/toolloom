@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Comptez billets et pièces par valeur et obtenez le total.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "Trois billets de 100, cinq de 20 et huit pièces de 0.25 font 402.00.",
+    "Trois pièces de 0.10 font exactement 0.30."
+  ],
+  "faq": [
+    {
+      "q": "Quelles devises ?",
+      "a": "Dollar américain, euro, livre, roupies pakistanaise et indienne, dollars canadien et australien, dirham, riyal et yen."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce gratuit ?",
+      "a": "Oui. C’est gratuit et sans inscription."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "Chaque valeur est multipliée par la quantité comptée, puis on additionne. La somme est faite dans la plus petite unité, sans erreur d’arrondi sur les pièces."
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "Trois billets de 100 font 300, cinq de 20 font 100 et huit pièces de 0.25 font 2. Le total est 402.00, soit 8 billets et 8 pièces."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Utilisez le total pour vérifier une caisse, un dépôt ou une épargne. La liste montre les valeurs courantes ; certaines émissions anciennes peuvent manquer."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Zähle Scheine und Münzen nach Wert und sieh sofort die Summe.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "Drei 100er, fünf 20er und acht 0.25-Münzen ergeben 402.00.",
+    "Drei 0.10-Münzen ergeben genau 0.30."
+  ],
+  "faq": [
+    {
+      "q": "Welche Währungen gibt es?",
+      "a": "US-Dollar, Euro, Pfund, pakistanische und indische Rupie, kanadischer und australischer Dollar, Dirham, Riyal und Yen."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das kostenlos?",
+      "a": "Ja. Kostenlos und ohne Anmeldung."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Jeder Wert wird mit der gezählten Anzahl multipliziert und alles addiert. Gerechnet wird in der kleinsten Einheit, so entstehen bei Münzen keine Rundungsfehler."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Drei 100er sind 300, fünf 20er sind 100 und acht 0.25-Münzen sind 2. Die Summe ist 402.00 aus 8 Scheinen und 8 Münzen."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Prüfe damit Kasse, Einzahlung oder Erspartes. Die Liste zeigt gängige Werte; alte oder Gedenkausgaben können fehlen."
+      ]
+    }
+  ]
+}

@@ -851,6 +851,31 @@
       "name": "Kalkulator Compounding Forex",
       "title": "Kalkulator Compounding Forex - Saldo per Periode",
       "summary": "Lihat saldo trading tumbuh dengan hasil tetap per periode."
+    },
+    "cash-back-calculator": {
+      "name": "Kalkulator Cashback",
+      "title": "Kalkulator Cashback - Hasil setelah Biaya Tahunan",
+      "summary": "Hitung hasil nyata kartu cashback setelah biaya tahunannya."
+    },
+    "loan-payoff-calculator": {
+      "name": "Kalkulator Pelunasan Pinjaman",
+      "title": "Pelunasan Pinjaman - Kapan Utang Anda Lunas",
+      "summary": "Cari lama pelunasan pinjaman dan hemat dari pembayaran tambahan."
+    },
+    "money-counter-calculator": {
+      "name": "Penghitung Uang",
+      "title": "Penghitung Uang - Jumlahkan Uang Kertas dan Koin",
+      "summary": "Hitung uang kertas dan koin per nilai dan lihat totalnya."
+    },
+    "million-to-billion-converter": {
+      "name": "Konverter Juta ke Miliar",
+      "title": "Konverter Juta ke Miliar - Lakh dan Crore",
+      "summary": "Ubah antara ribu, lakh, juta, crore, miliar dan triliun."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "Kalkulator Harga per Kaki Persegi",
+      "title": "Harga per Meter dan Kaki Persegi - Bandingkan",
+      "summary": "Bandingkan properti berdasarkan harga per kaki atau meter persegi."
     }
   }
 }

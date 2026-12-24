@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Compara viviendas por precio por pie cuadrado o metro cuadrado.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "300,000 por 1,500 pies cuadrados son 200.00 por pie cuadrado.",
+    "Son unos 2,152.78 por metro cuadrado."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué superficie uso?",
+      "a": "La misma medida en ambas, por ejemplo la superficie útil interior."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "El precio se divide entre la superficie. Un metro cuadrado son unos 10.7639 pies cuadrados, así que el precio por metro es el precio por pie multiplicado por esa cifra."
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "Una casa de 300,000 con 1,500 pies cuadrados cuesta 200.00 por pie cuadrado, unos 2,152.78 por metro cuadrado."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "Una cifra menor significa más espacio por el dinero, pero no refleja ubicación, estado, antigüedad ni terreno. Compara viviendas similares y cómo se midieron."
+      ]
+    }
+  ]
+}

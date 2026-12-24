@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Averigua cuánto tarda en pagarse un préstamo y cuánto ahorran los extras.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "10,000 al 12% pagando 300 al mes se liquidan en 41 meses.",
+    "Con 100 más al mes bajan a 29 meses."
+  ],
+  "faq": [
+    {
+      "q": "¿Incluye penalizaciones?",
+      "a": "No. Revisa tu contrato, porque una penalización puede reducir el ahorro."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es asesoramiento financiero?",
+      "a": "No. Es una calculadora. Consulta las decisiones importantes con un profesional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "Cada mes el interés es el saldo por la tasa anual dividida entre 12. El resto del pago reduce el saldo. Se repite hasta llegar a cero, por eso el último pago puede ser menor."
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "Un saldo de 10,000 al 12% con 300 al mes tarda 41 meses y cuesta 2,224.96 en intereses. Con 100 extra al mes tarda 29 meses y cuesta 1,564.88, un ahorro de unos 660."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "Los meses e intereses ahorrados comparan tu plan con el pago normal. Si el pago no cubre el interés de un mes, el saldo nunca se liquida."
+      ]
+    }
+  ]
+}

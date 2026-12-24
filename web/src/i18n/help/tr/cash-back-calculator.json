@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Para iadeli kartın yıllık ücretten sonra gerçekte ne kazandırdığını bulun.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "Ayda 500 (%3) ve 1,000 (%1) yılda 300, 95 ücret sonrası 205 kazandırır.",
+    "200 bonus ilk yılı 405’e çıkarır."
+  ],
+  "faq": [
+    {
+      "q": "Faiz dahil mi?",
+      "a": "Hayır. Ödenmeyen borcun faizi iadeden fazlasına mal olabilir."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Her kategori aylık harcama ile oranının çarpımı kadar kazandırır. Tutarlar toplanır, 12 ile çarpılır ve yıllık ücret düşülür. Bonus yalnızca ilk yıl sayılır."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "Ayda 500 için %3, 15; 1,000 için %1, 10 kazandırır: ayda 25, yılda 300. 95 ücretten sonra 205 kalır; 18,000 harcamada yaklaşık %1.14 efektif oran."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Efektif oran farklı ücretli kartları karşılaştırır. Harcamanız başa baş noktasının altındaysa ücret kazançtan fazladır. Üst sınırlar ve hariç alışverişler dahil değildir."
+      ]
+    }
+  ]
+}

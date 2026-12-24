@@ -1458,6 +1458,74 @@
     ]
   },
   {
+    "slug": "cash-back-calculator",
+    "name": "Cash Back Calculator",
+    "category": "calculators",
+    "title": "Cash Back Calculator - Rewards After the Annual Fee",
+    "description": "Work out what a cash back card really earns you after its annual fee. Free, private and no sign-up.",
+    "summary": "Work out what a cash back card really earns you after its annual fee.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Work out what a cash back card really earns you after its annual fee.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "500 a month at 3% and 1,000 at 1% earns 300 a year, or 205 after a 95 fee.",
+      "A 200 sign-up bonus raises the first year to 405."
+    ],
+    "faq": [
+      {
+        "q": "Does this include interest?",
+        "a": "No. Interest on an unpaid balance can easily cost more than the cash back."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "cash-back-or-low-interest-calculator",
+      "budget-calculator",
+      "credit-card-payoff-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "Each category earns its monthly spending times its cash back rate. The monthly amounts are added and multiplied by 12, then the annual fee is taken off. A sign-up bonus counts only in the first year."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Spending 500 a month at 3% earns 15 and 1,000 at 1% earns 10, so 25 a month or 300 a year. After a 95 annual fee you keep 205, an effective rate of about 1.14% on 18,000 of spending."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "The effective rate lets you compare cards with different fees. If your monthly spending in the same mix is below the break-even figure, the fee costs more than the rewards. Caps and excluded purchases are not included."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "cash-back-or-low-interest-calculator",
     "name": "Cash Back or Low Interest Calculator",
     "category": "calculators",
@@ -5011,6 +5079,74 @@
     ]
   },
   {
+    "slug": "loan-payoff-calculator",
+    "name": "Loan Payoff Calculator",
+    "category": "calculators",
+    "title": "Loan Payoff Calculator - See When Your Loan Ends",
+    "description": "Find how long a loan takes to clear and what extra payments save. Free, private and no sign-up.",
+    "summary": "Find how long a loan takes to clear and what extra payments save.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Find how long a loan takes to clear and what extra payments save.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "10,000 at 12% paying 300 a month is cleared in 41 months.",
+      "Adding 100 a month cuts that to 29 months."
+    ],
+    "faq": [
+      {
+        "q": "Are early repayment fees included?",
+        "a": "No. Check your loan agreement, because a penalty can reduce the saving."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "amortization-calculator",
+      "payment-calculator",
+      "debt-consolidation-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "Each month, interest is the balance times the yearly rate divided by 12. The rest of your payment reduces the balance. This repeats until nothing is left, so the last payment can be smaller."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "A 10,000 balance at 12% with 300 a month takes 41 months and costs 2,224.96 in interest. With 100 extra each month it takes 29 months and costs 1,564.88, saving about 660."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "Months saved and interest saved compare your plan with the regular payment alone. If the payment does not cover one month of interest, the balance can never be cleared."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "lorem-ipsum-generator",
     "name": "Lorem Ipsum Generator",
     "category": "text",
@@ -5137,6 +5273,74 @@
     ]
   },
   {
+    "slug": "million-to-billion-converter",
+    "name": "Million to Billion Converter",
+    "category": "converters",
+    "title": "Million to Billion Converter - Lakh and Crore Too",
+    "description": "Convert between thousand, lakh, million, crore, billion and trillion. Free, private and no sign-up.",
+    "summary": "Convert between thousand, lakh, million, crore, billion and trillion.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Convert between thousand, lakh, million, crore, billion and trillion.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "2.5 million is 0.0025 billion.",
+      "150 lakh is 15 million."
+    ],
+    "faq": [
+      {
+        "q": "Is a billion always 1,000 million?",
+        "a": "This tool uses that meaning. Some languages use a similar word for a million million."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is it free to use?",
+        "a": "Yes. It is free and needs no sign-up."
+      }
+    ],
+    "related": [
+      "number-to-words",
+      "unit-converter",
+      "percentage-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "The number is first turned into single units by multiplying by the size of the starting unit. It is then divided by the size of the unit you want. A lakh is 100,000 and a crore is 10,000,000."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "To write 1 billion in millions, 1,000,000,000 is divided by 1,000,000, giving 1,000 million. In the same way 1 crore is 10 million and 1 million is 10 lakh."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "The table shows the same amount in every unit, which helps when comparing figures from reports that use different systems. Very large or very small values are limited to about 15 significant digits."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "mkv-to-avi",
     "name": "MKV to AVI Converter",
     "category": "converters",
@@ -5254,6 +5458,74 @@
     ],
     "platforms": [
       "web"
+    ]
+  },
+  {
+    "slug": "money-counter-calculator",
+    "name": "Money Counter",
+    "category": "calculators",
+    "title": "Money Counter - Add Up Notes and Coins Quickly",
+    "description": "Count notes and coins by value and get the total at once. Free, private and no sign-up.",
+    "summary": "Count notes and coins by value and get the total at once.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Count notes and coins by value and get the total at once.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "Three 100 notes, five 20 notes and eight 0.25 coins make 402.00.",
+      "Three 0.10 coins make exactly 0.30."
+    ],
+    "faq": [
+      {
+        "q": "Which currencies are listed?",
+        "a": "US dollar, euro, pound, Pakistani and Indian rupee, Canadian and Australian dollar, dirham, riyal and yen."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is it free to use?",
+        "a": "Yes. It is free and needs no sign-up."
+      }
+    ],
+    "related": [
+      "currency-converter",
+      "tip-calculator",
+      "budget-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "Each value is multiplied by the number you counted, and the results are added. The sum is worked out in the smallest units, so small coins do not cause rounding errors."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "Three 100 notes are 300, five 20 notes are 100 and eight 0.25 coins are 2. The total is 402.00, made of 8 notes and 8 coins."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "Use the total to check a cash drawer, a deposit slip or savings at home. The list shows common values in circulation, and old or commemorative issues may be missing."
+        ]
+      }
     ]
   },
   {
@@ -7215,6 +7487,74 @@
       "web",
       "android",
       "ios"
+    ]
+  },
+  {
+    "slug": "price-per-square-foot-calculator",
+    "name": "Price per Square Foot Calculator",
+    "category": "calculators",
+    "title": "Price per Square Foot Calculator - Compare Homes",
+    "description": "Compare properties by price per square foot or square metre. Free, private and no sign-up.",
+    "summary": "Compare properties by price per square foot or square metre.",
+    "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+    "status": "published",
+    "howTo": [
+      "Enter your numbers.",
+      "The result updates as you type.",
+      "Compare the figures below the main result."
+    ],
+    "benefits": [
+      "Compare properties by price per square foot or square metre.",
+      "Private: nothing you type leaves your browser.",
+      "Free, with no sign-up."
+    ],
+    "examples": [
+      "300,000 for 1,500 square feet is 200.00 per square foot.",
+      "That is about 2,152.78 per square metre."
+    ],
+    "faq": [
+      {
+        "q": "Which area should I use?",
+        "a": "Use the same measure for both properties, such as interior living area."
+      },
+      {
+        "q": "Is my data saved?",
+        "a": "No. It stays on the page and is gone when you close it."
+      },
+      {
+        "q": "Is this financial advice?",
+        "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+      }
+    ],
+    "related": [
+      "house-affordability-calculator",
+      "mortgage-calculator",
+      "real-estate-calculator"
+    ],
+    "platforms": [
+      "web",
+      "android",
+      "ios"
+    ],
+    "sections": [
+      {
+        "heading": "How it is calculated",
+        "paragraphs": [
+          "The price is divided by the area. One square metre is about 10.7639 square feet, so the price per square metre is the price per square foot multiplied by that number."
+        ]
+      },
+      {
+        "heading": "Worked example",
+        "paragraphs": [
+          "A home priced at 300,000 with 1,500 square feet costs 200.00 per square foot, or about 2,152.78 per square metre."
+        ]
+      },
+      {
+        "heading": "What the result means",
+        "paragraphs": [
+          "A lower figure means more space for the money, but location, condition, age and land are not captured. Compare similar properties and check how each area was measured."
+        ]
+      }
     ]
   },
   {

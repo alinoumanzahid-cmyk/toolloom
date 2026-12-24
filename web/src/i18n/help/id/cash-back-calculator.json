@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Hitung hasil nyata kartu cashback setelah biaya tahunannya.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "500 per bulan 3% dan 1,000 1% menghasilkan 300 setahun, atau 205 setelah biaya 95.",
+    "Bonus 200 menaikkan tahun pertama jadi 405."
+  ],
+  "faq": [
+    {
+      "q": "Apakah bunga dihitung?",
+      "a": "Tidak. Bunga tagihan yang belum dibayar bisa melebihi cashback."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Tiap kategori menghasilkan belanja bulanan dikali tarifnya. Jumlahnya dikali 12 lalu dikurangi biaya tahunan. Bonus hanya dihitung di tahun pertama."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "500 per bulan pada 3% memberi 15 dan 1,000 pada 1% memberi 10: 25 sebulan atau 300 setahun. Setelah biaya 95 tersisa 205, sekitar 1.14% dari belanja 18,000."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Tarif efektif membandingkan kartu dengan biaya berbeda. Bila belanja di bawah titik impas, biaya lebih besar dari hasilnya. Batas dan pengecualian tidak dihitung."
+      ]
+    }
+  ]
+}

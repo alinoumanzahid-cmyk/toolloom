@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Cari lama pelunasan pinjaman dan hemat dari pembayaran tambahan.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "10,000 bunga 12% dengan 300 per bulan lunas dalam 41 bulan.",
+    "Tambah 100 per bulan menjadi 29 bulan."
+  ],
+  "faq": [
+    {
+      "q": "Apakah denda pelunasan dihitung?",
+      "a": "Tidak. Periksa perjanjian, denda bisa mengurangi penghematan."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Tiap bulan bunga adalah saldo dikali bunga tahunan dibagi 12. Sisa pembayaran mengurangi saldo. Diulang sampai nol, jadi pembayaran terakhir bisa lebih kecil."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Saldo 10,000 bunga 12% dengan 300 per bulan butuh 41 bulan dan bunga 2,224.96. Tambah 100, jadi 29 bulan dan 1,564.88, hemat sekitar 660."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Bulan dan bunga yang dihemat membandingkan rencana Anda dengan pembayaran biasa. Jika pembayaran tak menutup bunga sebulan, utang tak pernah lunas."
+      ]
+    }
+  ]
+}

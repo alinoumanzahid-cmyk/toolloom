@@ -851,6 +851,31 @@
       "name": "Calculadora de interés compuesto forex",
       "title": "Interés compuesto forex - Saldo por periodos",
       "summary": "Mira cómo se compone un saldo de trading con una rentabilidad fija."
+    },
+    "cash-back-calculator": {
+      "name": "Calculadora de reembolso",
+      "title": "Calculadora de cashback - Premios tras la cuota",
+      "summary": "Calcula cuánto te da de verdad una tarjeta con reembolso tras su cuota."
+    },
+    "loan-payoff-calculator": {
+      "name": "Calculadora de liquidación de préstamo",
+      "title": "Liquidar un préstamo - Cuándo terminas de pagar",
+      "summary": "Averigua cuánto tarda en pagarse un préstamo y cuánto ahorran los extras."
+    },
+    "money-counter-calculator": {
+      "name": "Contador de dinero",
+      "title": "Contador de dinero - Suma billetes y monedas",
+      "summary": "Cuenta billetes y monedas por valor y obtén el total al momento."
+    },
+    "million-to-billion-converter": {
+      "name": "Conversor de millones a miles de millones",
+      "title": "Conversor de millones a miles de millones",
+      "summary": "Convierte entre miles, lakh, millones, crore, miles de millones y billones."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "Calculadora de precio por pie cuadrado",
+      "title": "Precio por metro y pie cuadrado - Compara casas",
+      "summary": "Compara viviendas por precio por pie cuadrado o metro cuadrado."
     }
   }
 }

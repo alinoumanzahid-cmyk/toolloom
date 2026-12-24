@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Rechne zwischen Tausend, Lakh, Million, Crore, Milliarde und Billion um.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "2.5 Millionen sind 0.0025 Milliarden.",
+    "150 Lakh sind 15 Millionen."
+  ],
+  "faq": [
+    {
+      "q": "Ist eine Billion 1,000 Millionen?",
+      "a": "Nein. Auf Deutsch ist eine Billion eine Million Millionen; englisch „billion“ ist die Milliarde."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das kostenlos?",
+      "a": "Ja. Kostenlos und ohne Anmeldung."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Die Zahl wird mit der Größe der Ausgangseinheit in Einer umgerechnet und dann durch die Zieleinheit geteilt. Ein Lakh sind 100,000, ein Crore 10,000,000."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Für 1 Milliarde in Millionen teilt man 1,000,000,000 durch 1,000,000 und erhält 1,000 Millionen. Ebenso sind 1 Crore 10 Millionen und 1 Million 10 Lakh."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Die Tabelle zeigt denselben Betrag in allen Einheiten, praktisch zum Vergleich verschiedener Berichte. Die Genauigkeit liegt bei etwa 15 Stellen."
+      ]
+    }
+  ]
+}

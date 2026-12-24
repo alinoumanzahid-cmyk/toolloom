@@ -1,0 +1,70 @@
+{
+  "tool": "price-per-square-foot-calculator",
+  "cases": [
+    {
+      "name": "persqft [300000, 1500]",
+      "input": {
+        "fn": "persqft",
+        "args": [
+          300000,
+          1500
+        ]
+      },
+      "expected": {
+        "result": 200
+      }
+    },
+    {
+      "name": "persqft [250000, 1100]",
+      "input": {
+        "fn": "persqft",
+        "args": [
+          250000,
+          1100
+        ]
+      },
+      "expected": {
+        "result": 227.27
+      }
+    },
+    {
+      "name": "persqft [0, 100]",
+      "input": {
+        "fn": "persqft",
+        "args": [
+          0,
+          100
+        ]
+      },
+      "expected": {
+        "result": 0
+      }
+    },
+    {
+      "name": "persqft [1000, 1000]",
+      "input": {
+        "fn": "persqft",
+        "args": [
+          1000,
+          1000
+        ]
+      },
+      "expected": {
+        "result": 1
+      }
+    },
+    {
+      "name": "persqft [1200, 800]",
+      "input": {
+        "fn": "persqft",
+        "args": [
+          1200,
+          800
+        ]
+      },
+      "expected": {
+        "result": 1.5
+      }
+    }
+  ]
+}

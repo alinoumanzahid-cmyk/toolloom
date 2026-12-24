@@ -851,6 +851,31 @@
       "name": "外汇复利计算器",
       "title": "外汇复利计算器 - 按期查看账户余额",
       "summary": "查看交易余额按固定收益率复利增长。"
+    },
+    "cash-back-calculator": {
+      "name": "返现计算器",
+      "title": "返现计算器 - 扣除年费后的实际收益",
+      "summary": "算出返现卡扣除年费后实际能赚多少。"
+    },
+    "loan-payoff-calculator": {
+      "name": "贷款还清计算器",
+      "title": "贷款还清计算器 - 查看何时还完",
+      "summary": "算出贷款多久还清，以及额外还款能省多少。"
+    },
+    "money-counter-calculator": {
+      "name": "点钞计算器",
+      "title": "点钞计算器 - 纸币硬币合计",
+      "summary": "按面值清点纸币和硬币，立即得出总额。"
+    },
+    "million-to-billion-converter": {
+      "name": "百万与十亿换算器",
+      "title": "百万换算十亿 - 支持拉克和克若尔",
+      "summary": "在千、拉克、百万、克若尔、十亿和万亿之间换算。"
+    },
+    "price-per-square-foot-calculator": {
+      "name": "每平方英尺价格计算器",
+      "title": "每平方米和每平方英尺价格 - 比较房产",
+      "summary": "按每平方英尺或每平方米价格比较房产。"
     }
   }
 }

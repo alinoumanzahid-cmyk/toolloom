@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Mülkleri fit kare veya metrekare fiyatına göre karşılaştırın.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "1,500 fit kare için 300,000, fit kare başına 200.00 eder.",
+    "Metrekare başına yaklaşık 2,152.78."
+  ],
+  "faq": [
+    {
+      "q": "Hangi alanı kullanmalıyım?",
+      "a": "İki mülkte de aynı ölçüyü, örneğin net iç alanı."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Fiyat alana bölünür. Bir metrekare yaklaşık 10.7639 fit karedir; metrekare fiyatı fit kare fiyatının bu sayıyla çarpımıdır."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "1,500 fit karelik 300,000’lik ev, fit kare başına 200.00, metrekare başına yaklaşık 2,152.78 eder."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Düşük değer paraya daha çok alan demektir; konum, durum, yaş ve arsa yansımaz. Benzer mülkleri ve ölçüm biçimini karşılaştırın."
+      ]
+    }
+  ]
+}

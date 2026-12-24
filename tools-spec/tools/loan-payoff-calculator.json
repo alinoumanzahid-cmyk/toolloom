@@ -1,0 +1,68 @@
+{
+  "slug": "loan-payoff-calculator",
+  "name": "Loan Payoff Calculator",
+  "category": "calculators",
+  "title": "Loan Payoff Calculator - See When Your Loan Ends",
+  "description": "Find how long a loan takes to clear and what extra payments save. Free, private and no sign-up.",
+  "summary": "Find how long a loan takes to clear and what extra payments save.",
+  "privacy": "🔒 Everything is calculated in your browser. Nothing is uploaded. Results are estimates, not financial advice.",
+  "status": "published",
+  "howTo": [
+    "Enter your numbers.",
+    "The result updates as you type.",
+    "Compare the figures below the main result."
+  ],
+  "benefits": [
+    "Find how long a loan takes to clear and what extra payments save.",
+    "Private: nothing you type leaves your browser.",
+    "Free, with no sign-up."
+  ],
+  "examples": [
+    "10,000 at 12% paying 300 a month is cleared in 41 months.",
+    "Adding 100 a month cuts that to 29 months."
+  ],
+  "faq": [
+    {
+      "q": "Are early repayment fees included?",
+      "a": "No. Check your loan agreement, because a penalty can reduce the saving."
+    },
+    {
+      "q": "Is my data saved?",
+      "a": "No. It stays on the page and is gone when you close it."
+    },
+    {
+      "q": "Is this financial advice?",
+      "a": "No. It is a calculator. Check important decisions with a qualified adviser."
+    }
+  ],
+  "related": [
+    "amortization-calculator",
+    "payment-calculator",
+    "debt-consolidation-calculator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "sections": [
+    {
+      "heading": "How it is calculated",
+      "paragraphs": [
+        "Each month, interest is the balance times the yearly rate divided by 12. The rest of your payment reduces the balance. This repeats until nothing is left, so the last payment can be smaller."
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "paragraphs": [
+        "A 10,000 balance at 12% with 300 a month takes 41 months and costs 2,224.96 in interest. With 100 extra each month it takes 29 months and costs 1,564.88, saving about 660."
+      ]
+    },
+    {
+      "heading": "What the result means",
+      "paragraphs": [
+        "Months saved and interest saved compare your plan with the regular payment alone. If the payment does not cover one month of interest, the balance can never be cleared."
+      ]
+    }
+  ]
+}

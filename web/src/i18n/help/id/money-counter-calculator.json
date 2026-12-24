@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Hitung uang kertas dan koin per nilai dan lihat totalnya.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "Tiga lembar 100, lima lembar 20 dan delapan koin 0.25 bernilai 402.00.",
+    "Tiga koin 0.10 tepat 0.30."
+  ],
+  "faq": [
+    {
+      "q": "Mata uang apa saja?",
+      "a": "Dolar AS, euro, pound, rupee Pakistan dan India, dolar Kanada dan Australia, dirham, riyal dan yen."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah gratis?",
+      "a": "Ya. Gratis dan tanpa daftar."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Tiap nilai dikali jumlah yang dihitung lalu dijumlahkan. Penjumlahan memakai satuan terkecil sehingga koin tidak menimbulkan salah pembulatan."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Tiga lembar 100 adalah 300, lima lembar 20 adalah 100 dan delapan koin 0.25 adalah 2. Totalnya 402.00, 8 lembar dan 8 koin."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Cocokkan dengan laci kas, setoran atau tabungan. Daftar berisi pecahan umum; terbitan lama atau peringatan bisa tidak ada."
+      ]
+    }
+  ]
+}

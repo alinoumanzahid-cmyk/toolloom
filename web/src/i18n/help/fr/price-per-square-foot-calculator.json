@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Comparez des biens au prix du pied carré ou du mètre carré.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "300,000 pour 1,500 pieds carrés font 200.00 le pied carré.",
+    "Soit environ 2,152.78 le mètre carré."
+  ],
+  "faq": [
+    {
+      "q": "Quelle surface utiliser ?",
+      "a": "La même mesure pour les deux biens, par exemple la surface habitable."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "Le prix est divisé par la surface. Un mètre carré vaut environ 10.7639 pieds carrés ; le prix au mètre est donc le prix au pied multiplié par ce nombre."
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "Un logement de 300,000 de 1,500 pieds carrés coûte 200.00 le pied carré, soit environ 2,152.78 le mètre carré."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Un chiffre plus bas donne plus d’espace pour le prix, sans refléter l’emplacement, l’état, l’âge ou le terrain. Comparez des biens similaires et leur mode de mesure."
+      ]
+    }
+  ]
+}

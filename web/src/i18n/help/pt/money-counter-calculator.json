@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Conte notas e moedas por valor e veja o total na hora.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "Três notas de 100, cinco de 20 e oito moedas de 0.25 dão 402.00.",
+    "Três moedas de 0.10 dão exatamente 0.30."
+  ],
+  "faq": [
+    {
+      "q": "Quais moedas há?",
+      "a": "Dólar americano, euro, libra, rupia paquistanesa e indiana, dólar canadense e australiano, dirham, rial e iene."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "É grátis?",
+      "a": "Sim. É grátis e não precisa de cadastro."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "Cada valor é multiplicado pela quantidade contada e os resultados são somados. A soma é feita na menor unidade, assim as moedas não geram erros de arredondamento."
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "Três notas de 100 são 300, cinco de 20 são 100 e oito moedas de 0.25 são 2. O total é 402.00, com 8 notas e 8 moedas."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "Use o total para conferir um caixa, um depósito ou a poupança em casa. A lista mostra valores comuns; emissões antigas ou comemorativas podem faltar."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Convierte entre miles, lakh, millones, crore, miles de millones y billones.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "2.5 millones son 0.0025 miles de millones.",
+    "150 lakh son 15 millones."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué es un billón aquí?",
+      "a": "En español un billón es un millón de millones; «billion» inglés son mil millones."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es gratis?",
+      "a": "Sí. Es gratis y no requiere registro."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "El número se pasa primero a unidades multiplicando por el tamaño de la unidad de origen y luego se divide entre el de destino. Un lakh es 100,000 y un crore 10,000,000."
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "Para escribir mil millones en millones, se divide 1,000,000,000 entre 1,000,000: salen 1,000 millones. Igualmente, 1 crore son 10 millones y 1 millón son 10 lakh."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "La tabla muestra la misma cantidad en todas las unidades, útil para comparar informes con sistemas distintos. La precisión es de unas 15 cifras."
+      ]
+    }
+  ]
+}

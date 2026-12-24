@@ -851,6 +851,31 @@
       "name": "Forex Bileşik Getiri Hesaplayıcı",
       "title": "Forex Bileşik Getiri Hesaplayıcı - Dönemlik bakiye",
       "summary": "Sabit dönem getirisiyle işlem bakiyesinin büyümesini görün."
+    },
+    "cash-back-calculator": {
+      "name": "Para İadesi Hesaplayıcı",
+      "title": "Para İadesi Hesaplayıcı - Ücret sonrası kazanç",
+      "summary": "Para iadeli kartın yıllık ücretten sonra gerçekte ne kazandırdığını bulun."
+    },
+    "loan-payoff-calculator": {
+      "name": "Kredi Kapatma Hesaplayıcı",
+      "title": "Kredi Kapatma Hesaplayıcı - Borç ne zaman biter",
+      "summary": "Kredinin ne kadar sürede biteceğini ve ek ödemelerin kazancını bulun."
+    },
+    "money-counter-calculator": {
+      "name": "Para Sayacı",
+      "title": "Para Sayacı - Banknot ve madeni para topla",
+      "summary": "Banknot ve madeni paraları değerine göre sayın, toplamı hemen görün."
+    },
+    "million-to-billion-converter": {
+      "name": "Milyon Milyar Dönüştürücü",
+      "title": "Milyon Milyar Dönüştürücü - Lakh ve Crore",
+      "summary": "Bin, lakh, milyon, crore, milyar ve trilyon arasında dönüştürün."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "Fit Kare Fiyatı Hesaplayıcı",
+      "title": "Metrekare ve Fit Kare Fiyatı - Ev Karşılaştır",
+      "summary": "Mülkleri fit kare veya metrekare fiyatına göre karşılaştırın."
     }
   }
 }

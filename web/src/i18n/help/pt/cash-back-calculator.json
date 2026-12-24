@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Veja quanto um cartão com cashback rende de verdade após a anuidade.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "500 por mês a 3% e 1,000 a 1% dão 300 por ano, ou 205 após anuidade de 95.",
+    "Um bônus de 200 leva o primeiro ano a 405."
+  ],
+  "faq": [
+    {
+      "q": "Inclui juros?",
+      "a": "Não. Juros de saldo não pago podem custar mais que o cashback."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "Cada categoria rende o gasto mensal vezes a taxa. Os valores são somados, multiplicados por 12 e a anuidade é descontada. O bônus conta só no primeiro ano."
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "Gastar 500 por mês a 3% rende 15 e 1,000 a 1% rende 10: 25 por mês ou 300 por ano. Após anuidade de 95 sobram 205, taxa efetiva de cerca de 1.14% sobre 18,000 gastos."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "A taxa efetiva permite comparar cartões com anuidades diferentes. Gastando menos que o ponto de equilíbrio, a anuidade custa mais que o prêmio. Tetos e compras excluídas não entram."
+      ]
+    }
+  ]
+}

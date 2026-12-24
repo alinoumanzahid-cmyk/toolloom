@@ -851,6 +851,31 @@
       "name": "Calculateur de capitalisation forex",
       "title": "Capitalisation forex - Solde période par période",
       "summary": "Voyez un solde de trading croître à un rendement fixe."
+    },
+    "cash-back-calculator": {
+      "name": "Calculateur de cashback",
+      "title": "Calculateur de cashback - Gain après cotisation",
+      "summary": "Voyez ce qu’une carte à remise rapporte vraiment après sa cotisation."
+    },
+    "loan-payoff-calculator": {
+      "name": "Calculateur de remboursement de prêt",
+      "title": "Remboursement de prêt - Quand sera-t-il soldé ?",
+      "summary": "Trouvez la durée pour solder un prêt et le gain des versements en plus."
+    },
+    "money-counter-calculator": {
+      "name": "Compteur d’argent",
+      "title": "Compteur d’argent - Additionner billets et pièces",
+      "summary": "Comptez billets et pièces par valeur et obtenez le total."
+    },
+    "million-to-billion-converter": {
+      "name": "Convertisseur millions en milliards",
+      "title": "Convertisseur millions en milliards, lakh, crore",
+      "summary": "Convertissez milliers, lakh, millions, crore, milliards et billions."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "Calculateur de prix au pied carré",
+      "title": "Prix au mètre et au pied carré - Comparer",
+      "summary": "Comparez des biens au prix du pied carré ou du mètre carré."
     }
   }
 }

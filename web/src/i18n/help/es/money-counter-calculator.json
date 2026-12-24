@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Introduce tus cifras.",
+    "El resultado se actualiza al escribir.",
+    "Compara las cifras bajo el resultado principal."
+  ],
+  "benefits": [
+    "Cuenta billetes y monedas por valor y obtén el total al momento.",
+    "Privado: nada de lo que escribes sale del navegador.",
+    "Gratis y sin registro."
+  ],
+  "examples": [
+    "Tres billetes de 100, cinco de 20 y ocho monedas de 0.25 suman 402.00.",
+    "Tres monedas de 0.10 suman exactamente 0.30."
+  ],
+  "faq": [
+    {
+      "q": "¿Qué monedas incluye?",
+      "a": "Dólar de EE. UU., euro, libra, rupia pakistaní e india, dólar canadiense y australiano, dírham, riyal y yen."
+    },
+    {
+      "q": "¿Se guardan mis datos?",
+      "a": "No. Quedan en la página y desaparecen al cerrarla."
+    },
+    {
+      "q": "¿Es gratis?",
+      "a": "Sí. Es gratis y no requiere registro."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo se calcula",
+      "paragraphs": [
+        "Cada valor se multiplica por la cantidad contada y se suman los resultados. La suma se hace en la unidad más pequeña, así las monedas no causan errores de redondeo."
+      ]
+    },
+    {
+      "heading": "Ejemplo resuelto",
+      "paragraphs": [
+        "Tres billetes de 100 son 300, cinco de 20 son 100 y ocho monedas de 0.25 son 2. El total es 402.00, con 8 billetes y 8 monedas."
+      ]
+    },
+    {
+      "heading": "Qué significa el resultado",
+      "paragraphs": [
+        "Usa el total para comprobar una caja, un ingreso o los ahorros en casa. La lista muestra valores habituales; pueden faltar emisiones antiguas o conmemorativas."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Masukkan angka Anda.",
+    "Hasil berubah saat Anda mengetik.",
+    "Bandingkan angka di bawah hasil utama."
+  ],
+  "benefits": [
+    "Bandingkan properti berdasarkan harga per kaki atau meter persegi.",
+    "Privat: yang Anda ketik tidak keluar dari browser.",
+    "Gratis tanpa daftar."
+  ],
+  "examples": [
+    "300,000 untuk 1,500 kaki persegi adalah 200.00 per kaki persegi.",
+    "Sekitar 2,152.78 per meter persegi."
+  ],
+  "faq": [
+    {
+      "q": "Luas mana yang dipakai?",
+      "a": "Ukuran yang sama untuk keduanya, misalnya luas bagian dalam."
+    },
+    {
+      "q": "Apakah data disimpan?",
+      "a": "Tidak. Data hilang saat halaman ditutup."
+    },
+    {
+      "q": "Apakah ini nasihat keuangan?",
+      "a": "Tidak. Ini kalkulator. Konsultasikan keputusan penting dengan ahli."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cara menghitung",
+      "paragraphs": [
+        "Harga dibagi luas. Satu meter persegi sekitar 10.7639 kaki persegi, jadi harga per meter adalah harga per kaki dikali angka itu."
+      ]
+    },
+    {
+      "heading": "Contoh perhitungan",
+      "paragraphs": [
+        "Rumah 300,000 seluas 1,500 kaki persegi berharga 200.00 per kaki persegi, sekitar 2,152.78 per meter persegi."
+      ]
+    },
+    {
+      "heading": "Arti hasilnya",
+      "paragraphs": [
+        "Angka lebih rendah berarti ruang lebih banyak, tetapi lokasi, kondisi, usia dan tanah tidak tercermin. Bandingkan properti serupa dan cara mengukurnya."
+      ]
+    }
+  ]
+}

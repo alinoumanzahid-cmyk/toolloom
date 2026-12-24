@@ -851,6 +851,31 @@
       "name": "Forex Compounding Calculator",
       "title": "Forex Compounding Calculator - Balance Over Periods",
       "summary": "Project the effect of compounding on a trading balance with adjustable returns and recurring deposits."
+    },
+    "cash-back-calculator": {
+      "name": "Cash Back Calculator",
+      "title": "Cash Back Calculator - Rewards After the Annual Fee",
+      "summary": "Work out what a cash back card really earns you after its annual fee."
+    },
+    "loan-payoff-calculator": {
+      "name": "Loan Payoff Calculator",
+      "title": "Loan Payoff Calculator - See When Your Loan Ends",
+      "summary": "Find how long a loan takes to clear and what extra payments save."
+    },
+    "money-counter-calculator": {
+      "name": "Money Counter",
+      "title": "Money Counter - Add Up Notes and Coins Quickly",
+      "summary": "Count notes and coins by value and get the total at once."
+    },
+    "million-to-billion-converter": {
+      "name": "Million to Billion Converter",
+      "title": "Million to Billion Converter - Lakh and Crore Too",
+      "summary": "Convert between thousand, lakh, million, crore, billion and trillion."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "Price per Square Foot Calculator",
+      "title": "Price per Square Foot Calculator - Compare Homes",
+      "summary": "Compare properties by price per square foot or square metre."
     }
   }
 }

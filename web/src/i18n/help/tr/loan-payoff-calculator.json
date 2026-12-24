@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Kredinin ne kadar sürede biteceğini ve ek ödemelerin kazancını bulun.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "10,000 (%12) ayda 300 ödemeyle 41 ayda biter.",
+    "Ayda 100 fazla ödeyince 29 aya iner."
+  ],
+  "faq": [
+    {
+      "q": "Erken kapama ücreti dahil mi?",
+      "a": "Hayır. Sözleşmenizi kontrol edin; ceza tasarrufu azaltabilir."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Bu yatırım tavsiyesi mi?",
+      "a": "Hayır. Bu bir hesap makinesidir. Önemli kararları uzmana danışın."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Her ay faiz, bakiyenin yıllık oranın 12’de biriyle çarpımıdır. Ödemenin kalanı bakiyeyi düşürür. Sıfıra kadar tekrarlanır; son ödeme daha küçük olabilir."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "%12 faizli 10,000 borç ayda 300 ile 41 ay sürer ve 2,224.96 faiz öder. Ayda 100 ek ödemeyle 29 ay ve 1,564.88; yaklaşık 660 tasarruf."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Kazanılan ay ve faiz, planınızı yalnız normal ödemeyle karşılaştırır. Ödeme bir aylık faizi karşılamazsa borç hiç bitmez."
+      ]
+    }
+  ]
+}

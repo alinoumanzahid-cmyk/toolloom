@@ -1,0 +1,75 @@
+{
+  "tool": "million-to-billion-converter",
+  "cases": [
+    {
+      "name": "scale [1, 'billion', 'million']",
+      "input": {
+        "fn": "scale",
+        "args": [
+          1,
+          "billion",
+          "million"
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    },
+    {
+      "name": "scale [2.5, 'million', 'billion']",
+      "input": {
+        "fn": "scale",
+        "args": [
+          2.5,
+          "million",
+          "billion"
+        ]
+      },
+      "expected": {
+        "result": 0.0025
+      }
+    },
+    {
+      "name": "scale [150, 'lakh', 'million']",
+      "input": {
+        "fn": "scale",
+        "args": [
+          150,
+          "lakh",
+          "million"
+        ]
+      },
+      "expected": {
+        "result": 15
+      }
+    },
+    {
+      "name": "scale [1, 'crore', 'million']",
+      "input": {
+        "fn": "scale",
+        "args": [
+          1,
+          "crore",
+          "million"
+        ]
+      },
+      "expected": {
+        "result": 10
+      }
+    },
+    {
+      "name": "scale [1, 'trillion', 'billion']",
+      "input": {
+        "fn": "scale",
+        "args": [
+          1,
+          "trillion",
+          "billion"
+        ]
+      },
+      "expected": {
+        "result": 1000
+      }
+    }
+  ]
+}

@@ -851,6 +851,31 @@
       "name": "외환 복리 계산기",
       "title": "외환 복리 계산기 - 기간별 잔액",
       "summary": "일정 수익률로 거래 잔액이 늘어나는 것을 확인하세요."
+    },
+    "cash-back-calculator": {
+      "name": "캐시백 계산기",
+      "title": "캐시백 계산기 - 연회비를 뺀 실제 혜택",
+      "summary": "연회비를 뺀 캐시백 카드의 실제 혜택을 계산하세요."
+    },
+    "loan-payoff-calculator": {
+      "name": "대출 상환 계산기",
+      "title": "대출 상환 계산기 - 언제 다 갚을까",
+      "summary": "대출을 다 갚는 기간과 추가 상환의 절약액을 확인하세요."
+    },
+    "money-counter-calculator": {
+      "name": "돈 세기 계산기",
+      "title": "돈 계산기 - 지폐와 동전 합계 내기",
+      "summary": "지폐와 동전을 금액별로 세어 합계를 바로 확인하세요."
+    },
+    "million-to-billion-converter": {
+      "name": "백만·십억 변환기",
+      "title": "백만 십억 변환기 - 라크와 크로르까지",
+      "summary": "천, 라크, 백만, 크로르, 십억, 조를 서로 변환하세요."
+    },
+    "price-per-square-foot-calculator": {
+      "name": "제곱피트당 가격 계산기",
+      "title": "제곱피트·제곱미터당 가격 - 주택 비교",
+      "summary": "제곱피트당 또는 제곱미터당 가격으로 부동산을 비교하세요."
     }
   }
 }

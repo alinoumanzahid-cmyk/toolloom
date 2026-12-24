@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Descubra em quanto tempo quita um empréstimo e o que os extras poupam.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "10,000 a 12% pagando 300 por mês são quitados em 41 meses.",
+    "Com 100 a mais por mês caem para 29 meses."
+  ],
+  "faq": [
+    {
+      "q": "Inclui multa de quitação?",
+      "a": "Não. Confira o contrato, pois uma multa pode reduzir a economia."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "A cada mês, os juros são o saldo vezes a taxa anual dividida por 12. O restante do pagamento reduz o saldo. Repete-se até zerar, por isso a última parcela pode ser menor."
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "Um saldo de 10,000 a 12% com 300 por mês leva 41 meses e custa 2,224.96 em juros. Com 100 extras leva 29 meses e custa 1,564.88, economia de cerca de 660."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "Meses e juros economizados comparam seu plano com o pagamento normal. Se o pagamento não cobre os juros de um mês, a dívida nunca acaba."
+      ]
+    }
+  ]
+}

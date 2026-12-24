@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Vergleiche Immobilien nach Preis pro Quadratfuß oder Quadratmeter.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "300,000 für 1,500 Quadratfuß sind 200.00 pro Quadratfuß.",
+    "Das sind etwa 2,152.78 pro Quadratmeter."
+  ],
+  "faq": [
+    {
+      "q": "Welche Fläche nehme ich?",
+      "a": "Bei beiden dasselbe Maß, etwa die Wohnfläche."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Der Preis wird durch die Fläche geteilt. Ein Quadratmeter sind etwa 10.7639 Quadratfuß, der Quadratmeterpreis ist also der Quadratfußpreis mal diese Zahl."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "Ein Haus für 300,000 mit 1,500 Quadratfuß kostet 200.00 pro Quadratfuß, etwa 2,152.78 pro Quadratmeter."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Ein niedriger Wert bedeutet mehr Fläche fürs Geld, ohne Lage, Zustand, Alter und Grundstück. Vergleiche ähnliche Objekte und ihre Messweise."
+      ]
+    }
+  ]
+}

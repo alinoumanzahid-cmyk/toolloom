@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Informe os seus números.",
+    "O resultado muda enquanto você digita.",
+    "Compare os números abaixo do resultado principal."
+  ],
+  "benefits": [
+    "Compare imóveis pelo preço por pé quadrado ou metro quadrado.",
+    "Privado: nada do que você digita sai do navegador.",
+    "Grátis e sem cadastro."
+  ],
+  "examples": [
+    "300,000 por 1,500 pés quadrados são 200.00 por pé quadrado.",
+    "Cerca de 2,152.78 por metro quadrado."
+  ],
+  "faq": [
+    {
+      "q": "Qual área usar?",
+      "a": "A mesma medida nos dois imóveis, como a área útil interna."
+    },
+    {
+      "q": "Meus dados são salvos?",
+      "a": "Não. Ficam na página e somem ao fechar."
+    },
+    {
+      "q": "Isso é aconselhamento financeiro?",
+      "a": "Não. É uma calculadora. Confirme decisões importantes com um profissional."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como é calculado",
+      "paragraphs": [
+        "O preço é dividido pela área. Um metro quadrado tem cerca de 10.7639 pés quadrados, então o preço por metro é o preço por pé multiplicado por esse número."
+      ]
+    },
+    {
+      "heading": "Exemplo resolvido",
+      "paragraphs": [
+        "Uma casa de 300,000 com 1,500 pés quadrados custa 200.00 por pé quadrado, cerca de 2,152.78 por metro quadrado."
+      ]
+    },
+    {
+      "heading": "O que o resultado significa",
+      "paragraphs": [
+        "Um valor menor dá mais espaço pelo dinheiro, mas não considera localização, conservação, idade e terreno. Compare imóveis parecidos e como foram medidos."
+      ]
+    }
+  ]
+}

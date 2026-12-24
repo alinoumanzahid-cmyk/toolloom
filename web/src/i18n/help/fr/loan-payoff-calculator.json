@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Saisissez vos chiffres.",
+    "Le résultat se met à jour à la saisie.",
+    "Comparez les chiffres sous le résultat principal."
+  ],
+  "benefits": [
+    "Trouvez la durée pour solder un prêt et le gain des versements en plus.",
+    "Privé : rien de ce que vous saisissez ne quitte le navigateur.",
+    "Gratuit et sans inscription."
+  ],
+  "examples": [
+    "10,000 à 12 % avec 300 par mois sont remboursés en 41 mois.",
+    "Avec 100 de plus par mois, 29 mois."
+  ],
+  "faq": [
+    {
+      "q": "Les pénalités sont-elles incluses ?",
+      "a": "Non. Vérifiez votre contrat : une pénalité peut réduire le gain."
+    },
+    {
+      "q": "Mes données sont-elles gardées ?",
+      "a": "Non. Elles restent sur la page et disparaissent à la fermeture."
+    },
+    {
+      "q": "Est-ce un conseil financier ?",
+      "a": "Non. C’est une calculatrice. Validez les décisions importantes avec un conseiller."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mode de calcul",
+      "paragraphs": [
+        "Chaque mois, les intérêts valent le solde fois le taux annuel divisé par 12. Le reste de la mensualité réduit le solde. On répète jusqu’à zéro, la dernière échéance peut donc être plus faible."
+      ]
+    },
+    {
+      "heading": "Exemple détaillé",
+      "paragraphs": [
+        "Un solde de 10,000 à 12 % avec 300 par mois prend 41 mois et coûte 2,224.96 d’intérêts. Avec 100 de plus, 29 mois et 1,564.88, soit environ 660 d’économie."
+      ]
+    },
+    {
+      "heading": "Ce que signifie le résultat",
+      "paragraphs": [
+        "Les mois et intérêts gagnés comparent votre plan à la mensualité seule. Si elle ne couvre pas les intérêts d’un mois, la dette n’est jamais soldée."
+      ]
+    }
+  ]
+}

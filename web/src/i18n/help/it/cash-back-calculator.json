@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Inserisci i tuoi numeri.",
+    "Il risultato si aggiorna mentre scrivi.",
+    "Confronta le cifre sotto il risultato principale."
+  ],
+  "benefits": [
+    "Scopri quanto rende davvero una carta con cashback dopo la quota annuale.",
+    "Privato: ciò che scrivi non lascia il browser.",
+    "Gratis e senza registrazione."
+  ],
+  "examples": [
+    "500 al mese al 3% e 1,000 all’1% rendono 300 l’anno, 205 dopo una quota di 95.",
+    "Un bonus di 200 porta il primo anno a 405."
+  ],
+  "faq": [
+    {
+      "q": "Include gli interessi?",
+      "a": "No. Gli interessi su un saldo non pagato possono superare il cashback."
+    },
+    {
+      "q": "I dati vengono salvati?",
+      "a": "No. Restano nella pagina e spariscono chiudendola."
+    },
+    {
+      "q": "È consulenza finanziaria?",
+      "a": "No. È una calcolatrice. Verifica le decisioni importanti con un esperto."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Come si calcola",
+      "paragraphs": [
+        "Ogni categoria rende la spesa mensile per la percentuale. Si sommano gli importi, si moltiplica per 12 e si toglie la quota. Il bonus vale solo il primo anno."
+      ]
+    },
+    {
+      "heading": "Esempio svolto",
+      "paragraphs": [
+        "500 al mese al 3% danno 15 e 1,000 all’1% danno 10: 25 al mese o 300 l’anno. Dopo una quota di 95 restano 205, circa l’1.14% effettivo su 18,000 spesi."
+      ]
+    },
+    {
+      "heading": "Cosa significa il risultato",
+      "paragraphs": [
+        "La percentuale effettiva permette di confrontare carte con quote diverse. Sotto la soglia di pareggio la quota costa più dei premi. Massimali ed esclusioni non sono considerati."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "tool": "cash-back-calculator",
+  "cases": [
+    {
+      "name": "cashback [500, 3, 1000, 1, 95]",
+      "input": {
+        "fn": "cashback",
+        "args": [
+          500,
+          3,
+          1000,
+          1,
+          95
+        ]
+      },
+      "expected": {
+        "result": 205
+      }
+    },
+    {
+      "name": "cashback [1000, 2, 0, 0, 0]",
+      "input": {
+        "fn": "cashback",
+        "args": [
+          1000,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": {
+        "result": 240
+      }
+    },
+    {
+      "name": "cashback [0, 0, 0, 0, 50]",
+      "input": {
+        "fn": "cashback",
+        "args": [
+          0,
+          0,
+          0,
+          0,
+          50
+        ]
+      },
+      "expected": {
+        "result": -50
+      }
+    },
+    {
+      "name": "cashback [100, 1, 100, 5, 0]",
+      "input": {
+        "fn": "cashback",
+        "args": [
+          100,
+          1,
+          100,
+          5,
+          0
+        ]
+      },
+      "expected": {
+        "result": 72
+      }
+    },
+    {
+      "name": "cashback [2000, 1.5, 500, 4, 100]",
+      "input": {
+        "fn": "cashback",
+        "args": [
+          2000,
+          1.5,
+          500,
+          4,
+          100
+        ]
+      },
+      "expected": {
+        "result": 500
+      }
+    }
+  ]
+}

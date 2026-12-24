@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Finde heraus, wie lange die Tilgung dauert und was Sonderzahlungen sparen.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "10,000 zu 12 % sind mit 300 im Monat in 41 Monaten abbezahlt.",
+    "Mit 100 mehr im Monat sind es 29 Monate."
+  ],
+  "faq": [
+    {
+      "q": "Sind Vorfälligkeitsgebühren enthalten?",
+      "a": "Nein. Prüfe den Vertrag, eine Gebühr kann die Ersparnis mindern."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Jeden Monat sind die Zinsen Restschuld mal Jahreszins durch 12. Der Rest der Rate senkt die Schuld. Das wiederholt sich bis null, daher kann die letzte Rate kleiner sein."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "10,000 zu 12 % mit 300 im Monat dauern 41 Monate und kosten 2,224.96 Zinsen. Mit 100 extra sind es 29 Monate und 1,564.88, also rund 660 gespart."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Gesparte Monate und Zinsen vergleichen deinen Plan mit der normalen Rate. Deckt die Rate die Monatszinsen nicht, wird die Schuld nie getilgt."
+      ]
+    }
+  ]
+}

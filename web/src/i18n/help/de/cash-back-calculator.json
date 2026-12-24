@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Gib deine Zahlen ein.",
+    "Das Ergebnis aktualisiert sich beim Tippen.",
+    "Vergleichen Sie die Werte unter dem Hauptergebnis."
+  ],
+  "benefits": [
+    "Berechne, was eine Cashback-Karte nach der Jahresgebühr wirklich bringt.",
+    "Privat: Ihre Eingaben verlassen den Browser nicht.",
+    "Kostenlos und ohne Anmeldung."
+  ],
+  "examples": [
+    "500 im Monat zu 3 % und 1,000 zu 1 % bringen 300 im Jahr, nach 95 Gebühr 205.",
+    "Ein Bonus von 200 hebt das erste Jahr auf 405."
+  ],
+  "faq": [
+    {
+      "q": "Sind Zinsen enthalten?",
+      "a": "Nein. Zinsen auf offene Beträge können mehr kosten als das Cashback."
+    },
+    {
+      "q": "Werden meine Daten gespeichert?",
+      "a": "Nein. Sie bleiben auf der Seite und verschwinden beim Schließen."
+    },
+    {
+      "q": "Ist das eine Finanzberatung?",
+      "a": "Nein. Es ist ein Rechner. Lassen Sie wichtige Entscheidungen prüfen."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "So wird gerechnet",
+      "paragraphs": [
+        "Jede Kategorie bringt ihre Monatsausgaben mal Cashback-Satz. Die Beträge werden addiert, mit 12 multipliziert und um die Jahresgebühr vermindert. Der Bonus zählt nur im ersten Jahr."
+      ]
+    },
+    {
+      "heading": "Rechenbeispiel",
+      "paragraphs": [
+        "500 im Monat zu 3 % ergeben 15, 1,000 zu 1 % ergeben 10, also 25 im Monat oder 300 im Jahr. Nach 95 Gebühr bleiben 205, effektiv etwa 1.14 % auf 18,000 Ausgaben."
+      ]
+    },
+    {
+      "heading": "Was das Ergebnis bedeutet",
+      "paragraphs": [
+        "Der effektive Satz macht Karten mit verschiedenen Gebühren vergleichbar. Liegen die Ausgaben unter der Schwelle, kostet die Gebühr mehr als der Ertrag. Obergrenzen und Ausschlüsse fehlen."
+      ]
+    }
+  ]
+}

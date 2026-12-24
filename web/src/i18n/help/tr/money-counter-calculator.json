@@ -1,0 +1,50 @@
+{
+  "howTo": [
+    "Sayılarınızı girin.",
+    "Sonuç siz yazdıkça güncellenir.",
+    "Ana sonucun altındaki rakamları karşılaştırın."
+  ],
+  "benefits": [
+    "Banknot ve madeni paraları değerine göre sayın, toplamı hemen görün.",
+    "Gizli: yazdıklarınız tarayıcınızdan çıkmaz.",
+    "Ücretsiz, üyelik gerekmez."
+  ],
+  "examples": [
+    "Üç 100’lük, beş 20’lik ve sekiz 0.25 madeni para 402.00 eder.",
+    "Üç 0.10 madeni para tam 0.30 eder."
+  ],
+  "faq": [
+    {
+      "q": "Hangi para birimleri var?",
+      "a": "ABD doları, euro, sterlin, Pakistan ve Hint rupisi, Kanada ve Avustralya doları, dirhem, riyal ve yen."
+    },
+    {
+      "q": "Verilerim kaydediliyor mu?",
+      "a": "Hayır. Sayfada kalır, kapatınca silinir."
+    },
+    {
+      "q": "Ücretsiz mi?",
+      "a": "Evet. Ücretsizdir ve kayıt gerekmez."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nasıl hesaplanır",
+      "paragraphs": [
+        "Her değer sayılan adetle çarpılır ve sonuçlar toplanır. Toplama en küçük birimde yapılır, böylece madeni paralarda yuvarlama hatası olmaz."
+      ]
+    },
+    {
+      "heading": "Örnek hesap",
+      "paragraphs": [
+        "Üç 100’lük 300, beş 20’lik 100, sekiz 0.25 madeni para 2 eder. Toplam 402.00; 8 banknot ve 8 madeni para."
+      ]
+    },
+    {
+      "heading": "Sonuç ne anlama gelir",
+      "paragraphs": [
+        "Kasayı, yatırılacak parayı veya birikiminizi kontrol edin. Listede yaygın değerler vardır; eski veya hatıra basımlar eksik olabilir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "tool": "loan-payoff-calculator",
+  "cases": [
+    {
+      "name": "payoff [10000, 12, 300]",
+      "input": {
+        "fn": "payoff",
+        "args": [
+          10000,
+          12,
+          300
+        ]
+      },
+      "expected": {
+        "result": 41
+      }
+    },
+    {
+      "name": "payoff [10000, 12, 400]",
+      "input": {
+        "fn": "payoff",
+        "args": [
+          10000,
+          12,
+          400
+        ]
+      },
+      "expected": {
+        "result": 29
+      }
+    },
+    {
+      "name": "payoff [1200, 0, 100]",
+      "input": {
+        "fn": "payoff",
+        "args": [
+          1200,
+          0,
+          100
+        ]
+      },
+      "expected": {
+        "result": 12
+      }
+    },
+    {
+      "name": "payoff [1000, 0, 300]",
+      "input": {
+        "fn": "payoff",
+        "args": [
+          1000,
+          0,
+          300
+        ]
+      },
+      "expected": {
+        "result": 4
+      }
+    },
+    {
+      "name": "payoff [500, 0, 500]",
+      "input": {
+        "fn": "payoff",
+        "args": [
+          500,
+          0,
+          500
+        ]
+      },
+      "expected": {
+        "result": 1
+      }
+    }
+  ]
+}
