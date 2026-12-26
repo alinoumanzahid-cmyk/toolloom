@@ -11,7 +11,16 @@
     "address.email": "邮箱",
     "address.generate": "生成",
     "address.note": "仅供测试。这些地址是虚构的，无法收件。",
-    "address.empty": "请点击“生成”。",
-    "address.copyAll": "全部复制"
+    "address.copyAll": "全部复制",
+    "address.region": "州或地区",
+    "address.anyRegion": "不限",
+    "address.noSalesTax": "无州销售税（AK、DE、MT、NH、OR）",
+    "address.firstName": "名",
+    "address.lastName": "姓",
+    "address.street": "街道",
+    "address.postcode": "邮政编码",
+    "address.copyField": "复制{field}",
+    "address.copyAddress": "复制地址",
+    "address.noPhone": "没有电话号码：我们尚未确认该国为虚构用途保留的号段。"
   }
 }

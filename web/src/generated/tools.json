@@ -7966,19 +7966,19 @@
     "name": "Random Address Generator",
     "category": "generators",
     "title": "Random Address Generator - Test Data for US, UK and More",
-    "description": "Make up test addresses for forms in the US, UK, Canada, Australia, Germany, France and Spain. Copy them or download CSV or JSON. Free.",
+    "description": "Make up test addresses for forms in the US, UK, Canada, Australia, Germany, France and Spain. Copy them or download CSV, JSON or TXT. Free.",
     "summary": "Make up test addresses for forms and demos in seven countries, then copy them or download a CSV or JSON file.",
     "privacy": "🔒 Everything is made in your browser. Nothing is sent anywhere.",
     "status": "published",
     "howTo": [
-      "Choose a country, and a city if you need a particular one.",
+      "Choose a country, then a state or region and a city if you need them.",
       "Choose how many addresses you want and which extra details to include.",
-      "Press Generate.",
-      "Copy one address or all of them, or download a CSV or JSON file."
+      "Press Generate for new ones. One address is ready when the page opens.",
+      "Press a field to copy it, copy a whole address, or download a CSV, JSON or TXT file."
     ],
     "benefits": [
-      "Seven countries, each written the way that country writes addresses.",
-      "Up to 50 addresses at a time, with CSV and JSON download.",
+      "Seven countries, with a choice of state or region and city, each written the local way.",
+      "Up to 50 addresses at a time, with CSV, JSON and TXT download.",
       "Phone numbers come only from ranges set aside for fiction, and emails use example.com.",
       "Made on your device, with no sign-up."
     ],

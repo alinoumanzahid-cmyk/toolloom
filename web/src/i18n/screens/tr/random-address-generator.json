@@ -11,7 +11,16 @@
     "address.email": "E-posta",
     "address.generate": "Üret",
     "address.note": "Yalnızca test içindir. Bu adresler uydurmadır ve posta alamaz.",
-    "address.empty": "Üret düğmesine basın.",
-    "address.copyAll": "Tümünü kopyala"
+    "address.copyAll": "Tümünü kopyala",
+    "address.region": "Eyalet veya bölge",
+    "address.anyRegion": "Herhangi biri",
+    "address.noSalesTax": "Eyalet satış vergisi olmayanlar (AK, DE, MT, NH, OR)",
+    "address.firstName": "Ad",
+    "address.lastName": "Soyad",
+    "address.street": "Sokak",
+    "address.postcode": "Posta kodu",
+    "address.copyField": "{field} kopyala",
+    "address.copyAddress": "Adresi kopyala",
+    "address.noPhone": "Telefon yok: bu ülke için kurguya ayrılmış bir numara aralığını doğrulayamadık."
   }
 }

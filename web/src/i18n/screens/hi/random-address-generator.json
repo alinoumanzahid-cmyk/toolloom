@@ -11,7 +11,16 @@
     "address.email": "ईमेल",
     "address.generate": "बनाएँ",
     "address.note": "केवल टेस्टिंग के लिए। ये पते काल्पनिक हैं और इन पर डाक नहीं आ सकती।",
-    "address.empty": "बनाएँ दबाएँ।",
-    "address.copyAll": "सब कॉपी करें"
+    "address.copyAll": "सब कॉपी करें",
+    "address.region": "राज्य या क्षेत्र",
+    "address.anyRegion": "कोई भी",
+    "address.noSalesTax": "बिना राज्य बिक्री कर (AK, DE, MT, NH, OR)",
+    "address.firstName": "पहला नाम",
+    "address.lastName": "अंतिम नाम",
+    "address.street": "सड़क",
+    "address.postcode": "पोस्टकोड",
+    "address.copyField": "{field} कॉपी करें",
+    "address.copyAddress": "पता कॉपी करें",
+    "address.noPhone": "फ़ोन नंबर नहीं: इस देश के लिए काल्पनिक उपयोग की कोई रेंज पुष्ट नहीं है।"
   }
 }

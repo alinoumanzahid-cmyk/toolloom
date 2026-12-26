@@ -11,7 +11,16 @@
     "address.email": "E-Mail",
     "address.generate": "Erzeugen",
     "address.note": "Nur zum Testen. Diese Adressen sind erfunden und können keine Post empfangen.",
-    "address.empty": "Klicke auf Erzeugen.",
-    "address.copyAll": "Alle kopieren"
+    "address.copyAll": "Alle kopieren",
+    "address.region": "Bundesstaat oder Region",
+    "address.anyRegion": "Beliebig",
+    "address.noSalesTax": "Ohne Umsatzsteuer des Bundesstaats (AK, DE, MT, NH, OR)",
+    "address.firstName": "Vorname",
+    "address.lastName": "Nachname",
+    "address.street": "Straße",
+    "address.postcode": "Postleitzahl",
+    "address.copyField": "{field} kopieren",
+    "address.copyAddress": "Adresse kopieren",
+    "address.noPhone": "Ohne Telefonnummer: Für dieses Land haben wir keinen bestätigten, für Fiktion reservierten Bereich."
   }
 }

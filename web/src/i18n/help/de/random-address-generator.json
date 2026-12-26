@@ -1,13 +1,13 @@
 {
   "howTo": [
-    "Wähle ein Land und bei Bedarf eine bestimmte Stadt.",
+    "Wähle ein Land und bei Bedarf Bundesstaat oder Region und Stadt.",
     "Wähle die Anzahl der Adressen und die zusätzlichen Angaben.",
-    "Klicke auf Erzeugen.",
-    "Kopiere eine oder alle Adressen oder lade eine CSV- oder JSON-Datei herunter."
+    "Klicke auf Erzeugen für neue Adressen. Beim Öffnen der Seite steht schon eine bereit.",
+    "Klicke auf ein Feld, um es zu kopieren, kopiere die ganze Adresse oder lade eine CSV-, JSON- oder TXT-Datei herunter."
   ],
   "benefits": [
-    "Sieben Länder, jede Adresse in der dort üblichen Schreibweise.",
-    "Bis zu 50 Adressen auf einmal, mit CSV- und JSON-Download.",
+    "Sieben Länder mit Auswahl von Region und Stadt, jeweils in der dort üblichen Schreibweise.",
+    "Bis zu 50 Adressen auf einmal, mit CSV-, JSON- und TXT-Download.",
     "Telefonnummern stammen nur aus für Fiktion reservierten Bereichen, E-Mails nutzen example.com.",
     "Alles entsteht auf deinem Gerät, ohne Anmeldung."
   ],

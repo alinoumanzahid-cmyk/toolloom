@@ -4,23 +4,34 @@
  * ranges set aside for fiction, so countries without one we could confirm (AU, DE, ES) get no phone.
  */
 import { randomBelow } from '@/lib/dev/ids';
+import { PLACE_DATA } from './address-places';
 
 export const COUNTRIES = ['US', 'GB', 'CA', 'AU', 'DE', 'FR', 'ES'] as const;
 export type Country = (typeof COUNTRIES)[number];
-/** [town, state or province code, postcode (or its first part), phone area code] */
-type Place = [string, string, string, string?];
+export type Place = { city: string; code: string; group: string; area: string; postcodes: string[] };
 
-const list = (text: string): Place[] => text.split(';').map((p) => p.split(',') as Place);
+const parse = (data: string): Place[] => data.split('\n').flatMap((line) => {
+  const [code, group, towns] = line.split('|');
+  return towns.split(';').map((town) => {
+    const [city, area, postcodes] = town.split(',');
+    return { city, code, group, area, postcodes: postcodes.split(' ') };
+  });
+});
 
-export const PLACES: Record<Country, Place[]> = {
-  US: list('Anchorage,AK,99501,907;Birmingham,AL,35203,205;Little Rock,AR,72201,501;Phoenix,AZ,85004,602;Los Angeles,CA,90012,213;San Francisco,CA,94103,415;Denver,CO,80202,303;Hartford,CT,06103,860;Washington,DC,20001,202;Wilmington,DE,19801,302;Miami,FL,33130,305;Orlando,FL,32801,407;Atlanta,GA,30303,404;Honolulu,HI,96813,808;Des Moines,IA,50309,515;Boise,ID,83702,208;Chicago,IL,60601,312;Indianapolis,IN,46204,317;Wichita,KS,67202,316;Louisville,KY,40202,502;New Orleans,LA,70112,504;Boston,MA,02108,617;Baltimore,MD,21202,410;Portland,ME,04101,207;Detroit,MI,48226,313;Minneapolis,MN,55401,612;Kansas City,MO,64106,816;Jackson,MS,39201,601;Billings,MT,59101,406;Charlotte,NC,28202,704;Fargo,ND,58102,701;Omaha,NE,68102,402;Manchester,NH,03101,603;Newark,NJ,07102,973;Albuquerque,NM,87102,505;Las Vegas,NV,89101,702;New York,NY,10001,212;Columbus,OH,43215,614;Oklahoma City,OK,73102,405;Portland,OR,97205,503;Philadelphia,PA,19103,215;Providence,RI,02903,401;Charleston,SC,29401,843;Sioux Falls,SD,57104,605;Nashville,TN,37203,615;Austin,TX,78701,512;Dallas,TX,75201,214;Houston,TX,77002,713;Salt Lake City,UT,84111,801;Richmond,VA,23219,804;Burlington,VT,05401,802;Seattle,WA,98101,206;Milwaukee,WI,53202,414;Charleston,WV,25301,304;Cheyenne,WY,82001,307'),
-  GB: list('London,,SE1;London,,E1;Manchester,,M1;Birmingham,,B1;Leeds,,LS1;Glasgow,,G1;Liverpool,,L1;Bristol,,BS1;Sheffield,,S1;Edinburgh,,EH1;Cardiff,,CF10;Belfast,,BT1;Newcastle upon Tyne,,NE1;Nottingham,,NG1'),
-  CA: list('Toronto,ON,M5V,416;Ottawa,ON,K1P,613;Montreal,QC,H2X,514;Vancouver,BC,V6B,604;Calgary,AB,T2P,403;Edmonton,AB,T5J,780;Winnipeg,MB,R3C,204;Halifax,NS,B3J,902'),
-  AU: list('Sydney,NSW,2000;Melbourne,VIC,3000;Brisbane,QLD,4000;Perth,WA,6000;Adelaide,SA,5000;Hobart,TAS,7000;Darwin,NT,0800;Canberra,ACT,2601'),
-  DE: list('Berlin,,10115;Hamburg,,20095;München,,80331;Köln,,50667;Frankfurt am Main,,60311;Stuttgart,,70173;Düsseldorf,,40213;Leipzig,,04109'),
-  FR: list('Paris,,75001;Lyon,,69001;Marseille,,13001;Toulouse,,31000;Nice,,06000;Nantes,,44000;Bordeaux,,33000;Lille,,59000'),
-  ES: list('Madrid,,28013;Barcelona,,08002;Valencia,,46002;Sevilla,,41001;Zaragoza,,50001;Málaga,,29001'),
-};
+export const PLACES = Object.fromEntries(COUNTRIES.map((c) => [c, parse(PLACE_DATA[c])])) as Record<Country, Place[]>;
+
+/** The region choice that means "any US state without a state sales tax". */
+export const NO_SALES_TAX = 'no-sales-tax';
+const NO_SALES_TAX_CODES = ['AK', 'DE', 'MT', 'NH', 'OR'];
+
+export type Choice = { region?: string; city?: string };
+
+/** The towns that fit a choice. An empty region or city means any. */
+export function placesFor(country: Country, { region = '', city = '' }: Choice = {}): Place[] {
+  return PLACES[country].filter((p) => (!region || (region === NO_SALES_TAX ? NO_SALES_TAX_CODES.includes(p.code) : p.group === region)) && (!city || p.city === city));
+}
+
+export const regionsOf = (country: Country): string[] => [...new Set(PLACES[country].map((p) => p.group))];
 
 const words = (text: string) => text.split(',');
 const STREETS: Record<Country, string[]> = {
@@ -43,10 +54,8 @@ const NAMES: Record<Country, [string[], string[]]> = {
 };
 
 export const MAX_ADDRESSES = 50;
-export type Address = { name: string; street: string; city: string; region: string; postcode: string; country: Country; phone: string; email: string };
+export type Address = { firstName: string; lastName: string; street: string; city: string; region: string; postcode: string; country: Country; phone: string; email: string };
 type Below = (n: number) => number;
-
-export const placeLabel = ([city, region, post]: Place, country: Country) => [city, region].filter(Boolean).join(', ') + (country === 'GB' && city === 'London' ? ` (${post})` : '');
 
 /** The lines as they are written on an envelope in that country, without the country name. */
 export function addressLines(a: Pick<Address, 'street' | 'city' | 'region' | 'postcode' | 'country'>): string[] {
@@ -69,22 +78,23 @@ function postcode(country: Country, start: string, below: Below): string {
   return start;
 }
 
-function phone(country: Country, area: string | undefined, below: Below): string {
+function phone(country: Country, area: string, below: Below): string {
   if (country === 'US' || country === 'CA') return `(${area}) 555-01${digits(below, 2)}`;
   if (country === 'GB') return `07700 900${digits(below, 3)}`;
   if (country === 'FR') return `06 39 98 ${digits(below, 2)} ${digits(below, 2)}`;
   return '';
 }
 
-export function makeAddresses(country: Country, place: number | null, count: number, below: Below = randomBelow): Address[] {
+export function makeAddresses(country: Country, choice: Choice, count: number, below: Below = randomBelow): Address[] {
   const total = Math.min(MAX_ADDRESSES, Math.max(1, Math.floor(count) || 1));
+  const places = placesFor(country, choice);
   return Array.from({ length: total }, () => {
-    const [city, region, post, area] = place === null ? pick(below, PLACES[country]) : PLACES[country][place];
+    const { city, code, area, postcodes } = pick(below, places);
     const number = 1 + below(country === 'US' ? 9899 : 189);
     const streetName = pick(below, STREETS[country]);
     const street = country === 'DE' ? `${streetName} ${number}` : country === 'ES' ? `${streetName}, ${number}` : `${number} ${streetName}`;
     const first = pick(below, NAMES[country][0]);
     const last = pick(below, NAMES[country][1]);
-    return { name: `${first} ${last}`, street, city, region, postcode: postcode(country, post, below), country, phone: phone(country, area, below), email: `${plain(first)}.${plain(last)}@example.com` };
+    return { firstName: first, lastName: last, street, city, region: code, postcode: postcode(country, pick(below, postcodes), below), country, phone: phone(country, area, below), email: `${plain(first)}.${plain(last)}@example.com` };
   });
 }

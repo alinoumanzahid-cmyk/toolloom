@@ -11,7 +11,16 @@
     "address.email": "البريد الإلكتروني",
     "address.generate": "إنشاء",
     "address.note": "للاختبار فقط. هذه العناوين مختلقة ولا تستقبل البريد.",
-    "address.empty": "اضغط إنشاء.",
-    "address.copyAll": "نسخ الكل"
+    "address.copyAll": "نسخ الكل",
+    "address.region": "الولاية أو المنطقة",
+    "address.anyRegion": "أي منها",
+    "address.noSalesTax": "بلا ضريبة مبيعات على مستوى الولاية (AK, DE, MT, NH, OR)",
+    "address.firstName": "الاسم الأول",
+    "address.lastName": "اسم العائلة",
+    "address.street": "الشارع",
+    "address.postcode": "الرمز البريدي",
+    "address.copyField": "نسخ {field}",
+    "address.copyAddress": "نسخ العنوان",
+    "address.noPhone": "لا يوجد رقم هاتف: لم نتأكد من نطاق أرقام مخصص للأعمال الخيالية لهذه الدولة."
   }
 }

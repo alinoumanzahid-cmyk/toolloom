@@ -11,7 +11,16 @@
     "address.email": "Email",
     "address.generate": "Buat",
     "address.note": "Hanya untuk pengujian. Alamat ini rekaan dan tidak bisa menerima surat.",
-    "address.empty": "Tekan Buat.",
-    "address.copyAll": "Salin semua"
+    "address.copyAll": "Salin semua",
+    "address.region": "Negara bagian atau wilayah",
+    "address.anyRegion": "Mana saja",
+    "address.noSalesTax": "Tanpa pajak penjualan negara bagian (AK, DE, MT, NH, OR)",
+    "address.firstName": "Nama depan",
+    "address.lastName": "Nama belakang",
+    "address.street": "Jalan",
+    "address.postcode": "Kode pos",
+    "address.copyField": "Salin {field}",
+    "address.copyAddress": "Salin alamat",
+    "address.noPhone": "Tanpa telepon: kami belum memastikan rentang nomor khusus fiksi untuk negara ini."
   }
 }

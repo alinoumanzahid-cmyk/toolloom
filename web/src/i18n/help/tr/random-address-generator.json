@@ -1,13 +1,13 @@
 {
   "howTo": [
-    "Bir ülke, gerekirse belirli bir şehir seçin.",
+    "Bir ülke, gerekirse eyalet veya bölge ve şehir seçin.",
     "Kaç adres istediğinizi ve hangi bilgilerin ekleneceğini seçin.",
-    "Üret düğmesine basın.",
-    "Birini veya tümünü kopyalayın ya da CSV veya JSON dosyası indirin."
+    "Yenileri için Üret düğmesine basın. Sayfa açıldığında bir adres hazırdır.",
+    "Bir alanı kopyalamak için üzerine basın, tüm adresi kopyalayın ya da CSV, JSON veya TXT dosyası indirin."
   ],
   "benefits": [
-    "Yedi ülke; her adres o ülkedeki yazım biçimiyle.",
-    "Tek seferde 50 adrese kadar, CSV ve JSON indirme.",
+    "Yedi ülke; eyalet veya bölge ve şehir seçimi, her biri yerel yazım biçimiyle.",
+    "Tek seferde 50 adrese kadar, CSV, JSON ve TXT indirme.",
     "Telefonlar yalnızca kurgu için ayrılmış aralıklardan gelir, e-postalar example.com kullanır.",
     "Cihazınızda üretilir, üyelik gerekmez."
   ],

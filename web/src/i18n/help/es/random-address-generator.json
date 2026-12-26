@@ -1,13 +1,13 @@
 {
   "howTo": [
-    "Elige un país y, si la necesitas, una ciudad concreta.",
+    "Elige un país y, si los necesitas, un estado o región y una ciudad.",
     "Elige cuántas direcciones quieres y qué datos añadir.",
-    "Pulsa Generar.",
-    "Copia una o todas, o descarga un archivo CSV o JSON."
+    "Pulsa Generar para obtener otras. Al abrir la página ya hay una dirección lista.",
+    "Pulsa un campo para copiarlo, copia la dirección entera o descarga un archivo CSV, JSON o TXT."
   ],
   "benefits": [
-    "Siete países, cada dirección escrita como se escribe allí.",
-    "Hasta 50 direcciones a la vez, con descarga en CSV y JSON.",
+    "Siete países, con elección de estado o región y ciudad, y la escritura propia de cada uno.",
+    "Hasta 50 direcciones a la vez, con descarga en CSV, JSON y TXT.",
     "Los teléfonos salen solo de rangos reservados para la ficción y los correos usan example.com.",
     "Se crea en tu dispositivo, sin registro."
   ],

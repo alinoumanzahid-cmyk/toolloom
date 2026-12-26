@@ -1,13 +1,13 @@
 {
   "howTo": [
-    "Pilih negara, dan kota jika perlu.",
+    "Pilih negara, lalu negara bagian atau wilayah dan kota jika perlu.",
     "Pilih jumlah alamat dan data tambahan yang disertakan.",
-    "Tekan Buat.",
-    "Salin satu atau semua alamat, atau unduh berkas CSV atau JSON."
+    "Tekan Buat untuk yang baru. Satu alamat sudah siap saat halaman dibuka.",
+    "Tekan satu kolom untuk menyalinnya, salin seluruh alamat, atau unduh berkas CSV, JSON, atau TXT."
   ],
   "benefits": [
-    "Tujuh negara, tiap alamat ditulis sesuai kebiasaan negaranya.",
-    "Hingga 50 alamat sekaligus, dengan unduhan CSV dan JSON.",
+    "Tujuh negara, dengan pilihan wilayah dan kota, ditulis sesuai kebiasaan setempat.",
+    "Hingga 50 alamat sekaligus, dengan unduhan CSV, JSON, dan TXT.",
     "Nomor telepon hanya dari rentang khusus fiksi, dan email memakai example.com.",
     "Dibuat di perangkat Anda, tanpa daftar."
   ],

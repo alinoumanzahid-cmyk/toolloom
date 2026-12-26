@@ -1,13 +1,13 @@
 {
   "howTo": [
-    "Choisissez un pays et, au besoin, une ville précise.",
+    "Choisissez un pays puis, au besoin, un État ou une région et une ville.",
     "Choisissez le nombre d’adresses et les informations à ajouter.",
-    "Appuyez sur Générer.",
-    "Copiez une adresse ou toutes, ou téléchargez un fichier CSV ou JSON."
+    "Appuyez sur Générer pour en obtenir d’autres. Une adresse est prête dès l’ouverture de la page.",
+    "Appuyez sur un champ pour le copier, copiez l’adresse entière ou téléchargez un fichier CSV, JSON ou TXT."
   ],
   "benefits": [
-    "Sept pays, chaque adresse écrite selon l’usage local.",
-    "Jusqu’à 50 adresses à la fois, avec export CSV et JSON.",
+    "Sept pays, avec choix de l’État ou de la région et de la ville, chacun écrit à la manière locale.",
+    "Jusqu’à 50 adresses à la fois, avec export CSV, JSON et TXT.",
     "Les téléphones viennent uniquement de plages réservées à la fiction et les e-mails utilisent example.com.",
     "Tout est créé sur votre appareil, sans inscription."
   ],

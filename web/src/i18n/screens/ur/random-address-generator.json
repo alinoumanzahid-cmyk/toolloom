@@ -11,7 +11,16 @@
     "address.email": "ای میل",
     "address.generate": "بنائیں",
     "address.note": "صرف ٹیسٹنگ کے لیے۔ یہ پتے فرضی ہیں اور ان پر ڈاک نہیں آ سکتی۔",
-    "address.empty": "بنائیں دبائیں۔",
-    "address.copyAll": "سب کاپی کریں"
+    "address.copyAll": "سب کاپی کریں",
+    "address.region": "ریاست یا علاقہ",
+    "address.anyRegion": "کوئی بھی",
+    "address.noSalesTax": "ریاستی سیلز ٹیکس کے بغیر (AK, DE, MT, NH, OR)",
+    "address.firstName": "پہلا نام",
+    "address.lastName": "آخری نام",
+    "address.street": "گلی",
+    "address.postcode": "پوسٹ کوڈ",
+    "address.copyField": "{field} کاپی کریں",
+    "address.copyAddress": "پتہ کاپی کریں",
+    "address.noPhone": "فون نمبر نہیں: اس ملک کے لیے فرضی استعمال کی کوئی رینج تصدیق شدہ نہیں۔"
   }
 }

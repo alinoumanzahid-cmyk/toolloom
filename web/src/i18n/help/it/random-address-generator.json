@@ -1,13 +1,13 @@
 {
   "howTo": [
-    "Scegli un paese e, se serve, una città precisa.",
+    "Scegli un paese e, se servono, uno stato o una regione e una città.",
     "Scegli quanti indirizzi vuoi e quali dati aggiungere.",
-    "Premi Genera.",
-    "Copiane uno o tutti, oppure scarica un file CSV o JSON."
+    "Premi Genera per averne altri. All’apertura della pagina c’è già un indirizzo pronto.",
+    "Premi un campo per copiarlo, copia l’intero indirizzo o scarica un file CSV, JSON o TXT."
   ],
   "benefits": [
-    "Sette paesi, ogni indirizzo scritto come si usa sul posto.",
-    "Fino a 50 indirizzi alla volta, con download CSV e JSON.",
+    "Sette paesi, con scelta di stato o regione e città, ognuno scritto all’uso locale.",
+    "Fino a 50 indirizzi alla volta, con download CSV, JSON e TXT.",
     "I telefoni provengono solo da intervalli riservati alla finzione e le e-mail usano example.com.",
     "Tutto viene creato sul tuo dispositivo, senza registrazione."
   ],

@@ -1,13 +1,13 @@
 {
   "howTo": [
-    "Escolha um país e, se precisar, uma cidade específica.",
+    "Escolha um país e, se precisar, um estado ou região e uma cidade.",
     "Escolha quantos endereços quer e quais dados incluir.",
-    "Clique em Gerar.",
-    "Copie um ou todos, ou baixe um arquivo CSV ou JSON."
+    "Clique em Gerar para obter outros. Ao abrir a página já há um endereço pronto.",
+    "Clique em um campo para copiá-lo, copie o endereço inteiro ou baixe um arquivo CSV, JSON ou TXT."
   ],
   "benefits": [
-    "Sete países, cada endereço escrito como se escreve lá.",
-    "Até 50 endereços por vez, com download em CSV e JSON.",
+    "Sete países, com escolha de estado ou região e cidade, cada um no formato local.",
+    "Até 50 endereços por vez, com download em CSV, JSON e TXT.",
     "Os telefones vêm apenas de faixas reservadas para ficção e os e-mails usam example.com.",
     "Feito no seu aparelho, sem cadastro."
   ],

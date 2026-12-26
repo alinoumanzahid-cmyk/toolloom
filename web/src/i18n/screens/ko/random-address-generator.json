@@ -11,7 +11,16 @@
     "address.email": "이메일",
     "address.generate": "생성",
     "address.note": "테스트용입니다. 가상의 주소이므로 우편물을 받을 수 없습니다.",
-    "address.empty": "생성 버튼을 누르세요.",
-    "address.copyAll": "모두 복사"
+    "address.copyAll": "모두 복사",
+    "address.region": "주 또는 지역",
+    "address.anyRegion": "모두",
+    "address.noSalesTax": "주 판매세 없음(AK, DE, MT, NH, OR)",
+    "address.firstName": "이름",
+    "address.lastName": "성",
+    "address.street": "도로명",
+    "address.postcode": "우편번호",
+    "address.copyField": "{field} 복사",
+    "address.copyAddress": "주소 복사",
+    "address.noPhone": "전화번호 없음: 이 국가는 가상용으로 예약된 번호대를 확인하지 못했습니다."
   }
 }

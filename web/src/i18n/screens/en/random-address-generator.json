@@ -11,7 +11,16 @@
     "address.email": "Email",
     "address.generate": "Generate",
     "address.note": "For testing only. These addresses are made up and cannot receive post.",
-    "address.empty": "Press Generate.",
-    "address.copyAll": "Copy all"
+    "address.copyAll": "Copy all",
+    "address.region": "State or region",
+    "address.anyRegion": "Any",
+    "address.noSalesTax": "No state sales tax (AK, DE, MT, NH, OR)",
+    "address.firstName": "First name",
+    "address.lastName": "Last name",
+    "address.street": "Street",
+    "address.postcode": "Postcode",
+    "address.copyField": "Copy {field}",
+    "address.copyAddress": "Copy address",
+    "address.noPhone": "No phone number here: we have no range set aside for fiction confirmed for this country."
   }
 }

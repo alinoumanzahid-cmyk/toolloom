@@ -11,7 +11,16 @@
     "address.email": "メール",
     "address.generate": "生成する",
     "address.note": "テスト専用です。架空の住所のため郵便物は届きません。",
-    "address.empty": "「生成する」を押してください。",
-    "address.copyAll": "すべてコピー"
+    "address.copyAll": "すべてコピー",
+    "address.region": "州・地域",
+    "address.anyRegion": "指定なし",
+    "address.noSalesTax": "州の売上税がない州（AK・DE・MT・NH・OR）",
+    "address.firstName": "名",
+    "address.lastName": "姓",
+    "address.street": "番地・通り",
+    "address.postcode": "郵便番号",
+    "address.copyField": "{field}をコピー",
+    "address.copyAddress": "住所をコピー",
+    "address.noPhone": "電話番号なし：この国では架空用に確保された番号帯を確認できていません。"
   }
 }

@@ -11,7 +11,16 @@
     "address.email": "E-mail",
     "address.generate": "Gerar",
     "address.note": "Apenas para testes. Estes endereços são inventados e não recebem correspondência.",
-    "address.empty": "Clique em Gerar.",
-    "address.copyAll": "Copiar tudo"
+    "address.copyAll": "Copiar tudo",
+    "address.region": "Estado ou região",
+    "address.anyRegion": "Qualquer",
+    "address.noSalesTax": "Sem imposto estadual sobre vendas (AK, DE, MT, NH, OR)",
+    "address.firstName": "Nome",
+    "address.lastName": "Sobrenome",
+    "address.street": "Rua",
+    "address.postcode": "Código postal",
+    "address.copyField": "Copiar {field}",
+    "address.copyAddress": "Copiar endereço",
+    "address.noPhone": "Sem telefone: não temos para este país uma faixa confirmada de números reservados para ficção."
   }
 }

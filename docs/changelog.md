@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-27: Address generator shows an address on opening, copies single fields, filters by state or region, has more cities and postcodes and TXT download.
 - 2026-12-26: New Random Address Generator for testing forms (seven countries, made-up streets, CSV and JSON), in 15 languages.
 - 2026-12-26: Better titles and written guides for the character counter (15 languages) and the German word counter, based on what people search.
 - 2026-12-26: New title and written guide (15 languages) for Remove Extra Spaces, based on what people search.

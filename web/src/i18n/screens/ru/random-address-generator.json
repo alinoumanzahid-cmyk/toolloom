@@ -11,7 +11,16 @@
     "address.email": "Эл. почта",
     "address.generate": "Создать",
     "address.note": "Только для тестирования. Эти адреса вымышлены и не получают почту.",
-    "address.empty": "Нажмите «Создать».",
-    "address.copyAll": "Копировать всё"
+    "address.copyAll": "Копировать всё",
+    "address.region": "Штат или регион",
+    "address.anyRegion": "Любой",
+    "address.noSalesTax": "Без налога с продаж штата (AK, DE, MT, NH, OR)",
+    "address.firstName": "Имя",
+    "address.lastName": "Фамилия",
+    "address.street": "Улица",
+    "address.postcode": "Почтовый индекс",
+    "address.copyField": "Копировать: {field}",
+    "address.copyAddress": "Копировать адрес",
+    "address.noPhone": "Без телефона: для этой страны у нас нет подтверждённого диапазона вымышленных номеров."
   }
 }
