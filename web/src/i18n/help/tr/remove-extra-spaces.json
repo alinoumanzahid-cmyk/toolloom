@@ -36,5 +36,57 @@
       "q": "Metnim yükleniyor mu?",
       "a": "Hayır. Her şey tarayıcınızda gerçekleşir."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Bu boşluk temizleyici neleri temizler?",
+      "paragraphs": [
+        "PDF, web sayfası veya e-postadan kopyalanan metinde çoğu zaman görünmeyen boşluklar olur. Her türe ne olduğu aşağıda."
+      ],
+      "table": [
+        [
+          "Metninizde",
+          "Sonuç"
+        ],
+        [
+          "Art arda iki veya daha fazla boşluk ya da sekme",
+          "Tek boşluk"
+        ],
+        [
+          "Satır başındaki veya sonundaki boşluk ve sekmeler",
+          "Silinir"
+        ],
+        [
+          "Bölünemez ve diğer sıra dışı boşluklar",
+          "Normal boşluk"
+        ],
+        [
+          "Görünmeyen sıfır genişlikli karakterler",
+          "Silinir"
+        ],
+        [
+          "Art arda birkaç boş satır",
+          "O seçeneği işaretlerseniz tek boş satır"
+        ]
+      ]
+    },
+    {
+      "heading": "Tüm boşlukları silmeniz mi gerekiyor?",
+      "paragraphs": [
+        "Bu araç, metin okunabilir kalsın diye kelimeler arasında tek boşluk bırakır. Uzun bir numara veya kod gibi bir metinde tüm boşlukları silmek için Bul ve Değiştir aracını kullanın: arama kutusuna bir boşluk yazın, yeni metni boş bırakın."
+      ]
+    },
+    {
+      "heading": "Excel ve Word'de fazla boşluklar",
+      "paragraphs": [
+        "Excel'de KIRP işlevi bir hücredeki fazla boşlukları temizler, ancak web sayfalarından kopyalanan bölünemez boşlukları bırakır. Word'de Bul ve Değiştir ile iki boşluğu teke indirebilir, hiç sonuç kalmayana kadar tekrarlayabilirsiniz. Tek seferlik bir metni buraya yapıştırmak çoğu zaman daha hızlıdır."
+      ]
+    },
+    {
+      "heading": "Kod veya emoji temizlemeden önce kontrol edin",
+      "paragraphs": [
+        "Satır kenarlarını temizlemek girintileri siler; kod veya girintiye bağlı düzenler için bu seçeneği kapatın. Bazı birleşik emojiler ve bazı yazı sistemleri görünmeyen birleştirme karakterleri kullanır: bu tür metinlerde sıra dışı boşluk seçeneğini kapatın."
+      ]
+    }
   ]
 }

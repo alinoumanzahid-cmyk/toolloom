@@ -36,5 +36,57 @@
       "q": "¿Se sube mi texto?",
       "a": "No. Todo ocurre en tu navegador."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Qué limpia este eliminador de espacios",
+      "paragraphs": [
+        "El texto copiado de un PDF, una web o un correo suele traer espacios que no se ven. Esto es lo que pasa con cada tipo."
+      ],
+      "table": [
+        [
+          "En tu texto",
+          "Resultado"
+        ],
+        [
+          "Dos o más espacios o tabulaciones seguidos",
+          "Un espacio"
+        ],
+        [
+          "Espacios o tabulaciones al principio o al final de una línea",
+          "Se eliminan"
+        ],
+        [
+          "Espacios de no separación y otros espacios raros",
+          "Espacios normales"
+        ],
+        [
+          "Caracteres invisibles de ancho cero",
+          "Se eliminan"
+        ],
+        [
+          "Varias líneas en blanco seguidas",
+          "Una sola, si marcas esa opción"
+        ]
+      ]
+    },
+    {
+      "heading": "¿Necesitas quitar todos los espacios?",
+      "paragraphs": [
+        "Esta herramienta deja un espacio entre palabras para que el texto siga legible. Para borrar todos los espacios, por ejemplo de un número largo o un código, usa Buscar y reemplazar: escribe un espacio en el cuadro de búsqueda y deja vacío el reemplazo."
+      ]
+    },
+    {
+      "heading": "Espacios de más en Excel y Word",
+      "paragraphs": [
+        "En Excel, la función ESPACIOS limpia una celda, pero deja los espacios de no separación copiados de páginas web. En Word puedes usar Buscar y reemplazar para cambiar dos espacios por uno y repetirlo hasta que no encuentre más. Para un texto suelto, suele ser más rápido pegarlo aquí."
+      ]
+    },
+    {
+      "heading": "Revisa antes de limpiar código o emojis",
+      "paragraphs": [
+        "Recortar las líneas elimina la sangría, así que desactívalo con código u otros formatos que dependan de ella. Algunos emojis compuestos y algunos sistemas de escritura usan caracteres de unión invisibles: desactiva la opción de espacios raros con esos textos."
+      ]
+    }
   ]
 }

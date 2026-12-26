@@ -36,5 +36,57 @@
       "q": "Apakah teks saya diunggah?",
       "a": "Tidak. Semuanya berjalan di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Apa saja yang dibersihkan penghapus spasi ini",
+      "paragraphs": [
+        "Teks yang disalin dari PDF, halaman web, atau email sering membawa spasi yang tidak terlihat. Berikut yang terjadi pada tiap jenisnya."
+      ],
+      "table": [
+        [
+          "Di teks Anda",
+          "Hasil"
+        ],
+        [
+          "Dua atau lebih spasi atau tab berurutan",
+          "Satu spasi"
+        ],
+        [
+          "Spasi atau tab di awal atau akhir baris",
+          "Dihapus"
+        ],
+        [
+          "Spasi tak terpisah dan spasi tak biasa lainnya",
+          "Spasi biasa"
+        ],
+        [
+          "Karakter selebar nol yang tak terlihat",
+          "Dihapus"
+        ],
+        [
+          "Beberapa baris kosong berurutan",
+          "Satu baris kosong, jika opsinya dicentang"
+        ]
+      ]
+    },
+    {
+      "heading": "Perlu menghapus semua spasi?",
+      "paragraphs": [
+        "Alat ini menyisakan satu spasi antarkata agar teks tetap terbaca. Untuk menghapus semua spasi, misalnya dari nomor panjang atau kode, gunakan Cari dan Ganti: ketik satu spasi di kotak pencarian dan kosongkan penggantinya."
+      ]
+    },
+    {
+      "heading": "Spasi berlebih di Excel dan Word",
+      "paragraphs": [
+        "Di Excel, fungsi TRIM membersihkan satu sel, tetapi membiarkan spasi tak terpisah yang disalin dari halaman web. Di Word, Anda bisa memakai Cari dan Ganti untuk mengubah dua spasi menjadi satu, diulang sampai tidak ditemukan lagi. Untuk teks sekali pakai, menempelkannya di sini sering lebih cepat."
+      ]
+    },
+    {
+      "heading": "Periksa sebelum membersihkan kode atau emoji",
+      "paragraphs": [
+        "Pemangkasan baris menghapus indentasi, jadi matikan untuk kode atau tata letak yang bergantung padanya. Sebagian emoji gabungan dan sebagian aksara memakai karakter penyambung tak terlihat: matikan opsi spasi tak biasa untuk teks seperti itu."
+      ]
+    }
   ]
 }

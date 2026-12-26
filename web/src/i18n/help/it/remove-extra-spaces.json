@@ -36,5 +36,57 @@
       "q": "Il mio testo viene caricato?",
       "a": "No. Tutto avviene nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cosa pulisce questo strumento per rimuovere gli spazi",
+      "paragraphs": [
+        "Un testo copiato da un PDF, una pagina web o un'email contiene spesso spaziature che non si vedono. Ecco cosa succede a ogni tipo."
+      ],
+      "table": [
+        [
+          "Nel tuo testo",
+          "Risultato"
+        ],
+        [
+          "Due o più spazi o tabulazioni di fila",
+          "Uno spazio"
+        ],
+        [
+          "Spazi o tabulazioni all'inizio o alla fine di una riga",
+          "Rimossi"
+        ],
+        [
+          "Spazi unificatori e altri spazi insoliti",
+          "Spazi normali"
+        ],
+        [
+          "Caratteri invisibili a larghezza zero",
+          "Rimossi"
+        ],
+        [
+          "Più righe vuote di fila",
+          "Una sola, se attivi l'opzione"
+        ]
+      ]
+    },
+    {
+      "heading": "Devi togliere tutti gli spazi?",
+      "paragraphs": [
+        "Questo strumento lascia uno spazio tra le parole, così il testo resta leggibile. Per eliminare tutti gli spazi, per esempio da un numero lungo o da un codice, usa Trova e sostituisci: digita uno spazio nella casella di ricerca e lascia vuota la sostituzione."
+      ]
+    },
+    {
+      "heading": "Spazi in eccesso in Excel e Word",
+      "paragraphs": [
+        "In Excel la funzione ANNULLA.SPAZI pulisce una cella, ma lascia gli spazi unificatori copiati dalle pagine web. In Word puoi usare Trova e sostituisci per cambiare due spazi in uno, ripetendo finché non trova più nulla. Per un singolo testo, incollarlo qui è spesso più veloce."
+      ]
+    },
+    {
+      "heading": "Controlla prima di pulire codice o emoji",
+      "paragraphs": [
+        "La pulizia delle righe elimina i rientri: disattivala per il codice o per impaginazioni che ne hanno bisogno. Alcune emoji composte e alcuni sistemi di scrittura usano caratteri di unione invisibili: per questi testi disattiva l'opzione degli spazi insoliti."
+      ]
+    }
   ]
 }

@@ -36,5 +36,57 @@
       "q": "Wird mein Text hochgeladen?",
       "a": "Nein. Alles geschieht in Ihrem Browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Was dieser Leerzeichen-Entferner bereinigt",
+      "paragraphs": [
+        "Aus PDFs, Webseiten oder E-Mails kopierter Text enthält oft Abstände, die man nicht sieht. Das passiert mit jeder Art."
+      ],
+      "table": [
+        [
+          "In Ihrem Text",
+          "Ergebnis"
+        ],
+        [
+          "Zwei oder mehr Leerzeichen oder Tabs hintereinander",
+          "Ein Leerzeichen"
+        ],
+        [
+          "Leerzeichen oder Tabs am Anfang oder Ende einer Zeile",
+          "Entfernt"
+        ],
+        [
+          "Geschützte und andere ungewöhnliche Leerzeichen",
+          "Normale Leerzeichen"
+        ],
+        [
+          "Unsichtbare Zeichen ohne Breite",
+          "Entfernt"
+        ],
+        [
+          "Mehrere Leerzeilen hintereinander",
+          "Eine Leerzeile, wenn Sie diese Option aktivieren"
+        ]
+      ]
+    },
+    {
+      "heading": "Alle Leerzeichen entfernen?",
+      "paragraphs": [
+        "Dieses Tool lässt zwischen Wörtern ein Leerzeichen stehen, damit der Text lesbar bleibt. Um alle Leerzeichen zu löschen, zum Beispiel aus einer langen Nummer oder einem Code, nutzen Sie „Suchen und Ersetzen“: Geben Sie ein Leerzeichen in das Suchfeld ein und lassen Sie das Ersatzfeld leer."
+      ]
+    },
+    {
+      "heading": "Überflüssige Leerzeichen in Excel und Word",
+      "paragraphs": [
+        "In Excel bereinigt die Funktion GLÄTTEN eine Zelle, lässt aber geschützte Leerzeichen aus Webseiten stehen. In Word können Sie mit „Suchen und Ersetzen“ zwei Leerzeichen durch eines ersetzen und das wiederholen, bis nichts mehr gefunden wird. Für einen einzelnen Text ist Einfügen hier oft schneller."
+      ]
+    },
+    {
+      "heading": "Vor dem Bereinigen von Code oder Emojis prüfen",
+      "paragraphs": [
+        "Das Kürzen der Zeilen entfernt Einrückungen. Schalten Sie es bei Code oder anderen Layouts ab, die darauf angewiesen sind. Manche zusammengesetzten Emojis und manche Schriften nutzen unsichtbare Verbindungszeichen: Schalten Sie bei solchem Text die Option für ungewöhnliche Leerzeichen ab."
+      ]
+    }
   ]
 }

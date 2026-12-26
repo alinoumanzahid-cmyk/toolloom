@@ -1,6 +1,7 @@
 # Changelog
 
 - 2026-12-26: Better titles and written guides for the character counter (15 languages) and the German word counter, based on what people search.
+- 2026-12-26: New title and written guide (15 languages) for Remove Extra Spaces, based on what people search.
 - 2026-12-26: Better titles, descriptions and written guides for the Spanish fraction calculator and the Japanese average calculator, based on what people search.
 - 2026-12-25: SEO fixes: sitemap "last changed" dates, category introductions in 15 languages, home page preview image and site data, longer translated descriptions, and calculator results read as a list by screen readers.
 - 2026-12-24: Five pay calculators: hourly to salary, salary to hourly, overtime, time and a half, and pay raise, in 15 languages.

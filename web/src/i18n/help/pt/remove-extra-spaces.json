@@ -1,40 +1,92 @@
 {
- "howTo": [
-  "Cole seu texto.",
-  "Marque a limpeza que você quer: espaços repetidos, espaços no fim das linhas, espaços estranhos, linhas em branco.",
-  "Veja o texto limpo e a quantidade de caracteres removidos.",
-  "Toque em Copiar."
- ],
- "benefits": [
-  "Transforma sequências de espaços e tabulações em um único espaço.",
-  "Corrige espaços não separáveis e de largura zero, que parecem normais mas não são.",
-  "Pode reduzir várias linhas em branco a uma.",
-  "Privado: seu texto nunca sai do navegador."
- ],
- "examples": [
-  "'Olá    mundo' vira 'Olá mundo'.",
-  "Um texto copiado de uma página da web com espaços não separáveis escondidos vira texto simples."
- ],
- "faq": [
-  {
-   "q": "O que são espaços estranhos?",
-   "a": "Caracteres como o espaço não separável parecem um espaço, mas são diferentes. São comuns em textos copiados de páginas da web e de editores de texto e podem atrapalhar buscas. Esta ferramenta os transforma em espaços normais e remove os caracteres de largura zero."
-  },
-  {
-   "q": "Ela remove quebras de linha?",
-   "a": "Não. As linhas ficam como estão. Ela só muda espaços, tabulações e, se você marcar, sequências de linhas em branco."
-  },
-  {
-   "q": "Ela muda os espaços dentro das palavras?",
-   "a": "Não. Um único espaço entre palavras nunca é removido."
-  },
-  {
-   "q": "As tabulações contam?",
-   "a": "Sim. Dois ou mais espaços ou tabulações seguidos viram um único espaço."
-  },
-  {
-   "q": "Meu texto é enviado?",
-   "a": "Não. Tudo acontece no seu navegador."
-  }
- ]
+  "howTo": [
+    "Cole seu texto.",
+    "Marque a limpeza que você quer: espaços repetidos, espaços no fim das linhas, espaços estranhos, linhas em branco.",
+    "Veja o texto limpo e a quantidade de caracteres removidos.",
+    "Toque em Copiar."
+  ],
+  "benefits": [
+    "Transforma sequências de espaços e tabulações em um único espaço.",
+    "Corrige espaços não separáveis e de largura zero, que parecem normais mas não são.",
+    "Pode reduzir várias linhas em branco a uma.",
+    "Privado: seu texto nunca sai do navegador."
+  ],
+  "examples": [
+    "'Olá    mundo' vira 'Olá mundo'.",
+    "Um texto copiado de uma página da web com espaços não separáveis escondidos vira texto simples."
+  ],
+  "faq": [
+    {
+      "q": "O que são espaços estranhos?",
+      "a": "Caracteres como o espaço não separável parecem um espaço, mas são diferentes. São comuns em textos copiados de páginas da web e de editores de texto e podem atrapalhar buscas. Esta ferramenta os transforma em espaços normais e remove os caracteres de largura zero."
+    },
+    {
+      "q": "Ela remove quebras de linha?",
+      "a": "Não. As linhas ficam como estão. Ela só muda espaços, tabulações e, se você marcar, sequências de linhas em branco."
+    },
+    {
+      "q": "Ela muda os espaços dentro das palavras?",
+      "a": "Não. Um único espaço entre palavras nunca é removido."
+    },
+    {
+      "q": "As tabulações contam?",
+      "a": "Sim. Dois ou mais espaços ou tabulações seguidos viram um único espaço."
+    },
+    {
+      "q": "Meu texto é enviado?",
+      "a": "Não. Tudo acontece no seu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "O que este removedor de espaços limpa",
+      "paragraphs": [
+        "Texto copiado de um PDF, de uma página ou de um e-mail costuma trazer espaçamentos que não se veem. Veja o que acontece com cada tipo."
+      ],
+      "table": [
+        [
+          "No seu texto",
+          "Resultado"
+        ],
+        [
+          "Dois ou mais espaços ou tabulações seguidos",
+          "Um espaço"
+        ],
+        [
+          "Espaços ou tabulações no início ou no fim da linha",
+          "Removidos"
+        ],
+        [
+          "Espaços não separáveis e outros espaços incomuns",
+          "Espaços normais"
+        ],
+        [
+          "Caracteres invisíveis de largura zero",
+          "Removidos"
+        ],
+        [
+          "Várias linhas em branco seguidas",
+          "Uma só, se você marcar essa opção"
+        ]
+      ]
+    },
+    {
+      "heading": "Precisa remover todos os espaços?",
+      "paragraphs": [
+        "Esta ferramenta mantém um espaço entre as palavras para o texto continuar legível. Para apagar todos os espaços, por exemplo de um número longo ou de um código, use Localizar e substituir: digite um espaço na busca e deixe a substituição vazia."
+      ]
+    },
+    {
+      "heading": "Espaços extras no Excel e no Word",
+      "paragraphs": [
+        "No Excel, a função ARRUMAR limpa uma célula, mas deixa os espaços não separáveis copiados de páginas da web. No Word, você pode usar Localizar e substituir para trocar dois espaços por um, repetindo até não encontrar mais. Para um texto avulso, costuma ser mais rápido colar aqui."
+      ]
+    },
+    {
+      "heading": "Confira antes de limpar código ou emojis",
+      "paragraphs": [
+        "Aparar as linhas remove o recuo, então desative essa opção para código ou outros formatos que dependem dele. Alguns emojis compostos e alguns sistemas de escrita usam caracteres de junção invisíveis: desative a opção de espaços incomuns para esses textos."
+      ]
+    }
+  ]
 }

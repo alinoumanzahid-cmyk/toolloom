@@ -36,5 +36,57 @@
       "q": "Mon texte est-il envoyé ?",
       "a": "Non. Tout se passe dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Ce que ce suppresseur d'espaces nettoie",
+      "paragraphs": [
+        "Un texte copié depuis un PDF, une page web ou un e-mail contient souvent des espaces invisibles. Voici ce qui arrive à chaque type."
+      ],
+      "table": [
+        [
+          "Dans votre texte",
+          "Résultat"
+        ],
+        [
+          "Deux espaces ou tabulations ou plus à la suite",
+          "Une espace"
+        ],
+        [
+          "Espaces ou tabulations en début ou fin de ligne",
+          "Supprimées"
+        ],
+        [
+          "Espaces insécables et autres espaces inhabituelles",
+          "Espaces normales"
+        ],
+        [
+          "Caractères invisibles de largeur nulle",
+          "Supprimés"
+        ],
+        [
+          "Plusieurs lignes vides à la suite",
+          "Une seule, si vous cochez cette option"
+        ]
+      ]
+    },
+    {
+      "heading": "Besoin de supprimer toutes les espaces ?",
+      "paragraphs": [
+        "Cet outil garde une espace entre les mots pour que le texte reste lisible. Pour supprimer toutes les espaces, par exemple dans un long numéro ou un code, utilisez Rechercher et remplacer : saisissez une espace dans le champ de recherche et laissez le remplacement vide."
+      ]
+    },
+    {
+      "heading": "Espaces en trop dans Excel et Word",
+      "paragraphs": [
+        "Dans Excel, la fonction SUPPRESPACE nettoie une cellule, mais laisse les espaces insécables copiées depuis le web. Dans Word, Rechercher et remplacer permet de changer deux espaces en une, à répéter jusqu'à ce qu'il n'en reste plus. Pour un texte isolé, le coller ici est souvent plus rapide."
+      ]
+    },
+    {
+      "heading": "Vérifiez avant de nettoyer du code ou des emoji",
+      "paragraphs": [
+        "Le nettoyage des bords de ligne supprime l'indentation : désactivez-le pour du code ou une mise en page qui en dépend. Certains emoji composés et certaines écritures utilisent des caractères de liaison invisibles : désactivez l'option des espaces inhabituelles pour ces textes."
+      ]
+    }
   ]
 }

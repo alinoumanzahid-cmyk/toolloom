@@ -53,3 +53,11 @@ test('counter pages keep their new titles and guides', async ({ page }) => {
   await expect(page.locator('.info-table')).toContainText('Sprechzeit');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
 });
+
+test('the space remover page keeps its title and guide', async ({ page }) => {
+  await page.goto('/remove-extra-spaces');
+  await expect(page).toHaveTitle(/Space Remover/);
+  await expect(page.getByRole('heading', { name: 'Need to remove every space?' })).toBeVisible();
+  await expect(page.locator('.info-table')).toContainText('zero-width');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
+});

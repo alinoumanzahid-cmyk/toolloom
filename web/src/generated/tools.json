@@ -8203,8 +8203,8 @@
     "slug": "remove-extra-spaces",
     "name": "Remove Extra Spaces",
     "category": "text",
-    "title": "Remove Extra Spaces - Clean Up Spaces in Text Online",
-    "description": "Remove extra spaces, tabs and invisible characters from text. Trim every line and limit blank lines in one click. Free and private.",
+    "title": "Space Remover - Remove Extra Spaces Online",
+    "description": "Free online space remover: clean double spaces, line-end spaces, tabs and hidden characters from text, and limit blank lines. Nothing is uploaded.",
     "summary": "Paste text and remove double spaces, spaces at the ends of lines, odd spaces copied from the web, and too many blank lines.",
     "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
     "status": "published",
@@ -8255,6 +8255,58 @@
       "web",
       "android",
       "ios"
+    ],
+    "sections": [
+      {
+        "heading": "What this space remover cleans up",
+        "paragraphs": [
+          "Text copied from a PDF, a web page or an email often carries spacing you cannot see. Here is what happens to each kind."
+        ],
+        "table": [
+          [
+            "In your text",
+            "What you get"
+          ],
+          [
+            "Two or more spaces or tabs in a row",
+            "One space"
+          ],
+          [
+            "Spaces or tabs at the start or end of a line",
+            "Removed"
+          ],
+          [
+            "No-break and other unusual spaces",
+            "Normal spaces"
+          ],
+          [
+            "Invisible zero-width characters",
+            "Removed"
+          ],
+          [
+            "Several blank lines in a row",
+            "One blank line, if you tick that option"
+          ]
+        ]
+      },
+      {
+        "heading": "Need to remove every space?",
+        "paragraphs": [
+          "This tool keeps one space between words, so your text stays readable. To delete all spaces, for example from a long number or a code, use Find & Replace: type one space in the search box and leave the replacement empty."
+        ]
+      },
+      {
+        "heading": "Extra spaces in Excel and Word",
+        "paragraphs": [
+          "In Excel, the TRIM function cleans extra spaces in one cell, but it leaves no-break spaces copied from web pages. In Word, you can use Find and Replace to change two spaces into one, repeating until nothing more is found. For a one-off piece of text, pasting it here is often quicker."
+        ]
+      },
+      {
+        "heading": "Check before cleaning code or emoji",
+        "paragraphs": [
+          "Trimming lines removes indentation, so turn it off for code or other layouts that rely on it. Some combined emoji and some writing systems use invisible joining characters: turn off the unusual spaces option for such text."
+        ]
+      }
     ]
   },
   {

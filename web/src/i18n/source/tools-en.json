@@ -504,7 +504,7 @@
     },
     "remove-extra-spaces": {
       "name": "Remove Extra Spaces",
-      "title": "Remove Extra Spaces - Clean Up Spaces in Text Online",
+      "title": "Space Remover - Remove Extra Spaces Online",
       "summary": "Paste text and remove double spaces, spaces at the ends of lines, odd spaces copied from the web, and too many blank lines."
     },
     "reorder-pdf-pages": {
