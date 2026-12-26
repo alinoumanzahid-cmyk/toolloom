@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Bir ülke, gerekirse belirli bir şehir seçin.",
+    "Kaç adres istediğinizi ve hangi bilgilerin ekleneceğini seçin.",
+    "Üret düğmesine basın.",
+    "Birini veya tümünü kopyalayın ya da CSV veya JSON dosyası indirin."
+  ],
+  "benefits": [
+    "Yedi ülke; her adres o ülkedeki yazım biçimiyle.",
+    "Tek seferde 50 adrese kadar, CSV ve JSON indirme.",
+    "Telefonlar yalnızca kurgu için ayrılmış aralıklardan gelir, e-postalar example.com kullanır.",
+    "Cihazınızda üretilir, üyelik gerekmez."
+  ],
+  "examples": [
+    "ABD: numara ve sokak, ardından Austin, TX 78701.",
+    "Birleşik Krallık: sokak, şehir ve M1 4QT gibi bir posta kodu ayrı satırlarda.",
+    "Almanya: kapı numarası sokak adından sonra, posta kodu şehirden önce gelir."
+  ],
+  "faq": [
+    {
+      "q": "Bunlar gerçek adresler mi?",
+      "a": "Hayır. Sokak, numara ve ad rastgeledir ve hiçbir adres veritabanından alınmaz. Şehir ve posta kodu biçimi gerçektir, bu yüzden rastgele bir sokak tesadüfen var olabilir."
+    },
+    {
+      "q": "Bu adreslere posta veya kargo alabilir miyim?",
+      "a": "Hayır. Yalnızca test içindir ve genellikle adres doğrulamasından geçmez."
+    },
+    {
+      "q": "Ne için kullanabilirim?",
+      "a": "Form ve ödeme testleri, demo veritabanı, tasarım taslakları ve belgeler için. Bir işletmeye veya hizmete sahte bilgi vermek için kullanmayın."
+    },
+    {
+      "q": "Bazı ülkelerde neden telefon yok?",
+      "a": "Yalnızca kurgu için ayrılmış aralıklardan numara ekliyoruz. Böyle bir aralığı doğrulayamadığımız ülkelerde (Avustralya, Almanya, İspanya) telefon eklenmez."
+    }
+  ]
+}

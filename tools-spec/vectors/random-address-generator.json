@@ -1,0 +1,108 @@
+{
+  "tool": "random-address-generator",
+  "cases": [
+    {
+      "name": "US order",
+      "input": {
+        "fn": "lines",
+        "country": "US",
+        "street": "12 Maple Street",
+        "city": "Austin",
+        "region": "TX",
+        "postcode": "78701"
+      },
+      "expected": {
+        "lines": [
+          "12 Maple Street",
+          "Austin, TX 78701"
+        ]
+      }
+    },
+    {
+      "name": "Canada order",
+      "input": {
+        "fn": "lines",
+        "country": "CA",
+        "street": "12 Maple Street",
+        "city": "Toronto",
+        "region": "ON",
+        "postcode": "M5V 3K2"
+      },
+      "expected": {
+        "lines": [
+          "12 Maple Street",
+          "Toronto, ON M5V 3K2"
+        ]
+      }
+    },
+    {
+      "name": "Australia has no comma",
+      "input": {
+        "fn": "lines",
+        "country": "AU",
+        "street": "12 Wattle Street",
+        "city": "Sydney",
+        "region": "NSW",
+        "postcode": "2000"
+      },
+      "expected": {
+        "lines": [
+          "12 Wattle Street",
+          "Sydney NSW 2000"
+        ]
+      }
+    },
+    {
+      "name": "UK postcode on its own line",
+      "input": {
+        "fn": "lines",
+        "country": "GB",
+        "street": "12 Willow Road",
+        "city": "Leeds",
+        "region": "",
+        "postcode": "LS1 4AB"
+      },
+      "expected": {
+        "lines": [
+          "12 Willow Road",
+          "Leeds",
+          "LS1 4AB"
+        ]
+      }
+    },
+    {
+      "name": "Germany postcode first",
+      "input": {
+        "fn": "lines",
+        "country": "DE",
+        "street": "Lindenweg 12",
+        "city": "Berlin",
+        "region": "",
+        "postcode": "10115"
+      },
+      "expected": {
+        "lines": [
+          "Lindenweg 12",
+          "10115 Berlin"
+        ]
+      }
+    },
+    {
+      "name": "Spain postcode first",
+      "input": {
+        "fn": "lines",
+        "country": "ES",
+        "street": "Calle del Olivo, 12",
+        "city": "Madrid",
+        "region": "",
+        "postcode": "28013"
+      },
+      "expected": {
+        "lines": [
+          "Calle del Olivo, 12",
+          "28013 Madrid"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "住所生成ツール",
+    "address.country": "国",
+    "address.city": "都市",
+    "address.anyCity": "指定なし",
+    "address.howMany": "件数（最大{max}件）",
+    "address.include": "追加する項目",
+    "address.name": "氏名",
+    "address.phone": "電話番号",
+    "address.email": "メール",
+    "address.generate": "生成する",
+    "address.note": "テスト専用です。架空の住所のため郵便物は届きません。",
+    "address.empty": "「生成する」を押してください。",
+    "address.copyAll": "すべてコピー"
+  }
+}

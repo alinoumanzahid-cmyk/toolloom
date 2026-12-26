@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "पता जनरेटर",
+    "address.country": "देश",
+    "address.city": "शहर",
+    "address.anyCity": "कोई भी शहर",
+    "address.howMany": "कितने (अधिकतम {max})",
+    "address.include": "यह भी जोड़ें",
+    "address.name": "नाम",
+    "address.phone": "फ़ोन",
+    "address.email": "ईमेल",
+    "address.generate": "बनाएँ",
+    "address.note": "केवल टेस्टिंग के लिए। ये पते काल्पनिक हैं और इन पर डाक नहीं आ सकती।",
+    "address.empty": "बनाएँ दबाएँ।",
+    "address.copyAll": "सब कॉपी करें"
+  }
+}

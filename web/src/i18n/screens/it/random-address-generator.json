@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "Generatore di indirizzi",
+    "address.country": "Paese",
+    "address.city": "Città",
+    "address.anyCity": "Qualsiasi città",
+    "address.howMany": "Quanti (fino a {max})",
+    "address.include": "Includi anche",
+    "address.name": "Nome",
+    "address.phone": "Telefono",
+    "address.email": "E-mail",
+    "address.generate": "Genera",
+    "address.note": "Solo per test. Questi indirizzi sono inventati e non possono ricevere posta.",
+    "address.empty": "Premi Genera.",
+    "address.copyAll": "Copia tutto"
+  }
+}

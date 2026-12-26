@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "Pembuat alamat",
+    "address.country": "Negara",
+    "address.city": "Kota",
+    "address.anyCity": "Kota mana saja",
+    "address.howMany": "Berapa (maksimal {max})",
+    "address.include": "Sertakan juga",
+    "address.name": "Nama",
+    "address.phone": "Telepon",
+    "address.email": "Email",
+    "address.generate": "Buat",
+    "address.note": "Hanya untuk pengujian. Alamat ini rekaan dan tidak bisa menerima surat.",
+    "address.empty": "Tekan Buat.",
+    "address.copyAll": "Salin semua"
+  }
+}

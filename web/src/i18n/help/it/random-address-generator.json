@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Scegli un paese e, se serve, una città precisa.",
+    "Scegli quanti indirizzi vuoi e quali dati aggiungere.",
+    "Premi Genera.",
+    "Copiane uno o tutti, oppure scarica un file CSV o JSON."
+  ],
+  "benefits": [
+    "Sette paesi, ogni indirizzo scritto come si usa sul posto.",
+    "Fino a 50 indirizzi alla volta, con download CSV e JSON.",
+    "I telefoni provengono solo da intervalli riservati alla finzione e le e-mail usano example.com.",
+    "Tutto viene creato sul tuo dispositivo, senza registrazione."
+  ],
+  "examples": [
+    "Stati Uniti: numero e via, poi Austin, TX 78701.",
+    "Regno Unito: via, città e un codice postale come M1 4QT su righe separate.",
+    "Germania: il numero segue la via e il codice postale precede la città."
+  ],
+  "faq": [
+    {
+      "q": "Sono indirizzi veri?",
+      "a": "No. Via, numero e nome sono casuali e non provengono da alcun archivio di indirizzi. La città e il formato del codice postale sono reali, quindi una via casuale potrebbe esistere."
+    },
+    {
+      "q": "Posso riceverci lettere o pacchi?",
+      "a": "No. Servono solo per i test e di solito non superano la verifica dell’indirizzo."
+    },
+    {
+      "q": "A cosa servono?",
+      "a": "Per provare moduli e pagamenti, riempire un database dimostrativo, bozze e documentazione. Non usarli per dare dati falsi a un’azienda o a un servizio."
+    },
+    {
+      "q": "Perché per alcuni paesi manca il telefono?",
+      "a": "Aggiungiamo solo numeri di intervalli riservati alla finzione. Dove non abbiamo potuto confermarne uno (Australia, Germania, Spagna), il telefono è omesso."
+    }
+  ]
+}

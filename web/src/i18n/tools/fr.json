@@ -901,6 +901,11 @@
       "name": "Calculateur d’augmentation de salaire",
       "title": "Augmentation - votre nouveau salaire",
       "summary": "Voyez le nouveau salaire, le supplément par mois et par an et l’effet de l’inflation."
+    },
+    "random-address-generator": {
+      "name": "Générateur d’adresses aléatoires",
+      "title": "Générateur d’adresses aléatoires pour les tests",
+      "summary": "Créez des adresses de test pour sept pays, pour vos formulaires et démos, à copier ou télécharger en CSV ou JSON."
     }
   }
 }

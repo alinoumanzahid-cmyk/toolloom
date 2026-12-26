@@ -901,6 +901,11 @@
       "name": "Calcolatore aumento di stipendio",
       "title": "Aumento - il tuo nuovo stipendio",
       "summary": "Vedi la nuova paga, l’extra mensile e annuo e la variazione al netto dell’inflazione."
+    },
+    "random-address-generator": {
+      "name": "Generatore di indirizzi casuali",
+      "title": "Generatore di indirizzi casuali per i test",
+      "summary": "Crea indirizzi di prova di sette paesi per moduli e demo, poi copiali o scaricali in CSV o JSON."
     }
   }
 }

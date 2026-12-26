@@ -901,6 +901,11 @@
       "name": "Gehaltserhöhungsrechner",
       "title": "Gehaltserhöhung - dein neues Gehalt",
       "summary": "Sieh den neuen Lohn, das Plus pro Monat und Jahr und die Änderung nach Inflation."
+    },
+    "random-address-generator": {
+      "name": "Zufallsadressen-Generator",
+      "title": "Zufallsadressen-Generator für Testdaten",
+      "summary": "Erfundene Testadressen aus sieben Ländern für Formulare und Demos erzeugen, kopieren oder als CSV oder JSON laden."
     }
   }
 }

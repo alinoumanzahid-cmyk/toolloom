@@ -1,0 +1,55 @@
+{
+  "slug": "random-address-generator",
+  "name": "Random Address Generator",
+  "category": "generators",
+  "title": "Random Address Generator - Test Data for US, UK and More",
+  "description": "Make up test addresses for forms in the US, UK, Canada, Australia, Germany, France and Spain. Copy them or download CSV or JSON. Free.",
+  "summary": "Make up test addresses for forms and demos in seven countries, then copy them or download a CSV or JSON file.",
+  "privacy": "🔒 Everything is made in your browser. Nothing is sent anywhere.",
+  "status": "published",
+  "howTo": [
+    "Choose a country, and a city if you need a particular one.",
+    "Choose how many addresses you want and which extra details to include.",
+    "Press Generate.",
+    "Copy one address or all of them, or download a CSV or JSON file."
+  ],
+  "benefits": [
+    "Seven countries, each written the way that country writes addresses.",
+    "Up to 50 addresses at a time, with CSV and JSON download.",
+    "Phone numbers come only from ranges set aside for fiction, and emails use example.com.",
+    "Made on your device, with no sign-up."
+  ],
+  "examples": [
+    "United States: street and number, then Austin, TX 78701.",
+    "United Kingdom: street, town and a postcode such as M1 4QT on separate lines.",
+    "Germany: the house number follows the street name, and the postcode comes before the city."
+  ],
+  "faq": [
+    {
+      "q": "Are these real addresses?",
+      "a": "No. The street, house number and name are random, and are not taken from any address database. The town and postcode format are real, so a random street could match an existing one by chance."
+    },
+    {
+      "q": "Can I receive post or parcels at them?",
+      "a": "No. They are for testing only and will usually fail address checks."
+    },
+    {
+      "q": "What can I use them for?",
+      "a": "Testing forms and checkouts, filling a demo database, design mock-ups and documentation. Do not use them to give false details to a business or service."
+    },
+    {
+      "q": "Why is there no phone number for some countries?",
+      "a": "We only add numbers from ranges set aside for fiction. Where we could not confirm such a range (Australia, Germany and Spain), the phone is left out."
+    }
+  ],
+  "related": [
+    "random-number-generator",
+    "uuid-generator",
+    "password-generator"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

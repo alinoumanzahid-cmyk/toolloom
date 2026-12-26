@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "Генератор адресов",
+    "address.country": "Страна",
+    "address.city": "Город",
+    "address.anyCity": "Любой город",
+    "address.howMany": "Сколько (до {max})",
+    "address.include": "Добавить",
+    "address.name": "Имя",
+    "address.phone": "Телефон",
+    "address.email": "Эл. почта",
+    "address.generate": "Создать",
+    "address.note": "Только для тестирования. Эти адреса вымышлены и не получают почту.",
+    "address.empty": "Нажмите «Создать».",
+    "address.copyAll": "Копировать всё"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "Adres üretici",
+    "address.country": "Ülke",
+    "address.city": "Şehir",
+    "address.anyCity": "Herhangi bir şehir",
+    "address.howMany": "Kaç tane (en fazla {max})",
+    "address.include": "Ayrıca ekle",
+    "address.name": "Ad",
+    "address.phone": "Telefon",
+    "address.email": "E-posta",
+    "address.generate": "Üret",
+    "address.note": "Yalnızca test içindir. Bu adresler uydurmadır ve posta alamaz.",
+    "address.empty": "Üret düğmesine basın.",
+    "address.copyAll": "Tümünü kopyala"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "مولد العناوين",
+    "address.country": "الدولة",
+    "address.city": "المدينة",
+    "address.anyCity": "أي مدينة",
+    "address.howMany": "العدد (حتى {max})",
+    "address.include": "تضمين أيضًا",
+    "address.name": "الاسم",
+    "address.phone": "الهاتف",
+    "address.email": "البريد الإلكتروني",
+    "address.generate": "إنشاء",
+    "address.note": "للاختبار فقط. هذه العناوين مختلقة ولا تستقبل البريد.",
+    "address.empty": "اضغط إنشاء.",
+    "address.copyAll": "نسخ الكل"
+  }
+}

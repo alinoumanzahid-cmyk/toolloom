@@ -43,6 +43,7 @@ export const SCREEN_TOOLS: Record<string, string> = {
   'base64-encoder-decoder': 'base64-encoder-decoder',
   'uuid-generator': 'uuid-generator',
   'random-number-generator': 'random-number-generator',
+  'random-address-generator': 'random-address-generator',
   'gpa-calculator': 'gpa-calculator',
   'sales-tax-calculator': 'tax-calculator',
   'vat-calculator': 'tax-calculator',

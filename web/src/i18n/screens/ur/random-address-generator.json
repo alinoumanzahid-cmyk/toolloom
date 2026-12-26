@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "ایڈریس جنریٹر",
+    "address.country": "ملک",
+    "address.city": "شہر",
+    "address.anyCity": "کوئی بھی شہر",
+    "address.howMany": "کتنے (زیادہ سے زیادہ {max})",
+    "address.include": "یہ بھی شامل کریں",
+    "address.name": "نام",
+    "address.phone": "فون",
+    "address.email": "ای میل",
+    "address.generate": "بنائیں",
+    "address.note": "صرف ٹیسٹنگ کے لیے۔ یہ پتے فرضی ہیں اور ان پر ڈاک نہیں آ سکتی۔",
+    "address.empty": "بنائیں دبائیں۔",
+    "address.copyAll": "سب کاپی کریں"
+  }
+}

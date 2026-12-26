@@ -901,6 +901,11 @@
       "name": "Calculadora de aumento salarial",
       "title": "Aumento salarial - seu novo salário",
       "summary": "Veja o novo salário, o extra por mês e por ano e a variação após a inflação."
+    },
+    "random-address-generator": {
+      "name": "Gerador de endereços aleatórios",
+      "title": "Gerador de endereços aleatórios para testes",
+      "summary": "Crie endereços de teste de sete países para formulários e demonstrações e copie ou baixe em CSV ou JSON."
     }
   }
 }

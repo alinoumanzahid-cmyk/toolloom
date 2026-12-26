@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Wähle ein Land und bei Bedarf eine bestimmte Stadt.",
+    "Wähle die Anzahl der Adressen und die zusätzlichen Angaben.",
+    "Klicke auf Erzeugen.",
+    "Kopiere eine oder alle Adressen oder lade eine CSV- oder JSON-Datei herunter."
+  ],
+  "benefits": [
+    "Sieben Länder, jede Adresse in der dort üblichen Schreibweise.",
+    "Bis zu 50 Adressen auf einmal, mit CSV- und JSON-Download.",
+    "Telefonnummern stammen nur aus für Fiktion reservierten Bereichen, E-Mails nutzen example.com.",
+    "Alles entsteht auf deinem Gerät, ohne Anmeldung."
+  ],
+  "examples": [
+    "USA: Hausnummer und Straße, dann Austin, TX 78701.",
+    "Großbritannien: Straße, Ort und eine Postleitzahl wie M1 4QT in eigenen Zeilen.",
+    "Deutschland: Die Hausnummer steht nach der Straße, die Postleitzahl vor dem Ort."
+  ],
+  "faq": [
+    {
+      "q": "Sind das echte Adressen?",
+      "a": "Nein. Straße, Hausnummer und Name sind zufällig und stammen aus keiner Adressdatenbank. Ort und Format der Postleitzahl sind echt, daher kann eine zufällige Straße zufällig existieren."
+    },
+    {
+      "q": "Kann ich dort Post oder Pakete empfangen?",
+      "a": "Nein. Sie dienen nur zum Testen und bestehen Adressprüfungen in der Regel nicht."
+    },
+    {
+      "q": "Wofür kann ich sie nutzen?",
+      "a": "Zum Testen von Formularen und Bestellvorgängen, für Demodatenbanken, Entwürfe und Dokumentation. Nutze sie nicht, um Firmen oder Diensten falsche Angaben zu machen."
+    },
+    {
+      "q": "Warum fehlt bei manchen Ländern die Telefonnummer?",
+      "a": "Wir ergänzen nur Nummern aus für Fiktion reservierten Bereichen. Wo wir keinen bestätigen konnten (Australien, Deutschland, Spanien), bleibt das Telefon weg."
+    }
+  ]
+}

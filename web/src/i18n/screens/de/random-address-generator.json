@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "Adressgenerator",
+    "address.country": "Land",
+    "address.city": "Stadt",
+    "address.anyCity": "Beliebige Stadt",
+    "address.howMany": "Anzahl (bis {max})",
+    "address.include": "Zusätzlich",
+    "address.name": "Name",
+    "address.phone": "Telefon",
+    "address.email": "E-Mail",
+    "address.generate": "Erzeugen",
+    "address.note": "Nur zum Testen. Diese Adressen sind erfunden und können keine Post empfangen.",
+    "address.empty": "Klicke auf Erzeugen.",
+    "address.copyAll": "Alle kopieren"
+  }
+}

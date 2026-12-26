@@ -901,6 +901,11 @@
       "name": "Calculadora de aumento de sueldo",
       "title": "Aumento de sueldo - tu nuevo salario",
       "summary": "Mira tu nuevo sueldo, el extra mensual y anual y el cambio descontando la inflación."
+    },
+    "random-address-generator": {
+      "name": "Generador de direcciones aleatorias",
+      "title": "Generador de direcciones aleatorias para pruebas",
+      "summary": "Crea direcciones de prueba de siete países para formularios y demos, y cópialas o descárgalas en CSV o JSON."
     }
   }
 }

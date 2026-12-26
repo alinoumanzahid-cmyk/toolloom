@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "地址生成器",
+    "address.country": "国家/地区",
+    "address.city": "城市",
+    "address.anyCity": "任意城市",
+    "address.howMany": "数量（最多 {max} 个）",
+    "address.include": "同时包含",
+    "address.name": "姓名",
+    "address.phone": "电话",
+    "address.email": "邮箱",
+    "address.generate": "生成",
+    "address.note": "仅供测试。这些地址是虚构的，无法收件。",
+    "address.empty": "请点击“生成”。",
+    "address.copyAll": "全部复制"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "strings": {
+    "address.label": "주소 생성기",
+    "address.country": "국가",
+    "address.city": "도시",
+    "address.anyCity": "모든 도시",
+    "address.howMany": "개수(최대 {max}개)",
+    "address.include": "추가 항목",
+    "address.name": "이름",
+    "address.phone": "전화번호",
+    "address.email": "이메일",
+    "address.generate": "생성",
+    "address.note": "테스트용입니다. 가상의 주소이므로 우편물을 받을 수 없습니다.",
+    "address.empty": "생성 버튼을 누르세요.",
+    "address.copyAll": "모두 복사"
+  }
+}

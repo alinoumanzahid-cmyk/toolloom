@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Elige un país y, si la necesitas, una ciudad concreta.",
+    "Elige cuántas direcciones quieres y qué datos añadir.",
+    "Pulsa Generar.",
+    "Copia una o todas, o descarga un archivo CSV o JSON."
+  ],
+  "benefits": [
+    "Siete países, cada dirección escrita como se escribe allí.",
+    "Hasta 50 direcciones a la vez, con descarga en CSV y JSON.",
+    "Los teléfonos salen solo de rangos reservados para la ficción y los correos usan example.com.",
+    "Se crea en tu dispositivo, sin registro."
+  ],
+  "examples": [
+    "Estados Unidos: calle y número, y luego Austin, TX 78701.",
+    "Reino Unido: calle, ciudad y un código postal como M1 4QT en líneas separadas.",
+    "Alemania: el número va después de la calle y el código postal antes de la ciudad."
+  ],
+  "faq": [
+    {
+      "q": "¿Son direcciones reales?",
+      "a": "No. La calle, el número y el nombre son aleatorios y no salen de ninguna base de datos de direcciones. La ciudad y el formato del código postal son reales, así que una calle al azar podría coincidir con una existente."
+    },
+    {
+      "q": "¿Puedo recibir cartas o paquetes en ellas?",
+      "a": "No. Son solo para pruebas y normalmente no pasan la verificación de direcciones."
+    },
+    {
+      "q": "¿Para qué sirven?",
+      "a": "Para probar formularios y pagos, llenar una base de datos de demostración, maquetas y documentación. No las uses para dar datos falsos a una empresa o servicio."
+    },
+    {
+      "q": "¿Por qué algunos países no tienen teléfono?",
+      "a": "Solo añadimos números de rangos reservados para la ficción. Donde no pudimos confirmar ese rango (Australia, Alemania y España), el teléfono se omite."
+    }
+  ]
+}

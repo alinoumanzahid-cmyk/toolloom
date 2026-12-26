@@ -901,6 +901,11 @@
       "name": "Kalkulator kenaikan gaji",
       "title": "Kenaikan gaji - gaji baru Anda",
       "summary": "Lihat upah baru, tambahan per bulan dan tahun, serta perubahan setelah inflasi."
+    },
+    "random-address-generator": {
+      "name": "Pembuat alamat acak",
+      "title": "Pembuat alamat acak untuk data uji formulir",
+      "summary": "Buat alamat uji dari tujuh negara untuk formulir dan demo, lalu salin atau unduh sebagai CSV atau JSON."
     }
   }
 }

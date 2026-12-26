@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Pilih negara, dan kota jika perlu.",
+    "Pilih jumlah alamat dan data tambahan yang disertakan.",
+    "Tekan Buat.",
+    "Salin satu atau semua alamat, atau unduh berkas CSV atau JSON."
+  ],
+  "benefits": [
+    "Tujuh negara, tiap alamat ditulis sesuai kebiasaan negaranya.",
+    "Hingga 50 alamat sekaligus, dengan unduhan CSV dan JSON.",
+    "Nomor telepon hanya dari rentang khusus fiksi, dan email memakai example.com.",
+    "Dibuat di perangkat Anda, tanpa daftar."
+  ],
+  "examples": [
+    "Amerika Serikat: nomor dan jalan, lalu Austin, TX 78701.",
+    "Inggris: jalan, kota, dan kode pos seperti M1 4QT pada baris terpisah.",
+    "Jerman: nomor rumah setelah nama jalan, kode pos sebelum kota."
+  ],
+  "faq": [
+    {
+      "q": "Apakah ini alamat asli?",
+      "a": "Tidak. Jalan, nomor, dan nama dibuat acak dan tidak diambil dari basis data alamat mana pun. Kota dan format kode posnya asli, jadi jalan acak bisa saja kebetulan ada."
+    },
+    {
+      "q": "Bisakah saya menerima surat atau paket di sana?",
+      "a": "Tidak. Alamat ini hanya untuk pengujian dan biasanya gagal dalam verifikasi alamat."
+    },
+    {
+      "q": "Untuk apa bisa dipakai?",
+      "a": "Menguji formulir dan pembayaran, mengisi basis data demo, rancangan, dan dokumentasi. Jangan dipakai untuk memberi data palsu kepada bisnis atau layanan."
+    },
+    {
+      "q": "Mengapa sebagian negara tidak ada nomor teleponnya?",
+      "a": "Kami hanya menambahkan nomor dari rentang khusus fiksi. Jika rentang itu tidak bisa kami pastikan (Australia, Jerman, Spanyol), nomor tidak disertakan."
+    }
+  ]
+}

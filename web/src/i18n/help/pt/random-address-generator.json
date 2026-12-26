@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Escolha um país e, se precisar, uma cidade específica.",
+    "Escolha quantos endereços quer e quais dados incluir.",
+    "Clique em Gerar.",
+    "Copie um ou todos, ou baixe um arquivo CSV ou JSON."
+  ],
+  "benefits": [
+    "Sete países, cada endereço escrito como se escreve lá.",
+    "Até 50 endereços por vez, com download em CSV e JSON.",
+    "Os telefones vêm apenas de faixas reservadas para ficção e os e-mails usam example.com.",
+    "Feito no seu aparelho, sem cadastro."
+  ],
+  "examples": [
+    "Estados Unidos: rua e número, depois Austin, TX 78701.",
+    "Reino Unido: rua, cidade e um código postal como M1 4QT em linhas separadas.",
+    "Alemanha: o número vem depois da rua e o código postal antes da cidade."
+  ],
+  "faq": [
+    {
+      "q": "São endereços reais?",
+      "a": "Não. A rua, o número e o nome são aleatórios e não vêm de nenhuma base de endereços. A cidade e o formato do código postal são reais, então uma rua sorteada pode coincidir com uma existente."
+    },
+    {
+      "q": "Posso receber cartas ou pacotes neles?",
+      "a": "Não. São apenas para testes e normalmente não passam na verificação de endereço."
+    },
+    {
+      "q": "Para que posso usar?",
+      "a": "Testar formulários e checkouts, preencher um banco de dados de demonstração, protótipos e documentação. Não use para dar dados falsos a uma empresa ou serviço."
+    },
+    {
+      "q": "Por que alguns países não têm telefone?",
+      "a": "Só incluímos números de faixas reservadas para ficção. Onde não conseguimos confirmar essa faixa (Austrália, Alemanha e Espanha), o telefone fica de fora."
+    }
+  ]
+}

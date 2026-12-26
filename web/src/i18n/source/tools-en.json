@@ -901,6 +901,11 @@
       "name": "Pay Raise Calculator",
       "title": "Pay Raise Calculator - New Salary After a Raise",
       "summary": "See your new pay after a raise, the extra per month and year, and the change after inflation."
+    },
+    "random-address-generator": {
+      "name": "Random Address Generator",
+      "title": "Random Address Generator - Test Data for US, UK and More",
+      "summary": "Make up test addresses for forms and demos in seven countries, then copy them or download a CSV or JSON file."
     }
   }
 }

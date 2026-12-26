@@ -21,7 +21,7 @@ const groups = {
   },
   dates: { calendar: 'age-calculator date-difference-calculator due-date-calculator time-zone-converter', timers: 'countdown-calculator online-timer stopwatch' },
   developer: { code: 'css-minifier html-formatter javascript-minifier json-formatter json-validator', data: 'base64-encoder-decoder csv-to-json json-to-csv jwt-decoder unix-timestamp-converter url-encoder-decoder uuid-generator' },
-  generators: { links: 'barcode-generator qr-code-generator url-shortener utm-link-builder', work: 'email-signature-generator invoice-generator', random: 'dice-roller random-number-generator random-picker-wheel' },
+  generators: { links: 'barcode-generator qr-code-generator url-shortener utm-link-builder', work: 'email-signature-generator invoice-generator', random: 'dice-roller random-number-generator random-picker-wheel random-address-generator' },
   images: { change: 'background-remover image-compressor image-cropper image-resizer image-rotator', formats: 'avif-to-jpg heic-to-jpg image-converter image-to-base64 image-to-pdf jpg-to-png png-to-jpg svg-to-png webp-converter', extract: 'color-picker image-to-text' },
   pdf: { organize: 'pdf-compressor pdf-merger pdf-page-deleter pdf-page-extractor pdf-rotator pdf-splitter reorder-pdf-pages', convert: 'jpg-to-pdf pdf-to-jpg pdf-to-text', stamp: 'add-page-numbers-to-pdf pdf-metadata-viewer pdf-watermark sign-pdf' },
   security: { passwords: 'password-generator password-strength-checker', hashes: 'hash-generator' },

@@ -901,6 +901,11 @@
       "name": "Maaş zammı hesaplayıcı",
       "title": "Maaş zammı - yeni ücretiniz",
       "summary": "Yeni ücreti, aylık ve yıllık farkı ve enflasyondan arındırılmış değişimi görün."
+    },
+    "random-address-generator": {
+      "name": "Rastgele adres üretici",
+      "title": "Rastgele adres üretici: formlar için test verisi",
+      "summary": "Formlar ve demolar için yedi ülkeden uydurma test adresleri üretin, kopyalayın veya CSV ya da JSON olarak indirin."
     }
   }
 }

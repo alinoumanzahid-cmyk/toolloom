@@ -1,0 +1,37 @@
+{
+  "howTo": [
+    "Choisissez un pays et, au besoin, une ville précise.",
+    "Choisissez le nombre d’adresses et les informations à ajouter.",
+    "Appuyez sur Générer.",
+    "Copiez une adresse ou toutes, ou téléchargez un fichier CSV ou JSON."
+  ],
+  "benefits": [
+    "Sept pays, chaque adresse écrite selon l’usage local.",
+    "Jusqu’à 50 adresses à la fois, avec export CSV et JSON.",
+    "Les téléphones viennent uniquement de plages réservées à la fiction et les e-mails utilisent example.com.",
+    "Tout est créé sur votre appareil, sans inscription."
+  ],
+  "examples": [
+    "États-Unis : numéro et rue, puis Austin, TX 78701.",
+    "Royaume-Uni : rue, ville et code postal comme M1 4QT sur des lignes séparées.",
+    "Allemagne : le numéro suit le nom de la rue et le code postal précède la ville."
+  ],
+  "faq": [
+    {
+      "q": "Ces adresses sont-elles réelles ?",
+      "a": "Non. La rue, le numéro et le nom sont aléatoires et ne viennent d’aucune base d’adresses. La ville et le format du code postal sont réels, donc une rue tirée au hasard peut exister."
+    },
+    {
+      "q": "Puis-je y recevoir du courrier ou des colis ?",
+      "a": "Non. Elles servent uniquement aux tests et échouent généralement à la vérification d’adresse."
+    },
+    {
+      "q": "À quoi peuvent-elles servir ?",
+      "a": "Tester des formulaires et des paiements, remplir une base de démonstration, des maquettes et de la documentation. Ne les utilisez pas pour donner de fausses informations à une entreprise ou un service."
+    },
+    {
+      "q": "Pourquoi certains pays n’ont-ils pas de téléphone ?",
+      "a": "Nous n’ajoutons que des numéros de plages réservées à la fiction. Quand nous n’avons pas pu confirmer une telle plage (Australie, Allemagne, Espagne), le téléphone est omis."
+    }
+  ]
+}
