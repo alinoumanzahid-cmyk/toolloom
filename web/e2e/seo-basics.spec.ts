@@ -30,3 +30,14 @@ test('results stay a proper list for screen readers', async ({ page }) => {
   await page.goto('/compound-interest-calculator');
   await expect(page.locator('dl.result-list').first()).not.toHaveAttribute('role', 'status');
 });
+
+test('pages improved from search data keep their guide and table', async ({ page }) => {
+  await page.goto('/es/fraction-calculator');
+  await expect(page).toHaveTitle(/Calculadora de fracciones online/);
+  await expect(page.getByRole('heading', { name: 'Cómo sumar y restar fracciones' })).toBeVisible();
+  await expect(page.locator('.info-table')).toContainText('0.125');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
+  await page.goto('/ja/average-calculator');
+  await expect(page).toHaveTitle(/平均計算サイト/);
+  await expect(page.getByRole('heading', { name: 'Excelで平均を求める方法' })).toBeVisible();
+});

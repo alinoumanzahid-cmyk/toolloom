@@ -33,5 +33,69 @@
       "q": "¿Qué pasa si los números son muy grandes?",
       "a": "La calculadora trabaja con números enteros de hasta unos nueve mil billones y te avisa cuando un resultado es demasiado grande."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo sumar y restar fracciones",
+      "paragraphs": [
+        "Si las fracciones tienen el mismo denominador, suma o resta solo los numeradores: 2/7 + 3/7 = 5/7.",
+        "Si el denominador es distinto, busca primero el mínimo común múltiplo (mcm). Para 3/4 + 5/6, el mcm de 4 y 6 es 12: 3/4 = 9/12 y 5/6 = 10/12, así que la suma es 19/12, es decir, 1 7/12. Para restar se hace igual: 5/6 − 1/4 = 10/12 − 3/12 = 7/12."
+      ]
+    },
+    {
+      "heading": "Cómo multiplicar y dividir fracciones",
+      "paragraphs": [
+        "Para multiplicar, multiplica los numeradores entre sí y los denominadores entre sí: 2/3 × 3/5 = 6/15, que se simplifica a 2/5.",
+        "Para dividir, invierte la segunda fracción y multiplica: 3/4 ÷ 2/5 = 3/4 × 5/2 = 15/8, o sea, 1 7/8. Los números mixtos se convierten antes en fracciones impropias: 2 1/3 = 7/3."
+      ]
+    },
+    {
+      "heading": "Simplificar fracciones y pasarlas a decimal",
+      "paragraphs": [
+        "Simplificar es dividir numerador y denominador entre su máximo común divisor (mcd). En 18/24 el mcd es 6, y queda 3/4. Para obtener el decimal, divide el numerador entre el denominador."
+      ],
+      "table": [
+        [
+          "Fracción",
+          "Decimal",
+          "Porcentaje"
+        ],
+        [
+          "1/2",
+          "0.5",
+          "50 %"
+        ],
+        [
+          "1/3",
+          "0.333…",
+          "33.33 %"
+        ],
+        [
+          "2/3",
+          "0.667…",
+          "66.67 %"
+        ],
+        [
+          "1/4",
+          "0.25",
+          "25 %"
+        ],
+        [
+          "3/4",
+          "0.75",
+          "75 %"
+        ],
+        [
+          "1/5",
+          "0.2",
+          "20 %"
+        ],
+        [
+          "1/8",
+          "0.125",
+          "12.5 %"
+        ]
+      ]
+    }
   ]
 }
