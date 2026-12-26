@@ -24,7 +24,7 @@
   "home.description": "Ferramentas online gratuitas para comprimir, redimensionar e converter imagens, trabalhar com PDF e vídeo, contar palavras e calcular idades, descontos, financiamentos e porcentagens. Funcionam no seu navegador, sem envio de arquivos e sem cadastro.",
   "home.kicker": "> roda no seu navegador",
   "home.h1": "Ferramentas online gratuitas que mantêm seus arquivos [[privados]]",
-  "home.lead": "Comprima, redimensione e converta imagens, trabalhe com PDF e texto, formate JSON e código e calcule idades, descontos, financiamentos e câmbio. Tudo roda no seu navegador, nada é enviado e não há nada para instalar.",
+  "home.lead": "Comprima, redimensione e converta imagens, trabalhe com PDF e texto, formate JSON e código e calcule idades, descontos, financiamentos e câmbio. Seus arquivos ficam no seu navegador e não há nada para instalar. A única ferramenta que salva algo no nosso servidor é o Encurtador de URL, que guarda os links que você encurta.",
   "home.point1": "Sem envio de arquivos",
   "home.point2": "Sem cadastro",
   "home.point3": "Grátis",

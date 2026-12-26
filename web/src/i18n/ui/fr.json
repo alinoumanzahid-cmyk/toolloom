@@ -24,7 +24,7 @@
   "home.description": "Outils en ligne gratuits pour compresser, redimensionner et convertir des images, travailler avec des PDF et des vidéos, compter des mots, et calculer des âges, des remises, des prêts et des pourcentages. Ils fonctionnent dans votre navigateur, sans envoi de fichiers et sans inscription.",
   "home.kicker": "> fonctionne dans votre navigateur",
   "home.h1": "Des outils en ligne gratuits qui gardent vos fichiers [[privés]]",
-  "home.lead": "Compressez, redimensionnez et convertissez des images, travaillez vos PDF et vos textes, formatez du JSON et du code, et calculez des âges, des remises, des prêts et des devises. Tout se passe dans votre navigateur : rien n'est envoyé et il n'y a rien à installer.",
+  "home.lead": "Compressez, redimensionnez et convertissez des images, travaillez vos PDF et vos textes, formatez du JSON et du code, et calculez des âges, des remises, des prêts et des devises. Vos fichiers restent dans votre navigateur et il n'y a rien à installer. Le seul outil qui enregistre quelque chose sur notre serveur est le raccourcisseur d'URL, qui conserve les liens que vous raccourcissez.",
   "home.point1": "Aucun envoi de fichier",
   "home.point2": "Sans inscription",
   "home.point3": "Gratuit",
