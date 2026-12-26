@@ -3,7 +3,7 @@
 | # | Where | Cost | Account | Checked on their page? |
 |---|---|---|---|---|
 | 1 | Vucense, https://vucense.com/tools/apply/ (privacy tools) | Free | Email only | **Submitted 26 Dec 2026**, awaiting editor |
-| 2 | SaaSHub, https://www.saashub.com/submit | Free | Yes | **Submitted by you 26 Dec 2026**, awaiting approval |
+| 2 | SaaSHub, https://www.saashub.com/submit | Free | Yes | **Submitted and verified by you 26 Dec 2026**, awaiting approval |
 | 3 | Hacker News "Show HN", https://news.ycombinator.com/submit | Free | Yes; be around to answer | Rules yes |
 | 4 | Product Hunt launch (account made 22 Dec) | Free | Have it | Not rechecked |
 | 5 | Reddit r/SideProject, r/InternetIsBeautiful (from about 29 Dec) | Free | Have it; you post | No, read each rule first |
