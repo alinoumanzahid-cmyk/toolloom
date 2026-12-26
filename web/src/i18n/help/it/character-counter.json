@@ -40,5 +40,63 @@
       "q": "Il mio testo viene salvato o inviato da qualche parte?",
       "a": "No. Tutto avviene nel tuo browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Limiti di caratteri per post, messaggi e risultati di ricerca",
+      "paragraphs": [
+        "Questi sono i limiti che si controllano più spesso. Le piattaforme ogni tanto li cambiano, e i motori di ricerca tagliano titoli e descrizioni in base alla larghezza sullo schermo: considera quei due valori come indicativi."
+      ],
+      "table": [
+        [
+          "Dove",
+          "Caratteri"
+        ],
+        [
+          "Post su X (account standard)",
+          "280"
+        ],
+        [
+          "SMS (uno solo)",
+          "160"
+        ],
+        [
+          "Meta title",
+          "circa 60"
+        ],
+        [
+          "Meta description",
+          "circa 160"
+        ],
+        [
+          "Didascalia di Instagram",
+          "2.200"
+        ],
+        [
+          "Bio di Instagram",
+          "150"
+        ],
+        [
+          "Post su LinkedIn",
+          "3.000"
+        ],
+        [
+          "Titolo di un video YouTube",
+          "100"
+        ]
+      ]
+    },
+    {
+      "heading": "Con o senza spazi?",
+      "paragraphs": [
+        "I post sui social e gli SMS contano ogni spazio e ogni a capo. Alcuni lavori di scrittura o traduzione indicano la lunghezza senza spazi, quindi controlla cosa ti è stato chiesto. Per esempio, «Ciao a tutti» ha 12 caratteri con gli spazi e 10 senza."
+      ]
+    },
+    {
+      "heading": "Perché un SMS può dividersi prima dei 160 caratteri",
+      "paragraphs": [
+        "Un SMS contiene 160 caratteri solo se tutti fanno parte dell'alfabeto SMS di base. Basta un emoji, o una lettera fuori da quell'alfabeto, per abbassare a 70 il limite di tutto il messaggio. I messaggi più lunghi vengono inviati in parti da 153 caratteri, o da 67 con quei caratteri."
+      ]
+    }
   ]
 }

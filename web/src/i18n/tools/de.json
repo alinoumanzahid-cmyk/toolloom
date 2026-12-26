@@ -669,8 +669,8 @@
     },
     "word-counter": {
       "name": "Wörter zählen",
-      "title": "Wörter zählen - Wörter, Zeichen und Sätze zählen",
-      "summary": "Fügen Sie Ihren Text ein oder tippen Sie ihn, um die Anzahl von Wörtern, Zeichen, Sätzen und Absätzen mit Lesezeit zu sehen."
+      "title": "Wörter zählen: Text und Zeichen online zählen",
+      "summary": "Wörter zählen online: Text einfügen und sofort Wörter, Zeichen, Sätze, Absätze und Lesezeit des Textes sehen."
     },
     "file-size-calculator": {
       "name": "Dateigrößen-Rechner",

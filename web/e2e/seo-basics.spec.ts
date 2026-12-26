@@ -41,3 +41,15 @@ test('pages improved from search data keep their guide and table', async ({ page
   await expect(page).toHaveTitle(/平均計算サイト/);
   await expect(page.getByRole('heading', { name: 'Excelで平均を求める方法' })).toBeVisible();
 });
+
+test('counter pages keep their new titles and guides', async ({ page }) => {
+  await page.goto('/character-counter');
+  await expect(page).toHaveTitle(/Check Character Count Online/);
+  await expect(page.getByRole('heading', { name: 'With or without spaces?' })).toBeVisible();
+  await expect(page.locator('.info-table')).toContainText('2,200');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
+  await page.goto('/de/word-counter');
+  await expect(page).toHaveTitle(/Text und Zeichen online zählen/);
+  await expect(page.locator('.info-table')).toContainText('Sprechzeit');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true);
+});

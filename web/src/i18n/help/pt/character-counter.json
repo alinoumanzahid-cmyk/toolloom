@@ -1,4 +1,102 @@
-{"howTo":["Digite ou cole o texto na caixa.","Veja as contagens: com espaços, sem espaços, letras, dígitos e mais.","Escolha um limite, como 280 para um post curto ou 160 para uma descrição meta.","O contador mostra quantos caracteres ainda restam ou quantos passaram do limite."],
-"benefits":["Contagens em tempo real de caracteres com e sem espaços, letras, dígitos, espaços, pontuação e linhas.","Limites prontos para posts, mensagens de texto, títulos e descrições de busca, ou defina o seu.","Conta emojis e letras acentuadas como um caractere cada, como a maioria das plataformas.","Privado e instantâneo: seu texto nunca sai do navegador."],
-"examples":["A frase Olá, mundo! tem 11 caracteres, 10 sem o espaço, e 2 deles são pontuação.","Um post de 281 caracteres passa 1 do limite de 280."],
-"faq":[{"q":"Os espaços contam como caracteres?","a":"Sim, espaços são caracteres. O contador mostra o total com espaços e sem espaços, para você usar o que a sua plataforma pedir."},{"q":"Como os emojis são contados?","a":"Aqui, cada emoji conta como um caractere. Algumas plataformas contam certos emojis como dois, então deixe uma folga se estiver perto do limite."},{"q":"Qual é um bom tamanho para a descrição meta?","a":"Os buscadores costumam mostrar cerca de 150 a 160 caracteres, e descrições mais longas são cortadas. Um título de cerca de 50 a 60 caracteres aparece por inteiro."},{"q":"Qual é o limite de uma mensagem de texto?","a":"Um SMS comporta 160 caracteres no alfabeto básico. Mensagens maiores são divididas, e as que têm emojis ou algumas letras não latinas têm um limite menor."},{"q":"Qual a diferença para o Contador de Palavras?","a":"O Contador de Palavras foca em palavras, frases e tempo de leitura. Esta ferramenta foca na contagem exata de caracteres e nos limites."},{"q":"Meu texto é salvo ou enviado para algum lugar?","a":"Não. Tudo acontece no seu navegador."}]}
+{
+  "howTo": [
+    "Digite ou cole o texto na caixa.",
+    "Veja as contagens: com espaços, sem espaços, letras, dígitos e mais.",
+    "Escolha um limite, como 280 para um post curto ou 160 para uma descrição meta.",
+    "O contador mostra quantos caracteres ainda restam ou quantos passaram do limite."
+  ],
+  "benefits": [
+    "Contagens em tempo real de caracteres com e sem espaços, letras, dígitos, espaços, pontuação e linhas.",
+    "Limites prontos para posts, mensagens de texto, títulos e descrições de busca, ou defina o seu.",
+    "Conta emojis e letras acentuadas como um caractere cada, como a maioria das plataformas.",
+    "Privado e instantâneo: seu texto nunca sai do navegador."
+  ],
+  "examples": [
+    "A frase Olá, mundo! tem 11 caracteres, 10 sem o espaço, e 2 deles são pontuação.",
+    "Um post de 281 caracteres passa 1 do limite de 280."
+  ],
+  "faq": [
+    {
+      "q": "Os espaços contam como caracteres?",
+      "a": "Sim, espaços são caracteres. O contador mostra o total com espaços e sem espaços, para você usar o que a sua plataforma pedir."
+    },
+    {
+      "q": "Como os emojis são contados?",
+      "a": "Aqui, cada emoji conta como um caractere. Algumas plataformas contam certos emojis como dois, então deixe uma folga se estiver perto do limite."
+    },
+    {
+      "q": "Qual é um bom tamanho para a descrição meta?",
+      "a": "Os buscadores costumam mostrar cerca de 150 a 160 caracteres, e descrições mais longas são cortadas. Um título de cerca de 50 a 60 caracteres aparece por inteiro."
+    },
+    {
+      "q": "Qual é o limite de uma mensagem de texto?",
+      "a": "Um SMS comporta 160 caracteres no alfabeto básico. Mensagens maiores são divididas, e as que têm emojis ou algumas letras não latinas têm um limite menor."
+    },
+    {
+      "q": "Qual a diferença para o Contador de Palavras?",
+      "a": "O Contador de Palavras foca em palavras, frases e tempo de leitura. Esta ferramenta foca na contagem exata de caracteres e nos limites."
+    },
+    {
+      "q": "Meu texto é salvo ou enviado para algum lugar?",
+      "a": "Não. Tudo acontece no seu navegador."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Limites de caracteres para posts, mensagens e buscas",
+      "paragraphs": [
+        "Estes são os limites mais consultados. As plataformas os mudam de vez em quando, e os buscadores cortam títulos e descrições pela largura na tela, então considere esses dois como referência."
+      ],
+      "table": [
+        [
+          "Onde",
+          "Caracteres"
+        ],
+        [
+          "Post no X (conta padrão)",
+          "280"
+        ],
+        [
+          "Mensagem de texto (um SMS)",
+          "160"
+        ],
+        [
+          "Meta title",
+          "cerca de 60"
+        ],
+        [
+          "Meta description",
+          "cerca de 160"
+        ],
+        [
+          "Legenda no Instagram",
+          "2.200"
+        ],
+        [
+          "Bio do Instagram",
+          "150"
+        ],
+        [
+          "Post no LinkedIn",
+          "3.000"
+        ],
+        [
+          "Título de vídeo no YouTube",
+          "100"
+        ]
+      ]
+    },
+    {
+      "heading": "Com ou sem espaços?",
+      "paragraphs": [
+        "Posts em redes sociais e SMS contam cada espaço e cada quebra de linha. Alguns trabalhos de redação ou tradução definem o tamanho sem espaços, então confira qual foi pedido. Por exemplo, “Olá, mundo!” tem 11 caracteres com o espaço e 10 sem ele."
+      ]
+    },
+    {
+      "heading": "Por que um SMS pode ser dividido antes de 160 caracteres",
+      "paragraphs": [
+        "Um SMS comporta 160 caracteres somente quando todos fazem parte do alfabeto básico de SMS. Um único emoji, ou uma letra fora desse alfabeto, reduz o limite da mensagem inteira para 70. Mensagens maiores são enviadas em partes de 153 caracteres, ou de 67 com esses caracteres."
+      ]
+    }
+  ]
+}

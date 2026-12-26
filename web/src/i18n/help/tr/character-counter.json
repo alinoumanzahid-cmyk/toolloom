@@ -40,5 +40,63 @@
       "q": "Metnim kaydediliyor veya bir yere gönderiliyor mu?",
       "a": "Hayır. Her şey tarayıcınızda olur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Gönderi, mesaj ve arama sonuçları için karakter sınırları",
+      "paragraphs": [
+        "En sık kontrol edilen sınırlar bunlardır. Platformlar bunları zaman zaman değiştirir; arama motorları da başlık ve açıklamaları ekrandaki genişliğe göre keser, bu yüzden o iki değeri yaklaşık kabul edin."
+      ],
+      "table": [
+        [
+          "Nerede",
+          "Karakter"
+        ],
+        [
+          "X gönderisi (standart hesap)",
+          "280"
+        ],
+        [
+          "Kısa mesaj (tek SMS)",
+          "160"
+        ],
+        [
+          "Meta başlık",
+          "yaklaşık 60"
+        ],
+        [
+          "Meta açıklama",
+          "yaklaşık 160"
+        ],
+        [
+          "Instagram gönderi açıklaması",
+          "2.200"
+        ],
+        [
+          "Instagram biyografisi",
+          "150"
+        ],
+        [
+          "LinkedIn gönderisi",
+          "3.000"
+        ],
+        [
+          "YouTube video başlığı",
+          "100"
+        ]
+      ]
+    },
+    {
+      "heading": "Boşluklu mu, boşluksuz mu?",
+      "paragraphs": [
+        "Sosyal medya gönderileri ve SMS'ler her boşluğu ve satır sonunu sayar. Bazı yazı ve çeviri işleri uzunluğu boşluksuz belirtir; hangisinin istendiğini kontrol edin. Örneğin “Merhaba, dünya!” boşlukla 15, boşluksuz 14 karakterdir."
+      ]
+    },
+    {
+      "heading": "Bir SMS neden 160 karakterden önce bölünebilir?",
+      "paragraphs": [
+        "Bir SMS, yalnızca tüm karakterler temel SMS alfabesindeyse 160 karakter alır. Tek bir emoji veya bu alfabenin dışındaki bir harf, mesajın tamamı için sınırı 70'e düşürür. Daha uzun mesajlar 153 karakterlik, bu tür karakterler varsa 67 karakterlik parçalar halinde gönderilir."
+      ]
+    }
   ]
 }

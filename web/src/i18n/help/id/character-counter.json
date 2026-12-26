@@ -40,5 +40,63 @@
       "q": "Apakah teks saya disimpan atau dikirim ke mana pun?",
       "a": "Tidak. Semuanya berjalan di browser Anda."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Batas karakter untuk postingan, pesan, dan hasil pencarian",
+      "paragraphs": [
+        "Inilah batas yang paling sering dicek. Platform kadang mengubahnya, dan mesin pencari memotong judul serta deskripsi menurut lebar di layar, jadi anggap dua nilai itu sebagai panduan."
+      ],
+      "table": [
+        [
+          "Tempat",
+          "Karakter"
+        ],
+        [
+          "Postingan X (akun standar)",
+          "280"
+        ],
+        [
+          "Pesan teks (satu SMS)",
+          "160"
+        ],
+        [
+          "Meta title",
+          "sekitar 60"
+        ],
+        [
+          "Meta description",
+          "sekitar 160"
+        ],
+        [
+          "Caption Instagram",
+          "2.200"
+        ],
+        [
+          "Bio Instagram",
+          "150"
+        ],
+        [
+          "Postingan LinkedIn",
+          "3.000"
+        ],
+        [
+          "Judul video YouTube",
+          "100"
+        ]
+      ]
+    },
+    {
+      "heading": "Dengan atau tanpa spasi?",
+      "paragraphs": [
+        "Postingan media sosial dan SMS menghitung setiap spasi dan baris baru. Sebagian pekerjaan menulis atau menerjemahkan menentukan panjang tanpa spasi, jadi periksa mana yang diminta. Contohnya, “Halo, dunia!” berisi 12 karakter dengan spasi dan 11 tanpa spasi."
+      ]
+    },
+    {
+      "heading": "Mengapa SMS bisa terbagi sebelum 160 karakter",
+      "paragraphs": [
+        "Satu SMS memuat 160 karakter hanya jika semuanya termasuk alfabet SMS dasar. Satu emoji, atau huruf di luar alfabet itu, menurunkan batas seluruh pesan menjadi 70. Pesan yang lebih panjang dikirim dalam bagian berisi 153 karakter, atau 67 jika ada karakter tersebut."
+      ]
+    }
   ]
 }

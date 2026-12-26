@@ -40,5 +40,63 @@
       "q": "Mon texte est-il enregistré ou envoyé quelque part ?",
       "a": "Non. Tout se passe dans votre navigateur."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Limites de caractères pour les posts, les messages et les recherches",
+      "paragraphs": [
+        "Voici les limites les plus souvent vérifiées. Les plateformes les modifient de temps en temps, et les moteurs de recherche coupent titres et descriptions selon leur largeur à l'écran : ces deux valeurs sont donc indicatives."
+      ],
+      "table": [
+        [
+          "Où",
+          "Caractères"
+        ],
+        [
+          "Post sur X (compte standard)",
+          "280"
+        ],
+        [
+          "SMS (un seul)",
+          "160"
+        ],
+        [
+          "Balise title",
+          "environ 60"
+        ],
+        [
+          "Meta description",
+          "environ 160"
+        ],
+        [
+          "Légende Instagram",
+          "2 200"
+        ],
+        [
+          "Bio Instagram",
+          "150"
+        ],
+        [
+          "Post LinkedIn",
+          "3 000"
+        ],
+        [
+          "Titre d'une vidéo YouTube",
+          "100"
+        ]
+      ]
+    },
+    {
+      "heading": "Avec ou sans espaces ?",
+      "paragraphs": [
+        "Les réseaux sociaux et les SMS comptent chaque espace et chaque retour à la ligne. Certaines commandes de rédaction ou de traduction fixent la longueur sans les espaces : vérifiez ce qui est demandé. Par exemple, « Bonjour à tous » compte 14 caractères avec les espaces et 12 sans."
+      ]
+    },
+    {
+      "heading": "Pourquoi un SMS peut être coupé avant 160 caractères",
+      "paragraphs": [
+        "Un SMS ne contient 160 caractères que si tous font partie de l'alphabet SMS de base. Un seul emoji, ou une lettre hors de cet alphabet, abaisse la limite de tout le message à 70. Les messages plus longs sont envoyés en parties de 153 caractères, ou de 67 avec ces caractères."
+      ]
+    }
   ]
 }

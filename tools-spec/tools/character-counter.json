@@ -2,8 +2,8 @@
   "slug": "character-counter",
   "name": "Character Counter",
   "category": "text",
-  "title": "Character Counter - Count Characters and Check Limits",
-  "description": "Count characters with and without spaces, and see how many you have left for X posts, SMS, meta titles and descriptions. Free and private.",
+  "title": "Character Counter - Check Character Count Online",
+  "description": "Free character counter: see how many characters your text has, with and without spaces, and check limits for X posts, SMS, Instagram and meta tags.",
   "summary": "Count the characters in your text and see how many are left for common limits such as a post, a text message or a search result description.",
   "privacy": "🔒 Your text stays in your browser. Nothing is uploaded.",
   "status": "published",
@@ -56,5 +56,63 @@
     "web",
     "android",
     "ios"
+  ],
+  "sections": [
+    {
+      "heading": "Character limits for posts, messages and search results",
+      "paragraphs": [
+        "These are the limits people check most often. Platforms change them from time to time, and search engines cut titles and descriptions by width on screen, so treat those two as a guide."
+      ],
+      "table": [
+        [
+          "Where",
+          "Characters"
+        ],
+        [
+          "X post (standard account)",
+          "280"
+        ],
+        [
+          "Text message (one SMS)",
+          "160"
+        ],
+        [
+          "Meta title",
+          "about 60"
+        ],
+        [
+          "Meta description",
+          "about 160"
+        ],
+        [
+          "Instagram caption",
+          "2,200"
+        ],
+        [
+          "Instagram bio",
+          "150"
+        ],
+        [
+          "LinkedIn post",
+          "3,000"
+        ],
+        [
+          "YouTube video title",
+          "100"
+        ]
+      ]
+    },
+    {
+      "heading": "With or without spaces?",
+      "paragraphs": [
+        "Social posts and text messages count every space and line break. Some writing and translation jobs set the length without spaces, so check which one you were asked for. For example, “Hello, world!” is 13 characters with its space and 12 without it."
+      ]
+    },
+    {
+      "heading": "Why a text message can split before 160 characters",
+      "paragraphs": [
+        "One SMS holds 160 characters only when every character is in the basic SMS alphabet. A single emoji, or a letter outside that alphabet, lowers the limit for the whole message to 70. Longer messages are sent in parts of 153 characters each, or 67 with such characters."
+      ]
+    }
   ]
 }

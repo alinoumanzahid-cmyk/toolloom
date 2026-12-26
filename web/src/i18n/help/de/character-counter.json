@@ -40,5 +40,63 @@
       "q": "Wird mein Text gespeichert oder irgendwohin gesendet?",
       "a": "Nein. Alles geschieht in Ihrem Browser."
     }
+  ],
+  "sections": [
+    {
+      "heading": "Zeichenlimits für Beiträge, Nachrichten und Suchergebnisse",
+      "paragraphs": [
+        "Diese Limits werden am häufigsten geprüft. Plattformen ändern sie gelegentlich, und Suchmaschinen kürzen Titel und Beschreibungen nach der Breite auf dem Bildschirm. Diese beiden Werte sind daher nur Richtwerte."
+      ],
+      "table": [
+        [
+          "Wo",
+          "Zeichen"
+        ],
+        [
+          "Beitrag auf X (Standardkonto)",
+          "280"
+        ],
+        [
+          "Textnachricht (eine SMS)",
+          "160"
+        ],
+        [
+          "Meta-Titel",
+          "etwa 60"
+        ],
+        [
+          "Meta-Beschreibung",
+          "etwa 160"
+        ],
+        [
+          "Bildunterschrift auf Instagram",
+          "2.200"
+        ],
+        [
+          "Instagram-Biografie",
+          "150"
+        ],
+        [
+          "Beitrag auf LinkedIn",
+          "3.000"
+        ],
+        [
+          "Titel eines YouTube-Videos",
+          "100"
+        ]
+      ]
+    },
+    {
+      "heading": "Mit oder ohne Leerzeichen?",
+      "paragraphs": [
+        "Social-Media-Beiträge und SMS zählen jedes Leerzeichen und jeden Zeilenumbruch mit. Manche Schreib- und Übersetzungsaufträge geben die Länge ohne Leerzeichen an, prüfen Sie also, was verlangt ist. „Hallo, Welt!“ hat zum Beispiel 12 Zeichen mit Leerzeichen und 11 ohne."
+      ]
+    },
+    {
+      "heading": "Warum eine SMS schon vor 160 Zeichen geteilt werden kann",
+      "paragraphs": [
+        "Eine SMS fasst nur dann 160 Zeichen, wenn alle Zeichen zum SMS-Grundalphabet gehören. Ein einziges Emoji oder ein Buchstabe außerhalb dieses Alphabets senkt das Limit der ganzen Nachricht auf 70. Längere Nachrichten werden in Teile zu je 153 Zeichen geteilt, mit solchen Zeichen in Teile zu je 67."
+      ]
+    }
   ]
 }

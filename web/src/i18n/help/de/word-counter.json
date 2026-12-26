@@ -40,5 +40,59 @@
       "q": "Was zählt als Absatz?",
       "a": "Ein Textblock, der durch mindestens eine Leerzeile vom nächsten getrennt ist."
     }
+  ],
+  "sections": [
+    {
+      "heading": "So werden die Wörter in Ihrem Text gezählt",
+      "paragraphs": [
+        "Als Wort zählt jede Zeichenfolge zwischen Leerzeichen, Tabulatoren oder Zeilenumbrüchen. „E-Mail“ ist also ein Wort, und auch eine Zahl wie 2026 zählt mit.",
+        "Ein Gedankenstrich mit Leerzeichen davor und danach wird ebenfalls als Wort gezählt. Deshalb kann das Ergebnis leicht von dem Ihres Schreibprogramms abweichen. Zählt ein Auftraggeber oder eine Hochschule mit einem bestimmten Programm, ist dessen Zahl maßgeblich."
+      ]
+    },
+    {
+      "heading": "Wie lang ist mein Text? Lesezeit und Sprechzeit",
+      "paragraphs": [
+        "Für eine Rede oder ein Video hilft die Wortzahl beim Planen. Die Tabelle rechnet mit 200 Wörtern pro Minute beim Lesen und 130 beim Sprechen. Das Tool oben rundet auf volle Minuten auf."
+      ],
+      "table": [
+        [
+          "Wörter",
+          "Lesezeit",
+          "Sprechzeit"
+        ],
+        [
+          "130",
+          "ca. 40 Sekunden",
+          "ca. 1 Minute"
+        ],
+        [
+          "250",
+          "ca. 1,3 Minuten",
+          "ca. 2 Minuten"
+        ],
+        [
+          "500",
+          "ca. 2,5 Minuten",
+          "ca. 4 Minuten"
+        ],
+        [
+          "1.000",
+          "ca. 5 Minuten",
+          "ca. 8 Minuten"
+        ],
+        [
+          "2.000",
+          "ca. 10 Minuten",
+          "ca. 15 Minuten"
+        ]
+      ]
+    },
+    {
+      "heading": "Zeichen zählen: mit oder ohne Leerzeichen?",
+      "paragraphs": [
+        "Viele Formulare und soziale Netzwerke zählen Leerzeichen mit. Manche Vorgaben nennen dagegen Zeichen ohne Leerzeichen. Beide Werte stehen oben nebeneinander.",
+        "In Verlagen ist außerdem die Normseite üblich: 30 Zeilen mit höchstens 60 Anschlägen, also höchstens 1.800 Zeichen einschließlich Leerzeichen."
+      ]
+    }
   ]
 }
