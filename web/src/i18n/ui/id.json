@@ -66,7 +66,7 @@
   "tool.seeAll": "Lihat semua {n}",
   "tool.englishNote": "Untuk saat ini, alat itu sendiri dan teks bantuan di bawah masih dalam bahasa Inggris.",
   "consent.label": "Persetujuan cookie",
-  "consent.text": "Kami ingin memakai Google Analytics untuk menghitung kunjungan dan melihat alat mana yang digunakan orang. Layanan ini memasang cookie. File dan teks Anda tidak pernah keluar dari perangkat Anda, apa pun pilihan Anda.",
+  "consent.text": "Izinkan cookie Google Analytics untuk menghitung kunjungan dan pemakaian alat? File Anda tetap di perangkat Anda.",
   "consent.privacy": "Kebijakan Privasi",
   "consent.decline": "Tolak",
   "consent.accept": "Terima",

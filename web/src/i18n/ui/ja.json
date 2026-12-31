@@ -66,7 +66,7 @@
   "tool.seeAll": "{n}個すべてを見る",
   "tool.englishNote": "ツール本体と以下のヘルプテキストは、現在のところ英語のみです。",
   "consent.label": "Cookieの同意",
-  "consent.text": "訪問数やよく使われているツールを把握するため、Google Analyticsの利用をお願いしています。Cookieが使用されます。どちらを選んでも、ファイルやテキストがお使いのデバイスの外に出ることはありません。",
+  "consent.text": "訪問数とツールの利用状況を数えるため、Google Analytics の Cookie を許可しますか？ファイルは端末内にとどまります。",
   "consent.privacy": "プライバシーポリシー",
   "consent.decline": "拒否",
   "consent.accept": "同意する",

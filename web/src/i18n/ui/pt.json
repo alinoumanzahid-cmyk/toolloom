@@ -66,7 +66,7 @@
   "tool.seeAll": "Ver todas as {n}",
   "tool.englishNote": "Por enquanto, a ferramenta e o texto de ajuda abaixo estão em inglês.",
   "consent.label": "Consentimento de cookies",
-  "consent.text": "Gostaríamos de usar o Google Analytics para contar visitas e ver quais ferramentas as pessoas usam. Ele define cookies. Seus arquivos e textos nunca saem do seu dispositivo, em nenhum dos casos.",
+  "consent.text": "Permitir cookies do Google Analytics para contar visitas e uso das ferramentas? Seus arquivos ficam no seu dispositivo.",
   "consent.privacy": "Política de Privacidade",
   "consent.decline": "Recusar",
   "consent.accept": "Aceitar",

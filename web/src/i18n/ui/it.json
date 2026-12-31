@@ -66,7 +66,7 @@
  "tool.seeAll": "Vedi tutti i {n}",
  "tool.englishNote": "Per ora lo strumento e i testi di aiuto qui sotto sono in inglese.",
  "consent.label": "Consenso ai cookie",
- "consent.text": "Vorremmo usare Google Analytics per contare le visite e capire quali strumenti vengono usati. Imposta dei cookie. In ogni caso i tuoi file e i tuoi testi non lasciano mai il tuo dispositivo.",
+ "consent.text": "Consenti i cookie di Google Analytics per contare visite e uso degli strumenti? I tuoi file restano sul tuo dispositivo.",
  "consent.privacy": "Informativa sulla privacy",
  "consent.decline": "Rifiuta",
  "consent.accept": "Accetta",

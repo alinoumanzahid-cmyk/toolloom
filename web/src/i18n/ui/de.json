@@ -66,7 +66,7 @@
   "tool.seeAll": "Alle {n} anzeigen",
   "tool.englishNote": "Das Tool selbst und der Hilfetext unten sind vorerst auf Englisch.",
   "consent.label": "Cookie-Einwilligung",
-  "consent.text": "Wir möchten Google Analytics nutzen, um Besuche zu zählen und zu sehen, welche Tools verwendet werden. Dabei werden Cookies gesetzt. Ihre Dateien und Texte verlassen in jedem Fall nie Ihr Gerät.",
+  "consent.text": "Google-Analytics-Cookies zum Zählen von Besuchen und Tool-Nutzung erlauben? Deine Dateien bleiben auf deinem Gerät.",
   "consent.privacy": "Datenschutzerklärung",
   "consent.decline": "Ablehnen",
   "consent.accept": "Akzeptieren",

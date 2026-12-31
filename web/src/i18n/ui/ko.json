@@ -66,7 +66,7 @@
   "tool.seeAll": "{n}개 모두 보기",
   "tool.englishNote": "도구 자체와 아래 도움말은 아직 영어로만 제공돼요.",
   "consent.label": "쿠키 동의",
-  "consent.text": "방문 수를 집계하고 어떤 도구가 쓰이는지 파악하기 위해 Google Analytics를 사용하려고 합니다. 쿠키가 설정되며, 선택과 관계없이 파일과 텍스트는 기기 밖으로 나가지 않아요.",
+  "consent.text": "방문 수와 도구 사용을 집계하기 위한 Google Analytics 쿠키를 허용할까요? 파일은 기기에만 남습니다.",
   "consent.privacy": "개인정보 처리방침",
   "consent.decline": "거부",
   "consent.accept": "동의",

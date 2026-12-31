@@ -66,7 +66,7 @@
   "tool.seeAll": "{n} aracın tümünü gör",
   "tool.englishNote": "Aracın kendisi ve aşağıdaki yardım metni şimdilik İngilizcedir.",
   "consent.label": "Çerez onayı",
-  "consent.text": "Ziyaretleri saymak ve insanların hangi araçları kullandığını görmek için Google Analytics kullanmak istiyoruz. Çerez bırakır. Hangi seçeneği seçerseniz seçin, dosyalarınız ve metinleriniz cihazınızdan asla çıkmaz.",
+  "consent.text": "Ziyaretleri ve araç kullanımını saymak için Google Analytics çerezlerine izin verilsin mi? Dosyalarınız cihazınızda kalır.",
   "consent.privacy": "Gizlilik Politikası",
   "consent.decline": "Reddet",
   "consent.accept": "Kabul et",
