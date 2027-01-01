@@ -16,7 +16,7 @@
     "Private: images are processed on your device and are never sent to a server.",
     "Faster pages and emails: smaller images load quicker and fit under attachment limits.",
     "Full control: adjust quality yourself and see the exact result before you download.",
-    "No sign-up, no watermark and no limit on the number of images."
+    "No sign-up, no watermark, and up to 50 images at a time."
   ],
   "examples": [
     "A 4.2 MB phone photo saved as WebP at 75% quality is typically well under 1 MB, with no visible difference at normal viewing size.",
