@@ -49,7 +49,7 @@ describe('pdf image compression', () => {
   });
   it('keeps the original when the new version is not smaller', async () => {
     const doc = await pdfWith(JPEG_RGB);
-    const bigger: Recompress = async (j) => new Uint8Array(j.length + 10);
+    const bigger: Recompress = async (j) => new Uint8Array((j as Uint8Array).length + 10);
     expect((await compressImages(doc, 'low', bigger)).replaced).toBe(0);
     const failing: Recompress = async () => null;
     expect((await compressImages(doc, 'low', failing)).replaced).toBe(0);

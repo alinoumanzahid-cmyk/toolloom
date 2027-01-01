@@ -1,10 +1,12 @@
 import type { Recompress } from './compress';
 
-/** Browser implementation: decode the JPEG, draw it at the new size and encode it again. */
-export const recompressJpeg: Recompress = async (jpeg, width, height, quality) => {
+/** Browser implementation: decode the picture, draw it at the new size and encode it again. */
+export const recompressJpeg: Recompress = async (source, width, height, quality) => {
   let bitmap: ImageBitmap;
   try {
-    bitmap = await createImageBitmap(new Blob([jpeg as BlobPart], { type: 'image/jpeg' }), { imageOrientation: 'none' });
+    bitmap = source instanceof Uint8Array
+      ? await createImageBitmap(new Blob([source as BlobPart], { type: 'image/jpeg' }), { imageOrientation: 'none' })
+      : await createImageBitmap(new ImageData(source.rgba as Uint8ClampedArray<ArrayBuffer>, source.width, source.height));
   } catch {
     return null;
   }

@@ -18,11 +18,11 @@
   "faq": [
     {
       "q": "¿Por qué mi PDF casi no cambió?",
-      "a": "Esta herramienta reduce las imágenes dentro de un PDF. Un PDF que es sobre todo texto y gráficos vectoriales, o cuyas imágenes ya son pequeñas, tiene poco que reducir."
+      "a": "Esta herramienta reduce las imágenes dentro de un PDF y ordena la forma en que se guarda el archivo. Un PDF que es sobre todo texto y gráficos vectoriales, o cuyas imágenes ya son pequeñas, tiene poco que reducir."
     },
     {
-      "q": "¿Qué imágenes se recomprimen?",
-      "a": "Las imágenes JPEG, que es como se guardan la mayoría de los escaneos y las fotos. Otros tipos de imágenes, como las de estilo PNG o los escaneos en blanco y negro, se dejan como están, y el resultado te indica cuántas imágenes se modificaron."
+      "q": "¿Qué tipos de PDF se pueden comprimir?",
+      "a": "Las fotos y los escaneos en color o en gris son los que más se reducen, tanto si están guardados como JPEG como sin pérdida, como muchas capturas de pantalla. Los PDF que repiten la misma imagen o fuente, o que contienen datos sin usar, también pueden reducirse sin cambiar la calidad. Los escaneos en blanco y negro, las imágenes CMYK de imprenta y los gráficos pequeños se dejan como están."
     },
     {
       "q": "¿El texto seguirá nítido?",

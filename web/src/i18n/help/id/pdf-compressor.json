@@ -18,11 +18,11 @@
   "faq": [
     {
       "q": "Mengapa PDF saya hampir tidak berubah?",
-      "a": "Alat ini memperkecil gambar di dalam PDF. PDF yang sebagian besar berisi teks dan grafik vektor, atau yang gambarnya sudah kecil, hanya sedikit yang bisa diperkecil."
+      "a": "Alat ini memperkecil gambar di dalam PDF dan merapikan cara berkas disimpan. PDF yang sebagian besar berisi teks dan grafik vektor, atau gambarnya sudah kecil, hanya sedikit yang bisa diperkecil."
     },
     {
-      "q": "Gambar mana yang dikompres ulang?",
-      "a": "Gambar JPEG, yang merupakan cara kebanyakan hasil pindai dan foto disimpan. Jenis gambar lain, seperti hasil pindai bergaya PNG atau hitam putih, dibiarkan apa adanya, dan hasilnya memberi tahu berapa gambar yang diubah."
+      "q": "PDF jenis apa yang bisa dikompres?",
+      "a": "Foto serta pindaian berwarna atau abu-abu paling banyak mengecil, baik disimpan sebagai JPEG maupun tanpa kehilangan kualitas, seperti banyak tangkapan layar. PDF yang mengulang gambar atau font yang sama, atau membawa data tak terpakai, juga bisa mengecil tanpa perubahan kualitas. Pindaian hitam putih, gambar cetak CMYK, dan grafik kecil dibiarkan apa adanya."
     },
     {
       "q": "Apakah teks tetap tajam?",

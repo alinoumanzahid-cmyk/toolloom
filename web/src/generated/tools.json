@@ -6972,11 +6972,11 @@
     "faq": [
       {
         "q": "Why did my PDF barely change?",
-        "a": "This tool shrinks the pictures inside a PDF. A PDF that is mostly text and vector graphics, or whose pictures are already small, has little to shrink."
+        "a": "This tool shrinks the pictures inside a PDF and tidies up how the file is stored. A PDF that is mostly text and vector graphics, or whose pictures are already small, has little to shrink."
       },
       {
-        "q": "Which images are recompressed?",
-        "a": "JPEG images, which is how most scans and photos are stored. Other kinds of images, such as PNG-style or black and white scans, are left as they are, and the result tells you how many images were changed."
+        "q": "Which kinds of PDF can be compressed?",
+        "a": "Photos and colour or grey scans shrink the most, whether they are stored as JPEG or without loss, as many screenshots are. PDFs that repeat the same picture or font, or carry unused data, can also get smaller with no change in quality. Black and white scans, CMYK print images and small graphics are left as they are."
       },
       {
         "q": "Will the text stay sharp?",

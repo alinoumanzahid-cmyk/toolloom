@@ -18,11 +18,11 @@
   "faq": [
     {
       "q": "Warum hat sich meine PDF kaum verändert?",
-      "a": "Dieses Tool verkleinert die Bilder in einer PDF. Eine PDF, die hauptsächlich aus Text und Vektorgrafiken besteht oder deren Bilder schon klein sind, bietet wenig Einsparpotenzial."
+      "a": "Dieses Tool verkleinert die Bilder in einer PDF und räumt die Speicherung der Datei auf. Eine PDF, die hauptsächlich aus Text und Vektorgrafiken besteht oder deren Bilder schon klein sind, bietet wenig Einsparpotenzial."
     },
     {
-      "q": "Welche Bilder werden neu komprimiert?",
-      "a": "JPEG-Bilder, so werden die meisten Scans und Fotos gespeichert. Andere Bildarten, etwa PNG-artige oder Schwarz-Weiß-Scans, bleiben unverändert, und das Ergebnis zeigt, wie viele Bilder geändert wurden."
+      "q": "Welche Arten von PDF lassen sich komprimieren?",
+      "a": "Am stärksten schrumpfen Fotos sowie Farb- und Graustufenscans, egal ob als JPEG oder verlustfrei gespeichert, wie viele Screenshots. PDFs, die dasselbe Bild oder dieselbe Schrift mehrfach enthalten oder ungenutzte Daten mitschleppen, können auch ohne Qualitätsverlust kleiner werden. Schwarz-Weiß-Scans, CMYK-Druckbilder und kleine Grafiken bleiben unverändert."
     },
     {
       "q": "Bleibt der Text scharf?",

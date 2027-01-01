@@ -18,11 +18,11 @@
   "faq": [
     {
       "q": "Pourquoi mon PDF a-t-il à peine changé ?",
-      "a": "Cet outil réduit les images à l'intérieur d'un PDF. Un PDF composé surtout de texte et de graphiques vectoriels, ou dont les images sont déjà petites, a peu à gagner."
+      "a": "Cet outil réduit les images contenues dans un PDF et range la façon dont le fichier est enregistré. Un PDF composé surtout de texte et de dessins vectoriels, ou dont les images sont déjà petites, a peu à gagner."
     },
     {
-      "q": "Quelles images sont recompressées ?",
-      "a": "Les images JPEG, qui est le format utilisé pour la plupart des scans et des photos. Les autres types d'images, comme les scans de type PNG ou en noir et blanc, sont laissés tels quels, et le résultat vous indique combien d'images ont été modifiées."
+      "q": "Quels types de PDF peut-on compresser ?",
+      "a": "Les photos et les numérisations en couleur ou en niveaux de gris diminuent le plus, qu’elles soient enregistrées en JPEG ou sans perte, comme beaucoup de captures d’écran. Les PDF qui répètent la même image ou police, ou qui contiennent des données inutilisées, peuvent aussi diminuer sans changement de qualité. Les numérisations en noir et blanc, les images CMJN d’impression et les petits graphismes restent tels quels."
     },
     {
       "q": "Le texte restera-t-il net ?",

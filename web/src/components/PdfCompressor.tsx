@@ -6,6 +6,7 @@ import { formatBytes, savedPercent } from '@/lib/image/format';
 import { LEVELS, compressImages, type CompressStats, type Level } from '@/lib/pdf/compress';
 import { baseName, loadPdf, readFileBytes } from '@/lib/pdf/edit';
 import { recompressJpeg } from '@/lib/pdf/jpeg-canvas';
+import { tidyPdf } from '@/lib/pdf/tidy';
 import { useScreen } from '@/i18n/Screen';
 import { PdfDropzone } from './pdf/PdfDropzone';
 import { usePdfFile } from './pdf/usePdfFile';
@@ -29,6 +30,7 @@ export function PdfCompressor() {
       // Load a fresh copy each time so a second run never recompresses already compressed images.
       const fresh = await loadPdf(await readFileBytes(file), file.name);
       const stats = await compressImages(fresh, chosen, recompressJpeg, (d, t) => setProgress(t > 0 ? s('progress', { n: Math.min(d + 1, t), total: t }) : ''));
+      await tidyPdf(fresh);
       const bytes = await fresh.save();
       setResult({ blob: new Blob([bytes as BlobPart], { type: 'application/pdf' }), stats });
     } catch (e) {
@@ -69,7 +71,7 @@ export function PdfCompressor() {
               {smaller ? (
                 <>
                   <p className="calc-result">{formatBytes(file.size)} → <strong data-testid="pc-new">{formatBytes(result.blob.size)}</strong> {savedBefore}<strong data-testid="pc-saved">{savedPercent(file.size, result.blob.size)}%</strong>{savedAfter}</p>
-                  <p className="muted note">{s('recompressed', { replaced: result.stats.replaced, images: result.stats.images })}</p>
+                  {result.stats.images > 0 && <p className="muted note">{s('recompressed', { replaced: result.stats.replaced, images: result.stats.images })}</p>}
                   <div className="actions"><button type="button" className="btn btn-primary" onClick={() => download(result.blob, `${baseName(file.name)}-compressed.pdf`)}>{s('downloadCompressed')}</button></div>
                 </>
               ) : (
