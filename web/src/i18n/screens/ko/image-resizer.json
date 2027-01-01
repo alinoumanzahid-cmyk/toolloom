@@ -14,7 +14,7 @@
     "preset": "프리셋",
     "shapeDiffers": "비율이 다를 때",
     "fit": "안에 맞추기 (비율 유지)",
-    "stretch": "정확한 크기로 늘리기",
+    "cropFill": "잘라서 채우기 (가장자리가 잘림)", "stretch": "정확한 크기로 늘리기",
     "outputFormat": "출력 형식",
     "keepFormat": "원본 형식 유지",
     "firstImage": "첫 번째 이미지는 {width} × {height} px가 됩니다.",

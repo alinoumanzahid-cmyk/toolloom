@@ -1,7 +1,7 @@
 {
   "howTo": [
     "Añade una o más imágenes arrastrándolas o haciendo clic en el área de carga.",
-    "Elige un modo: píxeles exactos, porcentaje o un preajuste como 1080 x 1080 para una publicación cuadrada en redes sociales.",
+    "Elige un modo: píxeles exactos, porcentaje o un preajuste como 1080 x 1080 para una publicación cuadrada en redes sociales. Si tu imagen tiene otra forma, elige «Recortar para llenar» para obtener ese tamaño exacto.",
     "Deja activada la opción Mantener la proporción para evitar deformaciones. Cambia el ancho y el alto se ajusta automáticamente.",
     "Elige un formato de salida si quieres uno, revisa la vista previa y descarga tus imágenes redimensionadas."
   ],
@@ -13,7 +13,7 @@
   ],
   "examples": [
     "Cambia una foto de 4000 x 3000 a 1600 x 1200 para una entrada de blog, o al 50% para un adjunto de correo rápido.",
-    "Usa el preajuste de 1080 x 1080 para preparar una imagen cuadrada para redes sociales."
+    "Usa el preajuste de 1080 x 1080 con «Recortar para llenar» para preparar una imagen cuadrada para redes sociales."
   ],
   "faq": [
     {

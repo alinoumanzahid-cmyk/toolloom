@@ -7,6 +7,7 @@ import { formatBytes, outputName } from '@/lib/image/format';
 import {
   PRESETS,
   computeDimensions,
+  coverRect,
   fitWithin,
   validateOutput,
   type ResizeMode,
@@ -18,6 +19,7 @@ import { useImageBatch, type ProcessResult } from './useImageBatch';
 
 type Format = 'original' | 'image/jpeg' | 'image/png' | 'image/webp';
 type Mode = ResizeMode | 'preset';
+type PresetFit = 'fit' | 'crop' | 'stretch';
 type Settings = {
   mode: Mode;
   width: number | null;
@@ -25,14 +27,14 @@ type Settings = {
   keepAspect: boolean;
   percent: number;
   presetIndex: number;
-  presetFit: boolean;
+  presetFit: PresetFit;
   format: Format;
 };
 
 function outputSize(original: Size, s: Settings): Size {
   if (s.mode === 'preset') {
     const p = PRESETS[s.presetIndex];
-    return s.presetFit
+    return s.presetFit === 'fit'
       ? fitWithin(original, p)
       : { width: p.width, height: p.height };
   }
@@ -61,7 +63,7 @@ export function ImageResizer() {
   const [keepAspect, setKeepAspect] = useState(true);
   const [percent, setPercent] = useState(50);
   const [presetIndex, setPresetIndex] = useState(0);
-  const [presetFit, setPresetFit] = useState(true);
+  const [presetFit, setPresetFit] = useState<PresetFit>('fit');
   const [format, setFormat] = useState<Format>('original');
 
   // With "maintain aspect ratio" only the field being edited counts; the other follows.
@@ -83,7 +85,7 @@ export function ImageResizer() {
       const check = validateOutput(size.width, size.height);
       if (!check.ok) throw new Error(check.reason);
       const target = cfg.format === 'original' ? file.type : cfg.format;
-      const enc = await encodeImage(d.bitmap, size.width, size.height, target, 0.92);
+      const enc = await encodeImage(d.bitmap, size.width, size.height, target, 0.92, cfg.mode === 'preset' && cfg.presetFit === 'crop' ? coverRect(d, size) : undefined);
       return {
         blob: enc.blob,
         mime: enc.mime,
@@ -174,8 +176,9 @@ export function ImageResizer() {
             </label>
             <label className="field">
               <span>{s('shapeDiffers')}</span>
-              <select value={presetFit ? 'fit' : 'stretch'} onChange={(e) => setPresetFit(e.target.value === 'fit')}>
+              <select value={presetFit} onChange={(e) => setPresetFit(e.target.value as PresetFit)}>
                 <option value="fit">{s('fit')}</option>
+                <option value="crop">{s('cropFill')}</option>
                 <option value="stretch">{s('stretch')}</option>
               </select>
             </label>

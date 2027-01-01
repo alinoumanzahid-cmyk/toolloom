@@ -29,6 +29,8 @@ export async function encodeImage(
   height: number,
   mime: string,
   quality: number,
+  /** Part of the picture to use. The whole picture if left out. */
+  from?: { x: number; y: number; width: number; height: number },
 ): Promise<EncodeResult> {
   const canvas = document.createElement('canvas');
   canvas.width = width;
@@ -41,7 +43,8 @@ export async function encodeImage(
   }
   ctx.imageSmoothingEnabled = true;
   ctx.imageSmoothingQuality = 'high';
-  ctx.drawImage(bitmap, 0, 0, width, height);
+  if (from) ctx.drawImage(bitmap, from.x, from.y, from.width, from.height, 0, 0, width, height);
+  else ctx.drawImage(bitmap, 0, 0, width, height);
   const blob = await new Promise<Blob | null>((resolve) =>
     canvas.toBlob(resolve, mime, mime === 'image/png' ? undefined : quality),
   );

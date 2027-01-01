@@ -57,6 +57,13 @@ export const PRESETS: { label: string; width: number; height: number }[] = [
   { label: 'Thumbnail 150 x 150', width: 150, height: 150 },
 ];
 
+/** The centred part of the original that has the same shape as the box. */
+export function coverRect(original: Size, box: Size): { x: number; y: number; width: number; height: number } {
+  const scale = Math.max(box.width / original.width, box.height / original.height);
+  const width = Math.min(original.width, box.width / scale), height = Math.min(original.height, box.height / scale);
+  return { x: (original.width - width) / 2, y: (original.height - height) / 2, width, height };
+}
+
 /** Largest size that fits inside the box while keeping the original shape. Never enlarges beyond the box. */
 export function fitWithin(original: Size, box: Size): Size {
   const scale = Math.min(box.width / original.width, box.height / original.height);

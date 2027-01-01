@@ -13,7 +13,7 @@
 "preset":"Hazır boyut",
 "shapeDiffers":"Oran farklıysa",
 "fit":"Sığdır (oranı koru)",
-"stretch":"Tam boyuta uzat",
+"cropFill": "Doldurmak için kırp (kenarlar kesilir)", "stretch":"Tam boyuta uzat",
 "outputFormat":"Çıktı biçimi",
 "keepFormat":"Orijinal biçimi koru",
 "firstImage":"İlk görsel {width} × {height} px olacak.",

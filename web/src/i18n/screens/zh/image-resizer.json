@@ -14,7 +14,7 @@
     "preset": "预设",
     "shapeDiffers": "如果形状不同",
     "fit": "适应范围内（保持形状）",
-    "stretch": "拉伸到精确尺寸",
+    "cropFill": "裁剪填满（裁掉边缘）", "stretch": "拉伸到精确尺寸",
     "outputFormat": "输出格式",
     "keepFormat": "保持原格式",
     "firstImage": "第一张图片将为 {width} × {height} px。",

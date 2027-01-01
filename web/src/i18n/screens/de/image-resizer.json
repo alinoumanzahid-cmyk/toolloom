@@ -14,7 +14,7 @@
     "preset": "Vorgabe",
     "shapeDiffers": "Wenn das Format abweicht",
     "fit": "Einpassen (Form beibehalten)",
-    "stretch": "Auf exakte Größe strecken",
+    "cropFill": "Zuschneiden und füllen (Ränder werden beschnitten)", "stretch": "Auf exakte Größe strecken",
     "outputFormat": "Ausgabeformat",
     "keepFormat": "Originalformat beibehalten",
     "firstImage": "Das erste Bild wird {width} × {height} px groß.",

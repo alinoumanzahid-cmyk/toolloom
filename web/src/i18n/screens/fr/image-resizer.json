@@ -14,7 +14,7 @@
     "preset": "Préréglage",
     "shapeDiffers": "Si les proportions diffèrent",
     "fit": "Ajuster à l'intérieur (conserver les proportions)",
-    "stretch": "Étirer à la taille exacte",
+    "cropFill": "Rogner pour remplir (coupe les bords)", "stretch": "Étirer à la taille exacte",
     "outputFormat": "Format de sortie",
     "keepFormat": "Conserver le format d'origine",
     "firstImage": "La première image fera {width} × {height} px.",

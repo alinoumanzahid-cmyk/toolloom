@@ -8,7 +8,7 @@
   "status": "published",
   "howTo": [
     "Add one or more images by dragging them in or clicking the upload area.",
-    "Choose a mode: exact pixels, percentage, or a preset such as 1080 x 1080 for a square social post.",
+    "Choose a mode: exact pixels, percentage, or a preset such as 1080 x 1080 for a square social post. If your picture is a different shape, choose “Crop to fill” to get that exact size.",
     "Keep Maintain aspect ratio on to avoid stretching. Change the width and the height follows automatically.",
     "Select an output format if you want one, check the preview and download your resized images."
   ],
@@ -20,7 +20,7 @@
   ],
   "examples": [
     "Resize a 4000 x 3000 photo to 1600 x 1200 for a blog post, or to 50% for a quick email attachment.",
-    "Use the 1080 x 1080 preset to prepare a square image for social media."
+    "Use the 1080 x 1080 preset with “Crop to fill” to prepare a square image for social media."
   ],
   "faq": [
     {

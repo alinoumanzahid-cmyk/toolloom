@@ -1,7 +1,7 @@
 {
   "howTo": [
     "Aggiungi una o più immagini trascinandole o cliccando sull'area di caricamento.",
-    "Scegli una modalità: pixel esatti, percentuale o un formato predefinito come 1080 x 1080 per un post quadrato sui social.",
+    "Scegli una modalità: pixel esatti, percentuale o un formato predefinito come 1080 x 1080 per un post quadrato sui social. Se la tua immagine ha un'altra forma, scegli «Ritaglia per riempire» per ottenere quella dimensione esatta.",
     "Lascia attiva l'opzione Mantieni le proporzioni per evitare deformazioni. Cambia la larghezza e l'altezza si adegua da sola.",
     "Se vuoi, seleziona un formato di output, controlla l'anteprima e scarica le immagini ridimensionate."
   ],
@@ -13,7 +13,7 @@
   ],
   "examples": [
     "Ridimensiona una foto da 4000 x 3000 a 1600 x 1200 per un articolo del blog, oppure al 50% per un allegato email leggero.",
-    "Usa il formato predefinito 1080 x 1080 per preparare un'immagine quadrata per i social."
+    "Usa il formato predefinito 1080 x 1080 con «Ritaglia per riempire» per preparare un'immagine quadrata per i social."
   ],
   "faq": [
     {

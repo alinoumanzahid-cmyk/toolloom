@@ -14,7 +14,7 @@
     "preset": "Preset",
     "shapeDiffers": "Jika bentuknya berbeda",
     "fit": "Muat di dalam (bentuk tetap)",
-    "stretch": "Regangkan ke ukuran persis",
+    "cropFill": "Pangkas agar penuh (tepi terpotong)", "stretch": "Regangkan ke ukuran persis",
     "outputFormat": "Format keluaran",
     "keepFormat": "Pertahankan format asli",
     "firstImage": "Gambar pertama akan berukuran {width} × {height} px.",

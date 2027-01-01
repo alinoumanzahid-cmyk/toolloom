@@ -14,7 +14,7 @@
     "preset": "Preset",
     "shapeDiffers": "If the shape differs",
     "fit": "Fit inside (keep shape)",
-    "stretch": "Stretch to exact size",
+    "cropFill": "Crop to fill (trims edges)", "stretch": "Stretch to exact size",
     "outputFormat": "Output format",
     "keepFormat": "Keep original format",
     "firstImage": "First image will be {width} × {height} px.",

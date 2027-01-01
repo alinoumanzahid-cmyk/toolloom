@@ -1,7 +1,7 @@
 {
   "howTo": [
     "Tambahkan satu gambar atau lebih dengan menyeretnya atau mengeklik area unggah.",
-    "Pilih mode: piksel persis, persentase, atau preset seperti 1080 x 1080 untuk postingan media sosial persegi.",
+    "Pilih mode: piksel persis, persentase, atau preset seperti 1080 x 1080 untuk postingan media sosial persegi. Jika bentuk gambar Anda berbeda, pilih “Pangkas agar penuh” untuk mendapatkan ukuran persis itu.",
     "Biarkan Pertahankan rasio aspek aktif agar gambar tidak melar. Ubah lebar dan tinggi mengikuti otomatis.",
     "Pilih format keluaran jika perlu, periksa pratinjau, lalu unduh gambar yang sudah diubah ukurannya."
   ],
@@ -13,7 +13,7 @@
   ],
   "examples": [
     "Ubah ukuran foto 4000 x 3000 menjadi 1600 x 1200 untuk artikel blog, atau menjadi 50% untuk lampiran email cepat.",
-    "Gunakan preset 1080 x 1080 untuk menyiapkan gambar persegi untuk media sosial."
+    "Gunakan preset 1080 x 1080 dengan “Pangkas agar penuh” untuk menyiapkan gambar persegi untuk media sosial."
   ],
   "faq": [
     {
