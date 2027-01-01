@@ -10,6 +10,7 @@
     "pagesInOrder": "页面顺序",
     "moveUp": "上移 {name}",
     "moveDown": "下移 {name}",
+    "rotate": "旋转 {name}",
     "pageSize": "页面大小",
     "size.a4": "A4",
     "size.letter": "US Letter",

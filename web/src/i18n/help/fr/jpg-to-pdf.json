@@ -1,7 +1,7 @@
 {
   "howTo": [
     "Ajoutez une ou plusieurs photos JPG.",
-    "Mettez-les dans l'ordre souhaité.",
+    "Mettez-les dans l’ordre et faites pivoter celles qui sont de travers.",
     "Choisissez le format de page, l'orientation et la marge.",
     "Cliquez sur Créer le PDF et téléchargez-le."
   ],
@@ -18,7 +18,7 @@
   "faq": [
     {
       "q": "La qualité change-t-elle ?",
-      "a": "Les photos sont placées dans le PDF à leur taille et qualité d'origine, avec un léger gain de taille de fichier quand elles sont très grandes."
+      "a": "Non. Les données d’image de votre JPG passent telles quelles dans le PDF, même si vous la faites pivoter, et les informations de l’appareil, comme la localisation, sont retirées. Les rares photos CMJN sont réenregistrées en JPEG de haute qualité."
     },
     {
       "q": "Puis-je aussi ajouter des images PNG ?",

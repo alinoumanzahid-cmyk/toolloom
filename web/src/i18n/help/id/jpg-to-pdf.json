@@ -1,7 +1,7 @@
 {
   "howTo": [
     "Tambahkan satu foto JPG atau lebih.",
-    "Atur urutannya sesuai keinginan Anda.",
+    "Susun urutannya dan putar foto yang miring.",
     "Pilih ukuran halaman, orientasi, dan margin.",
     "Tekan Buat PDF lalu unduh."
   ],
@@ -18,7 +18,7 @@
   "faq": [
     {
       "q": "Apakah kualitasnya berubah?",
-      "a": "Foto ditempatkan di PDF dengan ukuran dan kualitas aslinya, dengan sedikit penghematan ukuran file jika fotonya sangat besar."
+      "a": "Tidak. Data gambar di JPG Anda masuk ke PDF apa adanya, meski diputar, dan keterangan kamera seperti lokasi tidak disertakan. Foto CMYK, yang jarang ada, disimpan ulang sebagai JPEG berkualitas tinggi."
     },
     {
       "q": "Bisakah saya menambahkan gambar PNG juga?",

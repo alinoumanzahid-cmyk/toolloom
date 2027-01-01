@@ -10,6 +10,7 @@
     "pagesInOrder": "Страницы по порядку",
     "moveUp": "Переместить {name} вверх",
     "moveDown": "Переместить {name} вниз",
+    "rotate": "Повернуть {name}",
     "pageSize": "Размер страницы",
     "size.a4": "A4",
     "size.letter": "US Letter",

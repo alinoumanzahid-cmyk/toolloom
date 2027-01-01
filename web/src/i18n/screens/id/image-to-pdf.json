@@ -10,6 +10,7 @@
     "pagesInOrder": "Halaman berurutan",
     "moveUp": "Pindahkan {name} ke atas",
     "moveDown": "Pindahkan {name} ke bawah",
+    "rotate": "Putar {name}",
     "pageSize": "Ukuran halaman",
     "size.a4": "A4",
     "size.letter": "US Letter",

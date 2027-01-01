@@ -10,6 +10,7 @@
     "pagesInOrder": "الصفحات بالترتيب",
     "moveUp": "نقل {name} للأعلى",
     "moveDown": "نقل {name} للأسفل",
+    "rotate": "تدوير {name}",
     "pageSize": "حجم الصفحة",
     "size.a4": "A4",
     "size.letter": "US Letter",

@@ -10,6 +10,7 @@
     "pagesInOrder": "Seiten in Reihenfolge",
     "moveUp": "{name} nach oben",
     "moveDown": "{name} nach unten",
+    "rotate": "{name} drehen",
     "pageSize": "Seitengröße",
     "size.a4": "A4",
     "size.letter": "US Letter",

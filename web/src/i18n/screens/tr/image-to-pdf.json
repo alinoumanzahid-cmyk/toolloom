@@ -9,6 +9,7 @@
 "pagesInOrder":"Sayfa sırası",
 "moveUp":"{name} dosyasını yukarı taşı",
 "moveDown":"{name} dosyasını aşağı taşı",
+"rotate": "{name} dosyasını döndür",
 "pageSize":"Sayfa boyutu",
 "size.a4":"A4",
 "size.letter":"US Letter",

@@ -10,6 +10,7 @@
     "pagesInOrder": "Pages in order",
     "moveUp": "Move {name} up",
     "moveDown": "Move {name} down",
+    "rotate": "Rotate {name}",
     "pageSize": "Page size",
     "size.a4": "A4",
     "size.letter": "US Letter",

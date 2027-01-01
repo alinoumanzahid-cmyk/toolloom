@@ -10,6 +10,7 @@
     "pagesInOrder": "ページの順番",
     "moveUp": "{name}を上へ移動",
     "moveDown": "{name}を下へ移動",
+    "rotate": "{name} を回転",
     "pageSize": "ページサイズ",
     "size.a4": "A4",
     "size.letter": "USレター",

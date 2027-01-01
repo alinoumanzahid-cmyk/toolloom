@@ -5,10 +5,11 @@ import { decodeImage, download, encodeImage, type Decoded } from '@/lib/image/co
 import { formatBytes } from '@/lib/image/format';
 import { checkFile } from '@/lib/image/validate';
 import { buildPdf, layoutPdfPage, type Orientation, type PageSize, type PdfPage } from '@/lib/pdf/pdf';
+import { originalJpeg, swapsSides, turnRight } from '@/lib/pdf/jpeg-original';
 import { useScreen } from '@/i18n/Screen';
 import { Dropzone } from './image/Dropzone';
 
-type Entry = { id: number; file: File; url: string; d: Decoded };
+type Entry = { id: number; file: File; url: string; d: Decoded; turns: number };
 const MAX_ITEMS = 50;
 const MAX_SIDE = 4000;
 let counter = 0;
@@ -39,7 +40,7 @@ export function ImageToPdf({ jpgOnly }: { jpgOnly?: boolean } = {}) {
       if (items.length + added.length >= MAX_ITEMS) { msgs.push(s('common.batch.tooMany', { max: MAX_ITEMS, name: file.name })); continue; }
       try {
         const d = await decodeImage(file);
-        added.push({ id: ++counter, file, url: URL.createObjectURL(file), d });
+        added.push({ id: ++counter, file, url: URL.createObjectURL(file), d, turns: 0 });
       } catch (e) {
         msgs.push(e instanceof Error ? e.message : s('error.unreadable', { name: file.name }));
       }
@@ -57,6 +58,7 @@ export function ImageToPdf({ jpgOnly }: { jpgOnly?: boolean } = {}) {
     [next[i], next[j]] = [next[j], next[i]];
     return next;
   });
+  const rotate = (id: number) => { setItems((p) => p.map((x) => (x.id === id ? { ...x, turns: (x.turns + 1) % 4 } : x))); setResult(''); };
   const remove = (id: number) => setItems((p) => {
     const it = p.find((x) => x.id === id);
     if (it) { URL.revokeObjectURL(it.url); it.d.bitmap.close(); }
@@ -70,11 +72,21 @@ export function ImageToPdf({ jpgOnly }: { jpgOnly?: boolean } = {}) {
     try {
       const pages: PdfPage[] = [];
       for (const it of items) {
-        const scale = Math.min(1, MAX_SIDE / Math.max(it.d.width, it.d.height));
-        const w = Math.max(1, Math.round(it.d.width * scale)), h = Math.max(1, Math.round(it.d.height * scale));
-        const enc = await encodeImage(it.d.bitmap, w, h, 'image/jpeg', 0.92);
-        const jpeg = new Uint8Array(await enc.blob.arrayBuffer());
-        pages.push({ jpeg, imageWidth: w, imageHeight: h, layout: layoutPdfPage(it.d.width, it.d.height, size, orientation, margin) });
+        // JPG to PDF keeps the photo's own picture data. Anything else is saved as a new JPEG.
+        const original = jpgOnly ? originalJpeg(new Uint8Array(await it.file.arrayBuffer())) : null;
+        let picture: Omit<PdfPage, 'layout'>;
+        let turn = original?.orientation ?? 1;
+        if (original) {
+          picture = { jpeg: original.jpeg, imageWidth: original.width, imageHeight: original.height, gray: original.components === 1, icc: original.icc };
+        } else {
+          const scale = Math.min(1, MAX_SIDE / Math.max(it.d.width, it.d.height));
+          const w = Math.max(1, Math.round(it.d.width * scale)), h = Math.max(1, Math.round(it.d.height * scale));
+          const enc = await encodeImage(it.d.bitmap, w, h, 'image/jpeg', 0.92);
+          picture = { jpeg: new Uint8Array(await enc.blob.arrayBuffer()), imageWidth: w, imageHeight: h };
+        }
+        for (let t = 0; t < it.turns; t++) turn = turnRight(turn);
+        const [shownWidth, shownHeight] = swapsSides(turn) ? [picture.imageHeight, picture.imageWidth] : [picture.imageWidth, picture.imageHeight];
+        pages.push({ ...picture, orientation: turn, layout: layoutPdfPage(shownWidth, shownHeight, size, orientation, margin) });
       }
       const bytes = buildPdf(pages);
       const blob = new Blob([bytes as BlobPart], { type: 'application/pdf' });
@@ -97,11 +109,12 @@ export function ImageToPdf({ jpgOnly }: { jpgOnly?: boolean } = {}) {
             {items.map((it, i) => (
               <li key={it.id} className="pdf-item">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={it.url} alt="" width={56} height={56} />
-                <span className="pdf-name"><strong>{i + 1}.</strong> {it.file.name} <small className="muted">{it.d.width} × {it.d.height}</small></span>
+                <img src={it.url} alt="" width={56} height={56} style={{ transform: `rotate(${it.turns * 90}deg)` }} />
+                <span className="pdf-name"><strong>{i + 1}.</strong> {it.file.name} <small className="muted">{it.turns % 2 ? `${it.d.height} × ${it.d.width}` : `${it.d.width} × ${it.d.height}`}</small></span>
                 <span className="pdf-buttons">
                   <button type="button" className="btn btn-quiet" onClick={() => move(i, -1)} disabled={i === 0} aria-label={s('moveUp', { name: it.file.name })}>↑</button>
                   <button type="button" className="btn btn-quiet" onClick={() => move(i, 1)} disabled={i === items.length - 1} aria-label={s('moveDown', { name: it.file.name })}>↓</button>
+                  <button type="button" className="btn btn-quiet" onClick={() => rotate(it.id)} aria-label={s('rotate', { name: it.file.name })}>↻</button>
                   <button type="button" className="btn btn-quiet" onClick={() => remove(it.id)} aria-label={s('common.images.removeNamed', { name: it.file.name })}>{s('common.remove')}</button>
                 </span>
               </li>

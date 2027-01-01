@@ -10,6 +10,7 @@
     "pagesInOrder": "페이지 순서",
     "moveUp": "{name} 위로 이동",
     "moveDown": "{name} 아래로 이동",
+    "rotate": "{name} 회전",
     "pageSize": "페이지 크기",
     "size.a4": "A4",
     "size.letter": "US Letter",

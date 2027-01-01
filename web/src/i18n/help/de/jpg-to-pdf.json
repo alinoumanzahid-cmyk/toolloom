@@ -1,7 +1,7 @@
 {
   "howTo": [
     "Fügen Sie ein oder mehrere JPG-Fotos hinzu.",
-    "Bringen Sie sie in die gewünschte Reihenfolge.",
+    "Bringen Sie sie in die richtige Reihenfolge und drehen Sie seitlich liegende Fotos.",
     "Wählen Sie Seitengröße, Ausrichtung und Rand.",
     "Klicken Sie auf „PDF erstellen“ und laden Sie die Datei herunter."
   ],
@@ -18,7 +18,7 @@
   "faq": [
     {
       "q": "Ändert sich die Qualität?",
-      "a": "Die Fotos werden in Originalgröße und -qualität in die PDF eingefügt, bei sehr großen Fotos mit einer kleinen Ersparnis bei der Dateigröße."
+      "a": "Nein. Die Bilddaten Ihres JPG kommen unverändert in die PDF, auch wenn Sie das Foto drehen, und Kameraangaben wie der Standort werden weggelassen. Die seltenen CMYK-Fotos werden neu als JPEG in hoher Qualität gespeichert."
     },
     {
       "q": "Kann ich auch PNG-Bilder hinzufügen?",

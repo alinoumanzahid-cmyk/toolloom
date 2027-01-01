@@ -1,7 +1,7 @@
 {
   "howTo": [
     "Añade una o más fotos JPG.",
-    "Colócalas en el orden que quieras.",
+    "Ponlas en orden y gira las que estén de lado.",
     "Elige el tamaño de página, la orientación y el margen.",
     "Pulsa Crear PDF y descárgalo."
   ],
@@ -18,7 +18,7 @@
   "faq": [
     {
       "q": "¿Cambia la calidad?",
-      "a": "Las fotos se colocan en el PDF con su tamaño y calidad originales, con un pequeño ahorro de tamaño de archivo cuando son muy grandes."
+      "a": "No. Los datos de imagen de tu JPG pasan al PDF tal cual, incluso si la giras, y los datos de la cámara, como la ubicación, no se incluyen. Las pocas fotos CMYK se vuelven a guardar como JPEG de alta calidad."
     },
     {
       "q": "¿Puedo añadir también imágenes PNG?",

@@ -4745,7 +4745,7 @@
     "status": "published",
     "howTo": [
       "Add one or more JPG photos.",
-      "Put them in the order you want.",
+      "Put them in order and rotate any that are sideways.",
       "Choose page size, orientation and margin.",
       "Press Create PDF and download."
     ],
@@ -4762,7 +4762,7 @@
     "faq": [
       {
         "q": "Does the quality change?",
-        "a": "Photos are placed in the PDF at their original size and quality, with a small saving in file size when they are very large."
+        "a": "No. The picture data in your JPG goes into the PDF as it is, even when you rotate it, and camera details such as location are left out. The rare CMYK photo is saved again as a high quality JPEG."
       },
       {
         "q": "Can I add PNG pictures too?",

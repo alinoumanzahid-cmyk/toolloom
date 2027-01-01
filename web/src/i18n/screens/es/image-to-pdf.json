@@ -10,6 +10,7 @@
     "pagesInOrder": "Páginas en orden",
     "moveUp": "Subir {name}",
     "moveDown": "Bajar {name}",
+    "rotate": "Girar {name}",
     "pageSize": "Tamaño de página",
     "size.a4": "A4",
     "size.letter": "Carta (EE. UU.)",

@@ -1,7 +1,7 @@
 {
   "howTo": [
     "Aggiungi una o più foto JPG.",
-    "Mettile nell'ordine che vuoi.",
+    "Mettile in ordine e ruota quelle di traverso.",
     "Scegli formato pagina, orientamento e margine.",
     "Premi Crea PDF e scarica."
   ],
@@ -18,7 +18,7 @@
   "faq": [
     {
       "q": "La qualità cambia?",
-      "a": "Le foto vengono inserite nel PDF alla loro dimensione e qualità originali, con un piccolo risparmio di peso quando sono molto grandi."
+      "a": "No. I dati immagine del tuo JPG entrano nel PDF così come sono, anche se ruoti la foto, e i dati della fotocamera, come la posizione, vengono esclusi. Le rare foto CMYK vengono salvate di nuovo come JPEG di alta qualità."
     },
     {
       "q": "Posso aggiungere anche immagini PNG?",
